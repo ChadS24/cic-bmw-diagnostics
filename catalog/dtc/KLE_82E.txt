@@ -1,0 +1,52 @@
+021500	Energiesparmode aktiv
+02FF15	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
+21E600	Ladeunterbrechung - Gewalttrennung Ladekabel
+21E601	Ladeunterbrechung - Kommunikationsausfall
+21E602	KLE - Selbstschutz Notaus
+21E603	Pilotsignal Fehler erkannt
+21E604	Proximity-Fehler erkannt
+21E605	Montagemodus aktiv
+21E606	KLE Hardware-Fehler erkannt
+21E607	KLE - Timeout Lademodul 1
+21E608	KLE - Timeout Lademodul 2
+21E609	KLE - Timeout Lademodul 3
+21E60A	KLE - Fehler Seriennummer Lademodul 1
+21E60B	KLE - Fehler Seriennummer Lademodul 2
+21E60C	KLE - Fehler Seriennummer Lademodul 3
+21E60E	KLE - Privat-CAN Kurzschluss
+21E60F	KLE - Ladegerat interner Kommunikationsfehler
+21E610	KLE - Lademodule interner Fehler
+21E611	KLE - Lademodule Kontrollsystem Timeout
+21E612	KLE - Lademodul 1 defekt
+21E613	KLE - Lademodul 2 defekt
+21E614	KLE - Lademodul 3 defekt
+21E615	KLE - DC Uberspannung
+21E616	AC Uberspannung
+21E617	KLE - DC Unterspannung
+21E618	AC Unterspannung
+21E619	KLE - Ladeunterbrechung - Temperaturuberschreitung
+21E61A	KLE - Ladeunterbrechung - Temperaturunterschreitung
+21E61B	KLE - DC Strombegrenzung
+21E61D	Klemme 30 Unterspannung
+21E61E	KLE - Weckleitung fur Laden (TCU Wakeup): Kurzschluss gegen Masse
+21E61F	KLE - Weckleitung fur Laden (TCU Wakeup): Kurzschluss gegen Versorgungsspannung
+21E620	KLE - TCU interner Fehler
+21E621	TCU - hochohmiger Fehler
+21E622	KLE - Pilot Hardware interner Fehler
+21E623	Proximity: Kurzschluss gegen Masse
+21E624	Proximity: Kurzschluss gegen Versorgungsspannung
+21E625	Uberwachung Klemme 30C: KL30C-Leitung unplausibel zur Botschaft CAS Klemmenstatus
+21E626	KLE - Fehler bei aktiver Entladung
+21E627	KLE - COM Wake-up gultig
+21E628	KLE - COM signal gultig
+21E629	KLE - KL15 Wakeup durch CAS/JBBF wird nicht versendet
+CE4486	A-CAN Control Module BUS OFF
+CE4BFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
+CE5400	A-CAN Timeout
+CE5401	Botschaft-Gruppenfehler 1 Botschaft fehlt, Empfanger KLE (A-CAN), Sender eDME (A-CAN)
+CE5402	Botschaft-Gruppenfehler 1 Botschaft nicht aktuell, Empfanger KLE (A-CAN), Sender eDME (A-CAN)
+CE5403	Botschaft-Gruppenfehler 2 Botschaft fehlt, Empfanger KLE (A-CAN), Sender AE (A-CAN)
+CE5404	Botschaft-Gruppenfehler 2 Botschaft nicht aktuell, Empfanger KLE (A-CAN), Sender AE (A-CAN)
+CE5405	Botschaft-Gruppenfehler 3 Botschaft fehlt, Empfanger KLE (A-CAN), Sender SME (A-CAN)
+CE5406	Botschaft-Gruppenfehler 3 Botschaft nicht aktuell, Empfanger KLE (A-CAN), Sender SME (A-CAN)
+FFFFFF	unbekannter Fehlerort

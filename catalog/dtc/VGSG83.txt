@@ -1,0 +1,53 @@
+005208	actuator wiring
+0052D0	incremental encoder DIR - wire
+0052D1	incremental encoder supply
+0052D2	incremental encoder IMP - wire
+0052D4	incremental encoder not plausibel
+005398	checksum error programming code
+005399	checksum error EEPROM
+00539A	Watchdog failed function
+00539B	testing error RAM
+00539D	ECU internal error
+00539E	Function error VTG hole system
+0053A0	Distribution gear ECU - Coding
+0053FB	ABSENT_SUPPLY
+0053FC	KL30 voltage supply
+0053FE	unexpected Reset
+0053FF	Kl15 Plausibility
+005460	engine current measurement Plausibility
+005461	Error actuator control
+005462	Error actuator or increased power requirements fpr clutch
+005463	Break mechanics
+0054C4	Firstcalibration defective
+0054C5	engine current measurement Offset current measurement
+0054C6	Oil abrasion
+0054C7	INC_MODEL_UNPLAUSIBEL
+0054C8	Class resistance at actuator
+0055C0	emergency regulator Cancel
+0055C1	ALLRADVERLUST
+0055C4	CAN_MESSAGE_DSC1
+0055C5	CAN_MESSAGE_DME1
+0055C6	CAN_MESSAGE_DME2
+0055C8	CAN_MESSAGE_ASC2
+0055C9	CAN_MESSAGE_ASC4
+0055CA	CAN_MESSAGE_INSTR2
+0055CB	CAN_MESSAGE_INSTR3
+0055CC	CAN_MESSAGE_ASC1
+0055CD	CAN_MESSAGE_ASC3
+0055CE	CAN_MESSAGE_EGS1_SMG1
+0055CF	CAN_MESSAGE_EGS2
+0055D0	CAN_MESSAGE_LWS1
+00D607	CAN Bus Off
+00D614	CAN_TIMEOUT_DSC1
+00D615	CAN_TIMEOUT_DME1
+00D616	CAN_TIMEOUT_DME2
+00D618	CAN_TIMEOUT_ASC2
+00D619	CAN_TIMEOUT_ASC4
+00D61A	CAN_TIMEOUT_INSTR2
+00D61B	CAN_TIMEOUT_INSTR3
+00D61C	CAN_TIMEOUT_ASC1
+00D61D	CAN_TIMEOUT_ASC3
+00D61E	CAN_TIMEOUT_EGS1_SMG1
+00D61F	CAN_TIMEOUT_EGS2
+00D620	CAN_TIMEOUT_LWS1
+00FFFF	Unknown error location

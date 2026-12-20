@@ -1,0 +1,122 @@
+026A00	Energiesparmode aktiv
+02FF6A	DM_TEST_APPL, DTC fur Absicherung Funktion Diagnosemaster (wird durch Telegramm gesetzt, nie durch Funktionssoftware)
+802F80	Hallgeber SLV: Kurzschluss nach Minus
+802F81	Hallgeber SLV: Kurzschluss nach Plus oder Unterbrechung
+802F82	Hallgeber SHV: Kurzschluss nach Minus
+802F83	Hallgeber SHV: Kurzschluss nach Plus oder Unterbrechung
+802F84	Hallgeber LNV: Kurzschluss nach Minus
+802F85	Hallgeber LNV: Kurzschluss nach Plus oder Unterbrechung
+802F86	Hallgeber SNV: Kurzschluss nach Minus
+802F87	Hallgeber SNV: Kurzschluss nach Plus oder Unterbrechung
+802F88	Hallgeber KHV: Kurzschluss nach Minus
+802F89	Hallgeber KHV: Kurzschluss nach Plus oder Unterbrechung
+802F8C	Hallgeber STV: Kurzschluss nach Minus
+802F8D	Hallgeber STV: Kurzschluss nach Plus oder Unterbrechung
+802F8E	Hallgeber LBV: Kurzschluss nach Minus
+802F8F	Hallgeber LBV: Kurzschluss nach Plus oder Unterbrechung
+802F90	Hallgeber LKV: Kurzschluss nach Minus
+802F91	Hallgeber LKV: Kurzschluss nach Plus oder Unterbrechung
+802F92	Motor SLV: Uberlast oder Kurzschluss Motor oder Kurzschluss Low-Side nach Plus oder Kurzschluss High-Side nach Minus
+802F93	Motor SLV: Kurzschluss Low-Side nach Minus oder Unterbrechung
+802F94	Motor SHV: Uberlast oder Kurzschluss Motor oder Kurzschluss Low-Side nach Plus oder Kurzschluss High-Side nach Minus
+802F95	Motor SHV: Kurzschluss Low-Side nach Minus oder Unterbrechung
+802F96	Motor LNV: Uberlast oder Kurzschluss Motor oder Kurzschluss Low-Side nach Plus oder Kurzschluss High-Side nach Minus
+802F97	Motor LNV: Kurzschluss Low-Side nach Minus oder Unterbrechung
+802F98	Motor SNV: Uberlast oder Kurzschluss Motor oder Kurzschluss Low-Side nach Plus oder Kurzschluss High-Side nach Minus
+802F99	Motor SNV: Kurzschluss Low-Side nach Minus oder Unterbrechung
+802F9A	Motor KHV: Uberlast oder Kurzschluss Motor oder Kurzschluss Low-Side nach Plus oder Kurzschluss High-Side nach Minus
+802F9B	Motor KHV: Kurzschluss Low-Side nach Minus oder Unterbrechung
+802F9C	Motor FEH: Uberlast oder Kurzschluss Motor oder Kurzschluss Low-Side nach Plus oder Kurzschluss High-Side nach Minus
+802F9D	Motor FEH: Kurzschluss Low-Side nach Minus oder Unterbrechung
+802F9E	Motor STV: Uberlast oder Kurzschluss Motor oder Kurzschluss Low-Side nach Plus oder Kurzschluss High-Side nach Minus
+802F9F	Motor STV: Kurzschluss Low-Side nach Minus oder Unterbrechung
+802FA0	Motor LBV: Uberlast oder Kurzschluss Motor oder Kurzschluss Low-Side nach Plus oder Kurzschluss High-Side nach Minus
+802FA1	Motor LBV: Kurzschluss Low-Side nach Minus oder Unterbrechung
+802FA2	Motor LKV: Uberlast oder Kurzschluss Motor oder Kurzschluss Low-Side nach Plus oder Kurzschluss High-Side nach Minus
+802FA3	Motor LKV: Kurzschluss Low-Side nach Minus oder Unterbrechung
+802FA4	Temperaturfuhler Heizfeld Kissen: Kurzschluss nach Plus
+802FA5	Temperaturfuhler Heizfeld Kissen: Unterbrechung oder Kurzschluss nach Minus
+802FA6	Temperaturfuhler Heizfeld Kissen: Fuhler defekt
+802FA7	Temperaturfuhler Heizfeld Lehne: Kurzschluss nach Plus
+802FA8	Temperaturfuhler Heizfeld Lehne: Unterbrechung oder Kurzschluss nach Minus
+802FA9	Temperaturfuhler Heizfeld Lehne: Fuhler defekt
+802FAA	Heizfeld Kissen: Kurzschluss nach Plus oder Uberlast
+802FAB	Heizfeld Kissen: Kurzschluss nach Minus oder Unterbrechung
+802FAC	Heizfeld Lehne: Kurzschluss nach Plus oder Uberlast
+802FAD	Heizfeld Lehne: Kurzschluss nach Minus oder Unterbrechung
+802FAF	Versorgung Sitzklima: Kurzschluss nach Minus oder Uberlast
+802FB0	Versorgung Sitzklima: Kurzschluss nach Plus oder Unterbrechung
+802FB1	Steuerung Sitzklima Kissen: Kurzschluss nach Minus oder Unterbrechung
+802FB2	Steuerung Sitzklima Kissen: Kurzschluss nach Plus
+802FB3	Steuerung Sitzklima Kissen: Mindestens ein Lufter in Alarmzustand
+802FB4	Steuerung Sitzklima Lehne: Kurzschluss nach Minus oder Unterbrechung
+802FB5	Steuerung Sitzklima Lehne: Kurzschluss nach Plus
+802FB6	Steuerung Sitzklima Lehne: Mindestens ein Lufter in Alarmzustand
+802FB7	Motor Aktivsitz: Nockenmotor Kurzschluss oder Unterbrechung, Nockenschalter Kurzschluss oder Unterbrechung
+802FB8	Magnet Aktivsitz: Kurzschluss nach Minus oder Uberlast
+802FB9	Magnet Aktivsitz: Kurzschluss nach Plus oder Unterbrechung
+802FBA	Ventilblock Lordosenstutze: Kurzschluss nach Minus oder Uberlast
+802FBB	Ventilblock Lordosenstutze: Kurzschluss nach Plus oder Ventil nicht gesteckt
+802FBC	Pumpe Lordosenstutze: Kurzschluss nach Minus oder Uberlast
+802FBD	Pumpe Lordosenstutze: Kurzschluss nach Plus oder Unterbrechung
+802FBE	Schalter SVS: Kurzschluss nach Minus
+802FBF	Schalter SVS: Kurzschluss nach Plus oder Unterbrechung
+802FC0	Schalter SVS: Schalter hangt
+802FC1	Schalter FEH: Beidseitiger Kurzschluss nach Minus
+802FC2	Schalter FEH: Schalter hangt
+802FC3	Schalter LVK: Kurzschluss nach Minus
+802FC4	Schalter LVK: Kurzschluss nach Plus oder Unterbrechung
+802FC5	Schalter LVK: Schalter defekt
+802FC6	Schalter LIN: Schalter hangt
+802FC7	UKB: Adaptionsbereichsueberschreitung bei Verstellung vor
+802FC8	UKB: Adaptionsbereichsueberschreitung bei Verstellung zuruck
+802FCA	Sitzpositionsubergabe Frau/Mann: Kein Versenden der Sitzposition wegen fehlender oder ungultiger Kalibrierung (SLV vorne)
+802FCE	Versorgungsspannung Relais (30s): Kurzschluss nach Minus oder Treiber defekt
+802FCF	Versorgungsspannung Relais (30s): Kurzschluss nach Plus
+802FD3	Uberspannung erkannt
+802FD4	Unterspannung erkannt
+802FD5	Schalter LIN: Fehler Uberlastung PWM (Beleuchtung)
+802FD6	Schalter LIN: Fehler im EEPROM
+803000	Codierung: Steuergerat nicht codiert
+803001	Codierung: Fehler bei Codierung aufgetreten
+803002	Codierung: Signatur fur Daten ungultig
+803003	Codierung: Codierung passt nicht zum Fahrzeug
+803004	Codierung: Unplausible Daten wahrend Transaktion
+803005	UKB: Abschaltung UKB wegen fehlender Kalibrierung (SLV hinten)
+803006	Kennfeld Sitzbeluftung: eingeschrankte Verstellung wegen fehlender Kalibrierung (SLV hinten und/oder SNV oben)
+803007	Schalter LIN: Falsche Variant ID
+803008	PIA: Portierung wegen fehlender Kalibrierung eingeschrankt
+803009	Massage Druckverteiler: Kurzschluss nach Minus oder Uberlast
+803010	Massage Druckverteiler: Kurzschluss nach Plus oder Unterbrechung
+803011	Massage Druckverteiler: Pumpenanforderung ausgeblieben
+803012	Uberwachung Leiterplattentemperatur: Abschaltung Sitzverstellung wegen Ubertemperatur
+803013	Uberwachung Leiterplattentemperatur: Abschaltung Sitzheizung wegen Ubertemperatur
+803014	Interner Steuergratefehler: EEPROM defekt
+803015	Interner Steuergeratefehler: Versorgungsspannung (U12s oder U12h)
+803016	Interner Steuergeratefehler: Checksummenfehler im UKB Datenbereich
+803017	Interner Steuergeratefehler: Unplausibler Wert bei der Strommessung fur UKB
+803018	Heizung: Abschaltung wegen Heizleistungsbegrenzung im Kissen
+803019	Heizung: Abschaltung wegen Heizleistungsbegrenzung in der Lehne
+80301A	Gepaeckraumschalter LIN: Schalter hangt
+80301B	Gepaeckraumschalter LIN: Fehler Uberlastung PWM (Beleuchtung)
+80301C	Gepaeckraumschalter LIN: Fehler im EEPROM
+80301D	Gepaeckraumschalter LIN: Falsche Variant ID
+80301F	F07 Fondsitz Multifunktion : eingeschrankte Verstellung wegen fehlender Kalibrierung (SLV vorne und/oder LNV hinten)
+803020	Motor SLV: Abschaltung durch Motorverstellzeitbegrenzung
+803021	Motor SHV: Abschaltung durch Motorverstellzeitbegrenzung
+803022	Motor LNV: Abschaltung durch Motorverstellzeitbegrenzung
+803023	Motor SNV: Abschaltung durch Motorverstellzeitbegrenzung
+803024	Motor KHV: Abschaltung durch Motorverstellzeitbegrenzung
+803025	Motor FEH: Abschaltung durch Motorverstellzeitbegrenzung
+803026	Motor STV: Abschaltung durch Motorverstellzeitbegrenzung
+803027	Motor LBV: Abschaltung durch Motorverstellzeitbegrenzung
+803028	Motor LKV: Abschaltung durch Motorverstellzeitbegrenzung
+803029	Kennfeld Lehnenklappung: eingeschrankte Verstellung wegen fehlender Kalibrierung (SLV hinten und/oder SHV unten und/oder KHV unten)
+80302A	Kennfeld KHV: eingeschrankte Verstellung wegen fehlender Kalibrierung (SHV unten und/oder LNV vorne und/oder KHV unten)
+E3840B	K-CAN Bus: Defekt erkannt
+E38414	K-CAN: Control Module Bus OFF
+E38BFF	DM_TEST_COM, DTC fur Absicherung Funktion Diagnosemaster (wird durch Telegramm gesetzt, nie durch Funktionssoftware)
+E38C1E	LIN-Bus: Sitzverstellschalter antwortet nicht
+E38C1F	LIN-Bus: Gepaeckraumschalter antwortet nicht
+E3AC00	Signal (0x23A) ungultig empfangen: Nummer_Schlussel_Personalisierung_Aktuell
+FFFFFF	unbekannter Fehlerort

@@ -1,0 +1,36 @@
+027400	Energiesparmode aktiv
+02FF74	Test-DTC Appl fur Diagnosemaster
+803583	Hardware Fehler: LED-Kette Defect
+803584	Hardware Fehler: Spannungsversorgung von Hintergrundbeleuchtung defekt
+803585	Hardware Fehler: Spannungsversorgung von 3,3V defect
+803586	Hardwarefehler: Temperatursensor fur TFT Display defekt
+803587	Hardwarefehler: Temperatursensor fur Hintergrundbeleuchtung defekt
+803588	Hardwarefehler: Temperatursensor fur Haupt-PCB defekt
+80358A	Hardware Fehler: Sensor fur Umgebungshelligkeit ist defekt
+80358B	HW Failure: Battery voltage sensor is defect
+8035B1	Ubertemperatur an Haupt-PCB erkannt
+8035B2	Ubertemperatur an der TFT display erkannt
+8035B3	Ubertemperatur an der Hintergrundbeleuchtung erkannt
+8035B4	PWM Reduktion auf Grund Ubertemperatur
+8035CA	Codierung: Steuergerat nicht codiert
+8035CB	Codierung: Fehler bei Codierung aufgetreten
+8035CC	Codierung: Signatur fur Daten ungultig
+8035CD	Codierung: Codierung passt nicht zum Fahrzeug
+8035CE	Codierung: Unplausible Daten wahrend Transaktion
+8035D1	Videoverbindung: V-SYNC fehlt
+8035D2	Videoverbindung: LVDS-Lock fehlt
+8035D5	Videoverbindung: Anzahl der Zeilen nicht in Ordnung
+8035F0	Unterspannung erkannt
+8035F1	Uberspannung erkannt
+E6040B	K-CAN Bus
+E60414	K-CAN Control Module Bus OFF
+E60BFF	Test-DTC Com fur Diagnosemaster
+E61402	Botschaft (0x328, Relativzeit): Ausfall
+E61415	Botschaft (0x2CC, CTR_Monitor_Fond): Ausfall
+E61416	Botschaft (0x3A0, Fahrzeugzustand): Ausfall
+E61418	Botschaft (0x12F, KLEMME): Ausfall
+E61420	Botschaft (0x393, LCD_BRIG_CLCTR): Ausfall
+E62C03	Signal (0x393) DSTN_LCD_LUM: ungultig
+E62C04	Signal (0x393) DMPNG_LCD_LUM: ungultig
+E62C05	Signal (0x12F) ST_KL: ungultig
+FFFFFF	unbekannter Fehlerort

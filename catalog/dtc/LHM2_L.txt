@@ -1,0 +1,52 @@
+024300	Energiesparmode aktiv
+024308	Codierung: Steuergerat ist nicht codiert
+024309	Codierung: Fehler bei Codierdatentransaktion aufgetreten
+02430A	Codierung: Signatur der Codierdaten ungultig
+02430B	Codierung: Codierdaten passen nicht zum Fahrzeug
+02430C	Codierung: Unplausible Daten wahrend Codierdatentransaktion
+02FF43	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
+805980	Abblendlicht defekt
+805981	Fernlicht defekt
+805982	Abbiegelicht defekt
+805983	Tagfahrlicht defekt
+80599E	Ausfall Temperatursensor intern
+80599F	Ausfall Temperatursensor 1
+8059A0	Ausfall Temperatursensor 2
+8059A1	Ausfall Temperatursensor 3
+8059A2	Ausfall Temperatursensor 4
+8059A3	Ubertemperatur
+8059A4	Ubertemperaturabschaltung Abblendlicht
+8059A9	Lufter 1 defekt
+8059AA	Lufter 2 defekt
+8059C6	Ausfall Rechts-Linkserkennung
+8059C7	Fehler Hardwarecodierung LED Binning 1
+8059C8	interner Steuergeratefehler
+8059C9	Unterspannung
+8059CA	Uberspannung
+8059CB	Codierdaten passen nicht zum Verbauort (Fahrer- /Beifahrerseite)
+8059CC	Fehler Hardwarecodierung LED Binning 3
+8059CD	Fehler Hardwarecodierung LED Binning 4
+8059CE	Fehler Hardwarecodierung LED Binning 5
+8059CF	Fehler Hardwarecodierung LED Binning 6
+8059D0	Fehler Hardwarecodierung LED Binning 7
+8059D1	CRC-Fehler Codierdaten
+8059D2	Fehler Hardwarecodierung LED Binning 2
+D9C50B	B2-CAN Physikalischer Busfehler
+D9CBFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
+D9D400	Botschaft 0x1E4 (CTR_LP_EX_2) - Timeout
+D9D401	Botschaft 0x1E4 (CTR_LP_EX_2) - CRC-Fehler
+D9D402	Botschaft 0x1E4 (CTR_LP_EX_2) - Fehler Alive-Counter
+D9D403	Botschaft 0x2EB (CTR_LP_EX) - Timeout
+D9D406	Botschaft 0x1E4 (CTR_LP_EX_2) - Signal CTR_FN_DIPB_LH ungultig
+D9D407	Botschaft 0x1E4 (CTR_LP_EX_2) - Signal CTR_LDSTR_LOWB_LH ungultig
+D9D408	Botschaft 0x1A1 (V_VEH) - Timeout
+D9D409	Botschaft 0x1A1 (V_VEH) - CRC-Fehler
+D9D40A	Botschaft 0x1A1 (V_VEH) - Fehler Alive-Counter
+D9D40B	Botschaft 0x1A1 (V_VEH) - Signal V_VEH_COG ungultig
+D9D40C	Botschaft 0x12F (KLEMMEN) - Timeout
+D9D40D	Botschaft 0x12F (KLEMMEN) - CRC-Fehler
+D9D40E	Botschaft 0x12F (KLEMMEN) - Fehler Alive-Counter
+D9D40F	Botschaft 0x12F (KLEMMEN) - Signal ST_KL ungultig
+D9D410	Botschaft 0x1AE (ST_OP_LP_EX) - Timeout
+D9D411	Botschaft 0x1AE (ST_OP_LP_EX) - Signal ST_LP_SW ungultig
+FFFFFF	unbekannter Fehlerort

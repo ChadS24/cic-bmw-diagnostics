@@ -1,0 +1,61 @@
+022000	Energiesparmode aktiv
+02FF20	DM_TEST_APPL
+481F80	RDC-Steuergeraet im Bandmodus
+481F81	Steuergeraet defekt (EEPROM-Fehler)
+481F84	Raderkennung nicht moeglich
+481F86	RDC-Sender vorne links Datenuebertragung gestoert
+481F87	RDC-Sender vorne rechts Datenuebertragung gestoert
+481F88	RDC-Sender hinten links Datenuebertragung gestoert
+481F89	RDC-Sender hinten rechts Datenuebertragung gestoert
+481F8A	RDC-Antenne Datenuebertragung gestoert
+481F8B	Radelektronik vorne links kein Empfang
+481F8C	Radelektronik vorne rechts kein Empfang
+481F8D	Radelektronik hinten links kein Empfang
+481F8E	Radelektronik hinten rechts kein Empfang
+481F94	RDC-Antenne defekt (RAM-Fehler)
+481F99	RDC-Antenne defekt (ROM-Fehler)
+481F9E	RDC-Antenne falsches Bauteil
+481F9F	RDC-Antenne falsches Bauteil (CRC)
+481FA0	Radelektronik vorne links defekt
+481FA1	Radelektronik vorne rechts defekt
+481FA2	Radelektronik hinten links defekt
+481FA3	Radelektronik hinten rechts defekt
+481FA4	Radelektronik (Position unbekannt) defekt
+481FA5	Unterspannung KL30
+481FA6	Steuergeraet defekt (Betriebsspannung)
+481FA7	Ueberspannung KL30 (Schutzschaltung ausgeloest)
+481FA8	Steuergeraet defekt (ROM-Fehler)
+481FA9	Steuergeraet defekt (RAM-Fehler)
+481FAA	Ueberspannung KL30
+481FB0	RDC-Sender vorne links Leitungsunterbrechung
+481FB1	RDC-Sender vorne rechts Leitungsunterbrechung
+481FB2	RDC-Sender hinten links Leitungsunterbrechung
+481FB3	RDC-Sender hinten rechts Leitungsunterbrechung
+481FB4	RDC-Antenne Leitungsunterbrechung
+481FB5	RDC-Sender vorne links Kurzschluss
+481FB6	RDC-Sender vorne rechts Kurzschluss
+481FB7	RDC-Sender hinten links Kurzschluss
+481FB8	RDC-Sender hinten rechts Kurzschluss
+481FB9	RDC-Antenne Kurzschluss
+481FBA	RDC-Sender vorne links defekt (LF-Triggerspule)
+481FBB	RDC-Sender vorne rechts defekt (LF-Triggerspule)
+481FBC	RDC-Sender hinten links defekt (LF-Triggerspule)
+481FBD	RDC-Sender hinten rechts defekt (LF-Triggerspule)
+481FBE	Funkverbindung durch Fremdeinfluss gestoert
+481FC0	Signatur uber Nettocodierdaten ist ungueltig
+481FC1	Steuergeraet ist nicht fur das Fahrzeug codiert, in welchem es verbaut ist
+481FC2	Steuergerat ist nicht codiert
+481FC3	Fehler wahrend der Codierdaten Transaktion aufgetreten
+481FC4	Die waehrend einer Codierdaten Transaktion gesendeten Daten sind unplausibel
+D1040B	K-CAN Bus
+D10414	K-CAN Control Module Bus OFF
+D10BFF	DM_TEST_COM
+D11400	Botschaft (Klemmen, 0x12F) fehlt, Empfanger RDC (K-CAN), Sender CAS (FlexRay)
+D11401	Botschaft (Aussentemperatur, 0x2CA) fehlt, Empfanger RDC (K-CAN), Sender KOMBI (FlexRay)
+D11402	Botschaft (Kilometerstand, 0x330) fehlt, Empfanger RDC (K-CAN), Sender KOMBI (FlexRay)
+D11403	Botschaft (Daten Antriebsstrang, 0x3F9) fehlt, Empfanger RDC (K-CAN), Sender DME1 (FlexRay)
+D11404	Botschaft (Uhrzeit/Datum, 0x2F8) fehlt, Empfanger RDC (K-CAN), Sender KOMBI (FlexRay)
+D11405	Botschaft (Geschwindigkeit Fahrzeug, 0x1A1) fehlt, Empfanger RDC (K-CAN), Sender ICM_QL (FlexRay)
+D11406	Botschaft (Einheiten, 0x2F7) fehlt, Empfanger RDC (K-CAN), Sender KOMBI (FlexRay)
+D14302	CAN Zeitueberschreitung
+FFFFFF	unbekannter Fehlerort

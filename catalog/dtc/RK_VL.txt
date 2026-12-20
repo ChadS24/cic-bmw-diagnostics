@@ -1,0 +1,64 @@
+02A500	Energiesparmodus aktiv
+02FFA5	Dummy Applikationsfehler fur DM-Test
+480F20	SG intern: Unterspannung erkannt
+480F21	SG intern: Uberspannung erkannt
+480F22	SG intern: Radbeschleunigungssensor - Fehler bei Diagnosetest
+480F23	SG intern: Radbeschleunigungsensor - Wert unterhalb Schwelle
+480F24	SG intern: Radbeschleunigungsensor - Wert oberhalb Schwelle
+480F25	SG intern: Radbeschleunigungsensor - Statusfehler
+480F26	SG intern: Lastkreis Spule Druckstufe - Spulenstrom zu hoch
+480F27	SG intern: Lastkreis Spule Druckstufe - Spulenabriss
+480F28	SG intern: Lastkreis Spule Druckstufe - Windungsschluss Spule
+480F2A	SG intern: Lastkreis Spule Druckstufe - Kurzschluss nach Masse
+480F2B	SG intern: Basissoftware - Online Stromregler Plausibilisierung Druckstufe
+480F2C	SG intern: Basissoftware - ROM/SWE-Parameter Stromregler ausserhalb des gultigen Bereichs
+480F2D	SG intern: Basissoftware - EEEPROM Parameter Stromregler ausserhalb des gultigen Bereichs
+480F2E	SG intern: Basissoftware - Stromabgleich Checksumme ungueltig
+480F2F	SG intern: Basissoftware - Spannungs-/Stromabgleichwerte fehlerhaft
+480F31	SG intern: Basissoftware - Stromregler Druckstufe nicht aktiv
+480F32	SG intern: Basissoftware - Stromregler Zugstufe nicht aktiv
+480F3D	SG intern: CAF Version ist inkompatibel zu SG-SW
+480F3E	SG intern: Variante aus Fahrzeugauftrag nicht im Steuergeraet-SW vorhanden
+480F3F	SG intern: OSEK Time nicht synchron
+480F41	SG intern: Lastkreis Spule Zugstufe - Spulenstrom zu hoch
+480F42	SG intern: Lastkreis Spule Zugstufe - Spulenabriss
+480F43	SG intern: Lastkreis Spule Zugstufe - Windungsschluss Spule
+480F45	SG intern: Lastkreis Spule Zugstufe - Kurzschluss nach Masse
+480F46	SG intern: Basissoftware - Online Stromregler Plausibilisierung Zugstufe
+480F47	SG intern: Codierung - nicht codiert
+480F48	SG intern: Codierung - Ubertragung fehlgeschlagen
+480F49	SG intern: Codierung - Signaturfehler
+480F4A	SG intern: Codierung - falsche Fahrgestellnummer
+480F4B	SG intern: Codierung - ungultige Codierdaten
+480F4C	SG intern: Kennfeld-Fehler
+480F4D	SG intern: Online Speicherfehler
+480F4E	SG intern: CPU Fehler
+F2441F	FlexRay physical bus error on BUS
+F24420	FlexRay controller error on BUS
+F24BFF	Dummy Netzwerkfehler fur DM-Test
+F25400	FlexRay Botschaftsfehler - Dombeschleunigung
+F25401	FlexRay Botschaftsfehler - Kilometerstand
+F25403	FlexRay Botschaftsfehler - Hohenstand Fahrzeug
+F25404	FlexRay Botschaftsfehler - Klemmen
+F25406	FlexRay Botschaftsfehler - Geschwindigkeit Fahrzeug
+F25407	FlexRay Botschaftsfehler - Vorgabe Dampfer Anteil passiv
+F25408	FlexRay Botschaftsfehler - Vorgabe Dampfer Skyhookkraft
+F25409	FlexRay Botschaftsfehler - Vorgabe Druckstufe Dampfer Anteil passiv
+F2540A	FlexRay Botschaftsfehler - Daten Antriebsstrang 2
+F2540B	FlexRay Botschaftsfehler - Aussentemperatur
+F26C00	FlexRay Signalfehler - Aussentemperatur
+F26C06	FlexRay Signalfehler - Zustand Strasse
+F26C0B	FlexRay Signalfehler - Geschwindigkeit Fahrzeug
+F26C11	FlexRay Signalfehler - Hohenstand Fahrzeug
+F26C12	FlexRay Signalfehler - Status_Antrieb_Fahrzeug
+F26C13	FlexRay Signalfehler - Status Fahrzeug Zustand
+F26C14	FlexRay Signalfehler - Status Klemme
+F26C15	FlexRay Signalfehler - Status Klemme 15N
+F26C21	FlexRay Signalfehler - Dampfer Druckstufe Anteil passiv langsam
+F26C22	FlexRay Signalfehler - Dampfer Anteil passiv langsam
+F26C23	FlexRay Signalfehler - Steuerung Radknoten
+F26C24	FlexRay Signalfehler - Qualifier Funktion VDC
+F26C25	FlexRay Signalfehler - Status Stillstand Fahrzeug VDC
+F26C26	FlexRay Signalfehler - Soll Skyhookkraft Dampfer
+F26C27	FlexRay Signalfehler - Kilometerstand
+FFFFFF	unbekannter Fehlerort

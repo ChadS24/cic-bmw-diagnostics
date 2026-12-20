@@ -1,0 +1,24 @@
+00A388	Red-Signal of RGB Input out of range of tolerance
+00A389	Green-Signal of RGB Input out of range of tolerance or RGB-connection defective
+00A38A	Blue-Signal of RGB Input out of range of tolerance
+00A38B	Sync-Signal of RGB Input out of range of tolerance
+00A38C	FBAS-input signal 1 (MMC) out of tolerance
+00A38D	FBAS-input signal 2 (AUX) out of tolerance
+00A38E	FBAS-input signal 3 (NIVI) out of tolerance - possibly over AVM
+00A38F	Remote charge voltage out of range of tolerance
+00A390	Remote charge current out of range of tolerance
+00A391	FBAS output signal out of tolerance
+00A392	Red-Signal of RGB Output1 out of range of tolerance
+00A393	Green-Signal of RGB Output1 out of range of tolerance or RGB-connection defective
+00A394	Blue-Signal of RGB Output1 out of range of tolerance
+00A395	Red-Signal of RGB Output2 out of range of tolerance
+00A396	Green-Signal of RGB Output2 out of range of tolerance or RGB-connection defective
+00A397	Blue-Signal of RGB Output2 out of range of tolerance
+00A398	Internal device error
+00A399	ECU was set in passive mode (MOST active, no application)
+00A39A	protection 3.3V defective (MOST active, no application)
+00DBCE	although shutdown (execute) was send, the light doesn't shut off. (Error_Light_Not_Off).
+00DBD0	timeout during ring diagnosis check (Error_Ring_Diagnose).
+00DBD1	to long or/and to much unlocks (error_unlock_long)
+00DBD2	One device has been shut down by over temp (Error_Temp_Shutdown).
+00FFFF	Unknown error location

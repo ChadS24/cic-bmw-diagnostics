@@ -1,0 +1,142 @@
+0095A8	Short cut or Interruption Low side switch detonation circuit1
+0095A9	Short cut or Interruption High side switch detonation circuit1
+0095AA	Short cut or Interruption Low side switch detonation circuit2
+0095AB	Short cut or Interruption High side switch detonation circuit2
+0095AC	Short cut or Interruption Low side switch detonation circuit3
+0095AD	Short cut or Interruption High side switch detonation circuit3
+0095AE	Short cut or Interruption Low side switch detonation circuit4
+0095AF	Short cut or Interruption High side switch detonation circuit4
+0095B0	Short cut or Interruption Low side switch detonation circuit5
+0095B1	Short cut or Interruption High side switch detonation circuit5
+0095B2	Short cut or Interruption Low side switch detonation circuit6
+0095B3	Short cut or Interruption High side switch detonation circuit6
+0095B4	Voltage control ASE lower limiting value below
+0095B5	Voltage control ASE upper limiting value exceeded
+0095B6	Stack overflow
+0095B7	OC3 Communication error
+0095B8	OC3 Error
+0095B9	OC3 Data memory
+0095BA	OC3 not enabled
+0095BB	Discharge or passenger airbag faulty
+0095BC	OC3 Pre load
+0095BD	coding incomplete
+0098A8	Watchdog-Reset uP
+0098A9	Clock-Monitor-Reset uP
+0098AA	Illegal Opcode uP
+0098AB	incorrect body number
+0098AC	System time fault
+0098AD	Timeout ID 01H (STVL)
+0098AE	Timeout ID 02H (Reserve)
+0098AF	Timeout ID 03H (STVR)
+0098B0	Timeout ID 04H (Reserve)
+0098B1	Timeout ID 05H (SBSL_Y)
+0098B2	Timeout ID 06H (Reserve)
+0098B3	Timeout ID 07H (Reserve/SBSR_Y)
+0098B4	Timeout ID 08H (Reserve)
+0098B5	Timeout ID 09H (Central_Y; E85: SIM/E6x: SFZ)
+0098B6	Timeout ID 0AH (E85: SIM/E6x: SGM)
+0098B7	Timeout ID 0BH (SBSL_X)
+0098B8	Timeout ID 0CH (Reserve/SBSR_X)
+0098B9	Timeout ID 0DH (Central_X; E85: SIM/E6x: SFZ)
+0098BA	Timeout ID 11H (Reserve/SBSR Battery wire)
+0098BB	Timeout ID 12H (SBSL Battery wire)
+0098BC	Timeout ID 20H (SBSL Seat occupation recognition)
+0098BD	Timeout ID 21H (Reserve/SBSR Seat occupation recognition)
+0098BE	Interruption ZK-Line
+0098BF	Timeout ID 71H (E85: SIM/E6x: SGM Status)
+0098C0	Coding data Checksum error
+0098C1	Coding data faulty
+0098C2	PDC_3: to few telegrams
+0098C3	PDC_3: Data error in telegrams
+0098C4	PDC_3: Transfer error
+0098C5	Unplausible crash severity
+0098C6	Short cut or Interruption H/L-Side-Switch detonation circuit1 (E85: front airbag right/E6x: Passenger airbag Stage 1)
+0098C7	Short cut detonation circuit1 (E85: front airbag right/E6x: Passenger airbag Stage 1) to ground
+0098C8	Short cut detonation circuit1 (E85: front airbag right/E6x: Passenger airbag Stage 1) to Ubatt
+0098C9	Resistor detonation pill detonation circuit1 (E85: front airbag right/E6x: Passenger airbag Stage 1) to small
+0098CA	Resistor detonation pill detonation circuit1 (E85: front airbag right/E6x: Passenger airbag Stage 1) to huge
+0098CB	Resistor detonation pill detonation circuit1 (E85: front airbag right/E6x: Passenger airbag Stage 1) not measured
+0098CC	Interruption detonation circuit1 (E85: front airbag right/E6x: Passenger airbag Stage 1)
+0098CD	Voltage detonation circuit1 (E85: front airbag right/E6x: Passenger airbag Stage 1) n.i.O.
+0098CE	Detonation capacity detonation circuit1 (E85: front airbag right/E6x: Passenger airbag Stage 1) n.i.O.
+0098CF	coding/configuration detonation circuit1 (E85: front airbag right; E6x: Passenger airbag Stage 1) dissonant
+0098D0	Interruption Discharge circuit detonation circuit1 (E85: front airbag right; E6x: Passenger airbag Stage 1)
+0098D1	Short cut or Interruption H/L-Side-Switch detonation circuit2 (E85: front airbag right; E6x: Passenger airbag Stage 2)
+0098D2	Short cut detonation circuit2 (E85: front airbag right; E6x: Passenger airbag Stage 2) to ground
+0098D3	Short cut detonation circuit2 (E85: front airbag right; E6x: Passenger airbag Stage 2) to Ubatt
+0098D4	Resistor detonation pill detonation circuit2 (E85: front airbag right/E6x: Passenger airbag Stage 2) to small
+0098D5	Resistor detonation pill detonation circuit2 (E85: front airbag right/E6x: Passenger airbag Stage 2) to huge
+0098D6	Resistor detonation pill detonation circuit2 (E85: front airbag right/E6x: Passenger airbag Stage 2) not measured
+0098D7	Interruption detonation circuit2 (E85: front airbag right/E6x: Passenger airbag Stage 2)
+0098D8	Voltage detonation circuit2 (E85: front airbag right/E6x: Passenger airbag Stage 2) n.i.O.
+0098D9	Detonation capacity detonation circuit2 (E85: front airbag right/E6x: Passenger airbag Stage 2) n.i.O.
+0098DA	coding/configuration detonation circuit2 (E85: front airbag right/E6x: Passenger airbag Stage 2) dissonant
+0098DB	Interruption Discharge circuit detonation circuit2 (E85: front airbag right/E6x: Passenger airbag Stage 2)
+0098DC	Short cut or Interruption H/L-Side-Switch detonation circuit3 (Seat belt tensioner right)
+0098DD	Short cut detonation circuit3 (Seat belt tensioner right) to ground
+0098DE	Short cut detonation circuit3 (Seat belt tensioner right) to Ubatt
+0098DF	Resistor detonation pill detonation circuit3 (Seat belt tensioner right) to small
+0098E0	Resistor detonation pill detonation circuit3 (Seat belt tensioner right) to huge
+0098E1	Resistor detonation pill detonation circuit3 (Seat belt tensioner right) not measured
+0098E2	Interruption detonation circuit3 (Seat belt tensioner right)
+0098E3	Voltage detonation circuit3 (Seat belt tensioner right) n.i.O.
+0098E4	Detonation capacity detonation circuit3 (Seat belt tensioner right) n.i.O.
+0098E5	coding/configuration detonation circuit3 (Seat belt tensioner right) dissonant
+0098E6	Interruption Discharge circuit detonation circuit3 (Seat belt tensioner right)
+0098E7	Short cut or Interruption H/L-Side-Switch detonation circuit4 (E85: Side airbag right/E60,E61: Thorax airbag rear right/E63,E64: knee airbag front right)
+0098E8	Short cut detonation circuit4 (E85: Side airbag right/E60,E61: Thorax airbag rear right/E63,E64: knee airbag front right) to ground
+0098E9	Short cut detonation circuit4 (E85: Side airbag right/E60,E61: Thorax airbag rear right/E63,E64: knee airbag front right) to Ubatt
+0098EA	Resistor detonation pill detonation circuit4 (E85: Side airbag right/E60,E61: Thorax airbag rear right/E63,E64: knee airbag front right) to small
+0098EB	Resistor detonation pill detonation circuit4 (E85: Side airbag right/E60,E61: Thorax airbag rear right/E63,E64: knee airbag front right) to huge
+0098EC	Resistor detonation pill detonation circuit4 (E85: Side airbag right/E60,E61: Thorax airbag rear right/E63,E64: knee airbag front right) not measured
+0098ED	Interruption detonation circuit4 (E85: Side airbag right/E60,E61: Thorax airbag rear right/E63,E64: knee airbag front right)
+0098EE	Voltage detonation circuit4 (E85: Side airbag right/E60,E61: Thorax airbag rear right/E63,E64: knee airbag front right) n.i.O.
+0098EF	Detonation capacity detonation circuit4 (E85: Side airbag right/E60,E61: Thorax airbag rear right/E63,E64: knee airbag front right) n.i.O.
+0098F0	coding/configuration detonation circuit4 (E85: Side airbag right/E60,E61: Thorax airbag rear right/E63,E64: knee airbag front right) dissonant
+0098F1	Interruption Discharge circuit detonation circuit4 (E85: Side airbag right/E60,E61: Thorax airbag rear right/E63,E64: knee airbag front right)
+0098F2	Short cut or Interruption H/L-Side-Switch detonation circuit5 (E85: Safety battery terminal/E6x: Seat belt tensioner rear right)
+0098F3	Short cut detonation circuit5 (E85: Safety battery terminal/E6x: Seat belt tensioner rear right) to ground
+0098F4	Short cut detonation circuit5 (E85: Safety battery terminal/E6x: Seat belt tensioner rear right) to Ubatt
+0098F5	Resistor detonation pill detonation circuit5 (E85: Safety battery terminal/E6x: Seat belt tensioner rear right) to small
+0098F6	Resistor detonation pill detonation circuit5 (E85: Safety battery terminal/E6x: Seat belt tensioner rear right) to huge
+0098F7	Resistor detonation pill detonation circuit5 (E85: Safety battery terminal/E6x: Seat belt tensioner rear right) not measured
+0098F8	Interruption detonation circuit5 (E85: Safety battery terminal/E6x: Seat belt tensioner rear right)
+0098F9	Voltage detonation circuit5 (E85: Safety battery terminal/E6x: Seat belt tensioner rear right) n.i.O.
+0098FA	Detonation capacity detonation circuit5 (E85: Safety battery terminal/E6x: Seat belt tensioner rear right) n.i.O.
+0098FB	coding/configuration detonation circuit5 (E85: Safety battery terminal/E6x: Seat belt tensioner rear right) dissonant
+0098FC	Interruption Discharge circuit detonation circuit5 (E85: Safety battery terminal/E6x: Seat belt tensioner rear right)
+0098FD	Short cut or Interruption H/L-Side-Switch detonation circuit6 (E85: knee airbag/E6x: head airbag right) to ground)
+0098FE	Short cut detonation circuit6 (E85: knee airbag/E6x: head airbag right) to ground)
+0098FF	Short cut detonation circuit6 (E85: knee airbag/E6x: head airbag right) to Ubatt)
+009900	Resistor detonation pill detonation circuit6 (E85: knee airbag/E6x: head airbag right) to small
+009901	Resistor detonation pill detonation circuit6 (E85: knee airbag/E6x: head airbag right) to huge
+009902	Resistor detonation pill detonation circuit6 (E85: knee airbag/E6x: head airbag right) not measured
+009903	Interruption detonation circuit6 (E85: knee airbag/E6x: head airbag right)
+009904	Voltage detonation circuit6 (E85: knee airbag/E6x: head airbag right) n.i.O.
+009905	Detonation capacity detonation circuit6 (E85: knee airbag/E6x: head airbag right) n.i.O.
+009906	coding/configuration detonation circuit6 (E85: knee airbag/E6x: head airbag right) dissonant
+009907	Interruption Discharge circuit detonation circuit6 (E85: knee airbag/E6x: head airbag right)
+009908	Error Acceleration sensor x: Offset to big
+009909	Error Acceleration sensor x: Self check value to few
+00990A	Error Acceleration sensor x: Self check value to big
+00990B	Error Acceleration sensor y: Offset to big
+00990C	Error Acceleration sensor y: Self check value to few
+00990D	Error Acceleration sensor y: Self check value to big
+00990E	Status error Acceleration sensor
+00990F	Hall switch Short cut
+009910	Hall switch unplausible measured value
+009911	Hall switch Interruption
+009912	Error in alarm path
+009913	Interruption SBE1
+009914	Short cut SBE1
+009915	Communication error SBE1
+009916	Algorithm-parameter inconsistent
+009917	EAM-parameter inconsistent
+009918	Detonation activated
+009919	COP-Watchdog defective
+00991A	Interruption Battery wire
+00991B	Short circuit to ground Battery wire (Shield)
+00991C	Short circuit to plus Battery wire (Shield)
+00991D	Battery wire unplausible measured value
+00991E	Internal power supply faulty (E85: SIM/E6x: SGM)
+00FFFF	Unknown error location

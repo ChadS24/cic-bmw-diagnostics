@@ -1,0 +1,82 @@
+005D4C	security valve
+005D4D	direction valve
+005D4E	proportional valve front axle
+005D4F	proportional valve rear axle
+005D50	Supply pressure sensor front axle
+005D51	Supply pressure sensor rear axle
+005D52	Supply switch setting sensor
+005D53	Supply lateral acceleration sensor
+005D54	learn pressure sensor front axle
+005D55	learn pressure sensor rear axle
+005D57	learn lateral acceleration sensor
+005D5A	consistence LWL
+005D5B	consistence pressure front axle
+005D5C	consistence pressure rear axle
+005D5E	consistence current measurement Prop-valve
+005D5F	consistence current measurement changing valves
+005D60	oillevel sensor
+005D61	KL30 ARS-ECU
+005D62	ECU intern
+005D64	Coding data error
+005D65	status direction valve
+005D67	Consistence VIN
+005D68	calibration sensors
+005D69	error memory defect
+005D6C	implementing: Direction-valve under power
+005D6D	implementing: Direction-valve without power
+005D6E	implementing: Fail safe and front axle without power closed or sensor p_va defecti
+005D6F	implementing: sensor p_HA defect
+005D70	implementing: Return flow pipe closed or (fail safe- and rear axle without power,
+005D71	implementing: Fail safe without power closed, and (valve block tight or return flo
+005D72	implementing: Fail-safe without power closed
+005D73	implementing: Fail safe and front axle without power closed
+005D74	implementing: oscillation motor VA tightly
+005D75	implementing: Fail safe valve or Fail safe throttle or front axle valve sticks ope
+005D76	implementing: pressure sensor interchanged
+005D77	implementing: Pressure setup Front-Axle to slow or caracteristic line FA pFA(l) (VBL problem) or sensor pFA defect
+005D78	implementing: Front axle valve stucks closed
+005D79	implementing: summary leak FA or sensor pFA defect
+005D7A	implementing: characteristic line front axle
+005D7D	implementing: oscillation motor HA tightly
+005D7E	implementing: sensor pVA or sensor pHA defect
+005D7F	implementing: Rear-axle valve hangs closed
+005D80	implementing: Pressure setup Rear-Axle to slow or caracteristic line RA pRA(l) (VBL problem)
+005D81	implementing: RA-valve hangs open or check-valve left defect
+005D82	implementing: RA-valve hangs open or check-valve right defect
+005D83	implementing: Dynamic error RA/FA
+005D84	implementing: pressure increase (FA and RA) too slow
+005D85	implementing: characteristic line rear axle
+005D8A	implementing: characteristic line fault front axle
+005D8B	implementing: characteristic line fault rear axle
+00626C	Consistence lateral acceleration CAN signal
+00626D	Consistence lateral acceleration ARS Sensor
+006271	Predrive Check: Fail safe and front axle without power closed or sensor P_FA defect
+006272	Predrive Check: Fail safe and rear axle valve witout power closed
+006273	Predrive Check: Fail safe Okay, front axle and rear axle open when powered up
+006274	Predrive Check: Fail safe without power closed and front axle okay
+006275	Predrive Check: Fail safe without power closed and front axle open, rear axle valve
+006276	Predrive Check: Front axle valve powerd up open
+006277	Predrive Check: FS or HA oer VA- valve stream
+006278	Predrive Check: circulation pressure temporary to high (possibly oil to cold)
+006279	Predrive Check: circulation pressure durable to high
+00627A	Predrive Check: motor stopped during run
+00627B	Predrive Check: hook up afer reset during run
+006288	implementing: quer analog sensor defect
+006289	implementing: quer analog sensor sign failure
+00628A	implementing: low level failure or predrive failure implementing start
+00628B	implementing: implementing aborted
+00D1C7	CAN bus off
+00D1DD	CAN acceleration vehicle cross DSC
+00D1DE	CAN angle speed yaw DSC
+00D1DF	CAN Speed vehicle
+00D1E0	CAN Outside temperature
+00D1E1	CAN temperature engine cooling water
+00D1E2	CAN status Clamp 15
+00D1E3	CAN status Clamp 50 ingnition switch postion starter
+00D1E4	CAN angle of steering wheel
+00D1E5	CAN engine-speed engine
+00D1E8	CAN gradient angle of steering wheel
+00D1EB	CAN current kilometres
+00D1ED	CAN status DSC
+00D1F1	CAN Message Speed
+00D1F2	CAN Message clamb status

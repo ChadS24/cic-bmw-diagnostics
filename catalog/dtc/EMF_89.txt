@@ -1,0 +1,130 @@
+00600C	Bremsscheibe hinten links nicht erreicht
+00600D	Bremsscheibe hinten rechts nicht erreicht
+00600E	Feststellmotor links Spannkraft nicht erreicht
+00600F	Feststellmotor rechts Spannkraft nicht erreicht
+006010	Feststellmotor links mechanischer Fehler
+006011	Feststellmotor rechts mechanischer Fehler
+006012	Feststellmotor links mechanische Reibung zu gross oder mechanischer Fehler
+006013	Feststellmotor rechts mechanische Reibung zu gross oder mechanischer Fehler
+006015	Steuergerat nicht codiert
+006016	Interner Steuergeratefehler - Systemfunktionstest
+006017	Rolluberwachungslimit wurde erreicht
+006018	Bedienelement Leitung 1 - Kurzschluss gegen U-Batt
+006019	Bedienelement Leitung 1 - Leitungsunterbrechung oder Kurzschluss gegen Masse
+00601A	Bedienelement Leitung 1 - Leitungsunterbrechung
+00601B	Bedienelement Leitung 2 - Kurzschluss gegen U-Batt
+00601C	Bedienelement Leitung 2 - Kurzschluss gegen Masse
+00601D	Bedienelement Leitung 2 - Leitungsunterbrechung
+00601E	Bedienelement Leitung 3 - Kurzschluss gegen U-Batt
+00601F	Bedienelement Leitung 3 - Kurzschluss gegen Masse
+006020	Bedienelement Leitung 3 - Leitungsunterbrechung
+006021	Bedienelement Leitung 4 - Kurzschluss gegen U-Batt
+006022	Bedienelement Leitung 4 - Kurzschluss gegen Masse
+006023	Bedienelement Leitung 4 - Leitungsunterbrechung
+006024	Bedienelement Leitung 5 - Kurzschluss gegen U-Batt
+006025	Bedienelement Leitung 5 - Kurzschluss gegen Masse
+006026	Bedienelement Leitung 5 - Leitungsunterbrechung
+006027	Bedienelement fur elektrische Feststellbremse - mehr als ein Leitungssignal nicht gultig
+006028	Bedienelement fur elektrische Feststellbremse - unstabiler Zustand
+006029	Bedienelement fur elektrische Feststellbremse - permanent betatigt
+00602A	Bedienelement fur elektrische Feststellbremse - nicht vorhanden
+00602B	Bedienelement fur elektrische Feststellbremse - unplausibles Signal
+00602C	Weckleitung - Kurzschluss gegen Masse
+00602D	Weckleitung unplausibel
+00602E	Funktionsbeleuchtung Bedienelement - Kurzschluss gegen U-Batt
+00602F	Funktionsbeleuchtung Bedienelement - Kurzschluss gegen Masse
+006030	Versorgungsspannung - Unterspannung erkannt
+006031	Versorgungsspannung - Uberspannung erkannt
+006032	Versorgungsspannung - Leitungsunterbrechung
+006033	Funktionseinschrankung durch Unterspannung
+006034	Funktionseinschrankung durch Uberspannung
+006035	Feststellmotor links Spannungsversorgung - Signal oder Wert oberhalb der Schwelle
+006036	Feststellmotor rechts Spannungsversorgung - Signal oder Wert oberhalb der Schwelle
+006037	Feststellmotor links Spannungsversorgung - Leitungsunterbrechnung
+006038	Feststellmotor rechts Spannungsversorgung - Leitungsunterbrechnung
+006039	Feststellmotor links Spannungsversorgung - Kein Signal oder Wert
+00603A	Feststellmotor rechts Spannungsversorgung - Kein Signal oder Wert
+00603B	Feststellmotor links Spannungsversorgung - unplausibles Signal oder Wert
+00603C	Feststellmotor rechts Spannungsversorgung - unplausibles Signal oder Wert
+00603D	Steuergerat linker Kanal - Leitungsunterbrechnung oder Kurzschluss gegen Masse
+00603E	Steuergerat rechter Kanal - Leitungsunterbrechnung oder Kurzschluss gegen Masse
+00603F	Steuergerat linker Kanal - Kein Signal oder Wert
+006040	Steuergerat rechter Kanal - Kein Signal oder Wert
+006041	Feststellmotor links schwergangig
+006042	Feststellmotor rechts schwergangig
+006043	Temperatursensor Feststellmotor links - Kurzschluss gegen Masse
+006044	Temperatursensor Feststellmotor rechts - Kurzschluss gegen Masse
+006045	Temperatursensor Feststellmotor links - Kurzschluss gegen Masse, Leitungsunterbrechung oder Sensorfehler
+006046	Temperatursensor Feststellmotor rechts - Kurzschluss gegen Masse, Leitungsunterbrechung oder Sensorfehler
+006047	Temperatursensor Feststellmotor - Abweichung zu gross
+006048	Feststellmotor links - Stromkalibierfehler
+006049	Feststellmotor rechts - Stromkalibierfehler
+00604A	Feststellmotor links Versorgungsleitung - Kurzschluss gegen U-Batt
+00604B	Feststellmotor rechts Versorgungsleitung - Kurzschluss gegen U-Batt
+00656C	Feststellmotor links Versorgungsleitung - Kurzschluss gegen Masse
+00656D	Feststellmotor rechts Versorgungsleitung - Kurzschluss gegen Masse
+00656E	Motor Zuleitung B+ links - Leitungsunterbrechung
+00656F	Motor Zuleitung B+ rechts - Leitungsunterbrechung
+006570	Stillegungsstufe 1E1 - Elektromechanischer Modus - Schnittstelle zum DSC defekt
+006571	Stillegungsstufe 1E1 - Elektromechanischer Modus - DSC setzt dynamische Abbremsung nicht um
+006572	Stillegungsstufe 1E1 - Elektromechanischer Modus - DSC meldet dynamische Abbremsung ohne Anforderung von EMF
+006573	Stillegungsstufe 1E0 - Eingeschrankter hydraulischer Modus - DSC sendet ungultige DFA_EMF Frequenz
+006574	Stillegungsstufe 1E0 - Eingeschrankter hydraulischer Modus - DSC sendet nicht erlaubte DFA_EMF Frequenz
+006575	Stillegungsstufe 1E0 - Eingeschrankter hydraulischer Modus - Fahrzeuggeschwindigkeit (CAN) und DFA_EMF Frequenz nicht plausibel
+006576	Stillegungsstufe 1E2 - Gesamtstilllegung - Fahrzeuggeschwindigkeit ungultig
+006577	Interner Steuergeratefehler - Steuergerate-Kalibrierdaten ungultig
+006578	Interner Steuergeratefehler - Freigabeleitung des Relais nicht gesetzt
+006579	Interner Steuergeratefehler - Main Micro Checksumme fehlerhaft
+00657A	Interner Steuergeratefehler - Main Micro Update Counter fehlerhaft
+00657B	Interner Steuergeratefehler - Failsafe Micro Update Counter fehlerhaft
+00657C	Interner Steuergeratefehler - Failsafe Micro Checksumme fehlerhaft
+00657D	Interner Steuergeratefehler - Spannung im Failsafe Micro ausserhalb dem spez. Wertebereich
+00657E	Interner Steuergeratefehler - Referenzspannung ungultig
+00657F	Interner Steuergeratefehler - Bedienelement fur elektrische Feststellbremse vom Failsafe Micro
+006580	Funktionsbeleuchtung Bedienelement - Leitungsunterbrechung
+006581	Bremsenstatus ungleich
+006582	Fahrzeug rollt trotz Nachspannen
+006583	Taster Richtung Ziehen Defekt
+006584	Taster Richtung Drucken Defekt
+006585	TRW Dummy DTC 10
+006586	TRW Dummy DTC 11
+006587	TRW Dummy DTC 12
+006588	TRW Dummy DTC 13
+00D387	CAN Bus
+00D395	Botschaft TORQUE_1 (ID:0xA8) - Fehler in Alive-Zahler
+00D396	Botschaft TORQUE_1 (ID:0xA8) - Timeout
+00D397	Botschaft TORQUE_1 (ID:0xA8) - Fehler in Checksumme oder DLC
+00D398	Botschaft TORQUE_3 (ID:0xAA) - Fehler in Alive-Zahler
+00D399	Botschaft TORQUE_3 (ID:0xAA) - Timeout
+00D39A	Botschaft TORQUE_3 (ID:0xAA) - Fehler in Checksumme oder DLC
+00D39B	Botschaft GESCHWINDIGKEIT (ID:0x1A0) - Fehler in Alive-Zahler
+00D39C	Botschaft GESCHWINDIGKEIT (ID:0x1A0) - Timeout
+00D39D	Botschaft GESCHWINDIGKEIT (ID:0x1A0) - Fehler in Checksumme oder DLC
+00D39E	Botschaft GETRIEBEDATEN (ID:0xBA) - Fehler in Alive-Zahler
+00D39F	Botschaft GETRIEBEDATEN (ID:0xBA) - Timeout
+00D3A0	Botschaft GETRIEBEDATEN (ID:0xBA) - Fehler in Checksumme oder DLC
+00D3A1	Botschaft KLEMMENSTATUS (ID:0x130) - Fehler in Alive-Zahler
+00D3A2	Botschaft KLEMMENSTATUS (ID:0x130) - Timeout
+00D3A3	Botschaft KLEMMENSTATUS (ID:0x130) - Fehler in Checksumme oder DLC
+00D3A4	Botschaft ENGINE_1 (ID:0x1D0) - Fehler in Alive-Zahler
+00D3A5	Botschaft ENGINE_1 (ID:0x1D0) - Timeout
+00D3A6	Botschaft ENGINE_1 (ID:0x1D0) - Fehler in Checksumme oder DLC
+00D3A7	Botschaft STAT_DSC (ID:0x19E) - Fehler in Alive-Zahler
+00D3A8	Botschaft STAT_DSC (ID:0x19E) - Timeout
+00D3A9	Botschaft STAT_DSC (ID:0x19E) - Fehler in Checksumme oder DLC
+00D3AA	Botschaft TEMP_BREMSE (ID:0x37E) - Fehler in Alive-Zahler
+00D3AB	Botschaft TEMP_BREMSE (ID:0x37E) - Timeout
+00D3AC	Botschaft TEMP_BREMSE (ID:0x37E) - Fehler in Checksumme oder DLC
+00D3AD	Botschaft A_TEMP_RELATIVZEIT (ID:0x310) - Timeout
+00D3AE	Botschaft A_TEMP_RELATIVZEIT (ID:0x310) - Fehler in DLC
+00D3AF	Botschaft BREMSDRUCK_RAD (ID:0x2B2) - Timeout
+00D3B0	Botschaft BREMSDRUCK_RAD (ID:0x2B2) - Fehler in DLC
+00D3B1	Botschaft DIMMUNG (ID: 0x202) - Timeout
+00D3B2	Botschaft DIMMUNG (ID: 0x202) - Fehler in DLC
+00D3B3	Botschaft FLLUPT_GPWSUP (ID:0x3BE) - Timeout
+00D3B4	Botschaft FLLUPT_GPWSUP (ID:0x3BE) - Fehler in DLC
+00D3B5	Botschaft GESCHWINDIGKEIT_RAD (ID:0xCE) - Timeout
+00D3B6	Botschaft GESCHWINDIGKEIT_RAD (ID:0xCE) - Fehler in DLC
+00D3B7	Botschaft KILOMETERSTAND (ID:0x330) - Timeout
+00D3B8	Botschaft KILOMETERSTAND (ID:0x330) - Fehler in DLC
+00FFFF	unbekannter Fehlerort

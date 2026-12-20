@@ -1,0 +1,81 @@
+0097A8	Watchdog-Reset uP
+0097A9	Clock-Monitor-Reset uP
+0097AA	Illegal Opcode uP
+0097AB	incorrect body number
+0097AC	System time fault
+0097AD	Timeout ID 01H (STVL)
+0097AE	Timeout ID 02H
+0097AF	Timeout ID 03H (STVR)
+0097B0	Timeout ID 04H
+0097B1	Timeout ID 05H (SBSL)
+0097B2	Timeout ID 06H (SASL)
+0097B3	Timeout ID 07H (SBSR)
+0097B4	Timeout ID 08H (SASR)
+0097B5	Timeout ID 09H (SFZ)
+0097B6	Timeout ID 0AH (SIM)
+0097B7	Timeout ID 0BH (SASL)
+0097B8	Timeout ID 0CH (SASR)
+0097B9	Timeout ID 0DH (SFZ)
+0097BA	Timeout ID 0EH
+0097BB	Timeout ID 0FH
+0097BC	Timeout ID 20H (SSFA)
+0097BD	Timeout ID 21H (SSBF)
+0097BE	Timeout ID 22H (SSH)
+0097BF	Timeout ID 71H (SIM)
+0097C0	Coding data Checksum error
+0097C1	Stack overflow
+0097C2	Pre-Drive-Check_3 : to few telegrams
+0097C3	Pre-Drive-Check_3 : Data error in telegrams
+0097C4	Pre-Drive-Check_3 : Transfer error
+0097C5	unplausible crash severity
+0097C6	Short cut or Interruption H/L-Side-Switch detonation circuit1
+0097C7	Short cut detonation circuit1 to Ground
+0097C8	Short cut detonation circuit1 to Plus
+0097C9	Resistor detonation pill detonation circuit1 to few
+0097CA	Resistor detonation pill detonation circuit1 to big
+0097CB	Resistor detonation pill detonation circuit1 not measured
+0097CC	Interruption detonation circuit1
+0097CD	Voltage detonation circuit1 n.i.O.
+0097CE	Detonation capacity detonation circuit1 n.i.O.
+0097CF	Coding/Configuration detonation circuit1 dissonant
+0097D0	Interruption Discharge circuit detonation circuit1
+0097D1	Short cut or Interruption H/L-Side-Switch detonation circuit2
+0097D2	Short cut detonation circuit2 to Ground
+0097D3	Short cut detonation circuit2 to Plus
+0097D4	Resistor detonation pill detonation circuit2 to few
+0097D5	Resistor detonation pill detonation circuit2 to big
+0097D6	Resistor detonation pill detonation circuit2 not measured
+0097D7	Interruption detonation circuit2
+0097D8	Voltage detonation circuit2 n.i.O.
+0097D9	Detonation capacity detonation circuit2 n.i.O.
+0097DA	Coding/Configuration detonation circuit2 dissonant
+0097DB	Interruption Discharge circuit detonation circuit2
+0097DC	seat belt buckle switch 1 Short cut
+0097DD	seat belt buckle switch 1 Interruption
+0097DE	Error in alarm path
+0097DF	communication failure OC3
+0097E0	OC3 Error in ODS-System active
+0097E1	OC3 Error in ODS Data memory
+0097E2	OC3 ODS System not released
+0097E3	Discharge of passenger airbags faulty
+0097E4	OC3 Pre load
+0097FC	Protocol error SBE1
+0097FD	Interruption SBE1
+0097FE	Short cut SBE1
+0097FF	communication failure SBE1
+009800	Algorithm-parameter inconsistent
+009801	EAM-parameter inconsistent
+009802	Detonation activated
+009803	COP-Watchdog faulty
+009804	Short cut or Interruption Low side switch detonation circuit1
+009805	Short cut or Interruption High side switch detonation circuit1
+009806	Short cut or Interruption Low side switch detonation circuit2
+009807	Short cut or Interruption High side switch detonation circuit2
+009812	Communication with detonation-IC disturbed
+009813	Energy saving mode active
+009814	Hall switch:Short cut
+009815	Hall switch:unplausible value
+009816	Hall switch:Interruption
+009817	Voltage control ASE lower limiting value below target
+009818	Voltage control ASE upper limiting value exceeded
+009819	Coding not complete

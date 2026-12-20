@@ -1,0 +1,326 @@
+002711	CDKLDPE - Leakage diagnose pumpe output stage
+002712	CDKDMMVE - Ansteuerung Magnetventil DM-TL
+002713	CDKLSVV - Switched lambda sensor
+002714	CDKHSH2 - Oxygen sensor heater after cat. (bank2)
+002715	CDKHSV2 - Oxygen sensor heater before cat. (bank2)
+002716	CDKHSHE - Controller heater sensor after cat
+002717	CDKHSHE2 - Controller heater sensor after cat (Bank2)
+002718	CDKNZ - Speed (rpm) sensor for missing tooth
+002719	CDKDGZ - Speed (rpm) sensor for periode timing
+00271A	CDKLSV - Oxygen sensor before cat.
+00271B	CDKLSV - Oxygen sensor before cat.
+00271C	CDKLSH - Oxygen sensor after cat.
+00271D	CDKHSV - Oxygen sensor heater before cat.
+00271E	CDKHSH - Oxygen sensor heater after cat.
+00271F	CDKLATP - Lambda sensor periode duration ageing
+002720	CDKLATV - Lambda sensor ageing TV
+002721	CDKLASH - Lambda sensor ageing after cat
+002722	CDKLSV2 - Oxygen sensor2 before cat.
+002724	CDKLSH2 - Oxygen sensor2 after cat.
+002725	CDKLATP2 - Lambda sensor periode duration ageing bank2
+002726	CDKLATV2 - Lambda sensor ageing TV bank2
+002727	CDKLASH2 - Lambda sensor ageing after cat bank2
+002728	CDKFRAO - Adaption multipl. area2
+002729	CDKFRAO2 - Adaption multipl. area2 (bank2)
+00272A	CDKFRAU - Adaption multipl. area1
+00272B	CDKFRAU2 - Adaption multipl. area1 (bank1)
+00272C	CDKRKAT - Adaption add. per time
+00272D	CDKRKAT2 - Adaption add. per time (Bank2)
+00272E	CDKRKAZ - Adaption add. per ignition
+00272F	CDKRKAZ2 - Adaption add. per ignition bank2
+002730	CDKLLRP - failure within the idle-speed control
+002731	CDKENWS - Camshaft control inlet - VANOS
+002732	CDKENWS2 - NW-Control of inlet B2 (8cyl)/outlet (4cyl)
+002733	CDKSNWDG - NW-KW synchronfailure
+002734	CDKLE - TPS/MAF plausibility
+002735	CDKLE2 -TPS/MAF plausibility bank2
+002736	CDKDVPWK - Throttle controller PWM short test
+002737	CDKWFS - EWS-manipulation control
+002738	CDKKAT - Catalytic-converter conversion
+002739	CDKKATSP - Catalytic-converter conversion LSU
+00273A	CDKKATSP2 - Catalytic-converter conversion LSU bank2
+00273B	CDKDVPWL - Throttle controller PWM long test
+00273C	CDKDVRD - Throttle controller diff.
+00273D	CDKKAT2 - Catalytic-converter conversion (bank2)
+00273E	CDKATNV - Signal temper.sensor exhaust1
+00273F	CDKATNV2 - Signal temper.sensor exhaust2
+002740	CDKFPV - Pedal-travel1 permanently
+002741	CDKFPV2 - Pedal-travel2 permanently
+002742	CDKMD00 - Misfire detection cyl.1
+002743	CDKMD01 - Misfire detection cyl.3
+002744	CDKMD02 - Misfire detection cyl.4
+002745	CDKMD03 - Misfire detection cyl.2
+002746	CDKMD04 - Misfire detection cyl.
+002747	CDKMD05 - Misfire detection cyl.
+002748	CDKMD06 - Misfire detection cyl
+002749	CDKMD07 - Misfire detection cyl
+00274A	CDKMD08 - Misfire detection cyl
+00274B	CDKMD09 - Misfire detection cyl
+00274C	CDKMD10 - Misfire detection cyl
+00274D	CDKMD11 - Misfire detection cyl
+00274E	CDKMD - Misfire detection, Checksum failure
+00274F	CDKMDK - Misfire, Checksum failure, service rel.
+002752	CDKFPPH - Pedal-travel half plausibility
+002753	CDKDZKU0 - Monitoring ign. coil 1
+002754	CDKDZKU1 - Monitoring ign. coil 3
+002755	CDKDZKU2 - Monitoring ign. coil 4
+002756	CDKDZKU3 - Monitoring ign. coil 2
+002757	CDKDZKU4 - Monitoring ign. coil
+002758	CDKDZKU5 - Monitoring ign. coil
+002759	CDKDZKU6 - Monitoring ign. coil
+00275A	CDKDZKU7 - Monitoring ign. coil
+00275B	CDKDZKU8 - Monitoring ign. coil
+00275C	CDKDZKU9 - Monitoring ign. coil
+00275D	CDKDZKU10 - Monitoring ign. coil
+00275E	CDKDZKU11 - Monitoring ign. coil
+00275F	CDKFPD - Pedal-travel defect
+002760	CDKSLS - Secondary air system
+002761	CDKSLS2 - Secondary air system bank2
+002762	CDKSLV - Secondary air valve
+002763	CDKSLV2 - Secondary air valve bank2
+002764	CDKSLPE - Controll sek.air pump relay
+002765	CDKSLVE - Controll sek.air valve
+002766	CDKPHS - Phase generator1 time duration
+002767	CDKPHS2 - Phase generator2 time duration
+002768	CDKPHP - Phase generator positioning failure
+002769	CDKDVEFO - Spring test DK-controller open spring
+00276A	CDKSGA - Control-unit recognition
+00276B	CDKSLVE2 - Secondary air valve output stage bank2
+00276C	CDKPHP2 - Phase generator2 positioning failure
+00276D	CDKTES - Tank-ventilation functional check
+00276E	CDKTES2 - Tank-ventilation functional check bank2
+00276F	CDKSLMM - failure within secondary air system
+002770	CDKSLM - failure within secondary air system
+002771	CDKSLG - Secondary air system locked
+002772	CDKTEVE - Controll gas ventilation valve
+002773	CDKTEVE2 - Tank-ventilation valve output stage bank2
+002774	CDKMEMUM - Monitoring cyc. failurestoring
+002775	CDKUFMV - engine moment monitoring level 2
+002776	CDKMFL - Interface multifunction stearing wheel
+002777	CDKUFSKA - Monitoring controller function
+002778	CDKKUPPL - Switch clutch
+002779	CDKURRAM - SG selftest RAM
+00277A	CDKBREMS - Switch break
+00277B	CDKURROM - SG selftest ROM
+00277C	CDKURRST - SG selftest reset
+00277D	CDKUB - Battery Voltage
+00277E	CDKMDB - Moment restrictor level 1
+00277F	CDKN - Crankshaft sensor
+002780	CDKBM - Ref. marking generator
+002781	CDKPH - Camshaft sensor inlet
+002782	CDKPH2 - Camshaft sensor outlet
+002783	CDKLM - Hot film air mass meter
+002784	CDKTHM - Thermostat diag. THM
+002785	CDKDK - DK-Potentiometer
+002786	CDKDK1P - Throttle-valve potentiometer 1
+002787	CDKDK2P - Throttle-valve potentiometer 2
+002788	CDKVFZ - Vehicle speed
+002789	CDKSWE - Bad way detection
+00278A	CDKTUM - Ambient temperature
+00278B	CDKTM - Engine temperature
+00278C	CDKTA - Intake air temperature
+00278D	CDKTKA - Temp. sensor coolant temperature
+00278E	CDKDDSS - Diff. pressure sensor suction tube
+00278F	CDKGLOR - LowRange signal not plausible
+002790	CDKTGET - transmission temp.
+002791	CDKDVET - Parts exchange without adaption
+002792	CDKDVEL - Drosselklappe - Positionsuberwachung
+002793	CDKDVER - DK-Actuator regulator area
+002794	CDKDVEE - DK-Actuator controlled
+002795	CDKDVEF - Spring test DK-controller closing spring
+002796	CDKDVEU - Throttle flap lower stop
+002797	CDKDVEV - DK-Controller failure booster
+002798	CDKDVEN - Throttle flap emergency air point
+002799	CDKDVEUB - Abort DV-adaption because of enviroment
+00279A	CDKDVEUW - Throttle flap adation - abort after reteaching
+00279B	CDKTHS - Thermostat jammed
+00279C	CDKETS - Control heater cooler
+00279D	CDKMLE - Control engine fan
+00279E	CDKAKRE - Output exhaust flap
+00279F	CDKLUEA - Output fanA
+0027A0	CDKELS - Controll E-box fan
+0027A1	CDKSLMM2 - failure within secondary air system 2
+0027A2	CDKTMP - Temp.sensor engine LR
+0027A3	CDKCHDEV2 - CAN timeout HDEV2 SG
+0027A4	CDKDWA - EWS3.3 Schnittstelle EWS-DME
+0027A6	CDKEV1 - Ansteuerung Einspritzventil 1
+0027A7	CDKEV2 - Ansteuerung Einspritzventil 3
+0027A8	CDKEV3 - Ansteuerung Einspritzventil 4
+0027A9	CDKEV4 - Ansteuerung Einspritzventil 2
+0027AA	CDKEV5 - Ansteuerung Einspritzventil
+0027AB	CDKEV6 - Ansteuerung Einspritzventil
+0027AC	CDKEV7 - Ansteuerung Einspritzventil
+0027AD	CDKEV8 - Ansteuerung Einspritzventil
+0027AE	CDKEV9 - Ansteuerung Einspritzventil
+0027AF	CDKEV10 - Ansteuerung Einspritzventil
+0027B0	CDKEV11 - Ansteuerung Einspritzventil
+0027B1	CDKEV12 - Ansteuerung Einspritzventil
+0027B3	CDKEGFE - Diagnose DK/HFM adjustment
+0027B4	CDKDSU - Ambient-pressure sensor
+0027B5	CDKENWSE - Control inlet-VANOS
+0027B6	CDKENWSE2 - Control inlet-VANOS bank2
+0027B7	CDKKPE - Controll gas pump relay
+0027B8	CDKPDDSS - Plausibility diff. pressure sensor
+0027B9	CDKVLS1 - BLS/BTS Plausibility
+0027BA	CDKVLS2 - Output AC-kompr. enable from AC-SG
+0027BB	CDKANWS - Camshaft control outlet-VANOS
+0027BC	CDKANWS2 - Camshaft control outlet-VANOS bank2
+0027BD	CDKANWSE - Control outlet-VANOS
+0027BE	CDKANWSE2 - Output outlet-VANOS bank2
+0027BF	CDKPH3 - Camshaft sensor inlet bank2
+0027C0	CDKPH4 - Camshaft sensor outlet bank2
+0027C1	CDKPHM - Master camshaft sensor
+0027C2	CDKKOSE - Controll AC-compressor relay
+0027C3	CDKTOENS - Signal oil level sensor (TOENS)
+0027C6	CDKTESK - LDP Diagnose 0.5mm leak
+0027C7	CDKTESG - LDP Diagnose 1.0mm leak
+0027C8	CDKLDP - LDP system
+0027C9	CDKLDP - Leak diag. module
+0027CA	CDKDMPME - Ansteuerung DM-TL Pumpenmotor
+0027CB	CDKDMTKNM - DM-TL 0.5mm leak MIL off
+0027CC	CDKDMTK - DM-TL 1mm & 0.5mm leak
+0027CD	CDKDMTL - DM-TL module
+0027CE	CDKUFRLIP - Load sensor monitoring
+0027CF	CDKZZ1 - Ignition time Cyl.1
+0027D0	CDKZZ2 - Ignition time Cyl.3
+0027D1	CDKZZ3 - Ignition time Cyl.4
+0027D2	CDKZZ4 - Ignition time Cyl.2
+0027D5	CDKLLR - failure within the idle-speed control
+0027D6	CDKISA2 - Output idle-speed controller OFF
+0027D7	DDKISA1 - Output idle-speed controller ON
+0027D8	CDKVP - Failure depressure pump
+0027D9	CDKDHDMTE - Output DM-TL heater
+0027DA	CDKDGEN - generator failure
+0027DC	CDKWCA - EWS3.3 Random-code storing
+0027E1	CDKUFSPSC - monitoring pedal-travel sensor
+0027E2	CDKKS1 - Knock sensor 1
+0027E3	CDKKS2 - knock sensor2 bank1
+0027E4	CDKKS3 - Knock sensor 3
+0027E5	CDKKS4 - Knock sensor 4
+0027E6	CDKKRNT - Knock sensor zero test
+0027E7	CDKKROF - Knock sensor offset
+0027E8	CDKKRTP - Knock regulation Test impulse
+0027E9	CDKKRNT2 - Knock sensor zero test bank2
+0027EA	CDKCHDEV - CAN-Timeout HDEV
+0027EB	CDKCTXU - CAN-Timeout TCU
+0027EC	CDKCGE - CAN-Timeout EGS
+0027ED	CDKCAS - CAN-Timeout ASC/DSC
+0027EE	CDKCINS - CAN-Timeout Instrumentenkombination
+0027EF	CDKCACC - CAN ACC-Signalfehler
+0027F0	CDKAS - Plausibility MSR-control
+0027F1	CDKACC - Plausibility ACC-control
+0027F3	CDKCVVT - CAN-Timeout VVT-Control unit
+0027F4	CDKCVVT2 - CAN-Timeout VVT-Control-unit bank2
+0027F5	CDKCDMEL - CAN-Timeout DME-Control unit
+0027F6	CDKFPP - Pedal-travel
+0027F7	CDKFP1P - Pedal-travel Poti1
+0027F8	CDKFP2P - Pedal-travel Poti2
+0027F9	CDKSTAE - Start automatic control
+0027FA	CDKSTS - Input starter automatic
+0027FB	CDKGLFE - Output controlled airflow
+0027FD	CDKSTA - Starter automatic
+0027FE	CDKKROF2 - Knock control offset bank2
+0027FF	CDKKRTP2 - Knock control test signal bank2
+00280A	CDKNWKW - Assign. camshaft to crankshaft
+00280D	CDKSGB- Control unit monitoring
+00280E	CDKSGC- Control unit monitoring
+00280F	CDKNWS - Camshaft control
+002810	CDKUFNC - Engine speed monitoring
+002811	CDKCANB - Local CAN Bus Off
+002812	CDKTOL - oil temperature
+002813	CDKUFSGA - Control unit monitoring group A
+002814	CDKUFSGB - Control unit monitoring group B
+002815	CDKUFSGC - Control unit monitoring group C
+002816	CDKUFNC - engine rpm monitor
+00281E	CDKSUE - Controll DISA
+00281F	CDKSUR - DISA-mount response
+002823	CDKHSVSA - Heating lambda sensor befor Cat
+002824	CDKHSVSA2 - Heating lambda sensor befor Cat bank2
+002825	CDKLAVH - Lambdasensor aging after Cat
+002826	CDKLAVH2 - Lambdasensor aging after Cat bank2
+002828	CDKCARS - CAN ARS-Signalfehler
+002829	CDKCCAS - CAN CAS-Signalfehler
+00282A	CDKCIHKA - CAN IHKA-Signalfehler
+00282B	CDKCPWML - CAN PWML-Signalfehler
+00282C	CDKCSZL - CAN SZL-Signalfehler
+00282E	CDKBWF - PWG-movement
+002832	CDKASR - Plausibility ASR-Torque
+002833	CDKCAS - Plausibility CAS
+002834	CDKIHKA - Plausibility IHKA
+002835	CDKPWML - Plausibility PWML
+002836	CDKSZL - Plausibility SZL
+002837	CDKEMF - Plausibility EMF
+002838	CDKAAVE - Output-stage AAV
+002839	CDKAAV - AAV-Functionality
+00283A	CDKOEZS - Failure oil quality sensor
+00283B	CDKNWSE2 - Camshaft control output bank2
+00283C	CDKNWSE - Camshaft control output
+00283D	CDKCANA - PT - CAN bus off
+00283E	CDKVVTE - VVT enable controll
+00283F	CDKPOELS - Plausibilitaet Oeldruckschalter
+002841	CDKLUVE - Air flushed injector valves control
+00284F	CDKVAT -
+002850	CDKDVFFS - VVT-guiding sensor
+002851	CDKDVFFS2 - VVT-guiding sensor (bank2)
+002852	CDKDVFRS - VVT-ref. sensor
+002853	CDKDVFRS2 - VVT-ref. sensor (bank2)
+002854	CDKDVPLA - VVT-Sensor plausibility
+002855	CDKDVPLA2 - VVT-Sensor plausibility (bank2)
+002856	CDKDVUSE - VVT-Supply volatge for the sensor
+002857	CDKDVUSE2 - VVT-Supply volatge for the sensor (bank2)
+002858	CDKDVLRN - VVT-Teaching function at stop
+002859	CDKDVLRN2 - VVT-Teaching function at stop (bank2)
+00285A	CDKDVSTE - VVT-Actuator monitoring
+00285B	CDKDVSTE2 - VVT-Actuator monitoring (Bank2)
+00285C	CDKDVCAN - VVT-CAN-communication
+00285D	CDKDVCAN2 - VVT-CAN-communication (bank2)
+00285E	CDKDVFSG - VVT-Control unit internal failure
+00285F	CDKDVFSG2 - VVT-Control unit internal failure (bank2)
+002860	CDKDVEST - VVT-Controll
+002861	CDKDVEST2 - VVT-Controll (bank2)
+002862	CDKDVULV - VVT-Power supply
+002863	CDKDVULV2 - VVT-Power supply (bank2)
+002865	CDKDVPMN - Power supply limit VVT-emergency
+002866	CDKDVAN - VVT-stops leaning necessary
+002867	CDKDVOVL - VVT system overload
+002868	CDKDVOVL2 - VVT system overload (bank2)
+00286F	CDKAGRE - AGR Valve output
+002870	CDKAGRF - AGR Valve monitoring
+002871	CDKAGRL - AGR Valve positioning sensor
+002872	CDKAGRV - Diagnose AGR valve
+002873	CDKHDEVEA1 - Output-stage HDEV-SG1 bank1
+002874	CDKHDEVEA2 - Output-stage HDEV-SG1 bank2
+002875	CDKHDEVEA3 - Output-stage HDEV-SG1 bank3
+002876	CDKHDEVEB1 - Output-stage HDEV-SG2 bank1
+002877	CDKHDEVEB2 - Output-stage HDEV-SG2 bank2
+002878	CDKHDEVEB3 - Output-stage HDEV-SG2 bank3
+002879	CDKATS4 - Signal exhaust temp. sensor 4
+00287A	CDKDSVE - Output pressure control valve
+00287B	CDKATS3 - Signal exhaust temp. sensor 3
+00287C	CDKDSS - Pressure sensor suction tube
+00287D	CDKRDS - Signal rail-pressure sensor
+00287E	CDKDSV - Pressure control valve
+00287F	CDKDSKV - High pressure sensor test
+002880	CDKAGRS - AGR system
+002881	CDKBKE Output twist generator controller
+002882	CDKMSVE - Output pressure control valve
+002883	CDKHDR - Rail-pressure regulation
+002898	CDKLS1SH - lambda sensor after cat bank1: signal
+0028A0	CDKKUE - Output gas circuit switch
+0028C8	CDKFRST - Lambdacontrol mismatch
+0028C9	CDKFRST2 - Lambdacontrol mismatch bank2
+0028D2	CDKDSL - Pressure sensor charge-air
+0028D3	CDKDSVLU - Plausibility ambient- to charge pressure
+0028D4	CDKLDE - Pressure control valve
+0028D5	CDKUVSE - Output charge pressure control valve
+0028D6	CDKCOD - HO-Proc.failure, coding missing
+0028D7	CDKDGENBS - Generator communication
+0028D8	CDKNVRBUP - RAM backup-failure
+0028D9	CDKEZH - elec. heater
+0028DA	CDKCEZ - CAN timeout elec. heater
+0028DB	CDKMINHUB - min. Lift adaption repeat. ran over
+0028DC	CDKDPL -
+002906	CDKAGRE - AGR valve monitoring
+002907	CDKAGRF - AGR valve monitoring
+002972	CDKBKVPE - Control pump for breaks
+00FFFF	Unknown error location

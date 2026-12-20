@@ -1,0 +1,343 @@
+000000	not fault bedatet
+0029CC	Misfiring, several cylinders
+0029CD	Misfiring, Cylinder 1
+0029CE	Misfiring, Cylinder 2
+0029CF	Misfiring, Cylinder 3
+0029D0	Misfiring, cylinder 4
+0029D1	Misfiring, Cylinder 5
+0029D2	Misfiring, Cylinder 6
+0029D9	Misfire at low tank level
+0029DA	Crankshaft sensor, segment adaptation
+0029DB	Rough running segment time measurement
+0029DC	Cylinder injection cut
+0029E0	mixture control
+0029E1	Mixture control 2
+0029E2	Fuel injection molding, pressure sensor
+0029E5	Mixture adaptation, upper speed range
+0029E6	Mixture adaptation 2, upper speed range
+0029F1	Fuel pressure plausibility
+0029F2	High-pressure fuel system, fuel pressure
+0029F3	Low pressure side pressure sensor
+0029F4	catalyst conversion
+0029F5	Catalyst Conversion 2
+002A0D	Exhaust gas recirculation valve control
+002A0E	Exhaust gas recirculation valve, plausibility
+002A0F	Exhaust gas recirculation valve, adaptation
+002A10	EGR sensor signal
+002A12	DMTL solenoid valve control
+002A13	DMTL leak diagnosis pump control
+002A15	DMTL, fine leak
+002A16	DMTL, Feinstleck
+002A17	DMTL, system error
+002A18	DMTL, Heating: Control
+002A19	Tank ventilation valve actuation
+002A1A	Tank ventilation system function
+002A1B	filler cap
+002A1C	Tank level, plausibility
+002A26	NOx conversion
+002A27	NOx conversion (Bank 2)
+002A2B	Mixture adaptation, Lambda
+002A2C	Mixture adaptation 2, lambda
+002A2D	Low-pressure fuel system, fuel pressure
+002A3B	Valvetronic, actuator: the direction of rotation
+002A3C	Valvetronic relay control
+002A3D	Valvetronic servomotor: Control
+002A40	Valvetronic, thermal overload protection
+002A41	Valvetronic, electrical overload protection
+002A45	Valvetronic servomotor: Plausibility
+002A80	Inlet VANOS control
+002A82	Inlet VANOS
+002A85	Outlet VANOS, control
+002A87	Outlet VANOS, mechanics
+002A94	Crankshaft sensor signal
+002A95	Crankshaft sensor, synchronization
+002A96	Crankshaft sensor tooth error
+002A97	Crankshaft sensor, gap error
+002A98	Crankshaft - intake camshaft, correlation
+002A99	Crankshaft - exhaust, correlation
+002A9A	Camshaft sensor inlet, signal
+002A9B	Camshaft sensor outlet signal
+002A9E	Intake camshaft sensor, synchonisation
+002A9F	Camshaft sensor outlet synchronization
+002AA0	Camshaft sensor inlet, signal
+002AA1	Camshaft sensor outlet signal
+002AA2	Intake camshaft sensor, gap loss
+002AA3	Camshaft sensor outlet gap loss
+002AA8	Variable suction control motor: Control
+002AA9	Variable intake system servomotor 2: Control
+002AAA	Variable intake system, plausibility
+002AAB	Variable intake system, self-diagnosis
+002AAC	Variable intake system 2, self-diagnosis
+002AAD	Fuel pump, emergency shutdown
+002AAE	Fuel pump
+002AAF	Fuel pump, plausibility
+002AB2	Controller, internal error: RAM
+002AB3	Controller, internal error: checksum
+002AB4	Controller, internal error: RAM checksum
+002AB5	Controller, internal error: knock sensor module
+002AB6	Controller, internal error: Multiple output module
+002ABC	Boost pressure sensor, electric
+002AC1	Sound flap control
+002AC6	Drive Dynamic Control button (SPORT button) signal
+002ACB	DME main relay control
+002ACC	DME main relay, switching delay
+002AD0	transmission control
+002ADF	Idle speed control, speed
+002AE4	Engine breather heating relay control
+002AEE	NOx sensor
+002AEF	NOx sensor (bank 2)
+002C24	Lambda probe upstream of the catalyst, swapped
+002C27	Lambda probe upstream of the catalyst, System Check
+002C28	Lambda probe upstream of the catalyst 2, System Check
+002C2B	Lambda probe upstream of the catalyst, System Check
+002C2C	Lambda probe upstream of the catalyst 2, System Check
+002C2D	Lambda probe upstream of the catalyst, shear test
+002C2E	Lambda probe upstream of the catalyst 2, shear test
+002C31	Lambda probe upstream of the catalyst, trimming control
+002C32	Lambda probe upstream of the catalyst 2, trimming control
+002C37	Lambda probe upstream of the catalyst, heater input
+002C38	Lambda probe upstream of the catalyst 2, heater input
+002C39	Lambda probe upstream of the catalyst, dynamics
+002C3A	Lambda probe upstream of the catalyst 2, dynamics
+002C3B	Lambda probe before catalytic converter, not infected
+002C3C	Lambda probe before catalytic converter 2, not infected
+002C3D	Lambda probe upstream of the catalyst, line fault
+002C3E	Lambda probe upstream of the catalyst 2, line fault
+002C3F	Controller, internal error: lambda probe, evaluation module
+002C40	Controller, internal error: Lambda probe 2, evaluation module
+002C41	Controller, internal error: lambda probe
+002C42	Controller, internal error: Lambda probe 2
+002C6A	Lambda probe on the catalyst, swapped
+002C6B	Lambda probe on the catalyst, System Check
+002C6C	Lambda probe downstream of the catalyst 2, System Check
+002C6D	Lambda probe after catalyst aging
+002C6E	Lambda probe downstream of the catalyst 2, Aging
+002C6F	Lambda probe downstream of the catalyst, at full load signal
+002C70	Lambda probe downstream of the catalyst 2, signal at full load
+002C73	Lambda probe on the catalyst, signal
+002C74	Lambda probe downstream of the catalyst 2, Signal
+002C75	Lambda probe on the catalyst, signal
+002C76	Lambda probe downstream of the catalyst 2, Signal
+002C77	Lambda probe on the catalyst, signal
+002C78	Lambda probe downstream of the catalyst 2, Signal
+002C79	Lambda probe on the catalyst, signal
+002C7A	Lambda probe downstream of the catalyst 2, Signal
+002C7B	Lambda probe on the catalyst, signal
+002C7C	Lambda probe downstream of the catalyst 2, Signal
+002C7E	Lambda probe on the catalyst, trimming control
+002C7F	Lambda probe downstream of the catalyst 2, trimming control
+002C80	Lambda probe downstream of the catalyst, switching times
+002C81	Lambda probe downstream of the catalyst 2, switching times
+002C88	Exhaust gas temperature sensor 1
+002C89	Exhaust gas temperature sensor 2
+002C9C	Lambda probe heating before catalyst activation
+002C9D	Heating lambda probe upstream of the catalyst 2, control
+002C9E	Heating lambda probe on the catalyst, driving
+002C9F	Heating lambda probe downstream of the catalyst 2, control
+002CA6	Heating lambda probe upstream of the catalyst, function
+002CA7	Heating lambda probe upstream of the catalyst 2, function
+002CA8	Heating lambda probe on the catalyst, function
+002CA9	Heating lambda probe downstream of the catalyst 2, function
+002CEC	Throttle, caught briefly
+002CED	Throttle, stuck permanently
+002CEE	Throttle, stiff
+002CEF	Throttle, Control
+002CF6	Throttle 1, plausibility to air mass
+002CF7	Throttle 2, plausibility to air mass
+002CF9	Throttle 1
+002CFA	Throttle 2
+002CFB	Throttle adaptation value
+002CFC	Throttle, start test
+002CFD	Throttle adaptation value is missing
+002CFE	Throttle, continuous adaptation
+002D06	Air mass system
+002D07	throttle
+002D0F	Air mass meter, signal
+002D1B	Accelerator pedal module, accelerator sensor signal 1
+002D1C	Accelerator pedal module, pedal sensor 2 signal
+002D1D	Accelerator pedal module, Pedal value generator 1, power supply
+002D1E	Accelerator pedal module, pedal sensor 2, power supply
+002D1F	Accelerator pedal module, potentiometer pedal sensor, signal
+002D20	Accelerator pedal module, pedal sensor, plausibility between signal 1 and signal 2
+002D28	Differential pressure sensor, suction tube: Signal
+002D29	Differential pressure sensor, intake manifold: Plausibility
+002D2A	Differential pressure sensor, intake manifold: Adaptation
+002D50	DME, internal error: monitoring cruise control
+002D52	DME, internal error: monitoring engine speed
+002D53	DME, internal error: monitoring speed limit
+002D55	DME, internal error: Monitoring accelerator pedal module
+002D56	DME, internal error: monitoring idle speed control
+002D57	DME, internal error: Monitoring external torque request
+002D58	DME, internal error: Monitoring target torque
+002D59	DME, internal error: monitoring actual torque
+002D5A	Monitoring motor torque limiting
+002D5C	DME, internal error: Monitoring Hardware
+002D5F	reset
+002D60	Control unit error: Monitoring Hardware
+002D64	Monitoring stoichiometric weight
+002DB5	Cruise control, signal
+002DB6	Cruise control, multifunction steering wheel switch
+002DB7	reached cruise control, a time limit of data transfer
+002DBE	Active cruise control, closed to driving cycle
+002DC0	Longitudinal dynamics management
+002DC3	Monitoring terminal 15
+002DC5	Torque request via CAN, plausibility
+002DC6	Tank level value, plausibility
+002DC8	Message of EGS missing EGS 1
+002DC9	Message of EGS missing EGS 2
+002DCC	News of the ASC / DSC missing, ASC 1
+002DCD	News of the ASC / DSC missing ASC 3
+002DCE	News of the ASC / DSC missing ASC 4
+002DD0	Message of the instrument cluster is missing, I-Kombi 2
+002DD1	Message of the instrument cluster is missing, I-Kombi 3
+002DD2	News of the LWS-control device is missing, LWS
+002DD3	News of the SMG control unit is missing, SMG 1
+002DE0	Message of the electric fuel pump is missing, EKP
+002DEB	Power management, network monitoring board
+002DEC	Power Management, Battery Monitoring
+002DED	Power management, closed-circuit protection
+002E30	Injector cylinder 1, control
+002E31	Injector cylinder 2, control
+002E32	Injector cylinder 3, control
+002E33	Injector cylinder 4, control
+002E34	Injector cylinder 5, control
+002E35	Injector cylinder 6, control
+002E68	Knock sensor signal 1
+002E69	Knock sensor signal 2
+002E77	Ignition, power supply
+002E7C	Bit-serial data interface, signal
+002E81	Electric water pump speed deviation
+002E82	Electric water pump shutdown
+002E83	Electric water pump, energy operation
+002E84	Electric water pump, communication
+002E85	Electric water pump, communication
+002E8B	Intelligent Battery Sensor, Signal
+002E8C	Intelligent battery sensor function
+002E8D	Intelligent battery sensor, signal transmission
+002E8E	Intelligent battery sensor, communication
+002E96	Generator, under excitation
+002E97	generator
+002E98	Generator, communication
+002E9F	Oil Condition Sensor
+002EA1	Oil condition sensor, communication
+002EAE	News of the nitrogen oxide sensor 1 is missing
+002EAF	News of the nitrogen oxide sensor 2 is missing
+002EB0	Nitrogen oxide sensor 1
+002EB1	Nitrogen oxide sensor 2
+002EE0	Coolant temperature sensor signal
+002EE1	Coolant temperature sensor, plausibility
+002EE2	Coolant temperature sensor plausibility signal constant
+002EE3	Coolant temperature sensor, plausibility, Gradient
+002EEA	Temperature sensor radiator outlet, signal
+002EEB	Temperature sensor radiator outlet, plausibility, Gradient
+002EEC	Temperature sensor radiator outlet, plausibility
+002EF4	Map-controlled thermostat, mechanics
+002EF5	Map-controlled thermostat, control
+002EFE	Electric fan control
+002EFF	Electric fan, self-diagnosis
+002F08	Intake air temperature sensor signal
+002F09	Intake, plausibility
+002F0A	Ansauglufttemparatursensor, Signal
+002F0D	Radiator shutter, control, (GLF)
+002F0F	Radiator shutter, self-diagnosis (ALKS)
+002F12	Air compressor control
+002F44	EWS manipulation protection
+002F45	Interface EWS-DME
+002F46	EWS rolling code Abspeicherng
+002F4E	Vehicle speed signal
+002F4F	Vehicle speed, plausibility
+002F58	Launch control, control
+002F63	Brake light switch, plausibility
+002F64	Brake light test switch, plausibility
+002F67	Clutch switch, signal
+002F6C	Exhaust flap control
+002F71	E-box fan control
+002F76	Atmospheric pressure sensor signal
+002F77	Atmospheric pressure sensor, plausibility
+002F7B	Oil pressure switch, plausibility
+002F80	Motorabstellzeit, plausibility
+002F85	DME, internal fault: internal temperature sensor signal
+002F8F	Accelerator and brake pedal module, plausibility
+002F94	Fuel pump relay, control
+002F99	Ambient temperature sensor, plausibility
+002F9A	Ambient temperature sensor, communication
+002F9E	Thermal oil level sensor
+002FA3	coding missing
+002FA4	incorrect data
+002FBC	Fuel pressure control valve signal
+002FBD	Fuel pressure control valve, plausibility
+002FC6	Power save mode active
+003070	Cylinder balancing on uneven running cylinder 1
+003071	Cylinder balancing on uneven running cylinder 2
+003072	Cylinder balancing on uneven running cylinder 3
+003073	Cylinder balancing on uneven running cylinder 4
+003074	Cylinder balancing on uneven running cylinder 5
+003075	Cylinder balancing on uneven running cylinder 6
+00307C	Cylinder equalization over Lambda cylinder 1
+00307D	Cylinder equalization over Lambda cylinder 2
+00307E	Cylinder equalization over Lambda cylinder 3
+00307F	Cylinder equalization over Lambda cylinder 4
+003080	Cylinder equalization over Lambda cylinder 5
+003081	Cylinder equalization over Lambda cylinder 6
+003088	Interrupt cylinder 1
+003089	Interruption, barrel 2
+00308A	Interrupt cylinder 3
+00308B	Interrupt cylinder 4
+00308C	Interrupt cylinder 5
+00308D	Interrupt cylinder 6
+003094	Ground fault cylinder 1
+003095	Ground fault cylinder 2
+003096	Ground fault cylinder 3
+003097	Ground fault cylinder 4
+003098	Ground fault cylinder 5
+003099	Ground fault cylinder 6
+0030A0	Circuit to plus, cylinder 1
+0030A1	Circuit to plus, cylinder 2
+0030A2	Circuit to plus, cylinder 3
+0030A3	Circuit to plus, cylinder 4
+0030A4	Circuit to plus, cylinder 5
+0030A5	Circuit to plus, cylinder 6
+0030AC	Injector cylinder 1, control
+0030AD	Injector cylinder 2, control
+0030AE	Injector cylinder 3, control
+0030AF	Injector cylinder 4, control
+0030B0	Injector cylinder 5, control
+0030B1	Injector cylinder 6, control
+0030C2	Engine oil pressure pump control
+0030C3	Engine oil pressure sensor, signal
+0030CA	Recirculated air flap control
+0030CF	Wastegate control
+0030D0	Wastegate (Bank 2) control
+00CD87	PT-CAN communication error
+00CD8B	Local-CAN communication error
+00CD8F	PT-CAN communication error
+00CD94	Message (outside temperature / relative time, 310)
+00CD95	Message (Operation Cruise Control / ACC, 194)
+00CD96	Message (torque request ACC, B7)
+00CD97	Message (torque request AFS, B9)
+00CD98	Message (torque demand DSC, B6)
+00CD99	Message (torque demand EGS, B5)
+00CD9A	Message (torque demand SMG, BD)
+00CD9B	Message (vehicle mode, 315)
+00CD9C	Message (speed, 1A0)
+00CD9D	Message (transmission data, BA)
+00CD9E	Message (Getriebedaten2, 1A2)
+00CD9F	Message (mileage / range, 330)
+00CDA0	Message (terminal status, 130)
+00CDA1	Message (steering wheel angle, C4)
+00CDA2	Message (power management battery voltage, 3B4)
+00CDA3	Message (power management charging voltage, 334)
+00CDA4	Message (ARS status module 1 AC)
+00CDA5	Message (DSC status, 19E)
+00CDA6	Message (status Electric Fuel Pump, 335)
+00CDA7	Message (status reverse, 3B0)
+00CDA8	Message (status combination, 1B4)
+00CDA9	Message (heat flow / load torque climate, 1B5)
+00CDAA	Message (status crash shutdown EKP, 135)
+00CDAB	Message (lamp condition, 21A)
+00CDAC	Message (state water valve, 3B5)
+00CDAD	Message (requirement wheel torque drive train, BF)
+00CDAE	Message (time / date, 2F8)
+00CDAF	Message (Status trailers, 2E4)
+00CDB0	Message (display data transmission)
+00FFFF	unbek annter fault

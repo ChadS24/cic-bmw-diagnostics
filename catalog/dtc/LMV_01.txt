@@ -1,0 +1,61 @@
+021900	Energiesparmode_aktiv
+021908	Codierung: Steuergerat ist nicht codiert
+021909	Codierung: Fehler bei Codierdatentransaktion aufgetreten
+02190A	Codierung: Signatur der Codierdaten ungultig
+02190B	Codierung: Codierdaten passen nicht zum Fahrzeug
+02190C	Codierung: Unplausible Daten wahrend Codierdatentransaktion
+02190D	Codierung: Codierdaten nicht qualifiziert
+02FF19	DM_TEST_APPL
+44003C	Klemme 30: Unterspannung
+44003D	Klemme 30: Uberspannung
+44003E	Klemme 30: Leitungsunterbrechung
+44003F	Klemme 30b: Unterspannung
+440040	Klemme 30b: Leitungsunterbrechung
+44007C	Motorlagesensor
+44007D	Stellmotor: Fehler Lastkreis
+44007E	Elektrischer Lastkreis: fehlerhaft
+44007F	Steuergerat: interner Fehler (Watchdog)
+440080	Steuergerat: Ubertemperatur
+440083	Steuergerat: EEPROM Schreib-Lese-Fehler
+440084	Steuergerat: EEPROM End of Life
+4400FA	Steuergerat: nicht kodiert
+4400FB	Kodierdaten: unplausibel
+4400FC	Steuergerat: unerlaubter Kreuztausch
+4400FD	Gestelltes Moment ausserhalb Momentenlinie
+4400FE	Anschlagsuche: unplausibel
+4400FF	Ankerkreiswiderstand: unplausibel
+440100	Steuergerat: Fehler Gesamtsystem
+440101	Ende Lebensdauer Getriebe erreicht
+440102	Olverschleiss
+440103	Klassierung: fehlt
+440104	Erstkalibrierung: fehlt
+440105	Kalibrierung: fehlerhaft
+440108	Steuergerat: interner Fehler (Watchdog, unerwarteter Reset)
+440109	Steuergerat: interner Fehler (Watchdog, deaktiviert)
+44010F	Steuergerat: interner Fehler
+440110	Offset-Kompensation fehlerhaft
+440113	Falschverbau - Allradverteilergetriebe passt nicht zur Fahrzeugvariante
+440114	Falschverbau - Allradverteilergetriebe ATCx5L passt nicht zur Fahrzeugvariante
+440115	VTG: Kalibrierwinkelabweichung ausserhalb Toleranz
+440116	VTG: Klassierungsplausibilisierung fehlgeschlagen oder nicht durchfuhrbar
+440117	Allradverteilergetriebe temporar stillgelegt
+440118	Allradverteilergetriebe temporar stillgelegt - Aktuatuorschutz
+440119	Unerwartete Deaktivierung PWM
+44011A	Motorlagesensor: fehlerhaft
+44011B	Gestelltes Moment ausserhalb Momentenkennlinie
+44011C	Schutzfunktion Antriebsstrang deaktiviert
+CF441F	LMV, FlexRay: Leitungsfehler
+CF4420	LMV, FlexRay: Logischer Busfehler
+CF4BFF	DM_TEST_COM
+CF5401	Botschaft (Sollmoment, 43.1.4) fehlt, Empfanger LMV (A-FlexRay), Sender DSC (A-FlexRay)
+CF5408	Botschaft (Kilometerstand, 276.4.8) fehlt, Empfanger LMV (A-FlexRay), Sender Kombi (FA-CAN)
+CF5409	Botschaft (Klemmen, 116.0.2) fehlt, Empfanger LMV (A-FlexRay), Sender CAS (Body-CAN)
+CF5412	Botschaft (Geschwindigkeit_Fahrgzeug, 55.3.4) fehlt, Empfanger LMV (A-FlexRay), Sender ICM_QL (A-FlexRay)
+CF5440	Botschaft (Sollmoment, 43.1.4) fehlerhaft, Empfanger LMV (A-FlexRay), Sender DSC (A-FlexRay)
+CF5449	Botschaft (Klemmen, 116.0.2) fehlerhaft, Empfanger LMV (A-FlexRay), Sender CAS (Body-CAN)
+CF5453	Botschaft (Geschwindigkeit_Fahrzeug, 55.3.4) fehlerhaft, Empfanger LMV (A-FlexRay), Sender ICM_QL (A-FlexRay)
+CF5480	Schnittstelle DSC (Sollwertvorgabe Drehmoment, 43.1.4): Signal ungultig
+CF5488	Schnittstelle Kombi (Kilometerstand, 276.4.8): Signal ungultig
+CF5489	Schnittstelle CAS (Klemmen, 116.0.2): Signal ungultig
+CF5493	Schnittstelle ICM_QL(Geschwindigkeit_Fahrzeug, 55.3.4) Signal ungultig
+FFFFFF	unbekannter Fehlerort

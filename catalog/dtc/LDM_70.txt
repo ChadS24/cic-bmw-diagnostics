@@ -1,0 +1,86 @@
+0062CC	0x62CC - Steuergeratefehler
+0062CD	0x62CD - Codierdatenfehler
+0062CE	0x62CE - Uberspannungfehler
+0062CF	0x62CF - Unterspannungsfehler
+0062D1	0x62D1 - Sicherheitsabschaltung durch den Hauptrechner
+0062D2	0x62D2 - Plausibilitat Fahrpedal getreten
+0062D3	0x62D3 - V_DSC und V_ANZ unplausibel
+0062D4	0x62D4 - Abschaltung durch Motorsteuergerat
+0062D5	0x62D5 - Stillstandsmanagement
+0062D6	0x62D6 - Abschaltung durch Bremsensteuergerat
+0062D8	0x62D8 - Abschaltung durch Kombi
+0062DA	0x62DA - Harte Abschaltung Antrieb
+0062DB	0x62DB - Harte Abschaltung Bremse
+0062DC	0x62DC - Weckleitungsfehler
+0062DE	0x62DE - Sicherheitsabschaltung PT-CAN
+0062DF	0x62DF - Steuergerat Aufstartfehler
+0062E2	0x62E2 - NVC Modul Zustand
+0062E6	0x62E6 - Zustand Fahrpedal Signale
+0062E7	0x62E7 - Zustand Gierraten Signal
+0063AC	0x63AC - Plausibilitat KOMBI Signal ungultig
+0063AD	0x63AD - Plausibilitat Beschleunigungssensoren
+0063AE	0x63AE - Harte Abschaltung durch den Uberwachungsrechner
+0063AF	0x63AF - Sicherheitsabschaltung durch den Uberwachungsrechner
+0063B0	0x63B0 - DAF nicht programmiert
+0063B3	0x63B3 - Bremsmomentenabbau
+0063B5	0x63B5 - Stillstandsmanagement
+0063CE	0x63CE - Kalibrierfehler
+0063D0	0x63D0 - FRR Sensor SG Zustand (Hinweiseintrag)
+0063D8	0x63D8 - Schnittstelle AHM
+0063D9	0x63D9 - Schnittstelle ASE / ACSM / MRSZ
+0063DA	0x63DA - Schnittstelle CAS
+0063DB	0x63DB - Schnittstelle CIC_GW
+0063DC	0x63DC - Schnittstelle DDE / DME
+0063DD	0x63DD - Schnittstelle DSC
+0063DE	0x63DE - Schnittstelle EGS
+0063DF	0x63DF - Schnittstelle KOMBI
+0063E0	0x63E0 - Schnittstelle LDM
+0063E1	0x63E1 - Schnittstelle LM
+0063E2	0x63E2 - Schnittstelle FRR
+0063E6	0x63E6 - Schnittstelle SZL / LWS
+0063E8	0x63E8 - Schnittstelle DSC - Radgeschwindigkeiten Signal ungultig
+0063E9	0x63E9 - Schnittstelle DSC - Radgeschwindigkeiten Zustand ungultig
+0063EA	0x63EA - Schnittstelle EMF
+0063EB	0x63EB - Schnittstelle FRMFA
+00CE47	0xCE47 - Bus Kommunikationsfehler PT-CAN
+00CE4B	0xCE4B - Bus Kommunikationsfehler SF-CAN
+00CE4F	0xCE4F - Botschaft Navigation GPS 2, ID 34Ch
+00CE50	0xCE50 - Botschaft Navigation System Information, ID 34Eh
+00CE51	0xCE51 - Botschaft Ubereinstimmung Navigationsgraph, ID 348h
+00CE52	0xCE52 - Botschaft Navigationsgraph, ID 278h
+00CE53	0xCE53 - Botschaft Synchronisation Navigationsgraph, ID 27Ah
+00CE55	0xCE55 - Botschaft Aussentemperatur / Relativzeit, ID 310h
+00CE56	0xCE56 - Botschaft Bedienung Lenkstock, ID 194h
+00CE57	0xCE57 - Botschaft Blinken, ID 1F6h
+00CE58	0xCE58 - Botschaft Drehmoment 1 PT-CAN, ID A8h
+00CE59	0xCE59 - Botschaft Drehmoment 2, ID A9h
+00CE5A	0xCE5A - Botschaft Drehmoment 3 PT-CAN, ID AAh
+00CE5C	0xCE5C - Botschaft Geschwindigkeit PT-CAN, ID 1A0h
+00CE5D	0xCE5D - Botschaft Getriebedaten, ID BAh
+00CE5E	0xCE5E - Botschaft Kilometerstand / Reichweite, ID 330h
+00CE5F	0xCE5F - Botschaft Klemmenstatus, ID 130h
+00CE60	0xCE60 - Botschaft Lenkradwinkel PT-CAN, ID C4h
+00CE61	0xCE61 - Botschaft Anforderung Radmoment Antriebsstrang, ID BFh
+00CE62	0xCE62 - Botschaft Raddrucke PT-CAN, ID 2B2h
+00CE63	0xCE63 - Botschaft Radgeschwindigkeit PT-CAN, ID CEh
+00CE64	0xCE64 - Botschaft Radmoment Antriebsstrang 1, ID B4h
+00CE65	0xCE65 - Botschaft Radmoment Antriebsstrang 2, ID ACh
+00CE66	0xCE66 - Botschaft Radmoment Bremse, ID E1h
+00CE67	0xCE67 - Botschaft Radtoleranzabgleich, ID 374h
+00CE68	0xCE68 - Botschaft Sitzbelegung Gurtkontakte, ID 2F1h
+00CE69	0xCE69 - Botschaft Beschleunigungsdaten, ID 2B3h
+00CE6A	0xCE6A - Botschaft Status Anhanger, ID 2E4h
+00CE6B	0xCE6B - Botschaft Status DSC PT-CAN, ID 19Eh
+00CE6C	0xCE6C - Botschaft Status Tuersensoren Abgesichert BN2000, ID 1E1h
+00CE6E	0xCE6E - Botschaft Anforderung Radmoment Bremse, ID D5h
+00CE6F	0xCE6F - Botschaft Sollmomentanforderung, ID BBh
+00CE70	0xCE70 - Botschaft Status Kombi, ID 1B4h
+00CE72	0xCE72 - Botschaft Status EMF PT-CAN, ID 201h
+00CE73	0xCE73 - Botschaft Stellanforderung EMF, ID 1A7h
+00CE76	0xCE76 - Botschaft Sensordaten Frontraumuberwachung, ID 70Fh
+00CE77	0xCE77 - Botschaft Status FRR, ID 760h
+00CE78	0xCE78 - Botschaft Objektdaten FRR, ID 740h-75Fh
+00CE79	0xCE79 - Botschaft Daten Frontraumuberwachung, ID 719h
+00CE80	0xCE80 - Botschaft Motordaten, ID 1D0h
+00CE83	0xCE83 - Botschaft Status Fahrlicht, ID 314h
+00FFFF	unbekannter Fehlerort

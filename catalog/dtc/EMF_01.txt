@@ -1,0 +1,149 @@
+022A00	Energiesparmode - aktiv --- (Transportmode aktiv)
+02FF2A	Diagnosemaster - Dummy Application DTC --- (Test Diagnosemaster; unbedeutender Fehler )
+480500	Taster - Leitung 1 - Kurzschluss Versorgung (Klemme 30)
+480501	Taster - Leitung 1 - Kurzschluss Masse (Klemme 31)
+480502	Taster - Leitung 1 - Unterbrechung
+480503	Taster - Leitung 2 - Kurzschluss Versorgung (Klemme 30)
+480504	Taster - Leitung 2 - Kurzschluss Masse (Klemme 31)
+480505	Taster - Leitung 2 - Unterbrechung
+480506	Taster - Leitung 3 - Kurzschluss Versorgung (Klemme 30)
+480507	Taster - Leitung 3 - Kurzschluss Masse (Klemme 31)
+480508	Taster - Leitung 3 - Unterbrechung
+480509	Taster - Leitung 4 - Kurzschluss Versorgung (Klemme 30)
+48050A	Taster - Leitung 4 - Kurzschluss Masse (Klemme 31)
+48050B	Taster - Leitung 4 - Unterbrechung
+48050C	Taster - Leitung 5 - Kurzschluss Versorgung (Klemme 30)
+48050D	Taster - Leitung 5 - Kurzschluss Masse (Klemme 31)
+48050E	Taster - Leitung 5 - Unterbrechung
+480510	Taster - Funktion - dauerhaft betatigt (Taster klemmt)
+480511	Weckleitung - unplausibel Klemme15
+480512	Geschwindigkeit - DFA_EMF Frequenz uber Limit
+480513	Geschwindigkeit - DFA_EMF Frequenz unter Limit (kein Signal)
+480514	Spannungsversorgung - Steuergerat - Uberspannung
+480515	Spannungsversorgung - Steuergerat - Unterspannung
+480516	Spannungsversorgung - Kabelpuller - Uberspannung
+480517	Spannungsversorgung - Kabelpuller - Unterspannung
+480518	Steuergerat Intern - Siemens - Allgemeiner Fehler
+480519	Aktuator - Ubertemperatur
+48051A	Aktuator - Kabelpuller - Notentriegelung oder Seilriss
+48051D	Aktuator - Kabelpuller - Timeout Feststellen
+48051F	Aktuator - Kabelpuller - Nachstellvorgang ausgefuhrt
+480521	Aktuator - Kabelpuller - Timeout Montageposition
+480522	Aktuator - Kabelpuller - Timeout Losen
+480523	Geschwindigkeit - Fahrzeug und Hinterachse unplausibel
+480524	Taster - Funktionsbeleuchtung - Kurzschluss Versorgung (Klemme 30)
+480525	Taster - Funktionsbeleuchtung - Kurzschluss Masse (Klemme 31)
+480526	Taster - Funktionsbeleuchtung - Unterbrechung
+480527	Weckleitung - unplausibel Rucklesen Extern
+480528	Weckleitung - unplausibel Rucklesen Intern
+480529	Taster - Funktion - Drucken defekt
+48052A	Taster - Funktion - Ziehen defekt
+48052B	Spannungsversorgung - Kabelpuller - Unterbrechung
+48052C	Aktuator - Kabelpuller - Seilriss
+48052E	Schnittstelle DSC - Unplausible Anforderung
+48052F	Aktuator - max. Anzahl Nachstellvorgang erreicht
+480530	Schnittstelle DSC - nicht initialisiert
+480541	Steuergerat Intern - Siemens - Reserve
+480542	Steuergerat Intern - Siemens - Reserve
+480543	Steuergerat Intern - Siemens - Reserve
+480588	Codierung - Steuergeraet nicht codiert
+4805CC	Steuergerat Intern - Siemens - Allgemeiner Fehler - ECU_INT_RESERVED_01
+4805CD	Steuergerat Intern - Siemens - Allgemeiner Fehler - ECU_INT_RESERVED_02
+4805CE	Steuergerat Intern - Siemens - Allgemeiner Fehler - ECU_INT_RESERVED_03
+4805CF	Steuergerat Intern - Siemens - Allgemeiner Fehler - ECU_INT_RESERVED_04
+4805D0	Steuergerat Intern - Siemens - Allgemeiner Fehler - ECU_INT_RESERVED_05
+4805D1	Steuergerat Intern - Siemens - Allgemeiner Fehler - ECU_INT_RESERVED_06
+4805D2	Steuergerat Intern - Siemens - Allgemeiner Fehler - ECU_INT_RESERVED_07
+4805D3	Steuergerat Intern - Siemens - Allgemeiner Fehler - ECU_INT_RESERVED_08
+4805D4	Steuergerat Intern - Siemens - Allgemeiner Fehler - ECU_INT_RESERVED_09
+4805D5	Steuergerat Intern - Siemens - Allgemeiner Fehler Hardware
+D3840A	Busfehler (FA-CAN) - Bus OFF
+D38BFF	Diagnosemaster - Dummy Network DTC
+D39428	Botschaftsfehler (Aussentemperatur, ID: A_TEMP) Sender: Kombi, Kombi_Basis - Timeout
+D3942C	Signalfehler (Aussentemperatur, ID: A_TEMP) Sender: Kombi, Kombi_Basis - Ungultig
+D3944E	Signalfehler (Fahrgestellnummer, ID: FAHRGESTELLNUMMER) Sender: CAS, FEM - Ungultig
+D39482	Botschaftsfehler (Fahrgestellnummer, ID: FAHRGESTELLNUMMER) Sender: CAS, FEM - Timeout
+D39485	Signalfehler (Fahrgestellnummer, ID: FAHRGESTELLNUMMER) Sender: CAS, FEM - Lange
+D394AC	Botschaftsfehler (Fahrzeugzustand, ID: FZZSTD) Sender: FEM, JBBF - Timeout
+D394AF	Signalfehler (Fahrzeugzustand, ID: FZZSTD) Sender: FEM, JBBF - Lange
+D394B0	Signalfehler (Fahrzeugzustand, ID: FZZSTD) Sender: FEM, JBBF - Ungultig
+D394B1	Signalfehler (Fahrzeugzustand, ID: FZZSTD) Sender: FEM, JBBF - Undefiniert
+D394B2	Signalfehler (Fahrzeugzustand, ID: FZZSTD) Sender: FEM, JBBF - Ungultig
+D394B3	Signalfehler (Fahrzeugzustand, ID: FZZSTD) Sender: FEM, JBBF - Undefiniert
+D394B8	Botschaftsfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Timeout
+D394B9	Botschaftsfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Checksumme
+D394BA	Botschaftsfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Alive
+D394BB	Signalfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Lange
+D394BE	Signalfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Ungultig
+D394BF	Signalfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Undefiniert
+D394F2	Botschaftsfehler (Kilometerstand/Reichweite, ID: KILOMETERSTAND) Sender: Kombi, Kombi_Basis - Timeout
+D394F5	Signalfehler (Kilometerstand/Reichweite, ID: KILOMETERSTAND) Sender: Kombi, Kombi_Basis - Lange
+D394F6	Signalfehler (Kilometerstand/Reichweite, ID: KILOMETERSTAND) Sender: Kombi, Kombi_Basis - Ungultig
+D394F8	Botschaftsfehler (Klemmen, ID: KLEMMEN) Sender: CAS, FEM - Timeout
+D394F9	Botschaftsfehler (Klemmen, ID: KLEMMEN) Sender: CAS, FEM - Checksumme
+D394FA	Botschaftsfehler (Klemmen, ID: KLEMMEN) Sender: CAS, FEM - Alive
+D394FB	Signalfehler (Klemmen, ID: KLEMMEN) Sender: CAS, FEM - Lange
+D394FC	Signalfehler (Klemmen, ID: KLEMMEN) Sender: CAS, FEM - Ungultig
+D394FD	Signalfehler (Klemmen, ID: KLEMMEN) Sender: CAS, FEM - Undefiniert
+D39512	Signalfehler (LCD Helligkeit Regelung, ID: LCD_BRIG_CLCTR) Sender: Kombi, Kombi_Basis - Ungultig
+D3951A	Signalfehler (LCD Helligkeit Regelung, ID: LCD_BRIG_CLCTR) Sender: Kombi, Kombi_Basis - Ungultig
+D39570	Botschaftsfehler (Radmoment Antrieb 4, ID: WMOM_DRV_4) Sender: DME1 - Timeout
+D39571	Botschaftsfehler (Radmoment Antrieb 4, ID: WMOM_DRV_4) Sender: DME1 - Checksumme
+D39572	Botschaftsfehler (Radmoment Antrieb 4, ID: WMOM_DRV_4) Sender: DME1 - Alive
+D39573	Signalfehler (Radmoment Antrieb 4, ID: WMOM_DRV_4) Sender: DME1 - Lange
+D39577	Signalfehler (Radmoment Antrieb 4, ID: WMOM_DRV_4) Sender: DME1 - Qualifier
+D39578	Signalfehler (Radmoment Antrieb 4, ID: WMOM_DRV_4) Sender: DME1 - Ungultig
+D39579	Signalfehler (Radmoment Antrieb 4, ID: WMOM_DRV_4) Sender: DME1 - Undefiniert
+D3957A	Signalfehler (Radmoment Antrieb 4, ID: WMOM_DRV_4) Sender: DME1 - Ungultig
+D3957B	Signalfehler (Radmoment Antrieb 4, ID: WMOM_DRV_4) Sender: DME1 - Undefiniert
+D3958C	Botschaftsfehler (Relativzeit, ID: RELATIVZEIT) Sender: Kombi, Kombi_Basis - Timeout
+D3958F	Signalfehler (Relativzeit, ID: RELATIVZEIT) Sender: Kombi, Kombi_Basis - Lange
+D39590	Signalfehler (Relativzeit, ID: RELATIVZEIT) Sender: Kombi, Kombi_Basis - Ungultig
+D39591	Signalfehler (Relativzeit, ID: RELATIVZEIT) Sender: Kombi, Kombi_Basis - Undefiniert
+D395BC	Botschaftsfehler (Status Stabilisierung DSC, ID: ST_STAB_DSC) Sender: DSC_Modul - Timeout
+D395BD	Botschaftsfehler (Status Stabilisierung DSC, ID: ST_STAB_DSC) Sender: DSC_Modul - Checksumme
+D395BE	Botschaftsfehler (Status Stabilisierung DSC, ID: ST_STAB_DSC) Sender: DSC_Modul - Alive
+D395BF	Signalfehler (Status Stabilisierung DSC, ID: ST_STAB_DSC) Sender: DSC_Modul - Lange
+D395C2	Signalfehler (Status Stabilisierung DSC, ID: ST_STAB_DSC) Sender: DSC_Modul - Ungultig
+D395C3	Signalfehler (Status Stabilisierung DSC, ID: ST_STAB_DSC) Sender: DSC_Modul - Undefiniert
+D39646	Botschaftsfehler (Winkel Fahrpedal, ID: ANG_ACPD) Sender: DME1 - Timeout
+D39647	Botschaftsfehler (Winkel Fahrpedal, ID: ANG_ACPD) Sender: DME1 - Checksumme
+D39648	Botschaftsfehler (Winkel Fahrpedal, ID: ANG_ACPD) Sender: DME1 - Alive
+D39649	Signalfehler (Winkel Fahrpedal, ID: ANG_ACPD) Sender: DME1 - Lange
+D3964C	Signalfehler (Winkel Fahrpedal, ID: ANG_ACPD) Sender: DME1 - Ungultig
+D3964D	Signalfehler (Winkel Fahrpedal, ID: ANG_ACPD) Sender: DME1 - Undefiniert
+D39660	Botschaftsfehler (Stellanforderung Parkbremse, ID: PRQ_PBRK) Sender: DSC_Modul - Timeout
+D39661	Botschaftsfehler (Stellanforderung Parkbremse, ID: PRQ_PBRK) Sender: DSC_Modul - Checksumme
+D39662	Botschaftsfehler (Stellanforderung Parkbremse, ID: PRQ_PBRK) Sender: DSC_Modul - Alive
+D39663	Signalfehler (Stellanforderung Parkbremse, ID: PRQ_PBRK) Sender: DSC_Modul - Lange
+D39666	Signalfehler (Stellanforderung Parkbremse, ID: PRQ_PBRK) Sender: DSC_Modul - Ungultig
+D39667	Signalfehler (Stellanforderung Parkbremse, ID: PRQ_PBRK) Sender: DSC_Modul - Qualifier
+D39668	Signalfehler (Stellanforderung Parkbremse, ID: PRQ_PBRK) Sender: DSC_Modul - Ungultig
+D39669	Signalfehler (Stellanforderung Parkbremse, ID: PRQ_PBRK) Sender: DSC_Modul - Undefiniert
+D396A6	Botschaftsfehler (Nachlaufzeit Klemme 30 fehlergesteuert, ID: FLLUPT_KLEMME_30G_F) Sender: FEM, JBBF - Timeout
+D396AC	Botschaftsfehler (Nachlaufzeit Stromversorgung, ID: FLLUPT_GPWSUP) Sender: CAS, FEM - Timeout
+D396B0	Signalfehler (Nachlaufzeit Stromversorgung, ID: FLLUPT_GPWSUP) Sender: CAS, FEM - Ungultig
+D39744	Botschaftsfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME1 - Timeout
+D39745	Botschaftsfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME1 - Checksumme
+D39746	Botschaftsfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME1 - Alive
+D39747	Signalfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME1 - Lange
+D397EA	Botschaftsfehler (LCD Helligkeit Regelung, ID: LCD_BRIG_CLCTR) Sender: Kombi, Kombi_Basis - Timeout
+D397ED	Signalfehler (LCD Helligkeit Regelung, ID: LCD_BRIG_CLCTR) Sender: Kombi, Kombi_Basis - Lange
+D399AB	Signalfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME1 - Ungultig
+D39A3E	Signalfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Qualifier
+D39B68	Botschaftsfehler (Temperatur_Bremse, ID: TEMP_BRK) Sender: DSC_Modul - Timeout
+D39B69	Botschaftsfehler (Temperatur_Bremse, ID: TEMP_BRK) Sender: DSC_Modul - Checksumme
+D39B6A	Botschaftsfehler (Temperatur_Bremse, ID: TEMP_BRK) Sender: DSC_Modul - Alive
+D39B6C	Signalfehler (Temperatur_Bremse, ID: TEMP_BRK) Sender: DSC_Modul - Ungultig
+D39B6D	Signalfehler (Temperatur_Bremse, ID: TEMP_BRK) Sender: DSC_Modul - Undefiniert
+D3AC05	Signalfehler (Aussentemperatur, ID: A_TEMP) Sender: Kombi, Kombi_Basis - Undefiniert
+D3AC0D	Signalfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME1 - Undefiniert
+D3AC1A	Signalfehler (Fahrgestellnummer, ID: FAHRGESTELLNUMMER) Sender: CAS, FEM - Undefiniert
+D3AC2A	Signalfehler (Kilometerstand/Reichweite, ID: KILOMETERSTAND) Sender: Kombi, Kombi_Basis - Undefiniert
+D3AC2C	Signalfehler (LCD Helligkeit Regelung, ID: LCD_BRIG_CLCTR) Sender: Kombi, Kombi_Basis - Undefiniert
+D3AC2E	Signalfehler (Nachlaufzeit Klemme 30 fehlergesteuert, ID: FLLUPT_KLEMME_30G_F) Sender: FEM, JBBF - Ungultig
+D3AC2F	Signalfehler (Nachlaufzeit Klemme 30 fehlergesteuert, ID: FLLUPT_KLEMME_30G_F) Sender: FEM, JBBF - Undefiniert
+D3AC30	Signalfehler (Nachlaufzeit Stromversorgung, ID: FLLUPT_GPWSUP) Sender: CAS, FEM - Undefiniert
+D3AC67	Signalfehler (Status Stabilisierung DSC, ID: ST_STAB_DSC) Sender: DSC_Modul - Qualifier
+D3AD01	Signalfehler (Winkel Fahrpedal, ID: ANG_ACPD) Sender: DME1 - Qualifier
+FFFFFF	unbekannter Fehlerort

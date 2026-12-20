@@ -1,0 +1,600 @@
+003E90	Kurbelwellengeber
+003E91	Kurbelwellengeber
+003E95	Ansauglufttemperatursensor 2
+003E96	Ansauglufttemperatursensor 2
+003E97	Ansauglufttemperatursensor 2
+003EA5	Ansauglufttemperatursensor 2
+003EA6	Ansauglufttemperatursensor 2
+003EB0	Drehzahlberechnung
+003EB5	Luftmassenmesser 2
+003EB6	Luftmassenmesser 2
+003EC0	Nockenwellengeber
+003EC1	Nockenwellengeber
+003EC7	Ueberwachung Master/Slave
+003ED5	Luftmassenmesser 2
+003ED6	Luftmassenmesser 2
+003ED7	Luftmassenmesser 2
+003EE0	Kuehlmitteltemperatursensor
+003EE1	Kuehlmitteltemperatursensor
+003EE2	Kuehlmitteltemperatursensor
+003EE3	Kuehlmitteltemperatursensor
+003EE5	Luftmassenmesser 2
+003EE6	Luftmassenmesser 2
+003EE7	Luftmassenmesser 2
+003EF3	Kuehlmitteltemperatursensor Plausibilitaet
+003EF5	Ansauglufttemperatursensor 2 (Referenzsignal fuer Luftmassenmesser)
+003EF6	Ansauglufttemperatursensor 2 (Referenzsignal fuer Luftmassenmesser)
+003EF7	Ansauglufttemperatursensor 2 (Referenzsignal fuer Luftmassenmesser)
+003F00	Ladedruckfuehler
+003F01	Ladedruckfuehler
+003F02	Ladedruckfuehler
+003F03	Ladedruckfuehler
+003F05	MIL OFF
+003F10	Fahrpedalmodul Potentiometer 1
+003F11	Fahrpedalmodul Potentiometer 1
+003F12	Fahrpedalmodul Potentiometer 1
+003F13	Fahrpedalmodul Potentiometer 1
+003F15	MIL On
+003F20	Fahrpedalmodul Potentiometer 2
+003F21	Fahrpedalmodul Potentiometer 2
+003F23	Fahrpedalmodul Potentiometer 2
+003F25	Ladeluftschlauch-Ueberwachung
+003F30	Raildrucksensor
+003F31	Raildrucksensor
+003F35	Ladeluftschlauch-Ueberwachung im Leerlauf
+003F40	Raildrucksensor Offset-Test
+003F41	Raildrucksensor Offset-Test
+003F47	Redundante Auswertung Bremslicht-/Bremstestschalter
+003F48	Redundante Auswertung Bremslicht-/Bremstestschalter
+003F50	Fahrgeschwindigkeitssignal
+003F51	Fahrgeschwindigkeitssignal
+003F52	Fahrgeschwindigkeitssignal
+003F53	Fahrgeschwindigkeitssignal
+003F57	Ladedrucksteller
+003F62	Fahrgeschwindigkeitssignal ueber CAN
+003F67	Ladedrucksteller 2
+003F70	Ansauglufttemperatursensor
+003F71	Ansauglufttemperatursensor
+003F72	Ansauglufttemperatursensor
+003F77	Ladedrucksteller
+003F80	Umgebungstemperaturfuehler (nv)
+003F81	Umgebungstemperaturfuehler (nv)
+003F82	Umgebungstemperaturfuehler (nv)
+003F87	Ladedrucksteller 2
+003F90	Oeldrucksensor (nv)
+003F91	Oeldrucksensor (nv)
+003F97	Ladedrucksteller
+003FA0	Oeltemperatursensor
+003FA1	Oeltemperatursensor
+003FA2	Oeltemperatursensor
+003FA3	Oeltemperatursensor
+003FA7	Ladedrucksteller 2
+003FB5	Ueberwachung Master/Slave
+003FB6	Ueberwachung Master/Slave
+003FB7	Ueberwachung Master/Slave
+003FC0	Luftmassenmesser
+003FC5	Ueberwachung Master/Slave faultpath for irreversible faults (BIT2 is set in status byte 2)
+003FD0	Luftmassenmesser
+003FE0	Luftmassenmesser
+003FE1	Luftmassenmesser
+003FE5	Ueberwachung Master/Slave faultpath for irreversible faults (BIT3 is set in status byte 2)
+003FF0	Luftmassenmesser
+003FF1	Luftmassenmesser
+003FF5	Ueberwachung Master/Slave faultpath for irreversible faults (BIT0 is set in status byte 2)
+004000	Kraftstofftemperaturfuehler
+004001	Kraftstofftemperaturfuehler
+004005	Ueberwachung Master/Slave faultpath for shut off Vehicle (BIT4 is set in status byte 2)
+004010	Abgasgegendruckfuehler vor Partikelfilter
+004011	Abgasgegendruckfuehler vor Partikelfilter
+004015	Ueberwachung Master/Slave faultpath for reversible faults (BIT5 is set in status byte 2)
+004020	Abgastemperaturfuehler vor Partikelfilter
+004021	Abgastemperaturfuehler vor Partikelfilter
+004025	Ueberwachung Master/Slave faultpath for reversible faults (BIT6 is set in status byte 2)
+004030	Abgastemperaturfuehler vor Katalysator
+004031	Abgastemperaturfuehler vor Katalysator
+004032	Abgastemperaturfuehler vor Katalysator
+004035	Ueberwachung Master/Slave faultpath for reversible faults (BIT1 is set in status byte 2)
+004040	DFP for SRC error of Tank 1 (nv)
+004041	DFP for SRC error of Tank 1 (nv)
+004042	DFP for SRC error of Tank 1 (nv)
+004060	Umgebungsdrucksensor (im Steuergeraet verbaut)
+004061	Umgebungsdrucksensor (im Steuergeraet verbaut)
+004062	Umgebungsdrucksensor (im Steuergeraet verbaut)
+004063	Umgebungsdrucksensor (im Steuergeraet verbaut)
+004065	Ueberwachung Master/Slave faultpath for private CAN (BIT7 is set in status byte 2)
+004072	Kupplungsschalter
+004073	Kupplungsschalter
+004075	Ueberwachung Master/Slave faultpath for Mil Lamp activation
+004082	Bremslicht-/Bremstestschalter
+004083	Bremslicht-/Bremstestschalter
+004085	Ueberwachung Master/Slave faultpath for SysLamp activation
+004093	Sicherheitsfall
+004095	Ueberwachung Master/Slave faultpath for fuel quantity limitation (BIT7 is set in status byte)
+0040A5	Ueberwachung Master/Slave faultpath for coordination drive train (BIT5 is set in status byte)
+0040B5	Ueberwachung Master/Slave faultpath for coordination vehicle (BIT6 is set in status byte)
+0040C5	Ueberwachung Master/Slave faultpath for external desired torque (BIT4 is set in status byte)
+0040D5	Ueberwachung Master/Slave faultpath for torque limitation (BIT0 is set in status byte)
+0040E0	Generator
+0040E5	Ueberwachung Master/Slave faultpath for torque limitation (BIT1 is set in status byte)
+0040F5	Ueberwachung Master/Slave faultpath for torque limitation (BIT2 is set in status byte)
+004107	Ueberwachung Master/Slave
+004108	Ueberwachung Master/Slave
+004112	Fault path of air condition power stage (nv)
+004113	Fault path of air condition power stage (nv)
+004117	Ueberwachung Master/Slave
+004118	Ueberwachung Master/Slave
+004120	DDE-Hauptrelais
+004121	DDE-Hauptrelais
+004125	Speisespannung 4
+004126	Speisespannung 4
+004130	Drallklappe
+004135	Speisespannung 5
+004136	Speisespannung 5
+004141	Drallklappe
+004145	Speisespannung 6
+004146	Speisespannung 6
+004152	Drallklappe
+004153	Drallklappe
+004155	Abgasklappe
+004156	Abgasklappe
+004157	Abgasklappe
+004158	Abgasklappe
+004165	Partikelfiltersystem
+004166	Partikelfiltersystem
+004170	Additiv-Dosierpumpe (nv)
+004171	Additiv-Dosierpumpe (nv)
+004172	Additiv-Dosierpumpe (nv)
+004173	Additiv-Dosierpumpe (nv)
+004175	Partikelfiltersystem
+004176	Partikelfiltersystem
+004178	Partikelfiltersystem
+004180	Ladedrucksteller
+004185	Partikelfiltersystem
+004186	Partikelfiltersystem
+004188	Partikelfiltersystem
+004191	Ladedrucksteller
+004195	Drehmomentanforderung Klimaanlage
+0041A2	Ladedrucksteller
+0041A3	Ladedrucksteller
+0041A6	Botschaft (CBS_RESET, 0x580)
+0041A7	Botschaft (CBS_RESET, 0x580)
+0041A8	Botschaft (CBS_RESET, 0x580)
+0041B0	Abgasrueckfuehrsteller
+0041B5	Fault path for Gearbox Temperature
+0041C0	Abluftklappenansteuerung
+0041C1	Abluftklappenansteuerung
+0041C2	Abluftklappenansteuerung
+0041C3	Abluftklappenansteuerung
+0041C5	Ueberwachung Master/Slave faultpath for air system 7
+0041D1	Abgasrueckfuehrsteller
+0041E2	Abgasrueckfuehrsteller
+0041E3	Abgasrueckfuehrsteller
+0041F0	Elektroluefter
+0041F1	Elektroluefter
+0041F2	Elektroluefter
+0041F3	Elektroluefter
+004203	Gluehsteuergeraet
+004211	Gluehkerze Zylinder 1
+004212	Gluehkerze Zylinder 1
+004213	Gluehkerze Zylinder 1
+004221	Gluehkerze Zylinder 2
+004222	Gluehkerze Zylinder 2
+004223	Gluehkerze Zylinder 2
+004231	Gluehkerze Zylinder 3
+004232	Gluehkerze Zylinder 3
+004233	Gluehkerze Zylinder 3
+004241	Gluehkerze Zylinder 4
+004242	Gluehkerze Zylinder 4
+004243	Gluehkerze Zylinder 4
+004251	Gluehkerze Zylinder 5
+004252	Gluehkerze Zylinder 5
+004253	Gluehkerze Zylinder 5
+004261	Gluehkerze Zylinder 6
+004262	Gluehkerze Zylinder 6
+004263	Gluehkerze Zylinder 6
+004271	Gluehkerze Zylinder 7
+004272	Gluehkerze Zylinder 7
+004273	Gluehkerze Zylinder 7
+004281	Gluehkerze Zylinder 8
+004282	Gluehkerze Zylinder 8
+004283	Gluehkerze Zylinder 8
+004293	Steuergeraet intern 16
+0042B1	Gluehrelais (nv)
+0042B2	Gluehrelais (nv)
+0042B5	Drehzahlueberwachung
+0042C0	Oeldruck-Kontrollleuchte
+0042C1	Oeldruck-Kontrollleuchte
+0042C2	Oeldruck-Kontrollleuchte
+0042C3	Oeldruck-Kontrollleuchte
+0042D0	Power Stage fault status for MIL (nv)
+0042D1	Power Stage fault status for MIL (nv)
+0042D2	Power Stage fault status for MIL (nv)
+0042D3	Power Stage fault status for MIL (nv)
+0042D5	Injektor Zylinder 7
+0042D6	Injektor Zylinder 7
+0042D7	Injektor Zylinder 7
+0042D8	Injektor Zylinder 7
+0042E2	Umschaltung Raildruckregelung PCV
+0042E5	Injektor Zylinder 7_1
+0042E6	Injektor Zylinder 7_1
+0042E7	Injektor Zylinder 7_1
+0042E8	Injektor Zylinder 7_1
+0042F2	Umschaltung Raildruckregelung MeUn
+0042F5	Injektor Zylinder 8
+0042F6	Injektor Zylinder 8
+0042F7	Injektor Zylinder 8
+0042F8	Injektor Zylinder 8
+004302	Mengenregelventil
+004303	Mengenregelventil
+004305	Injektor Zylinder 8_1
+004306	Injektor Zylinder 8_1
+004307	Injektor Zylinder 8_1
+004308	Injektor Zylinder 8_1
+004310	Mengenregelventil
+004315	Ueberwachung Master/Slave faultpath for CAN Error
+004316	Ueberwachung Master/Slave faultpath for CAN Error
+004317	Ueberwachung Master/Slave faultpath for CAN Error
+004318	Ueberwachung Master/Slave faultpath for CAN Error
+004321	Mengenregelventil
+004332	Raildruckregelventil
+004333	Raildruckregelventil
+004340	Raildruckregelventil
+004351	Raildruckregelventil
+004355	Ueberwachung Master/Slave faultpath for ARS error
+004360	Stromregelung fuer Raildruckregelventil
+004361	Stromregelung fuer Raildruckregelventil
+004362	Stromregelung fuer Raildruckregelventil
+004365	Ueberwachung Master/Slave faultpath for air system 0
+004373	Plausibilitaet Luftmassen
+004378	Raildruckregelventil Test (nv)
+004382	Raildruckregelventil Stellertest
+004385	Ueberwachung Master/Slave faultpath for air system 1
+004390	Ladelufttemperatursensor
+004391	Ladelufttemperatursensor
+004392	Ladelufttemperatursensor
+004397	Mengenregelventil Stellertest
+0043A0	Anlasssperr-Relais
+0043A1	Anlasssperr-Relais
+0043A2	Anlasssperr-Relais
+0043A3	Anlasssperr-Relais
+0043A5	Ueberwachung Master/Slave faultpath for air system 2
+0043B0	Power Stage fault status for System lamp (nv)
+0043B1	Power Stage fault status for System lamp (nv)
+0043B2	Power Stage fault status for System lamp (nv)
+0043B3	Power Stage fault status for System lamp (nv)
+0043B5	Ueberwachung Master/Slave faultpath for air system 3
+0043C0	Drosselklappe
+0043C5	Ueberwachung Master/Slave faultpath for air system 4
+0043D1	Drosselklappe
+0043E2	Drosselklappe
+0043E3	Drosselklappe
+0043E5	Ueberwachung Master/Slave faultpath for DSC error (torque switch off)
+0043F0	Elektrischer Zuheizer
+0043F1	Elektrischer Zuheizer
+0043F2	Elektrischer Zuheizer
+0043F3	Elektrischer Zuheizer
+004403	Steuergeraet intern 17
+004405	Ueberwachung Master/Slave faultpath for EGS error (torque switch off)
+004410	Injektor Zylinder 1
+004411	Injektor Zylinder 1
+004412	Injektor Zylinder 1
+004413	Injektor Zylinder 1
+004417	Ueberwachung Master/Slave
+00441A	Injektor Zylinder 1_1
+00441B	Injektor Zylinder 1_1
+00441C	Injektor Zylinder 1_1
+00441D	Injektor Zylinder 1_1
+004420	Injektor Zylinder 2
+004421	Injektor Zylinder 2
+004422	Injektor Zylinder 2
+004423	Injektor Zylinder 2
+004427	Ueberwachung Master/Slave
+004428	Ueberwachung Master/Slave
+00442A	Injektor Zylinder 2_1
+00442B	Injektor Zylinder 2_1
+00442C	Injektor Zylinder 2_1
+00442D	Injektor Zylinder 2_1
+004430	Injektor Zylinder 3
+004431	Injektor Zylinder 3
+004432	Injektor Zylinder 3
+004433	Injektor Zylinder 3
+004437	Ueberwachung Master/Slave
+004438	Ueberwachung Master/Slave
+00443A	Injektor Zylinder 3_1
+00443B	Injektor Zylinder 3_1
+00443C	Injektor Zylinder 3_1
+00443D	Injektor Zylinder 3_1
+004440	Injektor Zylinder 4
+004441	Injektor Zylinder 4
+004442	Injektor Zylinder 4
+004443	Injektor Zylinder 4
+00444A	Injektor Zylinder 4_1
+00444B	Injektor Zylinder 4_1
+00444C	Injektor Zylinder 4_1
+00444D	Injektor Zylinder 4_1
+004450	Injektor Zylinder 5
+004451	Injektor Zylinder 5
+004452	Injektor Zylinder 5
+004453	Injektor Zylinder 5
+004457	Botschaft (LENKRADWINKEL, 0xC4)
+004458	Botschaft (LENKRADWINKEL, 0xC4)
+00445A	Injektor Zylinder 5_1
+00445B	Injektor Zylinder 5_1
+00445C	Injektor Zylinder 5_1
+00445D	Injektor Zylinder 5_1
+004460	Injektor Zylinder 6
+004461	Injektor Zylinder 6
+004462	Injektor Zylinder 6
+004463	Injektor Zylinder 6
+00446A	Injektor Zylinder 6_1
+00446B	Injektor Zylinder 6_1
+00446C	Injektor Zylinder 6_1
+00446D	Injektor Zylinder 6_1
+004473	Steuergeraet intern 18
+004480	Steuergeraet intern 19
+004491	Steuergeraet intern 20
+0044A0	Injektoren Bank 1
+0044A1	Injektoren Bank 1
+0044A2	Injektoren Bank 1
+0044A3	Injektoren Bank 1
+0044AA	Injektoren Bank 1_1
+0044AB	Injektoren Bank 1_1
+0044AC	Injektoren Bank 1_1
+0044AD	Injektoren Bank 1_1
+0044B0	Injektoren Bank 2
+0044B1	Injektoren Bank 2
+0044B2	Injektoren Bank 2
+0044B3	Injektoren Bank 2
+0044BA	Injektoren Bank 2_1
+0044BB	Injektoren Bank 2_1
+0044BC	Injektoren Bank 2_1
+0044BD	Injektoren Bank 2_1
+0044C0	Anzahl gewuenschter Einspritzungen begrenzt
+0044C1	Anzahl gewuenschter Einspritzungen begrenzt
+0044C2	Anzahl gewuenschter Einspritzungen begrenzt
+0044D0	Generator
+0044D2	Generator
+0044D3	Generator
+0044E2	Generator
+0044E3	Generator
+0044F0	Raildruck-Plausibilitaet druckgeregelt (nv)
+004501	Abgasrueckfuehr-Regelung
+004507	Abgasrueckfuehr-Regelung
+004512	Thermischer Oelniveausensor
+004513	Thermischer Oelniveausensor
+004521	Ladedruckregelung
+004530	Ladedruckregelung
+004541	Thermischer Oelniveausensor
+004550	Ladedrucksteller 2
+004560	Raildruck-Plausibilitaet mengengeregelt
+004570	Raildruck-Plausibilitaet mengengeregelt
+004580	Raildruck-Plausibilitaet mengengeregelt
+004587	Kraftstofffilter
+004590	Raildruck-Plausibilitaet mengengeregelt
+0045A0	Raildruck-Plausibilitaet mengengeregelt
+0045A5	Ladelufttemperatursensor 2
+0045A6	Ladelufttemperatursensor 2
+0045A7	Ladelufttemperatursensor 2
+0045B5	Ueberwachung Master/Slave faultpath for FrmMng_CoEng error (torque switch off)
+0045C0	Raildruck-Plausibilitaet mengengeregelt (nv)
+0045C5	Ueberwachung Master/Slave faultpath for FrmMngPT2 error (torque switch off)
+0045D5	Ueberwachung Master/Slave faultpath for FrmMngPT3 error (torque switch off)
+0045E3	Ueberwachung Master/Slave
+0045E5	Ueberwachung Master/Slave faultpath for stFrmMng_CoEng error (torque is limited)
+0045F2	Ueberwachung Master/Slave
+0045F3	Ueberwachung Master/Slave
+0045F5	Botschaft (DREHMOMENT_ANF_ACC, 0xB7)
+0045F6	Botschaft (DREHMOMENT_ANF_ACC, 0xB7)
+0045F7	Botschaft (DREHMOMENT_ANF_ACC, 0xB7)
+0045F8	Botschaft (DREHMOMENT_ANF_ACC, 0xB7)
+004600	Raildruck-Plausibilitaet druckgeregelt
+004610	Raildruck-Plausibilitaet druckgeregelt
+004620	Raildruck-Plausibilitaet druckgeregelt
+004630	Raildruck-Plausibilitaet druckgeregelt
+004640	Raildruck-Plausibilitaet druckgeregelt
+004650	Raildruck-Plausibilitaet druckgeregelt (nv)
+004660	Versorgungsspannung
+004661	Versorgungsspannung
+004670	Speisespannung 1
+004671	Speisespannung 1
+004680	Speisespannung 2
+004681	Speisespannung 2
+004690	Speisespannung 3
+004691	Speisespannung 3
+0046A0	Steuergeraet intern 1
+0046A1	Steuergeraet intern 1
+0046A2	Steuergeraet intern 1
+0046A3	Steuergeraet intern 1
+0046B0	Steuergeraet intern 2
+0046B1	Steuergeraet intern 2
+0046B2	Steuergeraet intern 2
+0046B3	Steuergeraet intern 2
+0046C0	Steuergeraet intern 3
+0046C1	Steuergeraet intern 3
+0046D0	Steuergeraet intern 4
+0046D1	Steuergeraet intern 4
+0046D2	Steuergeraet intern 4
+0046D3	Steuergeraet intern 4
+004703	Steuergeraet intern 7
+004711	Steuergeraet intern 8
+004712	Steuergeraet intern 8
+004713	Steuergeraet intern 8
+004723	Steuergeraet intern 9
+004730	Mengenregelventil Stromregelung
+004731	Mengenregelventil Stromregelung
+004732	Mengenregelventil Stromregelung
+004740	Steuergeraet intern 11
+004750	Steuergeraet intern 12
+004753	Steuergeraet intern 12
+004763	Steuergeraet intern 13 (nv)
+004772	Steuergeraet intern 14
+004773	Steuergeraet intern 14
+004780	Steuergeraet intern 15
+004781	Steuergeraet intern 15
+004782	Steuergeraet intern 15
+004783	Steuergeraet intern 15
+004792	Ueberwachung Master/Slave
+004793	Ueberwachung Master/Slave
+0047F7	Botschaft (STAT_SITZBELEGUNG_GURT, 0x2FA)
+0047F8	Botschaft (STAT_SITZBELEGUNG_GURT, 0x2FA)
+004803	Drehmomentueberwachung ACC
+004810	Drehmomenteingriff ACC
+004830	Ansauglufttemperatursensor
+004831	Ansauglufttemperatursensor
+004832	Ansauglufttemperatursensor
+004841	Abgasrueckfuehr-Regelung 2
+004850	Abgasrueckfuehr-Regelung 2
+004863	Fahrgeschwindigkeitsregelung
+004870	Aussetzerkennung in mehreren Zylindern
+004880	Aussetzerkennung Zylinder 1
+004890	Aussetzerkennung Zylinder 2
+0048F2	CAN Bus A
+0048F3	CAN Bus A
+004900	Momenteneingriff DSC (nv)
+004912	CAN Bus B
+004913	CAN Bus B
+004920	Momenteneingriff Getriebe (nv)
+004930	Aussetzerkennung Zylinder 3
+004940	Aussetzerkennung Zylinder 4
+004950	Aussetzerkennung Zylinder 5
+004960	Aussetzerkennung Zylinder 6
+004975	Aussetzerkennung Zylinder 7
+004985	Aussetzerkennung Zylinder 8
+004991	Botschaft (STAT_KOMBI, 0x1B4)
+004992	Botschaft (STAT_KOMBI, 0x1B4)
+004993	Botschaft (STAT_KOMBI, 0x1B4)
+0049A2	Botschaft (A_TEMP_RELATIVZEIT, 0x310)
+0049A3	Botschaft (A_TEMP_RELATIVZEIT, 0x310)
+0049F2	Botschaft (WHEEL_SPEED, 0xCE)
+0049F3	Botschaft (WHEEL_SPEED, 0xCE)
+004A02	Klemme 15
+004A03	Klemme 15
+004A10	Bitserielle Datenschnittstelle BSD
+004A13	Bitserielle Datenschnittstelle BSD
+004A22	Ladedrucksteller 2
+004A23	Ladedrucksteller 2
+004A30	Multifunktionslenkrad
+004A31	Multifunktionslenkrad
+004A32	Multifunktionslenkrad
+004A33	Multifunktionslenkrad
+004A40	EWS Schnittstellenfehler
+004A41	EWS Schnittstellenfehler
+004A42	EWS Schnittstellenfehler
+004A43	EWS Schnittstellenfehler
+004A50	EWS EEPROM Wechselcodeablage fehlerhaft
+004A51	EWS EEPROM Wechselcodeablage fehlerhaft
+004A60	EWS Manipulation
+004A61	EWS Manipulation
+004A62	EWS Manipulation
+004A63	EWS Manipulation
+004A70	Kennfeld FMTC_trq2qBas_MAP falsch
+004A80	Ladeluftschlauch-Ueberwachung
+004AB0	Elektrischer Zuheizer
+004AB2	Elektrischer Zuheizer
+004AC0	Elektrischer Zuheizer 2 (nv)
+004AC2	Elektrischer Zuheizer 2 (nv)
+004AD0	Elektrischer Zuheizer 3 (nv)
+004AD2	Elektrischer Zuheizer 3 (nv)
+004AE0	E-Boxluefter
+004AE1	E-Boxluefter
+004AE2	E-Boxluefter
+004AE3	E-Boxluefter
+004AF0	Steuergeraetetemperaturfuehler
+004AF1	Steuergeraetetemperaturfuehler
+004B00	Steuergeraetetemperatur
+004B10	Laufruheregler
+004B11	Laufruheregler
+004B20	Elektroluefter
+004B22	Elektroluefter
+004B30	Elektroluefter 2 (nv)
+004B32	Elektroluefter 2 (nv)
+004B40	Elektroluefter 3 (nv)
+004B42	Elektroluefter 3 (nv)
+004B50	Mengenabgleich
+004B60	Mengendriftkompensation
+004B71	ZMS Pulsation
+004B80	Raildruck-Plausibilitaet mengengeregelt (nv)
+004B90	Raildruckueberwachung bei Motorstart
+004BA0	Ansauglufttemperatursensor
+004BA1	Ansauglufttemperatursensor
+004BB0	Versorgungsspannung Luftmassenmesser
+004BB1	Versorgungsspannung Luftmassenmesser
+004BB5	Luftmassenmesser
+004BB6	Luftmassenmesser
+004BB7	Luftmassenmesser
+004BC0	Luftmassenmesser
+004BC1	Luftmassenmesser
+004BC2	Luftmassenmesser
+004BC5	Ansauglufttemperatursensor (Referenzsignal fuer Luftmassenmesser)
+004BC6	Ansauglufttemperatursensor (Referenzsignal fuer Luftmassenmesser)
+004BC7	Ansauglufttemperatursensor (Referenzsignal fuer Luftmassenmesser)
+004BD2	Drehmomentanforderung ARS
+004BD5	Motorlager
+004BD6	Motorlager
+004BD7	Motorlager
+004BD8	Motorlager
+004BE2	Botschaft (GEARBX_DATA, 0xBA)
+004BE3	Botschaft (GEARBX_DATA, 0xBA)
+004BE7	Botschaft (GEARBX_DATA2, 0x1A2)
+004BE8	Botschaft (GEARBX_DATA2, 0x1A2)
+004BF2	Botschaft (HEAT_AC, 0x1B5)
+004BF3	Botschaft (HEAT_AC, 0x1B5)
+004BF7	Botschaft (MILEAGE_RANGE, 0x330)
+004BF8	Botschaft (MILEAGE_RANGE, 0x330)
+004C00	Botschaft (OP_CRCTLACC, 0x194)
+004C01	Botschaft (OP_CRCTLACC, 0x194)
+004C02	Botschaft (OP_CRCTLACC, 0x194)
+004C03	Botschaft (OP_CRCTLACC, 0x194)
+004C06	Botschaft (STAT_ARS, 0x1AC)
+004C07	Botschaft (STAT_ARS, 0x1AC)
+004C08	Botschaft (STAT_ARS, 0x1AC)
+004C12	Botschaft (STAT_DSC, 0x19E)
+004C13	Botschaft (STAT_DSC, 0x19E)
+004C15	Botschaft (TERMINAL, 0x130)
+004C16	Botschaft (TERMINAL, 0x130)
+004C17	Botschaft (TERMINAL, 0x130)
+004C18	Botschaft (TERMINAL, 0x130)
+004C20	Botschaft (TORQUE_DSC, 0xB6)
+004C21	Botschaft (TORQUE_DSC, 0xB6)
+004C22	Botschaft (TORQUE_DSC, 0xB6)
+004C23	Botschaft (TORQUE_DSC, 0xB6)
+004C27	Botschaft (VELOCITY, 0x1A0)
+004C28	Botschaft (VELOCITY, 0x1A0)
+004C40	Partikelfilterheizung
+004C41	Partikelfilterheizung
+004C42	Partikelfilterheizung
+004C43	Partikelfilterheizung
+004C71	fault path for the additive tank component driver
+004C75	Versorgungsspannung Luftmassenmesser 2
+004C76	Versorgungsspannung Luftmassenmesser 2
+004CA2	Botschaft (POWERMANAGMENT_BATTERYVOLTAGE, 0x3B4)
+004CA3	Botschaft (POWERMANAGMENT_BATTERYVOLTAGE, 0x3B4)
+004CA5	Luftmassenmesser 2
+004CA6	Luftmassenmesser 2
+004CB2	Botschaft (PWRMNG_LOADV, 0x334)
+004CB3	Botschaft (PWRMNG_LOADV, 0x334)
+004CE0	Partikelfiltersystem
+004CF3	Partikelfiltersystem
+004D00	Partikelfiltersystem
+004D01	Partikelfiltersystem
+004D03	Partikelfiltersystem
+004D13	Partikelfiltersystem
+004D23	Partikelfiltersystem
+004D40	Partikelfiltersystem
+004D73	Partikelfiltersystem
+004D81	Ladedrucksteller 2
+004DA3	Ladedruckregelung
+004DB0	Abgasrueckfuehrsteller 2
+004DC1	Abgasrueckfuehrsteller 2
+004DD2	Abgasrueckfuehrsteller 2
+004DD3	Abgasrueckfuehrsteller 2
+004DE0	Ueberwachung Master/Slave privater CAN
+004DE1	Ueberwachung Master/Slave privater CAN
+004DE2	Ueberwachung Master/Slave privater CAN
+004DE3	Ueberwachung Master/Slave privater CAN
+004DF0	Botschaft (TORQUE_GEARBX, 0xB5)
+004DF1	Botschaft (TORQUE_GEARBX, 0xB5)
+004DF2	Botschaft (TORQUE_GEARBX, 0xB5)
+004DF3	Botschaft (TORQUE_GEARBX, 0xB5)
+00CD87	CAN Bus A
+00CD8B	CAN Bus B

@@ -1,0 +1,97 @@
+005D4C	Sicherheitsventil
+005D4D	Richtungsventil
+005D4E	Proportionalventil VA
+005D4F	Proportionalventil HA
+005D50	Versorgung Drucksensor VA
+005D51	Versorgung Drucksensor HA
+005D52	Versorgung Schaltstellungssensor
+005D53	Versorgung Querbeschleunigungssensor
+005D54	Lernen Drucksensor VA
+005D55	Lernen Drucksensor HA
+005D57	Lernen Querbeschleunigungssensor
+005D5A	Konsistenz LWL
+005D5B	Konsistenz Druck VA
+005D5C	Konsistenz Druck HA
+005D5D	Konsistenz Querbeschleunigungssensor
+005D5E	Konsistenz Strommessung Propventile
+005D5F	Konsistenz Strommessung Schaltventile
+005D60	Oelstandsensor
+005D61	KL30 ARS-SG
+005D62	ECU intern
+005D64	Codierdatenfehler
+005D65	Status Richtungsventil
+005D67	Konsistenz Fahrgestellnummer
+005D69	Fehlerspeicher defekt
+005D6C	Inbetriebnahme: RV bestromt
+005D6D	Inbetriebnahme: RV unbestromt
+005D6E	Inbetriebnahme: FS und VA-Ventil unbestr. zu od. Sensor p_VA defekt
+005D6F	Inbetriebnahme: Sensor p_HA defekt
+005D70	Inbetriebnahme: Tankruecklauf zu oder (FS und HA-Ventil unbestromt zu)
+005D71	Inbetriebnahme: FS unbestr. zu u. (Ventilblock dicht od. Tankrueckl. zu od. HA unbestr. zu)
+005D72	Inbetriebnahme: FS unbestr. zu
+005D73	Inbetriebnahme: FS u. VA-Ventil unbestr. zu
+005D74	Inbetriebnahme: Schwenkmotor VA fest
+005D75	Inbetriebnahme: FS-Ventil od. FS-Drossel oder VA-Ventil haengt offen od. beide DS od. Rueckschl.-ventil links defekt
+005D76	Inbetriebnahme: Drucksensoren vertauscht
+005D77	Inbetriebnahme: Druckaufbau_VA zu langsam oder Kennlinie VA pVA(l) (VBL Problem) od. Sensor pVA defekt
+005D78	Inbetriebnahme: VA-Ventil haengt geschlossen
+005D79	Inbetriebnahme: Summen Leck VA oder Sensor pVA defekt
+005D7A	Inbetriebnahme: Kennline VA oder Sensor pVA defekt
+005D7D	Inbetriebnahme: Schwenkmotor HA fest
+005D7E	Inbetriebnahme: Sensor pVA oder Sensor pHA defekt
+005D7F	Inbetriebnahme: HA_Ventil haengt geschlossen
+005D80	Inbetriebnahme: Druckaufbau_HA zu langsam oder Kennlinie HA pHA(l) (VBL Problem)
+005D81	Inbetriebnahme: HA-Ventil haengt offen od. Rueckschl.-ventil links defekt
+005D82	Inbetriebnahme: HA-Ventil haengt offen od. Rueckschl.-ventil rechts defekt
+005D83	Inbetriebnahme: Dynamikfehler HA/VA
+005D84	Inbetriebnahme: Druckaufbau (VA und HA) zu langsam
+005D85	Inbetriebnahme: Kennline HA
+005D8A	Inbetriebnahme: Kennlinienfehler VA
+005D8B	Inbetriebnahme: Kennlinienfehler HA
+00626C	Konsistenz Querbeschleunigung Can Signal
+00626D	Konsistenz Querbeschleunigung ARS Sensor
+006271	Predrive Check: FS und VA-Ventil unbestromt zu oder Sensor P_VA defekt
+006272	Predrive Check: FS und HA-Ventil unbestromt zu
+006273	Predrive Check: FS Okay, VA- und HA-Ventil bestromt offen
+006274	Predrive Check: FS unbestromt zu und VA Okay
+006275	Predrive Check: FS unbestromt zu und VA-Ventil offen, HA-Ventil Okay
+006276	Predrive Check: VA-Ventil bestromt offen
+006277	Predrive Check: FS oder HA oder VA-Ventilstrom zu hoch
+006278	Predrive Check: Umlaufdruck temporaer zu hoch (evtl. Oel zu kalt)
+006279	Predrive Check: Umlaufdruck dauerhaft zu hoch
+00627A	Predrive Check: Motor in Fahrt gestoppt
+00627B	Predrive Check: Zuschalten nach Reset waehrend der Fahrt
+006288	Inbetriebnahme: aQuer Analogsensor defekt
+006289	Inbetriebnahme: aQuer Analogsensor Vorzeichenfehler
+00628A	Inbetriebnahme: LL Fehler oder Predrive Fehler verhindert Inbetriebnahme starten
+00628B	Inbetriebnahme: Inbetriebnahme abgebrochen
+00D1C7	PT-CAN Bus Off
+00D1C8	F-CAN Bus Off
+00D1DC	CAN Status_Quittier._Motor_ARS
+00D1DD	CAN Beschleunigung Fahrzeug Quer DSC
+00D1DE	CAN Winkelgeschwindigkeit Gier DSC
+00D1DF	CAN Geschwindigkeit Fahrzeug
+00D1E0	CAN Aussentemperatur
+00D1E1	CAN Temperatur Motor Kuehlwasser
+00D1E2	CAN Status Klemme 15
+00D1E3	CAN Status Klemme 50 Zuendschlossstellung Anlasser
+00D1E4	CAN Lenkradwinkel
+00D1E5	CAN Drehzahl Motor
+00D1E6	CAN Geschwindigkeit Rad VL oder Rad HL
+00D1E7	Komfort/ Sport
+00D1E8	CAN Gradient Lenkradwinkel
+00D1E9	Fahrgestell-Nr.
+00D1EA	Bedinung EDCK Programm Komfort/ Sport
+00D1EB	CAN Kilometerstand
+00D1ED	CAN Status DSC
+00D1F1	CAN Botschaft Geschwindigkeit
+00D1F2	CAN Botschaft Klemmenstatus
+00D1F5	F-CAN STWA_TOP
+00D1F6	F-CAN RTR_PO_AVL
+00D1F7	F-CAN ROLL_ANG_VDC_EST
+00D1F8	F-CAN RATE_ANG_VDC_EST
+00D1F9	F-CAN HGLV_FH
+00D1FA	F-CAN HGLV_FRH
+00D1FB	F-CAN HGLV_RLH
+00D1FC	F-CAN HGLV_RRH
+00D1FD	F-CAN ACLN_ACRO_1

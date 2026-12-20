@@ -1,0 +1,79 @@
+009C48	Warmluftmotor links
+009C49	Warmluftmotor rechts
+009C4A	Umluftmotor
+009C4B	Entfrostungsmotor
+009C4C	Fussraummotor links (Fond)
+009C4D	Fussraummotor rechts (Fond)
+009C4E	Kaltluft links
+009C4F	Kaltluft rechts
+009C50	Fondbelueftung links
+009C51	Fondbelueftung rechts
+009C52	Reserve 1
+009C53	Reserve 2
+009C54	Reserve 3
+009C55	Frischluftmotor
+009C56	Beschlagsensor
+009C57	Geblaese-Endstufe
+009C58	Innentemperaturfuehler
+009C59	Stromsense f. KMV
+009C5A	Stromsense f. Zusatz-WP
+009C5B	Monitor Drucksensor-Versorgung
+009C5C	Stromsense AUC-Versorgung/Heizung
+009C5D	Stromsense f. Treiberversorgung
+009C5E	Leiterplatten-Code
+009C5F	Schichtungstemperatur links
+009C60	Schichtungstemperatur rechts
+009C61	Reserve 5
+009C62	Verdampfertemperaturfuehler
+009C63	Drucksensor
+009C64	AUC-Sensor
+009C65	Temp. Waermetauscher links
+009C66	Temp. Waermetauscher rechts
+009C67	Poti Temperatur links
+009C68	Poti Temperatur rechts
+009C69	Poti Geblaese links
+009C6A	Poti Geblaese rechts
+009C6B	Monitor AUC-Versorgung/Heizung
+009C6C	Reserve 4
+009C6D	Monitor Heckrollo
+009C6E	Solarsensor links
+009C6F	Solarsensor rechts
+009C70	Reserve 6
+009C71	Monitor Versorgung High-Ausstattung
+009C72	Poti Fondschichtung links
+009C73	Poti Fondschichtung rechts
+009C74	Poti Fondgeblaese links
+009C75	Poti Fondgeblaese rechts
+009C76	Zusatzwasserpumpe
+009C77	Kaeltemittelverdichter
+009C78	Wischerablagenheizung
+009C79	Wasserventil links
+009C7A	Wasserventil rechts
+009C7B	Innenfuehlergeblaese
+009C7C	KMV Sperrventil
+009C7D	Heckrollo
+009C7E	Treiber-Reserve 1
+009C7F	Treiber-Reserve 2
+009C80	Treiber-Reserve 3
+009C81	KCAN: Waermestrom Motor ( DME1 )
+009C82	SH/SK AUS wg. Reichweiten od. zu hoher Drehzahl
+009C83	Checksumme EEPROM
+009C84	KCAN: Kilometerstand ( KOMBI )
+009C85	KCAN: Klemmenstatus ( CAS )
+009C86	Heizbare Heckscheibe
+009C87	Zusatzluefter
+009C88	KCAN: Relativzeit ( Kombi )
+009C90	KCAN: Motor laeuft ( DME1 )
+009C92	KCAN: Aussentemperatur ( Kombi )
+009C93	KCAN: Fahrzeuggeschwindigkeit ( DSC )
+009C94	KCAN: Kuehlmitteltemperatur ( DME1 )
+009C95	KCAN: Motordrehzahl ( DME1 )
+009C96	KCAN: Dimmung ( LSZ )
+009C97	KCAN: Powermanagement Batteriespannung ( PM )
+009C98	KCAN: Stand/Zuheizer ( SH/ZH )
+009CA7	Energiesparmode aktiv
+00E704	CAN-Low, Physikalischer Busfehler
+00E705	Netzwerkmanagementfehler
+00E706	MUX4-Busfehler
+00E707	Controller, Bus Off
+00FFFF	unbekannter Fehlerort

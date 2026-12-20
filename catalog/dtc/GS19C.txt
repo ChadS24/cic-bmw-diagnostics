@@ -1,0 +1,107 @@
+004E20	Electronic pressure control valve 1
+004E21	Electronic pressure control valve 2
+004E22	Electronic pressure control valve 3
+004E23	Electronic pressure control valve 4
+004E24	Electronic pressure control valve 5
+004E25	Electronic pressure control valve 6
+004E26	EDS current error in P / R / N
+004E84	Solenoid 1
+004E85	Solenoid 2
+004E86	Solenoid valve 3
+004E87	Solenoid valve 4 (Shiftlock)
+004E89	1 solenoid valve or solenoid valve 2 mechanically jammed
+004EE8	Turbine speed sensor
+004EE9	Output speed sensor
+004EEB	Output speed - Gradient too high
+004EF2	Getriebeoeltemperatursensor
+004EF3	Control unit temperature sensor
+004EFB	Transmission overtemperature
+004EFC	Transmission: internal component defective (CG122)
+004EFD	Transmission: internal component defective (CG122 HS-FET)
+004EFE	Transmission: internal component defective (CG122), voltage inputs
+004EFF	oil damage
+004F53	Converter lockup clutch is opened in error
+004F6B	Oil aging threshold
+004F6F	high torsional vibrations
+004F70	Engine overspeed
+004F71	Embassy of the instrument cluster lacks operated during emergency release parking brake
+004F77	Faulty Positive engine intervention
+004F7A	News of the transfer case flawed
+004F81	A clutch Ubersetzungsueberwachung
+004F82	Ubersetzungsueberwachung clutch B
+004F83	Ubersetzungsueberwachung clutch C
+004F84	Ubersetzungsueberwachung clutch D
+004F85	Ubersetzungsueberwachung clutch E
+004F87	Ubersetzungsueberwachung circuit 1-2
+004F88	Ubersetzungsueberwachung circuit 2-3
+004F89	Ubersetzungsueberwachung circuit 3-4
+004F8A	Ubersetzungsueberwachung circuit 4-5
+004F8B	Ubersetzungsueberwachung circuit 5-6
+004F8C	Ubersetzungsueberwachung circuit 6-5
+004F8D	Ubersetzungsueberwachung circuit 5-4
+004F8E	Ubersetzungsueberwachung circuit 4-3
+004F8F	Ubersetzungsueberwachung circuit 3-2
+004F90	Ubersetzungsueberwachung circuit 2-1
+004F91	Ubersetzungsueberwachung coupling A-D
+004F92	Ubersetzungsueberwachung clutch A-C
+004F93	Ubersetzungsueberwachung coupling A-B
+004F94	Ubersetzungsueberwachung clutch A-E
+004F95	Ubersetzungsueberwachung clutch B-E
+004F96	Ubersetzungsueberwachung clutch C-E
+004F97	Ubersetzungsueberwachung clutch B-D
+004FB0	Transmission control: internal error (EPROM / FLASH)
+004FB1	Transmission control: internal error (EEPROM)
+004FB2	Transmission control: internal error (watchdog)
+004FB7	(Write EEPROM) internal error: transmission control
+004FB8	Transmission control: internal error (monitoring level 2)
+004FB9	Transmission control: internal error (TPU / QADC
+004FBA	And actuator control lever position implausible speed above threshold
+004FBB	And actuator control lever position implausible speed below threshold
+005014	Supply voltage, transmission control
+005015	EDS / MV power supply
+005016	Sensor power supply
+005079	Message on serial line missing
+00507A	Information Serial Line implausible
+00507B	Parking lock sensors implausible
+00507C	Parking lock inserted incorrectly
+00507D	designed parking lock faulty
+005087	Typing or M-lanes switch
+005088	Gear selector sensors faulty
+005089	P / N line does not fit gear position
+0050DC	Gear position sensor
+0050DD	Activation of two substitute functions the same priority
+0051A5	Signal (torque interface) from the engine controller erroneously
+0051A7	Signal (engine speed) of the engine controller erroneously
+0051A8	Signal (throttle / accelerator pedal) by the engine controller erroneously
+0051AA	Signal (positional information) from the switching center is missing steering column
+0051AB	Signal (P-button) from the switching center steering column erroneously
+0051AC	Signal (identification transmitter connected) from the Car Access System error
+0051AD	Embassy (wheel speeds) from the DSC missing
+0051AE	Embassy (brake light switch) from the engine control implausible
+00CF07	Communication error: PT-CAN
+00CF14	Embassy of the motor control: Torque 1
+00CF15	Embassy of the motor control: Torque 2
+00CF16	Embassy of the motor control: Torque 3
+00CF17	Embassy of the motor controller: Engine Data
+00CF18	Embassy of the motor control: Fahrgeschwindigkeitsreglert
+00CF19	News of the DSC: wheel speed PT-CAN
+00CF1A	News of the DSC: Status DSC PT-CAN
+00CF1B	News of the DSC: speed PT-CAN
+00CF1C	News of the DSC: torque requirement
+00CF1D	News of the DSC: Status HDC
+00CF1E	News of the DSC: Radtoleranzabgleich
+00CF1F	News of the CAS: terminal status
+00CF20	News of the CAS: ZV and door status
+00CF21	Embassy of the instrument cluster: Mileage Range
+00CF22	Embassy of the instrument cluster: Outside temperature relative time
+00CF23	Embassy of the instrument cluster: Status COMBI
+00CF24	News of the parking brake (EMF): delay requirement
+00CF25	Message from the satellite seat driver (SSFA): seat occupancy Gurtkontakte
+00CF26	News of the Actice Cruise Control (ACC): torque requirement
+00CF27	News of the steering column switch cluster (SZL): Operation gear selector
+00CF28	News of the power module: Power Management Battery voltage
+00CF29	News of the trailer module: Status followers
+00CF2A	News of the center console switch (tractor): vehicle mode
+00CF2B	News of the longitudinal dynamics management (LDM): Request wheel torque drive train
+00CF2C	News of the transfer case: DXC1
+00FFFF	unknown fault

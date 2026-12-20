@@ -1,0 +1,79 @@
+00AB68	composite output short circuit or open line
+00AB69	ECU power supply error
+00AB70	Heater rear view camera
+00AB71	Saving active
+00AB72	not adjusted TV_r
+00AB73	not adjusted TV_l
+00AB74	not adjusted RV cam
+00AB75	data transfer TV_r
+00AB76	data transfer TV_l
+00AB77	data transfer SV_r
+00AB78	data transfer SV_l
+00AB79	data transfer RV
+00AB7A	sensor pixel error, TV_r
+00AB7B	sensor pixel error, TV_l
+00AB7C	sensor pixel errors SV_r
+00AB7D	sensor pixel error, SV_l
+00AB7E	sensor pixel error RV
+00AB7F	power failure, TV_r
+00AB80	power failure, TV_l
+00AB81	power failure, SV_r
+00AB82	power failure, SV_l
+00AB83	power failure, RV
+00AB84	thermal TV_L CAM
+00AB85	thermal TV_R CAM
+00AB86	thermal SV_L CAM
+00AB87	thermal SV_R CAM
+00AB88	over temperature RV CAM
+00AB89	TV_R not calibrated
+00AB8A	TV_L not calibrated
+00AB8B	RV not calibrated
+00AB8C	ECU: DSP SDRAM defect
+00AB8D	ECU: DSP programming error
+00AB8E	ECU: Flash module DSP do not match
+00AB8F	ECU temperature
+00AB90	ECU of internal voltage error
+00AB91	ECU host RAM defect
+00AB92	camera error, TV_R
+00AB93	camera error, TV_L
+00AB94	camera error, SV_R
+00AB95	camera error, SV_L
+00AB96	camera error, RV
+00AB97	top view right dirty camera
+00AB98	top view left dirty camera
+00AB99	right Side View camera dirty
+00AB9A	Side View left dirty camera
+00AB9B	Dirty rear view camera
+00AB9C	TV_R camera not recognised
+00AB9D	TV_L camera not recognised
+00AB9E	SV_R camera not recognised
+00AB9F	SV_L camera not recognised
+00ABA0	RV camera not recognised
+00CA84	CAN-bus line error
+00CA87	CAN-bus communication error
+00CA94	Lin bus error, TV_r
+00CA95	Lin bus error, TV_L
+00CA96	Lin bus error, SV_r
+00CA97	Lin bus error, SV_l
+00CA98	Lin bus error, RV
+00CA9A	K-CAN 328 h (relative time)
+00CA9B	K-CAN 330 h (mileage/reach)
+00CA9C	K-CAN 1A0h (speed vehicle)
+00CA9D	K-CAN 3A0h (vehicle status)
+00CA9E	K-CAN 21Ah (lamp status)
+00CA9F	K-CAN ID 387 h (operating switch SideView)
+00CAA0	K-CAN C4h (steering angle K-CAN)
+00CAA1	K-CAN 130Ah (terminals)
+00CAA2	K-CAN 2E4h (status trailer)
+00CAA3	K-CAN 314 h (status lights)
+00CAA4	K-CAN 304 h (State power)
+00CAA5	K-CAN 1A6h (road vehicle)
+00CAA6	K-CAN 2FCh (ZV and fold-out condition)
+00CAA7	K-CAN 36Dh distance measurement PDC
+00CAA8	K-CAN 2CAh outdoor temperature
+00CAA9	K-CAN 3B4h on-board power supply voltage value
+00CAAA	K-can ID 306h vehicle inclination
+00CAAB	K-CAN 3AFh status activation function parking
+00CAAC	K-CAN 377h status function PDC
+00CAAD	K-can ID 3B0h status speed backwards
+00FFFF	unknown place

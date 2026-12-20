@@ -1,0 +1,36 @@
+00652C	FDLM: Kurzschluss-Erkennung eine/beide Versorgungsleitung(en) gegen Ubatt
+00652D	FDLM: Unterbrechungs-Erkennung Lastkreis
+00652E	FTIV: Kurzschluss-Erkennung eine/beide Versorgungsleitung(en) gegen Ubatt
+00652F	FTIV: Unterbrechungs-Erkennung Lastkreis oder Kurzschluss-Erkennung Low-Side-Versorgungsleitung gegen GND
+006530	FRQK: Kurzschluss-Erkennung eine/beide Versorgungsleitung(en) gegen Ubatt
+006531	FRQK: Unterbrechung Signalkreis
+006532	FDLS: Kurzschluss-Erkennung Signalkreis oder Kurzschluss-Erkennung Signalleitung gegen Ubatt
+006533	FDLS: Unterbrechung Signalkreis oder Kurzschluss-Erkennung Signalleitung gegen GND
+006534	PT-S: LIN-P-Signal in unzul. Signalbereich (Errorbit)
+006535	PT-S: LIN-Clusterversorgung Kurzschluss-Erkennung High Side gegen Ubatt
+006536	PT-S: LIN-Clusterversorgung Kurzschluss-Erkennung HighSide Ltg. gegen GND
+006537	PT-S: Timeout LIN Kommunikation
+006538	ECU: CRC Fehler Codierdaten
+006539	FDLM: Kurzschluss-Erkennung eine/beide Versorgungsleitung(en) gegen GND
+00653C	FTIV: Kurzschluss-Erkennung High-Side-Versorgungsleitung gegen GND
+00653D	FDLS: Kurzschluss-Erkennung positive Versorgungsleitung gegen Ubatt
+00653E	FDLS: Kurzschluss-Erkennung positive Versorgungsleitung gegen GND
+006540	FNCT: Feststellung schlagartiger Druckabfall
+006541	FRQK: Taster-Betankungsanforderung klemmt
+006542	FNCT: kein Tank-Druckabbau nach Ventilloffnung moglich
+006543	FNCT: Plausibilisierung Tankklappenstatus fehlgeschlagen
+006544	FRQK: Taster-Betatigungsstatus unbestimmt
+006550	FDLS: Signalwert out of range
+006551	FRQK: Kurzschluss-Erkennung Signalkreis oder Kurzschluss-Erkennung High-Side-Versorgungsleitung gegen GND
+006552	FRQK: Signalwert out of range
+006553	PT-S: Maximaler Versorgungs-Strom uberschritten
+006557	PT-S: Typ bzw. Ausfuhrung entspricht nicht der Sollvorgabe
+006560	FNCT: Tanksystem gestort
+006561	FNCT: Tanksystem gestort (Notbetankung)
+006566	PT-S: LIN Formatfehler
+006567	PT-S: LIN-T-Signal in unzul. Signalbereich (Errorbit)
+00656A	FTIV: Kurzschluss Lastkreis
+00656B	FDLM: Kurzschluss Lastkreis
+00D047	CAN: Bus Off Fehler
+00D054	CAN: timout - Uberwachung CAN - Signal
+00FFFF	unbekannter Fehlerort

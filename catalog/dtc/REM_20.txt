@@ -1,0 +1,400 @@
+027200	Energiesparmode aktiv
+02FF72	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
+030100	FH FAH, Relais Offnen, fehlende Ausgangsspannung: Relaiskleber oder Sicherung defekt oder Kurzschluss nach Masse
+030101	FH FAH, Relais Schliessen, keine Ausgangsspannung: Relaiskleber oder Sicherung defekt oder Kurzschluss nach Masse
+030102	FH FAH, Relais Offnen: Kurzschluss nach Ubatt oder Relaiskleber
+030103	FH FAH, Relais Schliessen: Kurzschluss nach Ubatt oder Relaiskleber
+030105	FH FAH, Hallelement A: Hallelement defekt oder Leitungsunterbrechung
+030106	FH FAH, Hallelement B: Hallelement defekt oder Leitungsunterbrechung
+030107	FH FAH, Hallelement A und Hallelement B : Hallelement defekt oder Leitungsunterbrechung
+03010A	FH FAH: Hallelement A: Kurzschluss nach Masse
+03010B	FH FAH, Hallelement B: Kurzschluss nach Masse
+03010C	FH FAH, Hallelement A: Kurzschluss nach Ubatt
+03010D	FH FAH, Hallelement B: Kurzschluss nach Ubatt
+03010E	FH FAH, Hallelement A: Leitungsunterbrechung
+03010F	FH FAH, Hallelement B: Leitungsunterbrechung
+030110	FH FAH, Hallelemente zeigen falsche Drehrichtung: Verpolung Stecker oder Kabelbaum
+030112	FH FAH: Timeout Ansteuerung, keine Blockerkennung
+030114	FH FAH: Position fehlerhaft, Normierungsverlust
+030115	FH FAH: ungultige Kennlinie, keine Normierung vorhanden
+030116	FH FAH: Motortemperatur 90 Prozent Schwelle uberschritten
+030117	FH FAH: Motorlauf wegen Ubertemperatur unterbrochen
+030118	FH FAH: Kein Motorstart wegen Uberspannung/Unterspannung
+030119	FH FAH: ungultige Codierung
+03011C	FH FAH: Keine Initialisierung aufgrund ungultiger Randbedingungen
+03011D	FH FAH: Abschaltung Hallvorsorgung wegen Uberspannung
+03011E	FH FAH: fehlende Eingangsspannung am Relais: Sicherung defekt oder Kurzschluss nach Masse
+030120	FH FAH: System ist nicht normiert
+030130	Fensterheber Fahrer hinten, Taster: Kurzschluss nach Masse
+030131	Fensterheber Fahrer hinten, Taster: Taster hangt
+030180	FH BFH, Relais Offnen, fehlende Ausgangsspannung: Relaiskleber oder Sicherung defekt oder Kurzschluss nach Masse
+030181	FH BFH, Relais Schliessen, keine Ausgangsspannung: Relaiskleber oder Sicherung defekt oder Kurzschluss nach Masse
+030182	FH BFH, Relais Offnen: Kurzschluss nach Ubatt oder Relaiskleber
+030183	FH BFH, Relais Schliessen: Kurzschluss nach Ubatt oder Relaiskleber
+030185	FH BFH, Hallelement A: Hallelement defekt oder Leitungsunterbrechung
+030186	FH BFH, Hallelement B: Hallelement defekt oder Leitungsunterbrechung
+030187	FH BFH, Hallelemente A und B: Motoreinheit defekt oder Leitungsunterbrechung
+03018A	FH BFH: Hallelement A: Kurzschluss nach Masse
+03018B	FH BFH, Hallelement B: Kurzschluss nach Masse
+03018C	FH BFH, Hallelement A: Kurzschluss nach Ubatt
+03018D	FH BFH, Hallelement B: Kurzschluss nach Ubatt
+03018E	FH BFH, Hallelement A: Leitungsunterbrechung
+03018F	FH BFH, Hallelement B: Leitungsunterbrechung
+030190	FH BFH, Hallelemente zeigen falsche Drehrichtung: Verpolung Stecker oder Kabelbaum
+030192	FH BFH: Timeout Ansteuerung, keine Blockerkennung
+030194	FH BFH: Position fehlerhaft, Normierungsverlust
+030195	FH BFH: ungultige Kennlinie, keine Normierung vorhanden
+030196	FH BFH: Motortemperatur 90 Prozent Schwelle uberschritten
+030197	FH BFH: Motorlauf wegen Ubertemperatur unterbrochen
+030198	FH BFH: Kein Motorstart wegen Uberspannung/Unterspannung
+030199	FH BFH: ungultige Codierung
+03019C	FH BFH: Keine Initialisierung aufgrund ungultiger Randbedingungen
+03019D	FH BFH: Abschaltung Hallvorsorgung wegen Uberspannung
+03019E	FH BFH: fehlende Eingangsspannung am Relais: Sicherung defekt oder Kurzschluss nach Masse
+0301A0	FH BFH: System ist nicht normiert
+0301B0	Fensterheber Beifahrer hinten, Taster: Kurzschluss nach Masse
+0301B1	Fensterheber Beifahrer hinten, Taster: Taster hangt
+803190	Interner Steuergeratefehler: ASIC-Fehler
+8031D2	Sensorversorgungsspannung zu niedrig
+8031D3	Sensorversorgungsspannung zu hoch
+8031D4	Sensorversorgungsspannung: Kurzschluss nach Minus
+8031D5	Sensorversorgungsspannung: Kurzschluss nach Plus
+8031D6	Interner Steuergeratefehler: SPI Kommunikation zu ASIC fehlerhaft
+8031D7	Interner Steuergeratefehler SPI-Kommunikation ASIC Prozessor fehlerhaft
+8031D8	Interner REM-Fehler (zyklische Aufruf nicht im definierten Zeitraster)
+8031D9	Bordspannung zu niedrig
+8031DA	Bordspannung zu hoch
+803209	Ultraschallsensor hinten Aussen links, Signalleitung: Kurzschluss nach Plus
+80320B	Ultraschallsensor hinten Aussen links: Ausschwingzeit zu kurz
+80320D	Ultraschallsensor hinten Aussen links: Sensor antwortet nicht
+80320E	Ultraschallsensor hinten Aussen links: Programmierung fehlerhaft
+80320F	Ultraschallsensor hinten Mitte links, Signalleitung: Kurzschluss nach Plus
+803211	Ultraschallsensor hinten Mitte links: Ausschwingzeit zu kurz
+803213	Ultraschallsensor hinten Mitte links: Sensor antwortet nicht
+803214	Ultraschallsensor hinten Mitte links: Programmierung fehlerhaft
+803215	Ultraschallsensor hinten Mitte rechts, Signalleitung: Kurzschluss nach Plus
+803217	Ultraschallsensor hinten Mitte rechts: Ausschwingzeit zu kurz
+803219	Ultraschallsensor hinten Mitte rechts: Sensor antwortet nicht
+80321A	Ultraschallsensor hinten Mitte rechts: Programmierung fehlerhaft
+80321B	Ultraschallsensor hinten Aussen rechts, Signalleitung: Kurzschluss nach Plus
+80321D	Ultraschallsensor hinten Aussen rechts: Ausschwingzeit zu kurz
+80321F	Ultraschallsensor hinten Aussen rechts: Sensor antwortet nicht
+803220	Ultraschallsensor hinten Aussen rechts: Programmierung fehlerhaft
+80322D	Ultraschallsensor vorn Aussen links, Signalleitung: Kurzschluss nach Plus
+80322F	Ultraschallsensor vorn Aussen links: Ausschwingzeit zu kurz
+803231	Ultraschallsensor vorn Aussen links: Sensor antwortet nicht
+803232	Ultraschallsensor vorn Aussen links: Programmierung fehlerhaft
+803233	Ultraschallsensor vorn Mitte links, Signalleitung: Kurzschluss nach Plus
+803235	Ultraschallsensor vorn Mitte links: Ausschwingzeit zu kurz
+803237	Ultraschallsensor vorn Mitte links: Sensor antwortet nicht
+803238	Ultraschallsensor vorn Mitte links: Programmierung fehlerhaft
+803239	Ultraschallsensor vorn Mitte rechts, Signalleitung: Kurzschluss nach Plus
+80323B	Ultraschallsensor vorn Mitte rechts: Ausschwingzeit zu kurz
+80323D	Ultraschallsensor vorn Mitte rechts: Sensor antwortet nicht
+80323E	Ultraschallsensor vorn Mitte rechts: Programmierung fehlerhaft
+80323F	Ultraschallsensor vorn Aussen rechts, Signalleitung: Kurzschluss nach Plus
+803241	Ultraschallsensor vorn Aussen rechts: Ausschwingzeit zu kurz
+803243	Ultraschallsensor vorn Aussen rechts: Sensor antwortet nicht
+803244	Ultraschallsensor vorn Aussen rechts: Programmierung fehlerhaft
+803271	Akustische Abstandswarnung nicht moglich
+803280	PDC nicht aktivierbar
+803281	TVC nicht aktivierbar
+803282	RVC nicht aktivierbar
+803283	PMA nicht aktivierbar
+803294	PDC aktiv ohne Aktivierung
+803295	TVC aktiv ohne Aktivierung
+803296	RVC aktiv ohne Aktivierung
+803297	PMA aktiv ohne Aktivierung
+8032B0	Ultraschallsensor hinten Aussen links, Leitung: Unterbrechung
+8032B1	Ultraschallsensor hinten Aussen links, Signalleitung: Kurzschluss nach Minus
+8032B2	Ultraschallsensor hinten Aussen links: Ausschwingzeit zu lang
+8032B3	Ultraschallsensor hinten Aussen links: Interner Sensorabgleich nicht moglich
+8032B4	Ultraschallsensor hinten Aussen links: Falscher Sensortyp verbaut
+8032B5	Ultraschallsensor hinten Aussen links: Akustische oder elektromagnetische Storung
+8032B6	Ultraschallsensor hinten Aussen links: Nebenschluss Datenleitung (Signalpegel n,i.O.)
+8032B8	Ultraschallsensor hinten Mitte links, Leitung: Unterbrechung
+8032B9	Ultraschallsensor hinten Mitte links, Signalleitung: Kurzschluss nach Minus
+8032BA	Ultraschallsensor hinten Mitte links: Ausschwingzeit zu lang
+8032BB	Ultraschallsensor hinten Mitte links: Interner Sensorabgleich nicht moglich
+8032BC	Ultraschallsensor hinten Mitte links: Falscher Sensortyp verbaut
+8032BD	Ultraschallsensor hinten Mitte links: Akustische oder elektromagnetische Storung
+8032BE	Ultraschallsensor hinten Mitte links: Nebenschluss Datenleitung (Signalpegel n.i.O.)
+8032C0	Ultraschallsensor hinten Mitte rechts, Leitung: Unterbrechung
+8032C1	Ultraschallsensor hinten Mitte rechts, Signalleitung: Kurzschluss nach Minus
+8032C2	Ultraschallsensor hinten Mitte rechts: Ausschwingzeit zu lang
+8032C3	Ultraschallsensor hinten Mitte rechts: Interner Sensorabgleich nicht moglich
+8032C4	Ultraschallsensor hinten Mitte rechts: Falscher Sensortyp verbaut
+8032C5	Ultraschallsensor hinten Mitte rechts: Akustische oder elektromagnetische Storung
+8032C6	Ultraschallsensor hinten Mitte rechts: Nebenschluss Datenleitung (Signalpegel n.i.O.)
+8032C8	Ultraschallsensor hinten Aussen rechts, Leitung: Unterbrechung
+8032C9	Ultraschallsensor hinten Aussen rechts, Signalleitung: Kurzschluss nach Minus
+8032CA	Ultraschallsensor hinten Aussen rechts: Ausschwingzeit zu lang
+8032CB	Ultraschallsensor hinten Aussen rechts: Interner Sensorabgleich nicht moglich
+8032CC	Ultraschallsensor hinten Aussen rechts: Falscher Sensortyp verbaut
+8032CD	Ultraschallsensor hinten Aussen rechts: Akustische oder elektromagnetische Storung
+8032CE	Ultraschallsensor hinten Aussen rechts: Nebenschluss Datenleitung (Signalpegel n.i.O.)
+8032D0	Ultraschallsensor vorn Aussen links, Leitung: Unterbrechung
+8032D1	Ultraschallsensor vorn Aussen links, Signalleitung: Kurzschluss nach Minus
+8032D2	Ultraschallsensor vorn Aussen links: Ausschwingzeit zu lang
+8032D3	Ultraschallsensor vorn Aussen links: Interner Sensorabgleich nicht moglich
+8032D4	Ultraschallsensor vorn Aussen links: Falscher Sensortyp verbaut
+8032D5	Ultraschallsensor vorn Aussen links: Akustische oder elektromagnetische Storung
+8032D6	Ultraschallsensor vorn Aussen links: Nebenschluss Datenleitung (Signalpegel n.i.O.)
+8032D8	Ultraschallsensor vorn Mitte links, Leitung: Unterbrechung
+8032D9	Ultraschallsensor vorn Mitte links, Signalleitung: Kurzschluss nach Minus
+8032DA	Ultraschallsensor vorn Mitte links: Ausschwingzeit zu lang
+8032DB	Ultraschallsensor vorn Mitte links: Interner Sensorabgleich nicht moglich
+8032DC	Ultraschallsensor vorn Mitte links: Falscher Sensortyp verbaut
+8032DD	Ultraschallsensor vorn Mitte links: Akustische oder elektromagnetische Storung
+8032DE	Ultraschallsensor vorn Mitte links: Nebenschluss Datenleitung (Signalpegel n.i.O.)
+8032E0	Ultraschallsensor vorn Mitte rechts, Leitung: Unterbrechung
+8032E1	Ultraschallsensor vorn Mitte rechts, Signalleitung: Kurzschluss nach Minus
+8032E2	Ultraschallsensor vorn Mitte rechts: Ausschwingzeit zu lang
+8032E3	Ultraschallsensor vorn Mitte rechts: Interner Sensorabgleich nicht moglich
+8032E4	Ultraschallsensor vorn Mitte rechts: Falscher Sensortyp verbaut
+8032E5	Ultraschallsensor vorn Mitte rechts: Akustische oder elektromagnetische Storung
+8032E6	Ultraschallsensor vorn Mitte rechts: Nebenschluss Datenleitung (Signalpegel n.i.O.)
+8032E8	Ultraschallsensor vorn Aussen rechts, Leitung: Unterbrechung
+8032E9	Ultraschallsensor vorn Aussen rechts, Signalleitung: Kurzschluss nach Minus
+8032EA	Ultraschallsensor vorn Aussen rechts: Ausschwingzeit zu lang
+8032EB	Ultraschallsensor vorn Aussen rechts: Interner Sensorabgleich nicht moglich
+8032EC	Ultraschallsensor vorn Aussen rechts: Falscher Sensortyp verbaut
+8032ED	Ultraschallsensor vorn Aussen rechts: Akustische oder elektromagnetische Storung
+8032EE	Ultraschallsensor vorn Aussen rechts: Nebenschluss Datenleitung (Signalpegel n.i.O.)
+804805	Interner Steuergeraetefehler Software
+804811	Versorgungsunterspannung 8V5
+804812	Versorgungsuberspannung 16V5
+804813	Versorgungsspannung Klemme 30L1 fehlt
+804814	Versorgungsspannung Klemme 30L2 fehlt
+804815	SBC Resetleitung Kurschluss nach GND bzw. Vcc
+804816	SBC Temperatur-Vorwarnung
+804817	SBC Spannungsversorgung VCC2 Ubertemperatur
+804819	SBC Spannungsversorgung VCC3 Uberlast
+80481B	LIN1 Kurzschluss nach Vbat oder GND oder Timeout
+80481C	LIN2 Kurzschluss nach Vbat oder GND oder Timeout
+804820	CPU Main defekt
+80482E	Falsche HW-Variante
+804833	ZSG Spielschutz: weckfahige Eingange gesperrt
+804840	ZV-Antrieb Heckklappe (MERHK): Heckklappenkontakt defekt
+804841	ZV-Antrieb Heckscheibe (MERHS): Heckscheibenkontakt defekt
+804842	Vorrastkontakt (VRK) der Soft-Close-Automatik(SCA): Kurzschluss Batteriespannung oder Leitungsunterbrechung oder Soft-Close-Automatik klemmt oder Heckklappenkontakt defekt
+804843	ZV-Antrieb Heckklappe (MERHK): Kurzschluss nach Masse
+804844	ZV-Antrieb Heckklappe (MERHK): Leitungsunterbrechung oder Kurzschluss nach Batteriespannung
+804845	ZV-Antrieb Heckscheibe (MERHS): Kurzschluss nach Masse
+804846	ZV-Antrieb Heckscheibe (MERHS): Leitungsunterbrechung oder Kurzschluss nach Batteriespannung
+804849	ZV-Antrieb Heckklappe (MERHK) oder Heckscheibe (MERHS): Dauerhafte Deaktiverung aufgrund maximaler Anzahl Kurzschlusse gegen Masse
+80484A	Taster Heckklappe Aussen (T_HKL_S): Dauerbetatigung
+80484B	Taster Heckscheibe (TOEHS): Dauerbetatigung
+80484C	Vorrastkontakt (VRK) der Soft-Close-Automatik(SCA): Kurzschluss Masse oder Soft-Close-Automatik klemmt oder Heckklappenkontakt defekt
+804860	Ausgang BFD_L hat Kurzschluss
+804861	Ausgang BFD_R hat Kurzschluss
+804862	Ausgang BL_L hat Kurzschluss
+804863	Ausgang BL_M hat Kurzschluss
+804864	Ausgang BL_R hat Kurzschluss
+804865	Ausgang FRA_H_L hat Kurzschluss
+804866	Ausgang FRA_H_R hat Kurzschluss
+804867	Ausgang KZL hat Kurzschluss
+804868	Ausgang NSL_L hat Kurzschluss
+804869	Ausgang NSL_R hat Kurzschluss
+80486A	Ausgang RFS_L hat Kurzschluss
+80486B	Ausgang RFS_R hat Kurzschluss
+80486C	Ausgang SL_L hat Kurzschluss
+80486D	Ausgang SL_2_L hat Kurzschluss
+80486E	Ausgang SL_R hat Kurzschluss
+80486F	Ausgang SL_2_R hat Kurzschluss
+804870	Ausgang BFD_L defekt
+804871	Ausgang BFD_R defekt
+804872	Ausgang BL_L defekt
+804873	Ausgang BL_M defekt
+804874	Ausgang BL_R defekt
+804875	Ein oder mehrere Ausgange haben Anzahl zulassiger Kurzschlusszyklen (Codierbar) uberschritten
+804876	Ausgang FRA_H_L defekt
+804877	Ausgang FRA_H_R defekt
+804878	Ausgang KZL defekt
+80487F	Ausgang NSL_L defekt
+804880	Ausgang NSL_R defekt
+804881	Ausgang RFS_L defekt
+804882	Ausgang RFS_R defekt
+804883	Ausgang SL_L defekt
+804884	Ausgang SL_2_L defekt
+804885	Ausgang SL_R defekt
+804886	Ausgang SL_2_R defekt
+804887	Leuchten Spannungsschutz Aktiv
+804890	Blinkerplausibilisierung fehlgeschlagen: Funktion deaktiviert
+804892	Bremslichtschalter-Information unplausibel
+80489B	Kodierung: Parameter Uberspannungsschutz unplausibel
+80489C	Kodierung: Parameter DualSpannung unplausibel
+80489D	Kodierung: Lampenmapping unplausibel
+80489E	Kodierung: Parameter Lampenausgange unplausibel
+80489F	Kodierung: Lampenmapping fehlgeschlagen
+8048A0	Heckwischer, Relais: Kurzschluss nach Masse oder Relais schaltet nicht
+8048A1	Heckwischer, Relais: Relaiskleber
+8048A3	Heckwischer defekt oder Wischer Rucksetzkontakt schaltet nicht ein (Heckwischer Blockiert)
+8048C0	Heckscheibenheizung, Relais: Kurzschluss nach Masse oder Sicherung defekt
+8048C1	Heckscheibenheizung, Relais: Leitung zum Relais unterbrochen oder Kurzschluss nach Plus
+8048C2	Heckscheibenheizung: Verbrauchsreduzierung oder Abschaltung wegen Ubertemperatur
+8048D2	Sitzheizung Schalter Mittelkonsole hinten links (LIN): EEPROM Fehler
+8048D4	Sitzheizung Schalter Mittelkonsole hinten links (LIN): Uberlastung PWM
+8048D5	Sitzheizung Schalter Mittelkonsole hinten links (LIN): Taster hangt
+8048DA	Sitzheizung Schalter Mittelkonsole hinten rechts (LIN): EEPROM Fehler
+8048DC	Sitzheizung Schalter Mittelkonsole hinten rechts (LIN): Uberlastung PWM
+8048DD	Sitzheizung Schalter Mittelkonsole hinten rechts (LIN): Taster hangt
+8048E0	Sitzheizung BF hinten (LIN), Heizmatte Kissen: Kurzschluss nach Masse
+8048E1	Sitzheizung BF hinten (LIN), Heizmatte Kissen: Leitungsbruch oder Kurzschluss nach Plus
+8048E2	Sitzheizung BF hinten (LIN), Heizmatte Lehne: Kurzschluss nach Masse
+8048E3	Sitzheizung BF hinten (LIN), Heizmatte Lehne: Leitungsbruch oder Kurzschluss nach Plus
+8048E4	Sitzheizung BF hinten (LIN), Leiterplatte Temperatur: Temperatur zu hoch
+8048E5	Sitzheizung BF hinten (LIN), Temperatursensor Kissen Kurzschluss
+8048E6	Sitzheizung BF hinten (LIN), Temperatursensor Kissen Leitungsbruch
+8048E7	Sitzheizung BF hinten (LIN), Temperatursensor Kissen unplausibles Signal
+8048E8	Sitzheizung BF hinten (LIN), Temperatursensor Lehne Kurzschluss
+8048E9	Sitzheizung BF hinten (LIN), Temperatursensor Lehne Leitungsbruch
+8048EA	Sitzheizung BF hinten (LIN), Temperatursensor Lehne unplausibles Signal
+8048EB	Sitzheizung BF hinten (LIN): Uberspannung erkannt
+8048EC	Sitzheizung BF hinten (LIN): Unterspannung erkannt
+8048ED	Sitzheizung BF hinten (LIN): Interner Steuergeratefehler
+8048EE	Sitzheizung BF hinten (LIN): Kurzschluss nach Plus oder Relais klebt
+8048EF	Sitzheizung BF hinten (LIN): Leiterplatte Temperatur: Messung defekt
+8048F0	Sitzheizung FA hinten (LIN), Heizmatte Kissen: Kurzschluss nach Masse
+8048F1	Sitzheizung FA hinten (LIN), Heizmatte Kissen: Leitungsbruch oder Kurzschluss nach Plus
+8048F2	Sitzheizung FA hinten (LIN), Heizmatte Lehne: Kurzschluss nach Masse
+8048F3	Sitzheizung FA hinten (LIN), Heizmatte Lehne: Leitungsbruch oder Kurzschluss nach Plus
+8048F4	Sitzheizung FA hinten (LIN), Leiterplatte Temperatur: Temperatur zu hoch
+8048F5	Sitzheizung FA hinten (LIN), Temperatursensor Kissen Kurzschluss
+8048F6	Sitzheizung FA hinten (LIN), Temperatursensor Kissen Leitungsbruch
+8048F7	Sitzheizung FA hinten (LIN), Temperatursensor Kissen unplausibles Signal
+8048F8	Sitzheizung FA hinten (LIN), Temperatursensor Lehne Kurzschluss
+8048F9	Sitzheizung FA hinten (LIN), Temperatursensor Lehne Leitungsbruch
+8048FA	Sitzheizung FA hinten (LIN), Temperatursensor Lehne unplausibles Signal
+8048FB	Sitzheizung FA hinten (LIN): Uberspannung erkannt
+8048FC	Sitzheizung FA hinten (LIN): Unterspannung erkannt
+8048FD	Sitzheizung FA hinten (LIN): Interner Steuergeratefehler
+8048FE	Sitzheizung FA hinten (LIN): Kurzschluss nach Plus oder Relais klebt
+8048FF	Sitzheizung FA hinten (LIN): Leiterplatte Temperatur: Messung defekt
+804900	Sitzheizung BF (LIN), Heizmatte Kissen: Kurzschluss nach Masse
+804901	Sitzheizung BF (LIN), Heizmatte Kissen: Leitungsbruch oder Kurzschluss nach Plus
+804902	Sitzheizung BF (LIN), Heizmatte Lehne: Kurzschluss nach Masse
+804903	Sitzheizung BF (LIN), Heizmatte Lehne: Leitungsbruch oder Kurzschluss nach Plus
+804904	Sitzheizung BF (LIN), Leiterplatte Temperatur: Temperatur zu hoch
+804905	Sitzheizung BF (LIN), Temperatursensor Kissen Kurzschluss
+804906	Sitzheizung BF (LIN), Temperatursensor Kissen Leitungsbruch
+804907	Sitzheizung BF (LIN), Temperatursensor Kissen unplausibles Signal
+804908	Sitzheizung BF (LIN), Temperatursensor Lehne Kurzschluss
+804909	Sitzheizung BF (LIN), Temperatursensor Lehne Leitungsbruch
+80490A	Sitzheizung BF (LIN), Temperatursensor Lehne unplausibles Signal
+80490B	Sitzheizung BF (LIN): Uberspannung erkannt
+80490C	Sitzheizung BF (LIN): Unterspannung erkannt
+80490D	Sitzheizung BF (LIN): Interner Steuergeratefehler
+80490E	Sitzheizung BF (LIN): Kurzschluss nach Plus oder Relais klebt
+80490F	Sitzheizung BF (LIN): Leiterplatte Temperatur: Messung defekt
+804910	Sitzheizung FA (LIN), Heizmatte Kissen: Kurzschluss nach Masse
+804911	Sitzheizung FA (LIN), Heizmatte Kissen: Leitungsbruch oder Kurzschluss nach Plus
+804912	Sitzheizung FA (LIN), Heizmatte Lehne: Kurzschluss nach Masse
+804913	Sitzheizung FA (LIN), Heizmatte Lehne: Leitungsbruch oder Kurzschluss nach Plus
+804914	Sitzheizung FA (LIN), Leiterplatte Temperatur: Temperatur zu hoch
+804915	Sitzheizung FA (LIN), Temperatursensor Kissen Kurzschluss
+804916	Sitzheizung FA (LIN), Temperatursensor Kissen Leitungsbruch
+804917	Sitzheizung FA (LIN), Temperatursensor Kissen unplausibles Signal
+804918	Sitzheizung FA (LIN), Temperatursensor Lehne Kurzschluss
+804919	Sitzheizung FA (LIN), Temperatursensor Lehne Leitungsbruch
+80491A	Sitzheizung FA (LIN), Temperatursensor Lehne unplausibles Signal
+80491B	Sitzheizung FA (LIN): Uberspannung erkannt
+80491C	Sitzheizung FA (LIN): Unterspannung erkannt
+80491D	Sitzheizung FA (LIN): Interner Steuergeratefehler
+80491E	Sitzheizung FA (LIN): Kurzschluss nach Plus oder Relais klebt
+80491F	Sitzheizung FA (LIN): Leiterplatte Temperatur: Messung defekt
+804943	Sonnenrollo, Heck: Leitungsunterbrechung
+804945	Sonnenrollo Heck Relais: Relais angeklebt
+804947	Sonnenrollo, Heck Leitung auf: Kurzschluss nach Masse oder Sicherung defekt
+804948	Sonnenrollo, Heck Leitung zu: Kurzschluss nach Masse oder Sicherung defekt
+804949	Sonnenrollo, Heck Leitung auf: Uberlast
+80494A	Sonnenrollo, Heck Leitung zu: Uberlast
+804950	Tanksensor links: Kurzschluss nach Masse
+804951	Tanksensor links: Kurzschluss nach Plus oder Leitungsunterbrechung
+804952	Tanksensor links: Signal ungultig
+804953	Tanksensor rechts: Kurzschluss nach Masse
+804954	Tanksensor rechts: Kurzschluss nach Plus oder Leitungsunterbrechung
+804955	Tanksensor rechts: Signal ungultig
+804970	Gurtzubringer (LIN), FA: Unterspannung erkannt
+804971	Gurtzubringer (LIN), FA: Uberspannung erkannt
+804972	Gurtzubringer (LIN), FA: Motor defekt
+804973	Gurtzubringer (LIN), FA: Kraftbegrenzung deaktiviert
+804974	Gurtzubringer (LIN), FA: EEPROM Fehler
+804980	Gurtzubringer (LIN), BF: Unterspannung erkannt
+804981	Gurtzubringer (LIN), BF: Uberspannung erkannt
+804982	Gurtzubringer (LIN), BF: Motor defekt
+804983	Gurtzubringer (LIN), BF: Kraftbegrenzung deaktiviert
+804984	Gurtzubringer (LIN), BF: EEPROM Fehler
+804988	Gurtzubringer (LIN), BF: Hallsensor defekt
+804989	Gurtzubringer (LIN), FA: Hallsensor defekt
+80498A	Gurtzubringer (LIN), BF: Endlagenschalter defekt
+80498B	Gurtzubringer (LIN), FA: Endlagenschalter defekt
+8049E0	Codierung: Steuergerat ist nicht codiert
+8049E1	Codierung: Fehler bei Codierung aufgetreten
+8049E2	Codierung: Signatur fur Daten ungultig
+8049E3	Codierung: Codierung passt nicht zum Fahrzeug
+8049E4	Codierung: Unplausible Daten wahrend Transaktion
+E58468	BODY-CAN Control Module Bus OFF
+E58BFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
+E58C0C	Gurtzubringer (LIN), BF: Nicht erwarteter LIN-Slave
+E58C0E	Gurtzubringer (LIN), FA: Nicht erwarteter LIN-Slave
+E58C10	Gurtzubringer (LIN), BF: Fehlender LIN-Slave
+E58C13	Gurtzubringer (LIN), FA: Fehlender LIN-Slave
+E58C15	Sitzverstellschalter Fernbedienung BFS (LIN): Interner Fehler
+E58C17	Sitzverstellschalter Fernbedienung BFS (LIN): Fehlender LIN-Slave
+E58C18	Sitzverstellschalter Fernbedienung BFS (LIN): nicht erwarteter LIN-Slave
+E58C19	Sitzverstellschalter Fernbedienung BFS (LIN): Taster hangt
+E58C1E	LIN Master A: Kurzschluss
+E58C3E	LIN Master B: Kurzschluss
+E58C43	Sitzheizung BF hinten (LIN): Fehlender LIN-Slave
+E58C44	Sitzheizung BF hinten (LIN): Nicht erwarteter LIN-Slave
+E58C45	Sitzheizung FA hinten (LIN): Fehlender LIN-Slave
+E58C46	Sitzheizung FA hinten (LIN): Nicht erwarteter LIN-Slave
+E58C47	Sitzheizung BF (LIN): Fehlender LIN-Slave
+E58C48	Sitzheizung BF (LIN): Nicht erwarteter LIN-Slave
+E58C49	Sitzheizung FA (LIN): Fehlender LIN-Slave
+E58C4A	Sitzheizung FA (LIN): Nicht erwarteter LIN-Slave
+E58C4C	Sitzheizung Schalter Mittelkonsole hinten links (LIN): Fehlender LIN-Slave
+E58C4D	Sitzheizung Schalter Mittelkonsole hinten links (LIN): Nicht erwarteter LIN-Slave
+E58C4F	Sitzheizung Schalter Mittelkonsole hinten rechts (LIN): Fehlender LIN-Slave
+E58C50	Sitzheizung Schalter Mittelkonsole hinten rechts (LIN): Nicht erwarteter LIN-Slave
+E59402	CAN-Botschaft, Aussentemperatur (A_TEMP): Fehlt
+E59406	CAN-Botschaft, Bedienung Taster Parken (OP_PUBU_PKG): Fehlt
+E59408	CAN-Botschaft, Blinken (BLINKEN): Fehlt
+E5940A	CAN-Botschaft, Blinkrichtung (FLSDIR): Fehlt oder CRC-Fehler
+E5940E	CAN-Botschaft, Daten Antriebsstrang 2 (DT_PT_2): Fehlt
+E59410	CAN-Botschaft, Blinkrichtung (FLSDIR): Alive
+E59411	CAN-Botschaft, Dimmung (DIMMUNG): Fehlt
+E59419	CAN-Botschaft, Geschwindigkeit Fahrzeug (V_VEH): Fehlt oder CRC-Fehler
+E5941B	CAN-Botschaft, Geschwindigkeit Fahrzeug (V_VEH): Alive
+E5941C	CAN-Botschaft, Geschwindigkeit Fahrzeug (V_VEH): Qualifierwert
+E5941D	CAN-Botschaft, Kilometerstand Reichweite (KILOMETERSTAND): Fehlt
+E5941F	CAN-Botschaft, Klemmen (KLEMMEN): Fehlt oder CRC-Fehler
+E59420	CAN-Botschaft, Klemmen (KLEMMEN): Alive
+E59435	CAN-Botschaft, Powermanagement Verbrauchersteuerung (POWERMGMT_CTR_COS): Fehlt
+E59437	CAN-Botschaft, Relativzeit (RELATIVZEIT): Fehlt
+E59439	CAN-Botschaft, Status Anhaenger (STAT_ANHAENGER): Fehlt
+E5943D	CAN-Botschaft, Status Gang Rueckwaerts (STAT_GANG_RUECKWAERTS): Fehlt
+E5943F	CAN-Botschaft, Status Gurt Kontakt Sitzbelegung (ST_BLT_CT_SOCCU): Fehlt
+E59441	CAN-Botschaft, Status Klima Front Bedienteil (STAT_KLIMA_BEDIENTEIL): Fehlt
+E59445	CAN-Botschaft, Status Parkassistent (ST_PMA): Fehlt
+E59449	CAN-Botschaft, Status Qualifier Rear-View (ST_QU_RV): Fehlt
+E5944D	CAN-Botschaft, Status Qualifier Top-View (ST_QU_TVIEW): Fehlt
+E59451	CAN-Botschaft, Status Stabilisierung DSC (ST_STAB_DSC): Fehlt oder CRC-Fehler
+E59453	CAN-Botschaft, Status Stabilisierung DSC (ST_STAB_DSC): Alive
+E59458	CAN-Botschaft, Steuerung FH SHD Zentrale (Komfort) (CTR_FH_SHD_ZENTRALE): Fehlt
+E5945A	CAN-Botschaft, Steuerung Licht Aussen (CTR_LP_EX): Fehlt oder CRC-Fehler
+E5945C	CAN-Botschaft, Steuerung Licht Aussen (CTR_LP_EX): Alive
+E5945D	CAN-Botschaft, Steuerung Wischer Heck (CTR_WI_REAR): Fehlt
+E59460	CAN-Botschaft, Steuerung Zentralverriegelung (CTR_ZV): Fehlt
+E59464	CAN-Botschaft, Wegstrecke Fahrzeug (MILE_VEH): Fehlt
+E59466	CAN-Botschaft, ZV und Klappenzustand (STAT_ZV_KLAPPEN): Fehlt
+E59469	CAN-Botschaft, Status Cabrio Dach (ST_CABRF): Fehlt
+E59470	CAN-Botschaft, Status Qualifier Rear-View (ST_QU_RV); Alive
+E59471	CAN-Botschaft, Status Qualifier Rear-View (ST_QU_RV); CRC-Fehler
+E59473	CAN-Botschaft, Status Qualifier Top-View (ST_QU_TVIEW); Alive
+E59474	CAN-Botschaft, Status Qualifier Top-View (ST_QU_TVIEW); CRC-Fehler
+E59497	CAN-Botschaft, Status Precrash Master (ST_PCSH_MST): Timeout
+E59598	CAN-Botschaft, Status Precrash Master (ST_PCSH_MST): CRC-Fehler
+E5959B	CAN-Botschaft, Steuerung Crash (CTR_CR): Fehlt
+FFFFFF	unbekannter Fehlerort

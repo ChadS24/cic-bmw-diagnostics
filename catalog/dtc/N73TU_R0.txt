@@ -1,0 +1,256 @@
+000000	0000 FehlerOrt nicht bedatet
+0029CC	CDKMD 0x29CC - Verbrennungsaussetzer, mehrere Zylinder
+0029CD	CDKMD00 0x29CD - Verbrennungsaussetzer, Zylinder 1
+0029CE	CDKMD08 0x29CE - Verbrennungsaussetzer, Zylinder 2
+0029CF	CDKMD04 0x29CF - Verbrennungsaussetzer, Zylinder 3
+0029D0	CDKMD10 0x29D0 - Verbrennungsaussetzer, Zylinder 4
+0029D1	CDKMD02 0x29D1 - Verbrennungsaussetzer, Zylinder 5
+0029D2	CDKMD06 0x29D2 - Verbrennungsaussetzer, Zylinder 6
+0029D3	CDKMD01 0x29D3 - Verbrennungsaussetzer, Zylinder 7
+0029D4	CDKMD09 0x29D4 - Verbrennungsaussetzer, Zylinder 8
+0029D5	CDKMD05 0x29D5 - Verbrennungsaussetzer, Zylinder 9
+0029D6	CDKMD11 0x29D6 - Verbrennungsaussetzer, Zylinder 10
+0029D7	CDKMD03 0x29D7 - Verbrennungsaussetzer, Zylinder 11
+0029D8	CDKMD07 0x29D8 - Verbrennungsaussetzer, Zylinder 12
+0029DD	CDKSWE 0x29DD - Schlechtwegstreckenerkennung
+0029E2	CDKDSKV 0x29E2 - Kraftstoffeinspritzleiste, Drucksensorsignal
+0029E3	CDKHDR 0x29E3 - Kraftstoffdruckregelung, Plausibilitat
+0029E4	CDKMSVE 0x29E4 - Mengensteuerventil, Ansteuerung
+0029E5	CDKFRAO 0x29E5 - Gemischadaption, oberer Drehzahlbereich
+0029E7	CDKRKAT 0x29E7 - Gemischadaption im Leerlauf pro Zeit
+0029ED	CDKFRAU 0x29ED - Gemischadaption, unterer Drehzahlbereich
+0029EF	CDKFMAS 0x29EF - Gemischadaption, Summenfehler
+0029F0	CDKFMAS 0x29F0 - Gemischadaption 2, Summenfehler
+0029F1	CDKHDRPL 0x29F1 - Kraftstoffdruck, Plausibilitat
+0029F4	CDKKAT 0x29F4 - Katalysatorkonvertierung
+002A12	CDKDMMVE 0x2A12 - DMTL-Magnetventil, Ansteuerung
+002A13	CDKDMPME 0x2A13 - DMTL-Leckdiagnosepumpe, Ansteuerung
+002A14	CDKDMTK 0x2A14 - Tankentluftungs- und Spulluftsystem, Feinstleck
+002A15	CDKTESG 0x2A15 - Tankentluftungs- und Spulluftsystem, Feinleck
+002A16	CDKDMTKNM 0x2A16 - Tankentluftungs- und Spulluftsystem, Feinstleck
+002A17	CDKDMTL 0x2A17 - DMTL, Systemfehler
+002A18	CDKDHDMTE 0x2A18 - DMTL, Heizung: Ansteuerung
+002A19	CDKTEVE 0x2A19 - Tankentluftungsventil, Ansteuerung
+002A1A	CDKTES 0x2A1A - Tankentluftungssystem, Funktion
+002A1D	CDKFSTP 0x2A1D - Tankfullstand, Plausibilitat
+002A1E	CDKFSTSI 0x2A1E - Tankfullstand, Signal
+002A21	CDKFSTS2 0x2A21 - Tankfullstand 2, Signal
+002A22	CDKFSTP 0x2A22 - Tankfullstand, Korrelation
+002A2A	CDKRBVE 0x2A2A - Rucklaufbeluftungsventil, Ansteuerung
+002A58	CDKVVTE 0x2A58 - Valvetronic, Spannungsversorgung
+002A59	CDKDVFFS 0x2A59 - Valvetronic, Exzenterwellensensor: Fuhrung
+002A5B	CDKDVFRS 0x2A5B - Valvetronic, Exzenterwellensensor: Referenz
+002A5D	CDKDVPLA 0x2A5D - Valvetronic, Exzenterwellensensor: Plausibilitat
+002A5F	CDKDVUSE 0x2A5F - Valvetronic, Exzenterwellensensor: Spannungsversorgung
+002A61	CDKDVLRN 0x2A61 - Valvetronic, Verstellbereich
+002A63	CDKDVSTE 0x2A63 - Valvetronic, Stellmotor: Uberwachung Schwergangigkeit, Drehrichtung
+002A65	CDKDVFSG 0x2A65 - Valvetronic, interner Fehler
+002A67	CDKDVEST 0x2A67 - Valvetronic, Stellmotor: Ansteuerung
+002A69	CDKDVULV 0x2A69 - Valvetronic, Stellmotor: Spannungsversorgung
+002A6B	CDKDVPMN 0x2A6B - Valvetronic, Leistungsbegrenzung
+002A6C	CDKDVAN 0x2A6C - Valvetronic, Position bei Neustart: Plausibilitat
+002A6D	CDKDVOVL 0x2A6D - Valvetronic, elektrischer Uberlastschutz
+002A6F	CDKMINHUB 0x2A6F - Valvetronic, Minimalhub
+002A78	CDKANWCX 0x2A78 - VANOS, Auslass, Kaltstart
+002A79	CDKENWCX 0x2A79 - VANOS, Einlass, Kaltstart
+002A7A	CDKANWCS 0x2A7A - VANOS, Auslass, Kaltstart
+002A7C	CDKENWCS 0x2A7C - VANOS, Einlass, Kaltstart
+002A80	CDKENWSE 0x2A80 - Einlass-VANOS, Ansteuerung
+002A83	CDKENWS 0x2A83 - Einlass-VANOS
+002A85	CDKANWSE 0x2A85 - Auslass-VANOS, Ansteuerung
+002A88	CDKANWS 0x2A88 - Auslass-VANOS
+002A8A	CDKENWSAD 0x2A8A - Einlass-VANOS, Adaption Anschlag
+002A8C	CDKANWSAD 0x2A8C - Auslass-VANOS, Adaption Anschlag
+002A8E	CDKNWEKW 0x2A8E - Einlassnockenwelle, Zahnversatz zur Kurbelwelle
+002A90	CDKNWAKW 0x2A90 - Auslassnockenwelle, Zahnversatz zur Kurbelwelle
+002AE2	CDKLLRCS 0x2AE2 - Leerlaufregelung, Plausibilitat, Kaltstart
+002B2C	CDKHDRKH 0x2B2C - Kraftstoffhochdruck, Plausibilitat, Kaltstart
+002B5C	CDKN 0x2B5C - Kurbelwellensensor, Signal
+002B5D	CDKBM 0x2B5D - Kurbelwellensensor, Plausibilitat
+002B62	CDKPH 0x2B62 - Nockenwellensensor, Einlass
+002B63	CDKPH2 0x2B63 - Nockenwellensensor, Auslass
+002B66	CDKPHM 0x2B66 - Nockenwellensensor, Master
+002B7A	CDKASVE 0x2B7A - Rucklaufabsperrventil, Ansteuerung
+002B7F	CDKEGFE 0x2B7F - Abgleich Drosselklappe-Luftmassenmesser
+002B81	CDKLLRH 0x2B81 - Leerlaufregelung bei homogenem Betrieb
+002B82	CDKLLRKH 0x2B82 - Leerlaufregelung bei Katalysatorbeheizung
+002B84	CDKANSKE 0x2B84 - Zusatzluftklappe, Ansteuerung
+002B98	CDKNVRMON 0x2B98 - Steuergerat, interner Fehler: RAM Backup, Plausibilitat
+002B99	CDKNVRBUP 0x2B99 - Steuergerat, interner Fehler: RAM Backup
+002B9A	CDKURRAM 0x2B9A - Steuergerat, interner Fehler: RAM
+002B9B	CDKURROM 0x2B9B - Steuergerat, interner Fehler: ROM
+002B9C	CDKURRST 0x2B9C - Steuergerat, interner Fehler: Reset
+002BA7	CDKMDB 0x2BA7 - DME, interner Fehler: Uberwachung Momentenbegrenzung Ebene 1
+002BAC	CDKSGAPL 0x2BAC - DME, DME2: Programmstandsunterschied
+002BAD	CDKSGA 0x2BAD - DME,DME2: Hardware, Plausibilitat
+002BC0	CDKTUMP 0x2BC0 - Umgebungstemperatursensor, Plausibilitat
+002BC1	CDKTUME 0x2BC1 - Umgebungstemperatursensor, Signal
+002C24	CDKLSVV 0x2C24 - Lambdasonden vor Katalysator, vertauscht
+002C31	CDKFTDLA 0x2C31 - Lambdasonde vor Katalysator, Trimmregelung
+002C37	CDKHELSU 0x2C37 - Lambdasonde vor Katalysator, Heizereinkopplung
+002C39	CDKDYLSU 0x2C39 - Lambdasonde vor Katalysator, Dynamik
+002C3B	CDKULSU 0x2C3B - Lambdasonde vor Katalysator, nicht angesteckt
+002C47	CDKLSUKS 0x2C47 - Lambdasonde vor Katalysator, Sondenleitungen
+002C49	CDKPLLSU 0x2C49 - Lambdasonde vor Katalysator, Plausibilitat
+002C4B	CDKICLSU 0x2C4B - Steuergerat, interner Fehler: Lambdasondenbaustein
+002C4D	CDKLSUIP 0x2C4D - Lambdasonde vor Katalysator, Pumpstromleitung
+002C4F	CDKLSUIA 0x2C4F - Lambdasonde vor Katalysator, Abgleichleitung
+002C51	CDKLSUUN 0x2C51 - Lambdasonde vor Katalysator, Nernstleitung
+002C53	CDKLSUVM 0x2C53 - Lambdasonde vor Katalysator, virtuelle Masse
+002C61	CDKLSVE 0x2C61 - Lamdasonde vor Katalysator, elektrischer Fehler
+002C6D	CDKLASH 0x2C6D - Lambdasonde nach Katalysator, Alterung
+002C71	CDKLSH 0x2C71 - Lambdasonde nach Katalysator
+002C84	CDKDYLSH 0x2C84 - Lambdasonde nach Katalysator, Dynamik
+002C9C	CDKHSVE 0x2C9C - Lambdasondenbeheizung vor Katalysator, Ansteuerung
+002C9E	CDKHSHE 0x2C9E - Lambdasondenbeheizung nach Katalysator, Ansteuerung
+002CA0	CDKHSV 0x2CA0 - Lambdasondenbeheizung vor Katalysator
+002CA8	CDKHSH 0x2CA8 - Lambdasondenbeheizung nach Katalysator, Funktion
+002CEF	CDKDVEE 0x2CEF - Drosselklappensteller, Ansteuerung
+002CF0	CDKDVER 0x2CF0 - Drosselklappensteller, Regelbereich
+002CF1	CDKDVEL 0x2CF1 - Drosselklappensteller, Positionsuberwachung
+002CF8	CDKDK 0x2CF8 - Drosselklappenpotenziometer
+002CF9	CDKDK1P 0x2CF9 - Drosselklappenpotenziometer 1
+002CFA	CDKDK2P 0x2CFA - Drosselklappenpotenziometer 2
+002CFF	CDKDVEV 0x2CFF - Drosselklappensteller, Verstarkerabgleich
+002D00	CDKDVEF 0x2D00 - Drosselklappensteller, Federprufung schliessende Feder
+002D01	CDKDVEFO 0x2D01 - Drosselklappensteller, Federprufung offnende Feder
+002D02	CDKDVEN 0x2D02 - Drosselklappensteller, Notluftpunkt
+002D03	CDKDVEUB 0x2D03 - Drosselklappensteller, Abbruch Adaption wegen Umweltbedingungen
+002D04	CDKDVEU 0x2D04 - Drosselklappensteller, Prufung unterer Anschlag
+002D05	CDKDVEUW 0x2D05 - Drosselklappensteller, Abbruch bei UMA-Wiederlernen
+002D0F	CDKHFME 0x2D0F - Luftmassenmesser, Signal
+002D13	CDKHFMR 0x2D13 - Luftmassenmesser, Rationalitat
+002D1A	CDKFPP 0x2D1A - Fahrpedalmodul, Pedalwertgeber
+002D1B	CDKFP1P 0x2D1B - Fahrpedalmodul, Pedalwertgeber Signal 1
+002D1C	CDKFP2P 0x2D1C - Fahrpedalmodul, Pedalwertgeber Signal 2
+002D28	CDKDDSS 0x2D28 - Differenzdrucksensor, Saugrohr: Signal
+002D29	CDKPDDSS 0x2D29 - Differenzdrucksensor, Saugrohr: Plausibilitat
+002D36	CDKFP1PRG 0x2D36 - Fahrpedalmodul, Pedalwertgeber 1, Arbeitsbereich
+002D37	CDKFP2PRG 0x2D37 - Fahrpedalmodul, Pedalwertgeber 2, Arbeitsbereich
+002D6D	CDKUF2SG 0x2D6D - DME, interner Fehler: Uberwachung DME/DME2
+002D6E	CDKUFMV 0x2D6E - DME, interner Fehler: Uberwachung Istmoment
+002D6F	CDKUFRLIP 0x2D6F - DME, interner Fehler: Uberwachung Luftpfad
+002D70	CDKUFSGA 0x2D70 - DME, interner Fehler: Uberwachung Motorfunktionen
+002D71	CDKUFSGB 0x2D71 - DME, interner Fehler: Uberwachung Eingangsgrossen
+002D72	CDKUFSGC 0x2D72 - DME, interner Fehler: Uberwachung Hardware
+002D74	CDKUFRKC 0x2D74 - DME, interner Fehler: Uberwachung Kraftstoffdrucksensor
+002D75	CDKUFNC 0x2D75 - DME, interner Fehler: Uberwachung Motordrehzahl
+002D76	CDKUFSPSC 0x2D76 - DME, interner Fehler: Uberwachung Fahrpedalmodul
+002D77	CDKMBV 0x2D77 - DME, DME2: Momentenvergleich
+002DBF	CDKCACC 0x2DBF - CAN, ACC: Signalfehler
+002DC1	CDKCPWML 0x2DC1 - Botschaft vom Powermodul fehlt
+002DCF	CDKCINS 0x2DCF - CAN, Instrumentenkombination: Signalfehler
+002DD7	CDKCAS 0x2DD7 - Botschaft vom DSC fehlt, Timeout
+002DD9	CDKCARS 0x2DD9 - CAN, ARS: Signalfehler
+002DDA	CDKCCAS 0x2DDA - CAN, CAS: Signalfehler
+002DDB	CDKCIHKA 0x2DDB - CAN, IHKA: Signalfehler
+002DDC	CDKCSZL 0x2DDC - Botschaft vom SZL fehlt
+002DDD	CDKCVVT 0x2DDD - Botschaft vom Valvetronic-Steuergerat fehlt
+002DDE	CDKDVCAN 0x2DDE - Local-CAN Kommunikation
+002DE6	CDKCDM 0x2DE6 - Local-CAN, DME/DME2: Kommunikation
+002E24	CDKDZKU0 0x2E24 - Zundspule Zylinder 1
+002E25	CDKDZKU4 0x2E25 - Zundspule Zylinder 2
+002E26	CDKDZKU2 0x2E26 - Zundspule Zylinder 3
+002E27	CDKDZKU5 0x2E27 - Zundspule Zylinder 4
+002E28	CDKDZKU1 0x2E28 - Zundspule Zylinder 5
+002E29	CDKDZKU3 0x2E29 - Zundspule Zylinder 6
+002E2A	CDKDZKU0 0x2E2A - Zundspule Zylinder 7
+002E2B	CDKDZKU4 0x2E2B - Zundspule Zylinder 8
+002E2C	CDKDZKU2 0x2E2C - Zundspule Zylinder 9
+002E2D	CDKDZKU5 0x2E2D - Zundspule Zylinder 10
+002E2E	CDKDZKU1 0x2E2E - Zundspule Zylinder 11
+002E2F	CDKDZKU3 0x2E2F - Zundspule Zylinder 12
+002E3C	CDKEVLE3 0x2E3C - HDEV-Steuergerat Leitung 9, Ansteuerung
+002E3D	CDKEVLE4 0x2E3D - HDEV-Steuergerat Leitung 12, Ansteuerung
+002E3E	CDKEVLE5 0x2E3E - HDEV-Steuergerat Leitung 8, Ansteuerung
+002E3F	CDKEVLE6 0x2E3F - HDEV-Steuergerat Leitung 10, Ansteuerung
+002E40	CDKEVLE1 0x2E40 - HDEV-Steuergerat Leitung 1, Ansteuerung
+002E41	CDKEVLE2 0x2E41 - HDEV-Steuergerat Leitung 5, Ansteuerung
+002E42	CDKEVLE3 0x2E42 - HDEV-Steuergerat Leitung 3, Ansteuerung
+002E43	CDKEVLE4 0x2E43 - HDEV-Steuergerat Leitung 6, Ansteuerung
+002E44	CDKEVLE5 0x2E44 - HDEV-Steuergerat Leitung 2, Ansteuerung
+002E45	CDKEVLE6 0x2E45 - HDEV-Steuergerat Leitung 4, Ansteuerung
+002E46	CDKEVLE1 0x2E46 - HDEV-Steuergerat Leitung 7, Ansteuerung
+002E47	CDKEVLE2 0x2E47 - HDEV-Steuergerat Leitung 11, Ansteuerung
+002E48	CDKHBOOST1 0x2E48 - Booster Hochdruckeinspritzventil 1
+002E49	CDKHBOOST2 0x2E49 - Booster Hochdruckeinspritzventil 5
+002E4A	CDKHBOOST3 0x2E4A - Booster Hochdruckeinspritzventil 3
+002E4B	CDKHBOOST4 0x2E4B - Booster Hochdruckeinspritzventil 6
+002E4C	CDKHBOOST5 0x2E4C - Booster Hochdruckeinspritzventil 2
+002E4D	CDKHBOOST6 0x2E4D - Booster Hochdruckeinspritzventil 4
+002E4E	CDKHBOOST1 0x2E4E - Booster Hochdruckeinspritzventil 7
+002E4F	CDKHBOOST2 0x2E4F - Booster Hochdruckeinspritzventil 11
+002E50	CDKHBOOST3 0x2E50 - Booster Hochdruckeinspritzventil 9
+002E51	CDKHBOOST4 0x2E51 - Booster Hochdruckeinspritzventil 12
+002E52	CDKHBOOST5 0x2E52 - Booster Hochdruckeinspritzventil 8
+002E53	CDKHBOOST6 0x2E53 - Booster Hochdruckeinspritzventil 10
+002E60	CDKHDEVK 0x2E60 - HDEV-Steuergerat, interner Fehler: Kommunikation
+002E68	CDKKS1 0x2E68 - Klopfsensorsignal 1
+002E69	CDKKS2 0x2E69 - Klopfsensorsignal 2
+002E6A	CDKKS3 0x2E6A - Klopfsensorsignal 3
+002E6E	CDKDZKUB1 0x2E6E - Zundung, Uberwachung: Brenndauer
+002E6F	CDKDZKUB1 0x2E6F - Zundung 2, Uberwachung: Brenndauer
+002E72	CDKKRIC 0x2E72 - Steuergerat, interner Fehler: Klopfsensorbaustein
+002E73	CDKKRSPI 0x2E73 - Steuergerat, interner Fehler: Klopfsensorbaustein
+002E7A	CDKETAKHL 0x2E7A - Zundwinkelverstellung im Leerlauf, Kaltstart
+002E7B	CDKETAKHT 0x2E7B - Zundwinkelverstellung in Teillast, Kaltstart
+002E97	CDKDGEN 0x2E97 - Generator
+002E98	CDKDGENBS 0x2E98 - Generator, Kommunikation
+002E99	CDKDGEN2 0x2E99 - Generator 2
+002E9A	CDKDGENB2 0x2E9A - Generator 2, Kommunikation
+002E9F	CDKOEZS 0x2E9F - Olzustandssensor
+002EE0	CDKTME 0x2EE0 - Kuhlmitteltemperatursensor, Signal
+002EE1	CDKTMP 0x2EE1 - Kuhlmitteltemperatursensor, Plausibilitat
+002EE4	CDKTMCS 0x2EE4 - Kuhlmitteltemperatursensor, Messbereich
+002EEA	CDKTKA 0x2EEA - Temperatursensor Kuhleraustritt, Signal
+002EF4	CDKTHM 0x2EF4 - Kennfeldthermostat, Mechanik
+002EF5	CDKETS 0x2EF5 - Kennfeldthermostat, Ansteuerung
+002EFC	CDKMLE 0x2EFC - Elektrolufter 2, Ansteuerung
+002EFE	CDKMLE 0x2EFE - Elektrolufter, Ansteuerung
+002F08	CDKTAE 0x2F08 - Ansauglufttemperatursensor, Signal
+002F09	CDKTAR 0x2F09 - Ansauglufttemperatursensor, Plausibilitat
+002F0B	CDKTACS 0x2F0B - Ansauglufttemperatursensor, Plausibilitat, Kaltstart
+002F17	CDKMTOEL 0x2F17 - Motoroltemperatur, zeitweise zu hoch, EGS-Zwangsschaltung
+002F44	CDKWFS 0x2F44 - EWS Manipulationsschutz
+002F45	CDKDWA 0x2F45 - Schnittstelle EWS-DME
+002F46	CDKWCA 0x2F46 - EWS Wechselcode-Abspeicherng
+002F4E	CDKVFZE 0x2F4E - Fahrzeuggeschwindigkeit, Signal
+002F4F	CDKVFZNP 0x2F4F - Fahrzeuggeschwindigkeit, Plausibilitat
+002F50	CDKVAT 0x2F50 - Fahrzeuggeschwindigkeit, Plausibilitat
+002F59	CDKSTS 0x2F59 - Startautomatik, Startsignal
+002F5A	CDKSTA 0x2F5A - Startautomatik
+002F62	CDKBREMS 0x2F62 - Bremslichtschalter
+002F6C	CDKAKRE 0x2F6C - Abgasklappe, Ansteuerung
+002F71	CDKELS 0x2F71 - E-Box-Lufter, Ansteuerung
+002F77	CDKPUR 0x2F77 - Umgebungsdrucksensor, Plausibilitat
+002F78	CDKPUE 0x2F78 - DME, interner Fehler: Umgebungsdrucksensor
+002F7B	CDKPOELS 0x2F7B - Oldruckschalter, Plausibilitat
+002F7E	CDKCNCLKL 0x2F7E - Motorabstellzeit, Plausibilitat
+002F7F	CDKCNCLKH 0x2F7F - Motorabstellzeit, Plausibilitat
+002F80	CDKCUHR 0x2F80 - Motorabstellzeit, Plausibilitat
+002F87	CDKCNCLKT 0x2F87 - Motorabstellzeit
+002F88	CDKCNCLKD 0x2F88 - Motorabstellzeit
+002F8A	CDKUB 0x2F8A - Batteriespannung
+002FA3	CDKCOD 0x2FA3 - Codierung fehlt
+0030AC	CDKHDEV1 0x30AC - Einspritzventil Zylinder 1, Ansteuerung
+0030AD	CDKHDEV5 0x30AD - Einspritzventil Zylinder 2, Ansteuerung
+0030AE	CDKHDEV3 0x30AE - Einspritzventil Zylinder 3, Ansteuerung
+0030AF	CDKHDEV6 0x30AF - Einspritzventil Zylinder 4, Ansteuerung
+0030B0	CDKHDEV2 0x30B0 - Einspritzventil Zylinder 5, Ansteuerung
+0030B1	CDKHDEV4 0x30B1 - Einspritzventil Zylinder 6, Ansteuerung
+0030B2	CDKHDEV1 0x30B2 - Einspritzventil Zylinder 7, Ansteuerung
+0030B3	CDKHDEV5 0x30B3 - Einspritzventil Zylinder 8, Ansteuerung
+0030B4	CDKHDEV3 0x30B4 - Einspritzventil Zylinder 9, Ansteuerung
+0030B5	CDKHDEV6 0x30B5 - Einspritzventil Zylinder 10, Ansteuerung
+0030B6	CDKHDEV2 0x30B6 - Einspritzventil Zylinder 11, Ansteuerung
+0030B7	CDKHDEV4 0x30B7 - Einspritzventil Zylinder 12, Ansteuerung
+0030D4	CDKCHDEV 0x30D4 - Botschaft vom HDEV fehlt
+0030E8	CDKRLMAX 0x30E8 - Fullungsbegrenzung
+00CD87	CDKCANA 0xCD87 - PT-CAN Kommunikationsfehler
+00CD8B	CDKCANB 0xCD8B - Local-CAN Kommunikationsfehler
+00CDB7	CDKX5E0 0xCDB7 - Botschaft (OBD-Sensor Diagnosestatus, 5E0)
+00CDC7	CDKCANA 0xCDC7 - PT-CAN Kommunikationsfehler
+00CDCB	CDKCANB 0xCDCB - Local-CAN Kommunikationsfehler
+00CDDD	CDKCGE 0xCDDD - Botschaft (Getriebedaten, BA)
+00CDE0	CDKCAS 0xCDE0 - Botschaft (Klemmenstatus, 130)
+00FFFF	unbekannter Fehlerort

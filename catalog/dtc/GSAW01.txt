@@ -1,0 +1,271 @@
+021800	Energiesparmode aktiv
+021808	Codierung: Steuergerat ist nicht codiert
+021809	Codierung: Fehler bei Codierdatentransaktion aufgetreten
+02180A	Codierung: Signatur der Codierdaten ungultig
+02180B	Codierung: Codierdaten passen nicht zum Fahrzeug
+02180C	Codierung: Unplausible Daten wahrend Codierdatentransaktion
+02FF18	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
+420002	Elektrisches Drucksteuerventil Hauptdruck: Kurzschluss nach Plus
+420006	Elektrisches Drucksteuerventil Hauptdruck: Kurzschluss nach Masse oder Unterbrechung
+420007	Elektrisches Drucksteuerventil Hauptdruck: Ruckstrom fehlerhaft
+420012	Elektrisches Drucksteuerventil C2: Kurzschluss nach Plus
+420013	Elektrisches Drucksteuerventil C2: Ruckstrom fehlerhaft
+420016	Elektrisches Drucksteuerventil C2: Kurzschluss nach Masse oder Unterbrechung
+420032	Elektrisches Drucksteuerventil E: Kurzschluss nach Plus
+420033	Elektrisches Drucksteuerventil C3: Ruckstrom fehlerhaft
+420036	Elektrisches Drucksteuerventil C3: Kurzschluss nach Masse oder Unterbrechung
+420042	Elektrisches Drucksteuerventil C1: Kurzschluss nach Plus
+420046	Elektrisches Drucksteuerventil C1: Kurzschluss nach Masse oder Unterbrechung
+420047	Elektrisches Drucksteuerventil C1: Ruckstrom fehlerhaft
+420052	Elektrisches Drucksteuerventil Wandlerkupplung: Kurzschluss nach Plus
+420053	Elektrisches Drucksteuerventil Wandlerkupplung: Ruckstrom fehlerhaft
+420056	Elektrisches Drucksteuerventil Wandlerkupplung: Kurzschluss nach Masse oder Unterbrechung
+420071	Magnetventil S2: Kurzschluss nach Masse
+420072	Magnetventil S2: Kurzschluss nach Plus oder Unterbrechung
+4200F1	Magnetventil S1: Kurzschluss nach Masse
+4200F2	Magnetventil S1: Kurzschluss nach Plus oder Unterbrechung
+420101	Magnetventil Wahlhebelsperre: Kurzschluss nach Masse
+420102	Magnetventil Wahlhebelsperre: Kurzschluss nach Plus oder Unterbrechung
+420106	Shiftlock-Magnet: Wahlhebel fehlerhaft nicht gesperrt in P
+420107	Shiftlock-Magnet: Wahlhebel fehlerhaft gesperrt in P
+420112	Elektrisches Drucksteuerventil B1: Kurzschluss nach Plus
+420113	Elektrisches Drucksteuerventil B1: Ruckstrom fehlerhaft
+420116	Elektrisches Drucksteuerventil B1: Kurzschluss nach Masse oder Unterbrechung
+420122	Elektrisches Drucksteuerventil C4: Kurzschluss nach Plus
+420123	Elektrisches Drucksteuerventil C4: Ruckstrom fehlerhaft
+420126	Elektrisches Drucksteuerventil C4: Kurzschluss nach Masse oder Unterbrechung
+420201	Wandleruberbruckungskupplung: Hangt in Stellung Offen
+420211	Wandleruberbruckungskupplung: Hangt in Stellung Geschlossen
+4202E1	Ubersetzungsuberwachung Gang 8: 6-Gang-Getriebe: Kupplung C2 oder B1 fehlerhaft offen; 8-Gang-Getriebe: Kupplung C2 oder C4 fehlerhaft offen
+420391	Ubersetzungsuberwachung Gang 1: 6-Gang-Getriebe: Kupplung B2 fehlerhaft offen; 8-Gang-Getriebe: Kupplung B2 fehlerhaft offen
+4203A1	Ubersetzungsuberwachung Gang 2: 6-Gang-Getriebe: Kupplung C1 oder B1 fehlerhaft offen; 8-Gang-Getriebe: Kupplung C1 oder B1 fehlerhaft offen
+4203B1	Ubersetzungsuberwachung Gang 3: 6-Gang-Getriebe: Kupplung C1 oder C3 fehlerhaft offen; 8-Gang-Getriebe: Kupplung C1 oder C3 fehlerhaft offen
+4203C1	Ubersetzungsuberwachung Gang 4: 6-Gang-Getriebe: Kupplung C1 oder C2 fehlerhaft offen; 8-Gang-Getriebe: Kupplung C1 oder C4 fehlerhaft offen
+4203D1	Ubersetzungsuberwachung Gang 5: 6-Gang-Getriebe: Kupplung C2 oder C3 fehlerhaft offen; 8-Gang-Getriebe: Kupplung C1 oder C2 fehlerhaft offen
+4203E1	Ubersetzungsuberwachung Gang 6: 6-Gang-Getriebe: Kupplung C2 oder B1 fehlerhaft offen; 8-Gang-Getriebe: Kupplung C2 oder C4 fehlerhaft offen
+4204F1	Ubersetzungsuberwachung Gang 7: 6-Gang-Getriebe: Nicht unterstutzt; 8-Gang-Getriebe: Kupplung C2 oder C3 fehlerhaft offen
+420511	Versorgungsspannung: Unterspannung
+420521	Versorgungsspannung: Uberspannung
+420602	Abtriebsdrehzahlsensor: Kurzschluss nach Plus
+420606	Abtriebsdrehzahlsensor: Kurzschluss nach Masse oder Unterbrechung
+420622	Getriebeeingangsdrehzahlsensor: Kurzschluss nach Plus
+420626	Getriebeeingangsdrehzahlsensor: Kurzschluss nach Masse oder Unterbrechung
+420671	Magnetventil 1 oder 2: Klemmt mechanisch
+420701	Getriebeoltemperatursensor 1: Kurzschluss nach Masse
+420704	Getriebeoltemperatursensor 1: Uberschreitung oberer Schwellenwert
+420705	Getriebeoltemperatursensor 1 oder 2: hangendes Signal
+420709	Getriebeoltemperatursensor 1: Kurzschluss nach Plus oder Unterbrechung
+42070A	Getriebeoltemperatursensor 1: Unterschreitung unterer Schwellenwert
+420711	Temperatursensor 1 Steuergerat: Kurzschluss nach Masse
+420713	Temperatursensor 1 Steuergerat: Kurzschluss nach Plus oder Unterbrechung
+420714	Temperatursensor 1 Steuergerat: Uberschreitung oberer Schwellenwert
+420715	Temperatursensor 1 oder 2 Steuergerat: hangendes Signal
+42071A	Temperatursensor 1 Steuergerat: Unterschreitung unterer Schwellenwert
+420731	Temperatursensor 2 Steuergerat: Kurzschluss nach Masse
+420733	Temperatursensor 2 Steuergerat: Kurzschluss nach Plus oder Unterbrechung
+420734	Temperatursensor 2 Steuergerat: Uberschreitung oberer Schwellenwert
+42073A	Temperatursensor 2 Steuergerat: Unterschreitung unterer Schwellenwert
+420743	Drehzahlsensorik: Unplausibilitat Getriebeeingangsdrehzahl und Motordrehzahl in R
+420753	Drehzahlsensorik: Unplausibilitat Getriebeeingangsdrehzahl und Motordrehzahl in D (Kupplung C1 fehlerhaft geoffnet)
+420852	Steuergerat: RAM Speicherfehler
+420872	Steuergerat: ROM Spreicherfehler
+420892	Steuergerat: Prozessorfehler
+4208C2	Steuergerat: Programmablauf fehlerhaft
+4208E2	Getriebesteuerung: Falsche Fahrtrichtung erkannt
+4208F2	Getriebesteuerung: Fehlerhafter negativer Eingriff Moment (Motor)
+420911	Steuergerat: ROM Prufsummenfehler
+420921	Steuergerat: EEPROM Fehlerhafter Zugriff
+421021	Steuergerat: RAM Fehlerhafter Zugriff
+421191	Steuergerat: Kommunikationsfehler zwischen Prozessor und Treiber elektrisches Drucksteuerventil
+421251	Elektromagnetische Olpumpe: Kurzschluss nach Masse
+421252	Elektromagnetische Olpumpe: Oltemperatur zu hoch
+421254	Elektromagnetische Olpumpe: Kurzschluss nach Plus oder Unterbrechung
+421256	Elektromagnetische Olpumpe: Ventil hangt in Stellung Offen
+421257	Elektromagnetische Olpumpe: Uberspannung
+421258	Elektromagnetische Olpumpe: Unterspannung
+421271	Abtriebsdrehzahlsensor: Kein Signal
+421278	Abtriebsdrehzahlsensor: Plausibilitatsfehler
+421421	Getriebepositionssensor: Hangendes Signal
+421423	Getriebepositionssensor: Kurzschluss nach Plus
+421429	Getriebepositionssensor: Kurzschluss nach Masse
+421433	Wahlhebel: Signal fur manuelle Gasse Kurzschluss nach Plus
+421437	Wahlhebel: Signal fur manuelle Gasse Kurzschluss nach Masse oder Signal Tipp-Position Plus oder Tipp-Position Minus Kurzschluss nach Plus
+421461	Getriebeeingangsdrehzahlsensor: Kein Signal
+421468	Getriebeeingangsdrehzahlsensor: Plausibilitatsfehler
+421473	Plausibilisierung in D: Eingangsdrehzahl Getriebe zu Motordrehzahl (Kupplung C1 und C2 fehlerhaft geoffnet)
+421502	Steuergerat: CAN Fehler
+421711	Getriebepositionssensor: Neutralstellung nicht angelernt
+421741	Ubersetzungsuberwachung Gang 1 im Schub: 6-Gang-Getriebe: Kupplung B1 oder C2 klemmt; 8-Gang-Getriebe: Kupplung B1 oder C2 oder C3 klemmt
+421742	Ubersetzungsuberwachung Gang 1 im Schub: 6-Gang-Getriebe: Kupplung C3 klemmt; 8-Gang-Getriebe: Kupplung C4 klemmt
+421751	Ubersetzungsuberwachung Gang 1: 6-Gang-Getriebe: Kupplung B1 oder C2 oder C3 klemmt; 8-Gang-Getriebe: Kupplung B1 oder C2 oder C4 klemmt
+421761	Ubersetzungsuberwachung Gang 2: 6-Gang-Getriebe: Kupplung C2 oder C3 klemmt; 8-Gang-Getriebe: Kupplung C2 oder C3 oder C4 klemmt
+421771	Ubersetzungsuberwachung Gang 3: 6-Gang-Getriebe: Kupplung B1 oder C2 klemmt; 8-Gang-Getriebe: Kupplung B1 oder C2 oder C4 klemmt
+421781	Ubersetzungsuberwachung Gang 4: 6-Gang-Getriebe: Kupplung B1 oder C3 klemmt; 8-Gang-Getriebe: Kupplung B1 oder C2 oder C3 klemmt
+421791	Ubersetzungsuberwachung Gang 5: 6-Gang-Getriebe: Kupplung B1 oder C1 klemmt; 8-Gang-Getriebe: Kupplung B1 oder C4 oder C3 klemmt
+4217A1	Ubersetzungsuberwachung Gang 6: 6-Gang-Getriebe: Kupplung C1 oder C3 klemmt; 8-Gang-Getriebe: Kupplung C1 oder C3 klemmt
+4217B1	Ubersetzungsuberwachung Gang 7: 6-Gang-Getriebe: Nicht unterstutzt; 8-Gang-Getriebe: Kupplung B1 oder C1 oder C4 klemmt
+4217C1	Ubersetzungsuberwachung Gang 8: 6-Gang-Getriebe: Nicht unterstutzt; 8-Gang-Getriebe: Kupplung C1 oder C3 oder C4 klemmt
+421801	Elektrisches Drucksteuerventil C1: Maximaler Druck
+421811	Elektrisches Drucksteuerventil C2: Maximaler Druck
+421821	Elektrisches Drucksteuerventil C3: Maximaler Druck
+421831	Elektrisches Drucksteuerventil B1: Maximaler Druck
+421841	Elektrisches Drucksteuerventil C4: Maximaler Druck
+421851	Getriebesteuerung: Interlock-Sperrklinke
+421861	Uberwachung: Plausibilitatsfehler Wahlhebelposition und Anzeige Kombi
+421871	Getriebesteuerung: Plausibilitatsfehler Wahlhebelposition
+421891	Getriebesteuerung: Fehlerhafter positiver Eingriff Moment (Motor)
+4218A1	Safe state impossible
+4218B1	Temperatursensor Steuergerat: Unplausibilitat Sensor 1 und Sensor 2
+4218D2	Steuergerat: Kraftschluss in falsche Fahrtrichtung erkannt
+4218E2	Steuergerat: Ungewollter Kraftschluss erkannt
+4218F2	Steuergerat: Abschaltung elektrisches Drucksteuerventil und Magnetventil durch Motorsteuerung
+421901	Getriebeoltemperatursensor 2: Kurzschluss nach Masse
+421904	Getriebeoltemperatursensor 2: Uberschreitung oberer Schwellenwert
+421909	Getriebeoltemperatursensor 2: Kurzschluss nach Plus oder Unterbrechung
+42190A	Getriebeoltemperatursensor 2: Unterschreitung unterer Schwellenwert
+421911	Oldruckschalter 1: Kurzschluss nach Masse
+421912	Oldruckschalter 1: Kurzschluss nach Plus oder Unterbrechung
+421921	Oldruckschalter 2: Kurzschluss nach Masse
+421922	Oldruckschalter 2: Kurzschluss nach Plus oder Unterbrechung
+421931	Oldruckschalter 3: Kurzschluss nach Masse
+421932	Oldruckschalter 3: Kurzschluss nach Plus oder Unterbrechung
+421941	Oldruckschalter 4: Kurzschluss nach Masse
+421942	Oldruckschalter 4: Kurzschluss nach Plus oder Unterbrechung
+421951	Oldruckschalter 5: Kurzschluss nach Masse
+421952	Oldruckschalter 5: Kurzschluss nach Plus oder Unterbrechung
+421964	Elektrische Olpumpe: Uberspannung
+421965	Elektrische Olpumpe: Unterspannung
+42196A	Elektrische Olpumpe: Pumpendrehzahl zu gering
+421971	Elektrische Olpumpe Treiber: Statussignal Kurzschluss nach Masse
+421973	Elektrische Olpumpe Treiber: Statussignal Kurzschluss nach Plus oder Unterbrechung
+421975	Elektrische Olpumpe Treiber: Unterspannung
+42197A	Elektrische Olpumpe Treiber: Statussignal Plausibilitatsfehler
+42197B	Elektrische Olpumpe Treiber: A/D-Wandler fehlerhaft
+42197C	Elektrische Olpumpe Treiber: Motor blockiert oder Uberdrehzahl
+42197D	Elektrische Olpumpe Treiber: Treibersignal PWM falsch
+42197E	Electrische Olpumpe Treiber: Unterpannung oder Uberspannung
+421984	Elektrische Olpumpe: Getriebeoltemperatur zu hoch
+421992	Elektrische Olpumpe Relais: Kurzschluss nach Plus
+422001	Steuergerat: Unberechtigte Motorstartfreigabe
+CF040A	CAN (FA-CAN): Leitungsfehler oder elektrischer Fehler
+CF0486	CAN (A-CAN): Leitungsfehler oder elektrischer Fehler
+CF0BFF	Nicht relevant / Keine Diagnosemassnahme! (Schnittstelle: Test Diagnosemaster)
+CF1401	Botschaft (Drehmoment Kurbelwelle 1, 0xA5): fehlt; Empfanger: EGS, Sender: DME/DDE
+CF1402	Botschaft (Drehmoment Kurbelwelle 1, 0xA5): nicht aktuell; Empfanger: EGS, Sender: DME/DDE
+CF1403	Botschaft (Drehmoment Kurbelwelle 1, 0xA5): Prufsumme falsch; Empfanger: EGS, Sender: DME/DDE
+CF1411	Botschaft (Drehmoment Kurbelwelle 2, 0xA6): fehlt; Empfanger: EGS, Sender: DME/DDE
+CF1412	Botschaft (Drehmoment Kurbelwelle 2, 0xA6): nicht aktuell; Empfanger: EGS, Sender: DME/DDE
+CF1413	Botschaft (Drehmoment Kurbelwelle 2, 0xA6): Prufsumme falsch; Empfanger: EGS, Sender: DME/DDE
+CF1421	Botschaft (Drehmoment Kurbelwelle 3, 0xA7): fehlt; Empfanger: EGS, Sender: DME/DDE
+CF1422	Botschaft (Drehmoment Kurbelwelle 3, 0xA7): nicht aktuell; Empfanger: EGS, Sender: DME/DDE
+CF1423	Botschaft (Drehmoment Kurbelwelle 3, 0xA7): Prufsumme falsch; Empfanger: EGS, Sender: DME/DDE
+CF1431	Botschaft (Antriebsstrang 1, 0x3FB): fehlt; Empfanger: EGS, Sender: DME/DDE
+CF1441	Botschaft (Antriebsstrang 2, 0x3F9): fehlt; Empfanger: EGS, Sender: DME/DDE
+CF1442	Botschaft (Antriebsstrang 2, 0x3F9): nicht aktuell; Empfanger: EGS, Sender: DME/DDE
+CF1443	Botschaft (Antriebsstrang 2, 0x3F9): Prufsumme falsch; Empfanger: EGS, Sender: DME/DDE
+CF1451	Botschaft (Winkel Fahrpedal, 0xD9): fehlt; Empfanger: EGS, Sender: DME/DDE
+CF1452	Botschaft (Winkel Fahrpedal, 0xD9): nicht aktuell; Empfanger: EGS, Sender: DME/DDE
+CF1453	Botschaft (Winkel Fahrpedal, 0xD9): Prufsumme falsch; Empfanger: EGS, Sender: DME/DDE
+CF1461	Botschaft (OBD-Status, 0x397): fehlt; Empfanger: EGS, Sender: DME/DDE
+CF1481	Botschaft (Radmoment 3, 0x145): fehlt; Empfanger: EGS, Sender: DME/DDE
+CF1482	Botschaft (Radmoment 3, 0x145): nicht aktuell; Empfanger: EGS, Sender: DME/DDE
+CF1483	Botschaft (Radmoment 3, 0x145): Prufsumme falsch;Empfanger: EGS, Sender: DME/DDE
+CF14A1	Botschaft (Absicherung Antriebsstrang, 0x1D0): fehlt; Empfanger: EGS, Sender: DME/DDE
+CF14A2	Botschaft (Absicherung Antriebsstrang, 0x1D0): nicht aktuell; Empfanger: EGS, Sender: DME/DDE
+CF14A3	Botschaft (Absicherung Antriebsstrang, 0x1D0): Prufsumme falsch; Empfanger: EGS, Sender: DME/DDE
+CF14B1	Botschaft (Radmoment 1, 0x8F): fehlt, Empfanger: EGS, Sender: DME/DDE
+CF14B2	Botschaft (Radmoment 1, 0x8F): nicht aktuell; Empfanger: EGS, Sender: DME/DDE
+CF14B3	Botschaft (Radmoment 1, 0x8F): Prufsumme falsch, Empfanger: EGS, Sender: DME/DDE
+CF14C1	Botschaft (Status MSA, 0x30B): fehlt; Empfanger: EGS, Sender: DME/DDE
+CF14C2	Botschaft (Status MSA, 0x30B): nicht aktuell; Empfanger: EGS, Sender: DME/DDE
+CF14C3	Botschaft (Status MSA, 0x30B): Prufsumme falsch; Empfanger: EGS, Sender: DME/DDE
+CF14E1	Botschaft (Daten Antriebsstrang 4, 0x1FC): fehlt; Empfanger: EGS, Sender: DME/DDE
+CF14F2	Botschaft (Status Start Leistung Antrieb, 0x2B3): fehlt; Empfanger: EGS, Sender: DME/DDE
+CF1601	Botschaft (Raddrehzahl, 0x254): fehlt; Empfanger: EGS, Sender: DSC
+CF1611	Botschaft (Stabilisierung DSC, 0x173): fehlt; Empfanger: EGS, Sender: DSC
+CF1612	Botschaft (Stabilisierung DSC, 0x173): nicht aktuell; Empfanger: EGS, Sender: DSC
+CF1613	Botschaft (Stabilisierung DSC, 0x173): Prufsumme falsch; Empfanger: EGS, Sender: DSC
+CF1621	Botschaft (Ist Bremsmoment Summe, 0xEF): fehlt; Empfanger: EGS, Sender: DSC
+CF1622	Botschaft (Ist Bremsmoment Summe, 0xEF): nicht aktuell; Empfanger: EGS, Sender: DSC
+CF1623	Botschaft (Ist Bremsmoment Summe, 0xEF): Prufsumme falsch; Empfanger: EGS, Sender: DSC
+CF1631	Botschaft (Status Fahrzeugstillstand, 0x2ED): fehlt; Empfanger: EGS, Sender: DSC
+CF1632	Botschaft (Status Fahrzeugstillstand, 0x2ED): nicht aktuell; Empfanger: EGS, Sender: DSC
+CF1633	Botschaft (Status Fahrzeugstillstand, 0x2ED): Prufsumme falsch; Empfanger: EGS, Sender: DSC
+CF1701	Botschaft (Status Gangwahlschalter, 0x197): fehlt; Empfanger: EGS, Sender: GWS
+CF1702	Botschaft (Status Gangwahlschalter, 0x197): nicht aktuell; Empfanger: EGS, Sender: GWS
+CF1703	Botschaft (Status Gangwahlschalter, 0x197): Prufsumme falsch; Empfanger: EGS, Sender: GWS
+CF1811	Botschaft (Fahrbahnneigung, 0x163): fehlt; Empfanger: EGS, Sender: DSC
+CF1812	Botschaft (Fahrbahnneigung, 0x163): nicht aktuell; Empfanger: EGS, Sender: DSC
+CF1813	Botschaft (Fahrbahnneigung, 0x163): Prufsumme falsch; Empfanger: EGS, Sender: DSC
+CF1821	Botschaft (Fahrbahnneigung, 0x199): fehlt; Empfanger: EGS, Sender: DSC
+CF1822	Botschaft (Fahrbahnneigung, 0x199): nicht aktuell; Empfanger: EGS, Sender: DSC
+CF1823	Botschaft (Fahrbahnneigung, 0x199): Prufsumme falsch; Empfanger: EGS, Sender: DSC
+CF1831	Botschaft (Fahrbahnneigung, 0x19A): fehlt; Empfanger: EGS, Sender: DSC
+CF1832	Botschaft (Fahrbahnneigung, 0x19A): nicht aktuell; Empfanger: EGS, Sender: DSC
+CF1833	Botschaft (Fahrbahnneigung, 0x19A): Prufsumme falsch; Empfanger: EGS, Sender: DSC
+CF1841	Botschaft (Konfiguration Schalter Fahrdynamik, 0x3A7): fehlt; Empfanger: EGS, Sender: DSC
+CF1842	Botschaft (Konfiguration Schalter Fahrdynamik, 0x3A7): nicht aktuell; Empfanger: EGS, Sender: DSC
+CF1843	Botschaft (Konfiguration Schalter Fahrdynamik, 0x3A7): Prufsumme falsch; Empfanger: EGS, Sender: DSC
+CF1851	Botschaft (Fahrbahnneigung, 0x1A1): fehlt; Empfanger: EGS, Sender: DSC
+CF1852	Botschaft (Fahrbahnneigung, 0x1A1): nicht aktuell; Empfanger: EGS, Sender: DSC
+CF1853	Botschaft (Fahrbahnneigung, 0x1A1): Prufsumme falsch; Empfanger: EGS, Sender: DSC
+CF1861	Botschaft (Fahrbahnneigung, 0x19F): fehlt; Empfanger: EGS, Sender: DSC
+CF1862	Botschaft (Fahrbahnneigung, 0x19F): nicht aktuell; Empfanger: EGS, Sender: DSC
+CF1863	Botschaft (Fahrbahnneigung, 0x19F): Prufsumme falsch; Empfanger: EGS, Sender: DSC
+CF1871	Botschaft (Fahrbahnneigung, 0x2E0): fehlt; Empfanger: EGS, Sender: DSC
+CF1872	Botschaft (Fahrbahnneigung, 0x2E0): nicht aktuell; Empfanger: EGS, Sender: DSC
+CF1873	Botschaft (Fahrbahnneigung, 0x2E0): Prufsumme falsch; Empfanger: EGS, Sender: DSC
+CF1881	Botschaft (Lenkwinkel Vorderachse, 0x302): fehlt; Empfanger: EGS, Sender: DSC
+CF1882	Botschaft (Lenkwinkel Vorderachse, 0x302): nicht aktuell; Empfanger: EGS, Sender: DSC
+CF1883	Botschaft (Lenkwinkel Vorderachse, 0x302): Prufsumme falsch; Empfanger: EGS, Sender: DSC
+CF1901	Botschaft (Relativzeit, 0x328) fehlt; Empfanger: EGS, Sender: KOMBI
+CF1911	Botschaft (Aussentemperatur, 0x2CA): fehlt; Empfanger: EGS, Sender: KOMBI
+CF1931	Botschaft (Kilometerstand/Reichweite, 0x330): fehlt; Empfanger: EGS, Sender: KOMBI
+CF2001	Botschaft (Klemmen, 0x12F): fehlt; Empfanger: EGS, Sender: BDC
+CF2002	Botschaft (Klemmen, 0x12F): nicht aktuell; Empfanger: EGS, Sender: BDC
+CF2003	Botschaft (Klemmen, 0x12F): Prufsumme falsch; Empfanger: EGS, Sender: BDC
+CF2011	Botschaft (Klemmen, 0x1E1): fehlt; Empfanger: EGS, Sender: BDC
+CF2012	Botschaft (Klemmen, 0x1E1): nicht aktuell; Empfanger: EGS, Sender: BDC
+CF2013	Botschaft (Klemmen, 0x1E1): Prufsumme falsch; Empfanger: EGS, Sender: BDC
+CF2021	Botschaft (Status Fahrzeug, 0x3A0): fehlt; Sender: ZGW; Empfanger: EGS
+CF2101	Botschaft (Schaltwippe, 0x207): fehlt; Empfanger: EGS, Sender: BDC
+CF2102	Botschaft (Schaltwippe , 0x207): nicht aktuell; Empfanger: EGS, Sender: BDC
+CF2103	Botschaft (Schaltwippe , 0x207): Prufsumme falsch; Empfanger: EGS, Sender: BDC
+CF2301	Botschaft (Kontakt Sicherheitsgurt, 0x297): fehlt; Empfanger: EGS, Sender: ACSM
+CF2302	Botschaft (Kontakt Sicherheitsgurt, 0x297): nicht aktuell; Empfanger: EGS, Sender: ACSM
+CF2303	Botschaft (Kontakt Sicherheitsgurt, 0x297): Prufsumme falsch; Empfanger: EGS, Sender: ACSM
+CF2501	Botschaft (Status Anhangerbetrieb, 0x2E4): fehlt; Empfanger: EGS, Sender: AHM
+CF2621	Botschaft (Daten Anzeige Antriebsstrang, 0x3FD A-CAN): fehlt; Empfanger: EGS, Sender: AE
+CF2622	Botschaft (Daten Anzeige Antriebsstrang, 0x3FD, A-CAN): nicht aktuell; Empfanger: EGS, Sender: AE
+CF2623	Botschaft (Daten Anzeige Antriebsstrang, 0x3FD, A-CAN): Prufsumme falsch; Empfanger: EGS, Sender: AE
+CF2901	Botschaft (Daten Position Getriebestrang, 0x212): fehlt; Empfanger: EGS, Sender: AE
+CF2911	Botschaft (Daten Anzeige Antriebsstrang, 0x3FD, FA-CAN): fehlt; Empfanger: EGS, Sender: AE
+CF2912	Botschaft (Daten Anzeige Antriebsstrang, 0x3FD, FA-CAN): nicht aktuell; Empfanger: EGS, Sender: AE
+CF2913	Botschaft (Daten Anzeige Antriebsstrang, 0x3FD, FA-CAN): Prufsumme falsch; Empfanger: EGS, Sender: AE
+CF2A01	Botschaft (Vorgabe Hochvolt-Batterie, 0x433): fehlt; Empfanger: EGS, Sender: AE
+CF2A11	Botschaft (Status E-Motor Traktion Langzeit, 0x192): fehlt; Empfanger: EGS, Sender: AE
+CF2A12	Botschaft (Status E-Motor Traktion Langzeit, 0x192): nicht aktuell; Empfanger: EGS, Sender: AE
+CF2A13	Botschaft (Status E-Motor Traktion Langzeit, 0x192): Prufsumme falsch; Empfanger: EGS, Sender: AE
+CF2A21	Botschaft (Powermanagement Niederspannung 0x3C9): fehlt; Empfanger: EGS, Sender: DME/DDE
+CF2B01	Botschaft (Status Hochvoltspeicher, 0x112): fehlt; Empfanger: EGS, Sender: SME
+CF2C11	Schnittstelle DME/DDE (Kurbelwellenmoment Motorsteuerung/Getriebesteuerung, 0xA5): Signal ungultig
+CF2C14	Signal (Ist-Moment Kurbelwelle Fahrerwunsch, 0xA7), ungultig
+CF2C21	Schnittstelle DME/DDE (Kurbelwellendrehzahl, 0xA5): Signal ungultig oder kennzeichnet eine schlechte Qualitat des Signals
+CF2C44	Signal (Drehmoment Kurbelwelle 2, 0xA6): ungultig
+CF2CE1	Signal (Winkel Fahrpedal, 0xD9): Signal ungultig oder kennzeichnet eine schlechte Qualitat des Signals
+CF2D01	Signal (OBD-Status Diagnosezyklus, 0x397): ungultig
+CF2D54	Signal (Leelauf Solldrehzahl, 0x3FB): ungultig
+CF2DC4	Signal (Status Antrieb Fahrzeug, 0x3F9): ungultig
+CF2E01	Signal (Bremsmoment, 0xEF): ungultig
+CF2EC2	Signal (Radgeschwindigkeit hinten links, 0x254): ungultig
+CF2ED2	Signal (Radgeschwindigkeit hinten rechts, 0x254): ungultig
+CF2EE2	Signal (Radgeschwindigkeit vorne links, 0x254): ungultig
+CF2EF2	Signal (Radgeschwindigkeit vorne rechts, 0x254): ungultig
+CF2F81	Signal (Klemmenstatus, 0x12F): ungultig; Empfanger: EGS, Sender: BDC
+CF2FC2	Schnittstelle DSC (Fahrbahnneigung , 0x163): Signal ungultig oder kennzeichnet eine schlechte Qualitat des Signals
+CF3104	Signal (Bedienung Wahlhebel, 0x197): ungultig
+CF3251	Signal (Schaltwippe, 0x207): ungultig; Empfanger: EGS; Sender: BDC
+CF3501	Signal (Status Bremsung Fahrer, 0x173): ungultig
+CF3704	Signal (Sollstatus Antrieb, 0x2B3): ungultig
+CF3852	Signal (MSA, 0x30B): Signal ungultig oder kennzeichnet eine schlechte Qualitat des Signals
+FFFFFF	unbekannter Fehlerort

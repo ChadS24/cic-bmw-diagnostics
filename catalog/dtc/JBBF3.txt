@@ -1,0 +1,367 @@
+020000	Energiesparmode aktiv
+02FF00	DM_Test_APP
+030100	FH FAH, Relais Offnen, fehlende Aussgangsspannung: Relaiskleber oder Sicherung defekt oder Kurzschluss nach Masse
+030101	FH FAH, Relais Schliessen, keine Aussgangsspannung: Relaiskleber oder Sicherung defekt oder Kurzschluss nach Masse
+030102	FH FAH, Relais Offnen: Kurzschluss nach Ubatt oder Relaiskleber
+030103	FH FAH, Relais Schliessen: Kurzschluss nach Ubatt oder Relaiskleber
+030105	FH FAH, Hallelement A: Hallelement defekt oder Leitungsunterbrechung
+030106	FH FAH, Hallelement B: Hallelement defekt oder Leitungsunterbrechung
+030107	FH FAH, Hallelemente A und B: Motoreinheit defekt oder Leitungsunterbrechung
+03010A	FH FAH, Hallelement A: Kurzschluss nach Masse
+03010B	FH FAH, Hallelement B: Kurzschluss nach Masse
+03010C	FH FAH, Hallelement A: Kurzschluss nach Ubatt
+03010D	FH FAH, Hallelement B: Kurzschluss nach Ubatt
+03010E	FH FAH, Hallelement A: Leitungsunterbrechung
+03010F	FH FAH, Hallelement B: Leitungsunterbrechung
+030110	FH FAH, Hallelemente zeigen falsche Drehrichtung: Verpolung Stecker oder Kabelbaum
+030111	FH FAH, Bewegung falscher Motor: Verpolung Stecker oder Kabelbaum
+030112	FH FAH: Timeout Ansteuerung, keine Blockerkennung
+030114	FH FAH: Nullposition uberfahren, Normierungsverlust
+030115	FH FAH: ungultige Kennlinie, keine Normierung vorhanden
+030116	FH FAH: Motortemperatur 90% Schwelle uberschritten
+030117	FH FAH: Motorlauf wegen Ubertemperatur unterbrochen
+030118	FH FAH: Kein Motorstart wegen Uberspannung/ Unterspannung
+030119	FH_FAH: Kodierdaten fehlerhaft
+03011C	FH FAH: Keine Initialisierung aufgrund ungultiger Randbedingungen
+03011D	FH FAH: Abschaltung Hallvorsorgung wegen Uberspannung
+03011E	FH FAH: Motoransteuerung nicht moglich, keine Spannung am Relaiseingang
+030180	FH BFH, Relais Offnen, fehlende Aussgangsspannung: Relaiskleber oder Sicherung defekt oder Kurzschluss nach Masse
+030181	FH BFH, Relais Schliessen, keine Aussgangsspannung: Relaiskleber oder Sicherung defekt oder Kurzschluss nach Masse
+030182	FH BFH, Relais Offnen: Kurzschluss nach Ubatt oder Relaiskleber
+030183	FH BFH, Relais Schliessen: Kurzschluss nach Ubatt oder Relaiskleber
+030185	FH BFH, Hallelement A: Hallelement defekt oder Leitungsunterbrechung
+030186	FH BFH, Hallelement B: Hallelement defekt oder Leitungsunterbrechung
+030187	FH BFH, Hallelemente A und B: Motoreinheit defekt oder Leitungsunterbrechung
+03018A	FH BFH, Hallelement A: Kurzschluss nach Masse
+03018B	FH BFH, Hallelement B: Kurzschluss nach Masse
+03018C	FH BFH, Hallelement A: Kurzschluss nach Ubatt
+03018D	FH BFH, Hallelement B: Kurzschluss nach Ubatt
+03018E	FH BFH, Hallelement A: Leitungsunterbrechung
+03018F	FH BFH, Hallelement B: Leitungsunterbrechung
+030190	FH BFH, Hallelemente zeigen falsche Drehrichtung: Verpolung Stecker oder Kabelbaum
+030191	FH BFH, Bewegung falscher Motor: Verpolung Stecker oder Kabelbaum
+030192	FH BFH: Timeout Ansteuerung, keine Blockerkennung
+030194	FH BFH: Nullposition uberfahren, Normierungsverlust
+030195	FH BFH: ungultige Kennlinie, keine Normierung vorhanden
+030196	FH BFH: Motortemperatur 90% Schwelle uberschritten
+030197	FH BFH: Motorlauf wegen Ubertemperatur unterbrochen
+030198	FH BFH: Kein Motorstart wegen Uberspannung/ Unterspannung
+030199	FH_BFH: Kodierdaten fehlerhaft
+03019C	FH BFH: Keine Initialisierung aufgrund ungultiger Randbedingungen
+03019D	FH BFH: Abschaltung Hallvorsorgung wegen Uberspannung
+03019E	FH BFH: Motoransteuerung nicht moglich, keine Spannung am Relaiseingang
+030340	Schaltzentrum Lenksaule (SZL): Interner Hardware-Fehler
+030341	Schaltzentrum Lenksaule (SZL), Lenkstock Blinker: Unzulassiger Code
+030342	Schaltzentrum Lenksaule (SZL), Lenkstock Blinker: Unplausibles Signal BC/FLA-Taster
+030343	Schaltzentrum Lenksaule (SZL), Lenkstock Blinker: Taster hangt (FAS/ BC/ FLA)
+030344	Schaltzentrum Lenksaule (SZL), Lenkstock Wischer: Unzulassiger Code
+030345	Schaltzentrum Lenksaule (SZL), Lenkstock Wischer: Intervall-Randel defekt
+030346	Schaltzentrum Lenksaule (SZL), Lenkstock Wischer: Taster Regensensor unplausibles Signal
+030347	Schaltzentrum Lenksaule (SZL), Lenkstock Wischer: LED-Taster Regensensor hat Kurzschluss nach Masse
+030348	Schaltzentrum Lenksaule (SZL), Lenkstock Wischer: Taster hangt (SWS,AIC)
+030349	Schaltzentrum Lenksaule (SZL), Lenkradheizung: Taster hangt
+03034A	Schaltzentrum Lenksaule (SZL), Lenkradheizung: Taster nicht verbaut oder LED Leitungsunterbrechung
+03034B	Schaltzentrum Lenksaule (SZL), Lenkradheizung: LED Kurzschluss nach Masse
+03034C	Schaltzentrum Lenksaule (SZL), Hupe: Taster hangt
+03034D	K-LIN 16, Schaltzentrum Lenksaule (SZL): Kommunikationsfehler
+030350	K-LIN_16 SZL: Fehlender LIN-Slave
+030351	K-LIN_16 SZL: Falsche Variante
+030352	K_LIN 16, Schaltzentrum Lenksaule (SZL): (ST_SZL_LIN) Alive-Zaehler-Fehler
+030401	Multifunktions-Lenkrad(MFL): interner Fehler
+030402	Multifunktions-Lenkrad(MFL): Schalterblock links defekt
+030403	Multifunktions-Lenkrad(MFL): Schalterblock rechts defekt
+030404	Multifunktions-Lenkrad(MFL): Tipprandel Widerspruch
+030405	Multifunktions-Lenkrad(MFL): Randel Widerspruch
+030406	Multifunktions-Lenkrad(MFL): Wippe Widerspruch
+030410	K-LIN_11 MFL: Fehlender LIN-Slave
+030411	K-LIN_11 MFL: Falsche Variante
+030412	K-LIN_11 MFL: nicht erwarteter LIN-Slave
+030413	K_LIN_11 Bootschaft(ST_STW_LIN): Alive-Zaehler-Fehler
+030414	K_LIN_11 Bootschaft(ST_STW_LIN): Pruefsummen-Fehler
+030480	Lenkradelektronic (LRE), Lenkradheizung Last: interner Fehler
+030481	Lenkradelektronic (LRE), Lenkradheizung NTC_Kontakt: interner Fehler
+030482	Lenkradelektronic (LRE), Lenkradheizung Kurzschluss
+030483	Lenkradelektronic (LRE), Lenkradheizung: interner Fehler
+030484	Lenkradelektronik (LRE), Lenkradvibration: Spannung ausserhalb gultigem Bereich
+030485	Lenkradelektronik (LRE), Lenkradvibration: Zulassige Stromaufnahme uberschritten
+030486	Lenkradelektronik (LRE), Lenkradvibration: Ubertemperatur
+030487	Lenkradelektronik (LRE) Aktuator: Leitungsunterbrechung
+030488	Lenkradelektronik (LRE) Aktuator: Kurzschluss nach Masse
+030490	K-LIN_11 LRE: Fehlender LIN-Slave
+030491	K-LIN_11 LRE: Falsche Variante
+030492	K-LIN_11 LRE: nicht erwarteter LIN-Slave
+030493	Botschaft (CTR_VIB_STW): Alive-Zaehler-Fehler
+030494	Botschaft (CTR_VIB_STW): Ausfall
+030495	Botschaft (CTR_VIB_STW): Pruefsummen-Fehler
+802080	Drucksensor: Kurzschluss nach Masse
+802081	Drucksensor: Leitungsbruch oder Kurzschluss nach Plus
+802082	Fondsschichtungspotentiometer: Kurzschluss nach Masse
+802083	Fondsschichtungspotentiometer: Leitungsbruch oder Kurzschluss nach Plus
+802084	Heckscheibenheizung, Relais: Kurzschluss nach Masse
+802085	Heckscheibenheizung, Relais: Leitung zum Relais unterbrochen oder Kurzschluss nach Plus
+80208B	Scheinwerferreinigungsanlage (SRA): Kurzschluss nach Plus, Relaiskleber oder Leitung von Relais zur SRA unterbrochen
+80208C	Scheinwerferreinigungsanlage (SRA): Relais defekt oder Leitung zum Relais unterbrochen
+80208D	Heckwischer: Blockiert
+80208E	Heckwischer, Relais: Relais defekt oder Leitung zum Relais unterbrochen
+80208F	Heckwischer, Relais: Kurzschluss nach Plus, Relaiskleber oder Leitung vom Relais zum Heckwischer unterbrochen
+802090	AUC-Sensor: Kurzschluss nach Plus oder Leitungsunterbrechung
+802091	AUC-Sensor: Kurzschluss nach Masse
+802092	AUC-Sensor: Ungultiges PWM-Signal
+802093	Kompressorventil: Kurzschluss nach Plus oder Leitungsunterbrechung
+802094	Kompressorventil: Kurzschluss nach Masse
+802095	Zusatzwasserpumpe: Kurzschluss nach Plus oder Leitungsunterbrechung
+802096	Zusatzwasserpumpe: Kurzschluss nach Masse
+802097	Wasserventil Fahrer: Kurzschluss nach Plus oder Leitungsunterbrechung
+802098	Wasserventil Fahrer: Kurzschluss nach Masse
+802099	Waschwasser-Pumpe vorne: Leitungsunterbrechung oder Kurzschluss nach Plus
+80209A	Waschwasser-Pumpe vorne: Kurzschluss nach Masse
+80209B	Zentralverriegelung, Relais Entriegeln: Relais defekt oder Sicherung F04 offen
+80209C	Zentralverriegelung, Relais Entriegeln: Kurzschluss nach Plus oder Relaiskleber
+80209D	Zentralverriegelung, Relais Verriegeln: Relais defekt oder Sicherung F04 offen
+80209E	Zentralverriegelung, Relais Verriegeln: Kurzschluss nach Plus oder Relaiskleber
+80209F	Zentralverriegelung, Relais Sichern: Relais defekt oder Sicherung F03 offen
+8020A0	Zentralverriegelung, Relais Sichern: Kurzschluss nach Plus oder Relaiskleber
+8020A1	Zentralverriegelung, Relais Selektives Verriegeln Fahrer: Relais defekt oder Sicherung F03 offen
+8020A2	Zentralverriegelung, Relais Selektives Verriegeln Fahrer: Kurzschluss nach Plus oder Relaiskleber
+8020A3	DC-DC-Wandler_2: Leitungsunterbrechung oder Kurzschluss nach Plus
+8020A4	DC-DC-Wandler_2: Ubertemperatur
+8020A5	DC-DC-Wandler_2: Defekt
+8020A7	Waschwasser-Pumpe hinten: Leitungsunterbrechung oder Kurzschluss nach Plus
+8020A8	Waschwasser-Pumpe hinten: Kurzschluss nach Masse
+8020A9	Sonnenrollo, Heck: Leitungsunterbrechung
+8020AA	Sonnenrollo, Heck: Kurzschluss
+8020AB	Aussenspiegel, Heizung: Leitungsunterbrechung oder Kurzschluss nach Plus
+8020AC	Aussenspiegel, Heizung: Kurzschluss nach Masse
+8020B3	Zentralverriegelung, Antrieb Heckklappe: Leitungsunterbrechung oder Kurzschluss nach Plus
+8020B4	Zentralverriegelung, Antrieb Heckklappe: Kurzschluss nach Masse
+8020B5	Zentralverriegelung, Antrieb Heckscheibe: Leitungsunterbrechung oder Kurzschluss nach Plus
+8020B6	Zentralverriegelung, Antrieb Heckscheibe: Kurzschluss nach Masse
+8020B7	Tanksensor links: Kurzschluss nach Masse
+8020B8	Tanksensor links: Kurzschluss nach Plus oder Leitungsunterbrechung
+8020B9	Tanksensor links: Signal ungultig
+8020BA	Tanksensor rechts: Kurzschluss nach Masse
+8020BB	Tanksensor rechts: Kurzschluss nach Plus oder Leitungsunterbrechung
+8020BC	Tanksensor rechts: Signal ungultig
+8020BD	Fensterheber Beifahrer vorne, Schalter: Kurzschluss nach Masse
+8020C1	Fensterheber Beifahrer hinten, Schalter: Kurzschluss nach Masse
+8020C2	Fensterheber Fahrer hinten, Schalter: Kurzschluss nach Masse
+8020C5	Wasserventil Beifahrer: Kurzschluss nach Plus oder Leitungsunterbrechung
+8020C6	Wasserventil Beifahrer: Kurzschluss nach Masse
+8020C7	Kompressorkupplung: Leitungsunterbrechung oder Kurzschluss nach Plus
+8020C8	Kompressorkupplung: Kurzschluss nach Masse
+8020C9	Bistabiles Relais Front: Leitungsunterbrechung, KL30F nicht aktivierbar
+8020CA	Bistabiles Relais Front: Leitungsunterbrechung, KL30F nicht abschaltbar
+8020CB	Bistabiles Relais Heck, Leitungsunterbrechung, KL30F nicht aktivierbar
+8020CC	Bistabiles Relais Heck: Leitungsunterbrechung, KL30F nicht abschaltbar
+8020CD	Umschaltventil PHEV: Leitungsunterbrechung oder Kurzschluss nach Plus
+8020CE	Umschaltventil PHEV: Kurzschluss nach Masse
+8020D0	Sensorversorgungsspannung: Kurzschluss gegen Plus oder Unterbrechung
+8020D1	Sensorversorgungsspannung: Kurzschluss gegen Minus
+8020D7	Zentralverriegelung Heckscheibe Kontakt: Heckscheibe klemmt, Schloss defekt oder Kurzschluss nach Masse
+8020D8	Zentralverriegelung Heckklappe Kontakt: Heckklappe klemmt, Schloss defekt oder Kurzschluss nach Masse
+8020D9	Zentralverriegelung SCA Heck Kontakt:SCA und Heckklappe klemmt, Schloss defekt oder Kurzschluss nach Masse
+8020DA	Batteriesensor, WakeUp-Leitung (WUP): Kurzschluss Plus
+8020DB	Batteriesensor, WakeUp-Leitung (WUP): Kurzschluss nach Masse oder Leitungsunterbrechung
+8020DE	Batteriesensor: PWM-Signal ungultig
+8020E6	Zundung ein: Startfahigkeit gefahrdet
+8020E7	Klemme 30B aktiv: Startfahigkeitsgrenze erreicht oder Kl. 30B lange Zeit aktiv
+8020E8	Klemme 30F Reset/Abschaltung
+8020E9	DC-DC-Wandler_1: Leitungsunterbrechung oder Kurzschluss nach Plus
+8020EA	DC-DC-Wandler_1: Ubertemperatur
+8020EB	DC-DC-Wandler_1: Defekt
+802102	Unterspannung erkannt
+802103	Uberspannung erkannt
+802104	Kodierdaten: Modul nicht kodiert
+802105	Kodierdaten: Abbruch der Transaktion
+802106	Kodierdaten: Signaturfehler
+802107	Kodierdaten: Prufstempel stimmt nicht mit Fahrgestellnummer uberein
+802108	Kodierdaten: Abbruch aufgrund ungultiger Daten
+8021BD	Fensterheber Beifahrer vorne, Schalter: Schalter hangt
+8021C1	Fensterheber Beifahrer hinten, Schalter: Schalter hangt
+8021C2	Fensterheber Fahrer hinten, Schalter: Schalter hangt
+8021D1	Klima-Abschaltventil Hybrid: Kurzschluss nach Plus oder Leitungsunterbrechung
+8021D2	Klima-Abschaltventil Hybrid: Kurzschluss nach Masse
+8021D3	Klemme 30F: kein Reset/Abschaltung da Fehler in Klemme-30B-Eingang
+8021D4	Klemme 30F: kein Reset/Abschaltung da Steuerung Stromanforderung KL30_f ungueltig/Timeout
+8021D5	Koprozessor, falsche SW-Version
+8021D6	Koprozessor, keine SW vorhanden
+8021E0	Deaktivierung der Weckeingange JBBF durch Wackelkontakt
+C90468	Body-CAN Control Module Bus OFF
+C90BFF	DM_Test_COM
+C90C7E	K-LIN_3 Wischer: Carcode ungultig
+C90C7F	K-LIN_3 Wischer: Carcode nicht definiert
+C90C80	K-LIN_3 Wischer: HW-Fehler erkannt
+C90C81	K-LIN_3 Wischer: Blockierung erkannt
+C90C82	K-LIN_3 Wischer: Uberlast erkannt
+C90C85	K-LIN_3 RLS: Hardwarefehler Regensensor
+C90C86	K-LIN_3 RLS: keine opt. Initialisierung moglich
+C90C87	K-LIN_3 RLS: Ubertemperatur
+C90C89	K-LIN_3 RLS: Hardwarefehler Lichtsensor
+C90C8A	K-LIN_3 RLS: Kalibrierungsfehler Lichtsensor
+C90C8B	K-LIN_3 RLS: Plausibilitat Lichtsensor
+C90C8C	K-LIN_3 RLS: Plausibilitat Solarsensor
+C90C8D	K-LIN_3 RLS: Fehler Beschlagsensor
+C90C93	K-LIN_3 Innenspiegel: Interner Fehler (nur bis I-450)
+C90C94	K-LIN_3 Innenspiegel: Elektrochrom Kurzschluss nach Plus
+C90C95	K-LIN_3 Innenspiegel: Elektrochrom Kurzschluss nach Masse
+C90C96	K-LIN_3 Innenspiegel: Elektrochrom Fehler
+C90C97	K-LIN_3 Innenspiegel: Fehler in Licht Sensor Elektrochrom 1
+C90C98	K-LIN_3 Innenspiegel: Fehler in Licht Sensor Elektrochrom 2
+C90C99	K-LIN_3 Innenspiegel: Fehler in Sensor Magnetfeld
+C90C9A	K-LIN_3 Innenspiegel: Fehler in Kompass Anzeige
+C90C9B	K-LIN_3 Innenspiegel: ETC Kurzschluss nach Plus
+C90C9C	K-LIN_3 Innenspiegel: ETC Kurzschluss nach Masse
+C90C9D	K-LIN_3 RLS: Kodierdaten-Fehler, inkonsistenter Kodierindex
+C90C9E	K-LIN_3 RLS: Kodierdaten fehlen
+C90C9F	K-LIN_3 RLS: Falsche Variante verbaut, Beschlagsensor defekt oder Frontlichtsensor defekt
+C90CA0	K-LIN_3 UGDO: Kodierdaten fehlen
+C90CA1	K-LIN_3 UGDO: Kodierdaten fehlerhaft, JBBFE Checksum
+C90CA2	K-LIN_3 UGDO: Kodierdaten fehlerhaft, UGDO Checksum
+C90CA3	K-LIN_3 UGDO: Kodierung, Zeitueberschreitung
+C90CA4	K-LIN_3 UGDO: Kodierung, ungueltige Adresse
+C90CA5	K-LIN_3 UGDO: Kodierung, nicht durchfuhrbar
+C90CA7	K-LIN_3 Innenspiegel: Falsche Variante verbaut
+C90CA8	K-LIN_3 Innenspiegel: Fehlender LIN-Slave
+C90CA9	K-LIN_3 RLS: Fehlender LIN-Slave
+C90CAA	K-LIN_3 UGDO: Fehlender LIN-Slave
+C90CAB	K-LIN_3 Wischer: Fehlender LIN-Slave
+C90CAC	K-LIN_3 Innenspiegel: nicht erwarteter LIN-Slave
+C90CAD	K-LIN_3 RLS: nicht erwarteter LIN-Slave
+C90CAF	K-LIN_3 UGDO: nicht erwarteter LIN-Slave
+C90CB1	K-LIN_3 UGDO: Falsche Variante verbaut
+C90CB2	K-LIN_3 UGDO: Kodierung, ungueltiger Kodierindex
+C90CBE	K-LIN_5 Schalterblock Sitz-Mem/Massage BFH: Fehler im EEPROM
+C90CBF	K-LIN_5 Schalterblock Sitz-Mem/Massage BFH: Fehler Uberlastung PWM
+C90CC3	K-LIN_5 Sonnenrollo Beifahrer hinten: Kurzschluss
+C90CC4	K-LIN_5 Sonnenrollo Beifahrer hinten: Leitungsunterbrechung
+C90CC5	K-LIN_5 Sonnenrollo Beifahrer hinten: Interner Elektronikfehler
+C90CC7	K-LIN_5 Schalterblock Sitz-Mem/Massage BFH: Schalter hangt
+C90CC8	K-LIN_5 Sonnenrollo Beifahrer hinten: Schalter hangt
+C90CC9	K-LIN_5 Schalterblock Sitz-Mem/Massage BFH: Falsche Variante verbaut
+C90CCA	K-LIN_5 Laderaumabdeckung: Fehlender LIN-Slave
+C90CCB	K-LIN_5 Schalterblock Sitz-Mem/Massage BFH: Fehlender LIN-Slave
+C90CCC	K-LIN_5 Sonnenrollo Beifahrer hinten: Fehlender LIN-Slave
+C90CCD	K-LIN_5 Laderaumabdeckung: nicht erwarteter LIN-Slave
+C90CCE	K-LIN_5 Schalterblock Sitz-Mem/Massage BFH: nicht erwarteter LIN-Slave
+C90CCF	K-LIN_5 Sonnenrollo Beifahrer hinten: nicht erwarteter LIN-Slave
+C90CD1	K-LIN_5,7 Sonnenrollo Fahrer/Beifahrer hinten: Aussentemperatur zu gering
+C90CD2	K-LIN_16 SZL: Fehlender LIN-Slave (nur bis F25 I250)
+C90CD3	K-LIN_16 SZL: nicht erwarteter LIN-Slave (nur bis F25 I250)
+C90CD4	K-LIN-5: F18 Sitzverstellschalter BF Fond: Fehlender LIN-Slave
+C90CD5	K-LIN-5: F18 Sitzverstellschalter BF Fond: nicht erwarteter LIN-Slave
+C90CD6	K-LIN-5: F18 Sitzverstellschalter BF Fond: Ein Taster hangt
+C90CD7	K-LIN-5 F18 Sitzverstellschalter BF Fond: EEPROM Fehler
+C90CD8	K-LIN-5 F18 Sitzverstellschalter BF Fond: Uberlastung der PWM Pins
+C90D3E	K-LIN_6 Schalter Sitzheizung hinten rechts: Fehler im EEPROM
+C90D3F	K-LIN_6 Schalter Sitzheizung hinten rechts: Uberlastung PWM
+C90D41	K-LIN_6 Sitzheizung BFH: Temperatursensor Lehne, Kurzschluss
+C90D42	K-LIN_6 Sitzheizung BFH: Temperatursensor Lehne, Leitungsbruch
+C90D43	K-LIN_6 Sitzheizung BFH: Temperatursensor Lehne, Unplausibles Signal
+C90D44	K-LIN_6 Sitzheizung BFH: Temperatursensor Kissen, Kurzschluss
+C90D45	K-LIN_6 Sitzheizung BFH: Temperatursensor Kissen, Leitungsbruch
+C90D46	K-LIN_6 Sitzheizung BFH: Temperatursensor Kissen, Unplausibles Signal
+C90D47	K-LIN_6 Sitzheizung BFH: Heizmatte Lehne, Kurzschluss nach Masse
+C90D48	K-LIN_6 Sitzheizung BFH: Heizmatte Lehne, Leitungsbruch oder Kurzschluss nach Plus
+C90D49	K-LIN_6 Sitzheizung BFH: Heizmatte Kissen, Kurzschluss nach Masse
+C90D4A	K-LIN_6 Sitzheizung BFH: Heizmatte Kissen, Leitungsbruch oder Kurzschluss nach Plus
+C90D4D	K-LIN_6 Sitzheizung BFH: Leiterplatte Temperatur, zu hoch
+C90D50	K-LIN_6 Sitzheizung FAH: Temperatursensor Lehne, Kurzschluss
+C90D51	K-LIN_6 Sitzheizung FAH: Temperatursensor Lehne, Leitungsbruch
+C90D52	K-LIN_6 Sitzheizung FAH: Temperatursensor Lehne, Unplausibles Signal
+C90D53	K-LIN_6 Sitzheizung FAH: Temperatursensor Kissen, Kurzschluss
+C90D54	K-LIN_6 Sitzheizung FAH: Temperatursensor Kissen, Leitungsbruch
+C90D55	K-LIN_6 Sitzheizung FAH: Temperatursensor Kissen, Unplausibles Signal
+C90D56	K-LIN_6 Sitzheizung FAH: Heizmatte Lehne, Kurzschluss nach Masse
+C90D57	K-LIN_6 Sitzheizung FAH: Heizmatte Lehne, Leitungsbruch oder Kurzschluss nach Plus
+C90D58	K-LIN_6 Sitzheizung FAH: Heizmatte Kissen, Kurzschluss nach Masse
+C90D59	K-LIN_6 Sitzheizung FAH: Heizmatte Kissen, Leitungsbruch oder Kurzschluss nach Plus
+C90D5C	K-LIN_6 Sitzheizung FAH: Leiterplatte Temperatur, zu hoch
+C90D60	K-LIN_6 xAUC_Sensor: Interner Sensorfehler
+C90D71	K-LIN_6 Sitzheizung BFH: Fehlender LIN-Slave
+C90D72	K-LIN_6 Sitzheizung FAH: Fehlender LIN-Slave
+C90D73	K-LIN_6 Schalter Sitzheizung hinten links: Fehlender LIN-Slave
+C90D74	K-LIN_6 xAUC_Sensor: Fehlender LIN-Slave
+C90D76	K-LIN_6 Sitzheizung BFH: Nicht erwarteter LIN-Slave
+C90D77	K-LIN_6 Sitzheizung FAH: Nicht erwarteter LIN-Slave
+C90D78	K-LIN_6 Schalter Sitzheizung hinten links: Nicht erwarteter LIN-Slave
+C90D79	K-LIN_6 xAUC_Sensor: Nicht erwarteter LIN-Slave
+C90D7B	K-LIN_6 Schalter Sitzheizung hinten: Taster linke Seite klemmt
+C90D7C	K-LIN_6 Schalter Sitzheizung hinten: Taster rechte Seite klemmt
+C90D7F	K-LIN_6 Schalter Sitzheizung hinten links: Fehler im EEPROM
+C90D80	K-LIN_6 Schalter Sitzheizung hinten links: Uberlastung PWM
+C90D83	K-LIN_6 Schalter Sitzheizung hinten rechts: Fehlender LIN-Slave
+C90D84	K-LIN_6 Schalter Sitzheizung hinten rechts: Nicht erwarteter LIN-Slave
+C90D85	K-LIN_6 Sitzheizung BF: Temperatursensor Lehne, Kurzschluss
+C90D86	K-LIN_6 Sitzheizung BF: Temperatursensor Lehne, Leitungsbruch
+C90D87	K-LIN_6 Sitzheizung BF: Temperatursensor Lehne, Unplausibles Signal
+C90D88	K-LIN_6 Sitzheizung BF: Temperatursensor Kissen, Kurzschluss
+C90D89	K-LIN_6 Sitzheizung BF: Temperatursensor Kissen, Leitungsbruch
+C90D8A	K-LIN_6 Sitzheizung BF: Temperatursensor Kissen, Unplausibles Signal
+C90D8B	K-LIN_6 Sitzheizung BF: Heizmatte Lehne, Kurzschluss nach Masse
+C90D8C	K-LIN_6 Sitzheizung BF: Heizmatte Lehne, Leitungsbruch oder Kurzschluss nach Plus
+C90D8D	K-LIN_6 Sitzheizung BF: Heizmatte Kissen, Kurzschluss nach Masse
+C90D8E	K-LIN_6 Sitzheizung BF: Heizmatte Kissen, Leitungsbruch oder Kurzschluss nach Plus
+C90D8F	K-LIN_6 Sitzheizung BF: Leiterplatte Temperatur, zu hoch
+C90D90	K-LIN_6 Sitzheizung FA: Temperatursensor Lehne, Kurzschluss
+C90D91	K-LIN_6 Sitzheizung FA: Temperatursensor Lehne, Leitungsbruch
+C90D92	K-LIN_6 Sitzheizung FA: Temperatursensor Lehne, Unplausibles Signal
+C90D93	K-LIN_6 Sitzheizung FA: Temperatursensor Kissen, Kurzschluss
+C90D94	K-LIN_6 Sitzheizung FA: Temperatursensor Kissen, Leitungsbruch
+C90D95	K-LIN_6 Sitzheizung FA: Temperatursensor Kissen, Unplausibles Signal
+C90D96	K-LIN_6 Sitzheizung FA: Heizmatte Lehne, Kurzschluss nach Masse
+C90D97	K-LIN_6 Sitzheizung FA: Heizmatte Lehne, Leitungsbruch oder Kurzschluss nach Plus
+C90D98	K-LIN_6 Sitzheizung FA: Heizmatte Kissen, Kurzschluss nach Masse
+C90D99	K-LIN_6 Sitzheizung FA: Heizmatte Kissen, Leitungsbruch oder Kurzschluss nach Plus
+C90D9A	K-LIN_6 Sitzheizung FA: Leiterplatte Temperatur, zu hoch
+C90D9B	K-LIN_6 Sitzheizung BF: Fehlender LIN-Slave
+C90D9C	K-LIN_6 Sitzheizung FA: Fehlender LIN-Slave
+C90D9D	K-LIN_6 Sitzheizung BF: Nicht erwarteter LIN-Slave
+C90D9E	K-LIN_7 Schalterblock Sitz-Mem/Massage FAH: Fehler im EEPROM
+C90D9F	K-LIN_7 Schalterblock Sitz-Mem/Massage FAH: Fehler Uberlastung PWM
+C90DA1	K-LIN_7 Sonnenrollo Fahrer hinten: Kurzschluss
+C90DA2	K-LIN_7 Sonnenrollo Fahrer hinten: Leitungsunterbrechung
+C90DA3	K-LIN_7 Sonnenrollo Fahrer hinten: Interner Elektronikfehler
+C90DA5	K-LIN_7 Schalterblock Sitz-Mem/Massage FAH: Schalter hangt
+C90DA6	K-LIN_7 Sonnenrollo Fahrer hinten: Schalter hangt
+C90DA7	K-LIN_7 Schalterblock Sitz-Mem/Massage FAH: Falsche Variante
+C90DA8	K-LIN_7 Schalterblock Sitz-Mem/Massage FAH: Fehlender LIN-Slave
+C90DA9	K-LIN_7 Sonnenrollo Fahrer hinten: Fehlender LIN-Slave
+C90DAA	K-LIN_7 Schalterblock Sitz-Mem/Massage FAH: Nicht erwarteter LIN-Slave
+C90DAB	K-LIN_7 Sonnenrollo Fahrer hinten: Nicht erwarteter LIN-Slave
+C90DAD	K-LIN_6 Sitzheizung FA: Nicht erwarteter LIN-Slave
+C90DAE	K-LIN_11 LRE: Fehlender LIN-Slave (nur bis F25 I250)
+C90DAF	K-LIN_11 LRE: nicht erwarteter LIN-Slave (nur bis F25 I250)
+C90DB0	K-LIN_11 MFL: Fehlender LIN-Slave (nur bis F25 I250)
+C90DB1	K-LIN_11 MFL: nicht erwarteter LIN-Slave (nur bis F25 I250)
+C90DB2	K-LIN_16 SZL: Falsche Variante (nur bis F25 I250)
+C90DB3	K-LIN_11 LRE: Falsche Variante (nur bis F25 I250)
+C90DB4	K-LIN_6 Sitzheizung FAH: Relaiskleber oder Kurzschluss Ausgang
+C90DB5	K-LIN_6 Sitzheizung FAH: interner Steuergeratefehler
+C90DB6	K-LIN_6 Sitzheizung BFH: Relaiskleber oder Kurzschluss Ausgang
+C90DB7	K-LIN_6 Sitzheizung BFH: interner Steuergeratefehler
+C90DB8	K-LIN_6 Sitzheizung FA: Relaiskleber oder Kurzschluss Ausgang
+C90DB9	K-LIN_6 Sitzheizung FA: interner Steuergeratefehler
+C90DBA	K-LIN_6 Sitzheizung BF: Relaiskleber oder Kurzschluss Ausgang
+C90DBB	K-LIN_6 Sitzheizung BF: interner Steuergeratefehler
+C90DBC	K-LIN_7 EMB: Fehlender LIN-Slave
+C90DBD	K-LIN_7 EMB: nicht erwarteter LIN-Slave
+C90DBE	K-LIN_7 Emblem: Schalter Endanschlag
+C90DBF	K-LIN_7 Emblem: Emblem blockiert
+C91402	ID2BF Wasserventil Timeout
+C91404	ID246 Statusklima Timeout
+C91405	ID246 Kompressorventil Ungueltig
+C91406	ID246 Heckscheizung Ungueltig
+C91407	ID246 Zusatzwasserpumpe Ungueltig
+C91408	ID2A6 Bedienung Wischer Timeout
+C9140B	ID1E7 Sitzheizung FA Ungueltig
+C9140C	ID1E8 Sitzheizung BF Ungueltig
+C9140D	ID12F Klemmen Timeout
+C9140E	ID246 Kompressor_Kupplung_Ungletig
+C91414	ID2BF Wasserventil Ungueltig
+C91416	ID26E Steuerung FHSHD Timeout
+C91417	ID2A0 Steuerung Zentralverriegelung Timeout
+C91418	ID24B Status Tursensoren Timeout
+C91420	Koprozessor: Flashen aktiv
+C91421	ID97 Status-Precrash-Master: Checksumme
+C91422	ID97 Status-Precrash-Master: Timeout
+FFFFFF	unbekannter Fehlerort

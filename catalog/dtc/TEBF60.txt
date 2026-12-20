@@ -1,0 +1,96 @@
+0096A8	Watchdog-Reset uP
+0096A9	Clock-Monitor-Reset uP
+0096AA	Illegal Opcode uP
+0096AB	incorrect body number
+0096AC	System time error
+0096AD	Time out ID 01H
+0096AE	Time out ID 02H
+0096AF	Time out ID 03H
+0096B0	Time out ID 04H
+0096B1	Time out ID 05H
+0096B2	Time out ID 06H
+0096B3	Time out ID 07H
+0096B4	Time out ID 08H
+0096B5	Time out ID 09H
+0096B6	Time out ID 0AH
+0096B7	Time out ID 0BH
+0096B8	Time out ID 0CH
+0096B9	Time out ID 0DH
+0096BA	Time out ID 0EH
+0096BB	Time out ID 0FH
+0096BC	Time out ID 20H
+0096BD	Time out ID 21H
+0096BE	Time out ID 22H
+0096BF	Time out ID 71H
+0096C0	Coding data Checksum error
+0096C2	Pre-Drive-Check_3 : to little telegram
+0096C3	Pre-Drive-Check_3 : data error at telegram
+0096C4	Pre-Drive-Check_3 : communication error
+0096C5	unplausible crash severity
+0096C6	short or (wiring) break H/L-Side-Switch detonation circuit1
+0096C7	short detonation circuit1 after Ground
+0096C8	short detonation circuit1 after Plus
+0096C9	resistor detonation pill detonation circuit1 to small
+0096CA	resistor detonation pill detonation circuit1 to big
+0096CB	resistor detonation pill detonation circuit1 not measured
+0096CC	(wiring) break detonation circuit1
+0096CD	Voltage detonation circuit1 n.i.O.
+0096CE	ignition capacitor detonation circuit1 n.i.O.
+0096CF	Coding/Configuration detonation circuit1 dissonant
+0096D0	(wiring) break Discharge circuit detonation circuit1
+0096D1	short or (wiring) break H/L-Side-Switch detonation circuit2
+0096D2	short detonation circuit2 after Ground
+0096D3	short detonation circuit2 after Plus
+0096D4	resistor detonation pill detonation circuit2 to small
+0096D5	resistor detonation pill detonation circuit2 to big
+0096D6	resistor detonation pill detonation circuit2 not measured
+0096D7	(wiring) break detonation circuit2
+0096D8	Voltage detonation circuit2 n.i.O.
+0096D9	ignition capacitor detonation circuit2 n.i.O.
+0096DA	Coding/Configuration detonation circuit2 dissonant
+0096DB	(wiring) break Discharge circuit detonation circuit2
+0096DC	reserved 3
+0096DD	Error at alarm path
+0096DE	Algo-Parameter inconsistent
+0096DF	EAM-Parameter inconsistent
+0096E0	Detonation activated
+0096E1	pressure sensor parity error
+0096E2	pressure sensor SRDY-clock error
+0096E3	pressure sensor Data area Inital oscillating error
+0096E4	pressure sensor EEPROM inconsistent
+0096E5	pressure sensor self check Time out
+0096E6	pressure sensor filter error
+0096E7	COP-Watchdog faulty
+0096F2	pressure sensor Data area implausible
+0096F3	pressure sensor pressure delta implausible
+0096F4	pressure sensor Error at check 1
+0096F5	pressure sensor Error at array-check
+0096F6	pressure sensor Error SIORX overrun
+0096F7	Energy saving mode active
+0096F8	communication with Detonation-IC disturbed
+0096F9	short or (wiring) break low-side-contactor detonation circuit1
+0096FA	short or (wiring) break high-side-contactor detonation circuit1
+0096FB	short or (wiring) break low-side-contactor detonation circuit2
+0096FC	short or (wiring) break high-side-contactor detonation circuit2
+0096FD	Voltage supervision ASE lower Limit value fall below
+0096FE	Voltage supervision ASE upper Limit value exceed
+0096FF	Clamp 30 missing
+009B88	ambient light defect
+009B89	mirror position poti sensor 1 defect
+009B8A	mirror position poti sensor 2 defect
+009B8B	mirror position poti sensor Supply defect
+009B8C	puddle light defect
+009B8E	power window Hall Supply defect
+009B8F	switch-block communication disturbed
+009B92	power window Hall Sensor defect
+009B93	power window Relay defect
+009B94	power window EEPROM Checksum error
+009B95	exterior mirror engine 1 defect
+009B96	exterior mirror engine 2 defect
+009B97	exterior mirror Flap-engine defect
+009B98	exterior mirror Error Common-cable
+009B9A	Software at check-Modus
+009B9B	central locking lock-engine Defect
+009B9C	central locking save-engine Defect
+009B9D	central locking Common-cable Defect
+009B9E	entry illumination Defect

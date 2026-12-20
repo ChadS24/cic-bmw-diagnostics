@@ -1,0 +1,105 @@
+020F00	Energiesparmode aktiv
+02FF0F	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
+482B80	GHAS Klemme 30: Unterspannung
+482B81	GHAS Klemme 30: Uberspannung
+482B82	GHAS Klemme 30b: Unterspannung
+482B83	GHAS Klemme 30b: Uberspannung
+482B84	GHAS Stellmotor Hallsensoren, Versorgungsspannung: ausserhalb gultigem Bereich
+482B85	GHAS Stellmotor Temperatursensor, Signal: Temperatur nicht plausibel
+482B86	GHAS Stellmotor Hallsensor 1, Signal: Spannung ausserhalb gultigem Bereich
+482B87	GHAS Stellmotor Hallsensor 2, Signal: Spannung ausserhalb gultigem Bereich
+482B88	GHAS Stellmotor Hallsensoren, Signale: Hallsensor Signalleitungen vertauscht
+482B89	GHAS Stellmotor Temperatursensor, Signal: Temperatur ausserhalb gultigem Bereich
+482B8A	GHAS Oeltemperatursensor, Signal: Temperatur ausserhalb gutligem Bereich
+482B8B	GHAS Stellmotor, Ansteuerung: Strommessung nicht plausibel
+482B8C	GHAS Stellmotor, Ansteuerung: Motor+ oder Motor- offene Leitung
+482B8D	GHAS Stellmotor, Ansteuerung: Motor+ oder Motor- Kurzschluss nach Masse
+482B8E	GHAS Stellmotor Ansteuerung: Motor+ oder Motor- Kurzschluss nach Plus
+482B8F	GHAS Oeltemperatursensor, Signal: Temperatur nicht plausibel
+482B92	GHAS Stellmotor, Ansteuerung: Motorendstufentreiber uberlastet und temporar nicht verfugbar (Ubertemperaturschutz aktiv)
+482B93	GHAS Stellmotor, Ansteuerung: Motorendstufentreiber uberlastet und permanent nicht verfugbar
+482B94	GHAS interner Steuergeratefehler: Motorendstufe defekt
+482B96	GHAS Steuergerat : Motorendstufentreiber Initialisierungsfehler
+482B9C	GHAS interner Steuergeratefehler: unerwarteter Reset
+482B9E	GHAS interner Steuergeratefehler: Steuergerat defekt
+482B9F	GHAS interner Steuergeratefehler: Software Funktionsuberwachung hat ausgelost
+482BA0	GHAS interner Steuergeratefehler: ROM Fehler detektiert
+482BA1	GHAS interner Steuergeratefehler: Software Fehlfunktion
+482BA5	GHAS interner Steuergeratefehler: Hardware Funktionsuberwachung hat ausgelost
+482BA6	GHAS Stellmotor, Ansteuerung: Motor+ und Motor- Leitungen vertauscht
+482BA7	GHAS Sperre: Sperre nicht an SG angelernt (Kalibrierung Sperre fehlt)
+482BA8	GHAS Sperre: Sperre uberlastet und temporar nicht verfugbar (Ubertemperaturschutz aktiv)
+482BA9	GHAS Stellmotor Hallsensoren, Signale: nicht plausibel (Motorposition nicht plausibel)
+482BAB	GHAS Sperre: Stellmotor dreht frei
+482BAC	GHAS, DSC Funktion: nicht verfugbar
+482BAD	GHAS Sperre: mechanisches Spiel in der Sperre zu gross
+482BAE	GHAS Sperre: Initialisierung konnte nicht im erlaubten Zeitfenster abgeschlossen werden
+482BD0	Codierung: Unplausible Daten wahrend Transaktion
+482BD1	Codierung: Steuergerat ist nicht codiert
+482BD2	Codierung: Fehler bei Codierung aufgetreten
+482BD3	Codierung: Codierung passt nicht zum Fahrzeug
+482BD4	Codierung: Signatur fur Daten ungultig
+CCC41F	GHAS FlexRay: Physikalischer Fehler
+CCC420	GHAS FlexRay: Controller Fehler
+CCCBFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
+CCD401	Botschaft (56.1.2 , Neigung Fahrbahn - Lenkwinkel Vorderachse Effektiv) fehlt, Empfanger GHAS, Sender ICM_QL
+CCD402	Botschaft (40.1.4 , Drehmoment Kurbelwelle 1 - Winkel Fahrpedal) fehlt, Empfanger GHAS, Sender DME1
+CCD403	Botschaft (46.0.1 , Ist Drehzahl Rad) fehlt, Empfanger GHAS, Sender DSC_Modul
+CCD404	Botschaft (55.3.4 , Geschwindigkeit Fahrzeug) fehlt, Empfanger GHAS, Sender ICM_QL
+CCD405	Botschaft (56.0.2 , Vertikalbeschleunigung Schwerpunkt - Giergeschwindigkeit Fahrzeug) fehlt, Empfanger GHAS, Sender ICM_QL
+CCD406	Botschaft (55.0.2 , Langsbeschleunigung Schwerpunkt - Querbeschleunigung Schwerpunkt) fehlt, Empfanger GHAS, Sender ICM_QL
+CCD407	Botschaft (47.1.2 , Status Stabilisierung DSC) fehlt, Empfanger GHAS, Sender DSC_Modul
+CCD408	Botschaft (230.0.2 , Daten Antriebsstrang 2) fehlt, Empfanger GHAS, Sender DME1
+CCD409	Botschaft (252.1.4 , Aussentemperatur) fehlt, Empfanger GHAS, Sender Kombi
+CCD40A	Botschaft (276.2.8 , Relativzeit) fehlt, Empfanger GHAS, Sender Kombi
+CCD40B	Botschaft (276.4.8 , Kilometerstand - Reichweite) fehlt, Empfanger GHAS, Sender Kombi
+CCD40C	Botschaft (67.0.2 , Soll Quermomentenverteilung Hinterachse) fehlt, Empfanger GHAS, Sender DSC_Modul
+CCD40E	Botschaft (271.4.8 , Toleranzabgleich Rad) fehlt, Empfanger GHAS, Sender ICM_QL
+CCD40F	Botschaft (275.7.8 , Fahrgestellnummer) fehlt, Empfanger GHAS, Sender CAS
+CCD410	Botschaft (116.0.2 , Klemmen) fehlt, Empfanger GHAS, Sender CAS
+CCD412	Botschaft (41.3.4 , Radmoment Antrieb 1 - Radmoment Antrieb 2) fehlt, Empfanger GHAS, Sender DME1
+CCD414	Botschaft (56.1.2 , Neigung Fahrbahn - Lenkwinkel Vorderachse Effektiv) Alive-Zahler-Fehler, Empfanger GHAS, Sender ICM_QL
+CCD415	Botschaft (40.1.4 , Drehmoment Kurbelwelle 1 - Winkel Fahrpedal) Alive-Zahler-Fehler, Empfanger GHAS, Sender DME1
+CCD416	Botschaft (46.0.1 , Ist Drehzahl Rad) Alive-Zahler-Fehler, Empfanger GHAS, Sender DSC_Modul
+CCD417	Botschaft (55.3.4 , Geschwindigkeit Fahrzeug) Alive-Zahler-Fehler, Empfanger GHAS, Sender ICM_QL
+CCD418	Botschaft (56.0.2 , Vertikalbeschleunigung Schwerpunkt - Giergeschwindigkeit Fahrzeug) Alive-Zahler-Fehler, Empfanger GHAS, Sender ICM_QL
+CCD419	Botschaft (55.0.2 , Langsbeschleunigung Schwerpunkt - Querbeschleunigung Schwerpunkt) Alive-Zahler-Fehler, Empfanger GHAS, Sender ICM_QL
+CCD41A	Botschaft (47.1.2 , Status Stabilisierung DSC) Alive-Zahler-Fehler, Empfanger GHAS, Sender DSC_Modul
+CCD41B	Botschaft (230.0.2 , Daten Antriebsstrang 2) Alive-Zahler-Fehler, Empfanger GHAS, Sender DME1
+CCD41D	Botschaft (67.0.2 , Soll Quermomentenverteilung Hinterachse) Alive-Zahler-Fehler, Empfanger GHAS, Sender DSC_Modul
+CCD41E	Botschaft (55.3.4 , Geschwindigkeit Fahrzeug) Prufsummenfehler, Empfanger GHAS, Sender ICM_QL
+CCD41F	Botschaft (116.0.2 , Klemmen) Alive-Zahler-Fehler, Empfanger GHAS, Sender CAS
+CCD420	Botschaft (41.3.4 , Radmoment Antrieb 1 - Radmoment Antrieb 2)Alive-Zahler-Fehler, Empfanger GHAS, Sender DME1
+CCD422	Botschaft (56.1.2 , Neigung Fahrbahn - Lenkwinkel Vorderachse Effektiv) Prufsummenfehler, Empfanger GHAS, Sender ICM_QL
+CCD423	Botschaft (40.1.4 , Drehmoment Kurbelwelle 1 - Winkel Fahrpedal) Prufsummenfehler, Empfanger GHAS, Sender DME1
+CCD424	Botschaft (46.0.1 , Ist Drehzahl Rad) Prufsummenfehler, Empfanger GHAS, Sender DSC_Modul
+CCD425	Botschaft (56.0.2 , Vertikalbeschleunigung Schwerpunkt - Giergeschwindigkeit Fahrzeug) Prufsummenfehler, Empfanger GHAS, Sender ICM_QL
+CCD426	Botschaft (55.0.2 , Langsbeschleunigung Schwerpunkt - Querbeschleunigung Schwerpunkt) Prufsummenfehler, Empfanger GHAS, Sender ICM_QL
+CCD427	Botschaft (47.1.2 , Status Stabilisierung DSC) Prufsummenfehler, Empfanger GHAS, Sender DSC_Modul
+CCD428	Botschaft (230.0.2 , Daten Antriebsstrang 2) Prufsummenfehler, Empfanger GHAS, Sender DME1
+CCD42A	Botschaft (67.0.2 , Soll Quermomentenverteilung Hinterachse) Prufsummenfehler, Empfanger GHAS, Sender DSC_Modul
+CCD42B	Botschaft (116.0.2 , Klemmen) Prufsummenfehler, Empfanger GHAS, Sender CAS
+CCD42C	Botschaft (41.3.4 , Radmoment Antrieb 1 - Radmoment Antrieb 2) Prufsummenfehler, Empfanger GHAS, Sender DME1
+CCEC01	Botschaft (40.1.4 , Winkel Fahrpedal) Signal undefiniert, Empfanger GHAS, Sender DME1
+CCEC02	Botschaft (46.0.1 , Ist Drehzahl Rad) Signal undefiniert, Empfanger GHAS, Sender DSC_Modul
+CCEC03	Botschaft (55.3.4 , Geschwindigkeit Fahrzeug) Signal undefiniert, Empfanger GHAS, Sender ICM_QL
+CCEC05	Botschaft (55.0.2 , Langsbeschleunigung Schwerpunkt - Querbeschleunigung Schwerpunkt) Signal undefiniert, Empfanger GHAS, Sender ICM_QL
+CCEC06	Botschaft (271.4.8 , Toleranzabgleich Rad) Signal undefiniert, Empfanger GHAS, Sender ICM_QL
+CCEC07	Botschaft (41.3.4 , Radmoment Antrieb 1 - Radmoment Antrieb 2) Signal undefiniert, Empfanger GHAS, Sender DME1
+CCEC09	Botschaft (56.1.2 , Neigung Fahrbahn - Lenkwinkel Vorderachse Effektiv) Signal ungultig, Empfanger GHAS, Sender ICM_QL
+CCEC0A	Botschaft (40.1.4 , Drehmoment Kurbelwelle 1 - Winkel Fahrpedal) Signal ungultig, Empfanger GHAS, Sender DME1
+CCEC0B	Botschaft (55.3.4 , Geschwindigkeit Fahrzeug) Signal ungultig, Empfanger GHAS, Sender ICM_QL
+CCEC0C	Botschaft (56.0.2 , Vertikalbeschleunigung Schwerpunkt - Giergeschwindigkeit Fahrzeug) Signal ungultig, Empfanger GHAS, Sender ICM_QL
+CCEC0D	Botschaft (55.0.2, Langsbeschleunigung Schwerpunkt - Querbeschleunigung Schwerpunkt) Signal ungultig, Empfanger GHAS, Sender ICM_QL
+CCEC0E	Botschaft (47.1.2 , Status Stabilisierung DSC) Signal ungultig, Empfanger GHAS, Sender DSC_Modul
+CCEC0F	Botschaft (230.0.2 , Daten Antriebsstrang 2) Signal ungultig, Empfanger GHAS, Sender DME1
+CCEC10	Botschaft (252.1.4, Aussentemperatur) Signal undefiniert, Empfanger GHAS, Sender Kombi
+CCEC13	Botschaft (67.0.2 , Soll Quermomentenverteilung Hinterachse) Signal ungultig, Empfanger GHAS, Sender DSC_Modul
+CCEC14	Botschaft (271.4.8 , Toleranzabgleich Rad) Signal ungultig, Empfanger GHAS, Sender ICM_QL
+CCEC15	Botschaft (275.7.8 , Fahrgestellnummer) Signal ungultig, Empfanger GHAS, Sender CAS
+CCEC16	Botschaft (275.1.8 , Fahrzeugzustand) Signal ungultig, Empfanger GHAS, Sender JBBF
+CCEC17	Botschaft (116.0.2 , Klemmen) Signal ungultig, Empfanger GHAS, Sender CAS
+CCEC18	Botschaft (41.3.4 , Radmoment Antrieb 1 - Radmoment Antrieb 2) Signal ungultig, Empfanger GHAS, Sender DME1
+CCEC19	Botschaft (46.0.1 , Ist Drehzahl Rad) Signal ungultig, Empfanger GHAS, Sender DSC_Modul
+CCEC20	Botschaft (252.1.4 , Aussentemperatur) Signal ungultig, Empfanger GHAS, Sender Kombi
+FFFFFF	unbekannter Fehlerort

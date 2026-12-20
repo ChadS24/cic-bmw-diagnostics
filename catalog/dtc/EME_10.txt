@@ -1,0 +1,607 @@
+023A00	Energiesparmode: aktiv
+02FF3A	Fehlerspeichereintrag: nur zum Test
+220000	Elektromaschine, Resolver, elektrisch: Kurzschluss
+220001	Elektromaschine, Resolver, Arbeitsbereich: Amplitude zu hoch
+220002	Elektromaschine, Resolver, Arbeitsbereich: Amplitude zu niedrig
+220003	Elektromaschine, Resolver, Plausibilitat: Abweichung Signalpegel zu gross
+220004	Elektromaschine, Resolver, Plausibilitat: Abweichung Phasenwinkel zu gross
+220005	Elektromaschine, Resolver, Plausibilitat: Soll zu Ist-Position unplausibel
+220006	Elektromaschine, Resolver: Uberdrehzahl erkannt
+220020	Elektromaschine, Temperatursensor, elektrisch: Kurzschluss nach Plus
+220021	Elektromaschine, Temperatursensor, elektrisch: Kurzschluss nach Masse
+220022	Elektromaschine, Temperatursensor, Arbeitsbereich: Temperatur zu hoch
+220023	Elektromaschine, Temperatursensor, Arbeitsbereich: Temperatur zu niedrig
+220024	EME, interner Fehler: Temperatursensor in der E-Maschine nicht plausibel
+220040	Elektromaschine: Uberdrehzahl erkannt
+220060	Elektromaschine, Bauteilschutz: Abschaltung wegen Ubertemperatur
+220080	Elektromaschine, Ansteuerung Phase U: Leitungsunterbrechung
+220081	Elektromaschine Ansteuerung Phase V: Leitungsunterbrechung
+220082	Elektromaschine Ansteuerung Phase W: Leitungsunterbrechung
+220083	Hochvolt-Spannung, Plausibilitat: Spannung unplausibel
+2200E0	DC/DC-Wandler, Hochvolt-Spannungssensor, elektrisch: Kurzschluss nach Plus
+2200E1	DC/DC-Wandler, Hochvolt-Spannungssensor, elektrisch: Kurzschluss nach Masse
+2200E2	DC/DC-Wandler, Hochvolt-Spannungssensor, Arbeitsbereich: Spannung zu hoch
+2200E3	DC/DC-Wandler, Hochvolt-Spannungssensor, Arbeitsbereich: Spannung zu niedrig
+2200E4	DC/DC-Wandler, Hochvolt-Spannungssensor, Plausibilitat: Spannung unplausibel
+220100	DC/DC-Wandler, Hochvolt-Stromsensor, elektrisch: Kurzschluss nach Plus
+220101	DC/DC-Wandler, Hochvolt-Stromsensor, elektrisch: Kurzschluss nach Masse
+220102	DC/DC-Wandler, Hochvolt-Stromsensor Plausibilitat: Strom unplausibel
+220103	DC/DC-Wandler, Hochvolt-Strom, Plausibilitat: Strom zu hoch
+220120	DC/DC-Wandler, Niedervolt-Spannungssensor, elektrisch: Kurzschluss nach Plus
+220121	DC/DC-Wandler, Niedervolt-Spannungssensor, elektrisch: Kurzschluss nach Masse
+220122	DC/DC-Wandler, Niedervolt-Spannungssensor, Plausibilitat: Spannung unplausibel
+220123	DC/DC-Wandler, Niedervolt-Spannungssensor, Arbeitsbereich: Spannung zu hoch
+220124	DC/DC-Wandler, Niedervolt-Spannungssensor, Arbeitsbereich: Spannung zu niedrig
+220140	DC/DC-Wandler, Niedervolt-Stromsensor, elektrisch: Kurzschluss nach Plus
+220141	DC/DC-Wandler, Niedervolt-Stromsensor, elektrisch: Kurzschluss nach Masse
+220142	DC/DC-Wandler, Niedervolt-Stromsensor, Plausibilitat: Strom unplausibel
+220143	DC/DC-Wandler, Niedervolt-Strom, Plausibilitat: Strom zu hoch
+220160	DC/DC-Wandler, Zwischenkreis-Spannungssensor, elektrisch: Kurzschluss nach Plus
+220161	DC/DC-Wandler, Zwischenkreis-Spannungssensor, elektrisch: Kurzschluss nach Masse
+220162	DC/DC-Wandler, Zwischenkreis-Spannungssensor, Arbeitsbereich: Spannung zu hoch
+220163	DC/DC-Wandler, Zwischenkreis-Spannungssensor, Arbeitsbereich: Spannung zu niedrig
+220165	DC/DC-Wandler, Zwischenkreis-Spannungssensor, Plausibilitat: Spannung unplausibel
+220170	Hochvolt-Spannung, Nachlauf: Notentladung fehlerhaft
+220180	DC/DC-Wandler, Zwischenkreis-Stromsensor, elektrisch: Kurzschluss nach Plus
+220181	DC/DC-Wandler, Zwischenkreis-Stromsensor, elektrisch: Kurzschluss nach Masse
+220182	DC/DC-Wandler, Zwischenkreis-Stromsensor, Plausibilitat: Strom unplausibel
+2201A0	DC/DC-Wandler, Steuerteil, Temperatursensor, elektrisch: Kurzschluss nach Plus
+2201A1	DC/DC-Wandler, Steuerteil, Temperatursensor, elektrisch: Kurzschluss nach Masse
+2201A2	DC/DC-Wandler, Steuerteil: Ubertemperatur erkannt
+2201A3	DC/DC-Wandler, Steuerteil, Plausibilitat, Kaltstart: Temperatur unplausibel
+2201C0	DC/DC-Wandler, Leistungsteil, Temperatursensor, elektrisch: Kurzschluss nach Plus
+2201C1	DC/DC-Wandler, Leistungsteil, Temperatursensor, elektrisch: Kurzschluss nach Masse
+2201C2	DC/DC-Wandler, Leistungsteil, Plausibilitat, Kaltstart: Temperatur unplausibel
+2201C3	DC/DC-Wandler, Leistungsteil: Ubertemperatur erkannt
+2201E0	DC/DC-Wandler, interne Diagnoseleitung 1, elektrisch: Kurzschluss nach Masse
+2201E1	DC/DC-Wandler, interne Diagnoseleitung 1, elektrisch: Kurzschluss nach Plus
+2201E2	DC/DC-Wandler, interne Diagnoseleitung 2, elektrisch: Kurzschluss nach Masse
+2201E3	DC/DC-Wandler, interne Diagnoseleitung 2, elektrisch: Kurzschluss nach Plus
+2201E4	DC/DC-Wandler: Wirkungsgrad unplausibel
+2201E5	DC/DC-Wandler, Zwischenkreis-Spannung, Plausibilitat: Sollwert ausserhalb gultigem Bereich
+2201E6	DC/DC-Wandler, Bauteilschutz: Abschaltung wegen zu schnellem Stromanstieg
+2201E7	DC/DC-Wandler, Hochvolt-Strom: Sollwert ausserhalb gultigem Bereich
+2201E8	DC/DC-Wandler, Niedervolt-Strom: Sollwert ausserhalb gultigem Bereich
+2201E9	DC/DC-Wandler: falsche Verpolung auf Niedervolt-Seite erkannt
+2201EA	DC/DC-Wandler, Abschaltpfadtest: Fehlfunktion
+2201EB	DC/DC-Wandler, Sollwert-Vorgaben: Fehlfunktion
+2201EC	DC/DC-Wandler, Zwischenkreisentladung: Entladezeit 1 uberschritten
+2201ED	DC/DC-Wandler, Arbeits-Modus: Fehlfunktion
+2201EE	DC/DC-Wandler, Zwischenkreisentladung: Entladezeit 2 uberschritten
+2201EF	DC/DC-Wandler, Standby-Modus: Fehlfunktion
+2201F0	DC/DC-Wandler, Eigendiagnose: Niedervolt-Spannung mehrfach zu hoch
+2201F1	DC/DC-Wandler, Hochvolt-Spannung, Plausibilitat: Sollwert unterhalb gultigem Bereich
+2201F2	DC/DC-Wandler, Niedervolt-Spannung: Sollwert ausserhalb gultigem Bereich
+2201F3	DC/DC-Wandler, Versorgungsspannung: Fehlfunktion
+2201F4	DC/DC-Wandler: maximale Resetversuche erreicht
+2201F5	DC/DC-Wandler: Leistungsuberwachung fehlgeschlagen
+220240	Inverter, Elektromaschine, Stromsensoren, Plausibilitat: Stromsumme unplausibel
+220241	Inverter, Elektromaschine, Stromsensor Phase U, Arbeitsbereich: Strom zu hoch
+220242	Inverter, Elektromaschine, Stromsensor Phase V, Arbeitsbereich: Strom zu hoch
+220243	Inverter, Elektromaschine, Stromsensor Phase W, Arbeitsbereich: Strom zu hoch
+220244	Inverter, Elektromaschine, Stromsensoren: Uberstrom oder Sensordefekt
+220245	Inverter, Elektromaschine, Stromsensor Phase U, elektrisch: Kurzschluss nach Plus
+220246	Inverter, Elektromaschine, Stromsensor Phase U, elektrisch: Kurzschluss nach Masse
+220247	Inverter, Elektromaschine, Stromsensor Phase V, elektrisch: Kurzschluss nach Plus
+220248	Inverter, Elektromaschine, Stromsensor Phase V, elektrisch: Kurzschluss nach Masse
+220249	Inverter, Elektromaschine, Stromsensor Phase W, elektrisch: Kurzschluss nach Plus
+22024A	Inverter, Elektromaschine, Stromsensor Phase W, elektrisch: Kurzschluss nach Masse
+220260	EME, Niedervolt-Spannungsversorgung, elektrisch: Kurzschluss nach Plus
+220261	Inverter, Elektromaschine, IGBT (Highside): Fehlfunktion
+220262	Inverter, Elektromaschine, IGBT (Lowside): Fehlfunktion
+220263	EME, Niedervolt-Spannungsversorgung, Plausibilitat: Spannung zu hoch
+220265	Inverter, Elektromaschine, Hochvolt-Bordnetz, Plausibilitat: Spannung zu niedrig
+220266	Inverter, Elektromaschine, Uberspannungsschutz
+220267	Inverter, Elektromaschine, Hochvolt-Spannungssensor, elektrisch: Kurzschluss nach Plus
+220268	Inverter, Elektromaschine, IGBT: Versorgungsspannung Fehlfunktion
+220269	Inverter, Elektromaschine, Hochvolt-Bordnetz, Plausibilitat: Spannung zu hoch
+22026A	Inverter, Elektromaschine, IGBT-Kurzschlussdiagnose aktiviert und resetiert
+220270	Inverter, Elektromaschine, IGBT, Vorlauf oder Nachlauf: Versorgungsspannung Fehlfunktion
+220280	Inverter, Elektromaschine, Phasen V,W, und U, Plausibilitat: Temperaturen unplausibel zueinander
+220281	Inverter, Elektromaschine, Phase U, Temperatursensor, Plausibilitat: Temperatur unplausibel
+220282	Inverter, Elektromaschine, Phase V, Temperatursensor, Plausibilitat: Temperatur unplausibel
+220283	Inverter, Elektromaschine, Phase W, Temperatursensor, Plausibilitat: Temperatur unplausibel
+220284	Inverter, Elektromaschine, Phase U, Temperatursensor, elektrisch: Kurzschluss nach Plus
+220285	Inverter, Elektromaschine, Phase U, Temperatursensor, elektrisch: Kurzschluss nach Masse
+220286	Inverter, Elektromaschine, Phase V, Temperatursensor, elektrisch: Kurzschluss nach Plus
+220287	Inverter, Elektromaschine, Phase V, Temperatursensor, elektrisch: Kurzschluss nach Masse
+220288	Inverter, Elektromaschine, Phase W, Temperatursensor, elektrisch: Kurzschluss nach Plus
+220289	Inverter, Elektromaschine, Phase W, Temperatursensor, elektrisch: Kurzschluss nach Masse
+2202E0	Bremsunterdruckpumpe, Ansteuerung: Kurzschluss nach Plus
+2202E1	Bremsunterdruckpumpe, Ansteuerung: Kurzschluss nach Masse
+2202E2	Bremsunterdruckpumpe, Ansteuerung: Leitungsunterbrechung
+2202E3	Bremskraftverstarkung: Unterdruck ungenugend
+2202E4	Bremskraftverstarkung: Bremsunterdrucksignal ungultig
+2202E5	Bremskraftverstarkung: Leckage erkannt
+2202E6	Bremskraftverstarkung, Bauteilschutz: Abschaltung Bremsunterdruckpumpe wegen Dauerlauf
+2202E8	Bremsunterdruckpumpe, Sicherung: defekt
+2202E9	Bremskraftverstarkung: Bremsunterdruckpumpe blockiert, Zeit-Schwelle 3 uberschritten. Uberstrom erkannt
+2202EA	Bremskraftverstarkung: Ritzelstart erkannt
+2202EB	Bremskraftverstarkung, Bauteilschutz: Abschaltung Bremsunterdruckpumpe wegen zu hoher Spannung
+2202EC	Bremskraftverstarkung: Bremsunterdruckpumpe blockiert, Zeit-Schwelle 1 uberschritten
+2202ED	Bremskraftverstarkung: Bremsunterdruckpumpe blockiert, Zeit-Schwelle 2 uberschritten
+2202EF	Elektrische Unterdruckpumpe, Ansteurung: Ruckschlagventil schliesst nicht mehr
+220341	EME-Kuhlsystem, leistungsreduzierter Betrieb: Kuhlmittelpumpe Temperaturschwelle 1 uberschritten
+220342	EME-Kuhlsystem, leistungsreduzierter Betrieb: Kuhlmittelpumpe Temperaturschwelle 2 uberschritten
+220343	EME-Kuhlsystem: Drehzahl Kuhlmittelpumpe ausserhalb der Toleranz
+220344	EME-Kuhlsystem, leistungsreduzierter Betrieb: Kuhlmittelverlust durch Kuhlmittelpumpe erkannt
+220345	EME-Kuhlsystem: Abschaltung Kuhlmittelpumpe wegen Uberspannung
+220346	EME-Kuhlsystem: Abschaltung Kuhlmittelpumpe wegen Uberstrom
+220347	EME-Kuhlsystem: Abschaltung Kuhlmittelpumpe wegen Ubertemperatur
+220348	EME-Kuhlsystem, leistungsreduzierter Betrieb: Versorgungsspannung Kuhlmittelpumpe zu niedrig
+2203A0	Kaltemittelabsperrventil, elektrisch: Kurzschluss nach Plus
+2203A1	Kaltemittelabsperrventil, elektrisch: Kurzschluss nach Masse
+2203A2	Kaltemittelabsperrventil, elektrisch: Leitungsunterbrechung
+220420	Intelligenter Batteriesensor, 2. Batterie, Arbeitsbereich: Strom zu hoch
+220421	Intelligenter Batteriesensor, 2. Batterie, Arbeitsbereich: Strom zu niedrig
+220422	Intelligenter Batteriesensor, 2. Batterie, Arbeitsbereich: Temperatur zu hoch
+220423	Intelligenter Batteriesensor, 2. Batterie, Arbeitsbereich: Temperatur zu niedrig
+220424	Intelligenter Batteriesensor, 2. Batterie, Arbeitsbereich: Spannung zu hoch
+220425	Intelligenter Batteriesensor, 2. Batterie, Arbeitsbereich: Spannung zu niedrig
+220426	Intelligenter Batteriesensor, 2. Batterie, Plausibilitat: Strom unplausibel
+220427	Intelligenter Batteriesensor, 2. Batterie, Kompatibilitat: Version nicht plausibel
+220428	Intelligenter Batteriesensor, 2. Batterie, Eigendiagnose: Systemfehler
+220429	Intelligenter Batteriesensor, 2. Batterie, Plausibilitat: Temperatur unplausibel
+22042A	Intelligenter Batteriesensor, 2. Batterie, Plausibilitat: Spannung unplausibel
+220440	Zustarteinrichtung, Batterie: gealtert
+220441	Zustarteinrichtung, Batterie: defekt
+220460	Zustarteinrichtung, Relais, Ansteuerung: Kurzschluss nach Plus
+220461	Zustarteinrichtung, Relais, Ansteuerung: Kurzschluss nach Masse
+220462	Zustarteinrichtung, Relais, Ansteuerung: Leitungsunterbrechung
+220463	Zustarteinrichtung, Relais: klemmt geschlossen
+220464	Zustarteinrichtung, Relais: klemmt offen
+220470	Klemme 15, Datenempfang: Fehlfunktion
+2204B0	EME, interner Fehler, Taktgeber: Signalfrequenz 1 ausserhalb gultigen Bereich
+2204B1	EME, interner Fehler, Taktgeber: Signalfrequenz 2 ausserhalb gultigen Bereich
+2204B2	EME, interner Fehler: Uberwachung SPI-Kommunikation
+2204B6	Fehlerspeichereintrag: Sendepuffer voll
+2204B7	Fehlerspeichereintrag: Senden fehlgeschlagen
+2204B8	Hybridsystem: Anforderung Abschaltung Elektromaschine unplausibel
+2204BD	EME, Niedervolt-Spannungsversorgung, Plausibilitat: Spannung zu niedrig
+2204BE	EME, interner Fehler, Watchdog: Anforderung Abschaltung Elektromaschine
+2204BF	EME, interner Fehler, Auswertebaustein Resolver: Initialisierungsfehler
+2204C0	EME, interner Fehler, Auswertebaustein Resolver: Speichertest fehlgeschlagen
+2204C1	EME, interner Fehler, Auswertebaustein Resolver: Konfigurationsfehler
+2204C2	EME, interner Fehler, Bremsunterdruckpumpe, Endstufe: Stromfluss im ausgeschalteten Zustand
+2204C3	EME, interner Fehler, Bremsunterdruckpumpe, Endstufe: defekt
+2204C4	EME, interner Fehler, Bremsunterdruckpumpe, Endstufe: Ubertemperatur erkannt
+2204C6	EME, interner Fehler, Uberwachung 5V Sensor-Versorgung: Uberspannung erkannt
+2204C7	EME, interner Fehler, Uberwachung 5V Sensor-Versorgung: Unterspannung erkannt
+2204CE	EME, interner Fehler, Programmablauf: Deratingvorgaben der Leistungselektronik seitens Regelung verletzt
+2204D0	EME, interner Fehler, Uberwachung 5V Sensor-Versorgung 4: Uberspannung im Baustein CY320 erkannt
+2204D1	EME, interner Fehler, Uberwachung 5V Sensor-Versorgung 4: Unterspannung im Baustein CY320 erkannt
+2204D2	EME, interner Fehler, Uberwachung 5V Spannungsregler: Uberspannung erkannt
+2204D3	EME, interner Fehler, Uberwachung 5V Spannungsregler: Unterspannung erkannt
+220500	Hochvolt-Powermanagement, Signaluberwachung: Signale Hochvolt-Komponenten ungultig oder nicht empfangen
+220501	Hochvolt-Powermanagement, Signaluberwachung: Signale Hochvolt-Bordnetz ungultig oder nicht empfangen
+220502	Hochvolt-Powermanagement, Signaluberwachung: Signale Hochvolt-Batterie ungultig oder nicht empfangen
+220503	Hochvolt-Powermangement, elektrischer Kaltemittelverdichter: Leistungsreduzierung
+220505	Hochvolt-Powermanagement, Niedervolt-Bordnetz: Enlastung wegen Launch Control
+220506	Hochvolt-Powermanagement, Hochvolt-Batterie, Bauteilschutz: Abschaltung wegen niedrigem Ladezustand
+220507	Hochvolt-Powermanagement, Niedervolt-Bordnetz: Enlastung wegen Anforderung Notlaufmanager
+220508	Hochvolt-Powermanagement, Standfunktionen: Deaktivierung wegen niedrigem Ladezustand Hochvolt-Batterie
+220509	Hochvolt-Powermanagement, Abschaltung: schwerer Aufprall vom Aufprallsensor erkannt
+220510	Hochvolt-Powermanagement, DC/DC-Wandler: Leistungsreduzierung
+220511	Hochvolt-Powermanagement, Kuhlung Hochvolt-Batterie: Ausfall
+220512	Hochvolt-Powermanagement, Isolationsuberwachung: Fehlfunktion
+220513	Hochvolt-Powermanagement, Isolationsuberwachung: Warnung
+220514	Hochvolt-Powermanagement: keine Hochvolt-Abschaltung trotz Anforderung
+220515	Hochvolt-Powermanagement: keine Hochvolt-Freigabe trotz Anforderung
+220516	Hochvolt-Powermanagement, Abschaltung: leichter Aufprall vom Aufprallsensor erkannt
+220517	Hochvolt-Powermanagement, Hochvolt-Kontaktuberwachung (High Voltage Interlock Loop): Fehlfunktion
+220518	Hochvolt-Powermanagement, Niedervolt-Bordnetz: Unterversorgung
+220519	Hochvolt-Powermanagement, Hochvoltbatterie, Schutze: ein Kontakt verklebt/festgebrannt
+220520	Hochvolt-Powermanagement, Hochvoltbatterie, Schutze: zwei Kontakte verklebt/festgebrannt
+220521	Hochvolt-Powermanagement, batterieloser Betrieb: verhindert da Schutzkontakt verklebt/festgebrannt
+220560	Notlaufmanager: Anforderung Abschaltung Elektromaschine aufgrund Fehler in DME, der als Ersatzreaktion einen AKS auf der EME anfordert.
+220561	Notlaufmanager: Anforderung Generatorbetrieb Elektromaschine aufgrund Fehler in DME, der als Ersatzreaktion die Nullstromregelung (UCTL) auf der EME anfordert.
+220562	Kommunikation: Signal (BA_MCTL_IST) ausgefallen oder ungultig; Betriebsart Elektromaschine unplausibel
+220563	Check-Control-Meldung: Antrieb gestort. Achtung, ab SOP 7/12 Anderung auf: Check-Control-Meldung: Antrieb Gemassigt fahren.
+220564	Notlaufmanager: Anforderung EGS-Zwangshochschaltung (hoch) aufgrund Fehler in DME
+220565	Notlaufmanager: Anforderung EGS-Zwangshochschaltung (niedrig) aufgrund Fehler in DME
+220567	Notlaufmanager: Anforderung Leistungsreduzierung elektrischer Kaltemittelverdichter aufgrund Fehler in DME
+220568	Notlaufmanager, Hochvolt-Batterie: Serviceanforderung. Es liegt der Kategorie 3 Fehler (Batterie Service Request) auf der SME vor.
+220569	Notlaufmanager, Hochvolt-Batterie: sofortige Schutzoffung. Es liegt der Kategorie 7 Fehler (Batterie Switsch Open Immediately) auf der SME vor.
+22056A	Notlaufmanager, Hochvolt-Batterie: angeforderte Schutzoffnung. Es liegt der Kategorie 6 Fehler (kommandierte Schutzoffnung) auf der SME vor.
+22056B	Notlaufmanager, Hochvolt-Batterie: Batteriefehler. Es liegt der Kategorie 5 Fehler (Batterie Fehler) auf der SME vor.
+22056C	Kommunikation: Signal (I_BATT_SME) in A-CAN, Botschaft (Status Hochvoltspeicher 2, 0x112) ausgefallen oder ungultig
+22056D	Kommunikation: Signal (MD_BREMS_REIB_FW) in FA-CAN, Botschaft (Ist Bremsmoment Summe, 0xEF) ausgefallen oder ungultig
+22056E	Kommunikation: Signal (MD_EM1_IST) ausgefallen oder ungultig; Rotorlagesensorfehler oder Stromsensorfehler
+22056F	Kommunikation: Signal (MD_EM1_MAX_DYN) ausgefallen oder ungultig; Rotorlagesensorfehler oder Stromsensorfehler
+220570	Kommunikation: Signal (MD_EM1_MIN_DYN) ausgefallen oder ungultig; Rotorlagesensorfehler oder Stromsensorfehler
+220571	Kommunikation: Signal (MD_EM1_MXMN_XCTL_DME) in FlexRay, Botschaft (Kurbelwelle Drehmoment Daten Hybrid, 74.0.2) ausgefallen oder ungultig
+220572	Kommunikation: Signal (MD_EM1_SOLL_DME) in A-CAN, Botschaft (Hybrid Vorgabe, 0x113) ausgefallen oder ungultig
+220573	Kommunikation: Signal (MD_EM1_WUNSCH_SOCR) ausgefallen oder ungultig; Rotorlagesensorfehler oder Stromsensorfehler
+220574	Kommunikation: Signal (MD_RAD_RSOLL) in FlexRay, Botschaft (Radmoment Antrieb 4, 40.3.4) oder (Radmoment Antrieb 5, 40.3.4) ausgefallen oder ungultig
+220575	Kommunikation: Signal (MD_RADI_KSOLL) in A-CAN, Botschaft (Drehmoment Kurbelwelle 3, 0xA7) ausgefallen oder ungultig
+220576	Kommunikation: Signal (MDK_IST_VM) in A-CAN, Botschaft (Hybrid Vorgabe, 0x113) ausgefallen oder ungultig
+220578	Kommunikation: Signal (MDK_SOLL) in FlexRay, Botschaft (Kurbelwelle Drehmoment Daten Hybrid, 74.0.2) ausgefallen oder ungultig
+220579	Kommunikation: Signal (MDK_WUNSCH_LADMX) in A-CAN, Botschaft (OBD Anfrage Begrenzung Drehmoment, 0x41D) ausgefallen oder ungultig
+22057A	Kommunikation: Signal (N_ABTRIEB) in A-CAN, Botschaft (Status Hochvoltspeicher 1, 0x1FA) oder A-CAN, Botschaft (Daten Getriebestrang, 0x1AF) ausgefallen oder ungultig
+22057B	Kommunikation: Signal (N_EM1_IST) ausgefallen oder ungultig; Rotorlagesensorfehler oder Stromsensorfehler
+22057C	Kommunikation: Signal (N_EM1_SOLL_DME) in A-CAN, Botschaft (Hybrid Vorgabe, 0x113) ausgefallen oder ungultig
+22057D	Kommunikation: Signal (N_RAD_H) in FlexRay, Botschaft (Ist Drehzahl Rad, 46.0.1) ausgefallen oder ungultig
+22057E	Kommunikation: Signal (NKW) in A-CAN, Botschaft (Drehmoment Kurbelwelle 1, 0xA5) ausgefallen oder ungultig
+220580	Kommunikation: Signal (PWG_IST) in FlexRay, Botschaft (Winkel Fahrpedal, 40.1.4) ausgefallen oder ungultig
+220581	Notlaufmanager: Anforderung Offnung Relais Zustarteinrichtung aufgrund Fehler in DME
+220582	Hochvolt-Powermanagement: Anforderung Startergenerator-Notlauf von Notlaufmanager
+220583	Kommunikation: Signal (SOC_HVB_IST) in A-CAN, Botschaft (Status Hochvoltspeicher 2, 0x112) ausgefallen oder ungultig
+220584	Kommunikation: Signal (SOC_HVB_MXMN) in FA-CAN, Botschaft (Ist Bremsmoment Summe, 0xEF) ausgefallen oder ungultig
+220586	Kommunikation: Signal (ST_ABLAUF_EGS) in A-CAN, Botschaft (Status Getriebe Hybrid, 0x409) ausgefallen oder ungultig
+220587	Kommunikation: Signal (ST_ANF_NL_DME) in A-CAN, Botschaft (Hybrid Vorgabe, 0x113) ausgefallen oder ungultig
+220588	Kommunikation: Signal (ST_ANTRIEB_FAHRZEUG) in FlexRay, Botschaft (Daten Antriebsstrang 2, 230.0.2) ausgefallen oder ungultig
+220589	Kommunikation: Signal (ST_BREMS) in FlexRay, Botschaft (Status Stabilisierung DSC / Status Stabilisierung DSC 2, 47.1.2) ausgefallen oder ungultig
+22058A	Kommunikation: Signal (ST_ERR_EGS) in A-CAN, Botschaft (Status Getriebe Hybrid, 0x409) ausgefallen oder ungultig
+22058B	Kommunikation: Signal (ST_K0) in A-CAN, Botschaft (Status Getriebe Hybrid, 0x409) ausgefallen oder ungultig
+22058C	Kommunikation: Signal (ST_Q_PBREMSU) in FlexRay, Botschaft (Daten Bremssystem Motorsteuerung, 102.0.2) ausgefallen oder ungultig
+22058D	Kommunikation: Signal (ST_Q_V_FZG) in FlexRay, Botschaft (Geschwindigkeit Fahrzeug, 55.3.4) ausgefallen oder ungultig
+22058E	Kommunikation: Signal (U_BATT_SME) in A-CAN, Botschaft (Status Hochvoltspeicher 2, 0x112) ausgefallen oder ungultig
+22058F	Kommunikation: Signal (V_FZG) in FlexRay, Botschaft (Geschwindigkeit Fahrzeug, 55.3.4) ausgefallen oder ungultig
+220590	Kommunikation: Signal (N_RAD_H) in FlexRay, Botschaft (Ist Drehzahl Rad, 46.0.1) ausgefallen oder ungultig ODER Raddrehzahlsensor hinten links defekt
+220591	Kommunikation: Signal (N_RAD_H) in FlexRay, Botschaft (Ist Drehzahl Rad, 46.0.1) ausgefallen oder ungultig ODER Raddrehzahlsensor hinten rechts defekt
+220592	Notlaufmanager: Anforderung aktiver Startergenerator-Notlauf aufgrund Ausfall Generatorbetrieb Elektromaschine
+220601	Hybridsystem, Sicherheitsabschaltung: Anforderung Abschaltung Elektromaschine
+220602	Hybridsystem, Sicherheitsabschaltung: Anforderung schnelle Abschaltung Elektromaschine
+220604	EME, interner Fehler, Sicherheitsfunktion: Momentengrenzen Elektromaschine uberschritten
+220606	EME, interner Fehler, Sicherheitsfunktion: Prozessorfehler
+220607	EME, interner Fehler, Sicherheitsfunktion: Stromsumme Stromsensoren unplausibel
+220608	EME, interner Fehler, Sicherheitsfunktion: Tastgrad Elektromaschinenansteuerung unplausibel
+220609	EME, interner Fehler, Sicherheitsfunktion: Speicherfehler
+22060A	EME, interner Fehler, Sicherheitsfunktion: Drehzahl Elektromaschine unplausibel
+22060B	EME, interner Fehler, Sicherheitsfunktion: berechnetes Ist-Moment Elektromaschine unplausibel
+22060C	EME, interner Fehler, Sicherheitsfunktion: Ist-Moment Elektromaschine unplausibel
+22060D	EME, interner Fehler, Sicherheitsfunktion: Eingangsspannung unplausibel
+22060E	EME, interner Fehler, Watchdog: Fehlerzahler Watchdog unplausibel gegenuber Fehlerzahler Controller
+22060F	EME, interner Fehler, Abschaltpfadtest: Fehlfunktion
+220610	EME, interner Fehler, Abschaltpfadtest: Klemme 15 aus wahrend Abschaltpfadtest
+220611	EME, interner Fehler, Uberwachung 5V-Versorgung: Uberspannung erkannt
+220612	EME, interner Fehler, Uberwachung 5V-Versorgung: Unterspannung erkannt
+220620	EME, Manipulationsschutz: Programm oder Datenmanipulation erkannt
+220660	CCM606 wird angezeit, Antrieb demnachst prufen
+220700	Montagemode: aktiv
+22070A	Berechung des RBM-Zyklus: nicht moglich (Meldung von DME)
+220710	Hochvolt-Kontaktuberwachung (High Voltage Interlock Loop), elektrisch: Fehlfunktion
+220720	Keine EWS4 Client- Freigabe trotz Drehmomentanforderung.
+220730	Hybridsystem, Sicherheitsabschaltung: Aufprallsignal detektiert
+220740	Resethistorie: Anforderung Reset von BMW
+220741	Resethistorie: Anforderung Reset von Reset-Gruppe
+220742	Resethistorie: Anforderung Reset von Reset-ID
+220743	Resethistorie: Anforderung Reset von Reset-ID-Bereich
+220744	Resethistorie: Anforderung Reset von BMW aufgrund Komplement Ausfall
+220745	Resethistorie: Anforderung Reset von ZFS aufgrund Komplement Ausfall
+220746	Resethistorie: Anforderung Reset von Uberwachung MOCADC
+220747	Resethistorie: Anforderung Reset von Uberwachung MOCMEM
+220748	Resethistorie: Anforderung Reset von Traps
+220749	Resethistorie: Anforderung Reset von ZFS
+221000	Hochvolt-Batterie, Schutzaktivierung: Signal ungultig (gemeldet vom SME)
+221001	Hochvolt-Batterie, Minuspol-Schutz, Ansteuerung: Kurzschluss nach Masse (gemeldet vom SME)
+221002	Hochvolt-Batterie, Minuspol-Schutz, Ansteuerung: Kurzschluss nach Plus (gemeldet vom SME)
+221003	Hochvolt-Batterie, Minuspol-Schutz, Ansteuerung: Leitungsunterbrechung (gemeldet vom SME)
+221004	Hochvolt-Batterie, Spannungs- und Stromsensor, Spannungsmesspfad 1: Messwert zu hoch (gemeldet vom SME)
+221005	Hochvolt-Batterie, Spannungs- und Stromsensor, Spannungsmesspfad 1: Messwert zu niedrig (gemeldet vom SME)
+221006	Hochvolt-Batterie, Spannungs- und Stromsensor, Treiber: Fehlfunktion (gemeldet vom SME)
+221007	Hochvolt-Batterie, Spannungs- und Stromsensor: interner Sensorfehler (gemeldet vom SME)
+221008	Hochvolt-Batterie, Spannungsuberwachungskreis 1: Spannung zu hoch (gemeldet vom SME)
+22100A	Hochvolt-Batterie, Spannungsuberwachungskreis 1: Spannung zu niedrig (gemeldet vom SME)
+22100B	Hochvolt-Batterie, Spannungsuberwachungskreis 2: Spannung zu hoch (gemeldet vom SME)
+22100C	Hochvolt-Batterie, Spannungsuberwachungskreis 2: Spannung zu niedrig (gemeldet vom SME)
+22100D	Hochvolt-Batterie, Spannungsuberwachungskreis 3: Spannung zu hoch (gemeldet vom SME)
+22100E	Hochvolt-Batterie, Spannungsuberwachungskreis 3: Spannung zu niedrig (gemeldet vom SME)
+22100F	Hochvolt-Batterie, Spannungsuberwachungskreis 4: Spannung zu hoch (gemeldet vom SME)
+221010	Hochvolt-Batterie, Spannungsuberwachungskreis 4: Spannung zu niedrig (gemeldet vom SME)
+221011	Hochvolt-Batterie, Spannungsuberwachungskreis 5: Spannung zu hoch (gemeldet vom SME)
+221012	Hochvolt-Batterie, Spannungsuberwachungskreis 5: Spannung zu niedrig (gemeldet vom SME)
+221013	Hochvolt-Batterie, Spannungsuberwachungskreis 6: Spannung zu hoch (gemeldet vom SME)
+221014	Hochvolt-Batterie, Spannungsuberwachungskreis 6: Spannung zu niedrig (gemeldet vom SME)
+221015	Hochvolt-Batterie, Spannungsuberwachungskreis 7: Spannung zu hoch (gemeldet vom SME)
+221016	Hochvolt-Batterie, Spannungsuberwachungskreis 7: Spannung zu niedrig (gemeldet vom SME)
+221017	Hochvolt-Batterie, Spannungsuberwachungskreis 8: Spannung zu hoch (gemeldet vom SME)
+221018	Hochvolt-Batterie, Spannungsuberwachungskreis 8: Spannung zu niedrig (gemeldet vom SME)
+221019	Hochvolt-Batterie, Zellblock 1, Spannungsuberwachungskreis: Spannung zu hoch (gemeldet vom SME)
+22101A	Hochvolt-Batterie, Zellblock 1, Spannungsuberwachungskreis: Spannung zu niedrig (gemeldet vom SME)
+22101B	Hochvolt-Batterie, Zellblock 2, Spannungsuberwachungskreis: Spannung zu hoch (gemeldet vom SME)
+22101C	Hochvolt-Batterie, Zellblock 2, Spannungsuberwachungskreis: Spannung zu niedrig (gemeldet vom SME)
+22101D	Hochvolt-Batterie, Zellblock 3, Spannungsuberwachungskreis: Spannung zu hoch (gemeldet vom SME)
+22101E	Hochvolt-Batterie, Zellblock 3, Spannungsuberwachungskreis: Spannung zu niedrig (gemeldet vom SME)
+22101F	Hochvolt-Batterie, Zellblock 4, Spannungsuberwachungskreis: Spannung zu hoch (gemeldet vom SME)
+221020	Hochvolt-Batterie, Zellblock 4, Spannungsuberwachungskreis: Spannung zu niedrig (gemeldet vom SME)
+221021	Hochvolt-Batterie, Zellblock 5, Spannungsuberwachungskreis: Spannung zu hoch (gemeldet vom SME)
+221022	Hochvolt-Batterie, Zellblock 5, Spannungsuberwachungskreis: Spannung zu niedrig (gemeldet vom SME)
+221023	Hochvolt-Batterie, Zellblock 6, Spannungsuberwachungskreis: Spannung zu hoch (gemeldet vom SME)
+221024	Hochvolt-Batterie, Zellblock 6, Spannungsuberwachungskreis: Spannung zu niedrig (gemeldet vom SME)
+221025	Hochvolt-Batterie, Zellblock 7, Spannungsuberwachungskreis: Spannung zu hoch (gemeldet vom SME)
+221026	Hochvolt-Batterie, Zellblock 7, Spannungsuberwachungskreis: Spannung zu niedrig (gemeldet vom SME)
+221027	Hochvolt-Batterie, Zellblock 8, Spannungsuberwachungskreis: Spannung zu hoch (gemeldet vom SME)
+221028	Hochvolt-Batterie, Zellblock 8, Spannungsuberwachungskreis: Spannung zu niedrig (gemeldet vom SME)
+221029	Hochvolt-Batterie, Spannungsuberwachungskreise, Nachlaufdiagnose: Leitungsunterbrechung (gemeldet vom SME)
+22102A	Hochvoltsicherheitsschalter Service Disconnect - Auswertung unplausibel (gemeldet vom SME)
+22102B	Aufprallsensor: leichter Aufprall erkannt (gemeldet von SME) (gemeldet vom SME)
+22102C	Aufprallsensor: schwerer Aufprall erkannt (gemeldet vom SME)
+22102D	Hochvolt-Batterie, Pluspol-Schutz, Ansteuerung: Kurzschluss nach Masse (gemeldet vom SME)
+22102E	Hochvolt-Batterie, Pluspol-Schutz, Ansteuerung: Kurzschluss nach Plus (gemeldet vom SME)
+22102F	Hochvolt-Batterie, Pluspol-Schutz, Ansteuerung: Leitungsunterbrechung (gemeldet vom SME)
+221030	Hochvolt-Batterie, Vorbelastungs-Schutz, Ansteuerung: Kurzschluss nach Masse (gemeldet vom SME)
+221031	Bordnetz 14V: Unterspannung (gemeldet vom SME)
+221032	Aufprallsensor: Unterspannung (gemeldet vom SME)
+221033	Hochvolt-Batterie, Kuhlkreislauf Kuhlmittel-Absperrventil: klemmt offen (gemeldet vom SME)
+221034	Hochvolt-Batterie, Kuhlkreislauf Kuhlmittel-Absperrventil: klemmt geschlossen (gemeldet vom SME)
+221035	Hochvolt-Batterie, Spannungs- und Stromsensor, Messwerterfassung: fehlerhaft (gemeldet vom SME)
+221036	Hochvolt-Batterie, Minuspol-Schutz: Kontakt verklebt/festgebrannt im geschlossenen Zustand (gemeldet vom SME)
+221037	Hochvolt-Batterie, Minuspol-Schutz: Kontakt verklebt/festgebrannt im offenen Zustand (gemeldet vom SME)
+221038	Hochvolt-Batterie, Pluspol-Schutz: Kontakt verklebt/festgebrannt im geschlossenen Zustand (gemeldet vom SME)
+221039	Hochvolt-Batterie, Pluspol-Schutz: Kontakt verklebt/festgebrannt im offenen Zustand (gemeldet vom SME)
+22103A	Hochvolt-Batterie, Entladestrom: zu hoch (gemeldet vom SME)
+22103B	Hochvolt-Batterie, Ladestrom: zu hoch (gemeldet vom SME)
+22103C	Hochvolt-Batteriezelle, Ladespannung: zu hoch (gemeldet vom SME)
+22103D	Hochvolt-Batteriezelle, Entladespannung: zu niedrig (gemeldet vom SME)
+22103E	Hochvolt-Batterie, Ladespannung: zu hoch (gemeldet vom SME)
+22103F	Hochvolt-Batterie, Entladespannung: zu niedrig (gemeldet vom SME)
+221040	SME, interner Fehler: Hochvolt-Kontaktuberwachung (High Voltage Interlock Loop) Signal wird nicht generiert (gemeldet vom SME)
+221041	Hochvolt-Kontaktuberwachung (High Voltage Interlock Loop), elektrisch: Leitungsunterbrechung (gemeldet vom SME)
+221042	Hochvolt-Kontaktuberwachung (High Voltage Interlock Loop), elektrisch: Kurzschluss der Leitungen zueinander (gemeldet vom SME)
+221043	Hochvolt-Kontaktuberwachung (High Voltage Interlock Loop), elektrisch: Kurzschluss nach Plus (gemeldet vom SME)
+221044	Hochvolt-Kontaktuberwachung (High Voltage Interlock Loop), elektrisch: Kurzschluss nach Masse (gemeldet vom SME)
+221045	Hochvolt-Batterie, Vorladestrom: zu hoch (gemeldet vom SME)
+221046	Hochvolt-Batterie, Vorladungszeit: zu lang (gemeldet vom SME)
+221048	Hochvolt-Bordnetz, Vorladung, elektrisch: Kurzschluss der Leitungen zueinander (gemeldet vom SME)
+221049	Hochvolt-Batterie. Strom: unplausibel (gemeldet vom SME)
+22104A	Hochvolt-Bordnetz: Spannung unplausibel, kein Ersatzwert (gemeldet vom SME)
+22104B	Hochvolt-Batterie, Auswerteelektronik fur Zellblock: Ausfall Einzelzellspannung (gemeldet vom SME)
+22104C	Hochvolt-Batterie, Spannung: unplausibel, kein Ersatzwert (gemeldet vom SME)
+22104D	Hochvolt-Batterie, Temperatursensor 1: Temperatur unplausibel (gemeldet vom SME)
+22104E	Hochvolt-Batterie, Temperatursensor 2: Temperatur unplausibel (gemeldet vom SME)
+22104F	Hochvolt-Batterie, Temperatursensor 3: Temperatur unplausibel (gemeldet vom SME)
+221050	Hochvolt-Batterie, Temperatursensor 4: Temperatur unplausibel (gemeldet vom SME)
+221051	Hochvolt-Batterie, Temperatursensor 5: Temperatur unplausibel (gemeldet vom SME)
+221052	Hochvolt-Batterie, Temperatursensor 6: Temperatur unplausibel (gemeldet vom SME)
+221053	Hochvolt-Batterie, Temperatursensor 7: Temperatur unplausibel (gemeldet vom SME)
+221054	Hochvolt-Batterie, Temperatursensor 8: Temperatur unplausibel (gemeldet vom SME)
+221055	Hochvolt-Batterie, Temperatursensoren: Mehrfachausfall (gemeldet vom SME)
+221056	Hochvolt-Batterie, Temperatursensor 1: Fehlfunktion (gemeldet vom SME)
+221057	Hochvolt-Batterie, Temperatursensor 2: Fehlfunktion (gemeldet vom SME)
+221058	Hochvolt-Batterie, Temperatursensor 3: Fehlfunktion (gemeldet vom SME)
+221059	Hochvolt-Batterie, Vorbelastungs-Schutz, Ansteuerung: Kurzschluss nach Plus (gemeldet vom SME)
+22105A	Hochvolt-Batterie, Vorbelastungs-Schutz, Ansteuerung: Leitungsunterbrechung (gemeldet vom SME)
+22105B	Hochvolt-Batterie, Minuspol-Schutz, Treiber: Fehlfunktion (gemeldet vom SME)
+22105C	Hochvolt-Batterie, Pluspol-Schutz, Treiber: Fehlfunktion (gemeldet vom SME)
+22105D	Hochvolt-Batterie, Temperatursensor 4: Fehlfunktion (gemeldet vom SME)
+22105E	Hochvolt-Batterie, Temperatursensor 5: Fehlfunktion (gemeldet vom SME)
+22105F	Hochvolt-Batterie, Temperatursensor 6: Fehlfunktion (gemeldet vom SME)
+221060	Hochvolt-Batterie, Temperatursensor 7: Fehlfunktion (gemeldet vom SME)
+221061	Hochvolt-Batterie, Temperatursensor 8: Fehlfunktion (gemeldet vom SME)
+221062	Hochvolt-Batterie: Ubertemperatur erkannt durch Temperatursensor 1 (gemeldet vom SME)
+221063	Hochvolt-Batterie: Ubertemperatur erkannt durch Temperatursensor 2 (gemeldet vom SME)
+221064	Hochvolt-Batterie: Ubertemperatur erkannt durch Temperatursensor 3 (gemeldet vom SME)
+221065	Hochvolt-Batterie: Ubertemperatur erkannt durch Temperatursensor 4 (gemeldet vom SME)
+221066	Hochvolt-Batterie: Ubertemperatur erkannt durch Temperatursensor 5 (gemeldet vom SME)
+221067	Hochvolt-Batterie: Ubertemperatur erkannt durch Temperatursensor 6 (gemeldet vom SME)
+221068	Hochvolt-Batterie: Ubertemperatur erkannt durch Temperatursensor 7 (gemeldet vom SME)
+221069	Hochvolt-Batterie: Ubertemperatur erkannt durch Temperatursensor 8 (gemeldet vom SME)
+22106A	Hochvolt-Batterie, Alterung: Austausch erforderlich (gemeldet vom SME)
+22106B	Hochvolt-Batterie, Ladezustand: hoch (gemeldet vom SME)
+22106C	Hochvolt-Batterie, Ladezustand: niedrig (gemeldet vom SME)
+22106D	Hochvolt-Batterie, Zelluberwachung: mindestens eine Einzelzelle defekt (gemeldet vom SME)
+22106E	Hochvolt-Batterie, Zelluberwachung: Tiefentladung (gemeldet vom SME)
+22106F	Hochvolt-Batterie: Ubertemperatur erkannt, Leistungsbegrenzung (gemeldet vom SME)
+221070	Hochvolt-Batterie, Auswerteelektronik fur Zellblock: Hardware defekt (gemeldet vom SME)
+221071	Hochvolt-Batterie, Schutze Lowside, Ansteuerung: Kurzschluss nach Masse (gemeldet vom SME)
+221072	Sicherheitskonzept: Mehrfachfehler Ebene 2 (gemeldet vom SME)
+221074	SME, A-Can: Kommunikationsfehler (gemeldet vom SME)
+221075	Botschaft (Status Elektromotor) fehlt: Empfanger SME, Sender EME (gemeldet vom SME)
+221076	Botschaft (Aussentemperatur): fehlt (gemeldet vom SME)
+221077	Botschaft (Freigabe Kuhlung Hochvoltspeicher) fehlt: Empfanger SME, Sender IHKA (gemeldet vom SME)
+221078	Botschaft (Fahrzeuggeschwindigkeit): fehlt (gemeldet vom SME)
+221079	Botschaft (Klemmen): fehlt (gemeldet vom SME)
+22107A	SME, interner S-CAN: Kommunikationsfehler (gemeldet vom SME)
+22107B	Botschaft (Hochvolt-Batterie, Spannungs- und Stromsensor): interner Prufsummenfehler (gemeldet vom SME)
+22107C	SME, interner Fehler: interner CSC-CAN, Kommunikation mit Auswerteelektronik fur Zellblock fehlt (gemeldet vom SME)
+22107D	Hochvolt-Batterie, Vorbelastungs-Schutz, Treiber: Fehlfunktion (gemeldet vom SME)
+22107E	SME, interner Fehler: 5 Volt Versorgungsspannung Unterspannung (gemeldet vom SME)
+22107F	Hochvolt-Batterie, Auswerteelektronik fur Zellblock, elektrisch: Kurzschluss nach Masse (gemeldet vom SME)
+221080	Hochvolt-Batterie, Auswerteelektronik fur Zellblock, elektrisch: Kurzschluss nach Plus (gemeldet vom SME)
+221081	Hochvolt-Batterie, Auswerteelektronik fur Zellblock, elektrisch: Leitungsunterbrechung (gemeldet vom SME)
+221082	Hochvolt-Batterie, Auswerteelektronik fur Zellblock, Treiber: Fehlfunktion (gemeldet vom SME)
+221083	Hochvolt-Batterie, Spannungs- und Stromsensor, elektrisch: Kurzschluss nach Masse (gemeldet vom SME)
+221084	Hochvolt-Batterie, Spannungs- und Stromsensor, elektrisch: Kurzschluss nach Plus (gemeldet vom SME)
+221085	Hochvolt-Batterie, Spannungs- und Stromsensor, elektrisch: Leitungsunterbrechung (gemeldet vom SME)
+221086	Hochvolt-Batterie, Kuhlkreislauf Kuhlmittel-Absperrventil, Ansteuerung: Kurzschluss nach Masse (gemeldet vom SME)
+221087	Hochvolt-Batterie, Kuhlkreislauf Kuhlmittel-Absperrventil: Ansteuerung nach Plus (gemeldet vom SME)
+221088	Hochvolt-Batterie, Kuhlkreislauf Kuhlmittel-Absperrventil, Ansteuerung: Leitungsunterbrechung (gemeldet vom SME)
+221089	Hochvolt-Batterie, Kuhlkreislauf Kuhlmittel-Absperrventil, Treiber: Fehlfunktion (gemeldet vom SME)
+22108A	Hochvolt-Batterie, Kuhlkreislauf Temperaturfuhler: Temperatur zu hoch (gemeldet vom SME)
+22108B	Hochvolt-Batterie, Kuhlkreislauf Temperaturfuhler: Temperatur zu niedrig (gemeldet vom SME)
+22108C	Hochvolt-Batterie, Kuhlkreislauf Temperaturfuhler, elektrisch: Kurzschluss nach Masse (gemeldet vom SME)
+22108D	Hochvolt-Batterie, Kuhlkreislauf Temperaturfuhler, elektrisch: Kurzschluss nach Plus (gemeldet vom SME)
+22108E	SME, interner Fehler: unerwarteter Reset festgestellt (gemeldet vom SME)
+22108F	SME, interner Fehler: RAM-Fehler im Betrieb aufgetreten (gemeldet vom SME)
+221090	SME, interner Fehler: ROM-Fehler im Betrieb aufgetreten (gemeldet vom SME)
+221091	Hochvolt-Batterie, Spannungs- und Stromsensor, Strommesspfad: Messwerte ungultig (gemeldet vom SME)
+221092	Hochvolt-Batterie, Spannungs- und Stromsensor, Spannungsmesspfad 1: Messwerte ungultig (gemeldet vom SME)
+221093	Hochvolt-Batterie, Spannungs- und Stromsensor, Strommesspfad: Messwert zu hoch (gemeldet vom SME)
+221094	Hochvolt-Batterie, Spannungs- und Stromsensor, Strommesspfad: Messwert zu niedrig (gemeldet vom SME)
+221200	DSC, interner Fehler: Hardware-Fehler (gemeldet vom DSC)
+221201	Bremspedalwegsensor, elektrisch: Leitungsunterbrechung (gemeldet vom DSC)
+221202	Bremspedalwegsensor: Unterspannung (gemeldet vom DSC)
+221203	Bremspedalwegsensor - elektrischer Fehler oder Sensor defekt (gemeldet vom DSC)
+221204	Bremspedalwegsensor: Uberspannung (gemeldet vom DSC)
+221205	Bremspedalwegsensor, elektrisch: Kurzschluss nach Masse (gemeldet vom DSC)
+221206	Bremspedalwegsensor, elektrisch: Kurzschluss nach Plus (gemeldet vom DSC)
+221209	Bremskraftverstarker Drucksensor: Unterspannung (gemeldet vom DSC)
+22120A	Bremskraftverstarker Drucksensor: Uberspannung (gemeldet vom DSC)
+22120B	Bremssystem: Uberwachung DSC (gemeldet vom DSC)
+22120C	DSC: Kommunikation mit Motorsteuergerat fehlt (gemeldet vom DSC)
+22120D	Bremspedalwegsensor, Plausibilitat: Signal ausserhalb Gultigkeitsbereich (gemeldet vom DSC)
+22120E	DSC Steuergerat ist nicht codiert
+221210	Bremskraftverstarker Drucksensor, Plausibilitat: Signal ausserhalb Gultigkeitsbereich (gemeldet vom DSC)
+221211	Bremskraftverstarker Drucksensor, Testpuls: zu hoch (gemeldet vom DSC)
+221212	Bremskraftverstarker Drucksensor, Testpuls: zu niedrig (gemeldet vom DSC)
+221213	Bremspedalwegsensor ist nicht kalibriert
+221214	Raddrehzahlsensor - Vorne Rechts - Anfahrerkennung fehlerhaft
+221215	Raddrehzahlsensor - Vorne Rechts - Plausifehler
+221216	Raddrehzahlsensor - Hinten Links - Anfahrerkennung fehlerhaft
+221217	Raddrehzahlsensor - Hinten Links - Plausifehler
+221218	Raddrehzahlsensor - Hinten Rechts - Anfahrerkennung fehlerhaft
+221219	Raddrehzahlsensor - Hinten Rechts - Plausifehler
+221220	Raddrehzahlsensor - Vorne Links - Rauschuberwachung
+221221	Raddrehzahlsensor - Vorne Rechts - Rauschuberwachung
+221222	Raddrehzahlsensor - Hinten Links - Rauschuberwachung
+221223	Raddrehzahlsensor - Hinten Rechts - Rauschuberwachung
+221224	Drucksensor - Rauschuberwachung
+221225	Drucksensor - Hauptzylinder - Impulstest fehlgeschlagen
+221226	Drucksensor - Plausibilisierung Temperatur intern
+221227	Drucksensor - Interne Plausibilisierung fehlgeschlagen
+221228	Drucksensor - Hauptzylinder - Leitungsfehler
+221229	Drucksensor - Hauptzylinder - Leitungsfehler
+22122A	Drucksensor - Hauptzylinder - Fehler in Spannungsversorgung
+22122B	Drucksensor - nicht kalibriert
+22122C	Raddrehzahlsensor - Vorne Links - Falscher Sensortyp
+22122D	Raddrehzahlsensor - Vorne Rechts - Falscher Sensortyp
+22122E	Raddrehzahlsensor - Hinten Links - Falscher Sensortyp
+22122F	Raddrehzahlsensor - Hinten Rechts - Falscher Sensortyp
+221230	Physikalischer Bus Fehler (Kurzschluss auf Bus-Leitungen)
+221231	Physikalischer Bus Fehler (Kurzschluss auf Bus-Leitungen)
+221232	Physikalischer Bus Fehler (Kurzschluss auf Bus-Leitungen)
+221233	Physikalischer Bus Fehler (Kurzschluss auf Bus-Leitungen)
+221234	Physikalischer Bus Fehler (Kurzschluss auf Bus-Leitungen)
+221235	Physikalischer Bus Fehler (Kurzschluss auf Bus-Leitungen)
+221236	DSC intern, Fehler im Flexray Controller
+221237	Mischverbau, Allrad-Botschaften im 2WD-codierten Fahrzeug
+221238	DSC interner Fehler
+221239	DSC interner Fehler
+22123A	DSC interner Fehler
+22123B	DSC interner Fehler
+22123C	DSC interner Fehler, Ventilfehler
+22123D	DSC interner Fehler, Ventilfehler
+22123E	DSC interner Fehler, Ventilfehler
+22123F	DSC interner Fehler, Ventilfehler
+221240	DSC interner Fehler, Ventilfehler
+221241	DSC interner Fehler, Ventilfehler
+221242	DSC interner Fehler, Ventilfehler
+221243	DSC interner Fehler, Ventilfehler
+221244	DSC interner Fehler, Ventilfehler
+221245	DSC interner Fehler, Ventilfehler
+221246	DSC interner Fehler, Ventilfehler
+221247	DSC interner Fehler, Ventilfehler
+221248	DSC interner Fehler, Pumpenfehler
+221249	DSC interner Fehler, Pumpenfehler
+22125A	Raddrehzahlsensor - Vorne Links - Anfahrerkennung fehlerhaft
+22125B	Raddrehzahlsensor - Vorne Links - Plausifehler
+22125C	Nach einer applizierbaren Anzahl von Anfragen (Challenges) stimmt die Antwort (Response) nicht mit der Kontrollrechnung uberein.
+D78402	CAN Hardware: defekt
+D78405	FlexRay Hardware: defekt
+D7840A	FA-CAN: Kommunikationsfehler
+D78420	FlexRay: Kommunikationsfehler
+D78486	A-CAN: Kommunikationsfehler
+D78BFF	Netzwerkfehler: nur zum Test
+D78C01	H-LIN 1: Kommunikationsfehler
+D78C02	H-LIN 2: Kommunikationsfehler
+D78C03	LIN: Konfigurationsfehler
+D79400	FlexRay, Botschaft (Daten Bremssystem Motorsteuerung, 102.0.2): fehlt
+D79401	FlexRay, Botschaft (ZV und Klappenzustand, 116.1.2): fehlt
+D79402	FlexRay, Botschaft (Daten Antriebsstrang 2, 230.0.2): Aliveprufung
+D79403	FlexRay, Botschaft (Daten Antriebsstrang 2, 230.0.2): Prufsumme falsch
+D79404	FlexRay, Botschaft (Daten Antriebsstrang 2, 230.0.2): fehlt
+D79405	FlexRay, Botschaft (Status Motor Start Auto, 230.1.2): Aliveprufung
+D79406	FlexRay, Botschaft (Status Motor Start Auto, 230.1.2): Prufsumme falsch
+D79407	FlexRay, Botschaft (Status Motor Start Auto, 230.1.2): fehlt
+D79408	FlexRay, Botschaft (Status Energieerzeugung, 232.1.2): fehlt
+D79409	FlexRay, Botschaft (Daten Antriebsstrang 3, 251.1.4): fehlt
+D7940A	FlexRay, Botschaft (Spannung Bordnetz, 251.2.4): fehlt
+D7940B	FlexRay, Botschaft (Diagnose OBD Hybrid 1, 263.3.4): Aliveprufung
+D7940C	FlexRay, Botschaft (Diagnose OBD Hybrid 1, 263.3.4): fehlt
+D7940D	FlexRay, Botschaft (Konfiguration Schalter Fahrdynamik/Konfiguration Schalter Fahrdynamik 2, 272.4.8): fehlt
+D7940E	FlexRay, Botschaft (Relativzeit BN2020, 276.2.8): fehlt
+D7940F	FlexRay, Botschaft (Winkel Fahrpedal, 40.1.4): Aliveprufung
+D79410	FlexRay, Botschaft (Winkel Fahrpedal, 40.1.4): Prufsumme falsch
+D79411	FlexRay, Botschaft (Winkel Fahrpedal, 40.1.4): fehlt
+D79412	FlexRay, Botschaft (Radmoment Antrieb 5, 40.3.4): Aliveprufung
+D79413	FlexRay, Botschaft (Radmoment Antrieb 5, 40.3.4): Prufsumme falsch
+D79414	FlexRay, Botschaft (Radmoment Antrieb 5, 40.3.4): fehlt
+D79415	FlexRay, Botschaft (Radmoment Antrieb 4, 40.3.4): Aliveprufung
+D79416	FlexRay, Botschaft (Radmoment Antrieb 4, 40.3.4): Prufsumme falsch
+D79417	FlexRay, Botschaft (Radmoment Antrieb 4, 40.3.4): fehlt
+D79418	FlexRay, Botschaft (Ist Drehzahl Rad, 46.0.1): Aliveprufung
+D79419	FlexRay, Botschaft (Ist Drehzahl Rad, 46.0.1): Prufsumme falsch
+D7941A	FlexRay, Botschaft (Ist Drehzahl Rad, 46.0.1): fehlt
+D7941B	FlexRay, Botschaft (Status Stabilisierung DSC / Status Stabilisierung DSC 2, 47.1.2): Aliveprufung
+D7941C	FlexRay, Botschaft (Status Stabilisierung DSC / Status Stabilisierung DSC 2, 47.1.2): Prufsumme falsch
+D7941D	FlexRay, Botschaft (Status Stabilisierung DSC / Status Stabilisierung DSC 2, 47.1.2): fehlt
+D7941E	FlexRay, Botschaft (Langsbeschleunigung Schwerpunkt, 55.0.2): Aliveprufung
+D7941F	FlexRay, Botschaft (Langsbeschleunigung Schwerpunkt, 55.0.2): Prufsumme falsch
+D79420	FlexRay, Botschaft (Langsbeschleunigung Schwerpunkt, 55.0.2): fehlt
+D79421	FlexRay, Botschaft (Querbeschleunigung Schwerpunkt, 55.0.2): fehlt
+D79422	FlexRay, Botschaft (Geschwindigkeit Fahrzeug, 55.3.4): Aliveprufung
+D79423	FlexRay, Botschaft (Geschwindigkeit Fahrzeug, 55.3.4): Prufsumme falsch
+D79424	FlexRay, Botschaft (Geschwindigkeit Fahrzeug, 55.3.4): fehlt
+D79425	FlexRay, Botschaft (Neigung Fahrbahn, 56.1.2): Aliveprufung
+D79426	FlexRay, Botschaft (Neigung Fahrbahn, 56.1.2): Prufsumme falsch
+D79427	FlexRay, Botschaft (Neigung Fahrbahn, 56.1.2): fehlt
+D79428	FlexRay, Botschaft (Lenkwinkel Vorderachse Effektiv, 56.1.2): fehlt
+D79429	FlexRay, Botschaft (Kurbelwelle Drehmoment Daten Hybrid, 74.0.2): Aliveprufung
+D7942A	FlexRay, Botschaft (Kurbelwelle Drehmoment Daten Hybrid, 74.0.2): Prufsumme falsch
+D7942B	FlexRay, Botschaft (Kurbelwelle Drehmoment Daten Hybrid, 74.0.2): fehlt
+D7942C	FlexRay, Botschaft (Nav-Graph 2 Aktuelle Segment, 252.2.4): fehlt
+D7942E	FlexRay, Botschaft (Nav-Graph 2 Route Offset, 261.2.4): fehlt
+D7942F	Flexray, Botschaft (Anforderung Radmoment Antriebstrang Summe FAS, 33.1.4): fehlt
+D79800	FA-CAN, Botschaft (Klemmen, 0x12F): fehlt
+D79801	FA-CAN, Botschaft (Steuerung Crashabschaltung EKP, 0x135): fehlt
+D79802	FA-CAN, Botschaft (Bordnetz Spannungswert, 0x281): fehlt
+D79803	FA-CAN, Botschaft (Status Gurt Kontakt Sitzbelegung, 0x297): fehlt
+D79804	FA-CAN, Botschaft (Anforderung Klima Hybrid, 0x299): fehlt
+D79805	FA-CAN, Botschaft (Aussentemperatur, 0x2CA): fehlt
+D79806	FA-CAN, Botschaft (Uhrzeit/Datum, 0x2F8): fehlt
+D79807	FA-CAN, Botschaft (Anforderung Klimaanlage, 0x2F9): fehlt
+D79808	FA-CAN, Botschaft (Kilometerstand/Reichweite, 0x330): fehlt
+D79809	FA-CAN, Botschaft (Navigation System Information, 0x34E): fehlt
+D7980A	FA-CAN, Botschaft (Diagnose OBD Motor, 0x397): fehlt
+D7980B	FA-CAN, Botschaft (Fahrzeugzustand, 0x3A0): fehlt
+D7980C	FA-CAN, Botschaft (Daten Antriebsstrang 1, 0x3FB): fehlt
+D7980D	FA-CAN, Botschaft (Dienste, 0x5F8): fehlt, Sender IHKA
+D7980E	FA-CAN, Botschaft (Drehmoment Getriebe Hybrid, 0x8D): Aliveprufung
+D7980F	FA-CAN, Botschaft (Drehmoment Getriebe Hybrid, 0x8D): Prufsumme falsch
+D79810	FA-CAN, Botschaft (Drehmoment Getriebe Hybrid, 0x8D): fehlt
+D79811	FA-CAN, Botschaft (Soll Daten Getriebe E-Motor 1, 0x91): Aliveprufung
+D79812	FA-CAN, Botschaft (Soll Daten Getriebe E-Motor 1, 0x91): Prufsumme falsch
+D79813	FA-CAN, Botschaft (Soll Daten Getriebe E-Motor 1, 0x91): fehlt
+D79814	FA-CAN, Botschaft (Ist Bremsmoment Summe, 0xEF): fehlt
+D79C00	A-CAN, Kommunikation (DME): fehlt
+D79C01	A-CAN, Botschaft (Status Hochvoltspeicher 2, 0x112): fehlt
+D79C02	A-CAN, Botschaft (Hybrid Vorgabe, 0x113): Aliveprufung
+D79C03	A-CAN, Botschaft (Hybrid Vorgabe, 0x113): Prufsumme falsch
+D79C04	A-CAN, Botschaft (Hybrid Vorgabe, 0x113): fehlt
+D79C05	A-CAN, Botschaft (Daten Getriebestrang, 0x1AF): Aliveprufung
+D79C06	A-CAN, Botschaft (Daten Getriebestrang, 0x1AF): Prufsumme falsch
+D79C07	A-CAN, Botschaft (Daten Getriebestrang, 0x1AF): fehlt
+D79C08	A-CAN, Botschaft (Status Hochvoltspeicher 1, 0x1FA): fehlt
+D79C09	A-CAN, Botschaft (Begrenzung Ladung Entladung Hochvoltspeicher, 0x2F5): fehlt
+D79C0A	A-CAN, Botschaft (Steuerung Kuhlung Antrieb Elektrisch, 0x340): fehlt
+D79C0B	A-CAN, Botschaft (Identifikation Hochvoltspeicher, 0x363): fehlt
+D79C0C	A-CAN, Botschaft (Freigabe Kuhlung Hochvoltspeicher, 0x37B): fehlt
+D79C0D	A-CAN, Botschaft (Diagnose OBD Motor, 0x397): fehlt
+D79C0E	A-CAN, Botschaft (Status Getriebesteuergerat, 0x39A): fehlt
+D79C0F	A-CAN, Botschaft (Powermanagement Niederspannung, 0x3C9): fehlt
+D79C10	A-CAN, Botschaft (Daten Anzeige Getriebestrang, 0x3FD): fehlt
+D79C11	A-CAN, Botschaft (Status Getriebe Hybrid, 0x409): Aliveprufung
+D79C12	A-CAN, Botschaft (Status Getriebe Hybrid, 0x409): Prufsumme falsch
+D79C13	A-CAN, Botschaft (Status Getriebe Hybrid, 0x409): fehlt
+D79C14	A-CAN, Botschaft (Status Ladung Hochvoltspeicher 1, 0x40D): fehlt
+D79C15	A-CAN, Botschaft (Diagnose OBD Hybrid 2, 0x417): Aliveprufung
+D79C16	A-CAN, Botschaft (Diagnose OBD Hybrid 2, 0x417): fehlt
+D79C17	A-CAN, Botschaft (Status Hybrid 2, 0x418): fehlt
+D79C18	A-CAN, Botschaft (Status Betriebsart Hybrid 2, 0x41C): fehlt
+D79C19	A-CAN, Botschaft (OBD Anfrage Begrenzung Drehmoment, 0x41D): fehlt
+D79C1A	A-CAN, Botschaft (Status Ladung Hochvoltspeicher 2, 0x430): fehlt
+D79C1B	A-CAN, Botschaft (Daten Hochvoltspeicher, 0x431): fehlt
+D79C1C	A-CAN, Botschaft (Modus Spannungsgesteuert, 0x432): fehlt
+D79C1D	A-CAN, Botschaft (Radmoment Antrieb 1, 0x8F): Aliveprufung
+D79C1E	A-CAN, Botschaft (Radmoment Antrieb 1, 0x8F): Prufsumme falsch
+D79C1F	A-CAN, Botschaft (Radmoment Antrieb 1, 0x8F): fehlt
+D79C20	A-CAN, Botschaft (Anforderung Drehmoment Kurbelwelle Getriebe 2, 0xA0): fehlt
+D79C21	A-CAN, Botschaft (Drehmoment Kurbelwelle 1, 0xA5): Aliveprufung
+D79C22	A-CAN, Botschaft (Drehmoment Kurbelwelle 1, 0xA5): Prufsumme falsch
+D79C23	A-CAN, Botschaft (Drehmoment Kurbelwelle 1, 0xA5): fehlt
+D79C24	A-CAN, Botschaft (Drehmoment Kurbelwelle 3, 0xA7): fehlt
+D7A402	LIN, Kommunikation (EME-Kuhlmittelpumpe): fehlt
+D7A800	LIN, Kommunikation (intelligenter Batteriesensor, 2. Batterie): fehlt
+D7A801	LIN, erweiterte Kommunikation, intelligenter Batteriesensor, 2. Batterie: Fehlfunktion
+FFFFFF	unbekannter Fehlerort

@@ -1,0 +1,27 @@
+00A832	Ausfall Funktionsbeleuchtung
+00A833	Versorgungsspannung zu hoch
+00A834	Versorgungsspannung zu niedrig
+00A835	Signal DriveLogic-Taster unplausibel
+00A836	--
+00A837	Positionsbestimmung Wahlhebel unplausibel
+00A838	LED-Ansteuerung unplausibel
+00A839	Steuergerat: Interner Fehler (EEPROM lesen)
+00A83A	Steuergerat: Interner Fehler (EEPROM schreiben)
+00A83B	Hall-Sensorik: Einfachfehler
+00A83C	Hall-Sensorik: Mehrfachfehler
+00A83D	Steuergerat: Interner Fehler (ROM)
+00A83F	Steuergerat: Interner Fehler (Ausfall externer Watchdog)
+00A840	Steuergerat: Hardwarefehler
+00A841	Ausfall Suchbeleuchtung
+00E087	PT-CAN Kommunikationsfehler
+00E094	Botschaft von der EGS fehlt: Anzeige Getriebedaten PT-CAN
+00E095	Signal von der EGS: Anzeige Getriebedaten uber PT-CAN
+00E096	Botschaft von der EGS nicht aktuell: Anzeige Getriebedaten PT-CAN
+00E097	Botschaft vom CAS fehlt: Datenubertragung uber PT-CAN
+00E098	Botschaft vom CAS fehlerhaft: Datenubertragung uber PT-CAN
+00E099	Botschaft vom Kombiinstrument fehlt: LCD Leuchtdichte PT-CAN
+00E09A	Signal vom Kombiinstrument: LCD-Leuchtdichte PT-CAN
+00E09B	Botschaft von der EGS fehlt: Anzeige Getriebedaten LIN-Bus
+00E09C	Signal von der EGS: Anzeige Getriebedaten uber LIN-Bus
+00E09D	Botschaft von der EGS nicht aktuell: Anzeige Getriebedaten LIN-Bus
+00FFFF	unbekannter Fehlerort

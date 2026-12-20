@@ -1,0 +1,77 @@
+009628	Watchdog-Reset uP
+009629	Clock-Monitor-Reset uP
+00962A	Illegal Opcode uP
+00962B	incorrect body number
+00962C	System time fault
+00962D	Time out ID 01H (STVL)
+00962E	Time out ID 02H
+00962F	Time out ID 03H (STVR)
+009630	Time out ID 04H
+009631	Time out ID 05H (SBSL)
+009632	Time out ID 06H (SASL)
+009633	Time out ID 07H (SBSR)
+009634	Time out ID 08H (SASR)
+009635	Time out ID 09H (SFZ)
+009636	Time out ID 0AH (SIM)
+009637	Time out ID 0BH (SASL)
+009638	Time out ID 0CH (SASR)
+009639	Time out ID 0DH (SFZ)
+00963A	Time out ID 0EH
+00963B	Time out ID 0FH
+00963C	Time out ID 20H (SSFA)
+00963D	Time out ID 21H (SSBF)
+00963E	Time out ID 22H (SSH)
+00963F	Time out ID 71H (SIM)
+009640	Coding data Checksummen error
+009641	Stack overflow
+009642	Pre-Drive-Check_3 : to few telegrams
+009643	Pre-Drive-Check_3 : Data error in telegrams
+009644	Pre-Drive-Check_3 : Transfer error
+009645	unplausible crash severity
+009646	Short cut or Interruption H/L-Side-Switch detonation circuit1
+009647	Short cut detonation circuit1 to Ground
+009648	Short cut detonation circuit1 to Plus
+009649	Resistor detonation pill detonation circuit1 to few
+00964A	Resistor detonation pill detonation circuit1 to big
+00964B	Resistor detonation pill detonation circuit1 not measured
+00964C	Interruption detonation circuit1
+00964D	Voltage detonation circuit1 n.i.O.
+00964E	Detonation capacity detonation circuit1 n.i.O.
+00964F	Coding/Configuration detonation circuit1 dissonant
+009650	Interruption Discharge circuit detonation circuit1
+009651	Short cut or Interruption H/L-Side-Switch detonation circuit2
+009652	Short cut detonation circuit2 to Ground
+009653	Short cut detonation circuit2 to Plus
+009654	Resistor detonation pill detonation circuit2 to few
+009655	Resistor detonation pill detonation circuit2 to big
+009656	Resistor detonation pill detonation circuit2 not measured
+009657	Interruption detonation circuit2
+009658	Voltage detonation circuit2 n.i.O.
+009659	Detonation capacity detonation circuit2 n.i.O.
+00965A	Coding/Configuration detonation circuit2 dissonant
+00965B	Interruption Discharge circuit detonation circuit2
+00965D	Error in alarm path
+00965E	Algorithm-parameter inconsistent
+00965F	EAM-parameter inconsistent
+009660	Detonation activated
+009661	pressure sensor parity error
+009662	pressure sensor SRDY-clock error
+009663	pressure sensor Data area Inital oscillatin error
+009664	pressure sensor EEPROM inconsistent
+009665	pressure sensor self check Time out
+009666	pressure sensor filter error
+009667	COP-Watchdog faulty
+009672	pressure sensor Data area unplausibel
+009673	pressure sensor pressure delta unplausibel
+009674	pressure sensor Error at check 1
+009675	pressure sensor Error at array-check
+009676	pressure sensor Error SIORX overrun
+009677	Short cut or Interruption Low side switch detonation circuit1
+009678	Short cut or Interruption High side switch detonation circuit1
+009679	Short cut or Interruption Low side switch detonation circuit2
+00967A	Short cut or Interruption High side switch detonation circuit2
+00967B	Communication with detonation-IC disturbed
+00967C	Voltage control ASE lower limiting value below target
+00967D	Voltage control ASE upper limiting value exceeded
+00967E	Energy saving mode active
+00967F	Coding not complete

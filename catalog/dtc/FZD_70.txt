@@ -1,0 +1,80 @@
+009500	SHD Hall A Puls fehlt 0x9500
+009501	SHD Hall B Puls fehlt 0x9501
+009502	SHD Hallsensor B unplausibel 0x9502
+009503	SHD Motorbrucke steuert nicht an 0x9503
+009504	SHD Illegale Motoransteuerung 0x9504
+009506	SHD Motorklemmenspannung unplausibel 0x9506
+009507	SHD Ausfall von U_bat wahrend der Bewegung 0x9507
+009508	SHD ungultige Dachposition 0x9508
+009509	SHD Kennlinie Schiebebereich ungultig 0x9509
+00950A	SHD Kennlinie Hebebereich ungultig 0x950A
+00950B	SHD Checksummenfehler Parametrierung 0x950B
+00950C	SHD Kurzschluss Hall Sensor A 0x950C
+00950D	SHD Kurzschluss Hall Sensor B 0x950D
+009540	SHD Manuelle Dachbewegung 0x9540
+009541	SHD Aktivierung der SKB 0x9541
+009542	SHD Temperatur Monitor Startverhinderung 0x9542
+009543	SHD Temperatur Monitor Abbruch 0x9543
+009600	ESH Hall A Puls fehlt 0x9600
+009601	ESH Hall B Puls fehlt 0x9601
+009602	ESH Hallsensor B unplausibel 0x9602
+009603	ESH Motorbrucke steuert nicht an 0x9603
+009604	ESH Illegale Motoransteuerung 0x9604
+009606	ESH Motorklemmenspannung unplausibel 0x9606
+009607	ESH Ausfall von U_bat wahrend der Bewegung 0x9607
+009608	ESH ungultige Dachposition 0x9608
+009609	ESH Kennlinie Schiebebereich ungultig 0x9609
+00960A	ESH Kennlinie Hebebereich ungultig 0x960A
+00960B	ESH Checksummenfehler Parametrierung 0x960B
+00960C	ESH Kurzschluss Hallsensor A 0x960C
+00960D	ESH Kurzschluss Hallsensor B 0x960D
+009640	ESH Manuelle Dachbewegung 0x9640
+009641	ESH Aktivierung der SKB 0x6941
+009642	ESH Temperatur Monitor Startverhinderung 0x9642
+009643	ESH Temperatur Monitor Abbruch 0x9643
+009CEC	DWA defekt, Ultraschall-Sensorik defekt
+009CF9	DWA-LED, Kurzschluss nach +12V / Masse / Leitung offen
+009D00	Sirene Kommunikationsfehler, jedoch Bus i.O.
+009D0C	DWA BUS Leitungsfehler
+00A088	Bedienschalter SHD unzulaessige Kombination der 3 Schaltereingaenge
+00A08D	Codierung inkonsistent 0xA08D
+00A090	SHD Mechanik schwergangig 0xA090
+00A091	SHD Motor, Kabelbaum und Elektronik 0xA091
+00A092	SHD Normierung 0xA092
+00A0A0	ESH Mechanik schwergangig 0xA0A0
+00A0A1	ESH Motor, Kabelbaum und Elektronik 0xA0A1
+00A0A2	ESH Normierung 0xA0A2
+00A40D	EEPROM Schreibfehler
+00A668	Lichtfunktion Fehler Leselicht rechts
+00A669	Lichtfunktion Fehler Innenlicht
+00A66A	Lichtfunktion Fehler Leselicht links
+00A66B	Lichtfunktion Fehler MakeUp Beleuchtung
+00A66C	Lichtfunktion Fehler Leselicht rechts Fonds
+00A66D	Lichtfunktion Fehler Leselicht links Fonds
+00A66E	Lichtfunktion Fehler Innenlicht Fonds Rechts
+00A66F	BSS Fehler Versorgungsspannung 0xA66F
+00A670	BSS Fehler Signalleitung 0xA670
+00A671	Taster SHD haengt
+00A672	Taster Innenlicht haengt
+00A673	Taster Leselicht links haengt
+00A674	Taster Leselicht rechts haengt
+00A675	Taster Innenlicht Fonds haengt
+00A676	Taster Leselicht Fonds links haengt
+00A677	Taster Leselicht Fonds rechts haengt
+00A678	Lichtfunktion Fehler Innenlicht Fonds Links
+00A679	EC-Spiegel Analogsignal ausserhalb des zulassigen Bereichs 0xA679
+00A67A	RAM-Fehler entdeckt
+00A67B	ROM-Fehler entdeckt
+00A680	Weckgrund: FZD hat geweckt
+00A681	Weckgrund: FZD wurde geweckt
+00A682	Fehler Haltegriffbeleuchtung
+00A683	Versorgungsspannung RLSS
+00A684	Versorgungsspannung ECS
+00A685	EC-Spiegel, Kurzschluss S_REF
+00A687	Energiesparmode aktiv
+00DE84	CAN Bus Kommunikationsfehler
+00DE87	CAN Bus Keine oder falsche CAN-Nachrichten 0xDE87
+00DE88	LIN Leitungsfehler 0xDE88
+00DE8B	LIN Kommunikationsfehler zum RLSS 0xDE8B
+00DE8C	LIN Protokollfehler
+00FFFF	unbekannter Fehlerort 0xFFFF

@@ -1,0 +1,37 @@
+022000	Energiesparmode aktiv
+02FF20	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
+481F80	RDC-Steuergeraet im Bandmodus
+481F81	Steuergeraet defekt - EEPROM-Fehler
+481F82	Radelektronik Position unbekannt falscher Radelektroniken verbaut
+481F83	Radelektronik Position unbekannt Mischverbau
+481F84	Raderkennung nicht moeglich
+481F8B	Radelektronik vorne links kein Empfang
+481F8C	Radelektronik vorne rechts kein Empfang
+481F8D	Radelektronik hinten links kein Empfang
+481F8E	Radelektronik hinten rechts kein Empfang
+481F8F	Radelektronik (Position unbekannt) kein Empfang
+481FA0	Radelektronik vorne links defekt
+481FA1	Radelektronik vorne rechts defekt
+481FA2	Radelektronik hinten links defekt
+481FA3	Radelektronik hinten rechts defekt
+481FA4	Radelektronik Position unbekannt defekt
+481FA5	Unterspannung KL30
+481FA6	Steuergeraet defekt Betriebsspannung
+481FA8	Steuergeraet defekt ROM-Fehler
+481FA9	Steuergeraet defekt - RAM-Fehler
+481FAA	Ueberspannung KL30
+481FBE	Funkverbindung durch Fremdeinfluss gestoert
+481FC5	HF-Empfaenger defekt
+481FC6	Raderkennung nicht moeglich (zu viele RE)
+D1040B	K-CAN Physikalischer Busfehler
+D10414	K-CAN Control Module Bus OFF
+D10BFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
+D11400	Botschaft (Klemmen, 0x12F) fehlt, Empfanger RDC (K-CAN), Sender CAS (FlexRay)
+D11401	Botschaft (Aussentemperatur, 0x2CA) fehlt, Empfanger RDC (K-CAN), Sender KOMBI (FlexRay)
+D11402	Botschaft (Kilometerstand, 0x330) fehlt, Empfanger RDC (K-CAN), Sender KOMBI (FlexRay)
+D11403	Botschaft (Daten Antriebsstrang, 0x3F9) fehlt, Empfanger RDC (K-CAN), Sender DME1 (FlexRay)
+D11404	Botschaft (UhrzeitDatum, 0x2F8) fehlt, Empfanger RDC (K-CAN), Sender KOMBI (FlexRay)
+D11405	Botschaft (Geschwindigkeit Fahrzeug, 0x1A1) fehlt, Empfanger RDC (K-CAN), Sender ICM_QL (FlexRay)
+D11406	Botschaft (Einheiten, 0x2F7) fehlt, Empfanger RDC (K-CAN), Sender KOMBI (FlexRay)
+D11407	Botschaft (Status Gang Ruckwarts, 0x3B0) fehlt, Empfanger RDC (K-CAN), Sender FRMFA (Body-CAN)
+FFFFFF	unbekannter Fehlerort

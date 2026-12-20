@@ -1,0 +1,42 @@
+009AA8	Watchdog-Reset uP
+009AA9	Clock-Monitor-Reset uP
+009AAA	Illegal Opcode uP
+009AAB	incorrect body number
+009AAC	System time fault
+009AAD	Timeout ID 01H (STVL)
+009AAE	Timeout ID 02H
+009AAF	Timeout ID 03H (STVR)
+009AB0	Timeout ID 04H
+009AB1	Timeout ID 05H (SBSL)
+009AB2	Timeout ID 06H (SASL)
+009AB3	Timeout ID 07H (SBSR)
+009AB4	Timeout ID 08H (SASR)
+009AB5	Timeout ID 09H (SFZ)
+009AB6	Timeout ID 0AH (SIM)
+009AB7	Timeout ID 0BH (SASL)
+009AB8	Timeout ID 0CH (SASR)
+009AB9	Timeout ID 0DH (SFZ)
+009ABA	Timeout ID 0EH
+009ABB	Timeout ID 0FH
+009ABC	Timeout ID 20H (SSFA)
+009ABD	Timeout ID 21H (SSBF)
+009ABE	Timeout ID 22H (SSH)
+009ABF	Timeout ID 71H (SIM)
+009AC0	Coding data Checksummen error
+009AC1	Stack overflow
+009AC2	Pre-Drive-Check_3 : to few telegrams
+009AC3	Pre-Drive-Check_3 : Data error in telegrams
+009AC4	Pre-Drive-Check_3 : Transfer error
+009AC5	unplausible crash severity
+009AC6	Error Acceleration sensor:Offset to big (x-direction)
+009AC7	Error Acceleration sensor:Self check value to big (x-direction)
+009AC8	Error Acceleration sensor:Self check value to few (x-direction)
+009AC9	Error Acceleration sensor:Offset to big (y-direction)
+009ACA	Error Acceleration sensor:Self check value to big (y-direction)
+009ACB	Error Acceleration sensor:Self check value to few (y-direction)
+009ACC	Algorithm-parameter inconsistent
+009ACD	COP-Watchdog faulty
+009AF0	Energy saving mode active
+009AF1	Voltage control ASE lower limiting value below target
+009AF2	Voltage control ASE upper limiting value exceeded
+009AF3	Coding not complete

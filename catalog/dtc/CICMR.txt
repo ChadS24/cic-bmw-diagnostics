@@ -1,0 +1,131 @@
+0010E0	Error_Software_Fault
+00C508	Connection head unit for Diversity: Line break
+00C509	Connection head unit for Diversity: Short circuit to positive
+00C50A	Connection head unit for Diversity: Short circuit to ground
+00C50C	Diversity antennas connection to the cable disruption
+00C50D	Connection head unit for DAB L-Band antenna: Open circuit
+00C50F	Connection head unit for DAB L-Band antenna: Short
+00C511	Connection head unit for DAB Band III antenna: Open circuit
+00C513	Connection head unit for DAB Band III antenna: Short
+00C517	Connection head-unit to the GPS antenna: Open circuit
+00C518	Connection head-unit to the GPS antenna: Short circuit to positive
+00C519	Connection head-unit to the GPS antenna: Short circuit to ground
+00C51D	Connection head unit for VICS beacon antenna: Open circuit
+00C51E	Connection head unit for VICS beacon antenna: Short
+00C51F	GPS Receiver: defective
+00C520	Gyro: defective
+00C521	Accelerometer: defective
+00C522	HDD Maps: not available
+00C523	HDD Maps: not readable
+00C524	HDD Maps: corrupt
+00C525	DVD Maps: not available
+00C526	DVD Maps: not readable
+00C527	DVD Maps: corrupt
+00C528	DVD Maps: time-consuming read error
+00C529	No GPS reception for the last 20 kilometers
+00C52A	Positioning not possible via TBD time frame
+00C52F	Internal signal with respect to the horizontal direction: implausible
+00C530	Internal signal with respect to the vertical direction: implausible
+00C535	Route / travel storage area on the HDD: corrupt
+00C536	My POI storage area on the HDD: corrupt
+00C537	Objectives storage area on the HDD: corrupt
+00C538	Address space on the HDD: corrupt
+00C53A	Calculation error of the navigation computer
+00C53F	Top HiFi Amplifier communication error
+00C540	Speaker output lines front left: line break
+00C541	front speaker output lines left: Short circuit to positive
+00C542	Speaker output lines front left: short circuit to ground
+00C543	Speaker output lines front left: short circuit between the two lines
+00C544	Speaker output lines front right: line break
+00C545	Front speaker output leads right: Short circuit to positive
+00C546	Speaker output lines front right: short circuit to ground
+00C547	Speaker output lines front right: short circuit between the two lines
+00C548	Speaker output lines rear left: line break
+00C549	Speaker output lines rear left: Short circuit to positive
+00C54A	Speaker output lines rear left: short circuit to ground
+00C54B	Speaker output lines rear left: short circuit between the two lines
+00C54C	Speaker output lines rear right: line break
+00C54D	Speaker output lines rear right: Short circuit to positive
+00C54E	Speaker output lines rear right: short circuit to ground
+00C54F	Speaker output lines rear right: short circuit between the two lines
+00C560	Composite Input 1: no video or sync signal is present
+00C561	Composite Input 2: no video or sync signal is present
+00C562	Composite Input 3: no video or sync signal is present
+00C563	Composite Input 1: Signal outside tolerance
+00C564	Composite Input 2: Signal outside tolerance
+00C565	Composite Input 3: Signal outside tolerance
+00C568	RAD ON line: Short circuit to positive
+00C569	RAD ON line: short circuit to ground
+00C56C	Video Watch Dog was triggered
+00C56D	Connection head-unit to the microphone 1: Line break
+00C56E	Connection head-unit to the microphone 1: Short circuit to positive
+00C56F	Connection head-unit to the microphone 1: Short circuit to ground
+00C573	Hard drive hardware failure
+00C576	DVD drive hardware failure
+00C57F	FB communication error
+00C580	FB hardware failure
+00C581	No reaction of the ETC module on request messages
+00C583	fan error
+00C585	Internal temperature error
+00C587	Falling asleep on the GW is prevented
+00C588	External undervoltage
+00C589	External overvoltage
+00C58A	Flash Ethernet connection: link status is not ok from the Ethernet driver
+00C58C	USB VBUS connection head unit to the USB user interface: Short circuit to ground
+00C58D	Demolition of the current PIA process for vehicle status change
+00C58E	Signature porting import file corrupt
+00C58F	File structure of the file to be imported porting corrupt
+00C590	Version porting file to import unknown
+00C591	Demolition of the current PIA process by user interaction
+00C592	PIA software error
+00C593	Not enough memory to external storage device
+00C594	Error writing to external storage device
+00C595	Error reading from the external storage medium
+00C597	The telegram Status_Funkschlussel from the CAS control unit does not contain the information requested by the Head Unit Profile number
+00C598	A built-PIA function has not answered the question of its set
+00C599	A PIA function, which was not found in the configuration request, sent a set
+00C59A	A built-PIA function has not confirmed the setting of its set value
+00C59B	A PIA function reports its configuration information even though it was not prompted
+00C59C	A PIA function returns corrupt configuration information
+00C59D	For a PIA ID several telegrams were delivered with different configuration information
+00C59E	Delivered by a PIA function current profile number differs from the noted in the Head Unit
+00C59F	Coding errors workspace
+00C5A0	Codierunsfehler Master Section
+00C5A1	Motherboard hardware failure
+00C5A2	Flash File System error
+00C5A3	Fatal software error: new flash software
+00C5AA	Video connection: no invalid coding information for the requested connection or source% s s to sink%. Connection is not established
+00C5AB	Video connection: errors from the video switch% i when trying to connect source% s to% s sink. Connection is not established
+00C5AC	GPS receiver: Firmware Error
+00C5AE	Connection head-unit to SDARS antenna: Open circuit
+00C5AF	Connection head-unit to SDARS antenna: Short
+00C5B0	SDARS module: security sector was deleted
+00C5B6	CD drive hardware failure
+00C5B7	Medium errors in the CD drive
+00C5B8	ATC test negative: CD drive defective
+00C5BB	NAND_CORRUPT_THIS_LC
+00C5BC	NAND_WILL_BE_FORMATED
+00C5BD	CIRTICAL_UNDERVOLTAGE_DURING_FLASH_THIS_LC
+00C5BE	CIRTICAL_UNDERVOLTAGE_DURING_ANY_LC
+00C5BF	SDARS module not active
+00E1C4	K-CAN line fault
+00E1C7	K-CAN communication error
+00E1CC	Device has not decreased the monitoring message or confirmed (Error_Monitoring)
+00E1CD	Awakening device has three times unsuccessfully, the network tries to awaken (Error_WakeUp_Failed)
+00E1CE	Although Shutdown (Execute) was sent the light did not go out (Error_Light_Not_Off)
+00E1CF	Central Registry does not match the target configuration (Error_Registry_New)
+00E1D0	Ring fault diagnosis was carried out (Error_Ring_Diagnose)
+00E1D2	A device has been switched off due to overtemperature (Error_Temp_Shutdown)
+00E1E0	Signal rotational speed of the wheel: No
+00E1E1	Signal rotational speed of the wheel: implausible
+00E1E2	Signal reverse gear: implausible
+00E1E3	Signal reverse gear: No
+00E1E4	External signal with respect to the horizontal direction: implausible
+00E1E5	External signal with respect to the horizontal direction: No
+00E1E6	External signal with respect to the vertical direction: implausible
+00E1E7	External signal with respect to the vertical direction: No
+00E1E8	Signal Mileage: implausible
+00E1E9	Failure of the front screen,
+00E1EA	PDC signal: implausible
+00E1EB	The head unit has not received the telegram Status_Funkschlussel from the CAS control unit
+00FFFF	unknown fault

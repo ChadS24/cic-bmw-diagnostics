@@ -1,0 +1,106 @@
+020600	Energiesparmode aktiv
+02FF06	Test-DTC Appl fur Diagnosemaste
+800B80	Top View Camera rechts: Dejustage erkannt
+800B81	Top View Camera links: Dejustage erkannt
+800B82	LVDS-Ubertragung von Top View Camera rechts fehlerhaft
+800B83	LVDS-Ubertragung von Top View Camera links fehlerhaft
+800B84	LVDS-Ubertragung von Side View Camera rechts fehlerhaft
+800B85	LVDS-Ubertragung von Side View Camera links fehlerhaft
+800B86	LVDS-Ubertragung von Rear View Camera fehlerhaft
+800B8C	Top View Camera rechts: max. zulassiger Strom uberschritten
+800B8D	Top View Camera links: max. zulassiger Strom uberschritten
+800B8E	Side View Camera rechts: max. zulassiger Strom uberschritten
+800B8F	Side View Camera links: max. zulassiger Strom uberschritten
+800B90	Rear View Camera: max. zulassiger Strom uberschritten
+800B91	Top View Camera links: Ubertemperatur erkannt
+800B92	Top View Camera rechts: Ubertemperatur erkannt
+800B93	Side View Camera links: Ubertemperatur erkannt
+800B94	Side View Camerarechts: Ubertemperatur erkannt
+800B95	Rear View Camera: Ubertemperatur erkannt
+800B96	Rear View Camera: Dejustage erkannt
+800B97	Top View Camera rechts nicht kalibriert
+800B98	Top View Camera links nicht kalibriert
+800B99	Rear View Camera nicht kalibriert
+800B9A	Interner Steuergeratefehler: DSP SDRAM Defekt
+800B9B	Interner Steuergeratefehler: DSP Programmierfehler
+800B9C	Interner Steuergeratefehler: Flash Module und DSP passen nicht zusammen
+800B9D	Ubertemperatur im Steuergerat erkannt
+800B9E	Uberspannung erkannt
+800B9F	Unterspannung erkannt
+800BA1	Top View Camera rechts: interne Kamerafehler
+800BA2	Top View Camera links: interne Kamerafehler
+800BA3	Side View Camera rechts: interne Kamerafehler
+800BA4	Side View Camera links: interne Kamerafehler
+800BA5	Rear View Camera: interne Kamerafehler
+800BA7	Interner Steuergeratefehler: Interner Spannungsfehler
+800BA8	Interner Steuergeratefehler: Host Controller RAM Defekt
+800BA9	FBAS-Ausgang: Kurzschluss
+800BAA	FBAS-Ausgang: Unterbrechung oder nicht verbunden
+800BAF	Rear View Camera: Verschmutzung erkannt
+800BD1	Codierung: Steuergerat nicht codiert
+800BD2	Codierung: Fehler bei Codierung aufgetreten
+800BD3	Codierung: Signatur fur Daten ungultig
+800BD4	Codierung: Codierung passt nicht zum Fahrzeug
+800BD5	Codierung: Unplausible Daten wahrend Transaktion
+800BD6	Heizung Rear View Camera: Kurzschluss
+800BD7	Heizung Rear View Camera: Unterbrechung
+800BD8	TV_L Kamera nicht angeschlossen
+800BD9	TV_R Kamera nicht angeschlossen
+800BDA	SV_L Kamera nicht angeschlossen
+800BDB	SV_R Kamera nicht angeschlossen
+800BDC	RV Kamera nicht angeschlossen
+800BDD	TV_L Kamera nicht angelernt
+800BDE	TV_R Kamera nicht angelernt
+800BDF	SV_L Kamera nicht angelernt
+800BE0	SV_R Kamera nicht angelernt
+800BE1	RV Kamera nicht angelernt
+CA840B	CAN-Fehler
+CA8414	CAN: Control-Modul Bus OFF
+CA8BFF	DM_TEST_COM
+CA8C00	LIN-Bus: Top View Camera rechts antwortet nicht
+CA8C01	LIN-Bus: Top View Camer links antwortet nicht
+CA8C02	LIN-Bus: Side View Camera rechts antwortet nicht
+CA8C03	LIN-Bus: Side View Camera links antwortet nicht
+CA8C04	LIN-Bus: Rear View Camera antwortet nicht
+CA9400	K-CAN ID 328h (Relativzeit) Timeoutfehler, dies ist kein TRSVC ECU Fehler
+CA9401	K-CAN ID 330h (Kilometerstand/Reichweite) Timeoutfehler, dies ist kein TRSVC ECU Fehler
+CA9402	K-CAN ID 1A1h (Geschwindigkeit Fahrzeug) Timeoutfehler, dies ist kein TRSVC ECU Fehler
+CA9403	K-CAN ID 3A0h (Fahrzeugzustand) Timeoutfehler, dies ist kein TRSVC ECU Fehler
+CA9404	K-CAN ID 21Ah (Lampenzustand) Timeoutfehler, dies ist kein TRSVC ECU Fehler
+CA9405	K-CAN ID 387h (Bedienung Taster SideView) Timeoutfehler, dies ist kein TRSVC ECU Fehler
+CA9406	K-CAN ID 302h (IST Lenkwinkel K-CAN ) Timeoutfehler, dies ist kein TRSVC ECU Fehler
+CA9407	K-CAN ID 12Fh (Klemmen) Timeoutfehler, dies ist kein TRSVC ECU Fehler
+CA9408	K-CAN ID 2E4h (Status Anhanger) Timeoutfehler, dies ist kein TRSVC ECU Fehler
+CA9409	K-CAN ID 314h (Status Fahrlicht) Timeoutfehler, dies ist kein TRSVC ECU Fehler
+CA940A	K-CAN ID 3F9h (Daten Antriebsstrang 2) Timeoutfehler, dies ist kein TRSVC ECU Fehler
+CA940C	K-CAN ID 2BBh (Wegstrecke Fahrzeug) Timeoutfehler, dies ist kein TRSVC ECU Fehler
+CA940D	K-CAN ID 2FCh (ZV und Klappenzustand) Timeoutfehler, dies ist kein TRSVC ECU Fehler
+CA9422	K-CAN ID 36Dh Abstandsmeldung PDC Timeoutfehler, dies ist kein TRSVC ECU Fehler
+CA9423	K-CAN ID 2CAh Aussentemperatur Timeoutfehler, dies ist kein TRSVC ECU Fehler
+CA9424	K-CAN ID 281h Bordnetz Spannungswert Timeoutfehler, dies ist kein TRSVC ECU Fehler
+CA9425	K-CAN ID 306h (Fahrzeugneigung) Timeoutfehler
+CA9427	K-CAN ID 3AFh Status System Parken Timeoutfehler, dies ist kein TRSVC ECU Fehler
+CA9428	K-CAN ID 377h Status Funktion PDC Timeoutfehler, dies ist kein TRSVC ECU Fehler
+CA9429	K-CAN ID 3B0h Status Gang Rueckwaerts Timeoutfehler, dies ist kein TRSVC ECU Fehler
+CA942B	K-CAN ID 41Ah (Status Emblem) Timeoutfehler
+CAAC00	K-CAN ID 328h (Sekundenzahler SysFkt) Defaultfehler, dies ist kein TRSVC ECU Fehler
+CAAC01	K-CAN ID 330h (Kilometerstand/Reichweite) Defaultfehler, dies ist kein TRSVC ECU Fehler
+CAAC02	K-CAN ID 1A1h (Geschwindigkeit Fahrzeug) Defaultfehler, dies ist kein TRSVC ECU Fehler
+CAAC03	K-CAN ID 3A0h (Fahrzeugzustand) Defaultfehler, dies ist kein TRSVC ECU Fehler
+CAAC05	K-CAN ID 387h (Bedienung Taster SideView) Defaultfehler, dies ist kein TRSVC ECU Fehler
+CAAC06	K-CAN ID 302h (IST Lenkwinkel K-CAN ) Defaultfehler, dies ist kein TRSVC ECU Fehler
+CAAC07	K-CAN ID 12Fh (Klemmen) Defaultfehler, dies ist kein TRSVC ECU Fehler
+CAAC08	K-CAN ID 2E4h (Status Anhanger) Defaultfehler, dies ist kein TRSVC ECU Fehler
+CAAC09	K-CAN ID 314h (Status Fahrlicht) Defaultfehler, dies ist kein TRSVC ECU Fehler
+CAAC0A	K-CAN ID 3F9h (Daten Antriebsstrang) Defaultfehler, dies ist kein TRSVC ECU Fehler
+CAAC0C	K-CAN ID 2BBh (Wegstrecke) Defaultfehler, dies ist kein TRSVC ECU Fehler
+CAAC0D	K-CAN ID 2FCh (ZV und Klappenzustand) Defaultfehler, dies ist kein TRSVC ECU Fehler
+CAAC0E	K-CAN ID 36Dh Abstandsmelung PDC Defaultfehler, dies ist kein TRSVC ECU Fehler
+CAAC0F	K-CAN ID 2CAh Aussentemperatu Defaultfehler, dies ist kein TRSVC ECU Fehler
+CAAC10	K-CAN ID 281h Bordnetz Spannungswert Defaultfehler, dies ist kein TRSVC ECU Fehler
+CAAC11	K-CAN ID 306h (Fahrzeugneigung) Defaultfehler
+CAAC12	K-Can ID 3B0h Status Gang Rueckwaerts Defaultfehler, dies ist kein TRSVC ECU Fehler
+CAAC13	K-CAN ID 3AFh Status System Parken Defaultfehler, dies ist kein TRSVC ECU Fehler
+CAAC14	K-CAN ID 377h (Status Funktion PDC)
+CAAC16	K-CAN ID 41Ah (Status Emblem) Dafaultfehler
+FFFFFF	unbekannter Fehlerort

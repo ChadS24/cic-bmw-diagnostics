@@ -1,0 +1,68 @@
+020600	Energiesparmode aktiv
+020608	Codierung: Steuergerat ist nicht codiert
+020609	Codierung: Fehler bei Codierdatentransaktion aufgetreten
+02060A	Codierung: Signatur der Codierdaten ungultig
+02060B	Codierung: Codierdaten passen nicht zum Fahrzeug
+02060C	Codierung: Unplausible Daten wahrend Codierdatentransaktion
+02FF06	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
+800B80	Top View Kamera rechts: Kalibrierungs- oder Justagefehler erkannt
+800B81	Top View Kamera links: Kalibrierungs- oder Justagefehler erkannt
+800B82	Top View Kamera rechts: Verbindungsfehler
+800B83	Top View Kamera links: Verbindungsfehler
+800B86	Rear View Kamera: Verbindungsfehler
+800B96	Rear View Kamera: Kalibrierungs- oder Justagefehler erkannt
+800B9A	Interner Steuergeratefehler
+800B9E	Uberspannung erkannt
+800B9F	Unterspannung erkannt
+800BA1	Top View Kamera rechts: Interne Kamerafehler
+800BA2	Top View Kamera links: Interne Kamerafehler
+800BA5	Rear View Kamera: Interne Kamerafehler
+800BA9	FBAS-Ausgang 1: Ausgang fehlerhaft
+800BAF	Rear View Kamera: Sensor Blindheit erkannt
+800BD0	Interner Softwarefehler
+800BDD	Top View Kamera links: Kamera nicht angelernt
+800BDE	Top View Kamera rechts: Kamera nicht angelernt
+800BE1	Rear View Kamera: Kamera nicht angelernt
+800BE2	Front View Kamera: Verbindungsfehler
+800BE4	Front View Kamera: Sensor Blindheit erkannt
+800BE5	Front View Kamera: Kalibrierungs- oder Justagefehler erkannt
+800BE6	Front View Kamera: Kamera nicht angelernt
+800BE9	Front View Kamera: Interne Kamerafehler
+CA8468	BODY-CAN Control Module Bus OFF
+CA8514	B2-CAN Control Module Bus OFF
+CA8BFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
+CA9400	Botschaft (328h, Relativzeit): Timeout
+CA9401	Botschaft (330h, Kilometerstand, Reichweite): Timeout
+CA9402	Botschaft (1A1h, Geschwindigkeit Fahrzeug): Timeout
+CA9405	Botschaft (387h, Bedienung Taster SideView): Timeout
+CA9406	Botschaft (302h, IST Lenkwinkel CAN): Timeout
+CA9407	Botschaft (12Fh, Klemmen): Timeout
+CA9408	Botschaft (2E4h, Status Anhanger): Timeout
+CA9409	Botschaft (314h, Status Fahrlicht): Timeout
+CA940A	Botschaft (3F9h, Daten Antriebsstrang 2): Timeout
+CA940D	Botschaft (2FCh, ZV und Klappenzustand): Timeout
+CA9422	Botschaft (36Dh, Abstandsmeldung PDC): Timeout
+CA9427	Botschaft (2C1h, Status Aktivierung Funktion Parken2): Timeout
+CA9428	Botschaft (377h, Status Funktion PDC): Timeout
+CA9429	Botschaft (3B0h, Status Gang Rueckwaerts): Timeout
+CA942A	Botschaft (199h, Langbeschleunigung Schwerpunkt): Timeout
+CA942C	Botschaft (34Ah, NAV_GPS1): Timeout
+CA942D	Botschaft (34Ch, NAV_GPS2): Timeout
+CAAC00	Signal (328h, Sekundenzahler SysFkt): Ungultig
+CAAC01	Signal (330h, Kilometerstand/Reichweite): Ungultig
+CAAC02	Signal (1A1h, Geschwindigkeit Fahrzeug): Ungultig
+CAAC05	Signal (387h, Bedienung Taster SideView): Ungultig
+CAAC06	Signal (302h, IST Lenkwinkel CAN): Ungultig
+CAAC07	Signal (12Fh, Klemmen): Ungultig
+CAAC08	Signal (2E4h, Status Anhanger): Ungultig
+CAAC09	Signal ( Fahrlicht, 0x314) ungultig, Sender BDC
+CAAC0A	Signal (3F9h, Daten Antriebsstrang): Ungultig
+CAAC0D	Signal (2FCh, ZV und Klappenzustand): Ungultig
+CAAC0E	Signal (36Dh, Abstandsmeldung PDC): Ungultig
+CAAC12	Signal (3B0h, Status Gang Rueckwaerts): Ungultig
+CAAC13	Signal (2C1h, Status Aktivierung Funktion Parken2): Ungultig
+CAAC14	Signal (377h, Status Funktion PDC): Ungultig
+CAAC15	Signal (199h, Langbeschleunigung Schwerpunkt): Ungultig
+CAAC17	Signal (34Ah, NAV_GPS1): Ungultig
+CAAC18	Signal (34Ch, NAV_GPS2): Ungultig
+FFFFFF	unbekannter Fehlerort

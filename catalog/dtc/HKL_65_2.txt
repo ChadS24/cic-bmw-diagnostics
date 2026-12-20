@@ -1,0 +1,16 @@
+00A2A8	reset by watchdog
+00A2A9	reset by OpCode error
+00A2AA	reset by clock monitor
+00A2AB	error in eeprom
+00A2AD	relay sticking ON activated
+00A2AE	relay sticking ON deactivated
+00A2AF	relay sticking OFF activated
+00A2B0	FeTraWe Mode active
+00A2B1	failure at pump MOSFET
+00A2B2	error at valve-driver
+00A2B3	failure at angle-of-rotation sensor
+00A2B4	TOEHKK short circuit to ground
+00A2B5	TOEHK short circuit to ground
+00E3C4	Controller, Bus Off
+00E3C5	CAN_Low, physical bus failure
+00FFFF	Unknown error location

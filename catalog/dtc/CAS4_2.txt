@@ -1,0 +1,158 @@
+024000	Energiesparmode aktiv
+02FF40	Diagnose Master: Test DTC APPL
+930700	Unterspannung KL30L/KL30E
+930701	Uberspannung KL30L/KL30E
+930704	CAS4-Versorgung KL30L: Unterspannung
+930706	CAS4-Versorgung KL30E: Unterspannung
+93070A	Interner HW-Fehler: SG-Tausch
+93070B	Interner SW-Fehler: Neue SW flashen
+93070C	SPI-Bus: Kommunikationsfehler zwischen Haupt- und Cocontroller
+93070D	Interner HW-Fehler: RAM-,ROM-,Watchdog-,Opcode-,Registerprufungen im Haupt- oder Cocontroller fehlgeschlagen oder ELV-HW-Erkennung unplausibel
+930710	Bremslichtschalter BLSL/BLSH: Kurzschluss BLSL nach Batteriespannung oder Kurzschluss BLSH nach Masse oder Leitungsunterbrechung BLSL/BLSH oder Bremslichtschalter nicht gesteckt
+930711	Bremslichtschalter BLSL/BLSH: Kurzschluss BLSL nach Masse und/oder Kurzschluss BLSH nach Batteriespannung
+930712	Bremslichtschalter BLSL/BLSH: Schalter hangt oder interner HW-Fehler
+930713	Bremslichtschalter BLSL/BLSH: Plausibilisierungsfehler gegenuber CAN-Signal
+930714	HW-Eingange: Wecken durch toggelndes Signal
+930719	Kupplungssignal PN_KUPPL: Plausibilisierungsfehler gegenuber CAN-Signal
+93071A	Kupplungssignal PN_KUPPL: Kurzschluss Batteriespannung
+930725	Komfortstartleitung A_S_START: Kurzschluss Masse
+930726	Komfortstartleitung A_S_START: Plausibilisierungsfehler gegenuber CAN-Signal
+930729	Geschwindigkeitssignal DFA_EMF: Kurzschluss Masse
+93072A	Geschwindigkeitssignal DFA_EMF: Kurzschluss Batteriespannung oder Leitungsunterbrechung
+93072B	Geschwindigkeitssignal DFA_EMF: Ungultiger Frequenzwert
+93072C	Geschwindigkeitssignal DFA_EMF: Unplausibel
+930730	Treiber KL50L: Stromuberlast
+930732	Fehler Motorstart bei Anlasserbetrieb: Relaiskleber
+930733	Fehler Motorstart bei Anlasserbetrieb: Keine Drehzahl bei Ansteuerung
+930734	Fehler Motorstart bei Anlasserbetrieb: Anlasserrelais defekt
+930740	Treiber KL15WUP: Kurzschluss Masse
+930741	Treiber KL15WUP: Kurzschluss Batteriespannung
+930742	Treiber KL15WUP_RS: Kurzschluss Masse
+930743	Treiber KL15WUP_RS: Kurzschluss Batteriespannung
+930745	Treiber KL30B1: Kurzschluss Masse
+930746	Treiber KL30B1: Kurzschluss Batteriespannung
+930749	Treiber KL30B2: Kurzschluss Masse
+93074A	Treiber KL30B2: Kurzschluss Batteriespannung
+93074E	Treiber KL30B3: Kurzschluss Masse
+93074F	Treiber KL30B3: Kurzschluss Batteriespannung
+930750	Treiber KL15: Kurzschluss Masse
+930751	Treiber KL15: Kurzschluss Batteriespannung
+930753	Treiber KL15-1: Kurzschluss Masse
+930754	Treiber KL15-1: Kurzschluss Batteriespannung
+930757	Treiber KL15-2: Kurzschluss Masse
+930758	Treiber KL15-2: Kurzschluss Batteriespannung
+93075B	Treiber KL15-3: Kurzschluss Masse
+93075C	Treiber KL15-3: Kurzschluss Batteriespannung
+93075F	Treiber KL15N: Kurzschluss Masse
+930760	Treiber KL15N: Kurzschluss Batteriespannung
+930769	Deaktivierung Klemme 15: OSFG erreicht
+93076A	Deaktivierung Klemme 15: OSFG erreicht, jedoch Abschaltverhinderer aktiv
+93076B	Deaktivierung Klemme 30B: OSFG erreicht
+93076C	Deaktivierung Klemme 30B: OSFG erreicht, jedoch Abschaltverhinderer oder gesetzlicher Verbraucher aktiv
+930770	Taster Center Lock (CLT): Dauerbetatigung
+930772	Taster Entriegeln Hecklappe Innen(TOEHKI): Dauerbetatigung
+930773	Taster Zentralsichern Heckklappe(TZSHK): Dauerbetatigung
+930776	Schliesszylinder: Dauersignal schliessen
+930777	Schliesszylinder: Dauersignal offnen
+930778	FBD: Dauerbetatigung
+93077A	ZV-Befehl wurde von ausfuhrendem SG nicht erfolgreich durchgefuhrt
+930780	Antenne Stossfanger (SF): Kurzschluss, offene Leitung oder defekt
+930784	Antenne Innenraum vorn (IRV): Kurzschluss, offene Leitung oder defekt
+930788	Antenne Fahrertur/-seite (FT): Kurzschluss, offene Leitung oder defekt
+93078C	Antenne Beifahrertur/-seite (BFT): Kurzschluss, offene Leitung oder defekt
+930790	Antenne Innenraum hinten (IRH): Kurzschluss, offene Leitung oder defekt
+930794	Antenne Hut-Ablage (HA): Kurzschluss, offene Leitung oder defekt
+930798	Antenne Kofferraum links (KRLI): Kurzschluss, offene Leitung oder defekt
+93079C	Antenne Kofferraum rechts (KRRE): Kurzschluss, offene Leitung oder defekt
+9307A0	TAGE Fahrertur/-seite (FT): Kurzschluss DATA-Leitung nach Masse
+9307A1	TAGE Fahrertur/-seite (FT): Unzulassiger Stromwert auf Entriegeln-Leitung
+9307A2	TAGE Fahrertur/-seite (FT): Plausibilisierung Entriegeln-Leitung gegen DATA-Leitung
+9307A3	TAGE Fahrertur/-seite (FT): Dauerbetatigung
+9307A7	TAGE Fahrertur/-seite hinten (FTH): Kurzschluss DATA-Leitung nach Masse
+9307A8	TAGE Beifahrertur/-seite (BFT): Unzulassiger Stromwert auf Entriegeln-Leitung
+9307A9	TAGE Beifahrertur/-seite (BFT): Plausibilisierung Entriegeln-Leitung gegen DATA-Leitung
+9307AA	TAGE Beifahrertur/-seite (BFT): Dauerbetatigung
+9307AE	TAGE Beifahrertur/-seite (BFT): Kurzschluss DATA-Leitung nach Masse
+9307AF	TAGE Fahrertur/-seite hinten (FTH): Unzulassiger Stromwert auf Entriegeln-Leitung
+9307B0	TAGE Fahrertur/-seite hinten (FTH): Plausibilisierung Entriegeln-Leitung gegen DATA-Leitung
+9307B1	TAGE Fahrertur/-seite hinten (FTH): Dauerbetatigung
+9307B5	TAGE Beifahrertur/-seite hinten (BFTH): Kurzschluss DATA-Leitung nach Masse
+9307B6	TAGE Beifahrertur/-seite hinten (BFTH): Unzulassiger Stromwert auf Entriegeln-Leitung
+9307B7	TAGE Beifahrertur/-seite hinten (BFTH): Plausibilisierung Entriegeln-Leitung gegen DATA-Leitung
+9307B8	TAGE Beifahrertur/-seite hinten (BFTH): Dauerbetatigung
+9307BA	Eine oder mehrere TAGE gesperrt wegen Spielschutz
+9307C0	Hallsensor SSPA: Kurzschluss Masse
+9307C1	Hallsensor SSPA: Kurzschluss Batteriespannung
+9307C2	Start-Stopp-Taster SST: Fehlbetatigung (Schragdruck)
+9307C4	Hallsensor SSPB: Kurzschluss Masse
+9307C5	Hallsensor SSPB: Kurzchluss Batteriespannung
+9307CB	Treiber VCC_HALL1: Kurzschluss Masse
+9307CC	Treiber VCC_HALL1: Kurzschluss Batteriespannung
+9307CD	Treiber VCC_HALL2: Kurzschluss Masse
+9307CE	Treiber VCC_HALL2: Kurzschluss Batteriespannung
+9307E0	Transponderspule: Basestation oder Antenne
+9307E1	Kryptodaten in einem Schlussel
+9307E3	Transponderspule: Fehler Ersatzschlusselanlernen
+9307E5	Transponderspule: Gesperrter Schlussel gefunden
+9307E6	Transponderspule: Fremdschlussel nicht dem Fahrzeug zugehorig
+930800	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - Schwerer HW-Fehler ?C
+930801	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - Kurzschluss KL31_ELV_VR gegen Masse
+930802	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - Sensorstatus nicht vertrauenswurdig
+930804	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - Fehler H-Brucke
+930805	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - HW-Fehler Sensor
+930806	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - Uberlast Motorbrucke
+930807	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - ELV Spannungversorgung
+930808	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - Fehler EEPROM
+930809	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - Authentisierungsfehler
+93080A	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - Keine Motoraktivierung
+93080B	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - ELV-Master-Request abgelehnt (Timeout / doppelte Anfrage)
+93080C	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - Timeout bei Motorentriegelung (Verspannte Lenksaule)
+93080D	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - Timeout bei Motorverriegelung
+93080E	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - Fehlerhafte Requestbotschaft vom ELV-Master
+930810	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - Kurzschluss KL31_ELV_VR gegen Batteriespannung
+930811	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - Kurzschluss KL31_ELV_VR gegen Masse
+930812	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - Kurzschluss KL30_ELV gegen Batteriespannung
+930813	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - Kurzschluss KL30_ELV gegen Masse
+930814	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - Timeout bei Warten auf ELV-Statusbotschaft nach PowerOn des ELV-SG
+930816	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - Timeout bei Warten auf den ELV-Statusbotschaft nach Request (Entriegeln) vom ELV -Master
+930817	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - Timeout bei Warten auf ELV-Statusbotschaft nach Request (Verriegeln) vom ELV-Master
+930818	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - Timeout bei Warten auf ELV-Statusbotschaft nach Anfrage-Abschaltung vom ELV -Master
+930819	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - Fehlerhafter Roll-Counter in der Status-Botschaft vom ELV-SG
+93081A	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - Fehlerhafter ELV-Status in der Status-Botschaft vom ELV-SG
+93081B	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - Permanente Ansteuerung Lowside-ELV-Treiber (KL31_ELV_VR)
+93081C	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - Permanente Ansteuerung Highside-ELV-Treiber (KL30_ELV)
+93081D	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - Ausfall der Ansteuerung Lowside-ELV-Treiber (KL31_ELV_VR)
+93081E	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - Ausfall der Ansteuerung Highside-ELV-Treiber (KL30_ELV)
+93081F	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - Ansteuerungslogik Lowside-ELV-Treiber
+930830	K-BUS: Physikalischer Busfehler
+930831	DME K-Bus-Botschaft EWS4 fehlt
+930832	K-BUS: Botschaftsfehler (falsche Checksumme)
+930836	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - Ansteuerungslogik Highside-ELV-Treiber
+930840	FBD-Empfanger 1: RAM/ROM/EEPROM-Speicher
+930841	FBD-Empfanger 1: Falscher Typ verbaut: Frequenz oder LIN-Katalog nicht kompatibel
+930848	FBD-Empfanger 2: RAM/ROM/EEPROM-Speicher
+930849	FBD-Empfanger 2: Falscher Typ verbaut: Frequenz oder LIN-Katalog nicht kompatibel
+930890	EWS: DME/DDE Sekret Key nicht geschrieben bzw. nicht verriegelt
+9308A0	Telestarthandsender(THS): Unterspannung Batterie
+9308A7	Fond-Fernbedienung (FFB): Unterspannung Batterie
+9308B0	ID-Geber (IDG): Unterspannung Batterie
+9308E0	Codierung: Steuergerat ist nicht codiert
+9308E1	Codierung: Fehler wahrend der Codierdaten-Transaktion aufgetreten
+9308E2	Codierung: Signatur uber Nettocodierdaten ist ungultig
+9308E3	Codierung: Steuergerat ist nicht fur das Fahrzeug codiert, in welchem es verbaut ist
+9308E4	Codierung: Die wahrend einer Codierdaten-Transaktion gesendeten Daten sind unplausibel
+D9045F	Body-CAN Bus
+D90468	Body-CAN Control Module Bus OFF
+D90BFF	Diagnose Master: Test DTC COM
+D90D1E	LIN Bus Error FBD-Empfanger 1
+D90D1F	LIN Bus Error FBD-Empfanger 2
+D90D20	LIN_X Bus Error Slave 3
+D90D21	LIN_X Bus Error Slave 4
+D91400	DME CAN-Botschaft EWS4: Fehlt oder ungultiger Inhalt
+D91410	DME CAN-Botschaft Datenantriebsstrang: Fehlt oder CRC-Fehler
+D91411	DME CAN-Botschaft Datenantriebsstrang: Alive
+D91420	ICM CAN-Botschaft Geschwindigkeit Fahrzeug: Ausfall oder ungultige Signalinhalte (V_VEH_COG,ST_V_VEH_NSS, Alive, Qualifier, CRC)
+D91421	ICM CAN-Botschaft Geschwindigkeit Fahrzeug: Qualifierwert
+D91422	ICM CAN-Botschaft Geschwindigkeit Fahrzeug: Alive
+D91430	Coach Door Modul (CDM): Funktionsstorung
+FFFFFF	unbekannter Fehlerort

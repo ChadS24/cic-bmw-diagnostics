@@ -1,0 +1,54 @@
+00630C	Steuergerat interner Fehler
+00630D	Steuergerat nicht codiert
+00630E	Steuergerat nicht abgeglichen
+00630F	HSensor Signal VL
+006310	HSensor Signal VR
+006311	HSensor Signal HL
+006312	HSensor Signal HR
+006313	HSensor Versorgung VL
+006314	HSensor Versorgung VR
+006315	HSensor Versorgung HL
+006316	HSensor Versorgung HR
+006317	Verschrankungsplausibilitat
+006318	Enable Links
+006319	Enable Rechts
+00631A	Fehler Satellit VL
+00631B	Fehler Satellit VR
+00631C	Fehler Satellit HL
+00631D	Fehler Satellit HR
+00631E	Spannungsversorgung
+00631F	FlexRay Konfiguration Transceiver
+00D747	PT-CAN Kommunikationsfehler
+00D74B	F-CAN Kommunikationsfehler
+00D74C	FlexRay Bus Error Transceiver
+00D74F	FlexRay Synchronisation (Controller)
+00D754	Botschaft (Kilometerstand/Reichweite, 0x330)
+00D755	Botschaft (Aussentemperatur/Relativzeit, 0x310)
+00D756	Botschaft (Geschwindigkeit PT-CAN, 0x1A0)
+00D757	Botschaft (Status DSC PT-CAN, 0x19E)
+00D758	Botschaft (Bedienung Taster Vertikaldynamik, 0x28C)
+00D759	Botschaft (Motordaten, 0x1D0)
+00D75A	Botschaft (Klemmenstatus, 0x130)
+00D75B	Botschaft (Drehmoment 3 PT-CAN, 0x0AA)
+00D75C	Botschaft (Getriebedaten, 0x0BA)
+00D75D	Botschaft (Status ARS-Modul, 0x1AC)
+00D75E	Botschaft (Status Funkschlussel, 0x23A)
+00D75F	Botschaft (Netzwerkmanagement PT-CAN, 0x4B9)
+00D760	Botschaft (Lenkradwinkel oben 2 F-CAN, 0x0C9)
+00D761	Botschaft (Querdynamik ARS VDM, 0x0F7)
+00D762	Botschaft (Austausch AFS DSC, 0x118)
+00D763	Botschaft (Lenkradwinkel oben F-CAN, 0x0C8)
+00D764	Botschaft (Radgeschwindigkeit F-CAN, 0x0CE)
+00D765	Botschaft (CLU Status VDA, 0x165)
+00D766	Botschaft (CLU1 VDA, 0x0D8)
+00D767	Botschaft (CLU2 VDA, 0x0E3)
+00D768	Botschaft (Status EDCS VL)
+00D769	Botschaft (Status EDCS VR)
+00D76A	Botschaft (Status EDCS HL)
+00D76B	Botschaft (Status EDCS HR)
+00D76C	Botschaft (Netzwerkmanagement FlexRay)
+00D76D	Botschaft (Sensor Daten ROSE, 0x12A)
+00D76E	Botschaft (Lenkradwinkel Oben 2 F-CAN, 0x0C9)
+00D76F	Botschaft (Geschwindigkeit PT-CAN, 0x1A0)
+00D770	Botschaft (Status M-Drive, 0x399)
+00FFFF	unbekannter Fehlerort

@@ -1,0 +1,37 @@
+00A4E8	Taster (ein/aus)
+00A4EA	Backlight LED
+00A4EB	Bordnetzspannung
+00A4EC	Temperaturfuhler LED
+00A4ED	Schrittmotor Hohenverstellung defekt
+00A4EF	EEPROM - Kodierdatenfehler Lieferantenbereich
+00A4F0	EEPROM - Kodierdatenfehler BMW
+00A4F1	CAN: Ausfall/Fehler Telegramm Status TLC
+00A4F2	CAN: Ausfall/Fehler Telegramm Klemmenstatus
+00A4F3	CAN: Ausfall/Fehler Telegramm Anzeige ACC DCC
+00A4F4	CAN: Ausfall/Fehler Telegramm Geschwindigkeit
+00A4F5	CAN: Ausfall/Fehler Telegramm Status Kombi
+00A4F6	CAN: Ausfall/Fehler Telegramm Erkennung Verkehrszeichen
+00A4F7	CAN: Ausfall/Fehler Telegramm LCD Leuchtdichte
+00A4F8	CAN: Ausfall/Fehler Telegramm Dimmung LM
+00A4F9	CAN: Ausfall/Fehler Telegramm Status Fahrlicht
+00A4FA	CAN: Ausfall/Fehler Telegramm Kilometer/Reichweite
+00A4FB	CAN: Ausfall/Fehler Telegramm Anzeigesteuerung CC-Meldung
+00A4FC	CAN: ITO Heizung defekt
+00A4FD	CAN: ITO Heizung: Temp. Sensor defekt
+00A4FE	Temperaturfuhler FOT defekt
+00A4FF	CAN: Ausfall/Fehler Telegramm Anzeige Getriebedaten
+00A500	CAN: ID 480h: kein Acknowledge
+00A501	CAN: Ausfall/Fehler Telegramm Anzeige Motordaten
+00A502	CAN: ID 480h: Signal ungultig
+00A503	CAN: Ausfall Telegramm Status Funkschlussel
+00A504	Warping
+00A505	CAN: No Answer to Request (580h+3Dh)
+00A506	Energiesparmode aktiv
+00A507	CAN: Ausfall/Fehler Telegramm Status M-Drive
+00D844	CAN: Low
+00D847	CAN: Bus off oder dual ported RAM
+00D84E	MOST Error_Light_Not_Off
+00D850	MOST Error_Ring_Diagnose
+00D851	MOST Error_Unlock_Long
+00D852	MOST Error_Temp_Shutdown)
+00FFFF	unbekannter Fehlerort

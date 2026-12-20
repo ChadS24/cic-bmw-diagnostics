@@ -1,0 +1,27 @@
+00A18B	DSP Flash CRC-Test Error
+00A18C	Minidisc Overcurrent detected
+00A18D	Minidisc Overtemperature detected
+00A18E	Minidisc back-up powerdown detected
+00A18F	Minidisc: Mechanic Failure during Loading detected
+00A190	Minidisc loading completion-Switch Failure detected
+00A191	I2C-Driver Error
+00A192	DSP Self-Test failed
+00A193	Minidisc TABII-Interface doesn't answer
+00A194	ST10 RAM Self-Test failed
+00A195	ST10 Flash CRC check DAF failed
+00A196	ST10 Flash CRC check PAF failed
+00A197	ST10 Self-Test DSP communication failed
+00A198	ST10 Self-Test Minidisc TABII communication failed
+00A199	ST10 Watchdog timeout
+00A19A	DSP has lost Audio Synchronation(obsolete)
+00A19B	DSP watchdog timeout
+00A19C	Microphon not connected or short cut
+00A19D	AUX not connected
+00A1A1	Invalid ACK from DSP received (obsolete)
+00A1A2	DSP Reset after 3 communication retries
+00A1A3	CODEC reinitialisation because of DSP initialisation not within 10 seconds
+00A1A4	DSP boot Timeout
+00A1A5	DSP or CODEC can not be initialisedwithin 30 seconds
+00A1A6	unexpected DSP reset
+00A1A7	ST10 Flash CRC check Bootloader failed
+00FFFF	Unknown error location

@@ -1,0 +1,273 @@
+002712	CDKDMMVE - Magnetvalve DM-TL control
+002713	CDKLSVV - Switched lambda sensor
+002714	CDKHSH2 - Oxygen sensor heater after cat. (bank2)
+002715	CDKHSV2 - Oxygen sensor heater before cat. (bank2)
+002716	CDKHSHE - Control heater sensor after cat
+002717	CDKHSHE2 - Control heater sensor after cat (bank2)
+00271A	CDKLSV - Oxygen sensor before cat.
+00271B	CDKHSVE - Output heater oxygen sensor before catalyst bank1
+00271C	CDKLSH - Oxygen sensor after cat.
+00271D	CDKHSV - Oxygen sensor heater before cat.
+00271E	CDKHSH - Oxygen sensor heater after cat.
+00271F	CDKLATP - Lambda sensor periode duration ageing
+002720	CDKLATV - Lambda sensor ageing TV
+002721	CDKLASH - Lambda sensor ageing after cat
+002722	CDKLSV2 - Oxygen sensor2 before cat.
+002723	CDKHSVE2 - Output heater oxygen sensor before catalyst bank2
+002724	CDKLSH2 - Oxygen sensor2 after cat.
+002725	CDKLATP2 - Lambda sensor periode duration ageing bank2
+002726	CDKLATV2 - Lambda sensor ageing TV bank2
+002727	CDKLASH2 - Lambda sensor ageing after cat bank2
+002728	CDKFRAO - LR-Adaption multipl. area2
+002729	CDKFRAO2 - LR-Adaption multipl. area2 (bank2)
+00272A	CDKFRAU - LR-Adaption multipl. area1
+00272B	CDKFRAU2 - LR-Adaption multipl. area1 (bank1)
+00272C	CDKRKAT - LR-Adaption add. per time
+00272D	CDKRKAT2 - LR-Adaption add. per time (Bank2)
+00272E	CDKRKAZ - LR-Adaption add. per ignition
+00272F	CDKRKAZ2 - LR-Adaption add. per ignition bank2
+002731	CDKENWS - Camshaft control inlet
+002732	CDKENWS2 - NW-Control of inlet Bank2
+002737	CDKWFS - EWS3.3 Manipulation protection
+002738	CDKKAT - Catalytic-converter conversion
+002739	CDKKATSP - Cat-konversion LSU
+00273A	CDKKATSP2 - Catalytic-converter conversion LSU bank2
+00273D	CDKKAT2 - Catalytic-converter conversion (bank2)
+002742	CDKMD00 - Misfire detection cyl.1
+002743	CDKMD01 - Misfire detection cyl.5
+002744	CDKMD02 - Misfire detection cyl.4
+002745	CDKMD03 - Misfire detection cyl.8
+002746	CDKMD04 - Misfire detection cyl.6
+002747	CDKMD05 - Misfire detection cyl.3
+002748	CDKMD06 - Misfire detection cyl.7
+002749	CDKMD07 - Misfire detection cyl.2
+00274E	CDKMD - Misfire detection, Checksum failure
+002753	CDKDZKU0 - Monitoring ignition 1
+002754	CDKDZKU1 - Monitoring ignition 5
+002755	CDKDZKU2 - Monitoring ignition 4
+002756	CDKDZKU3 - Monitoring ignition 8
+002757	CDKDZKU4 - Monitoring ignition 6
+002758	CDKDZKU5 - Monitoring ignition 3
+002759	CDKDZKU6 - Monitoring ignition 7
+00275A	CDKDZKU7 - Monitoring ignition 2
+002760	CDKSLS - Secondary air system
+002761	CDKSLS2 - Secondary air system bank2
+002762	CDKSLV - Secondary air valve
+002763	CDKSLV2 - Secondary air valve bank2
+002764	CDKSLPE - Control stagerelais secondary air pump
+002765	CDKSLVE - Control air system valve
+002769	CDKDVEFO - Spring test DK-controller open spring
+00276B	CDKSLVE2 - Control secondary air valve bank2
+00276D	CDKTES - Tank-ventilation functional check
+00276E	CDKTES2 - Tank-ventilation functional check bank2
+002772	CDKTEVE - Control tank-ventilation valve
+002773	CDKTEVE2 - Control tank-ventilation valve bank2
+002775	CDKUFMV - engine moment monitoring level 2
+002776	CDKMFL - interface MFL
+002777	CDKUFSKA - Monitoring controller function
+002778	CDKKUPPL - Switch clutch
+002779	CDKURRAM - SG self-test RAM
+00277A	CDKBREMS - Switch brakes
+00277B	CDKURROM - SG self-test ROM
+00277C	CDKURRST - SG self-test Reset
+00277D	CDKUB - Battery Voltage
+00277E	CDKMDB - Moment restrictor level 1
+00277F	CDKN - Crankshaft sensor
+002780	CDKBM - Ref. marking generator
+002781	CDKPH - Camshaft sensor inlet
+002782	CDKPH2 - Camshaft sensor outlet
+002783	CDKLM - Hot film air mass meter
+002785	CDKDK - DK-Potentiometer
+002786	CDKDK1P - Throttle-valve potentiometer 1
+002787	CDKDK2P - Throttle-valve potentiometer 2
+002788	CDKVFZ - Vehicle speed
+002789	CDKSWE - Bad way detection
+00278A	CDKTUM - Ambient temperature
+00278B	CDKTM - Engine temperature
+00278C	CDKTA - Intake air temperature
+00278D	CDKTKA - Temp. sensor coolant temperature
+00278E	CDKDDSS - Diff. pressure sensor suction tube
+00278F	CDKGLOR - LowRange signal not plausible
+002790	CDKTGET - transmission temp.
+002791	CDKDVET - Parts exchange without adaption
+002792	CDKDVEL - DK Position monitoring
+002793	CDKDVER - DK-Actuator regulator area
+002794	CDKDVEE - DK-Actuator controlled
+002795	CDKDVEF - Spring test DK-controller closing spring
+002796	CDKDVEU - Check at lower stop
+002797	CDKDVEV - DK-Controller failure booster
+002798	CDKDVEN - Error emergency air setpoint
+002799	CDKDVEUB - Abort DV-adaption because of enviroment
+00279A	CDKDVEUW - Abort at UMA-repeat learning
+00279B	CDKTHS - Thermostat jammed
+00279C	CDKETS - Control thermostat map cooling
+00279D	CDKMLE - Control engine fan
+00279E	CDKAKRE - Control exhaust flap
+00279F	CDKLUEA - Control fan A
+0027A0	CDKELS - Control E-box fan
+0027A4	CDKDWA - EWS3.3 Interface DME-EWS
+0027A6	CDKEV1 - Control EV1
+0027A7	CDKEV2 - Control EV5
+0027A8	CDKEV3 - Control EV4
+0027A9	CDKEV4 - Control EV8
+0027AA	CDKEV5 - Control EV6
+0027AB	CDKEV6 - Control EV3
+0027AC	CDKEV7 - Control EV7
+0027AD	CDKEV8 - Control EV2
+0027B3	CDKEGFE - Diagnose DK/HFM adjustment
+0027B4	CDKDSU - Ambient-pressure sensor
+0027B5	CDKENWSE - Control inlet-VANOS
+0027B6	CDKENWSE2 - Control inlet-VANOS bank2
+0027B7	CDKKPE - Control fuel pump relay
+0027B8	CDKPDDSS - Plausibility diff. pressure sensor
+0027BB	CDKANWS - Camshaft control outlet-VANOS0
+0027BC	CDKANWS2 - Camshaft control outlet-VANOS bank2
+0027BD	CDKANWSE - Control outlet-VANOS
+0027BE	CDKANWSE2 - Control outlet-VANOS bank2
+0027BF	CDKPH3 - Camshaft sensor inlet bank2
+0027C0	CDKPH4 - Camshaft sensor outlet bank2
+0027C1	CDKPHM - Master camshaft sensor
+0027C2	CDKKOSE - Control A/C-compressor control
+0027C3	CDKTOENS - Failure oil status sensor
+0027C8	CDKCFC - Check Filler Cap
+0027CA	CDKDMPME - Control DM-TL pump motor
+0027CB	CDKDMTKNM - DM-TL 0.5mm leak MIL off
+0027CC	CDKDMTK - DM-TL capilary leakage
+0027CD	CDKDMTL - DM-TL module
+0027CE	CDKUFRLIP - Load sensor monitoring
+0027D5	CDKLLR - failure within the idle-speed control
+0027D9	CDKDHDMTE - Control DM-TL heater
+0027DA	CDKDGEN - generator failure
+0027DC	CDKWCA - EWS3.3 Random-code storing
+0027E1	CDKUFSPSC - monitoring pedal-travel sensor
+0027E2	CDKKS1 - Knock sensor 1
+0027E3	CDKKS2 - Knock sensor 2
+0027E4	CDKKS3 - Knock sensor 3
+0027E5	CDKKS4 - Knock sensor 4
+0027E6	CDKKRNT - Knock sensor zero test
+0027E7	CDKKROF - Knock sensor offset
+0027E8	CDKKRTP - Knock regulation Test impulse
+0027E9	CDKKRNT2 - Knock sensor zero test bank2
+0027EA	CDKCHDEV - CAN-Timeout HDEV
+0027EB	CDKCTXU - CAN-Timeout TXU
+0027EC	CDKCGE - CAN EGS signal failure
+0027ED	CDKCAS - CAN ASC/DSC signal failure
+0027EE	CDKCINS - CAN Instrument cluster signal failure
+0027EF	CDKCACC - CAN ACC signal failure
+0027F0	CDKAS - Plausibility MSR-control
+0027F1	CDKACC - Plausibility ACC-control
+0027F2	CDKFST - Plausibility gas level
+0027F3	CDKCVVT - CAN-Timeout VVT-Control unit
+0027F5	CDKCDME - CAN-Timeout DME-Control unit
+0027F6	CDKFPP - Pedal-travel
+0027F7	CDKFP1P - Pedal-travel Poti1
+0027F8	CDKFP2P - Pedal-travel Poti2
+0027F9	CDKSTAE - Control starter automatic
+0027FA	CDKSTS - Input starter automatic
+0027FB	CDKGLFE - Control controlled airflow
+0027FD	CDKSTA - Starter automatic
+0027FE	CDKKROF2 - Knock control offset bank2
+0027FF	CDKKRTP2 - Knock control test signal bank2
+00280A	CDKNWKW - Assign. camshaft to crankshaft
+002812	CDKTOL - oil temperature
+002813	CDKUFSGA - Control unit monitoring group A
+002814	CDKUFSGB - Control unit monitoring group B
+002815	CDKUFSGC - Control unit monitoring group C
+002816	CDKUFNC - Engine speed monitoring
+002818	CDKULSU - voltage-check sensor on air bank1
+00281D	CDKBSD - BSD wire failure
+00281E	CDKSUE - Control DISA
+00281F	CDKULSU2 - voltage-check sensor on air bank2
+002820	CDKDISA - Failure DISA
+002821	CDKDISAT - DISA temp. warn level engine protection model
+002822	CDKMTOEL - Forced switched EGS
+002823	CDKHSVSA - Lambda sensor heater befor cat (within accelaration)
+002824	CDKHSVSA2 - Lambda sensor heater befor cat (within accelaration) bank2
+002825	CDKLAVH - aging of O2-sensor behind catalyst
+002827	CDKHELSU - heater-connection on signal path bank1
+002828	CDKCARS - CAN ARS signal failure
+002829	CDKCCAS - CAN CAS signal failure
+00282A	CDKCIHKA - CAN IHKA signal failure
+00282B	CDKCPWML - CAN PWML signal failure
+00282C	CDKCSZL - CAN SZL signal failure
+00282D	CDKHELSU2 - heater-connection on signal path bank2
+00282E	CDKBWL - PWG-movement
+002830	CDKLAVH2 - aging of O2-sensor behind catalyst (Bank 2)
+002832	CDKPLLSU2 - plausibility diagnostics LSU by LSH behind catalyst bank2
+002833	CDKICLSU2 - self-diagnostics CJ125 SPI communication bank2
+002834	CDKLSUIP2 - open circuit at pump current bank2
+002835	CDKLSUKS2 - short circuit sensor line against ground or VBatt bank2
+002836	CDKDYLSU2 - LSU dynamic too slow bank2
+00283A	CDKOEZS - Failure oil quality sensor
+00283E	CDKVVTE - VVT-enable-wire control
+00283F	CDKPOELS - Plausibility oil pressure switch
+002841	CDKLUVE - Containment injectors control
+002843	CDKPLLSU - plausibility diagnostics LSU by LSH behind catalyst
+002844	CDKICLSU - self-diagnostics CJ125 SPI communication
+002849	CDKLSUIP - open circuit at pump current
+00284A	CDKLSUKS - short circuit sensor line against ground or VBatt
+00284C	CDKDYLSU - LSU dynamic too slow
+00284F	CDKVAT - Failure at speed meas. of Combi
+002850	CDKDVFFS - VVT-guiding sensor
+002851	CDKDVFFS2 - VVT-guiding sensor (bank2)
+002852	CDKDVFRS - VVT-ref. sensor
+002853	CDKDVFRS2 - VVT-ref. sensor (bank2)
+002854	CDKDVPLA - VVT-Sensor plausibility
+002855	CDKDVPLA2 - VVT-Sensor plausibility (bank2)
+002856	CDKDVUSE - VVT-Supply volatge for the sensor
+002857	CDKDVUSE2 - VVT-Supply volatge for the sensor (bank2)
+002858	CDKDVLRN - VVT-Teaching function at stop
+002859	CDKDVLRN2 - VVT-Teaching function at stop (bank2)
+00285A	CDKDVSTE - VVT-Actuator monitoring
+00285B	CDKDVSTE2 - VVT-Actuator monitoring (Bank2)
+00285C	CDKDVCAN - VVT-CAN-communication
+00285D	CDKDVCAN2 - VVT-CAN-communication (bank2)
+00285E	CDKDVFSG - VVT-Control unit internal failure
+00285F	CDKDVFSG2 - VVT-Control unit internal failure (bank2)
+002860	CDKDVEST - VVT-Output
+002861	CDKDVEST2 - VVT-Output-stage (bank2
+002862	CDKDVULV - VVT-Power supply
+002863	CDKDVULV2 - VVT-Power supply (bank2)
+002864	CDKDPMEE - DM-TL-Pump control failure
+002865	CDKDVPMN - Power supply limit VVT-emergency
+002866	CDKDVAN - VVT-stops leaning necessary
+002867	CDKDVOVL - VVT-system overload
+002868	CDKDVOVL2 - VVT-system overload bank2
+00287C	CDKDSS - Pressure sensor suction tube
+002880	CDKAGRS - AGR system
+002889	CDKNVRMON - plausibility monitoring of the RAM backup
+0028C8	CDKFRST - LR-Deviation
+0028C9	CDKFRST2 - LR-Deviation bank2
+0028D2	CDKDSL - Pressure sensor charge-air
+0028D3	CDKDSVLU - Plausibility ambient- to charge pressure
+0028D4	CDKLDE - Control charge pressure control valve
+0028D5	CDKUVSE - Control charge pressure control valve
+0028D6	CDKCOD - HO-proc.failure, coding missing
+0028D7	CDKDGENBS - generator communication
+0028D8	CDKNVRBUR - board-net switched off, error memory deleted
+0028DB	CDKMINHUB - multip. min lift adaption stop
+0028DC	CDKDGENB2 - Generator 2 Communication
+002908	CDKCDSC - CAN Timeout DSG SG
+002909	CDKCEGS - CAN Timeout Gear Box ECU
+00290A	CDKAFS - Active Front Steering Moment
+00292B	CDKLSUIA - LSU adjustment line bank1
+00292C	CDKLSUIA2 - LSU adjustment line bank2
+00292D	CDKLSUUN - LSU Nernst cell open circuit bank1
+00292E	CDKLSUUN2 - LSU Nernst cell open circuit bank2
+002930	CDKLSUVM - LSU virtual ground open circuit bank1
+002931	CDKLSUVM2 - LSU virtual ground open circuit bank2
+00297D	CDKCSSG - CAN SSG signal error
+002981	CDKGLFE - Control controlled airflow
+00299B	CDKDIBS1 - IBS BSD error #1
+00299C	CDKDIBS2 - IBS BSD error #2
+00299D	CDKDIBS3 - IBS BSD error #3
+0029A8	CDKPMBN - Powermanagement network error
+0029A9	CDKPMBATT - Powermanagement
+0029AE	CDKTESG - Tank ventilation system rude leakage
+00CD87	CDKCANA - PT - CAN bus off
+00CD8B	CDKCANB - Local CAN Bus Off
+00CD9B	CDKX315 - Status vehicle mode
+00CDA1	CDKXC4 - Seering wheel angle
+00CDA7	CDKX3B0 - Status reverse gear
+00CDAA	CDKX135 - Control of Crash shut off EKP
+00FFFF	Unknown error location

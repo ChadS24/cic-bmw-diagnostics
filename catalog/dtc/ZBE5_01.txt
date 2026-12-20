@@ -1,0 +1,46 @@
+026700	Energiesparmode aktiv
+02FF67	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
+801400	Stellglied (Kippen/Rotieren): Unplausible Position erkannt
+801405	Unterspannung erkannt
+801406	Ueberspannung erkannt
+801409	Interner Komponetenfehler Touchfeld
+801410	Codierung: Steuergerat ist nicht codiert
+801411	Codierung: Codierung passt nicht zum Fahrzeug
+801412	Codierung: Fehler bei Codierung aufgetreten
+801413	Codierung: Signatur fur Daten ungultig
+801414	Codierung: Unplausible Daten wahrend Transaktion
+801422	Interner Steuergeratefehler
+E2C415	IuK-CAN Physikalischer Busfehler
+E2C41E	IuK-CAN Control Module Bus OFF
+E2C45F	BODY-CAN Physikalischer Busfehler
+E2C468	BODY-CAN Control Module Bus OFF
+E2CBFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
+E2D400	Botschaft (0x202, Dimmung): Ausfall
+E2D401	Botschaft (0x3A0, Fahrzeugzustand): Ausfall
+E2D402	Botschaft (0x330,KilometerstandReichweite): Ausfall
+E2D403	Botschaft (0x12F,Klemmen): Ausfall
+E2D404	Botschaft (0x3C, CON_VEH): Ausfall (Sender ZGW sendet nicht)
+E2EC07	Signal (0x202) ungultig empfangen: Steuerung_Beleuchtung_Schalter
+E2EC08	Signal (0x330) ungultig empfangen: Wegstrecke_Kilometer
+E2EC09	Signal (0x12F) ungultig empfangen: Status_Fahrzeug_Zustand
+E2EC0A	Signal (0x12F) ungultig empfangen: Status_Klemme
+E2EC0B	Signal (0x273) ungultig empfangen: Sender_Konfiguration_Profil_Drehgeber_Front_Infotainment
+E2EC0C	Signal (0x273) ungultig empfangen: Option_Konfiguration_Profil_Drehgeber_Front_Infotainment
+E2EC0D	Signal (0x273) ungultig empfangen: Empfanger_Konfiguration_Profil_Drehgeber_Front_Infotainment
+E2EC0E	Signal (0x273) ungultig empfangen: Handle_Konfiguration_Profil_Drehgeber_Front_Infotainment
+E2EC0F	Signal (0x273) ungultig empfangen: Maximal_Anzahl_Raste_Profil_Drehgeber_Front_Infotainment
+E2EC11	Signal (0x273) ungultig empfangen: Start_Position_Profil_Drehgeber_Front_Infotainment
+E2EC13	Signal (0x273) ungultig empfangen: Sensorverbund_Konfiguration_Profil_Drehgeber_Front_Infotainment
+E2EC15	Signal (0x580,ID2 = 152) ungultig empfangen: Sender_Setzen_Teilnehmer_Bedienelement
+E2EC16	Signal (0x580,ID2 = 152) ungultig empfangen: Empfanger_Setzen_Teilnehmer_Bedienelement
+E2EC17	Signal (0x580,ID2 = 152) ungultig empfangen: Teilnehmer_Setzen_Teilnehmer_Bedienelement
+E2EC18	Signal (0x580,ID2 = 152) ungultig empfangen: Sensorverbund_Setzen_Teilnehmer_Bedienelement
+E2EC19	Signal (0x580,ID2 = 152) ungultig empfangen: Sensor_Setzen_Teilnehmer_Bedienelement
+E2EC1E	Signal (0x580,ID2 = 156) ungultig empfangen: Sender_Konfiguration_Profil_Drehgeber_Anwender
+E2EC1F	Signal (0x580,ID2 = 156) ungultig empfangen: Option_Konfiguration_Profil_Drehgeber_Anwender
+E2EC20	Signal (0x580,ID2 = 156) ungultig empfangen: Empfanger_Konfiguration_Profil_Drehgeber_Anwender
+E2EC21	Signal (0x580,ID2 = 156) ungultig empfangen: Sensorverbund_Konfiguration_Profil_Drehgeber_Anwender
+E2EC22	Signal (0x580,ID2 = 156) ungultig empfangen: Start_Position_Profil_Drehgeber_Anwender
+E2EC23	Signal (0x580,ID2 = 156) ungultig empfangen: Handle_Konfiguration_Profil_Drehgeber_Anwender
+E2EC24	Signal (0x580,ID2 = 152) ungultig empfangen: Handle_Setzen_Teilnehmer_Bedienelement
+FFFFFF	unbekannter Fehlerort

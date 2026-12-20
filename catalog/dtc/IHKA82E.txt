@@ -1,0 +1,68 @@
+009C48	mixing air flap left (LIN)
+009C49	mixing air flap right (LIN)
+009C4A	fresh air / recirculation / pressure valve (LIN)
+009C4B	de frost flap (LIN)
+009C4C	Fu room flap (LIN)
+009C4D	Central drive (LIN)
+009C4E	Layering flap (LIN)
+009C50	Fondbel ftungsklappe (LIN)
+009C52	Bel ftungsklappe (LIN)
+009C53	EH (LIN)
+009C54	Auto addressing (LIN)
+009C56	Temperature sensor footwell
+009C58	Interior temperature sensor
+009C5F	Temperature sensor ventilation
+009C61	5V output peripheral
+009C62	Temperarturfuhler evaporator
+009C63	Switch link disk
+009C6C	12V output peripheral
+009C6E	sun sensor
+009C75	Under / overvoltage
+009C7B	Interior sensor Fan
+009C8F	Power management intervention
+009C90	Control unit faulty
+009C97	Schichtungspoti
+009CA7	Energy-saving mode active
+009CA8	EKK: shutdown due to an error in Kaltemittelabsperrventil Air
+009CA9	EKK not respond, Bus Error
+009CAA	EKK: shutdown due to an error in Kaltemittelabsperrventil Chiller
+009CB1	EKK overcurrent
+009CB5	EKK: overtemperature Inverter
+009CB6	EKK: HV supply undervoltage or overvoltage
+009CB7	EKK: shutdown due to start-up problems
+009CB8	EKK: shutdown due to sensor error
+009CB9	EKK: shutdown due to error Inverter Supply
+009CBB	EKK: shutdown due LIN BUS communication
+009CBE	DTC button
+00E704	CAN-BUS. physical bus error
+00E707	Can-Bus off
+00E714	Can embassy terminal status
+00E715	Can embassy outside temperature
+00E716	Can embassy dimming
+00E717	Can embassy motor data
+00E718	Can embassy status pressure refrigerant circuit
+00E719	Can embassy mileage / range
+00E71A	Can embassy torque 3
+00E71B	Can embassy heat flow engine
+00E71C	Can embassy speed
+00E71D	Can embassy status PDC
+00E71E	Can embassy status BFS
+00E71F	Can embassy status FAS
+00E720	Can embassy Power Management consumer control
+00E721	Can embassy status sensor AUC
+00E722	Can embassy status radio key
+00E723	CAN message status fog lens front
+00E724	CAN message status stratification Fund
+00E725	CAN message chassis number
+00E726	CAN message units
+00E727	CAN message LCD luminance
+00E728	CAN message relative time
+00E729	CAN message status HDC
+00E72A	CAN message status water valve
+00E72B	CAN message status auxiliary water pump
+00E72C	CAN message Crash
+00E72D	CAN message Status valve air compressor
+00E72E	CAN message status MSA
+00E72F	CAN message Torque 2
+00E734	CAN signal HV_RDY
+00FFFF	unknown fault

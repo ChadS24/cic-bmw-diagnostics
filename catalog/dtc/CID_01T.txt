@@ -1,0 +1,37 @@
+027300	Energiesparmode aktiv
+02FF73	Test-DTC Appl fur Diagnosemaster
+800303	Hardwarefehler: LED-Kette defekt
+800304	Hardwarefehler: Spannungsversorgung von Hintergrundbeleuchtung defekt
+800307	Hardwarefehler: Temperatursensor fur Hintergrundbeleuchtung defekt
+800308	Hardwarefehler: Temperatursensor fur Hauptleiterplatte defekt
+800309	Hardwarefehler: Temperatursensor fur TFT Panel defekt
+80030A	Hardwarefehler: Sensor fur Umgebungshelligkeit ist defekt
+80030B	Hardwarefehler: Bordnetzspannungsmesspfad ist defekt
+800330	Ubertemperatur am TFT Panel erkannt
+800331	Ubertemperatur der Hauptleiterplatte erkannt
+800333	Ubertemperatur an der Hintergrundbeleuchtung erkannt
+800334	PWM Reduktion auf Grundubertemperatur
+80034A	Codierung: Steuergerat nicht codiert
+80034B	Codierung: Fehler bei Codierung aufgetreten
+80034C	Codierung: Signatur fur Daten ungultig
+80034D	Codierung: Codierung passt nicht zum Fahrzeug
+800351	Videoverbindung: V-SYNC fehlt
+800352	Videoverbindung: LVDS-Lock fehlt
+800355	Videoverbindung: Anzahl der Zeilen nicht in Ordnung
+800370	Unterspannung erkannt
+800371	Uberspannung erkannt
+E5C40B	K-CAN Bus
+E5C414	K-CAN Control Module Bus OFF
+E5CBFF	Test-DTC Com fur Diagnosemaster
+E5D402	Botschaft (0x328 Relativzeit): Ausfall
+E5D415	Botschaft (0x2CE CTR_Monitor): Ausfall
+E5D416	Botschaft (0x3A0 Fahrzeugzustand): Ausfall
+E5D417	Botschaft (0x202 DIMMUNG): Ausfall
+E5D418	Botschaft (0x12F KLEMME): Ausfall
+E5D420	Botschaft (0x393 LCD_BRIG_CLCTR): Ausfall
+E5EC02	Signal (0x202) ungultig empfangen: CTR_ILUM_SW
+E5EC03	Signal (0x393) ungultig empfangen: DSTN_LCD_LUM
+E5EC04	Signal (0x393) ungultig empfangen: DMPNG_LCD_LUM
+E5EC05	Signal (0x12F) ungultig empfangen: ST_KL
+E5EC06	Signal (0x3A0) ungultig empfangen: Status_Sperre_Fehlerspeicher_FZM
+FFFFFF	unbekannter Fehlerort

@@ -1,0 +1,26 @@
+023F00	Energiesparmode aktiv
+02FF3F	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
+805380	Interner Steuergeratefehler Hardware
+805381	Interner Steuergeratefehler Software
+805382	Unterspannung erkannt
+805383	Uberspannung erkannt
+805385	RAD ON Leitung: Kurzschluss nach Plus oder Unterbrechung
+805386	RAD ON Leitung: Kurzschluss nach Masse
+805388	Steuergerat: Ubertemperatur erkannt
+805390	Fehler Lautsprecherkanal links vorne (Leitungsunterbrechung oder Kurzschluss nach Masse oder Plus)
+805391	Fehler Lautsprecherkanal rechts vorne (Leitungsunterbrechung oder Kurzschluss nach Masse oder Plus)
+805392	Fehler Lautsprecherkanal links hinten (Leitungsunterbrechung oder Kurzschluss nach Masse oder Plus)
+805393	Fehler Lautsprecherkanal rechts hinten (Leitungsunterbrechung oder Kurzschluss nach Masse oder Plus)
+8053A0	Codierung: Steuergerat ist nicht codiert
+8053A1	Codierung: Fehler bei Codierung aufgetreten
+8053A2	Codierung: Signatur fur Daten ungultig
+8053A3	Codierung: Codierung passt nicht zum Fahrzeug
+8053A4	Codierung: Unplausible Daten wahrend Transaktion
+8053A5	Ungultige Codierdaten fur Equalizing
+D8C41E	IuK-CAN Control Module Bus OFF
+D8C468	BODY-CAN Control Module Bus OFF
+D8CBFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
+D8D400	Botschaft (Daten Antriebsstrang 2, 0x3F9): Ausfall oder Signal ungultig
+D8D401	Botschaft (Drehmoment Kurbelwelle 1, 0xA5): Ausfall oder Signal ungultig
+D8D402	Botschaft (Bedienung Individualisierung ASD 0x315): Ausfall oder Signal ungultig
+FFFFFF	unbekannter Fehlerort

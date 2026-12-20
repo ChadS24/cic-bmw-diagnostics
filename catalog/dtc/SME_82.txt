@@ -1,0 +1,519 @@
+020700	Energiesparmode aktiv
+02FF07	Dummy-Fehlerspeichereintrag im Komponentenbereich nur fur Testzwecke
+21F000	Hauptschalter (K2 Mst): Kurzschluss nach Masse
+21F001	Hauptschalter (K2 Mst): Kurzschluss nach Ubatt
+21F002	Hauptschalter (K2 Mst): offene Leitung
+21F003	Hauptschalter (K1 Mst): Kurzschluss nach Masse
+21F004	Hauptschalter (K1 Mst): Kurzschluss nach Ubatt
+21F005	Hauptschalter (K1 Mst): offene Leitung
+21F006	Hauptschalter (K3 Mst): Kurzschluss nach Masse
+21F007	Hauptschalter (K3 Mst): Kurzschluss nach Ubatt
+21F008	Hauptschalter (K3 Mst): offene Leitung
+21F009	EEPROM: NV-Daten stehen auf Initiialwerten
+21F00A	ECU: unerwarteter Powerdown festgestellt
+21F00B	INFO: Kuehlmittelpumpe nicht freigegeben
+21F00C	HPI: Heizleistung zu niedrig
+21F00D	ErSt_Heating: Temperatur zu hoch
+21F00E	ErSt_Cooling: Ventilfehler
+21F00F	CSC CAN: Steuerungsmodul BUS INVALID
+21F010	Speichervorhaltewert_106
+21F011	Speichervorhaltewert_54
+21F012	Spannungsversorgung intern: 5V Spannung zu niedrig
+21F013	Stromversorgung CSC: Kurzschluss nach Masse
+21F014	Stromversorgung CSC: Kurzschluss nach Ubatt
+21F015	Stromversorgung U/i-Sensor: Kurzschluss nach Masse
+21F016	Stromversorgung U/i-Sensor: Kurzschluss nach Ubatt
+21F017	RTC: Werte der Echtzeituhr unplausibel
+21F018	RTC: Wakeup der Echtzeituhr fehlerhaft
+21F019	Kuhlventil: Kurzschluss nach Masse
+21F01A	Kuhlventil: Kurzschluss nach Ubatt
+21F01B	Kuhlventil: offene Leitung
+21F01C	Temp.-Sensor Kuhlung: ausserhalb Bereich (oben)
+21F01D	Temp.-Sensor Kuhlung: ausserhalb Bereich (unten)
+21F01E	Plausibilitat Zelltemperatur: INVALID Ersatzwert im Einsatz
+21F01F	Temp.-Sensor Kuhlung: Kurzschluss nach Masse
+21F020	Temp.-Sensor Kuhlung: Kurzschluss nach Ubatt oder offene Leitung
+21F021	EEPROM, NV-Daten: Lesefehler
+21F022	EEPROM, NV-Daten: Schreibfehler
+21F023	Speichervorhaltewert_57
+21F024	ECU: unerwarteter Reset festgestellt
+21F025	ECU: Temperatur zu hoch
+21F026	RAM: Defekt in Initialisierungsphase
+21F027	RAM: Defekt in Laufzeitphase
+21F028	ROM: Defekt in Initialisierungsphase
+21F029	ROM: Defekt in Laufzeitphase
+21F02A	Isolationsuberwachung: Fehler des Iso-Messkontakts
+21F02B	Isolationuberwachung: externe DC Isolationsmessung ungultig
+21F02C	Isolationsuberwachung: Offsetspannung ungultig
+21F02D	Isolationsuberwachung: HV Batteriespannung (Referenz) ausserhalb Bereich
+21F02E	HVS: U/i-Sensor - CRC-Fehler bei Empfang auf Sensor
+21F02F	HVS: U/i-Sensor - Sensortemperatur ausserhalb Bereich
+21F030	HVS: U/i-Sensor - CRC-Fehler Programmspeicher
+21F031	HVS: U/i-Sensor - CRC-Fehler Kalibrierdaten auf dem Hauptcontroller
+21F032	HVS: U/i-Sensor - Fehler Spannungsversorgung Frontend Baustein
+21F033	HVS: U/i-Sensor - Fehler Referenzspannung Frontend Baustein
+21F034	HVS: U/i-Sensor - Fehler Messung Uberstromerkennung
+21F035	HVS: U/i-Sensor - Fehler Kalibrierungsdaten Frontendbaustein
+21F036	HVS: U/i-Sensor - Leitungsbruch Strompfad
+21F037	U/i-Sensor: Fehler in der Referenzspannung der Hardwarereissleine erkannt
+21F038	U/i-Sensor: Fehler in den Kalibrierdaten der Hardwarereissleine erkannt
+21F039	U/i-Sensor: Fehler im Programmspeicher der Hardwarereissleine erkannt
+21F03A	U/i-Sensor: Fehler in der Konfiguration des Frontendbausteins
+21F03B	HVS: U/i-Sensor - Fehler Betriebsmodus
+21F03C	HVS: U/i-Sensor - unerwarteter Reset
+21F03D	Speichervorhaltewert_Network_10
+21F03E	U/i-Sensor-Kurzstatus: KOM-Fehler erkannt auf Sensor
+21F03F	U/i-Sensor-Kurzstatus: Messfehler erkannt auf SME
+21F040	U/i-Sensor-Kurzstatus: interner Sensor-Fehler erkannt auf SME
+21F041	U/i-Sensor-Layer: CRC-Fehler erkannt auf SME
+21F042	U/i-Sensor: Diagnose Timeout
+21F043	Crashuberwachung (Kl. 30C): nicht plausibel / Fehler
+21F044	Crashsensor (Kl. 30C): Wert ausserhalb Bereich oben
+21F045	Isolationsuberwachung: Fehler des Iso-Messkontakts Slave1
+21F046	Klemme30F: Wert ausserhalb Bereich oben
+21F047	Plausibillitat Modulspannungsmessung: Kontrolle gegen Zellspannungen unplausibel
+21F048	Klemme 15: Wert ausserhalb Bereich oben
+21F049	Plausibilitat Stromwert: Strom unplausibel. Kein Ersatzwert vorhanden
+21F04A	Klemme 15: unplausibel / Fehler
+21F04B	Ladungszustand: kritische obere SoC-Grenze erreicht
+21F04C	HVS: Ebene2 - Abschaltpfadtest Sicherheitsrechner fehlgeschlagen
+21F04D	HVS: Abschaltpfadtest Lowside fehlgeschlagen
+21F04E	HVS: Ebene1 - Abschaltpfadtest K1 fehlgeschlagen
+21F04F	HVS: Ebene1 - Abschaltpfadtest K2 fehlgeschlagen
+21F050	CSC Funktion: mind. ein T-Sensor im Modul 9 ausserhalb Bereich (oben)
+21F051	CSC Funktion: mind. ein T-Sensor im Modul 9 ausserhalb Bereich (unten)
+21F052	CSC Funktion: mind. ein T-Sensor im Modul 10 ausserhalb Bereich (oben)
+21F053	CSC Funktion: mind. ein T-Sensor im Modul 10 ausserhalb Bereich (unten)
+21F054	CSC Funktion: mind. ein T-Sensor im Modul 11 ausserhalb Bereich (oben)
+21F055	CSC Funktion: mind. ein T-Sensor im Modul 11 ausserhalb Bereich (unten)
+21F056	CSC Funktion: mind. ein T-Sensor im Modul 12 ausserhalb Bereich (oben)
+21F057	CSC Funktion: mind. ein T-Sensor im Modul 12 ausserhalb Bereich (unten)
+21F058	CSC Funktion: mind. ein T-Sensor im Modul 13 ausserhalb Bereich (oben)
+21F059	CSC Funktion: mind. ein T-Sensor im Modul 13 ausserhalb Bereich (unten)
+21F05A	CSC Funktion: Modulspannung 9 ausserhalb Bereich (High)
+21F05B	CSC Funktion: Modulspannung 9 ausserhalb Bereich (Low)
+21F05C	CSC Funktion: Modulspannung 10 ausserhalb Bereich (High)
+21F05D	CSC Funktion: Modulspannung 10 ausserhalb Bereich (Low)
+21F05E	CSC Funktion: Modulspannung 11 ausserhalb Bereich (High)
+21F05F	CSC Funktion: Modulspannung 11 ausserhalb Bereich (Low)
+21F060	CSC Funktion: Modulspannung 12 ausserhalb Bereich (High)
+21F061	CSC Funktion: Modulspannung 12 ausserhalb Bereich (Low)
+21F062	CSC Funktion: Modulspannung 13 ausserhalb Bereich (High)
+21F063	CSC Funktion: Modulspannung 13 ausserhalb Bereich (Low)
+21F064	Hauptschalter: neg. Schutze kleben Slave 1
+21F065	Hauptschalter: neg. Schutze kleben Slave 2
+21F066	Hauptschalter: pos. Schutze kleben Slave 1
+21F067	Hauptschalter: pos. Schutze kleben Slave 2
+21F068	Hauptschalter: pos. Schutze lassen sich nicht schliessen Slave 1
+21F069	Hauptschalter: pos. Schutze lassen sich nicht schliessen Slave 2
+21F06A	Hauptschalter: neg. Schutze lassen sich nicht schliessen Master
+21F06B	Hauptschalter: neg. Schutze Schutze lassen sich nicht schliessen Slave 1
+21F06C	Hauptschalter: neg. Schutze Schutze lassen sich nicht schliessen Slave 2
+21F06D	Speichervorhaltewert_125
+21F06E	HVS: Ebene2 - Abschalten detektiert
+21F06F	HVS: Ebene2 - Timeout Abschaltpfadtest Sicherheitsrechner
+21F070	CSC CAN: CSC fehlt
+21F071	CSC CAN: fehlende Zellspannungen
+21F072	CSC Funktion: Standby-Befehl nicht akzeptiert
+21F073	HVS: Temp.-Sensor Kuhlung Master: unplausibel
+21F074	HVS: Temp.-Sensor Kuhlung Slave1: unplausibel
+21F075	HVS: Temp.-Sensor Kuhlung Slave2: unplausibel
+21F076	Speichervorhaltewert_Network_9
+21F077	Speichervorhaltewert_Network_8
+21F078	Speichervorhaltewert_Network_7
+21F079	Speichervorhaltewert_Network_6
+21F07A	Speichervorhaltewert_Network_5
+21F07B	Isolationsfehler verbunden mit einen gleichzeitigem Schutzkleber
+21F07C	Fehler-Kategorie 5 oder 6 wahrend der Vorladung
+21F07D	Ebene2: Unterspannung Einzelzelle erkannt
+21F07E	Kuhlventil: Ventil lasst sich nicht schliessen
+21F07F	Kuhlventil: Ventil lasst sich nicht offnen
+21F080	CSC Funktion: mind. eine Zellspannung im Modul 1 ausserhalb Bereich (oben)
+21F081	CSC Funktion: mind. eine Zellspannung im Modul 1 ausserhalb Bereich (unten)
+21F082	CSC Funktion: mind. eine Zellspannung im Modul 2 ausserhalb Bereich (oben)
+21F083	CSC Funktion: mind. eine Zellspannung im Modul 2 ausserhalb Bereich (unten)
+21F084	CSC Funktion: mind. eine Zellspannung im Modul 3 ausserhalb Bereich (oben)
+21F085	CSC Funktion: mind. eine Zellspannung im Modul 3 ausserhalb Bereich (unten)
+21F086	CSC Funktion: mind. eine Zellspannung im Modul 4 ausserhalb Bereich (oben)
+21F087	CSC Funktion: mind. eine Zellspannung im Modul 4 ausserhalb Bereich (unten)
+21F088	CSC Funktion: mind. eine Zellspannung im Modul 5 ausserhalb Bereich (oben)
+21F089	CSC Funktion: mind. eine Zellspannung im Modul 5 ausserhalb Bereich (unten)
+21F08A	CSC Funktion: mind. eine Zellspannung im Modul 6 ausserhalb Bereich (oben)
+21F08B	CSC Funktion: mind. eine Zellspannung im Modul 6 ausserhalb Bereich (unten)
+21F08C	CSC Funktion: mind. eine Zellspannung im Modul 7 ausserhalb Bereich (oben)
+21F08D	CSC Funktion: mind. eine Zellspannung im Modul 7 ausserhalb Bereich (unten)
+21F08E	CSC Funktion: mind. eine Zellspannung im Modul 8 ausserhalb Bereich (oben)
+21F08F	CSC Funktion: mind. eine Zellspannung im Modul 8 ausserhalb Bereich (unten)
+21F090	CSC Funktion: mind. ein T-Sensor im Modul 1 ausserhalb Bereich (oben)
+21F091	CSC Funktion: mind. ein T-Sensor im Modul 1 ausserhalb Bereich (unten)
+21F092	CSC Funktion: mind. ein T-Sensor im Modul 2 ausserhalb Bereich (oben)
+21F093	CSC Funktion: mind. ein T-Sensor im Modul 2 ausserhalb Bereich (unten)
+21F094	CSC Funktion: mind. ein T-Sensor im Modul 3 ausserhalb Bereich (oben)
+21F095	CSC Funktion: mind. ein T-Sensor im Modul 3 ausserhalb Bereich (unten)
+21F096	CSC Funktion: mind. ein T-Sensor im Modul 4 ausserhalb Bereich (oben)
+21F097	CSC Funktion: mind. ein T-Sensor im Modul 4 ausserhalb Bereich (unten)
+21F098	CSC Funktion: mind. ein T-Sensor im Modul 5 ausserhalb Bereich (oben)
+21F099	CSC Funktion: mind. ein T-Sensor im Modul 5 ausserhalb Bereich (unten)
+21F09A	CSC Funktion: mind. ein T-Sensor im Modul 6 ausserhalb Bereich (oben)
+21F09B	CSC Funktion: mind. ein T-Sensor im Modul 6 ausserhalb Bereich (unten)
+21F09C	CSC Funktion: mind. ein T-Sensor im Modul 7 ausserhalb Bereich (oben)
+21F09D	CSC Funktion: mind. ein T-Sensor im Modul 7 ausserhalb Bereich (unten)
+21F09E	CSC Funktion: mind. ein T-Sensor im Modul 8 ausserhalb Bereich (oben)
+21F09F	CSC Funktion: mind. ein T-Sensor im Modul 8 ausserhalb Bereich (unten)
+21F0A0	CSC Funktion: Modulspannung 1 ausserhalb Bereich (High)
+21F0A1	CSC Funktion: Modulspannung 1 ausserhalb Bereich (Low)
+21F0A2	CSC Funktion: Modulspannung 2 ausserhalb Bereich (High)
+21F0A3	CSC Funktion: Modulspannung 2 ausserhalb Bereich (Low)
+21F0A4	CSC Funktion: Modulspannung 3 ausserhalb Bereich (High)
+21F0A5	CSC Funktion: Modulspannung 3 ausserhalb Bereich (Low)
+21F0A6	CSC Funktion: Modulspannung 4 ausserhalb Bereich (High)
+21F0A7	CSC Funktion: Modulspannung 4 ausserhalb Bereich (Low)
+21F0A8	CSC Funktion: Modulspannung 5 ausserhalb Bereich (High)
+21F0A9	CSC Funktion: Modulspannung 5 ausserhalb Bereich (Low)
+21F0AA	CSC Funktion: Modulspannung 6 ausserhalb Bereich (High)
+21F0AB	CSC Funktion: Modulspannung 6 ausserhalb Bereich (Low)
+21F0AC	CSC Funktion: Modulspannung 7 ausserhalb Bereich (High)
+21F0AD	CSC Funktion: Modulspannung 7 ausserhalb Bereich (Low)
+21F0AE	CSC Funktion: Modulspannung 8 ausserhalb Bereich (High)
+21F0AF	CSC Funktion: Modulspannung 8 ausserhalb Bereich (Low)
+21F0B0	CSC Funktion: offene Leitung aufgetreten
+21F0B1	CSC Funktion: Symmetriereinheit defekt
+21F0B2	CSC Funktion: ECU-Temperatur zu hoch
+21F0B3	CSC Funktion: thermisches Abschalten aufgetreten
+21F0B4	CSC Funktion: Ungultige Anfrage empfangen
+21F0B5	CSC Funktion: Symmetrierung nicht moglich, niedrigste Symmetrierspannung erreicht
+21F0B6	CSC Funktion: CSC Wake-Up defekt
+21F0B7	CSC Funktion: Kommunikation Frontend/CSC fehlgeschlagen
+21F0B8	CSC Funktion: ungultige CAN DB
+21F0B9	CSC Funktion: CAN Kommunikationsausfall detektiert
+21F0BA	CSC Funktion: ADC-Test 1 LTC6802 nicht bestanden
+21F0BB	CSC Funktion: ADC-Test 2 LTC6802 nicht bestanden
+21F0BC	CSC Funktion: LTC6801 Selbsttest nicht bestanden
+21F0BD	CSC Funktion: RAM Selbsttest nicht bestanden
+21F0BE	CSC Funktion: ROM Selbsttest nicht bestanden
+21F0BF	Speichervorhaltewert_12
+21F0C0	Zelltemperaturen: Modultemperatur 9/13 unplausibel
+21F0C1	Zelltemperaturen: Modultemperatur 10/13 unplausibel
+21F0C2	Zelltemperaturen: Modultemperatur 11/13 unplausibel
+21F0C3	Zelltemperaturen: Modultemperatur 12/13 unplausibel
+21F0C4	Zelltemperaturen: Modultemperatur 13/13 unplausibel
+21F0C5	Zelltemperaturen: 9/13 Ubertemperatur
+21F0C6	Zelltemperaturen: 10/13Ubertemperatur
+21F0C7	Zelltemperaturen: 11/13Ubertemperatur
+21F0C8	Zelltemperaturen: 12/13 Ubertemperatur
+21F0C9	Zelltemperaturen: 13/13Ubertemperatur
+21F0CA	Ubertemperatur Kuhlplatte Master-Speicher
+21F0CB	Ubertemperatur Kuhlplatte Slave1-Speicher
+21F0CC	Ubertemperatur Kuhlplatte Slave2-Speicher
+21F0CD	Uberschreitung zulassiges Temperaturdelta Kuhlplatte - Zellen
+21F0CE	Isolationsuberwachung: interne Isolationsmessung unplausibel S1
+21F0CF	Isolationsuberwachung: interne Isolationsmessung unplausibel S2
+21F0D0	Isolationsuberwachung: interne Isolationwarnung S1 (offene Schutze, Nachlauf)
+21F0D1	Isolationsuberwachung: interne Isolationwarnung S2 (offene Schutze, Nachlauf)
+21F0D2	Isolationsuberwachung: interner Isolationsfehler S1 (offene Schutze, Nachlauf)
+21F0D3	Isolationsuberwachung: interner Isolationsfehler S2 (offene Schutze, Nachlauf)
+21F0D4	Init Slave1 nicht erfolgt
+21F0D5	Init Slave2 nicht erfolgt
+21F0D6	Fehlerhaftes Modul in Master-Speicher
+21F0D7	Fehlerhaftes Modul in Slave1-Speicher
+21F0D8	Fehlerhaftes Modul in Slave2-Speicher
+21F0D9	HV-Slaves zu lang
+21F0DA	Vorladeschutz zu warm
+21F0DB	Speichervorhaltewert_53
+21F0DC	Speichervorhaltewert_69
+21F0DD	Speichervorhaltewert_70
+21F0DE	Speichervorhaltewert_71
+21F0DF	Speichervorhaltewert_72
+21F0E0	Speichervorhaltewert_73
+21F0E1	Speichervorhaltewert_74
+21F0E2	Speichervorhaltewert_75
+21F0E3	Speichervorhaltewert_76
+21F0E4	Speichervorhaltewert_77
+21F0E5	Speichervorhaltewert_78
+21F0E6	Speichervorhaltewert_79
+21F0E7	Speichervorhaltewert_80
+21F0E8	Speichervorhaltewert_81
+21F0E9	Speichervorhaltewert_82
+21F0EA	Speichervorhaltewert_83
+21F0EB	Speichervorhaltewert_84
+21F0EC	Speichervorhaltewert_85
+21F0ED	Speichervorhaltewert_86
+21F0EE	Speichervorhaltewert_87
+21F0EF	Speichervorhaltewert_88
+21F0F0	U/i-Sensor: Uberlauf Messung Ubatt
+21F0F1	Speichervorhaltewert_89
+21F0F2	Speichervorhaltewert_90
+21F0F3	Speichervorhaltewert_91
+21F0F4	Speichervorhaltewert_92
+21F0F5	Speichervorhaltewert_Network_2
+21F0F6	Temp.-Sensor Kuhlung S1: ausserhalb Bereich (oben oder unten)
+21F0F7	Temp.-Sensor Kuhlung S2: ausserhalb Bereich (oben oder unten)
+21F0F8	HVS: Hauptschalter (K2): Treiberfehler
+21F0F9	HVS: Hauptschalter (K1): Treiberfehler
+21F0FA	HVS: Hauptschalter (K3): Treiberfehler
+21F0FB	Kuhlventil: Treiberfehler
+21F0FC	HVS: CSC Treiberfehler
+21F0FD	HVS: Abschaltung der Hauptschutze - Flashmode aktiv
+21F0FE	HVS: Hauptschalter: Treiberfehler Slave1
+21F0FF	HVS: Hauptschalter: Treiberfehler Slave2
+21F100	Service Disconnect: steckt nicht
+21F101	U/i-Sensor: Uberlauf Strommessung
+21F102	Crash: Crash I (ACAN, reversibel) festgestellt
+21F103	Crash: Crash II (ACAN und KL30C, irreversibel) festgestellt
+21F104	12 V Versorgung (KL 30 F): Unterspannung
+21F105	12 V Versorgung (KL 30 F): Uberspannung
+21F106	Crashuberwachung (KL 30 C): Unterspannung
+21F107	Speichervorhaltewert_58
+21F108	Speichervorhaltewert_59
+21F109	Hauptschalter: Warnung Schutzalterung
+21F10A	Hauptschalter: Lebensdauerende erreicht
+21F10B	Hauptschalter: neg. Schutze kleben Master
+21F10C	U/i-Sensor: Uberlauf Messung Uk2
+21F10D	Stromuberwachung: Uberstrom erkannt
+21F10E	Hauptschalter: pos. Schutze kleben Master
+21F10F	Hauptschalter: pos. Schutze lassen sich nicht schliessen Master
+21F110	Hauptschalter: Abschaltung unter Last festgestellt
+21F111	Stromuberwachung: ausserhalb Bereich (oben)
+21F112	Stromuberwachung: ausserhalb Bereich (unten)
+21F113	Stromuberwachung: Toleranzuberschreitung untere Strombegrenzung
+21F114	Stromuberwachung: Toleranzuberschreitung obere Strombegrenzung
+21F115	U/i-Sensor: Uberlauf Messung Uq
+21F116	Stromuberwachung: Gewahrleistungsuberschreitung Strombegrenzung
+21F117	Speichervorhaltewert_60
+21F118	Speichervorhaltewert_61
+21F119	U/i-Sensor: Messbereichsuberschreitung Stromsensor (oben)
+21F11A	U/i-Sensor: Messbereichsuberschreitung Stromsensor (unten)
+21F11B	U/i-Sensor: Messbereichsuberschreitung Ubatt (oben)
+21F11C	U/i-Sensor: Messbereichsuberschreitung Ubatt (unten)
+21F11D	Speichervorhaltewert_62
+21F11E	Speichervorhaltewert_63
+21F11F	Speichervorhaltewert_64
+21F120	Speichervorhaltewert_65
+21F121	Zellspannung: Verletzung obere HW-Grenze
+21F122	Zellspannung: Verletzung untere HW-Grenze
+21F123	Zellspannung: Toleranzuberschreitung obere Spannungsbegrenzung
+21F124	Zellspannung: Toleranzuberschreitung untere Spannungsbegrenzung
+21F125	Zellspannung: Toleranzuberschreitung obere Spannungsbegrenzung (Gewahrleistung)
+21F126	Zellspannung: Toleranzuberschreitung untere Spannungsbegrenzung (Gewahrleistung)
+21F127	Batteriespannung: Toleranzuberschreitung obere Spannungsbegrenzung
+21F128	Batteriespannung: Toleranzuberschreitung untere Spannungsbegrenzung
+21F129	HV-Interlock: kein Signal erzeugt
+21F12A	HV-Interlock: offene Leitung
+21F12B	HV-Interlock: Kurzschluss in Schleife
+21F12C	HV-Interlock: Kurzschluss nach Ubatt
+21F12D	HV-Interlock: Kurzschluss nach Masse
+21F12E	HV-Interlock: Spannung zu hoch
+21F12F	HV-Interlock: Storung festgestellt
+21F130	Isolationsuberwachung: externer DC Isolationsfehler (geschlossene Schutze, Betriebsphase)
+21F131	U/i-Sensor: Messbereichsuberschreitung Uk2 (oben)
+21F132	U/i-Sensor: Messbereichsuberschreitung Uk2 (unten)
+21F133	Isolationsuberwachung: externe DC Isolationswarnung (geschlossene Schutze, Betriebsphase)
+21F134	Isolationsuberwachung: Isolationsfehler AC oder DC (geschlossene Schutze, Betriebsphase oder Nachlauf)
+21F135	U/i-Sensor: Messbereichsuberschreitung Uq (oben)
+21F136	U/i-Sensor: Messbereichsuberschreitung Uq (unten)
+21F137	Isolationsuberwachung: Isolationswarnung AC oder DC (geschlossene Schutze, Betriebsphase oder Nachlauf)
+21F138	Isolationsuberwachung: interner Isolationsfehler MST (offene Schutze, Nachlauf)
+21F139	U/i-Sensor: Range-Check-Verletzung Slave1
+21F13A	Isolationsuberwachung: Isolationsuberwachung deaktivert
+21F13B	Isolationsuberwachung: interne Isolationwarnung MST (offene Schutze, Nachlauf)
+21F13C	Isolationsuberwachung: externe Isolationsmessung unplausibel (geschlossene Schutze)
+21F13D	Isolationsuberwachung: interne Isolationsmessung unplausibel MST
+21F13E	Vorladung: Strom zu hoch
+21F13F	Vorladung: falsche Stromrichtung
+21F140	Vorladung: Zeit zu lang
+21F141	Vorladung: Zeit zu kurz
+21F142	Vorladung: Kurzschluss im Zwischenkreis detektiert
+21F143	Speichervorhaltewert_66
+21F144	Plausibilitat Batteriespannung: Spannung unplausibel, kein Ersatzwert vorhanden
+21F145	U/i-Sensor: Range-Check-Verletzung Slave2
+21F146	HVS: Stromversorgung CSC- - offene Leitung
+21F147	Plausibilitat Zwischenkreisspannung: Spannung unplausibel, kein Ersatzwert vorhanden
+21F148	HVS: Stromversorgung U/i-Sensor- - offene Leitung
+21F149	Speichervorhaltewert_Network_3
+21F14A	Zelltemperaturen: Modultemperatur 1/13 unplausibel
+21F14B	Zelltemperaturen: Modultemperatur 2/13 unplausibel
+21F14C	Zelltemperaturen: Modultemperatur 3/13 unplausibel
+21F14D	Zelltemperaturen: Modultemperatur 4/13 unplausibel
+21F14E	Zelltemperaturen: Modultemperatur 5/13 unplausibel
+21F14F	Zelltemperaturen: Modultemperatur 6/13 unplausibel
+21F150	Zelltemperaturen: Modultemperatur 7/13 unplausibel
+21F151	Zelltemperaturen: Modultemperatur 8/13 unplausibel
+21F152	Speichervorhaltewert_Network_4
+21F153	Plausibilitat Zelltemperatur: Ersatzwert im Einsatz
+21F154	Plausibilitat Zelltemperatur: kein Ersatzwert vorhanden
+21F155	Zellspannungsmessung: alle Zellspannungen ungultig
+21F156	Zellspannungsmessung: eine oder mehrere Zellspannungen ungultig
+21F157	Plausibillitat Modulspannungsmessung: Kontrolle gegen Zellspannungen unplausibel
+21F158	Diagnose der Kuhlmittelpumpe konnte nicht durchgefuhrt werden
+21F159	Plausibilitat Stromwert: Strom unplausibel. Kein Ersatzwert vorhanden
+21F15A	Speichervorhaltewert_16
+21F15B	Speichervorhaltewert_17
+21F15C	Speichervorhaltewert_18
+21F15D	Speichervorhaltewert_19
+21F15E	Speichervorhaltewert_20
+21F15F	Speichervorhaltewert_21
+21F160	Speichervorhaltewert_22
+21F161	Speichervorhaltewert_23
+21F162	Speichervorhaltewert_24
+21F163	Speichervorhaltewert_25
+21F164	Speichervorhaltewert_26
+21F165	Speichervorhaltewert_27
+21F166	Speichervorhaltewert_28
+21F167	Speichervorhaltewert_29
+21F168	Speichervorhaltewert_30
+21F169	Speichervorhaltewert_31
+21F16A	Speichervorhaltewert_32
+21F16F	Zelltemperaturen: Zu viele Sensoren defekt oder unplausibel
+21F170	Zelltemperaturen: 1/13 Ubertemperatur
+21F171	Zelltemperaturen: 2/13 Ubertemperatur
+21F172	Zelltemperaturen: 3/13 Ubertemperatur
+21F173	Zelltemperaturen: 4/13 Ubertemperatur
+21F174	Zelltemperaturen: 5/13 Ubertemperatur
+21F175	Zelltemperaturen: 6/13 Ubertemperatur
+21F176	Zelltemperaturen: 7/13 Ubertemperatur
+21F177	Zelltemperaturen: 8/13 Ubertemperatur
+21F178	CPI: Kuhlleistung zu niedrig
+21F179	Plausibilitat Batteriespannung Master: Spannung unplausibel, kein Ersatzwert vorhanden
+21F17A	Plausibilitat Batteriespannung Slave1: Spannung unplausibel, kein Ersatzwert vorhanden
+21F17B	Plausibilitat Batteriespannung Slave2: Spannung unplausibel, kein Ersatzwert vorhanden
+21F17C	Plausibilitat Batteriespannung: Ersatzwert im Einsatz
+21F17D	Plausibilitat Batteriespannung Master: Ersatzwert im Einsatz
+21F17E	Plausibilitat Batteriespannung Slave1: Ersatzwert im Einsatz
+21F17F	Plausibilitat Batteriespannung Slave2: Ersatzwert im Einsatz
+21F180	Batteriealterung: SOH niedrig (Warnschwelle)
+21F181	Batteriealterung: SOH niedrig (Fehlerschwelle)
+21F182	Ladungszustand: kritische obere SoC-Grenze erreicht
+21F183	Speichervorhaltewert_67
+21F184	Ladungszustand: kritische untere SoC-Grenze erreicht
+21F185	Ladungszustand:SoC unplausibel
+21F186	Zelluberwachung: Zellen sind stark unsymmetriert
+21F187	Zelluberwachung: Zelldefekt festgestellt
+21F188	Drosselung: Herabsetzung der Entladungsstromgrenze wegen Temperatur / SOC-Grenze
+21F189	Drosselung: Herabsetzung der Ladungsstromgrenze wegen Temperatur / SOC-Grenze
+21F18A	Deaktivierung Hauptschalter nach Fehler
+21F18B	Speichervorhaltewert_68
+21F18C	Zuschaltung verhindert: Uberhitzungsschutz
+21F18D	Zuschaltung verhindert: Maximale Anzahl Fehlversuche uberschritten.
+21F18E	Zuschaltung verhindert: Zwischenkreisspannung ausserhalb des zulassigen Bereichs
+21F18F	Zuschaltung verhindert: Sicherheitsmerkmale nicht erfullt
+21F190	Zuschaltung verhindert: Transport-Bit gesetzt
+21F192	Strom ohne Leistungsanforderung
+21F196	Plausibilitat Zwischenkreisspannung: Ersatzwert im Einsatz
+21F1A0	Ebene2: Ubertemperatur erkannt
+21F1A1	Ebene2: Uberspannung Einzelzelle erkannt
+21F1A2	Ebene2: Uberstrom erkannt
+21F1A3	Ebene2: Temperatur unplausibel
+21F1A4	Ebene2: Zellspannung unplausibel
+21F1A5	Ebene2: Strom unplausibel
+21F1A6	Eskalation: KAT5 nach KAT6
+21F1B0	Sicherheitskonzept: Programmflussfehler
+21F1B1	Sicherheitskonzept: abnormales Abschalten detektiert
+21F1B2	Speichervorhaltewert_93
+21F1B3	Speichervorhaltewert_94
+21F1B4	Speichervorhaltewert_95
+21F1B5	Speichervorhaltewert_96
+21F1B6	Speichervorhaltewert_97
+21F1B7	Speichervorhaltewert_98
+21F1B8	Speichervorhaltewert_99
+21F1B9	Speichervorhaltewert_100
+21F1BA	Speichervorhaltewert_101
+21F1BB	Speichervorhaltewert_102
+21F1BC	Speichervorhaltewert_103
+21F1BD	Speichervorhaltewert_104
+21F1BE	Speichervorhaltewert_105
+21F1C0	Hauptschalter (K1 Sl1): Kurzschluss nach Masse
+21F1C1	Hauptschalter (K1 Sl1): Kurzschluss nach Ubatt
+21F1C2	Hauptschalter (K1 Sl1): offene Leitung
+21F1C3	Hauptschalter (K2 Sl1): Kurzschluss nach Masse
+21F1C4	Hauptschalter (K2 Sl1): Kurzschluss nach Ubatt
+21F1C5	Hauptschalter (K2 Sl1): offene Leitung
+21F1C6	Hauptschalter (K1 Sl2): Kurzschluss nach Masse
+21F1C7	Hauptschalter (K1 Sl2)): Kurzschluss nach Ubatt
+21F1C8	Hauptschalter (K1 Sl2)): offene Leitung
+21F1C9	Hauptschalter (K2 Sl2)): Kurzschluss nach Masse
+21F1CA	Hauptschalter (K2 Sl2)): Kurzschluss nach Ubatt
+21F1CB	Hauptschalter (K2 Sl2)): offene Leitung
+21F1CC	Speichervorhaltewert_107
+21F1CD	Speichervorhaltewert_55
+21F1CE	Speichervorhaltewert_108
+21F1CF	Speichervorhaltewert_56
+21F1D0	Fehler in Spannungsversorgung 5V oder CPU Temp oder RTC oder cool_sens Slave 1
+21F1D1	Fehler in Spannungsversorgung 5V oder CPU Temp oder RTC oder cool_sens Slave 2
+21F1D2	Stromversorgung U/i-Sensor Slave 1: Kurzschluss nach Ubatt oder Ground
+21F1D3	Stromversorgung U/i-Sensor Slave 2: Kurzschluss nach Ubatt oder Ground
+21F1D4	Kuhlpumpe: Kurzschluss nach Ubatt
+21F1D5	Kuhlpumpe: offene Leitung
+21F1D6	Isolationuberwachung: externe DC Isolationsmessung ungultig Slave1
+21F1D7	Isolationsuberwachung: Offsetspannung ungultig Slave1
+21F1D8	Isolationsuberwachung: HV Batteriespannung (Referenz) ausserhalb Bereich Slave1
+21F1D9	Isolationsuberwachung: Fehler des Iso-Messkontakts Slave2
+21F1DA	Isolationuberwachung: externe DC Isolationsmessung ungultig Slave2
+21F1DB	Isolationsuberwachung: Offsetspannung ungultig Slave2
+21F1DC	Isolationsuberwachung: HV Batteriespannung (Referenz) ausserhalb Bereich Slave2
+21F1DD	Kuhlpumpe: Kurzschluss nach Masse
+21F1DE	U/i-Sensor: Fehler Slave 1
+21F1DF	U/i-Sensor: Fehler Slave 2
+21F1E0	Klemme 30C Slave1: Fehler
+21F1E1	Klemme 30F Slave1: Fehler
+21F1E2	Klemme 15 Slave1: Fehler
+21F1E3	Klemme 30C Slave2: Fehler
+21F1E4	Klemme 30F Slave2: Fehler
+21F1E5	Klemme 15 Slave2: Fehler
+21F1E6	CSC Funktion: mind. eine Zellspannung im Modul 9 ausserhalb Bereich (oben)
+21F1E7	CSC Funktion: mind. eine Zellspannung im Modul 9 ausserhalb Bereich (unten)
+21F1E8	CSC Funktion: mind. eine Zellspannung im Modul 10 ausserhalb Bereich (oben)
+21F1E9	CSC Funktion: mind. eine Zellspannung im Modul 10 ausserhalb Bereich (unten)
+21F1EA	CSC Funktion: mind. eine Zellspannung im Modul 11 ausserhalb Bereich (oben)
+21F1EB	CSC Funktion: mind. eine Zellspannung im Modul 11 ausserhalb Bereich (unten)
+21F1EC	CSC Funktion: mind. eine Zellspannung im Modul 12 ausserhalb Bereich (oben)
+21F1ED	CSC Funktion: mind. eine Zellspannung im Modul 12 ausserhalb Bereich (unten)
+21F1EE	CSC Funktion: mind. eine Zellspannung im Modul 13 ausserhalb Bereich (oben)
+21F1EF	CSC Funktion: mind. eine Zellspannung im Modul 13 ausserhalb Bereich (unten)
+21F1F0	FLS_E_ERASE_FAILED
+21F1F1	FLS_E_WRITE_FAILED
+21F1F2	FLS_E_READ_FAILED
+21F1F3	FLS_E_COMPARE_FAILED
+21F1FA	Speichervorhaltewert_33
+21F1FB	Speichervorhaltewert_34
+21F1FC	Speichervorhaltewert_35
+21F1FD	Speichervorhaltewert_36
+21F1FE	Speichervorhaltewert_37
+CAC400	Speichervorhaltewert_38
+CAC401	Speichervorhaltewert_39
+CAC402	Speichervorhaltewert_40
+CAC403	Speichervorhaltewert_41
+CAC404	Speichervorhaltewert_42
+CAC405	Speichervorhaltewert_43
+CAC406	Speichervorhaltewert_44
+CAC407	Speichervorhaltewert_45
+CAC408	Hauptschalter: neg und pos Schutze kleben Slave 1
+CAC409	Hauptschalter: neg und pos Schutze kleben Slave 2
+CAC47D	A-CAN: Busfehler
+CAC486	A-CAN: Steuerungsmodul BUS OFF
+CACBFF	Dummy-Fehlerspeichereintrag im Netzwerkfehler nur fur Testzwecke
+CACC09	CSC CAN: Steuerungsmodul BUS OFF
+CAD400	CAN-Botschaft ungultig SPEC_DCSW_HVSTO
+CAD401	CAN-Botschaft ungultig A_TEMP
+CAD402	Speichervorhaltewert_46
+CAD403	Speichervorhaltewert_47
+CAD404	Speichervorhaltewert_48
+CAD405	Speichervorhaltewert_49
+CAD406	Speichervorhaltewert_50
+CAD407	CAN-Botschaft ungultig FAHRGESTELLNUMMER
+CAD408	CAN-Botschaft ungultig FZZSTD
+CAD409	CAN-Botschaft ungultig RLS_COOL_HVSTO
+CAD40A	CAN-Botschaft ungultig V_VEH
+CAD40B	CAN-Botschaft ungultig KILOMETERSTAND
+CAD40C	CAN-Botschaft ungultig KLEMMEN
+CAD40D	Speichervorhaltewert_51
+CAD40E	CAN-Botschaft ungultig RELATIVZEIT
+CAD40F	CAN-Botschaft ungultig ST_DCDC
+CAD410	CAN-Botschaft ungultig ST_HYB_2
+CAD411	CAN-Botschaft ungultig CTR_CRASH_SWO_EKP
+CAD412	Speichervorhaltewert_52
+CAD413	CAN-Botschaft ungultig SPEC_HVSTO
+CAD414	CAN-Botschaft ungultig STAT_ZV_KLAPPEN
+CAD415	CAN-Botschaft ungultig ST_SME_S1
+CAD416	CAN-Botschaft ungultig ST_SME_S2
+CAF400	Botschaft Relativzeit (0x328): Ausfall
+FFFFFF	unbekannter Fehlerort

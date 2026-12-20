@@ -1,0 +1,85 @@
+027100	Energiesparmode aktiv
+02FF71	DM_TEST_APPL
+802800	Bremslicht Anhanger: Uberlast oder Kurzschluss nach Masse
+802801	Blinklicht Anhanger links: Uberlast oder Kurzschluss nach Masse
+802802	Blinklicht Anhanger rechts: Uberlast oder Kurzschluss nach Masse
+802803	Schlusslicht Anhanger links: Uberlast oder Kurzschluss nach Masse
+802804	Schlusslicht Anhanger rechts: Uberlast oder Kurzschluss nach Masse
+802805	Ruckfahrlicht Anhanger: Uberlast oder Kurzschluss nach Masse
+802806	Nebelschlusslicht Anhanger: Uberlast oder Kurzschluss nach Masse
+802807	Bremslicht Anhanger: Leuchte defekt oder Leitungsunterbrechung
+802808	Blinklicht Anhanger links: Leuchte defekt oder Leitungsunterbrechung
+802809	Blinklicht Anhanger rechts: Leuchte defekt oder Leitungsunterbrechung
+80280A	Schlusslicht Anhanger links: Leuchte defekt oder Leitungsunterbrechung
+80280B	Schlusslicht Anhanger rechts: Leuchte defekt oder Leitungsunterbrechung
+80280C	Ruckfahrlicht Anhanger: Leuchte defekt oder Leitungsunterbrechung
+80280D	Nebelschlusslicht Anhanger: Leuchte defekt oder Leitungsunterbrechung
+80280E	Stop / Turn Light Trailer Left: Uberlast oder Kurzschluss nach Masse
+80280F	Stop / Turn Light Trailer Right: Uberlast oder Kurzschluss nach Masse
+802810	Tail And License Lights Trailer: Uberlast oder Kurzschluss nach Masse
+802811	Reversing Light Trailer: Uberlast oder Kurzschluss nach Masse
+802812	Stop / Turn Light Trailer Left: Leuchte defekt oder Leitungsunterbrechung
+802813	Stop / Turn Light Trailer Right: Leuchte defekt oder Leitungsunterbrechung
+802814	Tail And License Lights Trailer: Leuchte defekt oder Leitungsunterbrechung
+802815	Reversing Light Trailer: Leuchte defekt oder Leitungsunterbrechung
+802816	AHM Steuergeratefehler: Treiberfehler / Dauerkurzschluss
+802817	AHM Steuergeratefehler: Logikfehler / Speicherfehler
+802818	AHM Klemme 30f_a: Spannungsversorgung fehlt / unterbrochen
+802819	AHM Klemme 30f_b: Spannungsversorgung fehlt / unterbrochen
+80281A	AHM Klemme 30f_a: Unterspannung < 10,5 Volt
+80281B	AHM Klemme 30f_b: Unterspannung < 10,5 Volt
+80281C	AHM Klemme 30f_a: Uberspannung > 15,5 Volt
+80281D	AHM Klemme 30f_b: Uberspannung > 15,5 Volt
+80281E	AHM Hardwaresignal Bremslicht: Leitungsunterbrechung oder Kurzschluss nach Masse
+80281F	AHM Hardwaresignal Bremslicht: Leitungsfehler mit Kontakt nach Bordspannung
+802820	AHM Hardwaresignal Blinklicht: Leitungsunterbrechung oder Kurzschluss nach Masse
+802821	AHM Hardwaresignal Blinklicht: Leitungsfehler mit Kontakt nach Bordspannung
+802822	Coding_Event_Not_Coded
+802823	AHV: Interner Steuergeratefehler
+802824	AHV: Unterspannung erkannt
+802825	AHV: Uberspannung erkannt
+802826	AHV-Hallsensor: Kurzschluss nach Minus oder Unterbrechung
+802827	AHV-Hallsensor: Kurzschluss nach Plus
+802828	AHV-Motor: Defekt oder mechanischer Fehler
+802829	AHV-Motor: Leitungsunterbrechung
+80282A	AHV-Motor: Kurzschluss nach Minus
+80282B	AHV-Motor: Kurzschluss nach Plus
+80282C	AHV-Motor: Uberstromabschaltung
+80282D	AHV-Motor: Offsetstromgrenze erreicht
+80282E	Anhangervorrichtung: Nachspannen fehlgeschlagen
+80282F	Anhangervorrichtung: Losen fehlgeschlagen
+802830	Anhangervorrichtung: Nicht initialisiert
+802831	Mikroschalter-Steckdose: Defekt oder Leitungsfehler ggf. mit Kontakt zu Bordspannung
+802832	Anhangervorrichtung: Zwischenposition erkannt
+802833	Kommunikationsfehler LIN
+802834	Anhangervorrichtung: CRC-Fehler bei Diagnosesteuerung AHV-Motor
+802835	Anhangervorrichtung: Geschwindigkeit > 0 km/h bei Diagnosesteuerung AHV-Motor
+802836	AHV-Taster: Defekt oder Leitungsfehler mit Kurzschluss nach Minus
+802837	Schlusslicht Anhanger: Abschaltung wegen Unterspannung
+802838	AHM: Warnblinken wurde aufrecht erhalten wegen Fehler Hardwaresignal Fahrtrichtungsanzeiger
+802857	AHV-Taster: Wiederholschutz aktiv
+E5440B	K-CAN Bus
+E54414	K-CAN Control Module Bus OFF
+E54BFF	DM_TEST_COM
+E54D1E	LIN-Bus: AHV antwortet nicht
+E54D1F	LIN_X Bus Error Slave 2
+E54D20	LIN_X Bus Error Slave 3
+E54D21	LIN_X Bus Error Slave 4
+E55400	Botschaft Blinken (1F6h): Ausfall
+E55401	Botschaft Daten Antriebsstrang 2 (3F9h): Ausfall
+E55402	Botschaft Fahrzeugzustand (3A0h): Ausfall
+E55403	Botschaft Geschwindigkeit (1A1h): Ausfall
+E55404	Botschaft Kilometerstand/Reichweite (330h): Ausfall
+E55405	Botschaft Klemmen (12Fh): Ausfall
+E55406	Botschaft Lampenzustand (21Ah): Ausfall
+E55407	Botschaft Nachlaufzeit Stromversorgung (3BEh): Ausfall
+E55408	Botschaft Powermanagement Verbrauchersteuerung (3B3h): Ausfall
+E55409	Botschaft Relativzeit (328h): Ausfall
+E5540A	Botschaft Status Stabilisierung DSC (173h): Ausfall
+E5540B	Botschaft Status Zentralverriegelung Tur Schloss (0ECh): Ausfall
+E56C00	AHM hat ungultiges CAN-Signal weitergeleitet: Status_Klemme
+E56C04	AHM hat ungultiges CAN-Signal weitergeleitet: Status_Kontakt_Heckklappe
+E56C05	AHM hat ungultiges CAN-Signal weitergeleitet: Status_Kontakt_Heckscheibe
+E56C06	AHM hat ungultiges CAN-Signal weitergeleitet: Alive_Geschw_Fahrzeug
+E56C08	AHM hat ungultiges CAN-Signal weitergeleitet: Geschw_Fahrzeug_Schwerpunkt
+FFFFFF	unbekannter Fehlerort

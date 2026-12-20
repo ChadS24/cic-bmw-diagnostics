@@ -1,0 +1,52 @@
+024400	Energiesparmode aktiv
+024408	Codierung: Steuergerat ist nicht codiert
+024409	Codierung: Fehler bei Codierdatentransaktion aufgetreten
+02440A	Codierung: Signatur der Codierdaten ungultig
+02440B	Codierung: Codierdaten passen nicht zum Fahrzeug
+02440C	Codierung: Unplausible Daten wahrend Codierdatentransaktion
+02FF44	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
+805B00	Abblendlicht defekt
+805B01	Fernlicht defekt
+805B02	Abbiegelicht defekt
+805B03	Tagfahrlicht defekt
+805B1E	Ausfall Temperatursensor intern
+805B1F	Ausfall Temperatursensor 1
+805B20	Ausfall Temperatursensor 2
+805B21	Ausfall Temperatursensor 3
+805B22	Ausfall Temperatursensor 4
+805B23	Ubertemperatur
+805B24	Ubertemperaturabschaltung Abblendlicht
+805B29	Lufter 1 defekt
+805B2A	Lufter 2 defekt
+805B46	Ausfall Rechts-Linkserkennung
+805B47	Fehler Hardwarecodierung LED Binning 1
+805B48	interner Steuergeratefehler
+805B49	Unterspannung
+805B4A	Uberspannung
+805B4B	Codierdaten passen nicht zum Verbauort (Fahrer- /Beifahrerseite)
+805B4C	Fehler Hardwarecodierung LED Binning 3
+805B4D	Fehler Hardwarecodierung LED Binning 4
+805B4E	Fehler Hardwarecodierung LED Binning 5
+805B4F	Fehler Hardwarecodierung LED Binning 6
+805B50	Fehler Hardwarecodierung LED Binning 7
+805B51	CRC-Fehler Codierdaten
+805B52	Fehler Hardwarecodierung LED Binning 2
+DA050B	B2-CAN Physikalischer Busfehler
+DA0BFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
+DA1400	Botschaft 0x1E4 (CTR_LP_EX_2) - Timeout
+DA1401	Botschaft 0x1E4 (CTR_LP_EX_2) - CRC-Fehler
+DA1402	Botschaft 0x1E4 (CTR_LP_EX_2) - Fehler Alive-Counter
+DA1403	Botschaft 0x2EB (CTR_LP_EX) - Timeout
+DA1406	Botschaft 0x1E4 (CTR_LP_EX_2) - Signal CTR_FN_DIPB_LH ungultig
+DA1407	Botschaft 0x1E4 (CTR_LP_EX_2) - Signal CTR_LDSTR_LOWB_LH ungultig
+DA1408	Botschaft 0x1A1 (V_VEH) - Timeout
+DA1409	Botschaft 0x1A1 (V_VEH) - CRC-Fehler
+DA140A	Botschaft 0x1A1 (V_VEH) - Fehler Alive-Counter
+DA140B	Botschaft 0x1A1 (V_VEH) - Signal V_VEH_COG ungultig
+DA140C	Botschaft 0x12F (KLEMMEN) - Timeout
+DA140D	Botschaft 0x12F (KLEMMEN) - CRC-Fehler
+DA140E	Botschaft 0x12F (KLEMMEN) - Fehler Alive-Counter
+DA140F	Botschaft 0x12F (KLEMMEN) - Signal ST_KL ungultig
+DA1410	Botschaft 0x1AE (ST_OP_LP_EX) - Timeout
+DA1411	Botschaft 0x1AE (ST_OP_LP_EX) - Signal ST_LP_SW ungultig
+FFFFFF	unbekannter Fehlerort

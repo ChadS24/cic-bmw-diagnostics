@@ -1,0 +1,35 @@
+005D2C	Battery Voltage (KL30)
+005D2D	ECU internal
+005D2E	Speed
+005D2F	MLSL+
+005D30	MLSL-
+005D31	MLSN+
+005D32	MLSN-
+005D33	Servotronic1
+005D34	Servotronic2
+005D35	Hall sensor lengthwise
+005D36	Hall sensor Inclination
+005D37	Reed contact
+005D38	Position data
+0060AC	DWS-Communication
+0060AD	DWS-ROM
+0060AE	DWS-RAM
+0060AF	DWS-EEPROM
+0060B0	DWS-Main-loop
+0060B1	DWS-Stack
+0060B2	free
+0060B3	DWS-Velocity-Impulse FL
+0060B4	DWS-Velocity-Impulse FR
+0060B5	DWS-Velocity-Impulse BL
+0060B6	DWS-Velocity-Impulse BR
+0060B7	DWS-K-Bus
+0060B8	DWS-EEPROM write-check
+00D984	CAN-low, physical bus error
+00D985	CAN-high
+00D986	Ground Shift
+00D987	Controller, Bus off
+00D988	CAN-Messages unplausible
+00D989	CAN-Messages Timeout
+00FFFC	Chassis Group
+00FFFE	Network Communication Group
+00FFFF	All Groups

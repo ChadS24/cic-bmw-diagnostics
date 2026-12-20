@@ -1,0 +1,52 @@
+026100	Energiesparmode aktiv
+02FF61	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
+B7F301	Codierung: Steuergerat ist nicht codiert
+B7F302	Codierung: Fehler bei Codierung aufgetreten
+B7F303	Codierung: Signatur fur Daten ungultig
+B7F304	Codierung: Codierung passt nicht zum Fahrzeug
+B7F305	Codierung: Unplausible Daten wahrend Transaktion
+B7F306	Speicherfehler (NVM_E_WRITE_FAILED)
+B7F307	Speicherfehler (NVM_E_READ_FAILED)
+B7F308	Speicherfehler (NVM_E_CONTROL_FAILED)
+B7F309	Speicherfehler (NVM_E_ERASE_FAILED)
+B7F30A	Speicherfehler (NVM_E_WRITE_ALL_FAILED)
+B7F30B	Speicherfehler (NVM_E_WRONG_CONFIG_ID)
+B7F30C	Speicherfehler (NVM_E_READ_ALL_FAILED)
+B7F30D	Keine Kommunikation mit GPS-Empfanger
+B7F30F	Keine Kommunikation mit internem Empfangsmodul
+B7F311	Kein Zugriff auf interne SIM-Karte
+B7F313	SIM-Karte gesperrt
+B7F314	SIM-Karte nicht freigeschaltet
+B7F315	GPS-Antenne: Kurzschluss nach Plus
+B7F316	GPS-Antenne: Unterbrechung
+B7F318	Notruf-LED Fehler
+B7F319	Notruf-Taster: Kurzschluss
+B7F31A	Notruf-Taster: Unterbrechung
+B7F31B	Mikrofon 1: Kurzschluss nach Plus
+B7F31C	Mikrofon 2: Kurzschluss nach Plus
+B7F31D	GSM-Backup-Antenne: Kurzschluss nach Plus
+B7F31E	GSM-Antenne: Kurzschluss nach Plus
+B7F31F	GSM-Antenne: Kurzschluss nach Masse
+B7F320	Hardware Reset
+B7F321	Software Reset
+B7F322	Alive Signal Airbag fehlt beim Aufstart
+B7F323	Alive Signal Airbag fehlerhaft
+B7F324	Notruf-Lautsprecher: Kurzschluss nach Plus
+B7F325	Notruf-Lautsprecher: Unterbrechung
+B7F326	Notruf-Lautsprecher: Kurzschluss nach Masse
+B7F327	Mikrofon 1: Kurzschluss nach Masse
+B7F328	Mikrofon 1: Unterbrechung
+B7F329	Mikrofon 2: Kurzschluss nach Masse
+B7F32A	Mikrofon 2: Unterbrechung
+B7F32B	GSM-Antenne: Unterbrechung
+B7F32C	GSM-Backup-Antenne: Kurzschluss nach Masse
+B7F32D	GSM-Backup-Antenne: Unterbrechung
+B7F330	Speicherfehler (FLS_E_EREASE_FAILED)
+B7F331	Speicherfehler (FLS_E_WRITE_FAILED)
+B7F332	Speicherfehler (FLS_E_READ_FAILED)
+B7F333	Speicherfehler (FLS_E_COMPARE_FAILED)
+B7F334	Aufstart aus unbekanntem Grund
+E1445F	BODY-CAN Physikalischer Busfehler
+E14468	BODY-CAN Control Module Bus OFF
+E14BFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fuer Testzwecke
+FFFFFF	unbekannter Fehlerort

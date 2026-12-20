@@ -1,0 +1,74 @@
+027900	Energiesparmode aktiv
+02FF79	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
+801000	PTC-Modul: Kurzschluss nach Plus links
+801002	PTC-Modul: Kurzschluss nach Plus rechts
+801009	PTC-Modul: Kurzschluss nach Masse links
+80100B	PTC-Modul: Kurzschluss nach Masse rechts
+80100C	PWM-Signal, Geblaseendstufe hinten: Kurzschluss nach Plus
+80100D	PWM-Signal, Geblaseendstufe hinten: Kurzschluss nach Masse oder Unterbrechung
+801010	Fuhler Beluftungstemperatur links hinten: Kurzschluss nach Plus oder Unterbrechung
+801011	Fuhler Beluftungstemperatur links hinten: Kurzschluss nach Masse
+801012	Fuhler Beluftungstemperatur rechts hinten: Kurzschluss nach Plus oder Unterbrechung
+801013	Fuhler Beluftungstemperatur rechts hinten: Kurzschluss nach Masse
+801014	Fuhler Fussraum hinten links: Kurzschluss nach Plus oder Unterbrechung
+801015	Fuhler Fussraum hinten links: Kurzschluss nach Masse
+801016	Fuhler Fussraum hinten rechts: Kurzschluss nach Plus oder Unterbrechung
+801017	Fuhler Fussraum hinten rechts: Kurzschluss nach Masse
+801018	Schichtungspotentiometer links hinten: Kurzschluss nach Plus oder Unterbrechung
+801019	Schichtungspotentiometer links hinten: Kurzschluss nach Masse
+80101A	Schichtungspotentiometer rechts hinten: Kurzschluss nach Plus oder Unterbrechung
+80101B	Schichtungspotentiometer rechts hinten: Kurzschluss nach Masse
+80101C	DC/DC Konverter Monitor: Kurzschluss nach Plus oder Unterbrechung
+80101E	Externe 5 Volt: Spannung uber 8 Volt
+80101F	Externe 5 Volt: Spannung unter 2 Volt
+801021	Interner Steuergeratefehler
+801022	Unterspannung erkannt
+801023	Uberspannung erkannt
+801024	Steuergerat wurde nach dem Flashen nicht codiert
+801025	Die wahrend einer Codierdatentransaktion gesendeten Daten sind unplausibel
+801026	Signatur uber Nettocodierdaten ist ungultig
+801027	Steuergerat ist nicht fur das Fahrzeug codiert, in welchem es verbaut ist
+801028	Fehler wahrend der Codierdatentransaktion aufgetreten
+801029	Leiterplatte: Hardware Variante kann nicht erkannt werden
+80102A	Heiz/Klimasystem: Leistung reduziert aufgrund Verbraucherreduzierung
+80102F	PTC-Modul hinten: Keine Ansteuerung wegen Unterspannung
+E7445F	BODY-CAN Physikalischer Busfehler
+E74468	BODY-CAN Control Module Bus OFF
+E74BFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
+E75400	Botschaft (0x2CA, Aussentemperatur): Ausfall
+E75401	Botschaft (0x3F8, Steuerung Klima Fond): Ausfall
+E75402	Botschaft (0x202, Dimmung): Ausfall
+E75403	Botschaft (0x3F9, Daten Antriebsstrang 2): Ausfall
+E75404	Botschaft (0x330, Kilometerstand/Reichweite): Ausfall
+E75405	Botschaft (0x12F, Klemmen): Ausfall
+E75406	Botschaft (0x393, LCD Helligkeit Regelung): Ausfall
+E75407	Botschaft (0x3B3, Powermanagement Verbrauchersteuerung): Ausfall
+E75408	Botschaft (0x22E, Status BFSH): Ausfall
+E75409	Botschaft (0x236, Status FASH): Ausfall
+E7540A	Botschaft (0x242, Status Klima Front): Ausfall
+E7540B	Botschaft (0x2EA, Status Klima Luftverteilung BF): Ausfall
+E7540C	Botschaft (0x2E6, Status Klima Luftverteilung FA): Ausfall
+E7540D	Signal (Temperatur_Aussen in 0x2CA): ungultig empfangen
+E7540E	Signal (Steuerung_Motor_Geblase_Fond in 0x3F8): ungultig empfangen
+E7540F	Signal (Temperatur_Soll_Fussraum_FAH in 0x3F8): ungultig empfangen
+E75410	Signal (Temperatur_Soll_Fussraum_BFH in 0x3F8): ungultig empfangen
+E75411	Signal (Steuerung_Beleuchtung_Schalter in 0x202): ungultig empfangen
+E75412	Signal (Status_Antrieb_Fahrzeug in 0x3F9): ungultig empfangen
+E75413	Signal (Temperatur_Motor_Antrieb in 0x3F9): ungultig empfangen
+E75414	Signal (Status_Klemme in 0x12F): ungultig empfangen
+E75415	Signal (Ziel_LCD_Leuchtdichte in 0x393): ungultig empfangen
+E75416	Signal (Dampfung_LCD_Leuchtdichte in 0x393): ungultig empfangen
+E75417	Signal (Steuerung_Leistung_Verbraucher in 0x3B3): ungultig empfangen
+E75418	Signal (Status Sitzklima BFH, 0x22E) ungultig, Sender BDC oder SMBFH
+E75419	Signal (Status_Sitzheizung_BFH in 0x22E): ungultig empfangen
+E7541A	Signal (Status Sitzklima FAH, 0x236) ungultig, Sender BDC oder SMFAH
+E7541B	Signal (Status_Sitzheizung_FAH in 0x236): ungultig empfangen
+E7541C	Signal (Temperatur_Soll_FA in 0x242): ungultig empfangen
+E7541D	Signal (Temperatur_Soll_BF in 0x242): ungultig empfangen
+E7541E	Botschaft (0x3A0, Fahrzeugzustand): Ausfall
+E7541F	Botschaft (0x247, Status Klima Luftverteilung Fond): Ausfall
+E75420	Signal (Status_Luftverteilung_Unten_FAH in 0x247): ungultig empfangen
+E75421	Signal (Status_Luftverteilung_Unten_BFH in 0x247): ungultig empfangen
+E75422	Botschaft (0x1A1, Geschwindigkeit Fahrzeug): Ausfall
+E75423	Signal (Geschwindigkeit_Fahrzeug_Schwerpunkt in 0x1A1): ungultig empfangen
+FFFFFF	unbekannter Fehlerort

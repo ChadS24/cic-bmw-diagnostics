@@ -1,0 +1,82 @@
+0093A8	Watchdog-Reset uP
+0093A9	Clock-Monitor-Reset uP
+0093AA	Illegal Opcode uP
+0093AB	incorrect body number
+0093AC	System time fault
+0093AD	Timeout ID 01H (STVL)
+0093AE	Timeout ID 02H (Reserved)
+0093AF	Timeout ID 03H (STVR)
+0093B0	Timeout ID 04H (Reserved)
+0093B1	Timeout ID 05H (SBSL y)
+0093B2	Timeout ID 06H (Reserved)
+0093B3	Timeout ID 07H (SBSR y)
+0093B4	Timeout ID 08H (Reserved)
+0093B5	Timeout ID 09H (SIM y)
+0093B6	Timeout ID 0AH (SIM UpFront)
+0093B7	Timeout ID 0BH (SBSL x)
+0093B8	Timeout ID 0CH (SBSR x)
+0093B9	Timeout ID 0DH (SIM x)
+0093BA	Timeout ID 11H (SBSR Batterieleitung)
+0093BB	Timeout ID 12H (SBSL Batterieleitung)
+0093BC	Timeout ID 20H (SBSL Sitzbelegungserkennung)
+0093BD	Timeout ID 21H (SBSR Sitzbelegungserkennung)
+0093BE	Timeout ID 22H (Reserved)
+0093BF	Timeout ID 43H (Reserved)
+0093C0	Coding data checksumm faulty
+0093C1	Coding data faulty
+0093C2	Pre-Drive-Check_3 : to few telegrams
+0093C3	Pre-Drive-Check_3 : Data error in telegrams
+0093C4	Pre-Drive-Check_3 : Transfer error
+0093C5	unplausible crash severity
+0093C6	Error in alarm path
+0093C7	Module deactivated: 1 (SBSL)
+0093C8	Module deactivated: 2 (SBSR)
+0093C9	Module deactivated: 3 (STVL)
+0093CA	Module deactivated: 4 (STVR)
+0093CB	Module deactivated: 5 (not used)
+0093CC	Module deactivated: 6 (not used)
+0093CD	Reserved
+0093CE	Reserved
+0093CF	Reserved
+0093D0	Reserved
+0093D1	Reserved
+0093D2	Reserved
+0093D3	Reserved
+0093D4	Reserved
+0093D5	Reserved
+0093D6	Reserved
+0093D7	Reserved
+0093D8	Reserved
+0093D9	PLL-Error
+0093DB	Step up Converter defective
+0093DC	Algorithm-Parameter inconsistent
+0093DD	EAM-Parameter inconsistent
+0093DE	Detonation activated
+0093DF	Error Acceleration sensor x: Offset to big
+0093E0	Error Acceleration sensor x: Self check value to few
+0093E1	Error Acceleration sensor x: Self check value to big
+0093E2	Hall switch Short circuit
+0093E3	Hall switch unplausible value
+0093E4	Hall switch Interruption
+0093E5	HWL Short circuit to ground
+0093E6	HWL Interruption
+0093E7	Under voltage detected
+0093E8	COP-Watchdog faulty
+0093E9	Cl30 over voltage
+0093EA	HWL Short circuit to Ubatt
+0093EB	UpFront-Parameter inconsistent
+0093EC	Acceleration sensor y Offset to big
+0093ED	Acceleration sensor y Self check value to few
+0093EE	Acceleration sensor y Self check value to big
+0093EF	Status Passenger airbag Communication unplausible
+0093F0	Error while switch off passenger airbag
+0093F1	Status Passenger airbag Response driver side (no consistence RL/LL)
+0093F2	Key switch change of status during driving cycle
+0093F3	coding data key wrong
+0093F4	Stack Overflow
+0093F5	Coding not complete
+0093FF	UpFront-Sensor left: wrong identification
+009400	UpFront-Sensor right: wrong identification
+009401	PAS-Interface not working
+009402	UpFront-Sensor left not working
+009403	UpFront-Sensor right not working

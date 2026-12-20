@@ -1,0 +1,14 @@
+00A9A8	Interner Speicherfehler (Error_Memory_Failure).
+00A9A9	Cradle Key blockiert (Error_Stuck_Cradle_Key).
+00A9AA	Fehler beim initialisieren von Bluetooth (Error_Bluetooth_Failure).
+00A9AB	Bluetooth-Antenne nicht angeschlossen oder defekt (Error_Bluetooth_Antenna_Fault).
+00A9AC	Uberspannung am Steuergerat gemessen ( Error_Battey_Voltage_Fault).
+00A9AD	Ubertemeratur am FOT aufgetretten (Error_FOT_Temperature_Fault).
+00A9AE	Selbsttest wahrend Startup fehlgeschlagen (Error_Failed_Power_On_Self_Test).
+00A9AF	Prozessor defekt (Error_DSP_Failure).
+00DE4D	MOST Bus konnte nicht geweckt werden (Error_Wakeup_Failed)
+00DE4E	Obwohl Shutdown (Execute) geschickt wurde, ging das Licht nicht aus (Error_Light_Not_Off)
+00DE50	Ringbruchdiagnose wurde durchgefuehrt (Error_Ring_Diagnose)
+00DE51	Lange und/oder haeufige Unlocks (Error_Unlock_Long)
+00DE52	Ein Device hat sich wegen Uebertemperatur abgeschaltet (Error_Temp_Shutdown)
+00FFFF	unbekannter Fehlerort

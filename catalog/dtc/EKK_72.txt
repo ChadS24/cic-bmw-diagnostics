@@ -1,0 +1,30 @@
+00A9C8	Hochspannung Unterspannung
+00A9C9	Hochspannung Uberspannung
+00A9CA	Hochspannung ausserhalb Toleranz
+00A9CB	Inverter Temperatur unzulassig
+00A9CC	Fehler Temperatursensor
+00A9CD	Leistungsausgang Kurzschluss
+00A9CE	Leistungsausgang Unterbrechung
+00A9CF	Fehler Sensor Ausgangsstrom
+00A9D1	Uberlast
+00A9D2	Interner Kommunikationsfehler CRC
+00A9D3	Interner Kommunikationsfehler
+00A9D4	Hochlauf gestort
+00A9D5	Uberdruck Kuhlmittel
+00A9D6	Uberspannung 12 Volt Versorgung
+00A9D7	Unterspannung 12 Volt Versorgung
+00A9D8	ECU Selbsttest
+00A9D9	Unterdruck Kuhlmittel
+00A9DA	Funktionseinschrankung wegen Begrenzung Motorstrom - temporare Situation - Kompressor Tausch nicht erforderlich!
+00A9DB	Funktionseinschrankung wegen Spannungsbegrenzung - temporare Situation - Kompressor Tausch nicht erforderlich!
+00A9DC	Funktionseinschrankung wegen Ubertemperatur Inverter - temporare Situation - Kompressor Tausch nicht erforderlich!
+00A9DD	Funktionseinschrankung wegen Leistungsbegrenzung - temporare Situation - Kompressor Tausch nicht erforderlich!
+00DCC4	PT-CAN Bus: Kommunikationsfehler
+00DCC6	Botschaft (ID 310h, Aussentemperatur/Referenzzeit): Zeituberwachung
+00DCC7	Botschaft (ID 29Ch, Freigabe Klimakompressor Elektrisch): Zeituberwachung
+00DCC8	Botschaft (ID 330h, Kilometerstand): Zeituberwachung
+00DCC9	Botschaft (ID 130h, Klemmenstatus): Zeituberwachung
+00DCCA	Botschaft (ID 2D2h, Status Druck Kaltekreislauf): Zeituberwachung
+00DCCC	Botschaft (ID 29Dh, Steuerung Klimakompressor Elektrisch): Zeituberwachung
+00DCCD	Botschaft (ID 2B7h, Status Hochvoltbatterie): Zeituberwachung
+00FFFF	Unbekannter Fehlerort

@@ -1,0 +1,271 @@
+000000	0000 Errorlocation not datet
+0029CC	CDKMD - misfire, several cylinder
+0029CD	CDKMD00 - misfire, cylinder 1
+0029CE	CDKMD07 - misfire, cylinder 2
+0029CF	CDKMD05 - misfire, cylinder 3
+0029D0	CDKMD02 - misfire, cylinder 4
+0029D1	CDKMD01 - misfire, cylinder 5
+0029D2	CDKMD04 - misfire, cylinder 6
+0029D3	CDKMD06 - misfire, cylinder 7
+0029D4	CDKMD03 - misfire, cylinder 8
+0029DD	CDKSWE - Bad way detection
+0029E5	CDKFRAO - mixture adaption, upper speed range
+0029E6	CDKFRAO2 - mixture adaption 2, upper speed range
+0029E7	CDKRKAT - mixture adaption at idle speed per time
+0029E8	CDKRKAT2 - mixture adaption 2 at idle speed per time
+0029E9	CDKRKAZ - mixture adaption at idle speed per ignition
+0029EA	CDKRKAZ2 - mixture adaption 2 at idle speed per ignition
+0029EB	CDKFRST - mixture adaption, deflection
+0029EC	CDKFRST2 - mixture adaption 2, deflection
+0029ED	CDKFRAU - mixture adaption, lower speed range
+0029EE	CDKFRAU2 - mixture adaption 2, lower speed range
+0029EF	CDKFMAS - mixture adaption, total fault
+0029F0	CDKFMAS2 - mixture adaption 2, total fault
+0029F4	CDKKAT - catalyst conversion
+0029F5	CDKKAT2 - Catalyst convertion 2
+0029FE	CDKSLS - Sekundary air system
+002A01	CDKSLV - Sekundary air valve, Mechanics
+002A02	CDKSLVE - Sekundary air valve, Control
+002A03	CDKSLPE - Sekundary air pump relais, Control
+002A05	CDKSLV2 - Sekundary luftventil 2, Mechanics
+002A08	CDKSLS2 - secondary air system 2
+002A12	CDKDMMVE - DMTL-magnetic valve, control
+002A13	CDKDMPME - DMTL-Leckdiagnosepumpe, control
+002A14	CDKDMTK - DMTL, subtlest leakage
+002A15	CDKTESG - DMTL, fine leakage
+002A16	CDKDMTKNM - DMTL, subtlest leakage
+002A17	CDKDMTL - DMTL, system error
+002A18	CDKDHDMTE - DMTL, Heizung: control
+002A19	CDKTEVE - fuel evaporation valve, control
+002A1A	CDKTES - fuel evaporation system, function
+002A1B	CDKCFC - gascap
+002A1C	CDKFST - fuel level, plausibility
+002A1D	CDKFSTP - fuel level, plausibility
+002A1E	CDKFSTSI - fuel level, signal
+002A23	CDKDPMEE - DMTL, leakage diagnostic pump
+002A58	CDKVVTE - Valvetronic, power supply
+002A59	CDKDVFFS - Valvetronic, eccentric shaft sensor: guide
+002A5A	CDKDVFFS2 - Valvetronic, eccentric shaft sensor 2: guide
+002A5B	CDKDVFRS - Valvetronic, eccentric shaft sensor: reference
+002A5C	CDKDVFRS2 - Valvetronic, eccentric shaft sensor 2: reference
+002A5D	CDKDVPLA - Valvetronic, eccentric shaft sensor: plausibility
+002A5E	CDKDVPLA2 - Valvetronic, eccentric shaft sensor 2: plausibility
+002A5F	CDKDVUSE - Valvetronic, eccentric shaft sensor: power supply
+002A60	CDKDVUSE2 - Valvetronic, eccentric shaft sensor 2: power supply
+002A61	CDKDVLRN - Valvetronic, adjustable range
+002A62	CDKDVLRN2 - Valvetronic, adjustable range 2
+002A63	CDKDVSTE - Valvetronic, servo motor: monitoring tightness, rotation direction
+002A64	CDKDVSTE2 - Valvetronic, servo motor 2: monitoring tightness, rotation direction
+002A65	CDKDVFSG - Valvetronic, internal error
+002A66	CDKDVFSG2 - Valvetronic, internal error 2
+002A67	CDKDVEST - Valvetronic, servo motor: control
+002A68	CDKDVEST2 - Valvetronic, servo motor 2: control
+002A69	CDKDVULV - Valvetronic, servo motor: power supply
+002A6A	CDKDVULV2 - Valvetronic, servo motor 2: power supply
+002A6B	CDKDVPMN - Valvetronic, power limitation
+002A6C	CDKDVAN - Valvetronic, position at restart: plausibility
+002A6D	CDKDVOVL - Valvetronic, electric overload protection
+002A6E	CDKDVOVL2 - Valvetronic, electrical overload protection 2
+002A6F	CDKMINHUB - Valvetronic, minimal stroke
+002A80	CDKENWSE - Intake-VANOS, control
+002A81	CDKENWSE2 - Intake-VANOS, Control 2
+002A83	CDKENWS - intake-VANOS
+002A84	CDKENWS2 - Intake-VANOS 2
+002A85	CDKANWSE - outlet-VANOS, control
+002A86	CDKANWSE2 - Outlet-VANOS, Control 2
+002A88	CDKANWS - outlet-VANOS
+002A89	CDKANWS2 - Outlet-VANOS 2
+002B5C	CDKN - crankshaft sensor, signal
+002B5D	CDKBM - crankshaft sensor, plausibility
+002B61	CDKNWKW - crankshaft - camshaft, correlation
+002B62	CDKPH - camshaft sensor, intake
+002B63	CDKPH2 - camshaft sensor, outlet
+002B64	CDKPH3 - camshaft sensor 2, intake
+002B65	CDKPH4 - camshaft sensor 2, outlet
+002B66	CDKPHM - camshaft sensor, master
+002B70	CDKSUE - variable intake system, control
+002B71	CDKDISA - Variable suction system
+002B72	CDKDISAT - variable intake system, temperature warning limit
+002B7F	CDKEGFE - trim throttle valve-air mass sensor
+002B80	CDKLLR - idle running control
+002B84	CDKANSKE - Intake flap, Signal
+002B98	CDKNVRMON - ecu, internal error: RAM backup, plausibility
+002B99	CDKNVRBUP - ecu, internal error: RAM backup
+002B9A	CDKURRAM - ecu, internal error: RAM
+002B9B	CDKURROM - ecu, internal error: ROM
+002B9C	CDKURRST - ecu, internal error: reset
+002B9D	CDKWDA - ecu, internal error: overvoltage
+002BA7	CDKMDB - monitoring engine torque limit
+002BBF	CDKGLFE - Oil control lamp Control
+002BC0	CDKTUMP - Environment temperature sensor, Plausibility
+002BC1	CDKTUME - ambienttemperature sensor, signal
+002C24	CDKLSVV - lambda probe front catalyst, exchanged
+002C31	CDKFTDLA - lambda probe front catalyst, adjustment control
+002C32	CDKFTDLA2 - lambda probe front catalyst 2, adjustment control
+002C37	CDKHELSU - lambda probe front catalyst, heater interconnection
+002C38	CDKHELSU2 - lambda probe front catalyst 2, heater interconnection
+002C39	CDKDYLSU - lambda probe front catalyst, dynamic
+002C3A	CDKDYLSU2 - lambda probe front catalyst 2, dynamic
+002C3B	CDKULSU - lambda probe front catalyst, not plugged
+002C3C	CDKULSU2 - lambda probe front catalyst 2, not plugged
+002C45	CDKLSV - lambda probe front catalyst
+002C46	CDKLSV2 - lambda probe front catalyst 2
+002C47	CDKLSUKS - lambda probe front catalyst, sensor line
+002C48	CDKLSUKS2 - lambda probe front catalyst 2, sensor line
+002C49	CDKPLLSU - lambda probe front catalyst, plausibility
+002C4A	CDKPLLSU2 - lambda probe front catalyst 2, plausibility
+002C4B	CDKICLSU - ecu, internal error: lambda probe divice
+002C4C	CDKICLSU2 - ecu, internal error: lambda probe divice 2
+002C4D	CDKLSUIP - lambda probe front catalyst, pumping electricity line
+002C4E	CDKLSUIP2 - lambda probe front catalyst 2, pumping electricity line
+002C4F	CDKLSUIA - lambda probe front catalyst, alignment line
+002C50	CDKLSUIA2 - lambda probe front catalyst 2, alignment line
+002C51	CDKLSUUN - lambda probe front catalyst, Nernst line
+002C52	CDKLSUUN2 - lambda probe front catalyst 2, Nernst line
+002C53	CDKLSUVM - lambda probe front catalyst, virtuell mass
+002C54	CDKLSUVM2 - lambda probe front catalyst 2, virtuell mass
+002C61	CDKLSVE - lambda probe front catalyst, electrical error
+002C62	CDKLSVE2 - lambda probe front catalyst 2, electrical error
+002C6D	CDKLASH - lambda probe rear catalyst, aging
+002C6E	CDKLASH2 - lambda probe rear catalyst 2, aging
+002C71	CDKLSH - lambda probe rear catalyst
+002C72	CDKLSH2 - lambda probe rear catalyst 2
+002C9C	CDKHSVE - lambda probe heater front catalyst, control
+002C9D	CDKHSVE2 - lambda probe heater front catalyst 2, control
+002C9E	CDKHSHE - lambda probe heater rear catalyst, control
+002C9F	CDKHSHE2 - lambda probe heater rear catalyst 2, control
+002CA0	CDKHSV - lambda probe heater front catalyst
+002CA1	CDKHSV2 - lambda probe heater front catalyst 2
+002CA8	CDKHSH - lambda probe heater rear catalyst, funktion
+002CA9	CDKHSH2 - lambda probe heater rear catalyst 2, funktion
+002CEF	CDKDVEE - throttle valve actuator, control
+002CF0	CDKDVER - throttle valve actuator, control range
+002CF1	CDKDVEL - throttle valve actuator, position monitoring
+002CF8	CDKDK - throttle valve potentiometer
+002CF9	CDKDK1P - throttle valve potentiometer 1
+002CFA	CDKDK2P - throttle valve potentiometer 2
+002CFF	CDKDVEV - throttle valve actuator, amplifier alignment
+002D00	CDKDVEF - throttle valve actuator, spring check closing spring
+002D01	CDKDVEFO - throttle valve actuator, spring check opening spring
+002D02	CDKDVEN - throttle valve actuator, auxiliary air point
+002D03	CDKDVEUB - throttle valve actuator, abort alignment because of environmental condition
+002D04	CDKDVEU - throttle valve actuator, checking lower block
+002D05	CDKDVEUW - throttle valve actuator, abort at UMA relearn
+002D08	CDKDVET - throttle valve actuator, change detection without alignment
+002D0F	CDKLM - airflow sensor, signal
+002D13	CDKHFMR - Luftmassenmesser, rational
+002D19	CDKBWF - gas pedal device, gas pedal sensor
+002D1A	CDKFPP - gas pedal device, gas pedal sensor
+002D1B	CDKFP1P - gas pedal device, gas pedal sensor 1
+002D1C	CDKFP2P - gas pedal device, gas pedal sensor 2
+002D28	CDKDDSS - differential airpressure, intake tube: signal
+002D29	CDKPDDSS - differential airpressure, intake tube: plausibility
+002D6E	CDKUFMV - DME, internal error: monitoring actual torque
+002D6F	CDKUFRLIP - monitoring airflow
+002D70	CDKUFSGA - DME, internal error: monitoring engine functions
+002D71	CDKUFSGB - DME, internal error: monitoring input variable
+002D72	CDKUFSGC - DME, internal error: monitoring hardware
+002D75	CDKUFNC - DME, internal error: monitoring engine speed
+002D76	CDKUFSPSC - DME, internal error: monitoring gas pedal device
+002DB4	CDKMFL - multifunction steering wheel, communication
+002DBF	CDKCACC - CAN, ACC: signal error
+002DCA	CDKCEGS - EGS message missing, timeout
+002DCB	CDKCSSG - CAN, SSG: signal error
+002DCF	CDKCINS - CAN, control panel: signal error
+002DD7	CDKCDSC - DSC message missing, timeout
+002DD8	CDKCAFS - AFS message missing, timeout
+002DD9	CDKCARS - CAN, ARS: signal error
+002DDA	CDKCCAS - CAN, CAS: signal error
+002DDB	CDKCIHKA - CAN, IHKA: signal error
+002DDC	CDKCSZL - Message from SZL is absent
+002DDD	CDKCVVT - Valvetronic message missing
+002DDE	CDKDVCAN - Local-CAN communication
+002DDF	CDKDVCAN2 - Local-CAN communication 2
+002DEB	CDKPMBN - Powermanagement, vehicle electrical system monitoring
+002DEC	CDKPMBATT - Powermanagement, battery monitoring
+002E24	CDKDZKU0 - spark coil cylinder 1
+002E25	CDKDZKU7 - spark coil cylinder 2
+002E26	CDKDZKU5 - spark coil cylinder 3
+002E27	CDKDZKU2 - spark coil cylinder 4
+002E28	CDKDZKU1 - spark coil cylinder 5
+002E29	CDKDZKU4 - spark coil cylinder 6
+002E2A	CDKDZKU6 - spark coil cylinder 7
+002E2B	CDKDZKU3 - spark coil cylinder 8
+002E30	CDKEV1 - injection valve cylinder 1, control
+002E31	CDKEV8 - injection valve cylinder 2, control
+002E32	CDKEV6 - injection valve cylinder 3, control
+002E33	CDKEV3 - injection valve cylinder 4, control
+002E34	CDKEV2 - injection valve cylinder 5, control
+002E35	CDKEV5 - injection valve cylinder 6, control
+002E36	CDKEV7 - injection valve cylinder 7, control
+002E37	CDKEV4 - injection valve cylinder 8, control
+002E68	CDKKS1 - Knocking sensor signal 1
+002E69	CDKKS2 - Knocking sensor signal 2
+002E6A	CDKKS3 - Knocking sensor signal 3
+002E6B	CDKKS4 - Knocking sensor signal 4
+002E72	CDKKRIC - ecu, internal error: knock sensor device
+002E73	CDKKRSPI - ecu, internal error: knock sensor device
+002E8B	CDKDIBS1 - Intelligent Battery sensor, Signal
+002E8C	CDKDIBS2 - Intelligent Battery sensor, Function
+002E8D	CDKDIBS3 - Intelligent Battery sensor, Signal transmission
+002E95	CDKDGENBS - Generator
+002E97	CDKDGEN - Generator
+002E99	CDKDGEN2 - generator 2
+002E9A	CDKDGENB2 - Generator 2, communication
+002E9F	CDKOEZS - Oil status sensor
+002EB8	CDKBSDD0 - BSD message from intelligent battery sensor missing
+002EB9	CDKBSDD1 - BSD message from glow ecu missing
+002EBA	CDKBSDD2 - BSD message from electric coolant pump missing, electronic missing
+002EBB	CDKBSDD3 - BSDmessage from electric coolant pump missing, motor missing
+002EBC	CDKBSDD4 - BSD message from oil sensor missing
+002EBD	CDKBSDD5 - BSD message from generator missing
+002EBE	CDKBSDD6 - BSD message from generator 2 missing
+002EBF	CDKBSDD7 - rate action: BSD message missing
+002EE0	CDKTME - coolant temperature sensor, signal
+002EE1	CDKTMR - coolant temperature sensor, plausibility
+002EEA	CDKTKA - Temperature sensor coolant exhaust, Signal
+002EF4	CDKTHS - engine characteristic map thermostat, Mechanics
+002EF5	CDKETS - engine characteristic map thermostat, Control
+002EFE	CDKMLE - e-fan, control
+002F08	CDKTAE - intake air temperature sensor, signal
+002F09	CDKTAR - intake air temperature sensor, plausibility
+002F0D	CDKGLFE - cooler louver, control, (GLF)
+002F12	CDKKOSE - air-conditioning compressor, control
+002F17	CDKMTOEL - engine oil temperature, temporary to high, EGS-Zwangsschaltung
+002F44	CDKWFS - EWS maipulation prevention
+002F45	CDKDWA - interface EWS-DME
+002F46	CDKWCA - EWS saving changing code
+002F4E	CDKVFZE - vehicle speed, signal
+002F4F	CDKVFZNP - vehicle speed, plausibility
+002F50	CDKVAT - vehicle speed, plausibility
+002F59	CDKSTS - Start automatic, start signal
+002F5A	CDKSTA - Start automatic control
+002F62	CDKBREMS - Brake light switch
+002F67	CDKKUPPL - clutch switch, Signal
+002F6C	CDKAKRE - flue gas damper, control
+002F71	CDKELS - E-Box-fan, control
+002F76	CDKDSU - ambient pressure, signal
+002F77	CDKPUR - ambient pressure, plausibility
+002F78	CDKPUE - DME, internal error: environment pressure sensor
+002F7B	CDKPOELS - oil pressure switch, plausibility
+002F80	CDKCUHR - engine turn off time, plausibility
+002F8A	CDKUB - Battery Voltage
+002F94	CDKKPE - Fuel pump relay, actuation
+002F99	CDKTUM - Environment temperature sensor, Plausibility
+002FA3	CDKCOD - coding is absence
+00CD87	CDKCANA - PT-CAN communication error
+00CD8B	CDKCANB - local CAN communication error
+00CD9B	CDKX315 - telegram monitoring (vehicle mode, 315)
+00CDA1	CDKXC4 - telegram monitoring (stearing angle, C4)
+00CDA2	CDKX3B4 - telegram monitoring (power management battery voltage, 3B4)
+00CDA3	CDKX334 - telegram monitoring (power management charging voltage, 334)
+00CDA7	CDKX3B0 - message (Status reverse gear, 3B0)
+00CDAA	CDKX135 - Message (Status Crash shut off EKP, 135)
+00EA60	CDKCAT - Dummy
+00EA61	CDKCIF - Dummy
+00EA62	CDKPU - Dummy
+00EA63	CDKTA - Dummy
+00EA64	CDKTM - Dummy
+00EA65	CDKVFZ - Dummy
+00EA71	CDKLM - Dummy
+00FFFF	Unknown error location

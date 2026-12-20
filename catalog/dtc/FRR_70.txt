@@ -1,0 +1,55 @@
+005D0C	Energiesparmode - aktiv --- (Transportmodus aktiv)
+005D0D	Steuergerat intern - Conti - EEPROM Fehler
+005D0E	Steuergerat intern - Conti - Walzen Fehler
+005D0F	Steuergerat intern - Conti - Mechanischer Spiegel Fehler > - 10 Grad
+005D10	Steuergerat intern - Conti - Temperaturspiegel Fehler
+005D11	Steuergerat intern - Conti - Powermodul Fehler extern (30 ms)
+005D12	Steuergerat intern - Conti - Powermodul Fehler intern 1 (10 ms 0 Z)
+005D14	Steuergerat intern - Conti - RAM/ROM Fehler
+005D15	Steuergerat intern - Conti - Watchdog Fehler
+005D16	Steuergerat intern - Conti - Start-up Hardware Fehler
+005D17	Steuergerat intern - Conti - Start-up Software Fehler
+005D18	Steuergerat intern - Conti - Produktionsdaten Fehler
+005D19	Steuergerat intern - Conti - Unbekannte HW Version
+005D1A	Codierung - Transaktion gescheitert
+005D1B	Codierung - Signatur fehlerhaft
+005D1C	Codierung - ungueltige Daten
+005D1D	Codierung - Steuergeraet nicht codiert
+005D1E	Codierung - Falsches Fahrzeug
+005D1F	Flash - Loeschen gescheitert
+005D20	Flash - Schreiben gescheitert
+005D21	Flash - Lesen gescheitert
+005D22	Flash - Vergleich gescheitert
+005D24	Diagnosemaster - Warteschlange geloescht
+005D25	Nichtfluchtiger Speicher - Schreiben gescheitert
+005D26	Nichtfluchtiger Speicher - Lesen gescheitert
+005D27	Nichtfluchtiger Speicher - Kontrolle gescheitert
+005D28	Nichtfluchtiger Speicher - Loeschen gescheitert
+005D29	Nichtfluchtiger Speicher - Schreiben gesamt gescheitert
+005D2A	Nichtfluchtiger Speicher - Lesen gesamt gescheitert
+005D2B	Nichtfluchtiger Speicher - Falsche Config-ID
+0065AC	Kalibrierung - nicht durchgefuhrt
+0065AD	Spannungsversorgung - Unterspannung Steuergerat FRR
+0065AE	Spannungsversorgung - Uberspannung Steuergerat FRR
+0065AF	Spannungsversorgung - Unterspannung Fahrzeug
+0065B0	Spannungsversorgung - Uberspannung Fahrzeug
+0065B1	Funktionsfehler - Sensor - Dejustiert
+0065B2	Funktionsfehler - Sensor - Blindheit
+0065B3	Funktionsfehler - Sensor - Temperatur zu hoch
+0065B4	Funktionsfehler - Sensor - Temperatur zu niedrig
+0065B7	Schnittstelle LDM - Unplausible Werte, FRR
+0065B8	Funktionsfehler Sensor - Temporare Radarstorung - Einstrahlung/Interferenz
+00D147	Kommunikationsfehler SF-CAN
+00D154	Signalfehler - Fahrzeug Daten SF-CAN 1,0x 733 - Ungultig / Undefiniert / Alive / Checksumme
+00D156	Signalfehler - Fahrzeug Daten SF-CAN 3,0x 704 - Ungultig / Undefiniert / Alive / Checksumme
+00D157	Signalfehler - Fahrzeug Daten SF-CAN 4, 0x705 - Ungultig / Undefiniert / Alive / Checksumme
+00D158	Signalfehler - Fahrzeug Daten SF-CAN 5, 0x706 - Ungultig / Undefiniert / Alive / Checksumme
+00D159	Signalfehler - Radgeschwindigkeit SF-CAN, 0x707 - Ungultig / Undefiniert / Alive / Checksumme
+00D15A	Botschaftsfehler - Fahrzeug Daten SF-CAN 1, 733 - Timeout
+00D15C	Botschaftsfehler - Fahrzeug Daten SF-CAN 3, 704 - Timeout
+00D15D	Botschaftsfehler - Fahrzeug Daten SF-CAN 4, 705 - Timeout
+00D15E	Botschaftsfehler - Fahrzeug Daten SF-CAN 5, 706 - Timeout
+00D15F	Signalfehler - Status LDM, 0x701 - Ungultig / Undefiniert / Alive / Checksumme
+00D167	Botschaftsfehler - Radgeschwindigkeit SF-CAN, 707 - Timeout
+00D168	Botschaftsfehler - Status LDM, 701 - Timeout
+00FFFF	unbekannter Fehlerort

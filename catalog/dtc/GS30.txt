@@ -1,0 +1,82 @@
+004E20	Proportional Valve Gear Selection EV1
+004E21	Proportional Valve Gear selection EV2
+004E26	Proportional Valve Clutch
+004E8E	Error Shift Lock
+004E90	Solenoid Valve Selector Angle brake
+004E91	Hydraulic pump relay
+004E92	Control of backup light
+004EF4	Sensor shift path
+004EF5	Sensor selector angle
+004EF6	Sensor clutch position
+004EF7	Hydraulic pressure sensor
+004EF8	Engine speed hardwired
+004EF9	Sensor clutch speed
+004EFA	Sensor selector angle: attrition limit reached
+004F6C	Error gear/clutch
+004F6D	Clutch overheating
+004F6E	Hydraulic pressure to low
+004F6F	Error hydraulic pump
+004F72	Error clutch
+004F73	Error gearbox, take out of gear not succecful
+004F74	Error gearbox, unitended take out of gear
+004F75	Error gearbox, take in of gear/shift not succesful or not possible
+004F76	Error clutch, rpm to high
+004FB0	Internal error: ROM
+004FB1	Internal error: EEPROM
+004FB2	Error safety processor
+004FB3	Internal error: RAM
+004FB4	Error main processor: watchdog
+004FB5	Error mainprocessor: AD converter
+004FB6	Error power supply clamp 30
+005014	Battery Voltage
+005016	Sensor voltage supply
+005017	Selector lever current supply
+005018	Ground selector lever
+005019	Ground ecu
+00507E	Analog lines No. 0 selector lever
+00507F	Analog lines No. 1 selector lever
+005080	Analog lines No. 2 selector lever
+005081	Analog lines No. 3 selector lever
+005082	Steering wheel switch
+005083	Digital line selector lever
+005084	Hall sensor selector lever single error
+005085	Hall sensor selector lever multiple error
+005086	Starter enable faulty
+0050DE	Double error engine speed signal
+005140	DME CAN timeout
+005141	ASC/DSC CAN timeout
+005142	Instrument CAN timeout
+0051A5	CAN engine torque
+0051A7	CAN engine speed
+0051A8	CAN accelerator value
+0051A9	CAN engine temperature (cooling water)
+0051AD	Wheel speed
+0051AE	CAN brake light switch
+0051B0	wheel speed front axle
+0051B1	Wheel speed rear axle
+0051B2	CAN virtual accelerator value
+0051B3	CAN engine oil temperature
+0051B4	CAN outside temperature
+0051B5	Brake signal incositant with wired signal
+0051B6	CAN error engine interrupt
+0051B7	CAN Signal steering wheel paddels invalid
+0051B8	CAN Signal status DSC invalid
+0051B9	CAN Signal ACC torque requirement invalid
+0051BA	CAN Signal door switch invalid
+0051BB	CAN Signal status KL_15 invalid
+0051BC	CAN Signal sport-switch invalid
+00CF07	Error CAN Controller
+00CF14	CAN messagge from DME: Drehmoment 1
+00CF15	CAN messagge from DME: Drehmoment 2
+00CF16	CAN messagge from DME: Drehmoment 3
+00CF17	CAN messagge from DME: engine data
+00CF19	CAN messagge from DSC: wheel speed PT-CAN
+00CF1A	CAN messagge from DSC: Status DSC PT-CAN
+00CF1C	CAN messagge from DSC: torsional moment requirement
+00CF20	CAN messagge from CAS: central lock and flap status
+00CF21	CAN messagge from instrument: outside temperatur relativ time
+00CF26	CAN messagge from Active Cruise-Control (ACC): torsional moment requirement
+00CF27	CAN messagge from Switch cluster steering column (SZL): use of gear mode switch
+00CF29	CAN messagge from trailer module: Status trailer
+00CF2A	CAN messagge from middle console center switch (SZM): vehicle mode
+00FFFF	Unknown error location

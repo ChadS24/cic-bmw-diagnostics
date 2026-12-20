@@ -1,0 +1,50 @@
+00A928	Kamera Strommessung ausserhalb Bereich
+00A929	Kamera Spannungsmessung ausserhalb Bereich
+00A92B	Steuergeraet: Interner Fehler
+00A92C	Kamera EEPROM Kommunikationsfehler
+00A92D	Kamera: nicht kalibriert
+00A92F	Aktuator Lenkrad defekt
+00A931	Kamera Empfindlichkeitsanderung
+00A932	CAM: SPC failed
+00A933	ECU: VIN_INCORRECT
+00A934	Steuergerat Checksummenfehler
+00A936	Steuergeraet: Klemmenspannung ausserhalb Bereich
+00A937	Kamera: Gierwinkel ausserhalb Bereich
+00A938	Kamera: Nickwinkel ausserhalb Bereich
+00A939	Kamera: Rollwinkel ausserhalb Bereich
+00A93A	Steuergeraet: Interne Spannungen ausserhalb Bereich
+00A93B	Kamera: Imager Defekt
+00A93C	LVDS Kommunikationsfehler
+00A93D	Kamera EEPROM Checksummenfehler
+00A93E	Energiesparmode aktiv
+00E047	PT-CAN BUS OFF
+00E054	Nachrichtenfehler(130h, Klemmenstatus)
+00E055	Nachrichtenfehler(19Eh, Status DSC))
+00E056	Nachrichtenfehler(1A0h, Geschwindigkeit)
+00E057	Nachrichtenfehler(1B4h, Status Kombi)
+00E058	Nachrichtenfehler(1D6h, Bedienung Taster Audio/Telefon)
+00E059	Nachrichtenfehler(1EEh, Bedienung Lenkstock)
+00E05A	Nachrichtenfehler(1F6h, Blinken)
+00E05B	Nachrichtenfehler (C8h, Lenkradwinkel oben)
+00E05C	Nachrichtenfehler(21Ah, Lampenzustand)
+00E05D	Nachrichtenfehler(226h, Regensensor Wischergeschwindigkeit)
+00E05E	Nachrichtenfehler(252h, Wischerstatus)
+00E05F	Nachrichtenfehler(278h, Navigationsgraph)
+00E060	Nachrichtenfehler(27Ah, Synchronisation Navigationsgraph)
+00E061	Nachrichtenfehler(2A6h, Bedienung Wischertaster)
+00E062	Nachrichtenfehler(2E4h, Status Anhaenger)
+00E063	Nachrichtenfehler(2F8h, Uhrzeit / Datum)
+00E064	Nachrichtenfehler(310h, Aussentemperatur / Relativzeit)
+00E065	Nachrichtenfehler(314h, Status Fahrlicht)
+00E066	Nachrichtenfehler(330h, Kilometerstand / Reichweite)
+00E067	Nachrichtenfehler(347h, Status Koordination Vibration Lenkrad)
+00E068	Nachrichtenfehler(348h, Uebereinstimmung Navigationsgraph)
+00E069	Nachrichtenfehler(34Ch, Navigation GPS2)
+00E06A	Nachrichtenfehler(34Eh, Navigation System Information)
+00E06B	Nachrichtenfehler(380h, Fahrgestellnummer)
+00E06C	Nachrichtenfehler(36Ah, Status Fernlicht Assistenz)
+00E06D	Nachrichtenfehler(3B0h, Status Gang Rueckwaerts)
+00E06E	Nachrichtenfehler(3CCh, Navigationsgraph Geschwindigkeit)
+00E06F	Nachrichtenfehler(3F7h, Navigationsgraph Fahrspur)
+00E070	Nachrichtenfehler(2F7h, Einheiten)
+00FFFF	unbekannter Fehlerort

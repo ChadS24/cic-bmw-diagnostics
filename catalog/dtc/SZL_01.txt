@@ -1,0 +1,80 @@
+020200	Energiesparmode aktiv
+02FF02	DM_TEST_APPL
+030360	Hands OFF Detection (HOD) (LIN): Versorgungsspannung
+030361	Hands OFF Detection (HOD) (LIN): Steuergerat defekt
+030362	Hands OFF Detection (HOD) (LIN): Sensormatte defekt
+030364	Hands OFF Detection (HOD) (LIN): fehlender LIN-Slave
+030365	Hands OFF Detection (HOD) (LIN): unerwarteter LIN-Slave
+030410	Multifunktions-Lenkrad (MFL): fehlender LIN-Slave
+030411	Multifunktions-Lenkrad (MFL): falsche Variante
+030490	Lenkradelektronik (LRE) (LIN): fehlender LIN-Slave
+030491	Lenkradelektronik (LRE) (LIN): falsche Variante
+030492	Lenkradelektronik (LRE) (LIN): unerwarteter LIN-Slave
+803400	Lenkstock Blinker/Fernlicht, Taster Bordcomputer: Taster haengt
+803401	Lenkstock Blinker/Fernlicht, Redundanzleitung zu Fussraummodul: Leitungsbruch
+803402	Lenkstock Blinker/Fernlicht: Taster haengt
+803403	Lenkstock Blinker/Fernlicht: Taster unplausibel
+803404	Hupe Schalter haengt
+803405	Interner Steuergeraetefehler
+803406	Lenkradheizungsschalter (LHZ) haengt
+803407	Elektrische Lenksaulenverstellung (ELSV), Leitung zum Taster: Kurzschluss nach Plus oder Leitungsbruch
+803408	Elektrische Lenksaulenverstellung (ELSV), Leitung zum Taster: Kurzschluss nach Masse
+80340A	Elektrische Lenksaulenverstellung (ELSV): Taster hangt
+80340B	Lenkwinkelsensor: Lenkradwinkel uber maximal zulassigem Wert
+80340C	Lenkwinkelsensor: Lenkradwinkelgeschwindigkeit uber maximal zulassigem Wert
+80340D	Lenkwinkelsensor: nicht abgeglichen
+80340E	Lenkwinkelsensor: defekt
+803422	Lenkstock Wischer, Intervall-Randel: Leitungsbruch
+803423	Lenkstock Wischer, Intervall-Randel: unplausibel
+803424	Lenkstock Wischer: axialer Taster (Regensensor) hangt
+803425	Lenkstock Wischer: Lenkstock hangt
+803426	Lenkstock Wischer: Signal unplausibel
+803427	Ueberspannung LIN
+803428	Unterspannung LIN
+803429	Wakeupschaltung (15WUP) Kurzschluss nach Masse
+80342A	Wakeupschaltung (15WUP) unplausibel
+80342B	Schaltwippen (SMG), Analogport: Kurzschluss nach Masse
+80342C	Schaltwippen (SMG), Analogport: Kurzschluss nach Plus oder Leitungsbruch
+80342D	Schaltwippen (SMG): Wippe hangt
+803430	LIN Master KL30b Stromversorgung LIN Slaves Kurzschluss nach Masse
+803431	LIN Master KL30b Stromversorgung LIN Slaves Kurzschluss nach Plus
+803433	Ueberspannung SZL
+803434	Unterspannung SZL
+803435	Ruhmestrom SZL zu hoch
+803437	Lenkstock Blinker/Fernlicht, Taster Fernlichtassistent: Taster haengt
+803440	Steuergerat ist nicht codiert
+803441	Fehler wahrend der Codierdaten-Transaktion aufgetreten
+803442	Signatur uber Nettocodierdaten ist ungultig
+803443	Steuergerat ist nicht fur das Fahrzeug codiert, in welchem es verbaut ist
+803444	Die wahrend einer Codierdaten-Transaktion gesendeten Daten sind unplausibel
+C98401	FlexRay Botschaft (CTR_VIB_STW): Alive-Zaehler-Fehler
+C98402	FlexRay Botschaft (CTR_VIB_STW): Ausfall
+C98403	FlexRay Botschaft (CTR_VIB_STW): Pruefsummen-Fehler
+C9841F	FlexRay physical bus error on BUS
+C98420	FlexRay controller error on BUS
+C98421	FlexRay Botschaft (DISP_DRASY): Ausfall
+C98BFF	DM_TEST_COM
+C98C00	K_LIN_11 Botschaft (ST_STW_LIN): Pruefsummen-Fehler
+C98C01	K_LIN_11 Botschaft (ST_STW_LIN): Alive-Zaehler-Fehler
+C98C02	K_LIN_11 Botschaft (ST_STW_LIN): Ausfall
+C98C03	K_LIN_11 Botschaft (ERR_ST_LRE_LIN): Ausfall
+C98C04	K_LIN_11 Botschaft (ST_LRE_LIN): Ausfall
+C9AC00	K_LIN_11 Signal Fehler_Status_Leistungsversorgung_Vibration_Lenkrad_LIN: Aktuator nicht Angeschlossen
+C9AC01	K_LIN_11 Signal Fehler_Status_Intern_Lenkrad_LIN: interner Fehler MFL Slave
+C9AC02	K_LIN_11 Signal Fehler_Status_Ubertemperatur_Vibration_Lenkrad_LIN: Ubertemperatur
+C9AC03	K_LIN_11 Signal Fehler_Status_Uberstrom_Vibration_Lenkrad_LIN: Uberstrom
+C9AC04	K_LIN_11 Signal Fehler_Status_Spannung_Vibration_Lenkrad_LIN: Versorgungsspannung fehlerhaft
+C9AC05	K_LIN_11 Signal Fehler_Status_Blockierung_Vibration_Lenkrad_LIN : Aktuator blockiert
+C9AC06	K_LIN_11 Signal Fehler_Status_Leistungsversorgung_Vibration_Lenkrad_LIN: Aktuator Kurzschluss
+C9AC07	K_LIN_11 Signal Fehler_Status_Intern_LRE_LIN: Interner Fehler
+C9AC08	K_LIN_11 Signal Fehler_Status_Kurzschluss_Lenkradheizung_LIN: Lenkradheizung Kurzschluss
+C9AC09	K_LIN_11 Signal Fehler_Status_Kontakt_NTC_Lenkradheizung_LIN: Temperatur-Fuehler unterbrochen
+C9AC0A	K_LIN_11 Signal Fehler_Status_Unterspannung_Lenkradheizung_LIN: Unterspannung
+C9AC0B	K_LIN_11 Signal Fehler_Status_Ueberspannung_Lenkradheizung_LIN: Ueberspannung
+C9AC0C	K_LIN_11 Signal Fehler_Status_Last_Lenkradheizung_LIN: Lenkradheizung unterbrochen
+C9AC0D	K_LIN_11 Signal Fehler_Status_Lenkrad_LIN: MFL Schalterblock links defekt
+C9AC0E	K_LIN_11 Signal Fehler_Status_Lenkrad_LIN: MFL Schalterblock rechts defekt
+C9AC0F	K_LIN_11 Signal Fehler_Status_Lenkrad_LIN: MFL Tipprandel Widerspruch
+C9AC10	K_LIN_11 Signal Fehler_Status_Lenkrad_LIN: MFL Randel Widerspruch
+C9AC11	K_LIN_11 Signal Fehler_Status_Lenkrad_LIN: MFL Wippe Widerspruch
+FFFFFF	unbekannter Fehlerort

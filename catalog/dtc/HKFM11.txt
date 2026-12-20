@@ -1,0 +1,80 @@
+020D00	Energiesparmode aktiv
+02FF0D	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
+801701	Interner Steuergeratefehler
+801703	HKL: Unterspannung erkannt
+801704	HKL: Uberspannung erkannt
+801706	HKL Spielschutz aktiv
+801707	HKL-Motor links: Kurzschluss nach Plus
+801708	HKL-Motor links: Kurzschluss nach Minus oder KL30 Sicherung defekt
+801709	HKL-Motor links: Unterbrechung
+801710	HKL-Motor rechts: Kurzschluss nach Plus
+801711	HKL-Motor rechts: Kurzschluss nach Minus oder KL30 Sicherung defekt
+801712	HKL-Motor rechts: Unterbrechung
+801713	HKL-Hallsensor 1 links: Kurzschluss nach Minus oder Unterbrechung
+801714	HKL-Hallsensor 1 links: Kurzschluss nach Plus
+801715	HKL-Hallsensor 2 links: Kurzschluss nach Minus oder Unterbrechung
+801716	HKL-Hallsensor 2 links: Kurzschluss nach Plus
+801717	HKL-Hallsensor 1 rechts: Kurzschluss nach Minus oder Unterbrechung
+801718	HKL-Hallsensor 1 rechts: Kurzschluss nach Plus
+801719	HKL-Hallsensor 2 rechts: Kurzschluss nach Minus oder Unterbrechung
+801720	HKL-Hallsensor 2 rechts: Kurzschluss nach Plus
+801721	HKL: Temperatur ausserhalb Betriebsbereich
+801722	Fahrzeugeschwindigkeit ungultig
+801723	Taster Weiterfahrt: Taste klemmt
+801724	Fahrzeuggeschwindigkeit bei Betatigung grosser Null
+801727	LARA: Uberspannung erkannt
+801728	LARA: Temperatur ausserhalb Betriebsbereich
+801729	LARA: Unterspannung erkannt
+801730	HKL-Sensorversorgungsspannung Hallsensor
+801732	HKL-Elektrisches Offnen der Heckklappe nach Abschaltung nicht moglich
+801740	LARA Hallsensor 1: Kurzschluss nach Minus oder Unterbrechung
+801741	LARA Hallsensor 1: Kurzschluss nach Plus
+801742	LARA-Motor: Kurzschluss nach Minus
+801743	LARA-Motor: Kurzschluss nach Plus
+801744	LARA-Motor: Unterbrechung
+801745	LARA Hallsensor 2: Kurzschluss nach Minus oder Unterbrechung
+801746	LARA Hallsensor 2: Kurzschluss nach Plus
+801747	LARA: Spielschutz aktiv
+801749	LARA-Sensorversorgungsspannung Hallsensor
+801750	Betatigung wahrend Motorstart
+801751	ASP Hall Sensor fur obere Spoiler Position: Kurzschluss nach Minus oder Unterbrechung
+801752	ASP Hall Sensor fur obere Spoiler Position: Kurzschluss nach Plus
+801753	ASP Hall Sensor fur obere Spoiler Position: Signal unbekannt
+801754	ASP Hall Sensor fur Spoiler-Motor: Kurzschluss nach Minus oder Unterbrechung
+801755	ASP Hall Sensor fur Spoiler-Motor: Kurzschluss nach Plus
+801756	ASP Motor: Kurzschluss nach Minus
+801757	ASP Motor: Kurzschluss nach Plus
+801758	ASP Motor: Unterbrechung
+801759	ASP Heckspoiler Reinigungstaster klemmt
+80175A	ASP Untere Endlage Sensor Signal unplausibel
+80175B	ASP Spielschutz aktiv
+80175C	ASP Heckspoiler Reinigungstaster-LED Kurzschluss nach Minus
+80175D	ASP Heckspoiler Reinigungstaster-LED hat Kurzschluss nach Plus
+80175E	ASP Motor: Kurzschluss Motorklemmen
+80175F	HKFM Buzzer: Kurzschluss nach Minus
+801760	HKFM Buzzer: Kurzschluss nach Plus
+801761	ASP Obere Endlage Sensor Signal unplausibel
+801771	Codierung: Steuergerat ist nicht codiert
+801772	Codierung: Fehler bei Codierung aufgetreten
+801773	Codierung: Signatur fur Daten ungultig
+801774	Codierung: Codierung passt nicht zum Fahrzeug
+801775	Codierung: Unplausible Daten wahrend Transaktion
+CC4468	BODY-CAN Control Module Bus OFF
+CC4BFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
+CC5401	Klemmenstatus ungultig(12Fh, ST_KL)
+CC5402	Innenraumtaster ungultig(2A0h, OP_PUBU_BTL_FTWL_DR)
+CC5403	Taster Heckklappe aussen und innen ungultig(ECh, OP_PUBU_DHD_BTL_LCL)
+CC5404	Taster Fernbedienung ungultig(23Ah, STAT_FUNKSCHLUESSEL)
+CC5405	Softcloseautomatik ungultig(ECh, ST_CT_SCA_LCL)
+CC5406	Centerlocktaster ungultig(F0h,OP_PUBU_BTL_CLSY_SAF)
+CC5407	CRC fur Fahrzeugsgeschwindigkeit-Signal defekt(1A1h, CRC_V_VEH)
+CC5408	Alive Counter fur Fahrzeugsgeschwindigkeit-Signal defekt (1A1h, ALIV_V_VEH)
+CC5409	Timeout Fahrzeugsgeschwindigkeit-Signal(1A1h, V_VEH_COG)
+CC540A	Qualifier fur Fahrzeugsgeschwindigkeit-Signal unplausibel(1A1h, QU_V_VEH_COG)
+CC540B	Alive Counter fur Daten Antriebsstrang Signal defekt (3F9h, ALIV_DT_PT_2)
+CC540C	CRC fur Daten Antriebsstrang Signal defekt (3F9h, CRC_DT_PT_2)
+CC540D	Timeout Daten Antriebsstrang Signal (3F9h, DT_PT_2)
+CC540E	Alive Counter fur Klemmen-Signal defekt (12Fh, ALIV_COU_KL)
+CC540F	CRC fur Klemmen-Signal defekt (12Fh, CRC_KL)
+CC5410	Timeout Klemmen-Signal (12Fh, KLEMMEN)
+FFFFFF	unbekannter Fehlerort

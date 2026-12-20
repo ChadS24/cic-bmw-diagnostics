@@ -1,0 +1,456 @@
+010219	HCP: Drehzahl Verbrennungsmotor kurzzeitig hoher als zulassig.
+010506	HCP: Leerlaufregelsystem. Drehzahl zu niedrig
+010507	HCP: Leerlaufregelsystem. Drehzahl zu hoch
+010562	HCP: Batterie Unterspannung erkannt
+010563	HCP: Batterie Uberspannung erkannt
+01061A	HCP: Ruckmeldung der Momente vom Bremssteuergerat (SBA) via CAN Bus HCP unplausibel
+01061B	HCP: Unplausibilitat Drehhmoment Fahranforderung mit HCP-intern berechnetem Moment.
+0107A3	HCP: Getriebe. Kupplung C1 im stufenlosen Getriebesystem unberechtigt geschlossen in Betriebsart EVT2
+0107A5	HCP: Getriebe. Kupplung C2 im stufenlosen Getriebesystem unberechtigt geschlossen in Betriebsart EVT1
+0107A7	HCP: Getriebe. Kupplung C3 im stufenlosen Getriebesystem unberechtigt geschlossen in Betriebsart EVT2
+0107A9	HCP: Getriebe. Kupplung C4 im stufenlosen Getriebesystem unberechtigt geschlossen in Betriebsart EVT2
+010A02	HIM: Kuhlkreislauf PEB, Temperatursensor Kuhlmittelaustritt, Kurzschluss nach Masse
+010A03	HIM: Kuhlkreislauf PEB, Temperatursensor Kuhlmittelaustritt, Kurzschluss nach Plus
+010A0C	BPCM: Hochvoltkontaktuberwachung (High Voltage Interlock Loop), Kurzschluss nach Masse oder Leitungsunterbrechung
+010A0D	BPCM: Hochvoltkontaktuberwachung (High Voltage Interlock Loop), Kurzschluss nach Plus
+010A1B	MCPB: PEB-interner Steuergeratefehler Prozessorhardware. Abschaltung der Elektromaschinen
+010A1C	MCPA: PEB-interner Steuergeratefehler Prozessorhardware. Abschaltung der Elektromaschinen
+010A1F	BPCM: Steuergerat interner Hardwarefehler (Mikroprozessor)
+010A2A	MCPB: Temperatursensor Getriebeinterne Elektromaschine 1 Leitungsunterbrechung oder Untertemperatur
+010A2B	MCPB: Signal Temperatursensor Getriebeinterne Elektromaschine 1 unplausibel/ ausserhalb zulassiger Bereich
+010A2C	MCPB: Temperatursensor Getriebeinterne Elektromaschine 1 Kurzschluss nach Masse oder Ubertemperatur.
+010A2F	MCPB: Getriebeinterne Elektromaschine 1 Uberhitzungsfehler
+010A30	MCPA: Temperatursensor Getriebeinterne Elektromaschine 2 Leitungsunterbrechung oder Untertemperatur
+010A31	MCPA: Signal Temperatursensor Getriebeinterne Elektromaschine 2 unplausibel/ ausserhalb zulassiger Bereich
+010A32	MCPA: Temperatursensor Getriebeinterne Elektromaschine 2 Kurzschluss nach Masse oder Ubertemperatur.
+010A35	MCPA: Getriebeinterne Elektromaschine 2 Uberhitzungsfehler
+010A3F	MCPB: Getriebeinterne Elektromaschine 1 Verlust/ Storung Positionssignal Resolver. Abschaltung der Elektromaschinen
+010A40	MCPB: Getriebeinterne Elektromaschine 1 Resolver Toleranzuberschreitung Positionssignal
+010A44	MCPB: Getriebeinterne Elektromaschine 1 Uberdrehzahl des Resolvers. Abschaltung der Elektromaschinen
+010A45	MCPA: Getriebeinterne Elektromaschine 2 Verlust/ Storung Positionssignal Resolver. Abschaltung der Elektromaschinen
+010A46	MCPA: Getriebeinterne Elektromaschine 2 Resolver Toleranzuberschreitung Positionssignal
+010A4A	MCPA: Getriebeinterne Elektromaschine 2 Uberdrehzahl des Resolvers. Abschaltung der Elektromaschinen
+010A7D	HCP: Ladezustand Hochvoltbatterie niedrig.
+010A7E	HCP: Hochvoltbatterie Ubertemperatur erkannt
+010A80	BPCM: Hochvoltbatterie defekt, Innenwiderstand uber Schwellenwert
+010A93	MCPA: PEB-interner Kuhlkreislauf Fehler Kuhlmittelfluss
+010A95	BPCM: Hochvoltbatterie Sicherung defekt
+010A9C	BPCM:Temperatursensor 1, Wert unplausibel
+010A9D	BPCM:Temperatursensor 1, Wert unter Sollwert
+010A9E	BPCM:Temperatursensor 1, Wert uber Sollwert
+010AA6	BPCM: Isolationsuberwachung Fehler
+010ABB	BPCM: interne Spannungsmessung, Wert unplausibel
+010ABC	BPCM: interne Spannungsmessung, Wert unter Sollwert
+010ABD	BPCM: interne Spannungsmessung, Wert uber Sollwert
+010AC0	BPCM: interne Strommessung, Wert unplausibel
+010AC1	BPCM: interne Strommessung, Wert unter Sollwert
+010AC2	BPCM: interne Strommessung, Wert uber Sollwert
+010AC6	BPCM:Temperatursensor 2, Wert unplausibel
+010AC7	BPCM:Temperatursensor 2, Wert unter Sollwert
+010AC8	BPCM:Temperatursensor 2, Wert uber Sollwert
+010ACB	BPCM:Temperatursensor 3, Wert unplausibel
+010ACC	BPCM:Temperatursensor 3, Wert unter Sollwert
+010ACD	BPCM:Temperatursensor 3, Wert uber Sollwert
+010ADC	BPCM: Hochvoltbatterie Pluspol Schutz, 12-V-Treiber, Kurzschluss nach 12-V-Versorgung
+010AE0	BPCM: Hochvoltbatterie Minuspol Schutz, 12-V-Treiber, Kurzschluss nach 12-V-Versorgung
+010AE7	BPCM: Hochvoltbatterie Vorbelastung Schutz, 12-V-Treiber, Kurzschluss nach 12-V-Versorgung
+010AE9	BPCM:Temperatursensor 4, Wert unplausibel
+010AEA	BPCM:Temperatursensor 4, Wert unter Sollwert
+010AEB	BPCM:Temperatursensor 4, Wert uber Sollwert
+010AEE	MCPA: PEB-interner Inverter Phase U Leistungstransistor Temperatur Bereichsunter-/ uberschreitung
+010AEF	MCPA: PEB-interner Inverter Phase U Leistungstransistor Temperatursensor Kurzschluss nach Masse
+010AF0	MCPA: PEB-interner Inverter Phase U Leistungstransistor Temperatursensor Kurzschluss nach Plus oder Leitungsunterbrechung
+010AF3	MCPB: PEB-interner Inverter Phase U Leistungstransistor Temperatur Bereichsunter-/ uberschreitung
+010AF4	MCPB: PEB-interner Inverter Phase U Leistungstransistor Temperatursensor Kurzschluss nach Masse
+010AF5	MCPB: PEB-interner Inverter Phase U Leistungstransistor Temperatursensor Kurzschluss nach Plus oder Leitungsunterbrechung
+010AFA	BPCM: Hochvoltbatterie, Unterspannung
+010AFB	BPCM: Hochvoltbatterie, Uberspannung
+010B0A	EMPI: Spannungsversorgung (14V) Spannung zu niedrig.
+010B0B	EMPI: Spannungsversorgung (14V) Spannung zu hoch.
+010B0D	EMPI: PEB-interner Steuergeratefehler Inverter Hardware oder Treiberlogik defekt.
+010B15	BPCM: externe Spannungsmessung, Wert unplausibel
+010B16	BPCM: externe Spannungsmessung, Wert unter Sollwert
+010B17	BPCM: externe Spannungsmessung, Wert uber Sollwert
+010B3C	BPCM: Hochvoltbatterie Zellenblock 1, Spannungswert unplausibel
+010B3D	BPCM: Hochvoltbatterie Zellenblock 1, Spannungswert unter Sollwert
+010B3E	BPCM: Hochvoltbatterie Zellenblock 1, Spannungswert uber Sollwert
+010B41	BPCM: Hochvoltbatterie Zellenblock 2, Spannungswert unplausibel
+010B42	BPCM: Hochvoltbatterie Zellenblock 2, Spannungswert unter Sollwert
+010B43	BPCM: Hochvoltbatterie Zellenblock 2, Spannungswert uber Sollwert
+010B46	BPCM: Hochvoltbatterie Zellenblock 3, Spannungswert unplausibel
+010B47	BPCM: Hochvoltbatterie Zellenblock 3, Spannungswert unter Sollwert
+010B48	BPCM: Hochvoltbatterie Zellenblock 3, Spannungswert uber Sollwert
+010B4B	BPCM: Hochvoltbatterie Zellenblock 4, Spannungswert unplausibel
+010B4C	BPCM: Hochvoltbatterie Zellenblock 4, Spannungswert unter Sollwert
+010B4D	BPCM: Hochvoltbatterie Zellenblock 4, Spannungswert uber Sollwert
+010B50	BPCM: Hochvoltbatterie Zellenblock 5, Spannungswert unplausibel
+010B51	BPCM: Hochvoltbatterie Zellenblock 5, Spannungswert unter Sollwert
+010B52	BPCM: Hochvoltbatterie Zellenblock 5, Spannungswert uber Sollwert
+010B55	BPCM: Hochvoltbatterie Zellenblock 6, Spannungswert unplausibel
+010B56	BPCM: Hochvoltbatterie Zellenblock 6, Spannungswert unter Sollwert
+010B57	BPCM: Hochvoltbatterie Zellenblock 6, Spannungswert uber Sollwert
+010B5A	BPCM: Hochvoltbatterie Zellenblock 7, Spannungswert unplausibel
+010B5B	BPCM: Hochvoltbatterie Zellenblock 7, Spannungswert unter Sollwert
+010B5C	BPCM: Hochvoltbatterie Zellenblock 7, Spannungswert uber Sollwert
+010B5F	BPCM: Hochvoltbatterie Zellenblock 8, Spannungswert unplausibel
+010B60	BPCM: Hochvoltbatterie Zellenblock 8, Spannungswert unter Sollwert
+010B61	BPCM: Hochvoltbatterie Zellenblock 8, Spannungswert uber Sollwert
+010B64	BPCM: Hochvoltbatterie Zellenblock 9, Spannungswert unplausibel
+010B65	BPCM: Hochvoltbatterie Zellenblock 9, Spannungswert unter Sollwert
+010B66	BPCM: Hochvoltbatterie Zellenblock 9, Spannungswert uber Sollwert
+010B69	BPCM: Hochvoltbatterie Zellenblock 10, Spannungswert unplausibel
+010B6A	BPCM: Hochvoltbatterie Zellenblock 10, Spannungswert unter Sollwert
+010B6B	BPCM: Hochvoltbatterie Zellenblock 10, Spannungswert uber Sollwert
+010B6E	BPCM: Hochvoltbatterie Zellenblock 11, Spannungswert unplausibel
+010B6F	BPCM: Hochvoltbatterie Zellenblock 11, Spannungswert unter Sollwert
+010B70	BPCM: Hochvoltbatterie Zellenblock 11, Spannungswert uber Sollwert
+010B73	BPCM: Hochvoltbatterie Zellenblock 12, Spannungswert unplausibel
+010B74	BPCM: Hochvoltbatterie Zellenblock 12, Spannungswert unter Sollwert
+010B75	BPCM: Hochvoltbatterie Zellenblock 12, Spannungswert uber Sollwert
+010B78	BPCM: Hochvoltbatterie Zellenblock 13, Spannungswert unplausibel
+010B79	BPCM: Hochvoltbatterie Zellenblock 13, Spannungswert unter Sollwert
+010B7A	BPCM: Hochvoltbatterie Zellenblock 13, Spannungswert uber Sollwert
+010B7D	BPCM: Hochvoltbatterie Zellenblock 14, Spannungswert unplausibel
+010B7E	BPCM: Hochvoltbatterie Zellenblock 14, Spannungswert unter Sollwert
+010B7F	BPCM: Hochvoltbatterie Zellenblock 14, Spannungswert uber Sollwert
+010B82	BPCM: Hochvoltbatterie Zellenblock 15, Spannungswert unplausibel
+010B83	BPCM: Hochvoltbatterie Zellenblock 15, Spannungswert unter Sollwert
+010B84	BPCM: Hochvoltbatterie Zellenblock 15, Spannungswert uber Sollwert
+010B87	BPCM: Hochvoltbatterie Zellenblock 16, Spannungswert unplausibel
+010B88	BPCM: Hochvoltbatterie Zellenblock 16, Spannungswert unter Sollwert
+010B89	BPCM: Hochvoltbatterie Zellenblock 16, Spannungswert uber Sollwert
+010B8C	BPCM: Hochvoltbatterie Zellenblock 17, Spannungswert unplausibel
+010B8D	BPCM: Hochvoltbatterie Zellenblock 17, Spannungswert unter Sollwert
+010B8E	BPCM: Hochvoltbatterie Zellenblock 17, Spannungswert uber Sollwert
+010B91	BPCM: Hochvoltbatterie Zellenblock 18, Spannungswert unplausibel
+010B92	BPCM: Hochvoltbatterie Zellenblock 18, Spannungswert unter Sollwert
+010B93	BPCM: Hochvoltbatterie Zellenblock 18, Spannungswert uber Sollwert
+010B96	BPCM: Hochvoltbatterie Zellenblock 19, Spannungswert unplausibel
+010B97	BPCM: Hochvoltbatterie Zellenblock 19, Spannungswert unter Sollwert
+010B98	BPCM: Hochvoltbatterie Zellenblock 19, Spannungswert uber Sollwert
+010B9B	BPCM: Hochvoltbatterie Zellenblock 20, Spannungswert unplausibel
+010B9C	BPCM: Hochvoltbatterie Zellenblock 20, Spannungswert unter Sollwert
+010B9D	BPCM: Hochvoltbatterie Zellenblock 20, Spannungswert uber Sollwert
+010BA0	BPCM: Hochvoltbatterie Zellenblock 21, Spannungswert unplausibel
+010BA1	BPCM: Hochvoltbatterie Zellenblock 21, Spannungswert unter Sollwert
+010BA2	BPCM: Hochvoltbatterie Zellenblock 21, Spannungswert uber Sollwert
+010BA5	BPCM: Hochvoltbatterie Zellenblock 22, Spannungswert unplausibel
+010BA6	BPCM: Hochvoltbatterie Zellenblock 22, Spannungswert unter Sollwert
+010BA7	BPCM: Hochvoltbatterie Zellenblock 22, Spannungswert uber Sollwert
+010BAA	BPCM: Hochvoltbatterie Zellenblock 23, Spannungswert unplausibel
+010BAB	BPCM: Hochvoltbatterie Zellenblock 23, Spannungswert unter Sollwert
+010BAC	BPCM: Hochvoltbatterie Zellenblock 23, Spannungswert uber Sollwert
+010BAF	BPCM: Hochvoltbatterie Zellenblock 24, Spannungswert unplausibel
+010BB0	BPCM: Hochvoltbatterie Zellenblock 24, Spannungswert unter Sollwert
+010BB1	BPCM: Hochvoltbatterie Zellenblock 24, Spannungswert uber Sollwert
+010BB4	BPCM: Hochvoltbatterie Zellenblock 25, Spannungswert unplausibel
+010BB5	BPCM: Hochvoltbatterie Zellenblock 25, Spannungswert unter Sollwert
+010BB6	BPCM: Hochvoltbatterie Zellenblock 25, Spannungswert uber Sollwert
+010BB9	BPCM: Hochvoltbatterie Zellenblock 26, Spannungswert unplausibel
+010BBA	BPCM: Hochvoltbatterie Zellenblock 26, Spannungswert unter Sollwert
+010BBB	BPCM: Hochvoltbatterie Zellenblock 26, Spannungswert uber Sollwert
+010BBD	BPCM: Hochvoltbatterie, Spannungsabweichung zwischen den Zellenblocken uber Sollwert
+010BD2	MCPA: PEB-interner Inverter Phase V Leistungstransistor Temperatur Bereichsunter-/ uberschreitung
+010BD3	MCPA: PEB-interner Inverter Phase V Leistungstransistor Temperatursensor Kurzschluss nach Masse
+010BD4	MCPA: PEB-interner Inverter Phase V Leistungstransistor Temperatursensor Kurzschluss nach Plus oder Leitungsunterbrechung
+010BD7	MCPB: PEB-interner Inverter Phase V Leistungstransistor Temperatur Bereichsunter-/ uberschreitung
+010BD8	MCPB: PEB-interner Inverter Phase V Leistungstransistor Temperatursensor Kurzschluss nach Masse
+010BD9	MCPB: PEB-interner Inverter Phase V Leistungstransistor Temperatursensor Kurzschluss nach Plus oder Leitungsunterbrechung
+010BDC	MCPA: PEB-interner Inverter Phase W Leistungstransistor Temperatur Bereichsunter-/ uberschreitung
+010BDD	MCPA: PEB-interner Inverter Phase W Leistungstransistor Temperatursensor Kurzschluss nach Masse
+010BDE	MCPA: PEB-interner Inverter Phase W Leistungstransistor Temperatursensor Kurzschluss nach Plus oder Leitungsunterbrechung
+010BE1	MCPB: PEB-interner Inverter Phase W Leistungstransistor Temperatur Bereichsunter-/ uberschreitung
+010BE2	MCPB: PEB-interner Inverter Phase W Leistungstransistor Temperatursensor Kurzschluss nach Masse
+010BE3	MCPB: PEB-interner Inverter Phase W Leistungstransistor Temperatursensor Kurzschluss nach Plus oder Leitungsunterbrechung
+010BE6	MCPB: PEB-interner Inverter Phase U Stromsensor unzulassige Grundabweichung
+010BE7	MCPB: PEB-interner Inverter Phase U Stromsensor Kurzschluss nach Masse. Abschaltung der Elektromaschinen
+010BE8	MCPB: PEB-interner Inverter Phase U Stromsensor Kurzschluss nach Plus oder Leitungsunterbrechung. Abschaltung der Elektromaschinen
+010BEA	MCPB: PEB-interner Inverter Phase V Stromsensor unzulassige Grundabweichung
+010BEB	MCPB: PEB-interner Inverter Phase V Stromsensor Kurzschluss nach Masse. Abschaltung der Elektromaschinen
+010BEC	MCPB: PEB-interner Inverter Phase V Stromsensor Kurzschluss nach Plus oder Leitungsunterbrechung. Abschaltung der Elektromaschinen
+010BEE	MCPB: PEB-interner Inverter Phase W Stromsensor unzulassige Grundabweichung
+010BEF	MCPB: PEB-interner Inverter Phase W Stromsensor Kurzschluss nach Masse. Abschaltung der Elektromaschinen
+010BF0	MCPB: PEB-interner Inverter Phase W Stromsensor Kurzschluss nach Plus oder Leitungsunterbrechung. Abschaltung der Elektromaschinen
+010BF2	MCPA: PEB-interner Inverter Phase U Stromsensor unzulassige Grundabweichung
+010BF3	MCPA: PEB-interner Inverter Phase U Stromsensor Kurzschluss nach Masse. Abschaltung der Elektromaschinen
+010BF4	MCPA: PEB-interner Inverter Phase U Stromsensor Kurzschluss nach Plus oder Leitungsunterbrechung. Abschaltung der Elektromaschinen
+010BF6	MCPA: PEB-interner Inverter Phase V Stromsensor unzulassige Grundabweichung
+010BF7	MCPA: PEB-interner Inverter Phase V Stromsensor Kurzschluss nach Masse. Abschaltung der Elektromaschine
+010BF8	MCPA: PEB-interner Inverter Phase V Stromsensor Kurzschluss nach Plus oder Leitungsunterbrechung. Abschaltung der Elektromaschinen
+010BFA	MCPA: PEB-interner Inverter Phase W Stromsensor unzulassige Grundabweichung
+010BFB	MCPA: PEB-interner Inverter Phase W Stromsensor Kurzschluss nach Masse. Abschaltung der Elektromaschinen
+010BFC	MCPA: PEB-interner Inverter Phase W Stromsensor Kurzschluss nach Plus oder Leitungsunterbrechung. Abschaltung der Elektromaschinen
+010BFD	MCPB: Getriebeinterne Elektromaschine 1 Hochvoltleitungen Versorgung Stromsensor Korrelationsfehler.
+010BFE	MCPA: Getriebeinterne Elektromaschine 2 Hochvoltleitungen Versorgung Stromsensor Korrelationsfehler.
+010BFF	MCPB: Getriebeinterne Elektromaschine 1 Hochvoltleitungen Versorgung Elektromotorstrome asymmetrisch. Leitungsfehler, Isolationsfehler, interne Messfehler
+010C01	MCPB: Getriebeinterne Elektromaschine 1 Hochvoltleitungen Versorgung Elektromotorstrome Phasenlage falsch oder Leitungen vertauscht. Strom zu hoch Abschaltung der Elektromaschinen
+010C02	MCPA: Getriebeinterne Elektromaschine 2 Hochvoltleitungen Versorgung Elektromotorstrome asymmetrisch. Leitungsfehler, Isolationsfehler, interne Messfehler
+010C04	MCPA: Getriebeinterne Elektromaschine 2 Hochvoltleitungen Versorgung Elektromotorstrome Phasenlage falsch oder Leitungen vertauscht. Strom zu hoch. Abschaltung der Elektromaschinen
+010C05	MCPB: Getriebeinterne Elektromaschine 1 Hochvoltleitungen Versorgung Elektromotorstrome Leitungsunterbrechung. Abschaltung der Elektromaschinen
+010C08	MCPA: Getriebeinterne Elektromaschine 2 Hochvoltleitungen Versorgung Elektromotorstrome Leitungsunterbrechung. Abschaltung der Elektromaschinen
+010C0B	MCPB: PEB-interner Inverterfehler. Spannungsversorgung Leistungselektronik ausgefallen. Abschaltung der Elektromaschinen
+010C0E	MCPA: PEB-interner Inverter fehlerhaft. Spannungsversorgung Leistungselektronik ausgefallen. Abschaltung der Elektromaschinen
+010C11	MCPB: PEB-interner Inverter Phase U Leistungstransistor Ubertemperatur
+010C12	MCPB: PEB-interner Inverter Phase V Leistungstransistor Ubertemperatur
+010C13	MCPB: PEB-interner Inverter Phase W Leistungstransistor Ubertemperatur
+010C14	MCPA: PEB-interner Inverter Phase U Leistungstransistor Ubertemperatur
+010C15	MCPA: PEB-interner Inverter Phase V Leistungstransistor Ubertemperatur
+010C16	MCPA: PEB-interner Inverter Phase W Leistungstransistor Ubertemperatur
+010C17	MCPB: Getriebeinterne Elektromaschine 1 Resolver Grundwerte nicht eingelernt
+010C18	MCPA: Getriebeinterne Elektromaschine 2 Resolver Grundwerte nicht eingelernt
+010C1E	EMPI: PEB-interner Steuergeratefehler Bereichsunterschreitung Sensorwert Temperatursensor. Leitungsunterbrechung oder Kurzschluss nach Masse.
+010C1F	EMPI: PEB-interner Steuergeratefehler Bereichsuberschreitung Sensorwert Temperatursensor. Leitungsunterbrechung oder Kurzschluss nach Plus.
+010C26	EMPI: Uberstrom fliesst durch Hybrid-Olpumpe. Strom (gemessen im Steuergerat) hoher als Schwellwert.
+010C2A	EMPI: Hybrid Olpumpe Motor blockiert
+010C2F	HCP: Verbrennungsmotordrehzahl von Kurbelwellensensor und uber Motor A Resolver bestimmte Verbrennungsmotordrehzahl weichen voneinander ab
+010C30	HCP: Ladezustand Hochvoltbatterie hoch.
+010C31	MCPB: PEB-interner Kuhlkreislauf Fehler Kuhlmittelfluss
+010C43	BPCM: Kuhlmitteleintritt, Kuhlmitteltemperatursensor, Wert unplausibel
+010C44	BPCM: Kuhlmitteleintritt, Kuhlmitteltemperatursensor, Wert unter Sollwert
+010C45	BPCM: Kuhlmitteleintritt, Kuhlmitteltemperatursensor, Wert uber Sollwert
+010C4C	BPCM: Kuhlmittelpumpe Versorgungspannung, Unterspannung
+010C4D	BPCM: Kuhlmittelpumpe Versorgungspannung, Uberspannung
+010C4E	MCPB: Getriebeinterne Elektromaschine 1 Resolver Grundwerte einlernen misslungen. Abschaltung der Elektromaschinen
+010C4F	MCPA: Getriebeinterne Elektromaschine 2 Resolver Grundwerte einlernen fehlgeschlagen. Abschaltung der Elektromaschinen
+010C52	MCPB: Getriebeinterne Elektromaschine 1 Resolver Spur A Kurzschluss nach Masse
+010C53	MCPB: Getriebeinterne Elektromaschine 1 Resolver Spur A Leitungsunterbrechung oder Kurzschluss nach Plus
+010C57	MCPA: Getriebeinterne Elektromaschine 2 Resolver Spur A Kurzschluss nach Masse
+010C58	MCPA: Getriebeinterne Elektromaschine 2 Resolver Spur A Leitungsunterbrechung oder Kurzschluss nach Plus
+010C5C	MCPB: Getriebeinterne Elektromaschine 1 Resolver Spur B Kurzschluss nach Masse
+010C5D	MCPB: Getriebeinterne Elektromaschine 1 Resolver Spur B Leitungsunterbrechung oder Kurzschluss nach Plus
+010C61	MCPA: Getriebeinterne Elektromaschine 2 Resolver Spur B Kurzschluss nach Masse
+010C62	MCPA: Getriebeinterne Elektromaschine 2 Resolver Spur B Leitungsunterbrechung oder Kurzschluss nach Plus
+010C76	BPCM: aktive Entladung zu langsam
+010C77	BPCM: Aktivierung des Hochvoltbordnetzs fehlgeschlagen, Vorbelastung zu schnell
+010C78	HCP: Aktivierung des Hochvoltbordnetzs nach SchLiessung der Schutze fehlgeschlagen, Vorbelastung zu langsam
+01139F	HCP: Drehzahl Signal Elektromaschine A: Ruckwartsdrehender Verbrennungsmotor erkannt
+0115A9	Energiesparmodus - Transportmodus
+011828	HCP: Elektronische Drucksteuerventile Sollwerte falsch oder Werte nicht plausibel mit aktuellem Betriebszustand
+011829	HCP: Kupplungs-Ansteuerung Sollwerte falsch oder Werte nicht plausibel mit aktuellem Betriebszustand
+011A00	HCP: Drehmoment Signal Verbrennungsmotor aktuell geringer als angefordert. Verbrennungsmotor startet trotz Aufforderung nicht. Problemverursachung ggfs. Verbrennungsmotor
+011A01	BPCM: Steuergerat interner Hardwarefehler (EEPROM)
+011A02	HCP: Steckverbindung PEB fehlerhaft. Batteriekontakt offen. Mogliche Ursache Steckerkontakt oder Kabelbaum
+011A03	HCP: Steckverbindung PEB fehlerhaft. Kurzschluss nach Masse festgestellt. Mogliche Ursache Steckerkontakt oder Kabelbaum
+011A04	HCP: Steckverbindung PEB fehlerhaft. Kurzschluss nach Versorgungsspannung festgestellt. Mogliche Ursache Steckerkontakt oder Kabelbaum
+011A05	BPCM: Steuergerat interner Hardwarefehler (RAM)
+011A06	BPCM: Steuergerat interner Hardwarefehler (ROM)
+011A07	BPCM: Stromsensor, Versorgungspannung ausserhalb Sollbereich
+011A08	BPCM: Hochvoltbatterie Schutze, Kontakte kleben
+011A09	HCP: Airbag Auslosung erkannt. Abschaltung der Hochspannung durch Pyrofuse (integriert in der SBK - SicherheitsBatterieKlemme).
+011A0A	HCP: Eingangssignal liegt ausserhalb des gultigen Spannungsbereiches
+011A0B	BPCM: Hochvoltbatterie, Summe der einzelnen Sensorspannungen unplausibel
+011A0C	BPCM: Steuergerat, Versorgungspannung Unterspannung
+011A0D	BPCM: Steuergerat, Versorgungspannung Uberspannung
+011A0E	MCPB: Verifikationsfehler getriebeinterne Elektromaschine 1. Kalibrierdaten fur Hochvolt-Sensorik ungultig
+011A0F	MCPA: Verifikationsfehler getriebeinterne Elektromaschine 2. Kalibrierdaten fur Hochvolt-Sensorik ungultig
+011A10	MCPB: Temperatursensorwert Kuhlmitteltemperatur PEB unplausibel
+011A11	MCPA: Temperatursensorwert Kuhlmitteltemperatur PEB unplausibel
+011A12	BPCM: Schutze, Versorgungspannung Unterspannung
+011A13	BPCM: Schutze, Versorgungspannung Uberspannung
+011A19	BPCM: Hochvoltbatterie, mehrere Temperatursensoren ausgefallen
+011A20	BPCM: Aktivierung des Hochvoltbordnetzs fehlgeschlagen, Vorbelastung zu langsam
+011A21	HCP: Hochvoltbordnetz Schutze unaufgefordert offen erkannt. Betriebsstorung. Kommentar
+011A25	MCPB: PEB-interner Inverterfehler Uberstrom am Umrichter. Abschaltung der Elektromaschinen
+011A26	MCPA: PEB-interner Inverter fehlerhaft. Uberstrom am Umrichter. Abschaltung der Elektromaschinen
+011A2A	MCPA: PEB-interne Logikspannung (5V) zu hoch Ursache im Bordnetz (Niederspannungsseite)
+011A2B	MCPA: PEB-interne Logikspannung (5V) zu niedrig Ursache im Bordnetz (Niederspannungsseite)
+011A2C	MCPB: PEB-interne Logikspannung (5V) zu hoch Ursache im Bordnetz (Niederspannungsseite)
+011A2D	MCPB: PEB-interne Logikspannung (5V) zu niedrig Ursache im Bordnetz (Niederspannungsseite)
+011A30	BPCM: Weckleitung 1, Kurzschluss nach Masse
+011A31	BPCM: Weckleitung 1, Kurzschluss nach Plus
+011A32	BPCM: Weckleitung 2, Kurzschluss nach Plus
+011A33	MCPA: PEB-interne Spannungsversorgung (15V) zu hoch Ursache PEB-intern
+011A34	MCPA: PEB-interne Spannungsversorgung (15V) zu niedrig Ursache PEB-intern
+011A35	MCPB: PEB-interne Spannungsversorgung (15V) zu hoch Ursache PEB-intern
+011A36	MCPB: PEB-interne Spannungsversorgung (15V) zu niedrig Ursache PEB-intern
+011A37	MCPA: PEB-interne Steuerung Drehmomentuberwachung unplausibel
+011A38	MCPB: PEB-interne Steuerung Drehmomentuberwachung unplausibel
+011A40	HCP: HCP-interner Steuergeratefehler ROM-Check fehlerhaft
+011A41	HCP: HCP-interner Steuergeratefehler RAM-Check fehlerhaft
+011A42	HCP: HCP-interner Steuergeratefehler EEPROM Schreibfehler
+011A43	HCP: HCP-interner Steuergeratefehler Prozessor Hardware: Externer Uberwachungsrechner fehlerhaft
+011A44	HCP: HCP-interner Steuergeratefehler Prozessor Hardware. Abschalten im Fehlerfalle nicht gewahrleistet
+011A45	HCP: HCP-interner Steuergeratefehler Steuergerat wurde nicht programmiert
+011A46	HCP: HCP-interner Steuergeratefehler EEPROM Lesefehler
+011A47	HCP: HCP-interner Steuergeratefehler Prozessor Leistungsproblem
+011A48	HCP: HCP-interner Steuergeratefehler RAM Datenredundanz Fehler
+011A4F	MCPB: PEB-interne Steuerung Softwarefehler oder Steuergerat nicht programmiert. Abschaltung der Elektromaschinen
+011A50	MCPB: PEB-interne Steuerung RAM Arbeitsspeicher Fehler
+011A51	MCPB: PEB-interne Steuerung ROM Lesespeicher Fehler
+011A52	MCPA: PEB-interne Steuerung Softwarefehler oder Steuergerat nicht programmiert. Abschaltung der Elektromaschinen
+011A53	MCPA: PEB-interne Steuerung RAM Arbeitsspeicher Fehler
+011A54	MCPA: PEB-interne Steuerung ROM Lesespeicher Fehler
+011A55	EMPI: PEB-interner Steuergeratefehler Ubertemperatur Hybrid-Olpumpenansteuerung.
+011A5A	BPCM: Hochvoltbatterie, Uberwachung Leitungsunterbrechung, Fehlfunktion
+011A69	EMPI: Spannung aus Hochvoltbatterie zu gering. Spannungsschwelle unterschritten. Problemverursachung ggfs. in Hochvoltbatterie
+011A6A	EMPI: Spannung aus Hochvoltbatterie zu hoch. Spannungsschwelle uberschritten.
+011A6B	EMPI: Hochvolt Spannungssensor Phase U allgemeiner Fehler. Sensorbereich unterschritten oder uberschritten
+011A6C	EMPI: Hochvolt Spannungssensor Phase V allgemeiner Fehler. Sensorbereich unterschritten oder uberschritten
+011A6D	EMPI: Hochvolt Spannungssensor Phase W allgemeiner Fehler. Sensorbereich unterschritten oder uberschritten
+011A6E	EMPI: Uberdrehzahl Hybrid- Olpumpe. Drehzahl hoher als Schwellenwert.
+011A6F	EMPI: Isolationsfehler Isolationsverlust Elektrische Leitung oder Isolationsverlust Hybrid-Olpumpe
+011A70	EMPI: PEB-interner Steuergeratefehler Bereichsunterschreitung Sensorwert Stromsensor. Leitungsunterbrechung oder Kurzschluss nach Masse.
+011A71	EMPI: PEB-interner Steuergeratefehler Bereichsuberschreitung Sensorwert Stromsensor. Leitungsunterbrechung oder Kurzschluss nach Plus.
+011A74	EMPI: PEB-interner Steuergeratefehler Bereichsunterschreitung Sensorwert Spannungssensor. Leitungsunterbrechung oder Kurzschluss nach Masse.
+011A75	EMPI: PEB-interner Steuergeratefehler Bereichsuberschreitung Sensorwert Spannungssensor. Leitungsunterbrechung oder Kurzschluss nach Plus.
+011ABE	BPCM: Ubertemperatur, 2. Schwellenwert uberschritten
+011AC6	MCPA: Verlust Drehzahlsignal des Kurbelwellensensor im Verbrennungsmotor (Signal benotigt von Komfortfunktion Aufstartverhalten)
+011AC7	MCPA: Unplausibilitat Drehzahlsignal des Kurbelwellensensor im Verbrennungsmotor (Signal benotigt von Komfortfunktion Aufstartverhalten)
+011ADC	MCPB: PEB-interne Steuerung EEPROM Fehler
+011ADD	MCPA: PEB-interne Steuerung EEPROM Fehler
+011ADE	MCPA: PEB-interne Steuerung Spannungsversorgung (14V) Spannung zu niedrig. Ursache im Bordnetz. Abschaltung der Elektromaschinen
+011ADF	MCPA: PEB-interne Steuerung Spannungsversorgung (14V) Spannung zu hoch. Ursache im Bordnetz. Abschaltung der Elektromaschinen
+011AE0	MCPB: PEB-interne Steuerung Spannungsversorgung (14V) Spannung zu niedrig. Ursache im Bordnetz. Abschaltung der Elektromaschinen
+011AE1	MCPB: PEB-interne Steuerung Spannungsversorgung (14V) Spannung zu hoch. Ursache im Bordnetz. Abschaltung der Elektromaschinen
+011AE5	BPCM: Schutzsteuerung, Signal von HCP unplausibel
+011AE7	BPCM: Hochvoltbatterie, interner Isolationswiderstand unter 2. Schwellenwert
+011AE8	MCPB: PEB-interne Steuerung getriebeinterne Elektromaschine 1 Hochvolt Spannungssensor Kurzschluss nach Masse
+011AE9	MCPB: PEB-interne Steuerung getriebeinterne Elektromaschine 1 Hochvolt Spannungssensor Kurzschluss nach Plus oder Leitungsunterbrechung
+011AEA	MCPA: PEB-interne Steuerung getriebeinterne Elektromaschine 2 Hochvolt Spannungssensor Kurzschluss nach Masse
+011AEB	MCPA: PEB-interne Steuerung getriebeinterne Elektromaschine 2 Hochvolt Spannungssensor Kurzschluss nach Plus oder Leitungsunterbrechung
+011AEC	MCPB: PEB-interne Steuerung getriebeinterne Elektromaschine 1 Hochvolt Spannungssensoren Plausibilitatsfehler. Abschaltung der Elektromaschinen
+011AED	MCPA: PEB-interne Steuerung getriebeinterne Elektromaschine 2 Hochvolt Spannungssensoren Plausibilitatsfehler. Abschaltung der Elektromaschinen
+011AEE	MCPB: PEB-interne Steuerung getriebeinterne Elektromaschine 1 Bereichsuberschreitung Hochvoltspannung aus Hochvoltbatterie zu hoch
+011AEF	MCPA: PEB-interne Steuerung getriebeinterne Elektromaschine 2 Bereichsuberschreitung Hochvoltspannung aus Hochvoltbatterie zu hoch
+011AF0	MCPB: PEB-interne Steuerung getriebeinterne Elektromaschine 1 Versorgung Hochvoltleitungen Fehler Isolationswiderstand zu gering
+011AF1	MCPB: PEB-interne Steuerung getriebeinterne Elektromaschine 1 Versorgung Hochvoltleitungen Warnung Isolationswiderstand zu gering
+011AF2	MCPA: PEB-interne Steuerung getriebeinterne Elektromaschine 2 Versorgung Hochvoltleitungen Fehler Isolationswiderstand zu gering
+011AF3	MCPA: PEB-interne Steuerung getriebeinterne Elektromaschine 2 Versorgung Hochvoltleitungen Warnung Isolationswiderstand zu gering
+011AF4	MCPB: PEB-interne Steuerung getriebeinterne Elektromaschine 1 Isolationsuberwachung Kurzschluss nach Masse
+011AF5	MCPB: PEB-interne Steuerung getriebeinterne Elektromaschine 1 Isolationsuberwachung Kurzschluss nach Plus oder Leitungsunterbrechung
+011AF6	MCPA: PEB-interne Steuerung getriebeinterne Elektromaschine 2 Isolationsuberwachung Kurzschluss nach Masse
+011AF7	MCPA: PEB-interne Steuerung getriebeinterne Elektromaschine 2 Isolationsuberwachung Kurzschluss nach Plus oder Leitungsunterbrechung
+011AF8	MCPB: PEB-interner Inverter fehlerhaft Storung Steuerung Elektromaschine 1, Abschaltpfadtest
+011AF9	MCPB: PEB-interner Inverter fehlerhaft Storung Steuerung Elektromaschine 1, Einschaltvorgang
+011AFA	MCPA: PEB-interner Steuergeratefehler Programmierung Initialisierung ungultig. Abschaltung der Elektromaschinen
+011AFB	MCPB: PEB-interner Softwarefehler, Programmablaufkontrolle ungultig. Abschaltung der Leitsungselektronik.
+011AFE	MCPA: PEB-interner Inverter fehlerhaft Storung Steuerung Elektromaschine 2, Abschaltpfadtest
+011AFF	MCPA: PEB-interner Inverter fehlerhaft Storung Steuerung Elektromaschine 2, Einschaltvorgang
+011B01	MCPA: PEB-interner Softwarefehler, Programmablaufkontrolle ungultig. Abschaltung der Leistungselektronik
+011B03	MCPB: Getriebeinterne Elektromaschine 1 Verlust/ Storung Spurinformation Resolver. Abschaltung der Elektromaschinen
+011B04	MCPA: Getriebeinterne Elektromaschine 2 Verlust/ Storung Spurinformation Resolver. Abschaltung der Elektromaschinen
+011B05	MCPA: PEB-externer Fehler getriebeinterne Elektromaschine 1 High Voltage Interlock Loop betatigt/ Hochvoltkontaktuberwachung unterbrochen.
+011B06	MCPA: PEB-externer Fehler getriebeinterne Elektromaschine 2 High Voltage Interlock Loop betatigt/ Hochvoltkontaktuberwachung unterbrochen.
+011B07	MCPB: PEB-interne Steuerung getriebeinterne Elektromaschine 1 Bereichsuberschreitung Hochvoltspannung aus Hochvoltbatterie zu niedrig
+011B08	MCPA: PEB-interne Steuerung getriebeinterne Elektromaschine 2 Bereichsuberschreitung Hochvoltspannung aus Hochvoltbatterie zu niedrig
+011B09	MCPB: PEB-interne Steuerung: Spannungsversorgung (14V) zu gering fur Betrieb des Steuergerates
+011B0A	MCPA: PEB-interne Steuerung: Spannungsversorgung (14V) zu gering fur Betrieb des Steuergerates
+011B0F	MCPB: Getriebeinterne Elektromaschine 1 Fehler Resolver einlernen mislungen. Abschaltung der Elektromaschinen
+011B10	MCPA: Getriebeinterne Elektromaschine 2 Fehler Resolver einlernen fehlgeschlagen. Abschaltung der Elektromaschinen
+011B11	HCP: Unplausibilitat Drehmomenterfassung. Gemessener Wert geringer als berechnetes Moment.
+011B12	HCP: Unplausibilitat Drehmomenterfassung. Gemessener Wert hoher als berechnetes Moment.
+011B18	HCP: Hybrid Olpumpe Regelzustand fehlerhaft festgestellt
+011B20	BPCM: Authentifizierung der Kuhlpumpe noch gesperrt durch Batterie-Control-Modul
+011B21	HCP: Unplausibilitat zwischen Dynamisches Verlustmoment und HCP-intern berechnetem Verlustmoment
+011B22	BPCM: Hochvoltbatterie, interner Isolationswiderstand unter 1. Schwellenwert
+011B27	HCP: Kuhlung Hochvoltbatterie, Kuhlleistung Kuhlaggregat unzureichend
+011B28	BPCM: Kuhlmittelpumpe eingeschrankter Betrieb
+011B29	BPCM: Kuhlmittelpumpe, Betrieb ohne Kuhlmittel
+011B2A	BPCM: Kuhlmittelpumpe, Uberspannung oder Uberstrom
+011B2B	BPCM: Kuhlmittelpumpe defekt
+011B2D	BPCM: Leitungsanschluss Hochvoltbordnetz, Leitungsunterbrechung
+011B2F	BPCM: Aktivierung Hochvoltbordnetz fehlgeschlagen, Schutze offen
+011B30	HCP: HCP-interne Getriebeuberwachung. Parkposition aktuell eingelegt. Aktuell kein Fahrerwunsch Parken vorhanden.
+011B31	HCP: HCP-interne Getriebeuberwachung. Parkposition aktuell nicht eingelegt. Aktuell Fahrerwunsch Parken vorhanden.
+011B32	HCP: HCP-interne Getriebeuberwachung. Aktuelle Parkposition nicht detektierbar.
+011B33	HCP: HCP-interne Getriebeuberwachung. Aktuelle Parkposition nicht detektierbar oder unplausibel.
+011B34	HIM: Kuhlkreislauf Hochvoltbatterie, Duo-Wasserventil zum Warmetauscher Leitung Kurzschluss nach Plus
+011B35	HIM: Kuhlkreislauf Hochvoltbatterie, Duo-Wasserventil zum Warmetauscher, Leitung Kurzschluss nach Masse
+011B36	HIM: Kuhlkreislauf Hochvoltbatterie, Duo-Wasserventil zum Warmetauscher, Leitungsunterbrechung
+011B37	HIM: Kuhlkreislauf Hochvoltbatterie, Duo-Wasserventil zum Kuhlaggregat, Leitung Kurzschluss nach Plus
+011B38	HIM: Kuhlkreislauf Hochvoltbatterie, Duo-Wasserventil zum Kuhlaggregat, Leitung Kurzschluss nach Masse
+011B39	HIM: Kuhlkreislauf Hochvoltbatterie, Duo-Wasserventil zum Kuhlaggregat, Leitungsunterbrechung
+011B3F	BPCM: Hochvoltbordnetz, Uberstrom
+011B40	BPCM: Hochvoltsicherheitsschalter (Service Disconnect) abgezogen
+011B41	BPCM: Schutze wegen internes Fehlers oder Kommunikationsfehler geoffnet
+011B42	BPCM: Vorbelastungswiderstand, Uberhitzungsschutz aktiv
+011B43	BPCM: Hochvoltbordnetz, Isolationswiderstand unter 2. Schwellwert
+011B44	BPCM: Hochvoltbordnetz, Isolationswiderstand unter 1. Schwellwert
+011B45	BPCM: Hochvoltbatterie Pluspol- und Vorbelastungs-Schutz, Kontakte kleben
+011B46	BPCM: Hochvoltbatterie Minuspol Schutz, Kontakt klebt
+011B47	BPCM: Hochvoltsicherheit, Diagnosefunktion deaktiviert
+011B48	BPCM: Kuhlmittelpumpe, Drehzahl unplausibel
+011B4A	HCP: Hybridantriebs-Steuergerat, interner Fehler Shift by Wire Uberwachung
+011B4B	HCP: Unterspannung Hochvoltbordnetz erkannt. Mogliche Ursache in Hochvoltbatterie
+011B4C	HCP: Uberspannung Hochvoltbordnetz erkannt. Mogliche Ursache in Hochvoltbatterie
+011B4D	HCP: Hybridantriebs-Steuergeraet, interne Getriebeueberwachung - falsche Anweisung
+011B4E	HCP: Hybridantriebs-Steuergeraet, interne Getriebeueberwachung - Signalfehler Getriebeposition
+011B4F	HCP: Hybridantriebs-Steuergeraet, interne Getriebeueberwachung - falsche Getriebeposition
+011B50	HCP: Hybridantriebs-Steuergeraet, interne Getriebeueberwachung - Fahrzeuggeschwindigkeit
+011B51	HCP: HCP-interne Getriebeuberwachung Unplausibilitat Fahrzeug Geschwindigkeit mit aktuellem Gang.
+011B5F	HCP: Unplausibilitat zwischen berechnetem Istmoment Ebene1 und Istmoment Ebene2
+011B71	HCP: System-Shutdown durch Batteriesteuerung verursacht
+011B72	HCP: System-Shutdown durch E-Maschinensteuerung verursacht
+011B73	HCP: System-Shutdown durch fehlerhafte Sensorik verursacht
+011B74	HCP: System-Shutdown durch Notlauf-Ersatzreaktion verursacht
+011C43	BPCM: Kuhlmittelaustritt, Kuhlmitteltemperatursensor, Wert unplausibel
+011C44	BPCM: Kuhlmittelaustritt, Kuhlmitteltemperatursensor, Wert unter Sollwert
+011C45	BPCM: Kuhlmittelaustritt, Kuhlmitteltemperatursensor, Wert uber Sollwert
+01215C	HCP: Getriebe Ausgangsdrehzahl unplausibel mit Raddrehzahl
+012533	HCP: Eingangssignal Zundung offen
+012797	HCP: Hybrid Olpumpe Abweichung zur Solldrehzahl festgestellt
+015001	SBA: Bremskraftverstarker Druck Plausibilitat
+015002	SBA: Bremskraftverstarker Spule Fehler elektrisch
+015003	SBA: Bremskraftverstaerker Unterdruck Versorgung
+015010	SBA: Tandemhauptzylinder Druck Sensor 1 Signal Offset, Plausibilitat
+015011	SBA: Tandemhauptzylinder Druck Sensor 2 Signal Offset, Plausibilitat
+015012	SBA: Tandemhauptzylinder Druck Sensor 1 Fehler elektrisch
+015013	SBA: Tandemhauptzylinder Druck Sensor 2 Fehler elektrisch
+015016	SBA: Tandemhauptzylinder Bremsdrucksensoren Initialisierung
+015020	SBA: Bremskraftverstarker Wegsensor Signal Plausibilitaet
+015021	SBA: Bremskraftverstarker Wegsensor Fehler elektrisch
+015030	SBA: Unterdrucksensor Fehler elektrisch Kanal1
+015031	SBA: Unterdrucksensor Fehler elektrisch Kanal 2
+015032	SBA Unterdrucksensor Signalwerte Plausibilitat
+01503F	SBA: Sensoren Versorgungsspannung
+015040	SBA: Vakuum Pumpe Fehler elektrisch
+015050	SBA: Bremssystem Simulator Einheit - elektrischer Fehler des Drucksensors
+015051	SBA: Bremssystem Simulator Einheit - elektrischer Fehler des Ventils
+015052	SBA: Bremssystem Simulator Einheit - allgemeiner Fehler
+015062	SBA: Bremspedalwinkelsensor - Kurzschluss nach Masse
+015063	SBA: Bremspedalwinkelsensor, Kurzschluss nach Plus
+015067	SBA: Bremspedalwinkelsensor Uberspannung
+015068	SBA: Bremspedalwinkelsensor Unterspannung
+015069	SBA: Bremspedalwinkelsensor Initialisierung
+015070	SBA: Bandendetest Initialisierung
+015071	SBA: Rekuperatives Bremsen Bremsmomente Plausibilitat
+015072	SBA: Uberwachung DSC
+015073	SBA: Fahrgestellnummer ungultig
+015080	SBA: Steuergerat Unterspannung
+015081	SBA: Steuergerat Uberspannung
+015082	SBA: Steuergerat: Interner Fehler (Hardware)
+01C073	HCP: HL-CAN Bus Leitungsfehler
+01C074	HCP: HS-CAN Bus Leitungsfehler
+01D800	BPCM: Kuhlmittelpumpe, Kommunikationsverlust
+01D801	HCP: Botschaft vom Steuergerat DME uber HL-CAN fehlt
+01D802	HCP: Botschaft vom Steuergerat TCM (Hybrid-Getriebesteuerung) fehlt
+01D803	HCP: Botschaft vom Steuergerat BPCM (Hybrid-Hochvoltbatterie) fehlt
+01D804	HCP: Botschaft vom Steuergerat HIM (Hybrid-Interface-Modul) uber HL-CAN fehlt
+01D805	HCP: Botschaft vom Steuergerat EMPI (Hybrid-Olpumpenansteuerung) fehlt
+01D806	HCP: Botschaft vom Steuergerat DSM (Hybrid-Parksperre) fehlt
+01D807	HCP: Botschaft vom Steuergerat HIM (Hybrid-Interface-Modul) uber HS-CAN fehlt
+01D808	HCP: Botschaft vom Steuergerat APM (Hybrid-DC/DC-Wandler) fehlt
+01D80A	SBA: Kommunikation mit DSC fehlerhaft
+01D80B	SBA: Kommunikation mit HCP-Prozessor fehlerhaft
+01D80C	SBA: PT-Can Bus Off Fehler
+01D80D	SBA: HS-Can Bus Off Fehler
+01D80E	SBA: Kommunikation mit Steuergerat DME fehlerhaft
+01D815	HCP: Kommunikationsfehler mit MCPA oder MCPB (Hybrid-Elektromotorsteuerung 1 oder 2)
+01D818	HCP: HS-CAN Bus Kommunikationsfehler mit DME-Steuergerat
+01D820	HCP: HS-CAN Bus Kommunikationsfehler mit SBA-Steuergerat (Hybrid-Bremsbetatigungsumschaltung)
+01D870	MCPB: Botschaft vom Steuergerat DME uber HS-CAN-Bus fehlt.
+01D871	MCPA: Botschaft vom Steuergerat DME uber HS-CAN-Bus fehlt
+01D872	MCPA: Botschaft vom Steuergerat MCPB (Hybrid-Elektromotorsteuerung 2) uber PEB-interne Busverbindung fehlt
+01D875	MCPB: Botschaft vom Steuergerat BPCM (Hybrid-Hochvoltbatterie) uber CAN-Bus fehlt
+01D876	MCPB: Botschaft vom Steuergerat DME uber HL-CAN-Bus fehlt
+01D878	MCPA: Botschaft vom Steuergerat BPCM (Hybrid-Hochvoltbatterie) uber CAN-Bus fehlt
+01D879	MCPA: Botschaft vom Steuergerat DME uber HL-CAN-Bus fehlt
+01D880	MCPB: Botschaft vom Steuergerat HCP (Hybrid-Master-Steuergerat) uber PEB-interne Busverbindung fehlt
+01D881	MCPA: Botschaft vom Steuergerat HCP (Hybrid-Master-Steuergerat) uber PEB-interne Busverbindung fehlt
+01D885	BPCM: Kommunikationsverlust mit HCP
+01D886	BPCM: Kommunikationsverlust mit HIM
+01D891	EMPI: Botschaft vom Steuergerat HCP (Hybrid-Master-Steuergerat) auf HL-CAN fehlt
+01D892	EMPI: Botschaft vom Steuergerat TCM (Hybrid-Getriebesteuerung) auf HL-CAN fehlt
+01D89B	MCPB: Botschaft vom Steuergerat TCM (Hybrid-Getriebesteuerung) uber CAN-Bus fehlt
+01D89C	MCPA: Botschaft vom Steuergerat TCM (Hybrid-Getriebesteuerung) uber CAN-Bus fehlt
+FFFFFF	unbekannter Fehlerort

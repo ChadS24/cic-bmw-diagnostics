@@ -1,0 +1,41 @@
+022E00	Energiesparmode aktiv
+02FF2E	PCU: Test-DTC Applikation
+803D00	PCU: Ubertemperatur
+803D01	PCU: Uberspannung am Supercap
+803D02	PCU: Fehler in der Hardware
+803D03	PCU: Unterspannung am Supercap
+803D04	PCU: Abschaltung mindestens einer Phase
+803D05	PCU: Fehler im Trennelement
+803D06	PCU: Fehler der Vierdrahtschnittstelle
+803D07	PCU: Fehler Crashabschaltung
+803D08	PCU: Senseleitung mit GND kurzgeschlossen
+803D09	PCU: Senseleitung mit U_N1 kurzgeschlossen
+803D0A	PCU: Senseleitung unterbrochen (Schirmbruch)
+803D0B	PCU: Senseleitung mit U_HSV kurzgeschlossen
+803D0C	PCU: Supercap Widerstand zu hoch
+803D0D	PCU: Supercap Kapazitaet zu niedrig
+803D0E	PCU: Supercap State of Health zu niedrig
+803D0F	PCU: Selbstentladung zu hoch
+803D10	PCU: 4DSS unplausibel
+803D11	PCU: Supercap zu heiss
+803D12	PCU: Supercap Equilibrierplatine defekt
+803D13	PCU: Supercap Zelle Hochohmig
+803D14	PCU: Supercap Zelle Kurzschluss
+803D15	PCU: Supercap irreversibel desymetrierte Zelle
+803D16	PCU: Supercap Spannungsbetriebsbereich nio
+803D17	PCU: Supercap Spannungsbereich unplausibel
+803D18	PCU: BNE dauerhafter Systemfehler
+803D19	PCU: DSPSTAT
+803D41	Codierung: Steuergerat ist nicht codiert
+803D42	Codierung: Unplausible Daten wahrend Transaktion
+803D43	Codierung: Signatur fur Daten ungultig
+803D44	Codierung: Codierung passt nicht zum Fahrzeug
+803D45	Codierung: Fehler bei Codierung aufgetreten
+803D50	Flash: Fehler beim Loschen
+803D51	Flash: Fehler beim Schreiben
+803D52	Flash: Fehler beim Lesen
+803D53	Flash: Fehler beim Vergleichen
+D48486	PCU: CAN-BUS Fehler
+D48BFF	PCU: Test-DTC Netzwerk
+D49402	DM_EVENT_ZEITBOTSCHAFTTIMEOUT_ZGW
+FFFFFF	unbekannter Fehlerort

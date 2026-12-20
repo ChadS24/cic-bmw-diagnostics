@@ -1,0 +1,57 @@
+005208	actuator wiring
+0052D0	incremental encoder DIR - wire
+0052D1	incremental encoder supply
+0052D2	incremental encoder IMP - wire
+0052D4	incremental encoder not plausibel
+005398	checksum error programming code
+005399	checksum error EEPROM
+00539A	Watchdog failed function
+00539B	test error RAM
+00539D	ECU internal error
+00539E	Function error VTG hole system
+0053A0	ECU not coded respectively coding is failed
+0053FB	absence supply
+0053FC	KL30 voltage supply
+0053FD	KL30g voltage supply
+0053FE	unexpected Reset
+0053FF	Kl15 Plausibility
+005460	engine current measurement Plausibility
+005461	Error actuator control
+005462	Error actuator or increased power requirements fpr clutch
+005463	Break mechanics
+0054C4	calibration defective
+0054C5	engine current measurement Offset current measurement
+0054C6	Oil abrasion
+0054C7	Model - incremental encoder not plausibel
+0054C8	Class resistance at actuator
+0054C9	Temperature sensor at actuator
+0055C0	all-wheel deactivation. Abort VGSG-all-wheel-dry-running-operation-control because of wrong CAN-Signals.
+0055C1	ALLRADVERLUST
+0055C2	all-wheel deactivation. No DXC index moment requirement.
+0055C3	VGSG-all-wheel-Notlaufregelung activated. No DXC index moment requirement.
+0055C4	CAN_MESSAGE_SOLL_MOM_ANF, BB
+0055C5	CAN_MESSAGE_TORQUE_3, AA
+0055C6	CAN_MESSAGE_GESCHWINDIGKEIT_RAD, CE
+0055C7	CAN_MESSAGE_GESCHWINDIGKEIT, 1A0
+0055C8	CAN_MESSAGE_KLEMMENSTATUS, 130
+0055C9	CAN_MESSAGE_TORQUE_1, A8
+0055CA	CAN_MESSAGE_KILOMETERSTAND, 330
+0055CB	CAN_MESSAGE_A_TEMP_RELATIVZEIT, 310
+0055CD	CAN_MESSAGE_STAT_DSC, 19E
+0055CE	CAN_MESSAGE_GETRIEBEDATEN, BA
+0055CF	CAN_MESSAGE_GETRIEBEDATEN_2, 1A2
+0055D0	CAN_MESSAGE_LENKRADWINKEL, C4
+00CF4B	CAN Bus Off
+00CF54	CAN_TIMEOUT_SOLL_MOM_ANF, BB
+00CF55	CAN_TIMEOUT_TORQUE_3, AA
+00CF56	CAN_TIMEOUT_GESCHWINDIGKEIT_RAD, CE
+00CF57	CAN_TIMEOUT_GESCHWINDIGKEIT, 1A0
+00CF58	CAN_TIMEOUT_KLEMMENSTATUS, 130
+00CF59	CAN_TIMEOUT_TORQUE_1, A8
+00CF5A	CAN_TIMEOUT_KILOMETERSTAND, 330
+00CF5B	CAN_TIMEOUT_A_TEMP_RELATIVZEIT, 310
+00CF5D	CAN_TIMEOUT_STAT_DSC, 19E
+00CF5E	CAN_TIMEOUT_GETRIEBEDATEN, BA
+00CF5F	CAN_TIMEOUT_GETRIEBEDATEN_2, 1A2
+00CF60	CAN_TIMEOUT_LENKRADWINKEL, C4
+00FFFF	Unknown error location

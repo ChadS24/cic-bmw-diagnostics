@@ -1,0 +1,103 @@
+023000	Energiesparmode - aktiv
+02FF30	Diagnosemaster - Dummy Application DTC
+482280	Lenkgetriebe - Einfriererkennung
+482281	Steuergerat intern - Leistungsdichtebegrenzung aufgetreten
+48238D	Ruhestrom Plausibilisierung Kl15N lokal mit Bus-Signal
+48238E	Spannungsversorgung - Globale Uberspannung
+482391	Energiebordnetz - Bordnetzhochohmigkeit
+482394	Sensor - Rotorlage - Lenkwinkel - Verlust Multiturnwert
+482395	Lenkgetriebe - Reibung zu hoch
+482399	Spannungsversorgung - Lokale Uberspannung Abschaltung Lenkunterstutzung
+48239C	Sensor - Lenkwinkel Index - Defekt
+4823C1	Steuergerat intern - Minimale Reduzierung Lenkunterstutzung aufgrund Unter-oder Ubertemperatur
+4823C2	Sensor - Rotorlage - Lenkwinkel - Geradeauslauf nicht gelernt
+4823C4	Spannungsversorgung - Minimale Reduzierung Lenkunterstutzung aufgrund Lokale Unterspannung
+4823C5	Funktion Einheit Sollwert PMA nicht korrekt
+4823C8	Codierung - Transaktion gescheitert
+4823C9	Codierung - Signatur fehlerhaft
+4823CA	Codierung - ungueltige Daten
+4823CB	Codierung - Steuergeraet nicht codiert
+4823CC	Codierung - Falsches Fahrzeug
+4823D0	Flexray Bus OFF
+4823D1	Nichtfluchtiger Speicher - allgemeiner Fehler
+4823D2	Sensor - Rotorlage - Lenkwinkel - Hardware defekt
+4823D3	Spannungsversorgung - Globale Unterspannung lokal detektiert
+4823D4	Spannungsversorgung - Globale Unterspannung
+4823D5	Spannungsversorgung - Steuergerate Reset
+4823E0	Lenkgetriebe - Minimale Reduzierung Lenkunterstutzung aufgrund Rattern
+4823E1	Steuergerat intern - ZFLS - Hardware - Defekt
+4823E2	Steuergerat intern - ZFLS - Software - Fehler
+4823E3	Steuergerat intern - Interne Stromversorgung Defekt
+4823E6	Steuergerat intern - Powerpack Defekt
+4823E8	Ruhestrom Erhohter Ruhestrom
+4823EB	Ruhestrom Geringfugig erhohter Ruhestrom
+4823EC	Sensor - Drehmoment - Lenkmoment - Defekt
+4823EE	Steuergerat intern - ZFLS - Hardware - EEPROM defekt
+4823F8	Lenkgetriebe - Rattern erkannt
+4823F9	Steuergerat intern - Ubertemperatur Reduzierung Lenkunterstutzung
+4823FB	Sensor - Rotorlage - Lenkwinkel - Nicht eingelernt
+4823FC	Spannungsversorgung - Lokale Unterspannung Reduzierung Lenkunterstutzung
+4823FD	Spannungsversorgung - Lokale Unterspannung Abschaltung Lenkunterstutzung
+D5041F	Busfehler (Flexray) - Physikalischer Bus Fehler
+D50420	Busfehler (Flexray) - Controller Fehler
+D50BFF	Diagnosemaster - Dummy Network DTC
+D51414	Botschaftsfehler (Spannung Bordnetz, ID: U_BN) Sender: DME1 - Timeout
+D51415	Botschaftsfehler (Spannung Bordnetz, ID: U_BN) Sender: DME1 - Alive
+D51428	Botschaftsfehler (Aussentemperatur, ID: A_TEMP) Sender: Kombi, Kombi_Basis - Timeout
+D5142C	Signalfehler (Aussentemperatur, ID: A_TEMP) Sender: Kombi, Kombi_Basis - Ungultig
+D5144E	Signalfehler (Fahrgestellnummer, ID: FAHRGESTELLNUMMER) Sender: CAS, FEM - Ungultig
+D51458	Botschaftsfehler (Offset Quadrant EPS, ID: OFFS_QUAD_EPS) Sender: - Timeout
+D51459	Botschaftsfehler (Offset Quadrant EPS, ID: OFFS_QUAD_EPS) Sender: - Checksumme
+D5145A	Botschaftsfehler (Offset Quadrant EPS, ID: OFFS_QUAD_EPS) Sender: - Alive
+D5145B	Signalfehler (Offset Quadrant EPS, ID: OFFS_QUAD_EPS) Sender: - Ungultig
+D5145C	Signalfehler (Offset Quadrant EPS, ID: OFFS_QUAD_EPS) Sender: - Undefiniert
+D51482	Botschaftsfehler (Fahrgestellnummer, ID: FAHRGESTELLNUMMER) Sender: CAS, FEM - Timeout
+D514AC	Botschaftsfehler (Fahrzeugzustand, ID: FZZSTD) Sender: FEM, JBBF - Timeout
+D514B2	Signalfehler (Fahrzeugzustand, ID: FZZSTD) Sender: FEM, JBBF - Ungultig
+D514B3	Signalfehler (Fahrzeugzustand, ID: FZZSTD) Sender: FEM, JBBF - Undefiniert
+D514B8	Botschaftsfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Timeout
+D514B9	Botschaftsfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Checksumme
+D514BA	Botschaftsfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Alive
+D514BE	Signalfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Ungultig
+D514BF	Signalfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Undefiniert
+D514F2	Botschaftsfehler (Kilometerstand/Reichweite, ID: KILOMETERSTAND) Sender: Kombi, Kombi_Basis - Timeout
+D514F6	Signalfehler (Kilometerstand/Reichweite, ID: KILOMETERSTAND) Sender: Kombi, Kombi_Basis - Ungultig
+D514F8	Botschaftsfehler (Klemmen, ID: KLEMMEN) Sender: CAS, FEM - Timeout
+D514FA	Botschaftsfehler (Klemmen, ID: KLEMMEN) Sender: CAS, FEM - Alive
+D514FC	Signalfehler (Klemmen, ID: KLEMMEN) Sender: CAS, FEM - Ungultig
+D514FD	Signalfehler (Klemmen, ID: KLEMMEN) Sender: CAS, FEM - Undefiniert
+D5150A	Botschaftsfehler (Konfiguration Schalter Fahrdynamik, ID: SU_SW_DRDY) Sender: ICM_QL - Timeout
+D51510	Signalfehler (Konfiguration Schalter Fahrdynamik, ID: SU_SW_DRDY) Sender: ICM_QL - Ungultig
+D51511	Signalfehler (Konfiguration Schalter Fahrdynamik, ID: SU_SW_DRDY) Sender: ICM_QL - Undefiniert
+D5158C	Botschaftsfehler (Relativzeit, ID: RELATIVZEIT) Sender: Kombi, Kombi_Basis - Timeout
+D51590	Signalfehler (Relativzeit, ID: RELATIVZEIT) Sender: Kombi, Kombi_Basis - Ungultig
+D51591	Signalfehler (Relativzeit, ID: RELATIVZEIT) Sender: Kombi, Kombi_Basis - Undefiniert
+D51744	Botschaftsfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME1 - Timeout
+D51746	Botschaftsfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME1 - Alive
+D519AB	Signalfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME1 - Ungultig
+D51A3E	Signalfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Qualifier
+D51C12	Botschaftsfehler (Soll Anteil Lenkmoment Fahrer, ID: TAR_QTA_STRMOM_DV) Sender: ICM_QL - Timeout
+D51C13	Botschaftsfehler (Soll Anteil Lenkmoment Fahrer, ID: TAR_QTA_STRMOM_DV) Sender: ICM_QL - Checksumme
+D51C14	Botschaftsfehler (Soll Anteil Lenkmoment Fahrer, ID: TAR_QTA_STRMOM_DV) Sender: ICM_QL - Alive
+D51C1B	Botschaftsfehler (Status Energieerzeugung, ID: ST_ENERG_GEN) Sender: DME1 - Timeout
+D51C1F	Botschaftsfehler (Vorgabe Leistung Elektrisch, ID: SPEC_PWR_EL) Sender: DME1 - Timeout
+D51C20	Botschaftsfehler (Soll Lenkmoment Fahrer Stellglied, ID: TAR_STMOM_DV_ACT) Sender: ICM_QL - Timeout
+D51C21	Botschaftsfehler (Soll Lenkmoment Fahrer Stellglied, ID: TAR_STMOM_DV_ACT) Sender: ICM_QL - Checksumme
+D51C22	Botschaftsfehler (Soll Lenkmoment Fahrer Stellglied, ID: TAR_STMOM_DV_ACT) Sender: ICM_QL - Alive
+D52C05	Signalfehler (Aussentemperatur, ID: A_TEMP) Sender: Kombi, Kombi_Basis - Undefiniert
+D52C0D	Signalfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME1 - Undefiniert
+D52C1A	Signalfehler (Fahrgestellnummer, ID: FAHRGESTELLNUMMER) Sender: CAS, FEM - Undefiniert
+D52C2A	Signalfehler (Kilometerstand/Reichweite, ID: KILOMETERSTAND) Sender: Kombi, Kombi_Basis - Undefiniert
+D52C3D	Signalfehler (Soll Anteil Lenkmoment Fahrer, ID: TAR_QTA_STRMOM_DV) Sender: ICM_QL - Ungultig
+D52C3E	Signalfehler (Soll Anteil Lenkmoment Fahrer, ID: TAR_QTA_STRMOM_DV) Sender: ICM_QL - Undefiniert
+D52C3F	Signalfehler (Soll Lenkmoment Fahrer Stellglied, ID: TAR_STMOM_DV_ACT) Sender: ICM_QL - Ungultig
+D52C40	Signalfehler (Soll Lenkmoment Fahrer Stellglied, ID: TAR_STMOM_DV_ACT) Sender: ICM_QL - Undefiniert
+D52C44	Signalfehler (Status Energieerzeugung, ID: ST_ENERG_GEN) Sender: DME1 - Ungultig
+D52C45	Signalfehler (Status Energieerzeugung, ID: ST_ENERG_GEN) Sender: DME1 - Undefiniert
+D52C5C	Signalfehler (Vorgabe Leistung Elektrisch, ID: SPEC_PWR_EL) Sender: DME1 - Ungultig
+D52C5D	Signalfehler (Vorgabe Leistung Elektrisch, ID: SPEC_PWR_EL) Sender: DME1 - Undefiniert
+D52C78	Signalfehler (Soll Anteil Lenkmoment Fahrer, ID: TAR_QTA_STRMOM_DV) Sender: ICM_QL - Qualifier
+D52C79	Signalfehler (Spannung Bordnetz, ID: U_BN) Sender: DME1 - Ungultig
+D52C7A	Signalfehler (Spannung Bordnetz, ID: U_BN) Sender: DME1 - Undefiniert
+D52C83	Signalfehler (Soll Lenkmoment Fahrer Stellglied, ID: TAR_STMOM_DV_ACT) Sender: ICM_QL - Qualifier
+FFFFFF	unbekannter Fehlerort

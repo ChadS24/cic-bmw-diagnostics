@@ -1,0 +1,181 @@
+004E20	Electrical push plate A
+004E21	Electrical push plate A
+004E22	Electrical push plate A
+004E25	Electrical push plate D
+004E26	Electrical push plate D
+004E27	Electrical push plate D
+004E2A	Electrical push plate B
+004E2B	Electrical push plate B
+004E2C	Electrical push plate B
+004E30	Electric pressure plate E
+004E31	Electric pressure plate E
+004E32	Electric pressure plate E
+004E35	Electrical push plate C
+004E36	Electrical push plate C
+004E37	Electrical push plate C
+004E3A	Electric pressure plate WK
+004E3B	Electric pressure plate WK
+004E3C	Electric pressure plate WK
+004E40	Electric pressure plate SYS
+004E41	Electric pressure plate SYS
+004E42	Electric pressure plate SYS
+004E45	Solenoid valve Pos
+004E46	Solenoid valve Pos
+004E47	Solenoid valve Pos
+004E55	Solenoid valve HIS
+004E56	Solenoid valve HIS
+004E57	Solenoid valve HIS
+004E5A	Solenoid parking brake holding magnet
+004E5B	Solenoid parking brake holding magnet
+004E5C	Solenoid parking brake holding magnet
+004E70	Converter lockup clutch
+004E7F	translation monitoring
+004E81	Translation monitoring clutch A
+004E82	Translation monitoring clutch B
+004E83	Translation monitoring clutch C
+004E84	Translation monitoring clutch D
+004E85	Translation monitoring clutch E
+004E86	Translation monitoring clutches A and B
+004E87	Translation monitoring clutches A and D
+004E88	Translation monitoring clutches B and D
+004E89	Translation monitoring clutches B and E
+004E8A	Translation monitoring clutches C and D
+004E8B	Translation monitoring clutches A and E
+004E8C	Translation monitoring clutches A and C
+004E8D	Translation monitoring clutches B and C
+004E8E	Translation monitoring clutches C and E
+004E8F	Translation monitoring clutches D and E
+004E90	Translation monitoring clutches A, B and C
+004E91	Translation monitoring clutches A, B and E
+004E92	Translation monitoring clutches B, C and E
+004E93	Translation monitoring clutches B, D and E
+004E94	Translation monitoring clutches B, C and D
+004E95	Translation monitoring clutches C, D and E
+004E96	Translation monitoring clutches A, C and D
+004E97	Translation monitoring clutches A, D and E
+004E98	Translation monitoring clutches A, B and D
+004E9A	Translation monitoring circuit 1 -> x
+004E9B	Translation monitoring circuit 2 -> x
+004E9C	Translation monitoring circuit 3 -> x
+004E9D	Translation monitoring circuit 4 -> x
+004E9E	Translation monitoring circuit 5 -> x
+004E9F	Translation monitoring circuit 6 -> x
+004EA0	Translation monitoring circuit 7 -> x
+004EA1	Translation monitoring circuit 8 -> x
+004EA2	Translation monitoring all couplings
+004EB0	EGS power supply
+004EB1	EGS power supply
+004EB2	EGS power supply
+004EB3	EGS power supply
+004EB5	Power amplifiers
+004EB6	Power amplifiers
+004EBA	Sensor power supply
+004EC0	Output speed sensor
+004EC4	Output speed sensor
+004EC5	Turbine speed sensor
+004EC6	Turbine speed sensor
+004EC8	position sensor
+004EC9	parking lock
+004ECA	parking lock
+004ECB	steering wheel Tip
+004ECC	steering wheel Tip
+004ECD	position valve
+004ECE	sensors
+004ECF	sensors
+004ED0	Oil temperature sensor
+004ED1	Oil temperature sensor
+004ED2	Substrate temperature sensor CG130
+004ED3	Substrate temperature sensor
+004ED4	Substrate temperature sensor CG130
+004ED5	Substrate temperature sensor LM71
+004ED6	Substrate temperature sensor LM71
+004ED7	sensors
+004EE5	Watchdog
+004EE6	Watchdog
+004EF0	EPROM
+004EF2	EEPROM
+004EF3	coding
+004EF5	reset
+004EFA	Positive engine intervention
+004EFB	Positive engine intervention
+004EFC	Positionsplausibilisierung
+004EFD	Positionsplausibilisierung
+004F00	Shift-by-wire
+004F01	Shift-by-wire
+004F13	temperature sensor
+004F25	Positive engine intervention
+004F35	Collision of measures
+004F4B	EWS
+004F5A	Electric pressure plate logic
+004F5B	Electric pressure plate logic
+004F5C	Electric pressure plate logic
+004F5D	Electric pressure plate logic
+004F90	Safety Reaction Manager
+004F95	microcontroller device
+004F9A	position indicator
+004F9B	position indicator
+004FA5	Electric pressure plate logic
+004FAA	position specification
+004FB0	HIS (MSA)
+004FB2	HIS Plausi
+004FB5	vehicle speed
+004FCA	interface GWS
+004FCB	interface GWS
+004FD0	position specification
+004FD5	Fehlverbau
+004FE5	Torque sensor
+004FF1	Oil temperature sensor
+004FF2	Oil temperature sensor
+004FF3	Substrate temperature sensor CG130
+004FF4	Substrate temperature sensor LM71
+004FF5	Shift-by-wire counter EGNER
+004FF6	Shift-by-wire counter EGNER
+004FF7	Shift-by-wire counter EGNER
+004FF8	Negative engine intervention
+004FF9	Negative engine intervention
+004FFB	Intensity torque intervention
+004FFE	SAB counter
+005101	DSC interface (stunt driver) (ST_CT_BRPD_DME, 0xA8)
+00510B	DSC interface
+00510C	DSC interface
+00510D	Interface DME / DDE
+00510E	Interface DME / DDE (embassy STAT_MSA, 0x308, signal ST_MSA_FN)
+005110	Interface ACSM / SSFA (FA) belt (SW_BLBT_DVRG, 0x2F1) (new) or (SW_BLBT_DR, 0x2FA) (old)
+005115	Interface DME / DDE (speed) (RPM_ENG, 0xAA)
+005116	Interface DME / DDE
+005118	DSC interface
+005125	CAS interface (door contact) (ST_DSW_DRD, 0x2FC or ST_DSW_DRD_VRFD_2, 0x1E1h)
+00512A	Interface DME / DDE (accelerator)
+005130	interface GWS
+005135	Interface DME / DDE (engine speed)
+005136	Interface DME / DDE (engine idle target speed RPM_IDLG_TAR, 1D0h and RPM_IDLG_TAR_EXT, 383h)
+005137	Interface DME / DDE
+00CF07	CAN
+00CF10	Message (torque 1 PT-CAN, A8h) for (EGS_EL, PT-CAN) of (dmex, PT-CAN)
+00CF17	Embassy (OBD data engine 3EFh) for (EGS_EL, PT-CAN) of (dmex, PT-CAN)
+00CF1A	Embassy Group error 1 (impact when driving = significantly) for (EGS_EL, PT-CAN) of (dmex, PT-CAN)
+00CF1B	Embassy Group Error 2 (impact when driving = possible) for (EGS_EL, PT-CAN) of (dmex, PT-CAN)
+00CF1C	Embassy Group error 3 (impact when driving = no) for (EGS_EL, PT-CAN) of (dmex, PT-CAN)
+00CF20	Embassy (wheel speed PT-CAN, CEh) for (EGS_EL, PT-CAN) of (DSC, PT-CAN)
+00CF2A	Embassy Group error 1 (impact when driving = significantly) for (EGS_EL, PT-CAN) of (DSC_Modul, PT-CAN)
+00CF2B	Embassy Group Error 2 (impact when driving = possible) for (EGS_EL, PT-CAN) of (DSC_Modul, PT-CAN)
+00CF2C	Embassy Group error 3 (impact when driving = no) for (EGS_EL, PT-CAN) of (DSC_Modul, PT-CAN)
+00CF31	Embassy (Operation gear selector 2, 198h) for (EGS_EL, PT-CAN) of (GWS, PT-CAN)
+00CF32	Embassy (Operation gear selector LIN, 2h) for (EGS_EL, PT-CAN) of (GWS, LIN)
+00CF35	interface GWS
+00CF47	Embassy Group error 3 (impact when driving = no) for (EGS_EL, PT-CAN) of (combi, PT-CAN)
+00CF4A	Embassy (Status damper program, 326H) for (EGS_EL, PT-CAN) of (VDM, PT-CAN)
+00CF55	Embassy Group error 1 (impact when driving = significantly) for (EGS_EL, PT-CAN) of (CAS, PT-CAN)
+00CF56	Embassy Group Error 2 (impact when driving = possible) for (EGS_EL, PT-CAN) of (CAS, PT-CAN)
+00CF57	Embassy Group error 3 (impact when driving = no) for (EGS_EL, PT-CAN) of (CAS, PT-CAN)
+00CF5C	Embassy (Status trailers, 2E4h) for (EGS_EL, PT-CAN) of (AHM, PT-CAN)
+00CF5F	Embassy (delay requirement EMF PT-CAN, AEh) for (EGS_EL, PT-CAN) of (EMF, PT-CAN)
+00CF60	Message (status EMF PT-CAN, 201h) for (EGS_EL, PT-CAN) of (EMF, PT-CAN)
+00CF61	Embassy (Stella demand EMF, 1A7h) for (EGS_EL, PT-CAN) of (EMF, PT-CAN)
+00CF64	Embassy (seat occupancy Gurtkontakte, 2FAh) for (EGS_EL, PT-CAN) of (ACSM, PT-CAN)
+00CF65	Embassy (Status door sensors Fused BN2000, 1E1h) for (EGS_EL, PT-CAN) of (FRMFA, PT-CAN)
+00CF66	Embassy (Operation gear selector, 192h) for (EGS_EL, PT-CAN) of (SSL, PT-CAN)
+00CF67	Embassy (SSL on K-Line) for (EGS_EL, PT-CAN) of (SSL, K-Line)
+00CF6E	Embassy (Status driver recognition, 2F1h) for (EGS_EL, PT-CAN) of (ACSM, PT-CAN)
+00CF70	Message (Bedienung_HDC, 0x31A) is faulty, receiver EGS_EL (PT-CAN), the transmitter IHKA (K CAN)
+00FFFF	unknown fault

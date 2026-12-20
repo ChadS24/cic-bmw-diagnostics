@@ -1,0 +1,21 @@
+00A388	red signal from RGB output 2 outside of tolerance
+00A389	green signal from RGB input outside of tolerance or RGB-Connection defective
+00A38A	blue signal from RGB input outside of range
+00A38B	synchronic signal from PGB input outside tolerance
+00A38C	FBAS input signal out of tolerance
+00A38D	remote voltage outside tolerance
+00A38E	remote current outside tolerance
+00A390	FBAS output signal 1 out of tolerance
+00A391	FBAS output signal 2 out of tolerance
+00A392	red signal from RGB output1 outside of tolerance
+00A393	green signal from RGB output1 outside of tolerance or RGB-Connection defective
+00A394	blue signal from RGB output 1 outside of range
+00A395	red signal from RGB input outside of tolerance
+00A396	green signal from RGB output1 outside of tolerance or RGB-Connection defective
+00A397	blue signal from RGB output 2 outside of range
+00DBCC	although shutdown (execute) was send, the light doesn't shut off. (Error_Light_Not_Off).
+00DBCE	although shutdown (execute) was send, the light doesn't shut off. (Error_Light_Not_Off).
+00DBD0	Ring diagnosis check done (Error_Ring_Diagnose).
+00DBD1	to long or/and to much unlocks (error_unlock_long).
+00DBD2	One device has been shut down by over temp (Error_Temp_Shutdown).
+00FFFF	Unknown error location

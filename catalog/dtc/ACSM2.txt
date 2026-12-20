@@ -1,0 +1,152 @@
+0093A8	ZK0 / driver airbag 1st stage
+0093A9	ZK1 / belt tightener driver
+0093AA	ZK 2 / belt tightener passenger
+0093AB	ZK3 / passenger airbag 1st stage
+0093AC	ZK4 / front seat airbag Links
+0093AD	ZK5 / front seat airbag Right
+0093AE	ZK6 / headrest left
+0093AF	ZK7 / headrest right
+0093B0	ZK8 / curtain airbag Links (E70. E84)
+0093B1	ZK9 / curtain airbag law (E70, E84)
+0093B2	ZK10 / safety battery terminal
+0093B3	ZK11 / passenger airbag 2nd stage
+0093B4	ZK12 / driver airbag 2nd stage
+0093B5	ZK13 / belt tensioner rear links
+0093B6	ZK14 / belt tensioner rear right
+0093B7	ZK15 / anchor-fitting driver
+0093B8	ZK16 / adaptive belt force limiters Driver
+0093B9	ZK17 / adaptive belt force limiters passenger
+0093BA	buckle driver
+0093BB	buckle passenger
+0093BC	Buckle back links
+0093BD	Buckle rear right
+0093BE	Passenger Airbag Off switch (POS)
+0093BF	Driver seat position sensor
+0093C0	Passenger seat position sensor
+0093C1	SBE passenger
+0093C2	SBE seat mat
+0093C3	OC3
+0093C4	OC3 - Data memory full
+0093C5	OC3 - System not yet released
+0093C6	SLV / driver's seat module
+0093C7	SLV passenger
+0093C8	UPFRONT links
+0093C9	UPFRONT law
+0093CA	MRSA B-pillar X direction Left
+0093CB	MRSA B-pillar X direction Right
+0093CC	MRSA B-pillar Y direction Left
+0093CD	MRSA B- pillar Y direction Right
+0093CE	MRSA door links
+0093CF	MRSA Door Right
+0093D0	Supply voltage - undervoltage
+0093D1	Supply voltage - overvoltage
+0093D2	Passenger Airbag Off lamp (POL)
+0093D3	CBD block - CRC error by writing coding
+0093D4	Crash Message memory - At least one crash telegram is stored
+0093D5	Crash Message memory - Three Crash messages are stored
+0093D6	Zentralsteuergeraet - SG is not locked
+0093D7	Zentralsteuergeraet - Internal error
+0093D8	OC3 - system could not be released
+0093D9	UPFRONT Links - wrong measuring range / no or faulty ID
+0093DA	UPFRONT links - Data implausible
+0093DB	UPFRONT right - wrong measuring range / no or faulty ID
+0093DC	UPFRONT law - Data implausible
+0093DD	MRSA B-pillar X direction Left - wrong measuring range / no or faulty ID
+0093DE	MRSA B-pillar X direction Left - Data implausible
+0093DF	MRSA B-pillar X direction right - wrong measuring range / no or faulty ID
+0093E0	MRSA B-pillar X direction Right - Data implausible
+0093E1	MRSA B-pillar Y direction Left - wrong measuring range / no or faulty ID
+0093E2	MRSA B-pillar Y direction Left - Data implausible
+0093E3	MRSA B-pillar Y direction right - wrong measuring range / no or faulty ID
+0093E4	MRSA B-pillar Y law - sensor measurement data implausible
+0093E5	MRSA door Links - wrong measuring range / no or faulty ID
+0093E6	MRSA door links - Data implausible
+0093E7	MRSA Door Right - wrong measuring range / no or faulty ID
+0093E8	MRSA Door Right - Data implausible
+0093E9	STL airbag warning light
+0093EB	TCU output
+0093EC	EEPROM layout does not match the software version
+0093ED	Zentralsteuergeraet / satellite - Unknown error
+0093EE	MRSA door links - pressure sensor outside measuring range
+0093EF	MRSA door links - absolute pressure outside the measuring range
+0093F0	MRSA door links - difference between the absolute pressure outside the measuring range
+0093F1	MRSA Door Right - pressure sensor outside measuring range
+0093F2	MRSA Door Right - absolute pressure outside the measuring range
+0093F3	MRSA Door Right - difference between the absolute pressure outside the measuring range
+0093F6	Alert threshold - Review Ausloeseschwelle
+0093FB	SBR - Function - speed signal is missing
+0093FE	not fitted sensor - rollover function
+0093FF	Rollover Controller
+009400	SBE_BF - Fehlverbau SBE - type passenger
+009401	Rollover Controller - Alive counters flawed
+009402	Rollover Controller - Internal error
+009403	Rollover Controller - Ausloesekreis left
+009404	Rollover Controller - Ausloesekreis right
+009405	Rollover controller data memory full
+009406	Rollover Controller - undervoltage
+009407	Rollover Controller - PDC takes too long
+009408	Supply voltage - undervoltage in PDC
+009409	Rollover Controller - Further PDC in normal operation
+00940A	Supply voltage - overvoltage in PDC
+00940D	with brightness information not received telegram - LCD luminance
+009410	ZK18 / anchor-fitting passenger
+009411	ZK19 / high-voltage safety shut-off (Pyrofuse, E72)
+009412	Knee airbag driver (E88, E93, E84)
+009413	Knee airbag passenger (E88, E93, E84)
+009414	CLU2VDA - Telegram CLU2VDA from the F-CAN does not receive or invalid content
+009415	Did not get your telegram Input Sensor Data rose from the F-CAN or invalid Content - Input Sensor Data Rose
+009418	Passenger airbag adaptive (E84)
+009419	Aufrollstrammer driver
+00941A	Aufrollstrammer passenger
+00941C	coding
+00941D	Reserve E88 / ZK15
+00941E	Reserve E88 / ZK17
+00941F	Knee airbag passenger E84 US ZK 18 / ZK 18 Reserve E88
+009420	SBE_BF - SBE mat-driver does not match the encoding
+009421	Aufrollstrammer left
+009422	Aufrollstrammer right
+009423	Adaptive Gurtkraftegrenzer left
+009424	Adaptive Gurtkraftegrenzer right
+009425	Fussgaengerschutzsystem front left
+009426	Fussgaengerschutzsystem front right
+009427	Fussgaengerschutzsystem rear left
+009428	Fussgaengerschutzsystem rear right
+009429	FGS_SB pedestrian protection sensor timeout vehicle speed at Alert
+00942A	FGS_SB pedestrian protection sensor timeout dynamic data Normal
+00942B	FGS_SB pedestrian protection sensor timeout dynamic data alert
+00942C	FGS_SB pedestrian protection sensor timeout static data
+00942D	FGS_SB pedestrian protection sensor timeout temperature
+00942E	FGS_SB pedestrian protection sensor offset drift
+00942F	FGS_SB pedestrian protection sensor plausibility dynamic data
+009430	FGS_SB pedestrian protection sensor Sensor Band - Wrong measuring range / no or faulty ID
+009431	FGS_SB pedestrian protection sensor Sensor Band - sensorData implausible
+009432	FGS_SB pedestrian protection sensor
+009433	FGS_SB pedestrian protection sensor PAS4 Init2 data flawed
+009434	CIS mat - short circuit or interruption
+009435	CIS mat - short circuit or interruption due to moisture
+009436	CIS mat - CIS error 3
+009437	CIS mat - CIS readings implausible
+009438	CIS mat - CIS readings implausible due to moisture
+009439	CIS mat - CIS error 6
+00943A	CIS CIS mat IQ values ??outside the measuring range
+00943B	CIS mat - CIS error 8
+00943C	CIS mat - CIS internal hardware error
+00943D	CIS mat - CIS internal hardware error due to moisture
+00943E	CIS mat - CIS internal ECU hardware error
+00943F	CIS mat - CIS error of internal memory
+009440	CIS mat - CIS error coding
+009441	CIS mat - CIS Verbaufehler
+009442	CIS mat - CIS Error 15
+009443	CIS mat - CIS Vbat overvoltage / undervoltage
+00944E	CIS
+00944F	Fussgaengerschutzsystem: crash message saved
+009452	FGS_SB pedestrian protection sensor offset calibration error
+009453	FGS_SS pedestrian protection safing sensor - Incorrect measurement range / no or faulty ID
+009454	FGS_SS pedestrian protection safing sensor - implausible sensorData
+009455	FGS safing sensor
+009456	FGS_SB Fussgaegerschutzsensor Arming missing
+00C944	Bus line fault - General.
+00C947	Bus communication error
+00C948	Bus line fault - General.
+00C94B	Bus communication error
+00FFFF	unknown fault

@@ -1,0 +1,17 @@
+00A168	IPC Startup Error.
+00A169	IPC Operation Error.
+00A16A	CRC Flash ROM Error.
+00A16B	CRC GW Table Error.
+00A16C	EEPROM Error.
+00A16D	energy saving mode active.
+00E184	CAN High/Low-Line Error.
+00E187	CAN Bus OFF Error.
+00E18C	Device didn't accept or confirm monitoring message. (Error_Monitoring).
+00E18D	Wake Up Device tried to wake up network 3-times without success. (Error_WakeUp_Failed).
+00E18E	Although Shutdown(Execute) was sent light did not switch off (Error_Light_Not_Off).
+00E18F	central Registry does not match with debit configuration (Error_Registry_New).
+00E190	Ring Diagnosis Check done (Error_Ring_Diagnose).
+00E191	to long and/or to many unlocks (Error_Unlock_Long).
+00E192	A Device has switched off because of high temperature (Error_Temp_Shutdown).
+00E194	No CLAMP_STATUS via CAN received.
+00FFFF	Unknown error location

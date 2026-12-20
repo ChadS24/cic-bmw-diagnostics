@@ -1,0 +1,728 @@
+021C00	SC-VSM Energiesparmodus aktiv VSM
+02FF1C	SC-DM TEST_APPL
+480002	Betriebsbereitschaft Dimmung
+480004	Betriebsbereitschaft TLC
+480005	Betriebsbereitschaft Klemmen-Steuerung [gueltig bis F001-08-09-I510]
+480006	KL30 Unterspannung
+480007	KL30 Uberspannung
+480008	Flexray - Sporadischer Busfehler (Flexray asynchron)
+480009	S-CAN Bus Fehler
+48000A	Errormode Vergleich Fahrgestellnummer
+48000F	Motorlagewinkel AL ungueltig
+480010	Motorlagewinkel HSR ungueltig
+480011	SZL neu verbaut
+480012	AL langsame Lenkwinkelsynchronisation
+480013	AL im Pausemodus und Fahrzeug rollt
+480014	AL inaktiv und Fahrzeug rollt
+48001F	Abschaltung Hauptrechner
+480020	Abschaltung Uberwachungsrechner
+480021	Sicherheitsabschaltung Uberwachungsrechner
+480023	Ruckuberwachung
+480024	Sicherheitsabschaltung Antrieb
+480025	Sicherheitsabschaltung Bremse
+480026	Stillstandsmanagement
+48002A	Bereitschaft Fahrpedal
+48002C	Betriebsbereitschaft Bremsensteuergerat
+48002D	Betriebsbereitschaft Kombi
+48002E	Betriebsbereitschaft Motorsteuergerat
+480032	DSC ANZ unplausibel
+480033	OBR Offset Gierrate
+480035	Rechter SRR dejustiert
+480036	Linker SRR dejustiert
+480037	SRR R Sensor SG Fehler
+480038	SRR R Sensor temporarer Fehler
+480039	SRR L Sensor SG Fehler
+48003A	SRR L Sensor temporarer Fehler
+48003B	SG Fehler LRR/FRR Status
+48003C	LRR/FRR dejustiert (LDM Fusionsalgorithmus)
+480043	Errormode wegen Built in Selftest - Initialtest fehlgeschlagen
+480045	Errormode wegen Built in Selftest - Zyklischer Test fehlgeschlagen
+480046	Modus fur Rollenprufstand ist aktiv
+480048	Betriebsbereitschaft Kamera System
+480049	Betriebsbereitschaft Ruck-Radar Sensoren
+48004A	Betriebsbereitschaft Vibrations-Aktuator Lenkrad
+48004B	Betriebsbereitschaft Aussen-Spiegel Warnung (ab F001_09_03 nur links) [gueltig bis F001-09-09-I450]
+48004C	Betriebsbereitschaft Taster Spur-Wechsel Warnung
+48004D	Betriebsbereitschaft Taster Spur-Verlassen Warnung
+48004F	Betriebsbereitschaft Fahr-Licht Sensor
+480051	Betriebsbereitschaft Vertikal-Dynamik-System
+480052	Betriebsbereitschaft Blinker Ansteuerung [gueltig bis F001-08-09-I510]
+480055	EVV sporadischer Fehler
+480056	EVV Unterbrechung Schaltkreis
+480057	EVV Kurzschluss Masse gegen Low Side
+480058	EVV Kurzschluss Klemme 30 gegen Low Side
+480059	EVV Kurzschluss Masse gegen High Side
+48005A	EVV Kurzschluss Klemme 30 gegen High Side
+48005B	EVV Kurzschluss Spulenwindung
+48005C	EVV nicht lokalisierbarer Kurzschluss gegen Masse
+48005D	EVV nicht lokalisierbarer Kurzschluss gegen Klemme 30
+48005E	Servo sporadischer Fehler
+48005F	Servo Unterbrechung Schaltkreis
+480060	Servo Kurzschluss Masse gegen Low Side
+480061	Servo Kurzschluss Klemme 30 gegen Low Side
+480062	Servo Kurzschluss Masse gegen High Side
+480063	Servo Kurzschluss Klemme 30 gegen High Side
+480064	Servo Kurzschluss Spulenwindung
+480065	Servo nicht lokalisierbarer Kurzschluss gegen Masse
+480066	Servo nicht lokalisierbarer Kurzschluss gegen Klemme 30
+480067	Hohenstand VL Versorgungsspannung
+480068	Hohenstand VL Messspannung grosser U max
+480069	Hohenstand VL Messspannung kleiner U min
+48006A	Hohenstand VR Versorgungsspannung
+48006B	Hohenstand VR Messspannung grosser U max
+48006C	Hohenstand VR Messspannung kleiner U min
+48006D	Hohenstand HL Versorgungsspannung
+48006E	Hohenstand HL Messspannung grosser U max
+48006F	Hohenstand HL Messspannung kleiner U min
+480070	Hohenstand HR Versorgungsspannung
+480071	Hohenstand HR Messspannung grosser U max
+480072	Hohenstand HR Messspannung kleiner U min
+480073	Fehler Beschleunigungssensoren. Adaptivdaten fur Sensortoleranz auf Maximalwert
+480075	AL im Errormodus
+480076	AL im undefinierten Statemaschine Zustand
+480078	AL im Werksmodus
+480079	AL AGB (Dynamik zu gering, Fehleramplitude zu gross)
+48007C	HC1 Kamera System
+48007D	HC1 Kombiinstrument [gueltig bis F001-08-09-I510]
+48007E	HC1 Bremsregelsystem
+48007F	HC1 Vertikaldynamiksystem [gueltig bis F001-08-09-I510]
+480080	HC1 Betriebsbereitschaft EPS
+480082	Errormode CPU1 wegen SU_TIMEOUT
+480083	Errormode CPU1 wegen ECC
+480084	Errormode CPU1 wegen IPC
+480085	Errormode CPU1 wegen CPU2_MODE
+480086	Errormode CPU1 wegen CPU2_SW
+480087	Flexray asynchron [gueltig bis F001-09-08-I450]
+480088	Errormode CPU1 wegen OS_ASYNC
+480089	Errormode CPU1 wegen RESET_CPU2
+48008A	Errormode CPU1 wegen DIV_CALC
+48008B	Errormode CPU1 wegen CODING_DATA
+48008C	Errormode CPU1 wegen EXCEPTION_CPU
+48008D	Errormode CPU1 wegen FMPLL_LOC
+48008E	Errormode CPU1 wegen FMPLL_LOL
+48008F	Errormode CPU1 wegen UNDERVOLTAGE_MTA
+480090	Errormode CPU1 wegen ERR_VOL_TLE
+480091	Errormode CPU1 wegen ERR_VOL_LM
+480092	Errormode CPU1 wegen DMA
+480093	Errormode CPU1 wegen OS Deadline
+480094	Errormode CPU1 wegen OS Sys Stackoverflow
+480096	Errormode CPU2 wegen ECC
+480097	Errormode CPU2 wegen IPC
+480098	Errormode CPU2 wegen CODING_DATA
+480099	Errormode CPU2 wegen EXCEPTION_CPU
+48009A	Errormode CPU2 wegen FMPLL_LOC
+48009B	Errormode CPU2 wegen FMPLL_LOL
+48009C	Errormode CPU2 wegen ERR_VOL_TLE [gueltig bis F001-09-08-I450]
+48009D	Errormode CPU2 wegen ERR_VOL_LM [gueltig bis F001-09-08-I450]
+48009E	Errormode CPU2 wegen DMA
+48009F	Sensor PsiP1 RefSpg zu hoch niedrig
+480100	HSR langsame Lenkwinkelsynchronisation
+480101	Sensor PsiP1 SPI Uebertragungs Fehler
+480102	Sensor PsiP1 Passiver Selbsttest fehlgeschlagen
+480103	Sensor PsiP2 Sig unterer Fehlerbereich
+480104	Sensor PsiP2 Sig oberer Fehlerbereich
+480105	Sensor PsiP2 RefSpg zu hoch niedrig
+480106	Sensor PsiP2 SPI Uebertragungs Fehler
+480107	Sensor PsiP2 Passiver Selbsttest fehlgeschlagen
+480108	Sensor AX Sig unterer Fehlerbereich
+480109	Sensor AX Sig oberer Fehlerbereich
+48010A	Sensor AX RefSpg zu hoch niedrig
+48010B	Sensor AX SPI Uebertragungs Fehler
+48010D	FDS Sport abgesteckt
+48010E	FDS Normal abgesteckt
+48010F	FDS DTC abgesteckt
+480110	HSR AGB (Dynamik zu gering, Fehleramplitude zu gross)
+480111	FDS Sport Deaktivierung Handtaschen Funktion
+480112	FDS Normal Deaktivierung Handtaschen Funktion
+480113	FDS DTC Deaktivierung Handtaschen Funktion
+480114	Infoeintrag: Fahrdynamikschalter - Funktionale Einschrankung aufgrund eines ausgefallenen Partner-Steuergerats
+480116	Hohenstandsabgleich noch nicht durchgefuhrt
+480117	Hohenstandsabgleich Werte unplausibel
+48011A	Fehler Gierrate ay - Signalueberwachung: Redundanzfehler
+48011B	Fehler Querbeschleunigung ay1 - Signalueberwachung: Modellfehler Sensor 1
+48011C	Fehler Querbeschleunigung ay1 - Signalueberwachung: Signalqualitat Sensor 1 ungenuegend
+48011D	Fehler Querbeschleunigung ay2 - Signalueberwachung: Modellfehler Sensor 2
+48011E	Fehler Querbeschleunigung ay2 - Signalueberwachung: Signalqualitat Sensor 2 ungenuegend
+48011F	Fehler Gierrate psiP - Signalueberwachung: Redundanzfehler
+480121	Fehler Gierrate psiP1 - Signalueberwachung: Modellfehler Sensor 1
+480122	Fehler Gierrate psiP1 - Signalueberwachung: Signalqualitat Sensor 1 ungenuegend
+480123	Fehler Gierrate psiP2 - Signalueberwachung: Modellfehler Sensor 2
+480124	Fehler Gierrate psiP2 - Signalueberwachung: Signalqualitat Sensor 2 ungenuegend
+480125	Fehler Laengsbeschleunigung ax - Signalueberwachung: Modellfehler
+480126	Fehler Laengsbeschleunigung ax - Signalueberwachung: Signalqualitat ungenuegend
+480127	Fehler Lenkwinkel Fahrer - Signalueberwachung: Modellfehler
+480128	Fehler Lenkwinkel effektiv - Modelluberwachung zugeschlagen
+480129	Fehler Lenkwinkel effektiv - Endanschlagsuberwachung zugeschlagen
+48012A	Fehler Querbeschleunigung ay - Diversitares Rechnen HL-Software
+48012B	Fehler Gierrate psiP - Diversitares Rechnen HL-Software
+48012C	Fehler Laengsbeschleunigung ax - Diversitares Rechnen HL-Software
+48012D	Fehler Lenkwinkel Fahrer - Diversitares Rechnen HL-Software
+48012E	Fehler Lenkwinkel effektiv - Diversitares Rechnen HL-Software
+48012F	Fehler Querbeschleunigung aus Seitenneigung - Diversitares Rechnen HL-Software
+480131	Fehler Fahrgeschwindigkeit vx - Diversitares Rechnen HL-Software
+480132	Fehler Lenkwinkel Aktivlenkung - Vorzeichenfehler/ ASA falsch codiert
+480134	Fahrtrichtung unsicher bei vx groesser 2 m/s
+480135	SZL neu abgeglichen
+480136	AL schnelle Lenkwinkelsynchronisation
+480137	HSR inaktiv und Fahrzeug rollt
+480138	HSR im Pausemodus und Fahrzeug rollt
+480139	HSR im undefinierten Statemaschine Zustand
+48013B	HSR schnelle Lenkwinkelsynchronisation
+48013D	Betriebsbereitschaft Ausgabe PCW
+48013E	Betriebsbereitschaft Schalten PCW Vorwarnung
+48013F	Betriebsbereitschaft Verstellen PCW Warnstufen
+480140	Betriebsbereitschaft Vorbefullung Bremse
+480141	Betriebsbereitschaft Parametrieren DBC Bremse
+480142	Betriebsbereitschaft Schlupfregel Stabilisierung DSC
+480143	Betriebsbereitschaft Bedienung Tempomat
+480144	LDM funktionale Deaktivierung
+480145	Sensor AY1 Sig unterer Fehlerbereich
+480146	Sensor AY1 Sig oberer Fehlerbereich
+480147	Sensor AY1 RefSpg zu hoch niedrig
+480148	Sensor AY1 SPI Uebertragungs Fehler
+48014A	Sensor AY2 Sig unterer Fehlerbereich
+48014B	Sensor AY2 Sig oberer Fehlerbereich
+48014C	Sensor AY2 RefSpg zu hoch niedrig
+48014D	Sensor AY2 SPI Uebertragungs Fehler
+48014F	Sensor PsiP1 Sig unterer Fehlerbereich
+480150	Sensor PsiP1 Sig oberer Fehlerbereich
+480151	FDS Sport Kurzschluss Masse
+480152	FDS Normal Kurzschluss Masse
+480153	FDS DTC Kurzschluss Masse
+480154	HSR im Errormodus
+480158	Errormode Status TLE fehlerhaft [gueltig bis F001-09-08-I450]
+48015E	EMF defekt [gueltig bis F001-08-09-I500]
+48015F	Stillstandsmanagement nicht verfugbar
+480160	SC-Coding SG nicht codiert
+480161	SC-Coding CODING_EVENT_TRANSACTION_FAILED
+480162	SC-Coding Signaturfehler in Codierdaten
+480163	SC-Coding Codierdaten im falschen Fahrzeug
+480164	SC-Coding falsche Codierdaten
+482601	Hohenstand VL Fehler in Gleichung
+482602	Hohenstand VR Fehler in Gleichung
+482603	Hohenstand HL Fehler in Gleichung
+482604	Hohenstand HR Fehler in Gleichung
+482605	Errormode Kodierdaten von ZFM nicht plausibel
+482608	ARS Servicequalifier: Funktion fehler/ defekt:
+48260F	Adaptivdaten fur Lenkwinkeltoleranz auf Maximalwert
+482611	Stillstandsmanagement hat nicht ubernommen
+482614	Uberwachungsschwellen der Querbeschleunigungsuberwachung uber Kodierung aufgeweitet
+482615	Fehler Funktionsbeleuchtung iBrake
+482616	LDM-Empfangsschicht: Unterbrechung
+482617	LDM-Sensortask: Rechenzeituberschreitung
+482618	FDS Normal Tracker-Spannung
+482619	FDS Sport Tracker-Spannung
+48261A	FDS DTC Tracker-Spannung
+48261B	Conti Produktionsdaten ungultig oder SG ist keine Serien-HW
+48261C	Fehleramplitude auf Gierratenutzsignal aufgrund Fehlerverdacht
+48261D	Fehleramplitude auf Querbeschleunigungsnutzsignal aufgrund Fehlerverdacht
+48261E	Fehleramplitude auf Langsbeschleunigungsnutzsignal aufgrund Fehlerverdacht
+48261F	Fehleramplitude auf Lenkwinkelnutzsignal aufgrund Fehlerverdacht
+482620	Sensor AX Aktiver Selbsttest fehlgeschlagen
+482621	Sensor AY1 Aktiver Selbsttest fehlgeschlagen
+482622	Sensor AY2 Aktiver Selbsttest fehlgeschlagen
+482623	Sensor PsiP1 Aktiver Selbsttest fehlgeschlagen
+482624	Sensor PsiP2 Aktiver Selbsttest fehlgeschlagen
+48262B	Betriebsbereitschaft Aussen-Spiegel Warnung rechts
+48262C	EPS liefert trotz Motor lauft keine Unterstutzung
+48262E	Errormode CPU2 wegen OS Deadline
+48262F	Errormode CPU2 wegen OS Sys Stackoverflow
+482630	Flexray - Ausfall aller Botschaften ohne Flexray-Asynchronitat
+482631	Kein SLD-fahiges Motorsteuergerat verbaut
+482632	Sicherheit SLD: Antriebsfreigabe
+482633	Sicherheit SLD: Sicherheitsabschaltung
+482634	Sicherheit HDC: Antriebsfreigabe
+482635	Sicherheit HDC: Sicherheitsabschaltung
+482636	Abschaltung durch Sicherheitskoordinator: Antrieb
+482637	Abschaltung durch Sicherheitskoordinator: Bremse
+482638	Abschaltung durch Sicherheitskoordinator: Betriebsmodus FMK
+482639	Abschaltung durch Sicherheitskoordinator: Sicherheitsabschaltung
+48263A	iBrake: Sicherheitsabschaltung durch Hauptrechner
+48263B	iBrake: Sicherheit iBrake Abschaltung Bremse
+48263C	iBrake: Sicherheit iBrake Vorwarnung Verzoegerungsueberwachung
+48263D	Info: OS Sync Sprung
+482640	Betriebsbereitschaft DSC
+482643	Betriebsbereitschaft Aussen-Spiegel Warnung nur links
+482644	SLD: Abschaltung durch Uberwachungsrechner
+482645	SLD: Sicherheitsabschaltung durch Uberwachungsrechner
+482646	iBrake: Abschaltung durch Uberwachungsrechner
+482647	iBrake: Sicherheitsabschaltung durch Uberwachungsrechner
+482648	HDC: Abschaltung durch Uberwachungsrechner
+482649	HDC: Sicherheitsabschaltung durch Uberwachungsrechner
+48264A	HDC: Betriebsbereitschaft HDC-Funktion im DSC
+48264B	Sicherheitskoordinator: Abschaltung durch Uberwachungsrechner
+48264C	Sicherheitskoordinator: Sicherheitsabschaltung durch Uberwachungsrechner
+D0041F	FlexRay Hardware Fehler
+D00420	FlexRay Controller Fehler
+D00BFF	SC-DM TEST_COM
+D01401	Botschaftsfehler (Synchronisation Navigationsgraph, ID: NAV_GRAPH_SYNC) Sender: ZGW_Navi - Timeout
+D01402	Botschaftsfehler (Synchronisation Navigationsgraph, ID: NAV_GRAPH_SYNC) Sender: ZGW_Navi - Checksumme [gueltig bis F001-09-08-I450]
+D01411	Botschaftsfehler (SEN_DT_HDWOBS) Sender: FRR - Timeout
+D01428	Botschaftsfehler (Aussentemperatur, ID: A_TEMP) Sender: Kombi - Timeout
+D0142C	Signalfehler (Aussentemperatur, ID: A_TEMP) Sender: Kombi - Ungultig
+D0143E	Botschaftsfehler (Bedienung Fahrwerk, ID: BEDIENUNG_FAHRWERK) Sender: ZGW_Headunit - Timeout
+D01442	Signalfehler (Bedienung Fahrwerk, ID: BEDIENUNG_FAHRWERK) Sender: ZGW_Headunit - Ungultig
+D01443	Signalfehler (Bedienung Fahrwerk, ID: BEDIENUNG_FAHRWERK) Sender: ZGW_Headunit - Undefiniert
+D01444	Botschaftsfehler (Bedienung Wischertaster, ID: BEDIENUNG_WISCHER) Sender: SZL_LWS - Timeout
+D01445	Botschaftsfehler (Status Gurt Kontakt Sitzbelegung, ID: ST_BLT_CT_SOCCU) Sender: ACSM - Checksumme
+D01448	Signalfehler (Bedienung Wischertaster, ID: BEDIENUNG_WISCHER) Sender: SZL_LWS - Ungultig
+D01449	Botschaftsfehler (Bedienung Wischertaster, ID: BEDIENUNG_WISCHER) Sender: SZL_LWS - Alive [gueltig bis F001-08-09-I510]
+D0144E	Signalfehler (Fahrgestellnummer, ID: FAHRGESTELLNUMMER) Sender: CAS - Ungultig
+D01450	Signalfehler (Blinken, ID: BLINKEN) Sender: FRMFA - Ungultig
+D01451	Botschaftsfehler (Blinken, ID: BLINKEN) Sender: FRMFA - Timeout
+D01476	Signalfehler (Drehmoment Kurbelwelle 1, ID: TORQ_CRSH_1) Sender: DME/DDE - Ungultig
+D01482	Botschaftsfehler (Fahrgestellnummer, ID: FAHRGESTELLNUMMER) Sender: CAS - Timeout
+D01483	Botschaftsfehler (Status Vibration Lenkrad, ID: ST_VIB_STW) Sender: SZL_LWS - Checksumme [gueltig bis F001-09-08-I450]
+D01484	Botschaftsfehler (Status Vibration Lenkrad, ID: ST_VIB_STW) Sender: SZL_LWS - Alive
+D01494	Botschaftsfehler (Fahrzeugtyp, ID: FAHRZEUGTYP) Sender: CAS - Timeout
+D01495	Botschaftsfehler (Status Parkassistent, ID: ST_PMA) Sender: PMA - Checksumme [gueltig bis F001-09-08-I450]
+D01496	Botschaftsfehler (Status Parkassistent, ID: ST_PMA) Sender: PMA - Alive
+D01498	Signalfehler (Fahrzeugtyp, ID: FAHRZEUGTYP) Sender: CAS - Ungultig
+D01499	Signalfehler (Fahrzeugtyp, ID: FAHRZEUGTYP) Sender: CAS - Undefiniert
+D014AC	Botschaftsfehler (Fahrzeugzustand, ID: FZZSTD) Sender: JBBF - Timeout
+D014B2	Signalfehler (Fahrzeugzustand, ID: FZZSTD) Sender: JBBF - Ungultig
+D014B3	Signalfehler (Fahrzeugzustand, ID: FZZSTD) Sender: JBBF - Undefiniert
+D014B6	Signalfehler (Status Gurt Kontakt Sitzbelegung, ID: ST_BLT_CT_SOCCU) Sender: ACSM - Ungultig
+D014B7	Signalfehler (Status Gurt Kontakt Sitzbelegung, ID: ST_BLT_CT_SOCCU) Sender: ACSM - Undefiniert [gueltig bis F001-08-09-I510]
+D014D6	Botschaftsfehler (Ist Lenkwinkel Fahrer, ID: AVL_STEA_DV) Sender: SZL_LWS - Timeout
+D014D7	Botschaftsfehler (Ist Lenkwinkel Fahrer, ID: AVL_STEA_DV) Sender: SZL_LWS - Checksumme
+D014D8	Botschaftsfehler (Ist Lenkwinkel Fahrer, ID: AVL_STEA_DV) Sender: SZL_LWS - Alive
+D014DC	Signalfehler (Ist Lenkwinkel Fahrer, ID: AVL_STEA_DV) Sender: SZL_LWS - Ungultig
+D014DD	Signalfehler (Ist Lenkwinkel Fahrer, ID: AVL_STEA_DV) Sender: SZL_LWS - Undefiniert
+D014E5	Botschaftsfehler (Drehmoment Kurbelwelle 1, ID: TORQ_CRSH_1) Sender: DME/DDE - Checksumme
+D014F2	Botschaftsfehler (Kilometerstand/Reichweite, ID: KILOMETERSTAND) Sender: Kombi - Timeout
+D014F6	Signalfehler (Kilometerstand/Reichweite, ID: KILOMETERSTAND) Sender: Kombi - Ungultig
+D014F8	Botschaftsfehler (Klemmen, ID: KLEMMEN) Sender: CAS - Timeout
+D014F9	Botschaftsfehler (Klemmen, ID: KLEMMEN) Sender: CAS - Checksumme
+D014FA	Botschaftsfehler (Klemmen, ID: KLEMMEN) Sender: CAS - Alive
+D014FC	Signalfehler (Klemmen, ID: KLEMMEN) Sender: CAS - Ungultig
+D014FD	Signalfehler (Klemmen, ID: KLEMMEN) Sender: CAS - Undefiniert
+D01513	Botschaftsfehler (Drehmoment Kurbelwelle 1, ID: TORQ_CRSH_1) Sender: DME/DDE - Alive
+D01514	Signalfehler (Anzeige Checkcontrol Fahrdynamik 00, ID: DISP_CC_DRDY_00) Sender: DSC_Modul - Ungultig
+D01515	Signalfehler (Anzeige Checkcontrol Fahrdynamik 01, ID: DISP_CC_DRDY_01) Sender: ICM_V - Ungultig
+D0151A	Signalfehler (LCD Helligkeit Regelung, ID: LCD_BRIG_CLCTR) Sender: Kombi - Ungultig [gueltig bis F001-09-09-I450]
+D01532	Botschaftsfehler (Status Funkschlussel, ID: STAT_FUNKSCHLUESSEL) Sender: CAS - Timeout
+D01536	Signalfehler (Status Funkschlussel, ID: STAT_FUNKSCHLUESSEL) Sender: CAS - Ungultig
+D01537	Signalfehler (Status Funkschlussel, ID: STAT_FUNKSCHLUESSEL) Sender: CAS - Undefiniert
+D0153C	Signalfehler (Anzeige Checkcontrol Fahrdynamik 02, ID: DISP_CC_DRDY_02) Sender: EPS - Ungultig
+D0153D	Botschaftsfehler (Anzeige Checkcontrol Fahrdynamik 00, ID: DISP_CC_DRDY_00) Sender: DSC_Modul - Timeout
+D01546	Botschaftsfehler (Anzeige Checkcontrol Fahrdynamik 00, ID: DISP_CC_DRDY_00) Sender: DSC_Modul - Alive
+D01547	Botschaftsfehler (Anzeige Checkcontrol Fahrdynamik 00, ID: DISP_CC_DRDY_00) Sender: DSC_Modul - Checksumme
+D01552	Signalfehler (Radmoment Antrieb 1, ID: WMOM_DRV_1) Sender: DME/DDE - Ungultig
+D01553	Signalfehler (Radmoment Antrieb 1, ID: WMOM_DRV_1) Sender: DME/DDE - Undefiniert
+D01557	Botschaftsfehler (Radmoment Antrieb 1, ID: WMOM_DRV_1) Sender: DME/DDE - Timeout
+D01558	Botschaftsfehler (Radmoment Antrieb 2, ID: WMOM_DRV_2) Sender: DME/DDE - Timeout
+D01559	Botschaftsfehler (Radmoment Antrieb 2, ID: WMOM_DRV_2) Sender: DME/DDE - Checksumme
+D0155A	Botschaftsfehler (Radmoment Antrieb 2, ID: WMOM_DRV_2) Sender: DME/DDE - Alive
+D0155E	Signalfehler (Radmoment Antrieb 2, ID: WMOM_DRV_2) Sender: DME/DDE - Ungultig
+D0156C	Signalfehler (Radmoment Antrieb 3, ID: WMOM_DRV_3) Sender: DME/DDE - Ungultig
+D0156D	Botschaftsfehler (Radmoment Antrieb 3, ID: WMOM_DRV_3) Sender: DME/DDE - Timeout
+D01570	Botschaftsfehler (Radmoment Antrieb 4, ID: WMOM_DRV_4) Sender: DME/DDE - Timeout
+D01571	Botschaftsfehler (Radmoment Antrieb 4, ID: WMOM_DRV_4) Sender: DME/DDE - Checksumme
+D01572	Botschaftsfehler (Radmoment Antrieb 4, ID: WMOM_DRV_4) Sender: DME/DDE - Alive
+D01575	Botschaftsfehler (Anzeige Checkcontrol Fahrdynamik 01, ID: DISP_CC_DRDY_01) Sender: ICM_V - Timeout
+D01577	Signalfehler (Radmoment Antrieb 4, ID: WMOM_DRV_4) Sender: DME/DDE - Qualifier
+D0157A	Signalfehler (Radmoment Antrieb 4, ID: WMOM_DRV_4) Sender: DME/DDE - Ungultig
+D0157B	Signalfehler (Radmoment Antrieb 4, ID: WMOM_DRV_4) Sender: DME/DDE - Undefiniert
+D01580	Botschaftsfehler (Anzeige Checkcontrol Fahrdynamik 01, ID: DISP_CC_DRDY_01) Sender: ICM_V - Alive
+D01581	Botschaftsfehler (Anzeige Checkcontrol Fahrdynamik 01, ID: DISP_CC_DRDY_01) Sender: ICM_V - Checksumme [gueltig bis F001-09-08-I450]
+D01584	Signalfehler (Radmoment Antrieb 5, ID: WMOM_DRV_5) Sender: DME/DDE - Ungultig
+D01585	Signalfehler (Radmoment Antrieb 5, ID: WMOM_DRV_5) Sender: DME/DDE - Undefiniert
+D01586	Botschaftsfehler (Regensensor-Wischergeschwindigkeit, ID: WISCHERGESCHWINDIGKEIT) Sender: JBBF - Timeout
+D0158A	Signalfehler (Regensensor-Wischergeschwindigkeit, ID: WISCHERGESCHWINDIGKEIT) Sender: JBBF - Ungultig
+D0158B	Signalfehler (Regensensor-Wischergeschwindigkeit, ID: WISCHERGESCHWINDIGKEIT) Sender: JBBF - Undefiniert
+D0158C	Botschaftsfehler (Relativzeit, ID: RELATIVZEIT) Sender: Kombi - Timeout
+D01590	Signalfehler (Relativzeit, ID: RELATIVZEIT) Sender: Kombi - Ungultig
+D01591	Signalfehler (Relativzeit, ID: RELATIVZEIT) Sender: Kombi - Undefiniert
+D015A0	Botschaftsfehler (Status Anhanger, ID: STAT_ANHAENGER) Sender: AHM - Timeout
+D015A4	Signalfehler (Status Anhanger, ID: STAT_ANHAENGER) Sender: AHM - Ungultig
+D015A5	Signalfehler (Status Anhanger, ID: STAT_ANHAENGER) Sender: AHM - Undefiniert
+D015A6	Botschaftsfehler (Status ARS, ID: ST_ARS) Sender: ICM_V - Timeout
+D015A7	Botschaftsfehler (Status ARS, ID: ST_ARS) Sender: ICM_V - Checksumme
+D015A8	Botschaftsfehler (Status ARS, ID: ST_ARS) Sender: ICM_V - Alive
+D015AA	Signalfehler (Status ARS, ID: ST_ARS) Sender: ICM_V - Ungultig
+D015AB	Signalfehler (Status ARS, ID: ST_ARS) Sender: ICM_V - Undefiniert
+D015AC	Botschaftsfehler (Status Bedienelement Bremsassistent, ID: ST_OPEL_BRAS) Sender: FRMFA - Timeout
+D015B0	Signalfehler (Status Bedienelement Bremsassistent, ID: ST_OPEL_BRAS) Sender: FRMFA - Ungultig
+D015B1	Signalfehler (Status Bedienelement Bremsassistent, ID: ST_OPEL_BRAS) Sender: FRMFA - Undefiniert
+D015B4	Botschaftsfehler (Status Bedienelement HDC, ID: ST_OPEL_HDC) Sender: ZBE - Timeout
+D015B8	Signalfehler (Status Bedienelement HDC, ID: ST_OPEL_HDC) Sender: ZBE - Ungultig
+D015B9	Signalfehler (Status Bedienelement HDC, ID: ST_OPEL_HDC) Sender: ZBE - Undefiniert
+D015BC	Botschaftsfehler (Status Stabilisierung DSC, ID: ST_STAB_DSC) Sender: DSC_Modul - Timeout
+D015BD	Botschaftsfehler (Status Stabilisierung DSC, ID: ST_STAB_DSC) Sender: DSC_Modul - Checksumme
+D015BE	Botschaftsfehler (Status Stabilisierung DSC, ID: ST_STAB_DSC) Sender: DSC_Modul - Alive
+D015C2	Signalfehler (Status Stabilisierung DSC, ID: ST_STAB_DSC) Sender: DSC_Modul - Ungultig
+D015C3	Signalfehler (Status Stabilisierung DSC, ID: ST_STAB_DSC) Sender: DSC_Modul - Undefiniert
+D015C4	Botschaftsfehler (Status Elektrische-Lenkung Vorderachse, ID: ST_EST) Sender: EPS - Timeout
+D015C5	Botschaftsfehler (Status Elektrische-Lenkung Vorderachse, ID: ST_EST) Sender: EPS - Checksumme
+D015C6	Botschaftsfehler (Status Elektrische-Lenkung Vorderachse, ID: ST_EST) Sender: EPS - Alive
+D015C8	Signalfehler (Status Elektrische-Lenkung Vorderachse, ID: ST_EST) Sender: EPS - Ungultig
+D015C9	Signalfehler (Status Elektrische-Lenkung Vorderachse, ID: ST_EST) Sender: EPS - Undefiniert
+D015CA	Botschaftsfehler (Status Lenkung Hinterachse, ID: ST_STE_BAX) Sender: HSR - Timeout
+D015CB	Botschaftsfehler (Status Lenkung Hinterachse, ID: ST_STE_BAX) Sender: HSR - Checksumme
+D015CC	Botschaftsfehler (Status Lenkung Hinterachse, ID: ST_STE_BAX) Sender: HSR - Alive
+D015D0	Signalfehler (Status Lenkung Hinterachse, ID: ST_STE_BAX) Sender: HSR - Ungultig
+D015D1	Signalfehler (Status Lenkung Hinterachse, ID: ST_STE_BAX) Sender: HSR - Undefiniert
+D015DC	Botschaftsfehler (Status Parametrisierung I-Brake, ID: ST_PRMSN_IBRK) Sender: DSC_Modul - Timeout
+D015DD	Botschaftsfehler (Status Parametrisierung I-Brake, ID: ST_PRMSN_IBRK) Sender: DSC_Modul - Checksumme [gueltig bis F001-09-08-I450]
+D015DE	Botschaftsfehler (Status Parametrisierung I-Brake, ID: ST_PRMSN_IBRK) Sender: DSC_Modul - Alive
+D01628	Botschaftsfehler (Status Lenkung Vorderachse, ID: ST_STE_FTAX) Sender: ASA - Timeout
+D01629	Botschaftsfehler (Status Lenkung Vorderachse, ID: ST_STE_FTAX) Sender: ASA - Checksumme
+D0162A	Botschaftsfehler (Status Lenkung Vorderachse, ID: ST_STE_FTAX) Sender: ASA - Alive
+D01646	Botschaftsfehler (Winkel Fahrpedal, ID: ANG_ACPD) Sender: DME/DDE - Timeout
+D01647	Botschaftsfehler (Winkel Fahrpedal, ID: ANG_ACPD) Sender: DME/DDE - Checksumme
+D01648	Botschaftsfehler (Winkel Fahrpedal, ID: ANG_ACPD) Sender: DME/DDE - Alive
+D0164C	Signalfehler (Winkel Fahrpedal, ID: ANG_ACPD) Sender: DME/DDE - Ungultig
+D0164D	Signalfehler (Winkel Fahrpedal, ID: ANG_ACPD) Sender: DME/DDE - Undefiniert
+D01652	Botschaftsfehler (ZV und Klappenzustand, ID: STAT_ZV_KLAPPEN) Sender: CAS - Timeout
+D01656	Signalfehler (ZV und Klappenzustand, ID: STAT_ZV_KLAPPEN) Sender: CAS - Ungultig
+D01657	Signalfehler (ZV und Klappenzustand, ID: STAT_ZV_KLAPPEN) Sender: CAS - Undefiniert [gueltig bis F001-08-09-I510]
+D01660	Botschaftsfehler (Stellanforderung Parkbremse, ID: PRQ_PBRK) Sender: DSC_Modul - Timeout
+D01661	Botschaftsfehler (Stellanforderung Parkbremse, ID: PRQ_PBRK) Sender: DSC_Modul - Checksumme
+D01662	Botschaftsfehler (Stellanforderung Parkbremse, ID: PRQ_PBRK) Sender: DSC_Modul - Alive
+D01666	Signalfehler (Stellanforderung Parkbremse, ID: PRQ_PBRK) Sender: DSC_Modul - Ungultig
+D01667	Signalfehler (Stellanforderung Parkbremse, ID: PRQ_PBRK) Sender: DSC_Modul - Qualifier
+D01669	Signalfehler (Stellanforderung Parkbremse, ID: PRQ_PBRK) Sender: DSC_Modul - Undefiniert
+D01677	Signalfehler (Radmoment Antrieb 5, ID: WMOM_DRV_5) Sender: DME/DDE - Qualifier
+D016A5	Botschaftsfehler (Anzeige Checkcontrol Fahrdynamik 02, ID: DISP_CC_DRDY_02) Sender: EPS - Timeout
+D016B6	Botschaftsfehler (Anzeige Checkcontrol Fahrdynamik 02, ID: DISP_CC_DRDY_02) Sender: EPS - Alive
+D016B7	Botschaftsfehler (Anzeige Checkcontrol Fahrdynamik 02, ID: DISP_CC_DRDY_02) Sender: EPS - Checksumme [gueltig bis F001-09-08-I450]
+D016DC	Botschaftsfehler (Status Anzeige Fahrdynamik, ID: ST_DISP_DRDY) Sender: Kombi - Timeout
+D016DD	Botschaftsfehler (Status Anzeige Fahrdynamik, ID: ST_DISP_DRDY) Sender: Kombi - Checksumme
+D016DE	Botschaftsfehler (Status Anzeige Fahrdynamik, ID: ST_DISP_DRDY) Sender: Kombi - Alive
+D016E1	Signalfehler (Status Anzeige Fahrdynamik, ID: ST_DISP_DRDY) Sender: Kombi - Ungultig
+D016E2	Signalfehler (Status Anzeige Fahrdynamik, ID: ST_DISP_DRDY) Sender: Kombi - Undefiniert
+D016E4	Botschaftsfehler (Status Verteilung Langsmoment Vorderachse Hinterachse, ID: ST_REPAT_XTRQ_FTAX_BAX) Sender: LMV - Timeout
+D016E5	Botschaftsfehler (Status Verteilung Langsmoment Vorderachse Hinterachse, ID: ST_REPAT_XTRQ_FTAX_BAX) Sender: LMV - Checksumme
+D016E6	Botschaftsfehler (Status Verteilung Langsmoment Vorderachse Hinterachse, ID: ST_REPAT_XTRQ_FTAX_BAX) Sender: LMV - Alive
+D016F2	Botschaftsfehler (Anzeige Checkcontrol Fahrdynamik 03, ID: DISP_CC_DRDY_03) Sender: ICM_V - Timeout
+D016F3	Botschaftsfehler (Anzeige Checkcontrol Fahrdynamik 03, ID: DISP_CC_DRDY_03) Sender: ICM_V - Alive
+D016F5	Botschaftsfehler (Status Gurt Kontakt Sitzbelegung, ID: ST_BLT_CT_SOCCU) Sender: ACSM - Timeout
+D016F6	Botschaftsfehler (Status Gurt Kontakt Sitzbelegung, ID: ST_BLT_CT_SOCCU) Sender: ACSM - Alive
+D016FB	Botschaftsfehler (Anzeige Checkcontrol Fahrdynamik 03, ID: DISP_CC_DRDY_03) Sender: ICM_V - Checksumme [gueltig bis F001-09-08-I450]
+D01705	Botschaftsfehler (Anforderung Drehmoment Kurbelwelle ARS, ID: RQ_TORQ_CRSH_ARS) Sender: ICM_V - Timeout
+D01706	Botschaftsfehler (Anforderung Drehmoment Kurbelwelle ARS, ID: RQ_TORQ_CRSH_ARS) Sender: ICM_V - Alive
+D01707	Botschaftsfehler (Anforderung Drehmoment Kurbelwelle ARS, ID: RQ_TORQ_CRSH_ARS) Sender: ICM_V - Checksumme
+D01709	Signalfehler (Anforderung Drehmoment Kurbelwelle ARS, ID: RQ_TORQ_CRSH_ARS) Sender: ICM_V - Ungultig
+D0170A	Signalfehler (Anforderung Drehmoment Kurbelwelle ARS, ID: RQ_TORQ_CRSH_ARS) Sender: ICM_V - Undefiniert
+D0171E	Botschaftsfehler (Bedienung I-Drive FAS, ID: OP_IDRV_FAS) Sender: ZGW_Schalter - Timeout
+D01722	Signalfehler (Bedienung I-Drive FAS, ID: OP_IDRV_FAS) Sender: ZGW_Schalter - Ungultig
+D01723	Signalfehler (Bedienung I-Drive FAS, ID: OP_IDRV_FAS) Sender: ZGW_Schalter - Undefiniert
+D01732	Botschaftsfehler (Bedienung Tempomat, ID: OP_CCTR) Sender: SZL_LWS - Timeout
+D01733	Botschaftsfehler (Bedienung Tempomat, ID: OP_CCTR) Sender: SZL_LWS - Checksumme
+D01734	Botschaftsfehler (Bedienung Tempomat, ID: OP_CCTR) Sender: SZL_LWS - Alive
+D01736	Signalfehler (Bedienung Tempomat, ID: OP_CCTR) Sender: SZL_LWS - Ungultig
+D01744	Botschaftsfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME/DDE - Timeout
+D01745	Botschaftsfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME/DDE - Checksumme
+D01746	Botschaftsfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME/DDE - Alive
+D01748	Signalfehler (Anzeige Checkcontrol Fahrdynamik 03, ID: DISP_CC_DRDY_03) Sender: ICM_V - Ungultig
+D01749	Botschaftsfehler (Daten Fahrspurerkennung 1, ID: DT_LNDT_1) Sender: KAFAS - Timeout
+D0174A	Botschaftsfehler (Daten Fahrspurerkennung 1, ID: DT_LNDT_1) Sender: KAFAS - Checksumme [gueltig bis F001-09-08-I450]
+D0174B	Botschaftsfehler (Daten Fahrspurerkennung 1, ID: DT_LNDT_1) Sender: KAFAS - Alive
+D0174D	Botschaftsfehler (Radmoment Antrieb 3, ID: WMOM_DRV_3) Sender: DME/DDE - Checksumme
+D0174E	Botschaftsfehler (Radmoment Antrieb 3, ID: WMOM_DRV_3) Sender: DME/DDE - Alive
+D01751	Botschaftsfehler (Radmoment Antrieb 1, ID: WMOM_DRV_1) Sender: DME/DDE - Checksumme
+D01752	Botschaftsfehler (Radmoment Antrieb 1, ID: WMOM_DRV_1) Sender: DME/DDE - Alive
+D01782	Botschaftsfehler (Daten Funktion HDC, ID: DT_FN_HDC) Sender: DSC_Modul - Timeout
+D01783	Botschaftsfehler (Daten Funktion HDC, ID: DT_FN_HDC) Sender: DSC_Modul - Checksumme
+D01784	Botschaftsfehler (Daten Funktion HDC, ID: DT_FN_HDC) Sender: DSC_Modul - Alive
+D01786	Signalfehler (Daten Funktion HDC, ID: DT_FN_HDC) Sender: DSC_Modul - Ungultig
+D01787	Signalfehler (Daten Funktion HDC, ID: DT_FN_HDC) Sender: DSC_Modul - Undefiniert
+D0178C	Botschaftsfehler (Daten Roll-Over Sensor, ID: DT_ROV_SEN) Sender: ACSM - Timeout [gueltig bis F001-09-08-I400]
+D0178D	Botschaftsfehler (Daten Roll-Over Sensor, ID: DT_ROV_SEN) Sender: ACSM - Checksumme [gueltig bis F001-09-08-I400]
+D0178E	Botschaftsfehler (Daten Roll-Over Sensor, ID: DT_ROV_SEN) Sender: ACSM - Alive [gueltig bis F001-09-08-I400]
+D01790	Signalfehler (Daten Roll-Over Sensor, ID: DT_ROV_SEN) Sender: ACSM - Ungultig [gueltig bis F001-09-08-I400]
+D01791	Signalfehler (Daten Roll-Over Sensor, ID: DT_ROV_SEN) Sender: ACSM - Undefiniert [gueltig bis F001-09-08-I400]
+D0179F	Botschaftsfehler (Ist Anzahl Geberflanken Rad, ID: AVL_QUAN_EES_WHL) Sender: DSC_Modul - Timeout
+D017A0	Botschaftsfehler (Ist Anzahl Geberflanken Rad, ID: AVL_QUAN_EES_WHL) Sender: DSC_Modul - Checksumme [gueltig bis F001-09-08-I450]
+D017A1	Botschaftsfehler (Ist Anzahl Geberflanken Rad, ID: AVL_QUAN_EES_WHL) Sender: DSC_Modul - Alive
+D017A3	Signalfehler (Ist Anzahl Geberflanken Rad, ID: AVL_QUAN_EES_WHL) Sender: DSC_Modul - Ungultig
+D017A4	Signalfehler (Ist Anzahl Geberflanken Rad, ID: AVL_QUAN_EES_WHL) Sender: DSC_Modul - Undefiniert
+D017AB	Botschaftsfehler (Ist Bremsmoment Rad, ID: AVL_BRTORQ_WHL) Sender: DSC_Modul - Timeout
+D017AC	Botschaftsfehler (Ist Bremsmoment Rad, ID: AVL_BRTORQ_WHL) Sender: DSC_Modul - Checksumme
+D017AD	Botschaftsfehler (Ist Bremsmoment Rad, ID: AVL_BRTORQ_WHL) Sender: DSC_Modul - Alive
+D017AF	Signalfehler (Ist Bremsmoment Rad, ID: AVL_BRTORQ_WHL) Sender: DSC_Modul - Ungultig
+D017B0	Signalfehler (Ist Bremsmoment Rad, ID: AVL_BRTORQ_WHL) Sender: DSC_Modul - Undefiniert
+D017B7	Botschaftsfehler (Ist Bremsmoment Summe, ID: AVL_BRTORQ_SUM) Sender: DSC_Modul - Timeout
+D017B8	Botschaftsfehler (Ist Bremsmoment Summe, ID: AVL_BRTORQ_SUM) Sender: DSC_Modul - Checksumme
+D017B9	Botschaftsfehler (Ist Bremsmoment Summe, ID: AVL_BRTORQ_SUM) Sender: DSC_Modul - Alive
+D017BB	Signalfehler (Ist Bremsmoment Summe, ID: AVL_BRTORQ_SUM) Sender: DSC_Modul - Ungultig
+D017BC	Signalfehler (Ist Bremsmoment Summe, ID: AVL_BRTORQ_SUM) Sender: DSC_Modul - Undefiniert
+D017C1	Botschaftsfehler (Ist Drehzahl Rad, ID: AVL_RPM_WHL) Sender: DSC_Modul - Timeout
+D017C2	Botschaftsfehler (Ist Drehzahl Rad, ID: AVL_RPM_WHL) Sender: DSC_Modul - Checksumme
+D017C3	Botschaftsfehler (Ist Drehzahl Rad, ID: AVL_RPM_WHL) Sender: DSC_Modul - Alive
+D017C5	Signalfehler (Ist Drehzahl Rad, ID: AVL_RPM_WHL) Sender: DSC_Modul - Ungultig
+D017C6	Signalfehler (Ist Drehzahl Rad, ID: AVL_RPM_WHL) Sender: DSC_Modul - Undefiniert
+D017E4	Botschaftsfehler (Lampenzustand, ID: LAMPENZUSTAND) Sender: FRMFA - Timeout
+D017E8	Signalfehler (Lampenzustand, ID: LAMPENZUSTAND) Sender: FRMFA - Ungultig
+D017E9	Signalfehler (Lampenzustand, ID: LAMPENZUSTAND) Sender: FRMFA - Undefiniert [gueltig bis F001-08-09-I510]
+D017EA	Botschaftsfehler (LCD Helligkeit Regelung, ID: LCD_BRIG_CLCTR) Sender: Kombi - Timeout [gueltig bis F001-09-09-I450]
+D017EB	Botschaftsfehler (BRAS_LRR) Sender: LRR - Timeout
+D017F0	Botschaftsfehler (Lenkwinkel Fahrer Diagnose, ID: STEA_DV_DIAG) Sender: SZL_LWS - Timeout
+D017FD	Botschaftsfehler (Navigation GPS 1, ID: NAV_GPS1) Sender: ZGW_Navi - Timeout
+D01801	Signalfehler (Navigation GPS 1, ID: NAV_GPS1) Sender: ZGW_Navi - Ungultig
+D01802	Signalfehler (Navigation GPS 1, ID: NAV_GPS1) Sender: ZGW_Navi - Undefiniert
+D01805	Botschaftsfehler (Navigation GPS 2, ID: NAV_GPS2) Sender: ZGW_Navi - Timeout
+D01809	Signalfehler (Navigation GPS 2, ID: NAV_GPS2) Sender: ZGW_Navi - Ungultig
+D0180A	Signalfehler (Navigation GPS 2, ID: NAV_GPS2) Sender: ZGW_Navi - Undefiniert
+D01811	Botschaftsfehler (Navigation System Information, ID: NAV_SYS_INF) Sender: ZGW_Navi - Timeout
+D01815	Signalfehler (Navigation System Information, ID: NAV_SYS_INF) Sender: ZGW_Navi - Ungultig
+D01816	Signalfehler (Navigation System Information, ID: NAV_SYS_INF) Sender: ZGW_Navi - Undefiniert
+D0181B	Botschaftsfehler (Navigationsgraph, ID: NAV_GRAPH) Sender: ZGW_Navi - Timeout
+D0181F	Signalfehler (Navigationsgraph, ID: NAV_GRAPH) Sender: ZGW_Navi - Ungultig
+D01820	Signalfehler (Navigationsgraph, ID: NAV_GRAPH) Sender: ZGW_Navi - Undefiniert
+D01831	Botschaftsfehler (Navigationsgraph Fahrspur, ID: NAV_GRAPH_LNE) Sender: ZGW_Navi - Timeout
+D01835	Signalfehler (Navigationsgraph Fahrspur, ID: NAV_GRAPH_LNE) Sender: ZGW_Navi - Ungultig
+D01836	Signalfehler (Navigationsgraph Fahrspur, ID: NAV_GRAPH_LNE) Sender: ZGW_Navi - Undefiniert
+D0183B	Botschaftsfehler (Navigationsgraph Geschwindigkeit, ID: NAV_GRAPH_V) Sender: ZGW_Navi - Timeout
+D0183F	Signalfehler (Navigationsgraph Geschwindigkeit, ID: NAV_GRAPH_V) Sender: ZGW_Navi - Ungultig
+D01840	Signalfehler (Navigationsgraph Geschwindigkeit, ID: NAV_GRAPH_V) Sender: ZGW_Navi - Undefiniert
+D01851	Botschaftsfehler (PIA Daten Anfrage, ID: PIA_DT_INQY) Sender: ZGW_PIA - Timeout
+D01855	Signalfehler (PIA Daten Anfrage, ID: PIA_DT_INQY) Sender: ZGW_PIA - Ungultig
+D01856	Signalfehler (PIA Daten Anfrage, ID: PIA_DT_INQY) Sender: ZGW_PIA - Undefiniert
+D0185A	Botschaftsfehler (PIA Daten Setzen, ID: PIA_DT_SET) Sender: ZGW_PIA - Timeout
+D0185E	Signalfehler (PIA Daten Setzen, ID: PIA_DT_SET) Sender: ZGW_PIA - Ungultig
+D0185F	Signalfehler (PIA Daten Setzen, ID: PIA_DT_SET) Sender: ZGW_PIA - Undefiniert
+D01864	Botschaftsfehler (PIA Konfiguration, ID: PIA_SU) Sender: ZGW_PIA - Timeout
+D01868	Signalfehler (PIA Konfiguration, ID: PIA_SU) Sender: ZGW_PIA - Ungultig
+D01869	Signalfehler (PIA Konfiguration, ID: PIA_SU) Sender: ZGW_PIA - Undefiniert
+D0186C	Botschaftsfehler (PIA Transaktion, ID: PIA_TRANA) Sender: ZGW_PIA - Timeout
+D01870	Signalfehler (PIA Transaktion, ID: PIA_TRANA) Sender: ZGW_PIA - Ungultig
+D01871	Signalfehler (PIA Transaktion, ID: PIA_TRANA) Sender: ZGW_PIA - Undefiniert
+D01872	Signalfehler (Daten Fahrspurerkennung 1, ID: DT_LNDT_1) Sender: KAFAS - Ungultig
+D01881	Botschaftsfehler (Schlafbereitschaft Global FZM, ID: SLRDI_GLB_FZM) Sender: ZGW - Timeout [gueltig bis F010-10-01-I330]
+D01885	Signalfehler (Schlafbereitschaft Global FZM, ID: SLRDI_GLB_FZM) Sender: ZGW - Ungultig [gueltig bis F010-10-01-I330]
+D01886	Signalfehler (Schlafbereitschaft Global FZM, ID: SLRDI_GLB_FZM) Sender: ZGW - Undefiniert [gueltig bis F010-10-01-I330]
+D0189B	Botschaftsfehler (Soll Vibration Lenkrad Warnung Fahrspurverlassen, ID: TAR_VIB_STW_WARN_LNDP) Sender: KAFAS/TLC - Timeout
+D0189C	Botschaftsfehler (Soll Vibration Lenkrad Warnung Fahrspurverlassen, ID: TAR_VIB_STW_WARN_LNDP) Sender: KAFAS/TLC - Checksumme [gueltig bis F001-09-08-I450]
+D0189D	Botschaftsfehler (Soll Vibration Lenkrad Warnung Fahrspurverlassen, ID: TAR_VIB_STW_WARN_LNDP) Sender: KAFAS/TLC - Alive
+D0189F	Signalfehler (Soll Vibration Lenkrad Warnung Fahrspurverlassen, ID: TAR_VIB_STW_WARN_LNDP) Sender: KAFAS/TLC - Ungultig
+D018B5	Botschaftsfehler (Status Anzeige Kombi, ID: ST_DISP_KI) Sender: Kombi - Timeout
+D018B6	Botschaftsfehler (Status Anzeige Kombi, ID: ST_DISP_KI) Sender: Kombi - Checksumme [gueltig bis F010-10-01-I330]
+D018B7	Botschaftsfehler (Status Anzeige Kombi, ID: ST_DISP_KI) Sender: Kombi - Alive [gueltig bis F001-08-09-I510]
+D018B9	Signalfehler (Status Anzeige Kombi, ID: ST_DISP_KI) Sender: Kombi - Ungultig
+D018BA	Signalfehler (Status Anzeige Kombi, ID: ST_DISP_KI) Sender: Kombi - Undefiniert
+D018BB	Botschaftsfehler (Status Anzeige Warnung Fahrspurwechsel, ID: ST_DISP_WARN_LNCH) Sender: FRMFA - Timeout
+D018BF	Signalfehler (Status Anzeige Warnung Fahrspurwechsel, ID: ST_DISP_WARN_LNCH) Sender: FRMFA - Ungultig
+D018C0	Signalfehler (Status Anzeige Warnung Fahrspurwechsel, ID: ST_DISP_WARN_LNCH) Sender: FRMFA - Undefiniert
+D018C7	Botschaftsfehler (Status Bedienelement Warnung Fahrspurverlassen, ID: ST_OPEL_WARN_LNDP) Sender: FRMFA - Timeout
+D018CB	Signalfehler (Status Bedienelement Warnung Fahrspurverlassen, ID: ST_OPEL_WARN_LNDP) Sender: FRMFA - Ungultig
+D018CC	Signalfehler (Status Bedienelement Warnung Fahrspurverlassen, ID: ST_OPEL_WARN_LNDP) Sender: FRMFA - Undefiniert
+D018CF	Botschaftsfehler (Status Bedienelement Warnung Fahrspurwechsel, ID: ST_OPEL_WARN_LNCH) Sender: FRMFA - Timeout
+D018D3	Signalfehler (Status Bedienelement Warnung Fahrspurwechsel, ID: ST_OPEL_WARN_LNCH) Sender: FRMFA - Ungultig
+D018D4	Signalfehler (Status Bedienelement Warnung Fahrspurwechsel, ID: ST_OPEL_WARN_LNCH) Sender: FRMFA - Undefiniert
+D018D7	Botschaftsfehler (Status Fahrlicht, ID: STAT_FAHRLICHT) Sender: JBBF - Timeout
+D018D9	Signalfehler (Status Fahrlicht, ID: STAT_FAHRLICHT) Sender: JBBF - Ungultig
+D018DA	Signalfehler (Status Fahrlicht, ID: STAT_FAHRLICHT) Sender: JBBF - Undefiniert
+D018E1	Botschaftsfehler (Drehmoment Kurbelwelle 1, ID: TORQ_CRSH_1) Sender: DME/DDE - Timeout
+D018E6	Botschaftsfehler (Status Parkassistent, ID: ST_PMA) Sender: PMA - Timeout
+D018E8	Botschaftsfehler (Status Reifen RDC, ID: ST_TYR_RDC) Sender: RDC - Timeout
+D018E9	Botschaftsfehler (Status Reifen RDC, ID: ST_TYR_RDC) Sender: RDC - Checksumme
+D018EA	Botschaftsfehler (Status Reifen RDC, ID: ST_TYR_RDC) Sender: RDC - Alive
+D018EC	Signalfehler (Status Reifen RDC, ID: ST_TYR_RDC) Sender: RDC - Ungultig
+D018F8	Signalfehler (Status Verteilung Langsmoment Vorderachse Hinterachse, ID: ST_REPAT_XTRQ_FTAX_BAX) Sender: LMV - Ungultig
+D018F9	Signalfehler (Status Verteilung Langsmoment Vorderachse Hinterachse, ID: ST_REPAT_XTRQ_FTAX_BAX) Sender: LMV - Undefiniert
+D01901	Botschaftsfehler (Status Vibration Lenkrad, ID: ST_VIB_STW) Sender: SZL_LWS - Timeout
+D01903	Signalfehler (Status Vibration Lenkrad, ID: ST_VIB_STW) Sender: SZL_LWS - Ungultig
+D01904	Signalfehler (Status Vibration Lenkrad, ID: ST_VIB_STW) Sender: SZL_LWS - Undefiniert
+D0190D	Botschaftsfehler (Steuerung Elektrochrom Abblenden, ID: CTR_EC_ABBLENDEN) Sender: JBBF - Timeout [gueltig bis F001-09-09-I450]
+D01912	Botschaftsfehler (Synchronisation Navigationsgraph, ID: NAV_GRAPH_SYNC) Sender: ZGW_Navi - Alive [gueltig bis F001-09-08-I450]
+D01914	Signalfehler (Synchronisation Navigationsgraph, ID: NAV_GRAPH_SYNC) Sender: ZGW_Navi - Ungultig
+D01915	Signalfehler (Synchronisation Navigationsgraph, ID: NAV_GRAPH_SYNC) Sender: ZGW_Navi - Undefiniert
+D01921	Signalfehler (BRAS_LRR) Sender: LRR - Ungultig
+D01922	Botschaftsfehler (Ubereinstimmung Navigationsgraph, ID: NAV_GRAPH_MATCH) Sender: ZGW_Navi - Timeout
+D01926	Signalfehler (Ubereinstimmung Navigationsgraph, ID: NAV_GRAPH_MATCH) Sender: ZGW_Navi - Ungultig
+D01927	Signalfehler (Ubereinstimmung Navigationsgraph, ID: NAV_GRAPH_MATCH) Sender: ZGW_Navi - Undefiniert
+D01932	Botschaftsfehler (Uhrzeit/Datum, ID: UHRZEIT_DATUM) Sender: Kombi - Timeout
+D01936	Signalfehler (Uhrzeit/Datum, ID: UHRZEIT_DATUM) Sender: Kombi - Ungultig
+D01937	Signalfehler (Uhrzeit/Datum, ID: UHRZEIT_DATUM) Sender: Kombi - Undefiniert
+D0193C	Botschaftsfehler (Vorgabe Dampfer Anteil passiv, ID: SPEC_DMP_QTA_PSV) Sender: ICM_V - Timeout
+D0193D	Botschaftsfehler (Vorgabe Dampfer Anteil passiv, ID: SPEC_DMP_QTA_PSV) Sender: ICM_V - Checksumme [gueltig bis F001-09-08-I450]
+D0193E	Botschaftsfehler (Vorgabe Dampfer Anteil passiv, ID: SPEC_DMP_QTA_PSV) Sender: ICM_V - Alive
+D01940	Signalfehler (Vorgabe Dampfer Anteil passiv, ID: SPEC_DMP_QTA_PSV) Sender: ICM_V - Ungultig
+D01941	Signalfehler (Vorgabe Dampfer Anteil passiv, ID: SPEC_DMP_QTA_PSV) Sender: ICM_V - Undefiniert
+D0194E	Botschaftsfehler (Wankmoment Fahrzeug, ID: MX_VEH) Sender: ICM_V - Timeout
+D01952	Signalfehler (Wankmoment Fahrzeug, ID: MX_VEH) Sender: ICM_V - Ungultig
+D01953	Signalfehler (Wankmoment Fahrzeug, ID: MX_VEH) Sender: ICM_V - Undefiniert
+D0195B	Botschaftsfehler (Warnung Fahrspurwechsel, ID: WARN_LNCH) Sender: HC2 - Timeout
+D0195C	Botschaftsfehler (Warnung Fahrspurwechsel, ID: WARN_LNCH) Sender: HC2 - Checksumme [gueltig bis F001-09-08-I450]
+D0195D	Botschaftsfehler (Warnung Fahrspurwechsel, ID: WARN_LNCH) Sender: HC2 - Alive
+D0195F	Signalfehler (Warnung Fahrspurwechsel, ID: WARN_LNCH) Sender: HC2 - Ungultig
+D01960	Signalfehler (Warnung Fahrspurwechsel, ID: WARN_LNCH) Sender: HC2 - Undefiniert
+D01964	Botschaftsfehler (Dombeschleunigung Fahrzeug, ID: DOMACLN_VEH) Sender: ICM_V - Timeout
+D01965	Botschaftsfehler (Dombeschleunigung Fahrzeug, ID: DOMACLN_VEH) Sender: ICM_V - Checksumme [gueltig bis F010-10-01-I330]
+D01966	Botschaftsfehler (Dombeschleunigung Fahrzeug, ID: DOMACLN_VEH) Sender: ICM_V - Alive [gueltig bis F010-10-01-I330]
+D01968	Signalfehler (Dombeschleunigung Fahrzeug, ID: DOMACLN_VEH) Sender: ICM_V - Ungultig
+D01969	Signalfehler (Dombeschleunigung Fahrzeug, ID: DOMACLN_VEH) Sender: ICM_V - Undefiniert
+D0196A	Signalfehler (Dombeschleunigung Fahrzeug, ID: DOMACLN_VEH) Sender: ICM_V - Qualifier
+D0196C	Botschaftsfehler (BRAS_FRR) Sender: FRR - Timeout
+D0196D	Signalfehler (Lenkwinkel Fahrer Diagnose, ID: STEA_DV_DIAG) Sender: SZL_LWS - Ungultig
+D01994	Signalfehler (Status Lenkung Vorderachse, ID: ST_STE_FTAX) Sender: ASA - Ungultig
+D01995	Signalfehler (Status Parametrisierung I-Brake, ID: ST_PRMSN_IBRK) Sender: DSC_Modul - Ungultig
+D01996	Signalfehler (Status Parkassistent, ID: ST_PMA) Sender: PMA - Ungultig
+D019A0	Signalfehler (Steuerung Elektrochrom Abblenden, ID: CTR_EC_ABBLENDEN) Sender: JBBF - Ungultig [gueltig bis F001-09-09-I450]
+D019A9	Signalfehler (BRAS) Sender: FRR - Ungultig
+D019AB	Signalfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME/DDE - Ungultig
+D019B7	Botschaftsfehler (Dimmung, ID: DIMMUNG) Sender: FRMFA - Timeout
+D019B9	Signalfehler (Dimmung, ID: DIMMUNG) Sender: FRMFA - Ungultig
+D019BF	Botschaftsfehler (Ist Lenkmoment Fahrer Stellglied, ID: AVL_STMOM_DV_ACT) Sender: EPS - Timeout
+D019C0	Botschaftsfehler (Ist Lenkmoment Fahrer Stellglied, ID: AVL_STMOM_DV_ACT) Sender: EPS - Checksumme
+D019C1	Botschaftsfehler (Ist Lenkmoment Fahrer Stellglied, ID: AVL_STMOM_DV_ACT) Sender: EPS - Alive
+D019C3	Signalfehler (Ist Lenkmoment Fahrer Stellglied, ID: AVL_STMOM_DV_ACT) Sender: EPS - Ungultig
+D019EB	Botschaftsfehler (OBJEKTDATEN_LRR) Sender: LRR - Timeout
+D019ED	Signalfehler (OBJEKTDATEN_LRR) Sender: LRR - Ungultig
+D019EE	Botschaftsfehler (OBJDT_HDWOBS) Sender: FRR - Timeout
+D019F0	Signalfehler (OBJDT_HDWOBS) Sender: FRR - Ungultig
+D019F1	Botschaftsfehler (OBJEKTDATEN_SRR_L) Sender: SRR - Timeout
+D019F3	Signalfehler (OBJEKTDATEN_SRR_L) Sender: SRR - Ungultig
+D019F6	Botschaftsfehler (OBJEKTDATEN_SRR_R) Sender: SRR - Timeout
+D019F8	Signalfehler (OBJEKTDATEN_SRR_R) Sender: SRR - Ungultig
+D01A08	Botschaftsfehler (Radmoment Antrieb 6, ID: WMOM_DRV_6) Sender: DME/DDE - Timeout
+D01A09	Botschaftsfehler (Radmoment Antrieb 6, ID: WMOM_DRV_6) Sender: DME/DDE - Checksumme
+D01A0A	Botschaftsfehler (Radmoment Antrieb 6, ID: WMOM_DRV_6) Sender: DME/DDE - Alive
+D01A0C	Signalfehler (Radmoment Antrieb 6, ID: WMOM_DRV_6) Sender: DME/DDE - Ungultig
+D01A0D	Signalfehler (Radmoment Antrieb 6, ID: WMOM_DRV_6) Sender: DME/DDE - Undefiniert
+D01A11	Botschaftsfehler (STAT_LRR) Sender: LRR - Timeout
+D01A15	Signalfehler (STAT_LRR)Sender: LRR - Ungultig
+D01A16	Botschaftsfehler (ST_HDWOBS) Sender: FRR - Timeout
+D01A17	Signalfehler (ST_HDWOBS) Sender: FRR - Undefiniert
+D01A1A	Signalfehler (ST_HDWOBS) Sender: FRR - Ungultig
+D01A1B	Botschaftsfehler (Status Giermomentverteilung, ID: ST_YMR) Sender: DSC_Modul - Timeout
+D01A1C	Botschaftsfehler (Status Giermomentverteilung, ID: ST_YMR) Sender: DSC_Modul - Checksumme
+D01A1D	Botschaftsfehler (Status Giermomentverteilung, ID: ST_YMR) Sender: DSC_Modul - Alive
+D01A1F	Signalfehler (Status Giermomentverteilung, ID: ST_YMR) Sender: DSC_Modul - Ungultig
+D01A21	Botschaftsfehler (STAT_SRR_L) Sender: SRR - Timeout
+D01A23	Signalfehler (STAT_SRR_L) Sender: SRR - Ungultig
+D01A24	Botschaftsfehler (STAT_SRR_R) Sender: SRR - Timeout
+D01A26	Signalfehler (STAT_SRR_R) Sender: SRR - Ungultig
+D01A32	Botschaftsfehler (FOBJ_OBJDT) Sender: LRR - Timeout
+D01A34	Signalfehler (Vorausobjekt_Objektdaten) Sender: - Ungultig
+D01A77	Botschaftsfehler (Status Schneekette, ID: ST_SNC) Sender: HSR - Alive
+D01A7D	Botschaftsfehler (Status Schneekette, ID: ST_SNC) Sender: HSR - Timeout
+D01A7E	Botschaftsfehler (Status Schneekette, ID: ST_SNC) Sender: HSR - Checksumme
+D01A7F	Signalfehler (Status Schneekette, ID: ST_SNC) Sender: HSR - Ungultig
+D01A94	Signalfehler (Wankmoment Fahrzeug, ID: MX_VEH) Sender: ICM_V - Qualifier
+D01B00	Botschaftsfehler (Anforderung Hydraulikfunktion, ID: RQ_HYDFN) Sender: EMF - Timeout
+D01B01	Botschaftsfehler (Anforderung Hydraulikfunktion, ID: RQ_HYDFN) Sender: EMF - Checksumme
+D01B02	Botschaftsfehler (Anforderung Hydraulikfunktion, ID: RQ_HYDFN) Sender: EMF - Alive
+D01B04	Signalfehler (Anforderung Hydraulikfunktion, ID: RQ_HYDFN) Sender: EMF - Ungultig
+D01B05	Signalfehler (Anforderung Hydraulikfunktion, ID: RQ_HYDFN) Sender: EMF - Undefiniert
+D01B06	Botschaftsfehler (Anteil Wankmoment Stabilisierung, ID: QTA_MX_STAB) Sender: ICM_V - Timeout
+D01B08	Signalfehler (Anteil Wankmoment Stabilisierung, ID: QTA_MX_STAB) Sender: ICM_V - Ungultig
+D01B09	Signalfehler (Anteil Wankmoment Stabilisierung, ID: QTA_MX_STAB) Sender: ICM_V - Undefiniert
+D01B0A	Botschaftsfehler (Anzeige Checkcontrol Fahrdynamik 04, ID: DISP_CC_DRDY_04) Sender: PMA - Timeout
+D01B0B	Botschaftsfehler (Anzeige Checkcontrol Fahrdynamik 04, ID: DISP_CC_DRDY_04) Sender: PMA - Checksumme [gueltig bis F001-09-08-I450]
+D01B0C	Botschaftsfehler (Anzeige Checkcontrol Fahrdynamik 04, ID: DISP_CC_DRDY_04) Sender: PMA - Alive
+D01B0E	Signalfehler (Anzeige Checkcontrol Fahrdynamik 04, ID: DISP_CC_DRDY_04) Sender: PMA - Ungultig
+D01B0F	Botschaftsfehler (Bedienung Individualisierung Schalter Fahrdynamik, ID: OP_IDVL_SW_DRDY) Sender: ZGW_Schalter - Timeout
+D01B11	Signalfehler (Bedienung Individualisierung Schalter Fahrdynamik, ID: OP_IDVL_SW_DRDY) Sender: ZGW_Schalter - Ungultig
+D01B12	Botschaftsfehler (Bedienung Schalter Schneekette, ID: OP_SW_SNC) Sender: ZGW_Schalter - Timeout
+D01B14	Signalfehler (Bedienung Schalter Schneekette, ID: OP_SW_SNC) Sender: ZGW_Schalter - Ungultig
+D01B3A	Botschaftsfehler (Qualifier Service ECBA, ID: QU_SER_ECBA) Sender: DSC_Modul - Timeout
+D01B3B	Botschaftsfehler (Qualifier Service ECBA, ID: QU_SER_ECBA) Sender: DSC_Modul - Checksumme
+D01B3C	Botschaftsfehler (Qualifier Service ECBA, ID: QU_SER_ECBA) Sender: DSC_Modul - Alive
+D01B3E	Signalfehler (Qualifier Service ECBA, ID: QU_SER_ECBA) Sender: DSC_Modul - Ungultig
+D01B3F	Botschaftsfehler (Radmoment Antrieb 5, ID: WMOM_DRV_5) Sender: DME/DDE - Timeout
+D01B40	Botschaftsfehler (Radmoment Antrieb 5, ID: WMOM_DRV_5) Sender: DME/DDE - Checksumme
+D01B41	Botschaftsfehler (Radmoment Antrieb 5, ID: WMOM_DRV_5) Sender: DME/DDE - Alive
+D01B4C	Botschaftsfehler (Soll Bremsmoment Summe Koordiniert, ID: BRTORQ_SUM_COOTD) Sender: DSC_Modul - Timeout
+D01B4D	Botschaftsfehler (Soll Bremsmoment Summe Koordiniert, ID: BRTORQ_SUM_COOTD) Sender: DSC_Modul - Checksumme
+D01B4E	Botschaftsfehler (Soll Bremsmoment Summe Koordiniert, ID: BRTORQ_SUM_COOTD) Sender: DSC_Modul - Alive
+D01B50	Signalfehler (Soll Bremsmoment Summe Koordiniert, ID: BRTORQ_SUM_COOTD) Sender: DSC_Modul - Ungultig
+D01B51	Signalfehler (Soll Bremsmoment Summe Koordiniert, ID: BRTORQ_SUM_COOTD) Sender: DSC_Modul - Undefiniert
+D01B52	Botschaftsfehler (Status Fahrzeugstillstand, ID: ST_VHSS) Sender: DSC_Modul - Timeout [gueltig bis F001-09-08-I400]
+D01B53	Botschaftsfehler (Status Fahrzeugstillstand, ID: ST_VHSS) Sender: DSC_Modul - Checksumme [gueltig bis F001-09-08-I400]
+D01B54	Botschaftsfehler (Status Fahrzeugstillstand, ID: ST_VHSS) Sender: DSC_Modul - Alive [gueltig bis F001-09-08-I400]
+D01B56	Signalfehler (Status Fahrzeugstillstand, ID: ST_VHSS) Sender: DSC_Modul - Ungultig [gueltig bis F001-09-08-I400]
+D01B63	Botschaftsfehler (Status Reifen RPA, ID: ST_TYR_RPA) Sender: DSC_Modul - Timeout
+D01B64	Botschaftsfehler (Status Reifen RPA, ID: ST_TYR_RPA) Sender: DSC_Modul - Checksumme
+D01B65	Botschaftsfehler (Status Reifen RPA, ID: ST_TYR_RPA) Sender: DSC_Modul - Alive
+D01B67	Signalfehler (Status Reifen RPA, ID: ST_TYR_RPA) Sender: DSC_Modul - Ungultig
+D01B7C	Botschaftsfehler (Status Niveauregulierung Fahrzeug, ID: ST_LCS_VEH) Sender: EHC - Timeout
+D01B7D	Botschaftsfehler (Status Niveauregulierung Fahrzeug, ID: ST_LCS_VEH) Sender: EHC - Checksumme [gueltig bis F001-08-09-I500]
+D01B7E	Botschaftsfehler (Status Niveauregulierung Fahrzeug, ID: ST_LCS_VEH) Sender: EHC - Alive [gueltig bis F001-08-09-I510]
+D01B80	Signalfehler (Status Niveauregulierung Fahrzeug, ID: ST_LCS_VEH) Sender: EHC - Ungultig
+D01B81	Signalfehler (Status Niveauregulierung Fahrzeug, ID: ST_LCS_VEH) Sender: EHC - Undefiniert
+D01C00	Botschaftsfehler (Daten Fahrspurerkennung 2, ID: DT_LNDT_2) Sender: KAFAS - Timeout
+D01C01	Botschaftsfehler (Daten Fahrspurerkennung 2, ID: DT_LNDT_2) Sender: KAFAS - Checksumme [gueltig bis F001-09-08-I450]
+D01C02	Botschaftsfehler (Daten Fahrspurerkennung 2, ID: DT_LNDT_2) Sender: KAFAS - Alive
+D01C03	Botschaftsfehler (Daten Fahrspurerkennung 3, ID: DT_LNDT_3) Sender: KAFAS - Timeout
+D01C04	Botschaftsfehler (Daten Fahrspurerkennung 3, ID: DT_LNDT_3) Sender: KAFAS - Checksumme [gueltig bis F001-09-08-I450]
+D01C05	Botschaftsfehler (Daten Fahrspurerkennung 3, ID: DT_LNDT_3) Sender: KAFAS - Alive
+D01C06	Botschaftsfehler (DGRG_HDWOBS) Sender: FRR - Timeout
+D01C0F	Botschaftsfehler (PCSH_RCOG) Sender: FRR - Timeout
+D01C18	Botschaftsfehler (Soll Radlenkwinkel Vorderachse Parkassistent, ID: TAR_WSTA_FTAX_PMA) Sender: PMA - Timeout
+D01C1A	Botschaftsfehler (Soll Radlenkwinkel Vorderachse Parkassistent, ID: TAR_WSTA_FTAX_PMA) Sender: PMA - Alive
+D01C1F	Botschaftsfehler (Vorgabe Leistung Elektrisch, ID: SPEC_PWR_EL) Sender: DME/DDE - Timeout
+D01C37	Signalfehler (PCSH_RCOG) Sender: FRR - Ungultig
+D01C5C	Signalfehler (Vorgabe Leistung Elektrisch, ID: SPEC_PWR_EL) Sender: DME/DDE - Ungultig
+D01C5D	Signalfehler (Vorgabe Leistung Elektrisch, ID: SPEC_PWR_EL) Sender: DME/DDE - Undefiniert
+D02C00	Signalfehler (Anzeige Checkcontrol Fahrdynamik 00, ID: DISP_CC_DRDY_00) Sender: DSC_Modul - Undefiniert
+D02C01	Signalfehler (Anzeige Checkcontrol Fahrdynamik 01, ID: DISP_CC_DRDY_01) Sender: ICM_V - Undefiniert
+D02C02	Signalfehler (Anzeige Checkcontrol Fahrdynamik 02, ID: DISP_CC_DRDY_02) Sender: EPS - Undefiniert
+D02C03	Signalfehler (Anzeige Checkcontrol Fahrdynamik 03, ID: DISP_CC_DRDY_03) Sender: ICM_V - Undefiniert
+D02C04	Signalfehler (Anzeige Checkcontrol Fahrdynamik 04, ID: DISP_CC_DRDY_04) Sender: PMA - Undefiniert
+D02C05	Signalfehler (Aussentemperatur, ID: A_TEMP) Sender: Kombi - Undefiniert
+D02C06	Signalfehler (Bedienung Individualisierung Schalter Fahrdynamik, ID: OP_IDVL_SW_DRDY) Sender: ZGW_Schalter - Undefiniert
+D02C07	Signalfehler (Bedienung Schalter Schneekette, ID: OP_SW_SNC) Sender: ZGW_Schalter - Undefiniert
+D02C08	Signalfehler (Bedienung Tempomat, ID: OP_CCTR) Sender: SZL_LWS - Undefiniert
+D02C09	Signalfehler (Bedienung Wischertaster, ID: BEDIENUNG_WISCHER) Sender: SZL_LWS - Undefiniert [gueltig bis F001-08-09-I510]
+D02C0A	Signalfehler (Blinken, ID: BLINKEN) Sender: FRMFA - Undefiniert
+D02C0B	Signalfehler (BRAS_LRR) Sender: LRR - Undefiniert [gueltig bis F001-08-09-I510]
+D02C0C	Signalfehler (BRAS_FRR) Sender: FRR - Undefiniert
+D02C0D	Signalfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME/DDE - Undefiniert
+D02C0E	Signalfehler (Daten Fahrspurerkennung 1, ID: DT_LNDT_1) Sender: KAFAS - Undefiniert
+D02C0F	Signalfehler (Daten Fahrspurerkennung 2, ID: DT_LNDT_2) Sender: KAFAS - Ungultig
+D02C10	Signalfehler (Daten Fahrspurerkennung 2, ID: DT_LNDT_2) Sender: KAFAS - Undefiniert
+D02C11	Signalfehler (Daten Fahrspurerkennung 3, ID: DT_LNDT_3) Sender: KAFAS - Ungultig
+D02C12	Signalfehler (Daten Fahrspurerkennung 3, ID: DT_LNDT_3) Sender: KAFAS - Undefiniert
+D02C13	Signalfehler (DGRG_HDWOBS) Sender: FRR - Ungultig
+D02C14	Signalfehler (DGRG_HDWOBS) Sender: FRR - Undefiniert
+D02C18	Signalfehler (Dimmung, ID: DIMMUNG) Sender: FRMFA - Undefiniert
+D02C19	Signalfehler (Drehmoment Kurbelwelle 1, ID: TORQ_CRSH_1) Sender: DME/DDE - Undefiniert
+D02C1A	Signalfehler (Fahrgestellnummer, ID: FAHRGESTELLNUMMER) Sender: CAS - Undefiniert
+D02C27	Signalfehler (Ist Lenkmoment Fahrer Stellglied, ID: AVL_STMOM_DV_ACT) Sender: EPS - Undefiniert
+D02C2A	Signalfehler (Kilometerstand/Reichweite, ID: KILOMETERSTAND) Sender: Kombi - Undefiniert [gueltig bis F001-08-09-I510]
+D02C2C	Signalfehler (LCD Helligkeit Regelung, ID: LCD_BRIG_CLCTR) Sender: Kombi - Undefiniert [gueltig bis F001-09-09-I450]
+D02C2D	Signalfehler (Lenkwinkel Fahrer Diagnose, ID: STEA_DV_DIAG) Sender: SZL_LWS - Undefiniert
+D02C33	Signalfehler (OBJEKTDATEN_LRR) Sender: LRR - Undefiniert [gueltig bis F001-08-09-I510]
+D02C34	Signalfehler (OBJDT_HDWOBS) Sender: FRR - Undefiniert
+D02C35	Signalfehler (OBJEKTDATEN_SRR_L) Sender: SRR - Undefiniert [gueltig bis F001-08-09-I510]
+D02C36	Signalfehler (OBJEKTDATEN_SRR_R) Sender: SRR - Undefiniert
+D02C38	Signalfehler (PCSH_RCOG) Sender: FRR - Undefiniert
+D02C39	Signalfehler (Qualifier Service ECBA, ID: QU_SER_ECBA) Sender: DSC_Modul - Undefiniert
+D02C3A	Signalfehler (Radmoment Antrieb 2, ID: WMOM_DRV_2) Sender: DME/DDE - Undefiniert
+D02C3B	Signalfehler (Radmoment Antrieb 3, ID: WMOM_DRV_3) Sender: DME/DDE - Undefiniert
+D02C41	Signalfehler (Soll Radlenkwinkel Vorderachse Parkassistent, ID: TAR_WSTA_FTAX_PMA) Sender: PMA - Ungultig
+D02C42	Signalfehler (Soll Radlenkwinkel Vorderachse Parkassistent, ID: TAR_WSTA_FTAX_PMA) Sender: PMA - Undefiniert
+D02C43	Signalfehler (Soll Vibration Lenkrad Warnung Fahrspurverlassen, ID: TAR_VIB_STW_WARN_LNDP) Sender: KAFAS/TLC - Undefiniert
+D02C47	Signalfehler (Status Fahrzeugstillstand, ID: ST_VHSS) Sender: DSC_Modul - Undefiniert [gueltig bis F001-09-08-I400]
+D02C48	Signalfehler (STAT_LRR) Sender: LRR - Undefiniert [gueltig bis F001-08-09-I510]
+D02C4B	Signalfehler (Status Giermomentverteilung, ID: ST_YMR) Sender: DSC_Modul - Undefiniert
+D02C4E	Signalfehler (Status Lenkung Vorderachse, ID: ST_STE_FTAX) Sender: ASA - Undefiniert
+D02C50	Signalfehler (STAT_SRR_L) Sender: SRR - Undefiniert [gueltig bis F001-08-09-I510]
+D02C51	Signalfehler (STAT_SRR_R) Sender: SRR - Undefiniert [gueltig bis F001-08-09-I510]
+D02C52	Signalfehler (Status Parametrisierung I-Brake, ID: ST_PRMSN_IBRK) Sender: DSC_Modul - Undefiniert
+D02C53	Signalfehler (Status Parkassistent, ID: ST_PMA) Sender: PMA - Undefiniert
+D02C54	Signalfehler (Status Reifen RDC, ID: ST_TYR_RDC) Sender: RDC - Undefiniert
+D02C55	Signalfehler (Status Reifen RPA, ID: ST_TYR_RPA) Sender: DSC_Modul - Undefiniert
+D02C56	Signalfehler (Status Schneekette, ID: ST_SNC) Sender: HSR - Undefiniert
+D02C59	Signalfehler (Steuerung Elektrochrom Abblenden, ID: CTR_EC_ABBLENDEN) Sender: JBBF - Undefiniert [gueltig bis F001-09-09-I450]
+D02C5E	Signalfehler (Vorausobjekt_Objektdaten) Sender: LRR - Undefiniert
+D02C60	Signalfehler (Status Anzeige Fahrdynamik, ID: ST_DISP_DRDY) Sender: Kombi - Qualifier
+D02C75	Signalfehler (SEN_DT_HDWOBS) Sender: FRR - Ungultig
+D02C76	Signalfehler (SEN_DT_HDWOBS) Sender: FRR - Undefiniert
+D02D01	Signalfehler (Winkel Fahrpedal, ID: ANG_ACPD) Sender: DME/DDE - Qualifier
+D02D02	Signalfehler (Ist Bremsmoment Summe, ID: AVL_BRTORQ_SUM) Sender: DSC_Modul - Qualifier
+D02D03	Signalfehler (Ist Bremsmoment Rad, ID: AVL_BRTORQ_WHL) Sender: DSC_Modul - Qualifier
+D02D04	Signalfehler (Ist Anzahl Geberflanken Rad, ID: AVL_QUAN_EES_WHL) Sender: DSC_Modul - Qualifier
+D02D05	Signalfehler (Ist Drehzahl Rad, ID: AVL_RPM_WHL) Sender: DSC_Modul - Qualifier
+D02D06	Signalfehler (Ist Lenkwinkel Fahrer, ID: AVL_STEA_DV) Sender: SZL_LWS - Qualifier
+D02D07	Signalfehler (Ist Lenkmoment Fahrer Stellglied, ID: AVL_STMOM_DV_ACT) Sender: EPS - Qualifier
+D02D18	Signalfehler (Daten Roll-Over Sensor, ID: DT_ROV_SEN) Sender: ACSM - Qualifier [gueltig bis F001-09-08-I400]
+D02D44	Signalfehler (Status Verteilung Langsmoment Vorderachse Hinterachse, ID: ST_REPAT_XTRQ_FTAX_BAX) Sender: LMV - Qualifier
+D02D47	Signalfehler (Status Lenkung Hinterachse, ID: ST_STE_BAX) Sender: HSR - Qualifier
+D02D48	Signalfehler (Status Lenkung Vorderachse, ID: ST_STE_FTAX) Sender: ASA - Qualifier
+D02D54	Signalfehler (Drehmoment Kurbelwelle 1, ID: TORQ_CRSH_1) Sender: DME/DDE - Qualifier
+D02D58	Signalfehler (Radmoment Antrieb 1, ID: WMOM_DRV_1) Sender: DME/DDE - Qualifier
+FFFFFF	unbekannter Fehlerort

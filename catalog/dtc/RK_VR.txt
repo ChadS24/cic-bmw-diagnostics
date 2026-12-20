@@ -1,0 +1,64 @@
+02A600	Energiesparmodus aktiv
+02FFA6	Dummy Applikationsfehler fur DM-Test
+481120	SG intern: Unterspannung erkannt
+481121	SG intern: Uberspannung erkannt
+481122	SG intern: Radbeschleunigungssensor - Fehler bei Diagnosetest
+481123	SG intern: Radbeschleunigungsensor - Wert unterhalb Schwelle
+481124	SG intern: Radbeschleunigungsensor - Wert oberhalb Schwelle
+481125	SG intern: Radbeschleunigungsensor - Statusfehler
+481126	SG intern: Lastkreis Spule Druckstufe - Spulenstrom zu hoch
+481127	SG intern: Lastkreis Spule Druckstufe - Spulenabriss
+481128	SG intern: Lastkreis Spule Druckstufe - Windungsschluss Spule
+48112A	SG intern: Lastkreis Spule Druckstufe - Kurzschluss nach Masse
+48112B	SG intern: Basissoftware - Online Stromregler Plausibilisierung Druckstufe
+48112C	SG intern: Basissoftware - ROM/SWE-Parameter Stromregler ausserhalb des gultigen Bereichs
+48112D	SG intern: Basissoftware - EEEPROM Parameter Stromregler ausserhalb des gultigen Bereichs
+48112E	SG intern: Basissoftware - Stromabgleich Checksumme ungueltig
+48112F	SG intern: Basissoftware - Spannungs-/Stromabgleichwerte fehlerhaft
+481131	SG intern: Basissoftware - Stromregler Druckstufe nicht aktiv
+481132	SG intern: Basissoftware - Stromregler Zugstufe nicht aktiv
+48113D	SG intern: CAF Version ist inkompatibel zu SG-SW
+48113E	SG intern: Variante aus Fahrzeugauftrag nicht im Steuergeraet-SW vorhanden
+48113F	SG intern: OSEK Time nicht synchron
+481141	SG intern: Lastkreis Spule Zugstufe - Spulenstrom zu hoch
+481142	SG intern: Lastkreis Spule Zugstufe - Spulenabriss
+481143	SG intern: Lastkreis Spule Zugstufe - Windungsschluss Spule
+481145	SG intern: Lastkreis Spule Zugstufe - Kurzschluss nach Masse
+481146	SG intern: Basissoftware - Online Stromregler Plausibilisierung Zugstufe
+481147	SG intern: Codierung - nicht codiert
+481148	SG intern: Codierung - Ubertragung fehlgeschlagen
+481149	SG intern: Codierung - Signaturfehler
+48114A	SG intern: Codierung - falsche Fahrgestellnummer
+48114B	SG intern: Codierung - ungultige Codierdaten
+48114C	SG intern: Kennfeld-Fehler
+48114D	SG intern: Online Speicherfehler
+48114E	SG intern: CPU Fehler
+F2841F	FlexRay physical bus error on BUS
+F28420	FlexRay controller error on BUS
+F28BFF	Dummy Netzwerkfehler fur DM-Test
+F29400	FlexRay Botschaftsfehler - Dombeschleunigung
+F29401	FlexRay Botschaftsfehler - Kilometerstand
+F29403	FlexRay Botschaftsfehler - Hohenstand Fahrzeug
+F29404	FlexRay Botschaftsfehler - Klemmen
+F29406	FlexRay Botschaftsfehler - Geschwindigkeit Fahrzeug
+F29407	FlexRay Botschaftsfehler - Vorgabe Dampfer Anteil passiv
+F29408	FlexRay Botschaftsfehler - Vorgabe Dampfer Skyhookkraft
+F29409	FlexRay Botschaftsfehler - Vorgabe Druckstufe Dampfer Anteil passiv
+F2940A	FlexRay Botschaftsfehler - Daten Antriebsstrang 2
+F2940B	FlexRay Botschaftsfehler - Aussentemperatur
+F2AC00	FlexRay Signalfehler - Aussentemperatur
+F2AC06	FlexRay Signalfehler - Zustand Strasse
+F2AC0B	FlexRay Signalfehler - Geschwindigkeit Fahrzeug
+F2AC11	FlexRay Signalfehler - Hohenstand Fahrzeug
+F2AC12	FlexRay Signalfehler - Status_Antrieb_Fahrzeug
+F2AC13	FlexRay Signalfehler - Status Fahrzeug Zustand
+F2AC14	FlexRay Signalfehler - Status Klemme
+F2AC15	FlexRay Signalfehler - Status Klemme 15N
+F2AC21	FlexRay Signalfehler - Dampfer Druckstufe Anteil passiv langsam
+F2AC22	FlexRay Signalfehler - Dampfer Anteil passiv langsam
+F2AC23	FlexRay Signalfehler - Steuerung Radknoten
+F2AC24	FlexRay Signalfehler - Qualifier Funktion VDC
+F2AC25	FlexRay Signalfehler - Status Stillstand Fahrzeug VDC
+F2AC26	FlexRay Signalfehler - Soll Skyhookkraft Dampfer
+F2AC27	FlexRay Signalfehler - Kilometerstand
+FFFFFF	unbekannter Fehlerort

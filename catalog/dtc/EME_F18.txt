@@ -1,0 +1,495 @@
+023A00	Energiesparmode aktiv
+023A08	Codierung: Steuergerat ist nicht codiert
+023A09	Codierung: Fehler bei Codierdatentransaktion aufgetreten
+023A0A	Codierung: Signatur der Codierdaten ungultig
+023A0B	Codierung: Codierdaten passen nicht zum Fahrzeug
+023A0C	Codierung: Unplausible Daten wahrend Codierdatentransaktion
+02FF3A	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
+21EA00	interner Fehler, Ebene3, ROM-Fehler mc0
+21EA01	interner Fehler, Ebene3, RAM-Fehler mc0
+21EA02	interner Fehler, Ebene3, Stack-Fehler mc0
+21EA03	Umrichter, Uberstromabschaltung Hardware: UCE Fehler Highside Schalter
+21EA04	Umrichter, Uberstromabschaltung Hardware: UCE Fehler Lowside Schalter
+21EA05	Umrichter, Ubertemperatur: Fehler
+21EA06	interner Fehler, FZM: Systemzustand unplausibel
+21EA07	ELUP: Allgemeiner Elup Fehler
+21EA08	ELUP: Betriebsbedingungen der Elup nicht erfullt. Mogliche Ursachen sind Montage Mode oder Spannung ausserhalb von 9 - 16 V
+21EA09	Parksperre, Sensor: Signal 1 Kurzschluss nach Masse
+21EA0A	Parksperre, Sensor: Signal 1 Kurzschluss nach Plus
+21EA0B	Parksperre, Sensor: Signal 2 Kurzschluss nach Masse
+21EA0C	Parksperre, Sensor: Signal 2 Kurzschluss nach Plus
+21EA0D	Parksperre, Sensor: Sensoren inkonsistent
+21EA0E	Parksprerre, HB-Spannung: nicht im zulassigen Bereich
+21EA0F	EWS Manipulationsschutz: erwartete Antwort unplausibel
+21EA10	Parksprerre, Aktuator: Maximalstromuberwachung
+21EA11	Parksperre, Aktuator: PS-Position in der zulassigen Zeit nicht erreicht
+21EA12	Parksperre, Aktuator: keine Anderung der PS-Position
+21EA13	Parksperre, Aktuator: angeforderte Position konnte nicht erreicht werden
+21EA14	Parksperre, Init: Keine Daten fur PS offen/geschlossen im NV-Ram vorhanden
+21EA15	Parksperre, EWS: Abgleich nicht erfolgreich
+21EA16	interner Fehler, Ebene3, Doppelablage-Fehler mc0
+21EA17	interner Fehler, Ebene3, Interner ADC-Fehler mc0
+21EA19	interner Fehler, Ebene3, Programablauf-Fehler mc0
+21EA1A	ELUP, Sensor: Unterdrucksensor elektrischer Fehler
+21EA1B	ELUP, Aktuator: keine Gegeninduktion
+21EA1C	ELUP, Aktuator: Kurzschluss nach Plus
+21EA1D	ELUP, Aktuator: Kurzschluss nach Masse
+21EA1E	ELUP, Aktuator: Unterbrechung oder nicht angesteckt
+21EA1F	ELUP, Treiber: Strom zu hoch
+21EA20	ELUP, Treiber: Schaltet nicht durch
+21EA21	ELUP, Treiber: Temperatur zu hoch
+21EA22	ELUP, Sensor: Temperatur Sensor defekt
+21EA23	interner Fehler, Ebene3, Konfigregister-Fehler mc0
+21EA24	interner Fehler, Ebene3, Ebene2Prime-Fehler mc0
+21EA25	interner Fehler, Ebene3, Externer Watchdog-Fehler mc0
+21EA27	Interner Fehler, Montagemodus aktiv
+21EA28	Parksperre, FUSI: Ebene1/Ebene2 Fehler
+21EA29	FUSI, Langsdynamik: Quadrantenplausibilisierung
+21EA2A	F_M_BMW_CCM636_FAULTTYPE -> Checkcontrol 636 : Hochvoltsystem abgeschaltet
+21EA2B	F_M_BMW_CCM802_FAULTTYPE -> Checkcontrol 802 : Ladekabel pruefen
+21EA2C	F_M_BMW_CCM803_FAULTTYPE -> Checkcontrol 803 : Netzleistung zu gering
+21EA2D	F_M_BMW_CCM804_FAULTTYPE -> Checkcontrol 804 : Laden nicht moeglich
+21EA2E	F_M_BMW_CCM809_FAULTTYPE -> Checkcontrol 809 : Zum Laden P einlegen
+21EA2F	F_M_BMW_HVAUS_SOC_FAULTTYPE -> HV Powermanagement : HV Power Down aufgrund niedrigem Ladezustand HV Batterie
+21EA30	Hochvoltbatterie - Temperatur kritischer Wert
+21EA31	Hochvoltbatterie - Temperatur verlasst Normalbereich
+21EA32	Hochvoltbatterie - Temperatur wieder im Normalbereich
+21EA33	F_M_BMW_LADEN_AC_ABBRUCH_FAULTTYPE -> Lademanagement : AC Spannung fehlt nach Ladebeginn
+21EA34	F_M_BMW_LADEN_AC_INSTABIL_FAULTTYPE -> Lademanagement : AC Spannung dauerhaft instabil
+21EA35	F_M_BMW_LADEN_FAILSAFE_FAULTTYPE -> Lademanagement : SLE/KLE in Failsafe
+21EA36	F_M_BMW_LADEN_LADEFEHLER_FAULTTYPE -> Lademanagement : Ladefehler
+21EA37	F_M_BMW_LADEN_LADEZIEL_FAULTTYPE -> Lademanagement : Ladeziel nicht erreichbar (SLE Leistung zu gering)
+21EA38	F_M_BMW_LADEN_NVBN_FAULTTYPE -> Lademanagement : Ladeziel nicht erreichbar (Entladeschutz NV BN)
+21EA39	F_M_BMW_LADEN_STECKER_UBK_FAULTTYPE -> Lademanagement : Zustand Ladestecker unbekannt
+21EA3A	F_M_BMW_LADEN_STOERUNG_FAULTTYPE -> Lademanagement : Ladestoerung
+21EA3B	F_M_BMW_PILOT_UNGUELTIG_FAULTTYPE -> Lademanagement : Pilotsignal ungueltig
+21EA3C	F_M_BMW_PILOT_UNGUELTIG_LK_FAULTTYPE -> Lademanagement : Pilotsignal ungueltig ausserhalb Ladebereitschaft
+21EA3D	F_M_BMW_VOKO_FEHLER_FAULTTYPE -> Lademanagement : Vorkonditionierung nicht moglich
+21EA3E	HV-Powermanagement: Anforderung Entlastung DCDC-Wandler an AEP
+21EA3F	Crash: Zundpille aktiviert
+21EA40	HV-Powermanagement: HV Erstfreigabe erfolgt
+21EA41	F_M_BMW_HVBATT_ISOWARN_FAULTTYPE -> HV Batterie : Isolationswarnung
+21EA42	F_M_BMW_HVOFF_FAIL_FAULTTYPE -> HV Zwischenkreisentladung : HV Zwischenkreis nicht spannungsfrei trotz Anforderung
+21EA43	F_M_BMW_INLK_SYS_FAULTTYPE -> HV Powermanagement : Interlock unterbrochen
+21EA44	F_M_BMW_SCHUETZKLEBER_1_FAULTTYPE -> HV Batterie : einfacher Schuetzkleber
+21EA45	AE, ELUP, Unterdrucksystem, Lekage erkannt
+21EA46	AE, ELUP, Unterdrucksystem, Elektrische Unterdruckpumpe maximale Laufzeit uberschritten (Dauerlauf)
+21EA47	AE, ELUP, Unterdrucksystem, Elektrische Unterdruckpumpe Forderleistung zu gering
+21EA48	AE, ELUP, Unterdrucksystem, Unterdruckniveau zu gering
+21EA49	AE, ELUP, Unterdrucksystem, Unterdrucksensor Messwert ausserhalb gultigem Bereich
+21EA4A	AE, ELUP, Unterdrucksystem, Forderleistung mechanische Pumpe zu gering, oder Ruckschlagventil defekt
+21EA4B	Ganghaenger in N Getriebe der elektrische Achse
+21EA4C	Ganghaenger im 1. Gang Getriebe der elektrische Achse
+21EA4D	Ganghaenger im 2. Gang Getriebe der elektrische Achse
+21EA4E	Gang Getriebe der elektrische Achse unbekannt
+21EA4F	FIS EWP Zustand unbekannt
+21EA50	EME: Interner Fehler. Ebene 2: Drehzahl unplausibel
+21EA51	EME: Interner Fehler. Ebene 2: Istmoment unplausibel
+21EA52	EME: Interner Fehler. Ebene 2: Fehler in der internen Doppelablage
+21EA53	EME: Interner Fehler. Ebene 2: Autorisiertes Momentenband verletzt
+21EA54	EME: Interner Fehler. Ebene 2: PWM-Tastgrad unplausibel
+21EA55	EME: Interner Fehler. Ebene 2: Strom im Zwischenkreis unplausibel
+21EA56	EME: Interner Fehler. Ebene 2: Fehler in der Doppelablage am Layer
+21EA57	EME: Interner Fehler. Ebene 2: Phasenstromsumme unplausibel
+21EA58	EME: Interner Fehler. Ebene 2: Alivecounter im Snapshot unplausibel
+21EA59	EME: Interner Fehler. Ebene 2: Rotorwinkel unplausibel
+21EA5A	EME: Interner Fehler. Ebene 2: Rotorwinkeloffset ausserhalb der Toleranz
+21EA5B	EME: Interner Fehler. Ebene 2: Hochvoltpannung unplausibel
+21EA5C	EME: Interner Fehler. Ebene 2: Rotorstromkomponenten unplausibel
+21EA60	DCDC, Messwertuberprufung, Fataler Fehler in Messwerterfassung U_LV
+21EA61	DCDC, Messwertuberprufung, Fataler Fehler in Messwerterfassung I_LV
+21EA62	DCDC, Messwertuberprufung, Fehler in Messwerterfassung_Notlauf moglich
+21EA63	DCDC, CAN-Uberprufung, Fehlerhafte Kommandierung
+21EA6B	DCDC, ProtectionHandler, Strom auf LV-Seite zu hoch
+21EA6E	DCDC, ProtectionHandler, Spannung auf LV-Seite zu hoch
+21EA71	DCDC, Uberwachung, Spannung auf HV-Seite zu hoch
+21EA72	DCDC, Uberwachung, Spannung auf HV-Seite zu niedrig
+21EA76	DCDC, Uberwachung, Fehler Masseanbindung_Notlauf
+21EA77	Hochvoltsicherheitsmanager, HW AKS aktiv, Anforderer: Crash Klemme 30C
+21EA78	Hochvoltsicherheitsmanager, HW AKS aktiv, Anforderer: CY320 MC0
+21EA79	Hochvoltsicherheitsmanager, HW AKS aktiv, Anforderer: CY320 MC2
+21EA95	interner Fehler, Ebene3, ROM-Fehler mc2
+21EA96	interner Fehler, Ebene3, RAM-Fehler mc2
+21EA97	interner Fehler, Ebene3, Stack-Fehler mc2
+21EA98	interner Fehler, Ebene3, Doppelablage-Fehler mc2
+21EA99	interner Fehler, Ebene3, Interner ADC-Fehler mc2
+21EA9B	interner Fehler, Ebene3, Programablauf-Fehler mc2
+21EA9C	interner Fehler, Ebene3, Konfigregister-Fehler mc2
+21EA9D	interner Fehler, Ebene3, Ebene2Prime-Fehler mc2
+21EA9E	interner Fehler, Ebene3, Externer Watchdog-Fehler mc2
+21EA9F	interner Fehler, FUSI, Abschaltpfadtest-Fehler mc2
+21EAA1	Sensorfehler, Messwerterfassung, Winkelgeber/Drehzahlgeber defekt
+21EAA2	EWP, Kurzschluss Batterie
+21EAA3	EWP, Kurzschluss Masse
+21EAA4	EWP, LLS, Offene Leitung
+21EAA5	EWP, Trockenlauf
+21EAA6	EWP, Blockieren-Uberstrom-Unterschreitung min. N
+21EAA7	EWP, Ubertemperatur
+21EAA8	EWP, Reduzierte Pumpendrehzahl
+21EAA9	EWP, nicht ansprechbar
+21EAAB	interner Fehler, Leitungsdiagnose Kaltemittelabsperrventil, Kurzschluss zu GND
+21EAAC	interner Fehler, Leitungsdiagnose Kaltemittelabsperrventil, Kurzschluss zu UBAT oder Ubertemperatur
+21EAAD	interner Fehler, Leitungsdiagnose Kaltemittelabsperrventil, Leitungsunterbrechung.
+21EAAE	interner Fehler, AEPH, Zwischenkreisspannung oberen Grenzwert uberschritten
+21EAAF	interner Fehler, AEPH, Zwischenkreisspannung unteren Grenzwert unterschritten
+21EAB2	interner Fehler, AEPH, Gatetreiber Zwischenkreisspannung oberen Grenzwert uberschritten
+21EAB3	interner Fehler, AEPH, Gatetreiber Zwischenkreisspannung unteren Grenzwert unterschritten
+21EAB4	interner Fehler, AEPH, Interne 12V-Versorgungsspannung oberen Grenzwert uberschritten
+21EAB5	interner Fehler, AEPH, Interne 12V-Versorgungsspannung unteren Grenzwert unterschritten
+21EAB6	interner Fehler, AEPH, Interne 5V-Spannung vom CY320_MC0 oberen Grenzwert uberschritten
+21EAB7	interner Fehler, AEPH, Interne 5V-Spannung vom CY320_MC0 unteren Grenzwert unterschritten
+21EAB8	interner Fehler, AEPH, Interne 3V3-Spannung vom CY320_MC0 oberen Grenzwert uberschritten
+21EAB9	interner Fehler, AEPH, Interne 3V3-Spannung vom CY320_MC0 unteren Grenzwert unterschritten
+21EABA	interner Fehler, AEPH, Interne 1V5-Spannung vom CY320_MC0 oberen Grenzwert uberschritten
+21EABB	interner Fehler, AEPH, Interne 1V5-Spannung vom CY320_MC0 unteren Grenzwert unterschritten
+21EABC	interner Fehler, AEPH, Interne 5V-Spannung vom CY320_MC2 oberen Grenzwert uberschritten
+21EABD	interner Fehler, AEPH, Interne 5V-Spannung vom CY320_MC2 unteren Grenzwert unterschritten
+21EABE	interner Fehler, AEPH, interne 3V3-Spannung vom CY320_MC2 oberen Grenzwert uberschritten
+21EABF	interner Fehler, AEPH, Interne 3V3-Spannung vom CY320_MC2 unteren Grenzwert unterschritten
+21EAC0	interner Fehler, AEPH, Interne 1V5-Spannung vom CY320_MC2 oberen Grenzwert uberschritten
+21EAC1	interner Fehler, AEPH, Interne 1V5-Spannung vom CY320_MC2 unteren Grenzwert unterschritten
+21EAC2	Phase U unterbrochen
+21EAC3	Phase V unterbrochen
+21EAC4	Phase W unterbrochen
+21EAC5	EM Uberdrehzahl
+21EAC6	Phasenstromsumme unplausibel
+21EAC7	Phasenstromoffset Phase U ausserhalb des gueltigen Bereichs
+21EAC8	Phasenstromoffset Phase V ausserhalb des gueltigen Bereichs
+21EAC9	Phasenstromoffset Phase W ausserhalb des gueltigen Bereichs
+21EACA	Hochvoltpannung unplausibel
+21EADA	interner Fehler, AEPH, Temperatur auf dem Digitalbord am 320_MC0 oberen Grenzwert uberschritten
+21EADB	interner Fehler, AEPH, Temperatur auf dem Digitalbord am 320_MC0 unteren Grenzwert unterschritten
+21EAE0	interner Fehler, AEPH, Temperatur auf dem Digitalbord am 320_MC2 oberen Grenzwert uberschritten
+21EAE1	interner Fehler, AEPH, Temperatur auf dem Digitalbord am 320_MC2 unteren Grenzwert unterschritten
+21EAE6	interner Fehler, AEPH, Temperatur uber internen Temperatursensor des MC0 oberen Grenzwert uberschritten
+21EAE7	interner Fehler, AEPH, Temperatur uber internen Temperatursensor des MC0 unteren Grenzwert unterschritten
+21EAE8	interner Fehler, AEPH, Temperatur uber internen Temperatursensor des MC2 oberen Grenzwert uberschritten
+21EAE9	interner Fehler, AEPH, Temperatur uber internen Temperatursensor des MC2 unteren Grenzwert unterschritten
+21EAF1	EME, Hochvoltzwischenkreis: Spannungsgrenze Speicher uberschritten
+21EAF2	EME, Hochvoltzwischenkreis: Spannungsgrenze Speicher unterschritten
+21EAF3	EME, Hochvoltzwischenkreis: Lade-Stromgrenze Speicher uberschritten
+21EAF4	EME, Hochvoltzwischenkreis: Entlade-Stromgrenze Speicher uberschritten
+21EAF5	EME, interner Fehler, Momentenpfad: Abweichung Sollmoment Fehler
+21EAF6	EME, Versorgungsspannung, Wertebereichsverletzung: Unterspannung 12V-Versorgung
+21EAF7	Sensorfehler, Messwerterfassung, Sensor: Messsignal Motortemperatur 1 Kurzschluss zu GND
+21EAF8	Sensorfehler, Messwerterfassung, Sensor: Messsignal Motortemperatur 1 Kurzschluss zu UBAT
+21EAF9	Sensorfehler, Messwerterfassung, Sensor: Messsignal Motortemperatur 2 Kurzschluss zu GND
+21EAFA	Sensorfehler, Messwerterfassung, Sensor: Messsignal Motortemperatur 2 Kurzschluss zu UBAT
+21EAFB	Sensorfehler, Messwerterfassung, Sensor: Sensorsignal Pedalwertgeber 1 Kurzschluss zu GND
+21EAFC	Sensorfehler, Messwerterfassung, Sensor: Sensorsignal Pedalwertgeber 1 Kurzschluss zu UBAT
+21EAFD	Sensorfehler, Messwerterfassung, Sensor: Sensorsignal Pedalwertgeber 2 Kurzschluss zu GND
+21EAFE	Sensorfehler, Messwerterfassung, Sensor: Sensorsignal Pedalwertgeber 2 Kurzschluss zu UBAT
+21EAFF	Sensorfehler, Messwerterfassung, Sensor: Bremsunterdrucksensorsignal Kurzschluss zu GND
+21EB00	Sensorfehler, Messwerterfassung, Sensor: Bremsunterdrucksensorsignal Kurzschluss zu UBAT
+21EB03	DCDC, Hardware, Bauteilschutz, Unplausibler DutyCycle in Tiefsetzsteller 1
+21EB04	DCDC, Hardware, Bauteilschutz, Unplausibler DutyCycle in Tiefsetzsteller 2
+21EB05	DCDC, Hardware, Bauteilschutz, Uberschreitung max. LV-Spannung
+21EB06	DCDC, Hardware, Bauteilschutz, Uberschreitung max. LV-Strom
+21EB07	DCDC, Hardware, Bauteilschutz, Uberschreitung max. Peak-Strom in Tiefsetzsteller Phase 1
+21EB08	DCDC, Hardware, Bauteilschutz, Uberschreitung max. Peak-Strom in Tiefsetzsteller Phase 2
+21EB09	DCDC, Hardware, Bauteilschutz, Uberschreitung max. Grenzspannung am Tiefsetzstellerausgang
+21EB0A	DCDC, Hardware, Bauteilschutz, Uberschreitung max. Peak-Strom im Resonanzkreis
+21EB0B	DCDC, Hardware, Bauteilschutz, Uberschreitung max. Temperatur am Kuhlkorper des Tiefsetzstellers
+21EB0C	DCDC, Hardware, Bauteilschutz, Uberschreitung max. Temperatur am Kuhlkorper des Gegentaktwandlers
+21EB0D	DCDC, Hardware, Bauteilschutz, Uberschreitung max. Temperatur am Kuhlkorper des Gleichrichters
+21EB0E	DCDC, Hardware, Bauteilschutz, Uberschreitung der max. Board-Temperatur
+21EB0F	DCDC, Hardware, Bauteilschutz, Unplausibler Wirkungsgrad
+21EB10	DCDC, Uberwachung, Fehler HW-Regler, Sollwerte werden nicht eingeregelt
+21EB11	DCDC, Hardware, Bauteilschutz, Unplausibles Ubersetzungsverhaltnis GTW
+21EB12	DCDC, Hardware, Bauteilschutz, Thermalmodel, JunctionTemp Schalter TS1
+21EB13	DCDC, Hardware, Bauteilschutz, Thermalmodel, JunctionTemp Schalter TS2
+21EB14	DCDC, Hardware, Bauteilschutz, Thermalmodel, JunctionTemp Diode TS1
+21EB15	DCDC, Hardware, Bauteilschutz, Thermalmodel, JunctionTemp Diode TS2
+21EB16	DCDC, Hardware, Bauteilschutz, Thermalmodel, JunctionTemp Schalter GTW HS1
+21EB17	DCDC, Hardware, Bauteilschutz, Thermalmodel, JunctionTemp Schalter GTW HS2
+21EB18	DCDC, Hardware, Bauteilschutz, Thermalmodel, JunctionTemp Schalter GTW LS1
+21EB19	DCDC, Hardware, Bauteilschutz, Thermalmodel, JunctionTemp Schalter GTW LS2
+21EB1A	DCDC, Hardware, Bauteilschutz, Thermalmodel, JunctionTemp GR1
+21EB1B	DCDC, Hardware, Bauteilschutz, Thermalmodel, JunctionTemp Schalter GR2
+21EB1C	DCDC, Hardware, Bauteilschutz, Unplausibler Resonanzstrom
+21EB1D	Interne Getriebeuberwachung -Parkposition aktuell nicht detektierbar
+21EB1E	Interne Getriebeuberwachung -Parkposition aktuell eingelegt, aktuell kein Fahrerwunsch Parken vorhanden
+21EB1F	Interne Getriebeuberwachung -Parkposition aktuell nicht eingelegt, aktuell Fahrerwunsch Parken vorhanden
+21EB20	SLE, SW und HW passen nicht zusammen.
+21EB2A	EME durch EWS gesperrt
+21EB2B	Interner Fehler, Messwerterfassung, interner Sensor defekt MC0
+21EB2C	Interner Fehler, Messwerterfassung, interner Sensor defekt MC2
+21EB2D	Messwerterfassung, Hardwarekalibrationswerte, eine bzw. mehrere Werte fehlen auf dem MC0
+21EB2E	Messwerterfassung, Hardwarekalibrationswerte, eine bzw. mehrere Werte fehlen auf dem MC2
+21EB2F	DCDC, SPI Kommunikation, DCDC- nach Controller-Board fehlerhaft
+21EB30	DCDC, SPI Kommunikation, Controller- nach DCDC-Board fehlerhaft
+21EB31	SLE, SPI Kommunikation, Lader- nach Controller-Board fehlerhaft
+21EB32	SLE, SPI Kommunikation, Controller- nach Lader-Board fehlerhaft
+21EB33	interner Fehler, FUSI, aktive Entladung-Fehler
+21EB34	Qualfierueberwachung, Signalausfall CAN von eDME
+21EB35	Qualfierueberwachung, Signalausfall CAN von SME
+21EB36	Qualfierueberwachung, Signalausfall Intern
+21EB37	Qualfierueberwachung, Signalausfall Resolver
+21EB38	Parksperre, Strommittelwert Kabel PS-Aktuator zu hoch
+21EB3B	HW-AKS aktiv, Angefordert durch FUSI, BTS oder Hardwareschaltung
+21EB3C	HW-Freilauf aktiv, Angefordert durch FUSI, BTS oder Hardwareschaltung
+21EB3D	interne Fehler, Inkompatibilitat zwischen TriCore/PIC Softwareversionen
+21EB3E	E-Maschine, Drehzahlresolverabgleich nicht durchgefuhrt
+21EB40	Interner Fehler, HVIL, KS Ausgang gegen Masse oder KS Eingang gegen B+
+21EB41	Interner Fehler, HVIL, KS Ausgang gegen B+ oder KS Eingang gegen Masse
+21EB42	Interner Fehler, HVIL, Kurzschluss Eingang gegen Ausgang oder Leitung offen
+21EB43	Interner Fehler, HVIL, fehlerhaftes Signal
+21EB44	DCDC, Hardware, Bauteilschutz, GateTreiberVersorgung
+21EB45	Inverter, Temperatur ungultig, nicht kompensierbar
+21EB46	Inverter, Temperatur ungultig, kompensierbar
+21EB47	Inverter, Dauerhafte Ubertemperatur IGBT/Diode
+21EB48	Inverter, Erhohte Temperaturspreizung Platine zu IGBT/Diode
+21EB49	Inverter, Dauerhafte Ubertemperatur NTC
+21EB4A	Inverter, Dauerhafte Ubertemperatur Kuhlmittel
+21EB4B	SLE, Uberstromerkennung Hochsetzer, max. Wert uberschritten
+21EB4C	SLE, Uberstromerkennung Trafo, max. Wert uberschritten
+21EB4D	SLE, Uberspannungserkennung Hochsetzer, max. Wert uberschritten
+21EB4E	SLE, Uberspannungserkennung Zwischenkreis, max. Wert uberschritten
+21EB4F	SLE, Unterspannungserkennung Zwischenkreis, min. Wert unterschritten
+21EB50	SLE, Ubertemperaturerkennung Kuhlkorper Hochsetzer, max. Wert uberschritten
+21EB51	SLE, Ubertemperaturerkennung Kuhlkorper Gegentaktwandler, max. Wert uberschritten
+21EB52	SLE, Ubertemperaturerkennung Kuhlkorper Gleichrichter, max. Wert uberschritten
+21EB53	SLE, Ubertemperaturerkennung Sperrschicht MOSFET Hochsetzer, max. Wert uberschritten
+21EB54	SLE, Ubertemperaturerkennung Sperrschicht Diode Hochsetzer, max. Wert uberschritten
+21EB55	SLE, Ubertemperaturerkennung Sperrschicht MOSFET Zweig 1 Gegentaktwandler, max. Wert uberschritten
+21EB56	SLE, Ubertemperaturerkennung Sperrschicht MOSFET Zweig 2 Gegentaktwandler, max. Wert uberschritten
+21EB57	SLE, Ubertemperaturerkennung Sperrschicht Diode Gleichrichter, max. Wert uberschritten
+21EB58	SLE, Uberspannungserkennung Eingangswechselspannung, max. Wert uberschritten
+21EB59	SLE, Ubertemperaturerkennung Bord, max. Wert uberschritten
+21EB5A	SLE, Duty-Fehler Hochsetzer, von Bauteilschutz
+21EB5B	SLE, SPI-Fehler, von Bauteilschutz
+21EB5C	Interner Fehler, Freilauf Modus aktiv
+21EB5D	Interner Fehler, Freilauf Modus und 6km/h uberschritten
+21EB5E	FUSI, Radblockiererkennung: Anforderung AKS aktiv
+21EB5F	Leistungselektronik Pulswechselrichter, Stromregler verhindert Betrieb
+21EB62	FUSI, Nullmomentenplausibilisierung aktiv
+21EB63	Inverter, Fehlerhafter positiver Id-Strom erkannt
+21EB64	Inverter, DC Uberstrom erkannt
+21EB65	Interner Fehler, Reset auf MC0
+21EB66	Interner Fehler, Reset auf MC2
+21EB67	DCDC, Bauteilschutz, Uberspannung U_LV redundante Messung
+21EB68	DCDC, Bauteilschutz, Uberstrom I_LV redundante Messung
+21EB69	interner Fehler, AEPH, Temperatur auf dem Digitalboard, Boardmitte oberen Grenzwert uberschritten
+21EB6A	interner Fehler, AEPH, Temperatur auf dem Digitalboard, Boardmitte unteren Grenzwert unterschritten
+21EB6B	interner Fehler, HVSM, Zwischenkreisspannung oberen Grenzwert uberschritten
+21EB6C	interner Fehler, HVSM, Zwischenkreisspannung unteren Grenzwert unterschritten
+21EB6D	FUSI, CPLD AKS Anforderung, CPLD FuSi/BTS Sammelfehler
+21EB6E	Funktionssicherheitsmanager, DCDC Gleichrichterabschaltung, Ruckmeldung unplausibel
+21EB6F	Messwerterfassung, Hardwarekalibrationswerte, CRC Fehler MC0
+21EB70	Messwerterfassung, Hardwarekalibrationswerte, CRC Fehler MC2
+21EB71	Hochvoltsicherheitsmanager, HW AKS aktiv, Anforderer: Crash Hardwarepin
+21EB72	Hochvoltsicherheitsmanager, HW AKS aktiv, Anforderer: Crash Airbag SG MRS5
+21EB73	Hochvoltsicherheitsmanager, HW AKS aktiv, Anforderer: Dual Port RAM defekt
+21EB74	Hochvoltsicherheitsmanager, HW AKS aktiv, Anforderer: eDME
+21EB77	DCDC, Unzulassige MC6 Software Version
+21EB78	Inverter, Dauerhafte Ubertemperatur am Gatetrieber
+21EB79	Inverter, Ubertragener Kuhlmittelvolumenstrom unterhalb zulassiger Schwelle
+21EB7B	Fehler bei der Dignose des Bremspedals
+21EB7C	CCM 848 (China); Fehler aufgrund zu hoher Temperatur der Antriebs-E-Maschine
+21EB7D	DCDC deaktiviert aufgrund zu hohen Stroms
+21EB7E	DCDC deaktiviert aufgrund Hardwarefehler
+21EB7F	DCDC deaktiviert aufgrund zu hoher Temperatur
+21EB80	DCDC deaktiviert aufgrund Uberspannung
+21EB81	Leistungsreduzierung Antrieb Stufe 1
+21EB82	Leistungsreduzierung Antrieb Stufe 2
+21EB83	Fehler Antriebs-E-Maschine; Maximale Drehzahl uberschritten
+21EB84	Batterie Service Request
+21EB85	Batterie: 0-Stromanforderung
+21EB86	Batterie: Langsames Offnen der Schutze
+21EB87	Batterie: Schnelles Offnen der Schutze
+21EB88	Fehler im Kuhlsystem der Hochvoltbatterie
+21EB89	Aktiver Kurzschluss verbrennungsmotornahe HV E-Maschine
+21EB8A	Freilauf verbrennungsmotornahe HV E-Maschine
+21EB8B	0-Momentenanforderung verbrennungsmotornahe HV E-Maschine
+21EB8C	Notlauf-Betrieb verbrennungsmotornahe HV E-Maschine
+21EB8D	Batterie grenzen Uberschritten. Erkennung verbrennungsmotornahe HV E-Maschine
+21EB8E	Momentenabweichung verbrennungsmotornahe HV E-Maschine
+21EB8F	Temperaturfehler verbrennungsmotornahe HV E-Maschine
+21EB90	Interlockfehler verbrennungsmotornahe HV E-Maschine
+21EB91	Wechselstromfehler verbrennungsmotornahe HV E-Maschine
+21EB92	Fehler Rotolagesensor verbrennungsmotornahe HV E-Maschine
+21EB93	CAN-Signalfehler verbrennungsmotornahe HV E-Maschine
+21EB94	Interner Signalfehler verbrennungsmotornahe HV E-Maschine
+21EB95	Wegfahrsperre Fehler verbrennungsmotornahe HV E-Maschine
+21EB96	Hardwarefehler verbrennungsmotornahe HV E-Maschine
+21EB97	Temperaturfehler Inverter verbrennungsmotornahe HV E-Maschine
+21EB98	Aktiver Kurzschluss verbrennungsmotrferne/ Traktions- HV E-Maschine
+21EB99	Freilauf verbrennungsmotrferne/ Traktions- HV E-Maschine
+21EB9A	0-Momentenanforderung verbrennungsmotrferne/ Traktions- HV E-Maschine
+21EB9B	Notlauf-Betrieb verbrennungsmotrferne/ Traktions- HV E-Maschine
+21EB9C	Batterie grenzen Uberschritten. Erkennung verbrennungsmotrferne/ Traktions- HV E-Maschine
+21EB9D	Momentenabweichung verbrennungsmotrferne/ Traktions- HV E-Maschine
+21EB9E	Temperaturfehler verbrennungsmotrferne/ Traktions- HV E-Maschine
+21EB9F	Interlockfehler verbrennungsmotrferne/ Traktions- HV E-Maschine
+21EBA0	Wechselstromfehler verbrennungsmotrferne/ Traktions- HV E-Maschine
+21EBA1	Fehler Rotolagesensor verbrennungsmotrferne/ Traktions- HV E-Maschine
+21EBA2	CAN-Signalfehler verbrennungsmotrferne/ Traktions- HV E-Maschine
+21EBA3	Interner Signalfehler verbrennungsmotrferne/ Traktions- HV E-Maschine
+21EBA4	Wegfahrsperre Fehler verbrennungsmotrferne/ Traktions- HV E-Maschine
+21EBA5	Hardwarefehler verbrennungsmotrferne/ Traktions- HV E-Maschine
+21EBA6	Temperaturfehler Inverter verbrennungsmotrferne/ Traktions- HV E-Maschine
+21EBA7	Hochvoltsicherheitsmanager, HW AKS aktiv, Anforderer: FUSI Langsdynamik
+21EBA8	Hochvoltsicherheitsmanager, HW AKS aktiv, Anforderer: Phasenuberstrom
+21EE0B	HV-Powermanagement: HV-batterieloser Betrieb wird verhindert aufgrund Schutzkleber
+21EE0C	HV-Powermanagement: wichtige Signale der Antriebselektronik ungultig oder nicht empfangen
+21EE0D	HV-Powermanagement: wichtige Signale der HV-Batterie ungultig oder nicht empfangen
+21EE80	EME, Stromplausibilisierung der drei Phasen: Summe der Phasenstrome ausserhalb des erlaubten Bereichs
+21EEC5	Externer Temperatursensor E-Maschine Signal Wertebereichsverletzung : Untere Schwelle
+21EEC6	Externer Temperatursensor E-Maschine Signal Wertebereichsverletzung: Obere Schwelle
+21EF09	Interne EME-Temperatur Leistungselektronik Pulswechselrichter: Obere Temperaturschwelle uberschritten
+21EF10	EME, Stromsensor Phase U: Uberstrom oder Sensor defekt
+21EF18	EME, Stromsemnsor Phase V: Uberstrom oder Sensor defekt
+21EF20	EME, Stromsemnsor Phase W: Uberstrom oder Sensor defekt
+21EF41	EME, E-Maschinenregelung, E-Maschine: Temperatur uber 1. Schwelle
+21EF42	EME, E-Maschinenregelung, E-Maschine: Temperatur uber 2. Schwelle
+21EF43	EME, E-Maschinenregelung, E-Maschine: Uberdrehzahl erkannt
+21EF55	HV-Powermanagement: Unterversorgung 12V-Bordnetz (Ladekontrollleuchte aktiv)
+21EF90	Externer Crashsensor uber CAN: Crash detektiert (wird von BMW-Funktion HVPM eingetragen)
+21EF96	EME, HV-Kommunikation: Schutzkleber 2 von SME uber CAN gemeldet (B_schuetzkleber_2)
+21EFAA	HV-Powermanagement: Anforderung 12V-Verbraucherreduzierung an AEP
+21EFAE	HV-Powermanagement: HV-Power-Down aufgrund niedrigem Ladezustand HV-Batterie
+21EFD8	HV-Powermanagement: keine HV-Freigabe trotz Anforderung
+21EFEF	HV-Powermanagement: Systembedingte Degradation des DCDC-Wandlers
+D7840A	FA-CAN Control Module Bus OFF
+D78486	A-CAN Control Module Bus OFF
+D78BFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
+D79405	A-CAN, Botschaft ausgefallen LIM_CHG_DCHG_HVSTO
+D79413	A-CAN, Botschaft ausgefallen ST_HYB_2
+D79414	A-CAN, Botschaft ausgefallen STAT_HVSTO_2
+D7941D	A-CAN, CAN_Signal ungultig RQ_ELUP, Botschaft ELUP_SPEC
+D79442	A-CAN, Botschaft ausgefallen, DT_HVSTO
+D79445	A-CAN, Botschaft ausgefallen, MOD_VC
+D79446	A-CAN, Botschaft ausgefallen, ST_CHG_HVSTO_2
+D79447	A-CAN, Botschaft ausgefallen, ST_GRB_ECU
+D7944A	A-CAN, Botschaft ausgefallen, ST_HVSTO_1
+D7944C	FA-CAN, Botschaft ausgefallen, FLLUPT_GPWSUP
+D7944D	FA-CAN, Botschaft ausgefallen, FZZSTD
+D7944E	FA-CAN, Botschaft ausgefallen, KILOMETERSTAND
+D7944F	FA-CAN, Botschaft ausgefallen, KLEMMEN
+D79452	FA-CAN, Botschaft ausgefallen, RQ_AIC
+D79459	Flexray, Botschaft ausgefallen, AVL_RPM_WHL_2
+D7945A	Flexray, Botschaft ausgefallen, AVL_RPM_WHL
+D7945B	Flexray, Alive-Counter Fehler, AVL_RPM_WHL
+D7945D	Flexray, Botschaft ausgefallen, DT_PT_2
+D7945E	Flexray, Alive-Counter Fehler, DT_PT_2
+D7946B	Flexray, Botschaft ausgefallen, ST_STAB_DSC_ST_STAB_DSC_2
+D7946C	Flexray, Alive-Counter Fehler, ST_STAB_DSC_ST_STAB_DSC_2
+D7946D	Flexray, Botschaft ausgefallen, TORQ_CRSH_1_ANG_ACPD_2
+D7946E	Flexray, CRC-Fehler, TORQ_CRSH_1_ANG_ACPD_2
+D7946F	Flexray, Alive-Counter Fehler, TORQ_CRSH_1_ANG_ACPD_2
+D79470	Flexray, Botschaft ausgefallen, TORQ_CRSH_1_ANG_ACPD
+D79472	Flexray, Botschaft ausgefallen, V_VEH
+D79473	Flexray, CRC-Fehler, V_VEH
+D79474	Flexray, Alive-Counter Fehler, V_VEH
+D79475	A-CAN, Botschaft ausgefallen CTR_COOL_DRV_EL
+D79476	A-CAN, Botschaft ausgefallen DIAG_OBD_ENG
+D79477	A-CAN, Botschaft ausgefallen DIAG_OBD_HYB_2
+D79478	A-CAN, Botschaft ausgefallen DT_DISP_GRDT
+D79479	A-CAN, Botschaft ausgefallen DT_GRDT
+D7947A	A-CAN, Botschaft ausgefallen HYB_SPEC
+D7947B	A-CAN, Botschaft ausgefallen IDENT_HVSTO
+D7947C	A-CAN, Botschaft ausgefallen OBD_INQY_LIM_TORQ
+D7947D	A-CAN, Botschaft ausgefallen PWMG_LV
+D7947E	A-CAN, Botschaft ausgefallen RLS_COOL_HVSTO
+D7947F	A-CAN, Botschaft ausgefallen RQ_TORQ_CRSH_GRB
+D79480	A-CAN, Botschaft ausgefallen RQ_TORQ_CRSH_GRB_2
+D79481	A-CAN, Botschaft ausgefallen ST_CHG_HVSTO_1
+D79482	A-CAN, Botschaft ausgefallen ST_GRB_HYB
+D79483	A-CAN, Botschaft ausgefallen ST_OPMO_HYB_2
+D79484	A-CAN, Botschaft ausgefallen TORQ_CRSH_1
+D79486	A-CAN, Botschaft ausgefallen TORQ_CRSH_3
+D79487	A-CAN, Botschaft ausgefallen WMOM_DRV_1
+D79488	FA-CAN, Botschaft ausgefallen, A_TEMP
+D79489	FA-CAN, Botschaft ausgefallen, AVL_BRTORQ_SUM
+D7948A	FA-CAN, Botschaft ausgefallen, BN_UVL
+D7948B	FA-CAN, Botschaft ausgefallen, CTR_CRASH_SWO_EKP
+D7948C	FA-CAN, Botschaft ausgefallen, DIAG_OBD_ENG
+D7948D	FA-CAN, Botschaft ausgefallen, DT_EL_GEY
+D7948E	FA-CAN, Botschaft ausgefallen, DT_PT_1
+D7948F	FA-CAN, Botschaft ausgefallen, NAV_SYS_INF
+D79492	FA-CAN, Botschaft ausgefallen, RQ_AIC_HYB
+D79493	FA-CAN, Botschaft ausgefallen, ST_BLT_CT_SOCCU
+D79494	FA-CAN, Botschaft ausgefallen, TAR_DT_GRB_MOT_1
+D79495	FA-CAN, Botschaft ausgefallen, TORQ_GRB_HYB
+D79496	FA-CAN, Botschaft ausgefallen, UHRZEIT_DATUM
+D79498	APPL-CAN, Botschaft ausgefallen, IN_CURRENT_DATA
+D79499	APPL-CAN, Botschaft ausgefallen, IN_DELTA_CURRENT_DATA
+D7949A	APPL-CAN, Botschaft ausgefallen, IN_DELTA_VOLTAGE_DATA
+D7949B	APPL-CAN, Botschaft ausgefallen, IN_OPERATION_MODE
+D7949C	APPL-CAN, Botschaft ausgefallen, IN_RPM_DATA
+D7949D	APPL-CAN, Botschaft ausgefallen, IN_TEMPERATURE_1
+D7949E	APPL-CAN, Botschaft ausgefallen, IN_TEMPERATURE_2
+D7949F	APPL-CAN, Botschaft ausgefallen, IN_TORQUE_DATA
+D79500	APPL-CAN, Botschaft ausgefallen, IN_VOLTAGE_DATA
+D79501	Flexray, Botschaft ausgefallen, ACLNX_MASSCNTR_ACLNY_MASS
+D79502	Flexray, Botschaft ausgefallen, CRSH_TORQ_DT_HYB_2
+D79503	Flexray, Botschaft ausgefallen, CRSH_TORQ_DT_HYB
+D79504	Flexray, Botschaft ausgefallen, DIAG_OBD_HYB
+D79505	Flexray, Botschaft ausgefallen, DT_BRKSYS_ENGMG
+D79506	Flexray, CRC-Fehler, DT_BRKSYS_ENGMG
+D79507	Flexray, Alive-Counter Fehler, DT_BRKSYS_ENGMG
+D79508	Flexray, Botschaft ausgefallen, DT_PT_3
+D7950A	Flexray, Botschaft ausgefallen, NAVGRPH_2_EVT_PROFIL
+D7950B	Flexray, Botschaft ausgefallen, NAVGRPH_2_PRES_SEG
+D7950C	Flexray, Botschaft ausgefallen, NAVGRPH_2_RT_DESCR
+D7950E	Flexray, Botschaft ausgefallen, RELATIVZEIT
+D7950F	Flexray, Botschaft ausgefallen, RQ_WMOM_PT_SUM_DRS
+D79510	Flexray, Botschaft ausgefallen, ST_ENERG_GEN
+D79512	Flexray, Botschaft ausgefallen, STAT_ZV_KLAPPEN
+D79513	Flexray, Botschaft ausgefallen, SU_SW_DRDY_SU_SW_DRDY
+D79514	Flexray, Botschaft ausgefallen, U_BN
+D79515	Flexray, Botschaft ausgefallen, WMOM_DRV_5_WMOM_DRV_2
+D79516	Flexray, CRC-Fehler, WMOM_DRV_5_WMOM_DRV_2
+D79517	Flexray, Alive-Counter Fehler, WMOM_DRV_5_WMOM_DRV_2
+D79518	Flexray, Botschaft ausgefallen, WMOM_DRV_5_WMOM_DRV
+D79519	A-CAN, Alive-Counter Fehler, DIAG_OBD_HYB_2
+D7951A	A-CAN, Alive-Counter Fehler, DT_GRDT
+D7951B	A-CAN, Alive-Counter Fehler, HYB_SPEC
+D7951C	A-CAN, Alive-Counter Fehler, KLEMMEN
+D7951D	A-CAN, Alive-Counter Fehler, RQ_TORQ_CRSH_GRB
+D7951E	A-CAN, Alive-Counter Fehler, ST_GRB_HYB
+D7951F	A-CAN, Alive-Counter Fehler, WMOM_DRV_1
+D79520	A-CAN, Botschaft ausgefallen, KLEMMEN
+D79521	A-CAN, Botschaft ausgefallen, ST_CHG_HVSTO_3
+D79522	A-CAN, Botschaft ausgefallen, ST_HT_HVSTO
+D79523	A-CAN, CRC-Fehler, DT_GRDT
+D79524	A-CAN, CRC-Fehler, HYB_SPEC
+D79525	A-CAN, CRC-Fehler, RQ_TORQ_CRSH_GRB
+D79526	A-CAN, CRC-Fehler, ST_GRB_HYB
+D79527	A-CAN, CRC-Fehler, WMOM_DRV_1
+D79528	APPL-CAN, Botschaft ausgefallen, IN_CLUTCH_INFO
+D79529	FA-CAN, Alive-Counter Fehler, TAR_DT_GRB_MOT_1
+D7952A	FA-CAN, Alive-Counter Fehler, TORQ_GRB_HYB
+D7952B	FA-CAN, Botschaft ausgefallen, FAHRGESTELLNUMMER
+D7952C	FA-CAN, Botschaft ausgefallen, RQ_AIC_1
+D7952D	FA-CAN, Botschaft ausgefallen, ST_CHGINTF
+D7952E	FA-CAN, Botschaft ausgefallen, TS_CALL_ST
+D7952F	FA-CAN, CRC-Fehler, TAR_DT_GRB_MOT_1
+D79530	FA-CAN, CRC-Fehler, TORQ_GRB_HYB
+D79531	Flexray, Alive-Counter Fehler, ACLNX_MASSCNTR_ACLNY_MASS
+D79532	Flexray, Alive-Counter Fehler, CRSH_TORQ_DT_HYB
+D79533	Flexray, Alive-Counter Fehler, DIAG_OBD_HYB
+D79534	Flexray, Alive-Counter Fehler, DT_PT_3
+D79535	Flexray, Alive-Counter Fehler, RQ_WMOM_PT_SUM_DRS
+D79536	Flexray, Alive-Counter Fehler, SU_SW_DRDY_SU_SW_DRDY
+D79537	Flexray, Alive-Counter Fehler, TLT_RW_STEA_FTAX_EFFV
+D79538	Flexray, Alive-Counter Fehler, TORQ_CRSH_1_ANG_ACPD
+D79539	Flexray, Alive-Counter Fehler, U_BN
+D7953A	Flexray, Alive-Counter Fehler, WMOM_DRV_5_WMOM_DRV
+D7953B	Flexray, Botschaft ausgefallen, DEST_ADRESS_NAVGRPH_2
+D7953C	Flexray, Botschaft ausgefallen, RQ_TORQ_OSTR
+D7953D	Flexray, Botschaft ausgefallen, SPEC_OPRNG_REX
+D7953E	Flexray, Botschaft ausgefallen, ST_INFO_CENG
+D7953F	Flexray, Botschaft ausgefallen, ST_STA_PWR_DRV
+D79540	Flexray, Botschaft ausgefallen, TLT_RW_STEA_FTAX_EFFV
+D79541	Flexray, CRC-Fehler, ACLNX_MASSCNTR_ACLNY_MASS
+D79542	Flexray, CRC-Fehler, AVL_RPM_WHL
+D79543	Flexray, CRC-Fehler, CRSH_TORQ_DT_HYB
+D79544	Flexray, CRC-Fehler, DT_PT_2
+D79545	Flexray, CRC-Fehler, RQ_WMOM_PT_SUM_DRS
+D79546	Flexray, CRC-Fehler, ST_STAB_DSC_ST_STAB_DSC_2
+D79547	Flexray, CRC-Fehler, SU_SW_DRDY_SU_SW_DRDY
+D79548	Flexray, CRC-Fehler, TLT_RW_STEA_FTAX_EFFV
+D79549	Flexray, CRC-Fehler, TORQ_CRSH_1_ANG_ACPD
+D7954A	Flexray, CRC-Fehler, WMOM_DRV_5_WMOM_DRV
+FFFFFF	unbekannter Fehlerort

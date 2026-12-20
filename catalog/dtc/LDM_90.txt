@@ -1,0 +1,65 @@
+0062CC	0x62CC - Steuergeraetefehler
+0062CD	0x62CD - Codierdatenfehler
+0062CE	0x62CE - Uberspannungsfehlerr
+0062CF	0x62CF - Unterspannungsfehler
+0062D0	0x62D0 - Abschaltung Bremsenueberhitzung
+0062D1	0x62D1 - Abschaltung durch Ueberwachungsrechner
+0062D2	0x62D2 - Kodierung ACC/DCC unplausibel
+0062D3	0x62D3 - V_dsc und V_anz unplausibel
+0062D4	0x62D4 - Abschaltung durch Motorsteuergeraet
+0062D5	0x62D5 - Abschaltung durch Getriebesteuergeraet
+0062D6	0x62D6 - Abschaltung durch Bremsensteuergeraet
+0062D7	0x62D7 - Abschaltung durch ACC-Sensor
+0062D8	0x62D8 - Abschaltung durch Kombi
+0062D9	0x62D9 - Abschaltung durch FFP
+0062DA	0x62DA - Sicherheitsabschaltung Antrieb
+0062DB	0x62DB - Sicherheitsabschaltung Bremse
+0062DC	0x62DC - SG-Fehler (Weckleitung)
+0062DE	0x62DE - SG-Fehler (HL CAN Abschaltung)
+0062DF	0x62DF - SG-Fehler (Startup)
+0062E0	0x62E0 - SG-Fehler (SCI)
+0062E1	0x62E1 - SG-Fehler (Stack/Task Hauptrechner)
+0062E2	0x62E2 - SG-Fehler (Intern Hauptrechner)
+0062E3	0x62E3 - SG-Fehler (Exception Hauptrechner)
+0062E4	0x62E4 - SG-Fehler (Reset Hauptrechner)
+0062E5	0x62E5 - SG-Fehler (Stack/Task Ueberwachungsrechner)
+0062E6	0x62E6 - SG-Fehler (Intern Ueberwachungsrechner)
+0062E7	0x62E7 - SG-Fehler (Reset Ueberwachungsrechner)
+0062E8	0x62E8 - Falsche Fahrgestellnummer
+0062E9	0x62E9 - Undokumentierte Fehlerabschaltung
+0062EA	0x62EA - Vorwarnung Beschleunigungsuberwachung
+0062EB	0x62EB - Vorwarnung Verzogerungsuberwachung
+0063CC	0x63CC - ACC Sollwerte unplausibel
+00D007	0xD007 - Bus Kommunikationsfehler PT-CAN
+00D00B	0xD00B - Bus Kommunikationsfehler S-CAN
+00D014	0xD014 - Botschaft Anzeige Getriebedaten, ID 1D2h
+00D015	0xD015 - Botschaft Aussentemperatur/Relativzeit, ID 310h
+00D016	0xD016 - Botschaft Bedienung Tempomat/ACC, ID 194h
+00D017	0xD017 - Botschaft Blinken, ID 1F6h
+00D018	0xD018 - Botschaft Dremoment 1 PT-CAN, ID A8h
+00D019	0xD019 - Botschaft Drehmoment 2, ID A9h
+00D01A	0xD01A - Botschaft Drehmoment 3 PT-CAN, ID AAh
+00D01B	0xD01B - Botschaft Fahrzeugmodus, ID 315h
+00D01C	0xD01C - Botschaft Geschwindigkeit PT-CAN, ID 1A0h
+00D01D	0xD01D - Botschaft Getriebedaten, ID BAh
+00D01E	0xD01E - Botschaft Kilometerstand/Reichweite, ID 330h
+00D01F	0xD01F - Botschaft Klemmenstatus, ID 130h
+00D020	0xD020 - Botschaft Lenkradwinkel PT-CAN, ID C4h
+00D021	0xD021 - Botschaft Objektdaten ACC, ID 159h
+00D022	0xD022 - Botschaft Raddruecke, ID 2B2h
+00D023	0xD023 - Botschaft Radgeschwindigkeit PT-CAN, ID CEh
+00D024	0xD024 - Botschaft Radmoment Antriebsstrang 1, ID B4h
+00D025	0xD025 - Botschaft Radmoment Antriebsstrang 2, ID ACh
+00D026	0xD026 - Botschaft Radmoment Bremse, ID E1h
+00D027	0xD027 - Botschaft Radtoleranzabgleich, ID 374h
+00D028	0xD028 - Botschaft Sitzbelegung Gurtkontakte, ID 2FAh
+00D029	0xD029 - Botschaft Status ACC, ID 15Ch
+00D02A	0xD02A - Botschaft Status Anhaenger, ID 2E4h
+00D02B	0xD02B - Botschaft Status DSC, ID 19Eh
+00D02D	0xD02D - Botschaft Status FFP, ID 162h
+00D02E	0xD02E - Botschaft Status Gang Rueckwaerts, ID 3B0h
+00D02F	0xD02F - Botschaft Sollmomentanforderung, ID BBh
+00D030	0xD030 - Botschaft Status Kombi, ID 1B4h
+00D031	0xD031 - Botschaft Fahrgestellnummer, ID 380h
+00D032	0xD032 - Botschaft Fahrzeugtyp, ID 388h
+00FFFF	unbekannter Fehlerort

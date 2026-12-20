@@ -1,0 +1,98 @@
+0093A8	Watchdog-Reset uP
+0093A9	COP-Watchdog faulty
+0093AA	Clock-Monitor-Reset uP
+0093AB	Illegal Opcode uP
+0093AC	Wrong vin
+0093AD	System time fault
+0093AE	Timeout ID 01H (STVL E65, TEFA E6x Door pressure)
+0093B0	Timeout ID 03H (STVR E65, TEBF E6x Door pressure)
+0093B2	Timeout ID 05H (SBSL Y-Beschl.)
+0093B3	Timeout ID 06H (SASL Y-Beschl. E65, Reserve Y-Beschl. E6x)
+0093B4	Timeout ID 07H (SBSR Y-Beschl.)
+0093B5	Timeout ID 08H (SASR Y-Beschl. E65, Reserve Y-Beschl. E6x)
+0093B6	Timeout ID 09H (SFZ Y-Beschl.)
+0093B8	Timeout ID 0BH (SASL E65, SBSL E6x X-Accelaration)
+0093B9	Timeout ID 0CH (SASR E65, SBSR E6x X-Accelaration)
+0093BA	Timeout ID 0DH (SFZ X-Beschl.)
+0093BC	Timeout ID 11H (SBSR B+- Diagnosis High)
+0093BD	Timeout ID 12H (SBSL B+- Diagnosis Low)
+0093BE	Timeout ID 20H (E65 SSFA, E6X SBSL Seat info Driver)
+0093BF	Timeout ID 21H (E65 SSBF, E6X SBSR Seat info Passenger)
+0093C0	Timeout ID 22H (SSH E65 Seat info, Reserve Seat info rear E6x)
+0093C1	Timeout ID 35H (Telegramm, Alive) AFS (E6x only)
+0093C2	Timeout ID 39H (DSC Nur E6x)
+0093C3	Timeout ID 43H (Klemmen)
+0093C4	Timeout ID 52H (Telegramm, Alive) SZM (E6x only)
+0093C5	Timeout ID 45H (Engine data DME Only E6x)
+0093CC	Servotronic-Nominal current invalid (AFS)
+0093CD	ECO-Nominal current invalid (AFS)
+0093CE	Vehicle mode invalid (SZM)
+0093CF	Speed invalid (DSC)
+0093D0	Clamp 15 invalid
+0093D1	Engine Status invalid
+0093D2	Error Status Airbag (SBSR)
+0093D8	Module deactivated: 2 (nc E65, SZL E6x)
+0093D9	Module deactivated: 3 (SZL E65, TEFAT E6x)
+0093DA	Module deactivated: 4 (SASL E65, TEBFT E6x)
+0093DB	Module deactivated: 5 (SASR E65, SBSL E6x)
+0093DC	Module deactivated: 6 (SFZ E65, SBSR E6x)
+0093DD	Module deactivated: 7 (STVL E65, SFZ E6x)
+0093DE	Module deactivated: 8 (SSFA E65, nc E6x)
+0093DF	Module deactivated: 9 (SBSL E65, nc E6x)
+0093E0	Module deactivated: 10 (STVR E65, nc E6x)
+0093E1	Module deactivated: 11 (SSBF E65, nc E6x)
+0093E2	Module deactivated: 12 (SBSR E65, nc E6x)
+0093E3	Module deactivated: 13 (SSH E65, nc E6x)
+0093E4	Pre-Drive-Check_3 : to few telegrams
+0093E5	Pre-Drive-Check_3 : Data error in telegrams
+0093E6	Pre-Drive-Check_3 : Transfer error
+0093E8	Energy saving mode active
+0093E9	Coding not complete
+0093EA	Coding data Checksummen error
+0093EB	Algorithm-Parameter Checksummen error
+0093EC	EAM-Parameter Checksummen error
+0093F4	No communication with telefon
+0093F5	System voltage U_ASE n.i.O.
+0093F6	Short circuit U_ASE-Switch
+0093F7	System supply U_ASE_S n.i.O.
+0093F8	System supply U5_SW n.i.O.
+0093F9	Voltage of reserve energy U60 n.i.O.
+0093FA	Voltage supply defective
+0093FB	Capacity of reserve energy n.i.O.
+0093FC	Under voltage clamp30 detected
+009401	Peripheral Acceleration Sensor (PAS) Interface defective
+009402	UpFront-Sensor left defective
+009403	UpFront-Sensor right defective
+009404	Upfront-Parameter inconsistent
+009406	Current demand Active Front Steering (AFS) to high
+009407	Error Servotronic-converter
+009408	Error ECO-converter (Electrical Controlled Orifice)
+009409	Over according Under voltage Servotronic ECO
+00940F	Electrical fuel pump switched off
+009410	Zuordnung Codierung Hardware fehlerhaft
+009411	Short cut of warning light to ground
+009412	Short cut of warning light to batt+
+009413	Interruption warning light
+009415	Short circuit after Ground Rollover actuator left
+009416	Break Rollover actuator left
+009417	Short circuit after Plus Rollover actuator left
+009418	Short circuit after Ground Rollover actuator right
+009419	Break Rollover actuator right
+00941A	Short circuit after Plus Rollover actuator right
+00941B	Resistor too large Rollover actuator left
+00941C	Resistor too large Rollover actuator right
+00941D	Resistor too small Rollover actuator left
+00941E	Resistor too small Rollover actuator right
+00941F	Error High/Low-Side-Transistor Rollover left
+009420	Error High/Low-Side-Transistor Rollover right
+009421	Voltage Rollover Reserve energy n. i. O.
+009422	capacity Rollover Reserve energy n. i. O.
+009423	Error Self Diagnostic logic Rollover
+009424	Alive-Signal SFZ-R fehlt
+009425	Arming-Path faulty
+009426	Release Rollover take place
+009427	Rollover: not plausible crash heaviness (Arming fehlt)
+00942B	not plausible crash heaviness
+00942C	Alarm error SBSx
+00942D	Alarm error SFZ
+00942E	robbery alarm occured

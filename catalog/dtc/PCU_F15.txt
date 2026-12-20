@@ -1,0 +1,51 @@
+022E00	Energiesparmode aktiv
+02FF2E	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
+803D00	Codierung: Steuergerat ist nicht codiert
+803D01	Codierung: Unplausible Daten wahrend Transaktion
+803D02	Codierung: Codierung passt nicht zum Fahrzeug
+803D03	Codierung: Signatur fur Daten ungultig
+803D04	Codierung: Fehler bei Codierung aufgetreten
+803D05	PCU: Netz N1, Uberspannung
+803D06	PCU: Weckleitung, Leitungsunterbrechung oder Kurzschluss nach Masse
+803D09	PCU: Weckleitung, Kurzschluss nach Plus
+803D0A	PCU: Netz N1, Unterspannung
+803D0B	PCU: Anschluss Netz N1, Kurzschluss nach Masse
+803D0D	PCU: Weckleitung, Kurzschluss nach Masse
+803D0E	PCU: Anschluss Netz N2, Kurzschluss nach Plus
+803D0F	Zusatzbatterie (ES2): Kapazitat nicht ausreichend
+803D10	Zusatzbatterie (ES2): Zellschluss erkannt
+803D11	PCU: Netz N2, Uberstrom
+803D12	Zusatzbatterie (ES2): Zusatzbatterie an PCU nicht angeschlossen
+803D13	PCU: Anschluss Netz N2, Kurzschluss nach Masse
+803D14	PCU: Netz N2, Uberspannung
+803D15	PCU: Anschluss Netz N1, Leitungsunterbrechung
+803D16	PCU: Anschluss Netz N2, Leitungsunterbrechung
+803D17	PCU: Netz N1, Uberstrom
+803D19	PCU: Ubertemperatur
+803D1A	Zusatzbatterie (ES2): Zusatzbatterie tiefentladen
+803D1B	PCU: Netz N2, Unterspannung
+803D1C	Unterspannung erkannt
+803D1D	Uberspannung erkannt
+803D1E	PCU hat einen internen Systemfehler
+803D1F	Interne Spannung nicht stabil
+803D20	Stromfluss in das Gerat auf N1 Seite fur Stromrichtung N2 nach N1
+803D21	Stromfluss in das Gerat auf N2 Seite fur Stromrichtung N1 nach N2
+803D22	Zusatzbatterie: Anschluss Netz N2, Kurzschluss nach Masse
+803D49	PCU: ROM-Fehler (Prufsumme)
+803D4A	PCU: ROM-Fehler (ausgelost durch EccH)
+803D4B	PCU: Fehler bei RAM-Test
+803D4C	PCU: Fehler bei der Prufung des Stacks
+803D4D	Unterspannung N1 erkannt (Langzeit)
+803D4E	Unterspannung N2 erkannt (Langzeit)
+803D4F	Unterspannung Kl. 30F erkannt (Langzeit)
+803D50	Signal zur Crash-Abschaltung empfangen
+D4840A	FA-CAN Control Module Bus OFF
+D48BFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
+D49400	Zeituberschreitung von ST_ENERG_GEN Frame
+D49401	Zeituberschreitung von DT_PT_2 Frame
+D49402	Zeituberschreitung von FLLUPT_GPWSUP Frame
+D49403	Zeituberschreitung von POWERMGMT_CTR_COS Frame
+D49404	Zeituberschreitung von KLEMMEN Frame
+D49405	Zeituberschreitung von CTR_CR Frame
+D49406	Timeout: Keine CAN-Kommunikation trotz Klemme 15 ein
+FFFFFF	unbekannter Fehlerort

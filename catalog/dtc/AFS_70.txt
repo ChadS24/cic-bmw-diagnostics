@@ -1,0 +1,56 @@
+00612C	Hardware failure controller
+00612E	VIN comparison
+00612F	Codierdatenfehler
+006130	Boot or Flash error MPC
+006131	Flash operation or error NEC
+006133	motor voltage
+006134	motor current
+006135	SSL newly installed or re-align AFS
+006137	Motor position sensor supply, position, communication
+00613A	Under voltage terminal. 30 (<9 V)
+00613D	electric lock error
+00613F	Production or workshop mode
+006140	Fahrerlenkwinkelplausibilitaet
+006141	Modellueberwachung (sums) steering angle
+006142	ECO-valve
+006143	Servovalve
+006144	Selbsthemmungsueberwachung
+006145	Diversified Computing
+006146	Steuergeraet can not switch to the active mode
+006147	motor blockade
+006148	Overvoltage clamp 30 (> 17 volts)
+006149	combined positional speed monitoring
+00614A	uninitialized motor position angle
+00614B	operating system
+00CE84	not used
+00CE85	not used
+00CE86	not used
+00CE87	F-CAN communication error
+00CE88	not used
+00CE89	not used
+00CE8A	not used
+00CE8B	PT-CAN communication error
+00CE8C	Embassy (wheel brake, id = 2B2) of PT-CAN
+00CE8D	Embassy (MSA status, id = 308) of PT-CAN
+00CE8E	Message (status Daempferprogramm, ID = 326) of PT-CAN
+00CE8F	not used
+00CE90	not used
+00CE91	Embassy (DSC sensor, L4, L6W: 0F4,0D8,0E3, L2: 0EC, 0CD, 0D1) F-CAN
+00CE92	Message (DSC sensor 3, L4, L6W: 0F4, L2: 0EC) of F-CAN
+00CE94	Message (DSC sensor 1, L4, L6W: 0D8, L2: 0CD) of F-CAN
+00CE95	Message (DSC sensor 2, L4, L6W: 0E3, L2: 0D1) of F-CAN
+00CE96	Embassy (wheel speeds, id = 0CE) DSC F-CAN
+00CE97	Embassy (Status DSC sensor, L4, L6W: 165, L2: 140) F-CAN
+00CE98	Embassy (DSC control interventions, L4, L6W: 11E, L2: 128) F-CAN
+00CE99	Embassy (steering wheel angle above, ID = 0C9) of SSL F-CAN
+00CE9A	Embassy (Anhaengerdaten, id = 2E4) of PT-CAN
+00CE9B	Message (status DXC clutch, id = BC) of PT-CAN
+00CE9C	Embassy (DSC status, id = 19E) of DSC PT-CAN
+00CE9D	Embassy (engine torque 1, ID = 0A8) DME PT-CAN
+00CE9E	Embassy (engine torque 3, id = 0AA) DME PT-CAN
+00CE9F	Embassy (motor data, ID = 1D0) DME PT-CAN
+00CEA0	Message (transmission data 1, ID = BA) of EGS PT-CAN
+00CEA1	Message (terminal status, ID = 130) of CAS PT-CAN
+00CEA2	Message (status ARS, ID = 1 AC) of ARS PT-CAN
+00CEA3	Embassy (mileage, ID = 330) of KI PT-CAN
+00FFFF	unknown fault

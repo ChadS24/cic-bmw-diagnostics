@@ -1,0 +1,35 @@
+005D2C	Battery Voltage (KL30)
+005D2D	ECU internal
+005D2F	MLSL+
+005D30	MLSL-
+005D31	MLSN+
+005D32	MLSN-
+005D35	Hall sensor lengthwise
+005D36	Hall sensor Inclination
+005D38	Position data
+005D39	EEPROM-Error
+0060BA	DWS-Velocity-Impulse FR
+0060BB	DWS-Velocity-Impulse FL
+0060BC	DWS-Velocity-Impulse BR
+0060BD	DWS-Velocity-Impulse BL
+0062AC	Servotronic 1
+0062AD	Servotronic 2
+00D984	CAN-low, physical bus error
+00D987	Controller, Bus off
+00D98A	Timeout one message from Powermodul
+00D98B	Timeout one message from CAS
+00D98C	signal error one message from CAS
+00D98D	Timeout one message from DSC
+00D98E	signal error one message from DSC
+00D98F	Timeout one message from DME
+00D990	signal error one message from DME
+00D991	Timeout one message from EDCK
+00D992	signal error one message from EDCK
+00D993	Timeout one message from KOMBI
+00D994	signal error one message from KOMBI
+00D995	Timeout one message from SZL
+00D996	signal error one message from SZL
+00D997	signal error one message from MMI
+00FFFC	Chassis Group
+00FFFE	Network Communication Group
+00FFFF	All Groups

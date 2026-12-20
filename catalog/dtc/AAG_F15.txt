@@ -1,0 +1,104 @@
+027100	Energiesparmode aktiv
+027108	Codierung: Steuergerat ist nicht codiert
+027109	Codierung: Fehler bei Codierdatentransaktion aufgetreten
+02710A	Codierung: Signatur der Codierdaten ungultig
+02710B	Codierung: Codierdaten passen nicht zum Fahrzeug
+02710C	Codierung: Unplausible Daten wahrend Codierdatentransaktion
+02710D	Codierung: Codierdaten nicht qualifiziert
+02FF71	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
+802800	Bremslicht Anhanger: Uberlast oder Kurzschluss nach Masse
+802801	Blinklicht Anhanger links: Uberlast oder Kurzschluss nach Masse
+802802	Blinklicht Anhanger rechts: Uberlast oder Kurzschluss nach Masse
+802803	Schlusslicht Anhanger links: Uberlast oder Kurzschluss nach Masse
+802804	Schlusslicht Anhanger rechts: Uberlast oder Kurzschluss nach Masse
+802805	Ruckfahrlicht Anhanger: Uberlast oder Kurzschluss nach Masse
+802806	Nebelschlusslicht Anhanger: Uberlast oder Kurzschluss nach Masse
+802807	Bremslicht Anhanger: Leuchte defekt oder Leitungsunterbrechung
+802808	Blinklicht Anhanger links: Leuchte defekt oder Leitungsunterbrechung
+802809	Blinklicht Anhanger rechts: Leuchte defekt oder Leitungsunterbrechung
+80280A	Schlusslicht Anhanger links: Leuchte defekt oder Leitungsunterbrechung
+80280B	Schlusslicht Anhanger rechts: Leuchte defekt oder Leitungsunterbrechung
+80280C	Ruckfahrlicht Anhanger: Leuchte defekt oder Leitungsunterbrechung
+80280D	Nebelschlusslicht Anhanger: Leuchte defekt oder Leitungsunterbrechung
+80280E	Stop / Turn Light Trailer Left: Uberlast oder Kurzschluss nach Masse
+80280F	Stop / Turn Light Trailer Right: Uberlast oder Kurzschluss nach Masse
+802810	Tail And License Lights Trailer: Uberlast oder Kurzschluss nach Masse
+802811	Reversing Light Trailer: Uberlast oder Kurzschluss nach Masse
+802812	Stop / Turn Light Trailer Left: Leuchte defekt oder Leitungsunterbrechung
+802813	Stop / Turn Light Trailer Right: Leuchte defekt oder Leitungsunterbrechung
+802814	Tail And License Lights Trailer: Leuchte defekt oder Leitungsunterbrechung
+802815	Reversing Light Trailer: Leuchte defekt oder Leitungsunterbrechung
+80281E	Hardwaresignal Bremslicht: Leitungsunterbrechung oder Kurzschluss nach Masse
+80281F	Hardwaresignal Bremslicht: Leitungsfehler mit Kontakt nach Bordspannung
+802820	Hardwaresignal Blinklicht: Leitungsunterbrechung oder Kurzschluss nach Masse
+802821	Hardwaresignal Blinklicht: Leitungsfehler mit Kontakt nach Bordspannung
+80282B	AHV-Motor: Kurzschluss nach Plus
+80282C	AHV-Motor: Uberstromabschaltung
+80282E	Anhangervorrichtung: Nachspannen fehlgeschlagen
+80282F	Anhangervorrichtung: Losen fehlgeschlagen
+802830	Anhangervorrichtung: Nicht initialisiert
+802831	Mikroschalter-Steckdose: Defekt oder Leitungsfehler ggf. mit Kontakt zu Bordspannung
+802832	Anhangervorrichtung: Zwischenposition erkannt
+802836	AHV-Taster: Defekt oder Leitungsfehler mit Kurzschluss nach Minus
+802839	Allgemein Stecker D nicht gesteckt
+80283A	Schalter Sperrbolzen 1 Kurzschluss nach Plus
+80283B	Not-Reversieren durch Sperrbolzen S2 aktiviert
+80283C	Schalter Sperrbolzen 1 Unplausibel
+80283D	Schalter Sperrbolzen 2 Kurzschluss nach Plus
+80283E	AHV - Verbauabsicherung fehlgeschlagen
+80283F	Schalter Sperrbolzen 2 Unplausibel
+802840	Spannungsversorgung KL30f links fehlt/unterbrochen
+802841	Spannungsversorgung KL30f rechts fehlt/unterbrochen
+802842	Spannungsversorgung KL30b fehlt/unterbrochen
+802843	Spannungsversorgung Lokale Uberspannung KL30f rechts
+802844	Spannungsversorgung Lokale Uberspannung KL30b
+802845	Spannungsversorgung Lokale Unterspannung KL30f links
+802846	Spannungsversorgung Lokale Unterspannung KL30f rechts
+802847	Spannungsversorgung Lokale Unterspannung KL30b
+802848	Spannungsversorgung Globale Uberspannung extern
+802849	Spannungsversorgung Globale Uberspannung intern
+80284A	Spannungsversorgung Globale Unterspannung extern
+80284B	Spannungsversorgung Globale Unterspannung intern
+80284C	Spannungsversorgung Lokale Uberspannung KL30f links
+80284D	Motor Hallsensor Defekt
+80284E	Steuergerat intern Dataflash Defekt
+80284F	Steuergerat intern RAM/ROM defekt
+802850	Steuergerat intern Watchdog
+802851	AHV-Taster: Defekt oder Leitungsfehler mit Kurzschluss nach Plus
+802852	AHV-Motor: Kurzschluss nach Minus oder Leitungsunterbrechung
+802857	AHV-Taster - Wiederholschutz aktiv
+802858	Allgemein Stecker A nicht gesteckt
+E54468	BODY-CAN Control Module Bus OFF
+E54BFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
+E5544E	Signalfehler (Fahrgestellnummer, ID: FAHRGESTELLNUMMER) - Ungultig
+E55450	Signalfehler (Blinken, ID: BLINKEN) - Ungultig
+E55451	Botschaftsfehler (Blinken, ID: BLINKEN) - Timeout
+E55482	Botschaftsfehler (Fahrgestellnummer, ID: FAHRGESTELLNUMMER) - Timeout
+E554AC	Botschaftsfehler (Fahrzeugzustand, ID: FZZSTD) - Timeout
+E554B0	Signalfehler (Fahrzeugzustand, ID: FZZSTD) - Ungultig
+E554B8	Botschaftsfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) - Timeout
+E554B9	Botschaftsfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) - Checksumme
+E554BA	Botschaftsfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) - Alive
+E554BE	Signalfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) - Ungultig
+E554F2	Botschaftsfehler (Kilometerstand/Reichweite, ID: KILOMETERSTAND) - Timeout
+E554F6	Signalfehler (Kilometerstand/Reichweite, ID: KILOMETERSTAND) - Ungultig
+E554F8	Botschaftsfehler (Klemmen, ID: KLEMMEN) - Timeout
+E554FC	Signalfehler (Klemmen, ID: KLEMMEN) - Ungultig
+E555BC	Botschaftsfehler (Status Stabilisierung DSC, ID: ST_STAB_DSC) - Timeout
+E555BD	Botschaftsfehler (Status Stabilisierung DSC, ID: ST_STAB_DSC) - Checksumme
+E555BE	Botschaftsfehler (Status Stabilisierung DSC, ID: ST_STAB_DSC) - Alive
+E555C2	Signalfehler (Status Stabilisierung DSC, ID: ST_STAB_DSC) - Ungultig
+E556AC	Botschaftsfehler (Nachlaufzeit Stromversorgung, ID: FLLUPT_GPWSUP) Sender: CAS, FEM - Timeout
+E556B0	Signalfehler (Nachlaufzeit Stromversorgung, ID: FLLUPT_GPWSUP) Sender: CAS, FEM - Ungultig
+E55744	Botschaftsfehler (Daten Antriebsstrang 2, ID: DT_PT_2) - Timeout
+E557E4	Botschaftsfehler (Lampenzustand, ID: LAMPENZUSTAND) - Timeout
+E557E8	Signalfehler (Lampenzustand, ID: LAMPENZUSTAND) - Ungultig
+E559AB	Signalfehler (Daten Antriebsstrang 2, ID: DT_PT_2) - Ungultig
+E56C0A	Signalfehler (Blinken, ID: BLINKEN) - Undefiniert
+E56D08	Botschaftsfehler (Blinkrichtung, ID:FLSDIR ) - Timeout
+E56D09	Botschaftsfehler (Blinkrichtung, ID:FLSDIR ) - Checksumme
+E56D0A	Botschaftsfehler (Blinkrichtung, ID:FLSDIR ) - Alive
+E56D0B	Signalfehler (Blinkrichtung, ID:FLSDIR ) - Ungultig
+E56D3F	Botschaftsfehler (Status Zentralverriegelung Tur Schluss, ID: ST_CLSY_DO_LA) - Timeout
+E56D42	Signalfehler (Status Zentralverriegelung Tur Schluss, ID: ST_CLSY_DO_LA) - Ungultig
+FFFFFF	unbekannter Fehlerort

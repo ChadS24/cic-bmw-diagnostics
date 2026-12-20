@@ -1,0 +1,49 @@
+025F00	Energiesparmode aktiv
+02FF5F	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
+800600	Interner Komponentenfehler Steuergerat
+800601	Interner Komponentenfehler Kamera
+800603	Interner Softwarefehler
+800604	Temperatur unterhalb des Arbeitsbereichs
+800605	Temperatur oberhalb des Arbeitsbereichs
+800606	Unterspannung erkannt
+800607	Uberspannung erkannt
+800608	Sensorsichtfeld verdeckt
+800609	Horizontale Dejustage erkannt
+80060A	Vertikale Dejustage erkannt
+80060B	Sensitivitat verstellt
+80060C	ALS-Sensor defekt
+800611	Codierung: Steuergerat ist nicht codiert
+800612	Codierung: Fehler bei Codierung aufgetreten
+800613	Codierung: Signatur fur Daten ungultig
+800614	Codierung: Codierung passt nicht zum Fahrzeug
+800615	Codierung: Unplausible Daten wahrend Transaktion
+E0C468	BODY-CAN Control Module Bus OFF
+E0CBFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fuer Testzwecke
+E0D400	Botschaft (0x2ca , Aussentemperatur): Ausfall
+E0D401	Botschaft (0x1ee , Bedienung Lenkstocktaster): Ausfall
+E0D402	Botschaft (0x3f9 , Daten Antriebsstrang 2): Ausfall
+E0D404	Botschaft (0x380 , Fahrgestellnummer): Ausfall
+E0D405	Botschaft (0x3a0 , Fahrzeugzustand): Ausfall
+E0D406	Botschaft (0x1a1 , Geschwindigkeit Fahrzeug): Ausfall
+E0D407	Botschaft (0x19f, Giergeschwindigkeit Fahrzeug): Ausfall
+E0D408	Botschaft (0x330 , Kilometerstand Reichweite): Ausfall
+E0D409	Botschaft (0x21a , Lampenzustand): Ausfall
+E0D40C	Botschaft (0x328 , Relativzeit): Ausfall
+E0D40D	Botschaft (0x36A, Status Fernlichtassistent): Ausfall
+E0D40E	Botschaft (0x3b0 , Status Gang Ruckwarts): Ausfall
+E0D40F	Botschaft (0x12F, Klemmen) Ausfall
+E0D410	Botschaft (0x96, Status_Stufenloser_Fernlichtassistent): Ausfall
+E0EC00	Signal (0x1ee) ungultig empfangen: Bedienung Lenkstocktaster
+E0EC01	Signal (0x3f9) ungultig empfangen: Status Gangwahl Antrieb
+E0EC02	Signal (0x380) ungultig empfangen: Fahrgestellnummer
+E0EC03	Signal (0x1a1) ungultig empfangen: Fahrzustand Fahrzeug, Geschwindigkeit_Fahrzeug_Schwerpunkt
+E0EC05	Signal (0x19f) ungultig empfangen: Giergeschwindigkeit Fahrzeug
+E0EC06	Signal (0x21A) ungultig empfangen: Status Abblendlicht
+E0EC07	Signal (0x330) ungultig empfangen:Wegstrecke Kilometer
+E0EC08	Signal (0x3b0) ungultig empfangen: Status Gang Ruckwarts
+E0EC09	Signal (0x12F) ungultig empfangen:Status Fahrzeug_Zustand, Status Klemme 15N
+E0EC0C	Signal (0x328) ungultig empfangen: Zeit Sekunde Zahler Relativ
+E0EC0D	Signal (0x36A) ungultig empfangen: Anzeige Fernlicht Assistent, Anfortderung Bedienung Fernlicht Assistent
+E0EC0E	Signal (0x96) ungultig empfangen: eines der Signale Position Hell-Dunkel-Grenze ungultig
+E0EC0F	Signal (0x2ca) ungultig empfangen: Temperatur Aussen
+FFFFFF	unbekannter Fehlerort

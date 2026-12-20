@@ -1,0 +1,120 @@
+0062CC	0x62CC - Steuergeratefehler
+0062CD	0x62CD - Codierdatenfehler
+0062CE	0x62CE - Uberspannungsfehler
+0062CF	0x62CF - Unterspannungsfehler
+0062D0	0x62D0 - Abschaltung Bremsenuberhitzung
+0062D1	0x62D1 - Sicherheitsabschaltung durch den Hauptrechner
+0062D2	0x62D2 - Plausibilitat Fahrpedal getreten
+0062D3	0x62D3 - V_DSC und V_ANZ unplausibel
+0062D4	0x62D4 - Abschaltung durch Motorsteuergerat
+0062D5	0x62D5 - Stillstandsmanagement
+0062D6	0x62D6 - Abschaltung durch Bremsensteuergerat
+0062D7	0x62D7 - OBR Offset Gierrate
+0062D8	0x62D8 - Abschaltung durch Kombi
+0062D9	0x62D9 - Plausibilitat Sitzbelegung Fahrersitz
+0062DA	0x62DA - Harte Abschaltung Antrieb
+0062DB	0x62DB - Harte Abschaltung Bremse
+0062DC	0x62DC - Weckleitungsfehler
+0062DD	0x62DD - Plausibilitat Bremspedal
+0062DE	0x62DE - Sicherheitsabschaltung PT-CAN
+0062DF	0x62DF - Steuergerat Aufstartfehler
+0062E0	0x62E0 - SRR-R Storung durch Fremdeinwirkung
+0062E1	0x62E1 - SRR-L Storung durch Fremdeinwirkung
+0062E2	0x62E2 - NVC-Modul Zustand
+0062E3	0x62E3 - iBreak-Modul Zustand
+0062E4	0x62E4 - Harte Abschaltung Ruckuberwachung
+0062E6	0x62E6 - Zustand Fahrpedal Signale
+0062E7	0x62E7 - Zustand Gierraten Signal
+0062E8	0x62E8 - Ungultige oder falsche Fahrgestellnummer
+0062E9	0x62E9 - Undokumentierte Fehlerabschaltung
+0062EA	0x62EA - Vorwarnung Beschleunigungsuberwachung
+0062EB	0x62EB - Vorwarnung Verzogerungsuberwachung
+0063AC	0x63AC - Plausibilitat KOMBI Signal ungultig
+0063AD	0x63AD - Plausibilitat Beschleunigungssensoren
+0063AE	0x63AE - Harte Abschaltung durch den UR
+0063AF	0x63AF - Sicherheitsabschaltung durch den UR
+0063B0	0x63B0 - DAF nicht programmiert
+0063B1	0x63B1 - Synchronisation Slave (HR) fehlerhaft
+0063B2	0x63B2 - Aufstartfehler Sicherheit
+0063B3	0x63B3 - Bremsmomentenabbau
+0063CC	0x63CC - Ruckrolluberwachung
+0063CD	0x63CD - temporarer EEPROM Fehler
+0063CE	0x63CE - Kalibrierfehler
+0063CF	0x63CF - Harte Abschaltung Antrieb oder Bremse
+0063D0	0x63D0 - LRR Sensor SG Zustand (Hinweiseintrag)
+0063D1	0x63D1 - SRR Rechts Sensor SG Fehler
+0063D2	0x63D2 - SRR Rechts Sensor temporarer Fehler
+0063D3	0x63D3 - SRR Rechts Sensor Dejustage
+0063D4	0x63D4 - SRR Links Sensor SG-Fehler
+0063D5	0x63D5 - SRR Links Sensor temporarer Fehler
+0063D6	0x63D6 - SRR Links Sensor Dejustage
+0063D7	0x63D7 - LRR Dejustage (FUSION)
+0063D8	0x63D8 - Schnittstelle AHM
+0063D9	0x63D9 - Schnittstelle ASE / ACSM / MRSZ
+0063DA	0x63DA - Schnittstelle CAS
+0063DB	0x63DB - Schnittstelle CCC_GW
+0063DC	0x63DC - Schnittstelle DDE / DME
+0063DD	0x63DD - Schnittstelle DSC
+0063DE	0x63DE - Schnittstelle EGS
+0063DF	0x63DF - Schnittstelle KOMBI
+0063E0	0x63E0 - Schnittstelle LDM
+0063E1	0x63E1 - Schnittstelle LM
+0063E2	0x63E2 - Schnittstelle LRR
+0063E3	0x63E3 - Schnittstelle RLS / LM
+0063E4	0x63E4 - Schnittstelle SRR-L
+0063E5	0x63E5 - Schnittstelle SRR-R
+0063E6	0x63E6 - Schnittstelle SZL / LWS
+0063E7	0x63E7 - Schnittstelle SZM
+0063E8	0x63E8 - Schnittstelle DSC - Radgeschwindigkeiten Signal ungultig
+0063E9	0x63E9 - Schnittstelle DSC - Radgeschwindigkeiten Zustand ungultig
+00D004	0xD004 - Bus Kommunikationsfehler PT-CAN
+00D005	0xD005 - Bus Kommunikationsfehler S-CAN
+00D00E	0xD00E - Botschaft Navigation GPS 1, ID 34Ah
+00D00F	0xD00F - Botschaft Navigation GPS 2, ID 34Ch
+00D010	0xD010 - Botschaft Navigation System Information, ID 34Eh
+00D011	0xD011 - Botschaft Ubereinstimmung Navigationsgraph, ID 348h
+00D012	0xD012 - Botschaft Navigationsgraph, ID 278h
+00D013	0xD013 - Botschaft Synchronisation Navigationsgraph, ID 27Ah
+00D014	0xD014 - Botschaft Anzeige Getriebedaten, ID 1D2h
+00D015	0xD015 - Botschaft Aussentemperatur/Relativzeit, ID 310h
+00D016	0xD016 - Botschaft Bedienung Lenkstock, ID 194h
+00D017	0xD017 - Botschaft Blinken, ID 1F6h
+00D018	0xD018 - Botschaft Drehmoment 1 PT-CAN, ID A8h
+00D019	0xD019 - Botschaft Drehmoment 2, ID A9h
+00D01A	0xD01A - Botschaft Drehmoment 3 PT-CAN, ID AAh
+00D01B	0xD01B - Botschaft Fahrzeugmodus, ID 315h
+00D01C	0xD01C - Botschaft Geschwindigkeit PT-CAN, ID 1A0h
+00D01D	0xD01D - Botschaft Getriebedaten, ID BAh
+00D01E	0xD01E - Botschaft Kilometerstand/Reichweite, ID 330h
+00D01F	0xD01F - Botschaft Klemmenstatus, ID 130h
+00D020	0xD020 - Botschaft Lenkradwinkel PT-CAN, ID C4h
+00D021	0xD021 - Botschaft Anforderung Radmoment Antriebsstrang, ID BFh
+00D022	0xD022 - Botschaft Raddrucke, ID 2B2h
+00D023	0xD023 - Botschaft Radgeschwindigkeit PT-CAN, ID CEh
+00D024	0xD024 - Botschaft Radmoment Antriebsstrang 1, ID B4h
+00D025	0xD025 - Botschaft Radmoment Antriebsstrang 2, ID ACh
+00D026	0xD026 - Botschaft Radmoment Bremse, ID E1h
+00D027	0xD027 - Botschaft Radtoleranzabgleich, ID 374h
+00D028	0xD028 - Botschaft Sitzbelegung Gurtkontakte, ID 2F1h
+00D029	0xD029 - Botschaft Beschleunigungsdaten, ID 2B3h
+00D02A	0xD02A - Botschaft Status Anhanger, ID 2E4h
+00D02B	0xD02B - Botschaft Status DSC PT-CAN, ID 19Eh
+00D02C	0xD02C - Botschaft ZV und Klappenzustand, ID 2FCh
+00D02D	0xD02D - Botschaft Bedienung Wischertasten, ID 2A6h
+00D02E	0xD02E - Botschaft Anforderung Radmoment Bremse, ID D5h
+00D02F	0xD02F - Botschaft Sollmomentanforderung, ID BBh
+00D030	0xD030 - Botschaft Status Kombi, ID 1B4h
+00D031	0xD031 - Botschaft Fahrgestellnummer, ID 380h
+00D032	0xD032 - Botschaft Fahrzeugtyp, ID 388h
+00D033	0xD033 - Botschaft Status SRR Links, ID 72Ah
+00D034	0xD034 - Botschaft Status SRR Rechts, ID 73Ah
+00D035	0xD035 - Botschaft Objektdaten SRR Links, ID 720h-729h
+00D036	0xD036 - Botschaft Objektdaten SRR Rechts, ID 730h-739h
+00D037	0xD037 - Botschaft Status LRR, ID 760h
+00D038	0xD038 - Botschaft Objektdaten LRR, ID 740h-75Fh
+00D039	0xD039 - Botschaft Dynamische Sicherheit LRR, ID 710h
+00D040	0xD040 - Botschaft Motordaten, ID 1D0h
+00D041	0xD041 - Botschaft Lampenzustand, ID 21Ah
+00D042	0xD042 - Botschaft Regensensor - Wischergeschwindigkeit, ID 226h
+00D043	0xD043 - Botschaft Fahrlicht, ID 314h
+00FFFF	unbekannter Fehlerort

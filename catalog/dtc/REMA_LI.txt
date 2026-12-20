@@ -1,0 +1,147 @@
+024D00	Energiesparmode aktiv
+02FF4D	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
+481700	Interner Steuergeratefehler
+481701	PIA_E_IO_ERROR
+481703	Interner Softwarefehler
+481704	Codierung: Unplausible Daten wahrend Transaktion
+481705	Codierung: Codierung passt nicht zum Fahrzeug
+481706	Codierung: Fehler bei Codierung aufgetreten
+481707	Codierung: Steuergerat ist nicht codiert
+481708	Codierung: Signatur fur Daten ungultig
+481714	Maximale Anzahl Aktivierungen Pre-Crash erreicht
+481715	Maximale Anzahl Aktivierungen Gurtlose-entfernen erreicht
+DC440A	FA-CAN Control Module Bus OFF
+DC4BFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
+DC5400	Botschaft (0x104, PreCrash Erkennung): Ausfall
+DC5401	Botschaft (0x104, PreCrash Erkennung): Prufsummenfehler
+DC5402	Signal (0x104) ungultig empfangen: Alive_PreCrash_Erkennung
+DC5403	Botschaft (0x104, PreCrash Erkennung): Alive-Zahler-Fehler
+DC5404	Signal (0x104) ungultig empfangen: Ist_Verzogerung_I-Brake
+DC5405	Signal (0x104) ungultig empfangen: Qualifier_Funktion_PreCrash_Erkennung
+DC5406	Signal (0x104) ungultig empfangen: Zeit_Kollision_Voraussage
+DC5407	Signal (0x104) ungultig empfangen: Annaherungsgeschwindigkeit_PreCrash
+DC5410	Botschaft (0x19F, Giergeschwindigkeit Fahrzeug): Ausfall
+DC5411	Botschaft (0x19F, Giergeschwindigkeit Fahrzeug): Prufsummenfehler
+DC5412	Signal (0x19F) ungultig empfangen: Alive_Giergeschwindigkeit_Fahrzeug
+DC5413	Botschaft (0x19F, Giergeschwindigkeit Fahrzeug): Alive-Zahler-Fehler
+DC5414	Signal (0x19F) ungultig empfangen: Giergeschwindigkeit_Fahrzeug
+DC5416	Signal (0x19F) ungultig empfangen: Qualifier_Giergeschwindigkeit_Fahrzeug
+DC5420	Botschaft (0x199, Langsbeschleunigung Schwerpunkt): Ausfall
+DC5421	Botschaft (0x199, Langsbeschleunigung Schwerpunkt): Prufsummenfehler
+DC5422	Signal (0x199) ungultig empfangen: Alive_Langsbeschleunigung_Schwerpunkt
+DC5423	Botschaft (0x199, Langsbeschleunigung Schwerpunkt): Alive-Zahler-Fehler
+DC5424	Signal (0x199) ungultig empfangen: Langsbeschleunigung_Schwerpunkt
+DC5426	Signal (0x199) ungultig empfangen: Qualifier_Langsbeschleunigung_Schwerpunkt
+DC5430	Botschaft (0x19A, Querbeschleunigung Schwerpunkt): Ausfall
+DC5431	Botschaft (0x19A, Querbeschleunigung Schwerpunkt): Prufsummenfehler
+DC5432	Signal (0x19A) ungultig empfangen: Alive_Querbeschleunigung_Schwerpunkt
+DC5433	Botschaft (0x19A, Querbeschleunigung Schwerpunkt): Alive-Zahler-Fehler
+DC5434	Signal (0x19A) ungultig empfangen: Querbeschleunigung_Schwerpunkt
+DC5436	Signal (0x19A) ungultig empfangen: Qualifier_Querbeschleunigung_Schwerpunkt
+DC5440	Botschaft (0x1A1, Geschwindigkeit Fahrzeug): Ausfall
+DC5441	Botschaft (0x1A1, Geschwindigkeit Fahrzeug): Prufsummenfehler
+DC5442	Signal (0x1A1) ungultig empfangen: Alive_Geschwindigkeit_Fahrzeug
+DC5443	Botschaft (0x1A1, Geschwindigkeit Fahrzeug): Alive-Zahler-Fehler
+DC5445	Signal (0x1A1) ungultig empfangen: Geschwindigkeit_Fahrzeug_Schwerpunkt
+DC5446	Signal (0x1A1) ungultig empfangen: Qualifier_Geschwindigkeit_Fahrzeug_Schwerpunkt
+DC5447	Signal (0x1A1) ungultig empfangen: Fahrzustand_Fahrzeug
+DC5450	Botschaft (0x302, Lenkwinkel Vorderachse Effektiv): Ausfall
+DC5451	Botschaft (0x302, Lenkwinkel Vorderachse Effektiv): Prufsummenfehler
+DC5452	Signal (0x302) ungultig empfangen: Alive_Lenkwinkel_Vorderachse_effektiv
+DC5453	Botschaft (0x302, Lenkwinkel Vorderachse Effektiv): Alive-Zahler-Fehler
+DC5454	Signal (0x302) ungultig empfangen: Lenkwinkel_Vorderachse_effektiv
+DC5455	Signal (0x302) ungultig empfangen: Qualifier_Lenkwinkel_Vorderachse_effektiv
+DC5460	Botschaft (0xEF, Ist Bremsmoment Summe): Ausfall
+DC5461	Botschaft (0xEF, Ist Bremsmoment Summe): Prufsummenfehler
+DC5462	Signal (0xEF) ungultig empfangen: Alive_Ist_Bremsmoment_Summe
+DC5463	Botschaft (0xEF, Ist Bremsmoment Summe): Alive-Zahler-Fehler
+DC5464	Signal (0xEF) ungultig empfangen: Ist_Bremsmoment_Summe
+DC5465	Signal (0xEF) ungultig empfangen: Qualifier_Ist_Bremsmoment_Summe
+DC5468	Signal (0xEF) ungultig empfangen: Ist_Bremsmoment_Summe_Fahrerwunsch
+DC5469	Signal (0xEF) ungultig empfangen: Qualifier_Ist_Bremsmoment_Summe_Fahrerwunsch
+DC5470	Botschaft (0xD9, Winkel Fahrpedal): Ausfall
+DC5471	Botschaft (0xD9, Winkel Fahrpedal): Prufsummenfehler
+DC5472	Signal (0xD9) ungultig empfangen: Alive_Winkel_Fahrpedal
+DC5473	Botschaft (0xD9, Winkel Fahrpedal): Alive-Zahler-Fehler
+DC5475	Signal (0xD9) ungultig empfangen: Ist_Winkel_Fahrpedal
+DC5476	Signal (0xD9) ungultig empfangen: Qualifier_Ist_Winkel_Fahrpedal
+DC5477	Signal (0xD9) ungultig empfangen: Ist_Winkel_Fahrpedal_Virtuell
+DC5478	Signal (0xD9) ungultig empfangen: Gradient_Ist_Winkel_Fahrpedal
+DC5480	Botschaft (0x12F, Klemmen): Ausfall
+DC5481	Botschaft (0x12F, Klemmen): Prufsummenfehler
+DC5482	Signal (0x12F) ungultig empfangen: Alive_Zahler_Klemme
+DC5483	Botschaft (0x12F, Klemmen): Alive-Zahler-Fehler
+DC5484	Signal (0x12F) ungultig empfangen: Status_Fahrzeug_Zustand
+DC5485	Signal (0x12F) ungultig empfangen: Status_Klemme
+DC5486	Signal (0x12F) ungultig empfangen: Steuerung_Motor_Stop
+DC5487	Signal (0x12F) ungultig empfangen: Status_Startbedingung_Kraftschluss
+DC5488	Signal (0x12F) ungultig empfangen: Status_Start-Stop-Taster
+DC5490	Botschaft (0x297, Status Gurt Kontakt Sitzbelegung): Ausfall
+DC5491	Signal (0x297) ungultig empfangen: Status_Gurtschloss_Schalter_FA
+DC5492	Signal (0x297) ungultig empfangen: Status_Gurtschloss_Schalter_BF
+DC5493	Botschaft (0x297, Status Gurt Kontakt Sitzbelegung): Alive-Zahler-Fehler
+DC5494	Botschaft (0x297, Status Gurt Kontakt Sitzbelegung): Prufsummenfehler
+DC549F	Signal (0x297) ungultig empfangen: Alive_Zahler_Status_Gurt_Kontakt_Sitzbelegung
+DC54B0	Botschaft (0x1FE, Crash): Ausfall
+DC54B1	Signal (0x1FE) ungultig empfangen: Status_Uberschreitung_Schwellwert_Beschleunigung
+DC54B2	Signal (0x1FE) ungultig empfangen: Anzahl_Ausgeloste_Zundpillen
+DC54C2	Signal (0x3A0) ungultig empfangen: Status_Energie_FZM
+DC54C3	Signal (0x3A0) ungultig empfangen: Status_Sperre_Fehlerspeicher_FZM
+DC54D0	Botschaft (0x328, Relativzeit): Ausfall
+DC54D1	Signal (0x328) ungultig empfangen: Zeit_Sekunde_Zahler_Relativ
+DC54E0	Botschaft (0x18D, Fahrzeug Dynamik Daten Geschatzt): Ausfall
+DC54E1	Signal (0x18D) ungultig empfangen: Schwimmwinkel_Geschatzt
+DC54E2	Signal (0x18D) ungultig empfangen: Qualifier_Fahrzeug_Dynamik_Daten_Geschatzt
+DC54E3	Signal (0x18D) ungultig empfangen: Schwimmwinkel_Geschatzt_Fehler_Amplitude
+DC54E4	Signal (0x18D) ungultig empfangen: Schwimmwinkelgeschwindigkeit_Geschatzt
+DC54E5	Signal (0x18D) ungultig empfangen: Quergeschwindigkeit_Geschatzt_Fehler_Amplitude
+DC54E6	Signal (0x18D) ungultig empfangen: Schwimmwinkelgeschwindigkeit_Geschatzt_Fehler_Amplitude
+DC54E7	Signal (0x18D) ungultig empfangen: Quergeschwindigkeit_Geschatzt
+DC54F0	Botschaft (0x330, KilometerstandReichweite): Ausfall
+DC54F1	Signal (0x330) ungultig empfangen: Wegstrecke_Kilometer
+DC5500	Botschaft (0x2CA, Aussentemperatur): Ausfall
+DC5501	Signal (0x2CA) ungultig empfangen: Temperatur_Aussen
+DC5530	Botschaft (0x97, Status Precrash Master): Ausfall
+DC5531	Botschaft (0x97, Status Precrash Master): Prufsummenfehler
+DC5532	Signal (0x97) ungultig empfangen: Alive_Status_PreCrash_Master
+DC5533	Botschaft (0x97, Status Precrash Master): Alive-Zahler-Fehler
+DC5534	Signal (0x97) ungultig empfangen: Status_Objekt_Typ_PreCrash_Master
+DC5535	Signal (0x97) ungultig empfangen: Status_Position_Objekt_PreCrash_Master
+DC5536	Signal (0x97) ungultig empfangen: Status_Winkel_Objekt_PreCrash_Master
+DC5537	Signal (0x97) ungultig empfangen: Status_Annaherungsgeschwindigkeit_Objekt_PreCrash_Master
+DC5538	Signal (0x97) ungultig empfangen: Steuerung_Funktion_PreCrash
+DC5539	Signal (0x97) ungultig empfangen: Vorgabe_Kraft_Kennlinie_Gurt_PreCrash
+DC5540	Botschaft (0x98, Status Precrash Sensor): Ausfall
+DC5541	Botschaft (0x98, Status Precrash Sensor): Prufsummenfehler
+DC5542	Signal (0x98) ungultig empfangen: Alive_Status_PreCrash_Sensor
+DC5543	Botschaft (0x98, Status Precrash Sensor): Alive-Zahler-Fehler
+DC5544	Signal (0x98) ungultig empfangen: Status_Objekt_Typ_PreCrash_Sensor
+DC5545	Signal (0x98) ungultig empfangen: Status_Position_Objekt_PreCrash_Sensor
+DC5546	Signal (0x98) ungultig empfangen: Status_Winkel_Objekt_PreCrash_Sensor
+DC5547	Signal (0x98) ungultig empfangen: Status_Annaherungsgeschwindigkeit_Objekt_PreCrash_Sensor
+DC5548	Signal (0x98) ungultig empfangen: Status_Aufprallzeit_Objekt_PreCrash_Sensor
+DC5549	Signal (0x98) ungultig empfangen: Qualifier_Funktion_PreCrash
+DC5550	Botschaft (0x19B, Steuerung Crash): Ausfall
+DC5551	Botschaft (0x19B, Steuerung Crash): Prufsummenfehler
+DC5552	Signal (0x19B) ungultig empfangen: Alive_Steuerung_Crash
+DC5553	Botschaft (0x19B, Steuerung Crash): Alive-Zahler-Fehler
+DC5554	Signal (0x19B) ungultig empfangen: Status_Uberschreitung_Beschleunigung_Schwellwert
+DC5555	Signal (0x19B) ungultig empfangen: Steuerung_PreCrash_Master
+DC5570	Botschaft (0x23F, Status Parametrisierung I-Brake): Ausfall
+DC5571	Signal (0x23F) ungultig empfangen: Alive_Status_Parametrisierung_I-Brake
+DC5573	Botschaft (0x23F, Status Parametrisierung I-Brake): Alive-Zahler-Fehler
+DC5574	Signal (0x23F) ungultig empfangen: Qualifier_Service_Vorbefullung_Bremse
+DC5575	Signal (0x23F) ungultig empfangen: Qualifier_Service_Parametrisierung_DBC
+DC557F	Signal (0x3A7) ungultig empfangen: Alive_Konfiguration_Schalter_Fahrdynamik
+DC5580	Botschaft (0x3A7, Anforderung Konfiguration Schalter Fahrdynamik): Ausfall
+DC5581	Botschaft (0x3A7, Anforderung Konfiguration Schalter Fahrdynamik): Prufsummenfehler
+DC5583	Botschaft (0x3A7, Anforderung Konfiguration Schalter Fahrdynamik): Alive-Zahler-Fehler
+DC5584	Signal (0x3A7) ungultig empfangen: Anforderung_Konfiguration_Schalter_Fahrdynamik
+DC558F	Signal (0x3F9) ungultig empfangen: Alive_Zahler_Daten_Antriebstrang_2
+DC5590	Botschaft (0x3B0, Status Gang Ruckwarts): Ausfall
+DC5594	Signal (0x3B0) ungultig empfangen: Status_Gang_Ruckwarts
+DC55A0	Botschaft (0x3F9, Daten Antriebsstrang 2): Ausfall
+DC55A1	Botschaft (0x3F9, Daten Antriebsstrang 2): Prufsummenfehler
+DC55A3	Botschaft (0x3F9, Daten Antriebsstrang 2): Alive-Zahler-Fehler
+DC55A4	Signal (0x3F9) ungultig empfangen: Status_Gangwahl_Antrieb
+FFFFFF	unbekannter Fehlerort

@@ -1,0 +1,101 @@
+009C48	Motor Entfrostung
+009C49	Motor Frischluft/Umluft
+009C4A	Motor Staudruck
+009C4B	Motor Fuss rechts
+009C4C	Motor Fuss links
+009C4D	Motor Schichtung links
+009C4E	Motor Beluftung links
+009C4F	Motor Beluftung rechts
+009C50	Motor Schichtung rechts
+009C51	Motor Fuss Fond links
+009C52	Motor Fuss Fond rechts
+009C53	Motor Schichtung Fond links
+009C54	Motor Schichtung Fond rechts
+009C55	PTC-Zuheizer
+009C56	Dritte Sitzreihe
+009C57	Geblaese-Endstufe
+009C58	Fuhler Innentemperatur
+009C59	Verdampfertemperaturfuhler
+009C5A	Fuhler Warmetauscher links
+009C5B	Beluftungstemperaturfuhler links
+009C5C	Fuhler Warmetauscher rechts
+009C5D	Beluftungstemperaturfuhler rechts
+009C5E	LSV Motorstrom
+009C5F	LSV-Joystick
+009C60	SZM-Taste 1
+009C61	SZM-Taste 2
+009C62	SZM-Taste 3
+009C63	SZM-Taste 4
+009C64	SZM-Variantencodierung 1
+009C65	SZM-Variantencodierung 2
+009C66	Versorgung intern
+009C68	Lin-Versorgung
+009C69	Baukasten-PTC
+009C6A	Innenfuehlergeblaese
+009C6B	Lenkradheizung
+009C6C	Lenksaeule Verstellmotor
+009C6D	Lenksaeule Hubmagnet
+009C6E	Lenksaeule HallSensor am Motor
+009C6F	Lenksaeule Versorgung Softstops
+009C70	SZM Versorgung
+009C71	SZM Suchbeleuchtung
+009C7A	Autoadressierung
+009C7B	Dritte Sitzreihe Ptc
+009C7C	Dritte Sitzreihe Kommunkation
+009C7D	Dritte Sitzreihe Geblaese
+009C7E	Standheizung systembedingte Abschaltung
+009C7F	Standheizung Kommunikation
+009C80	Standheizung Gluehstift
+009C81	Standheizung Brennluftgeblaese
+009C82	Standheizung Wasserpumpe
+009C83	Standheizung Magnetventil
+009C84	Standheizung Dosierpumpe
+009C85	Standheizung Temperatursensor
+009C86	Standheizung Unter-/Ueberspannung
+009C87	Standheizung Gesamtgeraet
+009C88	Standheizung Ueberhitzungssensor
+009C89	Standheizung Flamme-Start
+009C8A	Standheizung Kraftstoffvorwaermung
+009C8B	Standheizung LIN-Kommunikation
+009C8C	Standheizung System-Fehler
+009C8D	Standheizung Absperrventil
+009CA7	Energiesparmode aktiv
+00E704	K-Can physikalischer Busfehler
+00E707	CAN-Controller, Bus Off
+00E708	LIN-Busfehler
+00E714	Botschaft (KCAN: Powermanagement Batteriespannung, 3B4)
+00E715	Botschaft (KCAN: Kilometerstand/Reichweite, 330)
+00E716	Botschaft (KCAN: Powermanagement Verbrauchersteuerung, 3B3)
+00E717	Botschaft (KCAN: Relativzeit, 328)
+00E718	Botschaft (KCAN: Warmestrom Motor, 1B6)
+00E719	Botschaft (KCAN: Motordaten, 1D0)
+00E71A	Botschaft (KCAN: Klemmenstatus, 130)
+00E71B	Botschaft (KCAN: Aussentemperatur, 2CA)
+00E71C	Botschaft (KCAN: Geschwindigkeit, 1A0)
+00E71D	Botschaft (KCAN: Status Klima SH/ZH Zusatzwasserpumpe, 2EC)
+00E71E	Botschaft (KCAN: Drehmoment 3, AA)
+00E71F	Botschaft (KCAN: Dimmung, 202)
+00E720	Botschaft (KCAN: Lcd-Leuchtdichte, 2C0)
+00E721	Botschaft (KCAN: Anzeige Hdc, 32D)
+00E722	Botschaft (KCAN: Crash, 1FE)
+00E723	Botschaft (KCAN: Status Beschlag Scheibe V, 2D1)
+00E724	Botschaft (KCAN: Status BFS, 22A)
+00E725	Botschaft (KCAN: Status FAS, 232)
+00E726	Botschaft (KCAN: Status Klima Fond, 23E)
+00E727	Botschaft (KCAN: Status PDC, 24A)
+00E728	Botschaft (KCAN: Status Schichtung Fond, 2D3)
+00E729	Botschaft (KCAN: Status Sensor AUC, 2D0)
+00E72A	Botschaft (KCAN: Status Druck Kaeltekreislauf, 2D2)
+00E72B	Botschaft (KCAN: Status Solarsensor, 3D3)
+00E72C	Botschaft (KCAN: Soll Klima Fond, 3FA)
+00E72D	Botschaft (KCAN: Status Ventil Klimakompressor, 2D6)
+00E72E	Botschaft (KCAN: Status Klima Zusatzwasserpumpe, 2CF)
+00E72F	Botschaft (KCAN: Temperatur Ist Fond, 2C2)
+00E730	Botschaft (KCAN: Status Klimakompressor Elektrisch, 29B)
+00E731	Botschaft (KCAN: Freigabe Klimakompressor Elektrisch, 29C)
+00E732	Botschaft (KCAN: Status Ventil Hochvoltbatterie-Kuhlung, 389)
+00E733	Botschaft (KCAN: Status Hochvoltbatterie-Kuhlung, 2E9)
+00E734	Botschaft (KCAN: Status Hochvoltbatterie, 2B7)
+00E735	Botschaft (KCAN: Status MSA, 308)
+00E736	Botschaft (KCAN:Status Hochvoltspeicher 1, 1FA)
+00FFFF	unbekannter Fehlerort

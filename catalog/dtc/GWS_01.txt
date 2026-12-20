@@ -1,0 +1,52 @@
+025E00	Energiesparmode aktiv
+02FF5E	Diagnose Master Applikation
+802680	Funktionsanzeige fehlerhaft
+802682	Sperrsystem: Sperre Uberdrucken vorne defekt
+802683	Sperrsystem: Sperre Uberdrucken deaktiviert (thermische Uberlast)
+802684	Sperrsystem: Sperre Tippen vorne defekt
+802685	Sperrsystem: Sperre Tippen vorne deaktiviert (thermische Uberlast)
+802686	Sperrsystem: Sperre Tippen hinten defekt
+802687	Sperrsystem: Sperre Tippen hinten deaktiviert (thermische Uberlast)
+802688	Sperrsystem: Sperre Manuelle Gasse defekt
+802689	Sperrsystem: Sperre Manuelle Gasse deaktiviert (thermische Uberlast)
+80268A	Ruckstellsystem: Hebel konnte nicht zuruckgestellt werden
+80268B	Ruckstellsystem: Motor defekt
+80268C	Suchbeleuchtung fehlerhaft
+80268E	Parktaster klemmt
+802690	Entriegelungstaster klemmt
+802692	Hall-Sensoren Einfachfehler
+802694	Hall-Sensoren Zweifachfehler
+802696	Unterspannung
+802698	Uberspannung
+80269A	ROM Check CRC32 fehlt
+80269C	Watchdog defekt
+8026F0	Steuergerat ist nicht codiert
+8026F1	Fehler wahrend der Codierdaten-Transaktion aufgetreten
+8026F2	Signatur uber Nettocodierdaten ist ungultig
+8026F3	Steuergerat ist nicht fur das Fahrzeug codiert
+8026F4	Empfangene Nettocodierdaten sind unplausibel
+E0840A	GWS, PT-CAN: Kommunikationsfehler
+E08486	GWS, PT-CAN2: Kommunikationsfehler
+E08BFF	Diagnose Master Kommunikation
+E09400	Botschaft (Daten Anzeige Getriebestrang, 0x3FD) fehlt, Empfanger GWS (PT-CAN), Sender EGS (PT-CAN)
+E09402	Botschaft (Daten Anzeige Getriebestrang, 0x3FD) nicht aktuell, Empfanger GWS (PT-CAN), Sender EGS (PT-CAN)
+E09404	Botschaft (Daten Anzeige Getriebestrang, 0x3FD) Prufsumme falsch, Empfanger GWS (PT-CAN), Sender EGS (PT-CAN)
+E09408	Botschaft (Klemmen, 0x12F) fehlt, Empfanger GWS (PT-CAN), Sender CAS (PT-CAN)
+E0940A	Botschaft (Dimmung, 0x202) fehlt, Empfanger GWS (PT-CAN), Sender FRM (PT-CAN)
+E0940C	Botschaft (LCD Helligkeit Regelung, 0x393) fehlt, Empfanger GWS (PT-CAN), Sender KOMBI (PT-CAN)
+E0940E	Botschaft (Geschwindigkeit Fahrzeug, 0x1A1) fehlt, Empfanger GWS (PT-CAN), Sender ICM (PT-CAN)
+E09410	Botschaft (Daten Anzeige Getriebestrang, 0x3FD) fehlt, Empfanger GWS (PT-CAN2), Sender EGS (PT-CAN2)
+E09412	Botschaft (Daten Anzeige Getriebestrang, 0x3FD) nicht aktuell, Empfanger GWS (PT-CAN2), Sender EGS (PT-CAN2)
+E09414	Botschaft (Daten Anzeige Getriebestrang, 0x3FD) Prufsumme falsch, Empfanger GWS (PT-CAN2), Sender EGS (PT-CAN2)
+E09418	Botschaft (Klemmen, 0x12F) fehlt, Empfanger GWS (PT-CAN2), Sender CAS (PT-CAN2)
+E09420	Botschaft (Relativzeit, 0x328) fehlt, Empfanger GWS (PT-CAN), Sender Kombi (PT-CAN)
+E09422	Botschaft (Fahrzeugzustand, 0x3A0) fehlt, Empfanger GWS (PT-CAN), Sender JBE (PT-CAN)
+E09424	Botschaft (Daten Antriebsstrang 2, 0x3F9) fehlt, Empfanger GWS (PT-CAN), Sender (DME)
+E0AC00	Schnittstelle EGS (Daten Anzeige Getriebestrang): Signal ungultig
+E0AC04	Schnittstelle CAS (Klemmen): Signal ungultig
+E0AC06	Schnittstelle FRM (Dimmung): Signal ungultig
+E0AC08	Schnittstelle KOMBI (LCD Helligkeit Regelung): Signal ungultig
+E0AC0A	Schnittstelle ICM (Geschwindigkeit Fahrzeug): Signal ungultig
+E0AC20	Schnittstelle EGS (Daten Anzeige Getriebestrang): Signal ungultig
+E0AC24	Schnittstelle CAS (Klemmen): Signal ungultig
+FFFFFF	unbekannter Fehlerort

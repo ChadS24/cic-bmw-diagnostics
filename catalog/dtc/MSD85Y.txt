@@ -1,0 +1,437 @@
+000000	0000 FehlerOrt nicht bedatet
+0029DF	0x29DF Raildrucksensor 2, elektrisch
+0029E0	0x29E0 Gemischregelung
+0029E1	0x29E1 Gemischregelung 2
+0029E2	0x29E2 Kraftstoffeinspritzleiste, Drucksensorsignal
+0029F3	0x29F3 Kraftstoffdrucksensor, elektrisch
+0029F4	0x29F4 Katalysatorkonvertierung
+0029F5	0x29F5 Katalysatorkonvertierung 2
+002A12	0x2A12 DMTL-Magnetventil, Ansteuerung
+002A18	0x2A18 DMTL, Heizung: Ansteuerung
+002A19	0x2A19 Tankentluftungsventil, Ansteuerung
+002A1A	0x2A1A Tankentluftungssystem, Funktion
+002A22	0x2A22 Tankfullstand, Korrelation
+002A28	0x2A28 Kraftstoffniederdruck, Arbeitsbereich
+002A2B	0x2A2B Gemischregelung
+002A2C	0x2A2C Gemischregelung 2
+002A7A	0x2A7A VANOS, Auslass, Kaltstart
+002A7B	0x2A7B VANOS, Auslass 2, Kaltstart
+002A7C	0x2A7C VANOS, Einlass, Kaltstart
+002A7D	0x2A7D VANOS, Einlass 2, Kaltstart
+002A7E	0x2A7E Auslass-VANOS 2, Mechanik
+002A7F	0x2A7F Einlass-VANOS 2
+002A80	0x2A80 Einlass-VANOS, Ansteuerung
+002A81	0x2A81 Einlass-VANOS, Ansteuerung 2
+002A82	0x2A82 Einlass-VANOS
+002A85	0x2A85 Auslass-VANOS, Ansteuerung
+002A86	0x2A86 Auslass-VANOS, Ansteuerung 2
+002A87	0x2A87 Auslass-VANOS, Mechanik
+002A94	0x2A94 Kurbelwellensensor, Signal
+002A95	0x2A95 Kurbelwellensensor, Synchronisation
+002A96	0x2A96 Kurbelwellensensor, Zahnfehler
+002A97	0x2A97 Kurbelwellensensor, Luckenfehler
+002A98	0x2A98 Kurbelwelle - Einlassnockenwelle, Referenz
+002A99	0x2A99 Kurbelwelle - Auslassnockenwelle, Referenz
+002A9A	0x2A9A Kurbelwelle - Einlassnockenwelle, Synchronisation
+002A9B	0x2A9B Kurbelwelle - Auslassnockenwelle, Synchronisation
+002A9C	0x2A9C Kurbelwelle - Einlassnockenwelle 2, Referenz
+002A9D	0x2A9D Kurbelwelle - Auslassnockenwelle 2, Referenz
+002A9E	0x2A9E Nockenwellensensor Einlass, Synchonisation
+002A9F	0x2A9F Nockenwellensensor Auslass, Synchronisation
+002AA0	0x2AA0 Nockenwellensensor Einlass, Signal
+002AA1	0x2AA1 Nockenwellensensor Auslass, Signal
+002AA2	0x2AA2 Nockenwellensensor Einlass, Luckenverlust
+002AA3	0x2AA3 Nockenwellensensor Auslass, Luckenverlust
+002AA4	0x2AA4 Einlassnockenwelle, Positionsuberwachung
+002AA5	0x2AA5 Auslassnockenwelle, Positionsuberwachung
+002AA6	0x2AA6 Einlassnockenwelle 2, Positionsuberwachung
+002AA7	0x2AA7 Auslassnockenwelle 2, Positionsuberwachung
+002AAD	0x2AAD Kraftstoffpumpe, Notabschaltung
+002AAE	0x2AAE Kraftstoffpumpe
+002AB0	0x2AB0 Kurbelwelle - Einlassnockenwelle 2, Synchronisation
+002AB1	0x2AB1 Kurbelwelle - Auslassnockenwelle 2, Synchronisation
+002AB2	0x2AB2 DME, interner Fehler: RAM
+002AB3	0x2AB3 DME, interner Fehler: Checksumme
+002AB4	0x2AB4 DME, interner Fehler: RAM-Checksumme
+002AB5	0x2AB5 DME, interner Fehler: Klopfsensorbaustein
+002AB6	0x2AB6 DME, interner Fehler: Mehrfachendstufenbaustein
+002AB8	0x2AB8 Nockenwellensensor Einlass Bank 2, Synchronisation
+002AB9	0x2AB9 Nockenwellensensor Auslass Bank 2, Synchronisation
+002ABA	0x2ABA Nockenwellensensor Einlass, Bank 2: Signal
+002ABB	0x2ABB Nockenwellensensor Auslass, Bank 2: Signal
+002ABC	0x2ABC Ladedrucksensor, elektrisch
+002ABD	0x2ABD Ladedrucksensor, Nachlauf
+002ABE	0x2ABE Ladedrucksensor 2, elektrisch
+002ABF	0x2ABF Ladedrucksensor 2, Plausibilitat, Nachlauf
+002AC2	0x2AC2 Nockenwellensensor Einlass, Bank 2: Luckenverlust
+002AC3	0x2AC3 Nockenwellensensor Auslass, Bank 2: Luckenverlust
+002AC4	0x2AC4 Kraftstoffniederdruckregelung, Plausibilitat
+002ACA	0x2ACA Klemme 15_3, Leitung vom CAS: elektrisch
+002ACB	0x2ACB DME-Hauptrelais, Ansteuerung
+002ACC	0x2ACC DME-Hauptrelais, Schaltverzogerung
+002AD4	0x2AD4 Getriebeolkuhlung
+002ADF	0x2ADF Leerlaufregelung, Drehzahl
+002AE0	0x2AE0 Leerlaufregelung bei Kaltstart, Plausibilitat
+002B00	0x2B00 Uberdrehzahl, Magerbereich
+002B02	0x2B02 Warm Reset Diagnose
+002B0F	0x2B0F Kurbelwellensensor, Segmentadaption
+002B10	0x2B10 Laufunruhemessung
+002B12	0x2B12 Zylindereinspritzabschaltung
+002B16	0x2B16 Verbrennungsaussetzer, Zylinder 1
+002B17	0x2B17 Verbrennungsaussetzer, Zylinder 2
+002B18	0x2B18 Verbrennungsaussetzer, Zylinder 3
+002B19	0x2B19 Verbrennungsaussetzer, Zylinder 4
+002B1A	0x2B1A Verbrennungsaussetzer, Zylinder 5
+002B1B	0x2B1B Verbrennungsaussetzer, Zylinder 6
+002B1C	0x2B1C Verbrennungsaussetzer, Zylinder 7
+002B1D	0x2B1D Verbrennungsaussetzer, Zylinder 8
+002B22	0x2B22 Verbrennungsaussetzer, mehrere Zylinder
+002B23	0x2B23 Verbrennungsaussetzer
+002B26	0x2B26 DMTL-Leckdiagnosepumpe, Ansteuerung
+002B27	0x2B27 DMTL-Leckdiagnosepumpe, Ansteuerung
+002B28	0x2B28 Tankentluftungs- und Spulluftsystem, Feinstleck
+002B29	0x2B29 DMTL, Systemfehler
+002B2A	0x2B2A Kraftstoffhochdruck, Plausibilitat
+002B2B	0x2B2B Kraftstoffhochdruck 2, Plausibilitat
+002B2C	0x2B2C Kraftstoffhochdrucksystem, Kaltstart
+002B2D	0x2B2D Kraftstoffhochdrucksystem 2, Kaltstart
+002B2E	0x2B2E Raildrucksensor, Plausibilitat
+002B2F	0x2B2F Raildrucksensor 2, Plausibilitat
+002BA2	0x2BA2 Klemme 15 Abschaltung, Ansteuerung
+002C24	0x2C24 Lambdasonden vor Katalysator, vertauscht
+002C27	0x2C27 Lambdasonde vor Katalysator, Systemcheck
+002C28	0x2C28 Lambdasonde vor Katalysator 2, Systemcheck
+002C2B	0x2C2B Lambdasonde vor Katalysator, Systemcheck
+002C2C	0x2C2C Lambdasonde vor Katalysator 2, Systemcheck
+002C2D	0x2C2D Lambdasonde vor Katalysator, Schubprufung
+002C2E	0x2C2E Lambdasonde vor Katalysator 2, Schubprufung
+002C31	0x2C31 Lambdasonde vor Katalysator, Trimmregelung
+002C32	0x2C32 Lambdasonde vor Katalysator 2, Trimmregelung
+002C39	0x2C39 Lambdasonde vor Katalysator, Dynamik
+002C3A	0x2C3A Lambdasonde vor Katalysator 2, Dynamik
+002C3B	0x2C3B Lambdasonde vor Katalysator, nicht angesteckt
+002C3C	0x2C3C Lambdasonde vor Katalysator 2, nicht angesteckt
+002C3D	0x2C3D Lambdasonde vor Katalysator, Leitungsfehler
+002C3E	0x2C3E Lambdasonde vor Katalysator 2, Leitungsfehler
+002C3F	0x2C3F DME, interner Fehler: Lambdasonde, Auswertebaustein
+002C40	0x2C40 DME, interner Fehler: Lambdasonde 2, Auswertebaustein
+002C41	0x2C41 DME, interner Fehler: Lambdasonde
+002C42	0x2C42 DME, interner Fehler: Lambdasonde 2
+002C6A	0x2C6A Lambdasonden nach Katalysator, vertauscht
+002C6B	0x2C6B Lambdasonde nach Katalysator, Systemcheck
+002C6C	0x2C6C Lambdasonde nach Katalysator 2, Systemcheck
+002C6D	0x2C6D Lambdasonde nach Katalysator, Alterung
+002C6E	0x2C6E Lambdasonde nach Katalysator 2, Alterung
+002C73	0x2C73 Lambdasonde nach Katalysator, Signal
+002C74	0x2C74 Lambdasonde nach Katalysator 2, Signal
+002C75	0x2C75 Lambdasonde nach Katalysator, Signal
+002C76	0x2C76 Lambdasonde nach Katalysator 2, Signal
+002C77	0x2C77 Lambdasonde nach Katalysator, Signal
+002C78	0x2C78 Lambdasonde nach Katalysator 2, Signal
+002C79	0x2C79 Lambdasonde nach Katalysator, Signal
+002C7A	0x2C7A Lambdasonde nach Katalysator 2, Signal
+002C7B	0x2C7B Lambdasonde nach Katalysator, Signal
+002C7C	0x2C7C Lambdasonde nach Katalysator 2, Signal
+002C7E	0x2C7E Lambdasonde nach Katalysator, Trimmregelung
+002C7F	0x2C7F Lambdasonde nach Katalysator 2, Trimmregelung
+002C9C	0x2C9C Lambdasondenbeheizung vor Katalysator, Ansteuerung
+002C9D	0x2C9D Lambdasondenbeheizung vor Katalysator 2, Ansteuerung
+002C9E	0x2C9E Lambdasondenbeheizung nach Katalysator, Ansteuerung
+002C9F	0x2C9F Lambdasondenbeheizung nach Katalysator 2, Ansteuerung
+002CA6	0x2CA6 Lambdasondenbeheizung vor Katalysator, Funktion
+002CA7	0x2CA7 Lambdasondenbeheizung vor Katalysator 2, Funktion
+002CA8	0x2CA8 Lambdasondenbeheizung nach Katalysator, Funktion
+002CA9	0x2CA9 Lambdasondenbeheizung nach Katalysator 2, Funktion
+002CAA	0x2CAA Lambdasonde vor Katalysator, Temperatur
+002CAB	0x2CAB Lambdasonde 2 vor Katalysator, Temperatur
+002CF3	0x2CF3 Drosselklappe 2, Drosselklappenpotenziometer 1 und 2
+002CF4	0x2CF4 Drosselklappe, Startprufung
+002CF5	0x2CF5 Drosselklappe 2, Startprufung
+002CFB	0x2CFB Drosselklappen-Adaptionswert
+002D06	0x2D06 Luftmassensystem
+002D07	0x2D07 Drosselklappe 1
+002D09	0x2D09 Drosselklappe
+002D0A	0x2D0A Drosselklappe 2, Drosselklappenpotenziometer, Plausibilitat
+002D0D	0x2D0D Luftmasse 2, Plausibilitat
+002D15	0x2D15 Luftmassenmesser, Messbereich
+002D16	0x2D16 Luftmassenmesser, Signal
+002D1B	0x2D1B Fahrpedalmodul, Pedalwertgeber Signal 1
+002D1C	0x2D1C Fahrpedalmodul, Pedalwertgeber Signal 2
+002D1D	0x2D1D Fahrpedalmodul, Pedalwertgeber 1, Spannungsversorgung
+002D1E	0x2D1E Fahrpedalmodul, Pedalwertgeber 2, Spannungsversorgung
+002D1F	0x2D1F Fahrpedalmodul, Pedalwertgeber Potentiometer, Signal
+002D20	0x2D20 Fahrpedalmodul, Pedalwertgeber, Plausibilitat zwischen Signal 1 und Signal 2
+002D22	0x2D22 Luftmassenmesser 2, Messbereich
+002D23	0x2D23 Luftmassenmesser 2, elektrisch
+002D26	0x2D26 Luftmassenmesser, Laststeuerung
+002D2B	0x2D2B Saugrohrdrucksensor, Nachlauf
+002D2C	0x2D2C Absolutdrucksensor, Saugrohr, elektrisch
+002D2D	0x2D2D Absolutdrucksensor 2, Saugrohr, elektrisch
+002D2E	0x2D2E Drosselklappenwinkel - Saugrohr-Unterdruck, Korrelation
+002D2F	0x2D2F Drosselklappenwinkel 2 - Absolutdruck Saugrohr 2, Vergleich
+002D30	0x2D30 Absolutdrucksensor 2, Saugrohr, Plausibilitat, Nachlauf
+002D3A	0x2D3A Drosselklappe, Drosselklappenpotenziometer 1
+002D3B	0x2D3B Drosselklappe 2, Drosselklappenpotenziometer 1
+002D3C	0x2D3C Drosselklappe 2, Adaption
+002D3D	0x2D3D Drosselklappe, Adaption, Federtest
+002D3E	0x2D3E Drosselklappe 2, Adaption, Federtest
+002D3F	0x2D3F Drosselklappe, Drosselklappenpotenziometer 2
+002D40	0x2D40 Drosselklappe 2, Drosselklappenpotenziometer 2
+002D43	0x2D43 Drosselklappe, klemmt oder schwergangig
+002D44	0x2D44 Drosselklappe 2, klemmt oder schwergangig
+002D45	0x2D45 DME, interner Fehler, Ansteuerung Drosselklappe
+002D46	0x2D46 DME, interner Fehler, Ansteuerung Drosselklappe 2
+002D47	0x2D47 Drosselklappe, PWM-Signal
+002D48	0x2D48 Drosselklappe 2, PWM-Signal
+002D4B	0x2D4B Drosselklappe, Drosselklappenpotenziometer 1, elektrisch
+002D4C	0x2D4C Drosselklappe 2, Drosselklappenpotenziometer 1, elektrisch
+002D4D	0x2D4D Drosselklappe, Drosselklappenpotenziometer 2, elektrisch
+002D4E	0x2D4E Drosselklappe 2, Drosselklappenpotenziometer 2, elektrisch
+002D50	0x2D50 DME, interner Fehler: Uberwachung Fahrgeschwindigkeitsregelung
+002D52	0x2D52 DME, interner Fehler: Uberwachung Motordrehzahl
+002D53	0x2D53 DME, interner Fehler: Uberwachung Drehzahlbegrenzung
+002D55	0x2D55 DME, interner Fehler: Uberwachung Fahrpedalmodul
+002D56	0x2D56 DME, interner Fehler: Uberwachung Leerlaufregelung
+002D57	0x2D57 DME, interner Fehler: Uberwachung externe Momentenanforderung
+002D58	0x2D58 DME, interner Fehler: Uberwachung Sollmoment
+002D59	0x2D59 DME, interner Fehler: Uberwachung Istmoment
+002D5A	0x2D5A Uberwachung Motordrehmoment-Begrenzung
+002D5C	0x2D5C DME, interner Fehler: Uberwachung Hardware
+002D60	0x2D60 Kraftstoffmenge, Uberwachung
+002D61	0x2D61 Drosselklappe, Uberwachung
+002D62	0x2D62 DME, interner Fehler
+002D67	0x2D67 DME, interner Fehler: Uberwachung Prozessoren
+002D7D	0x2D7D Motorolniveau
+002D82	0x2D82 Zylindergleichstellung, Adaption, oberer Bereich: Zylinder 1
+002D83	0x2D83 Zylindergleichstellung, Adaption, oberer Bereich: Zylinder 2
+002D84	0x2D84 Zylindergleichstellung, Adaption, oberer Bereich: Zylinder 3
+002D85	0x2D85 Zylindergleichstellung, Adaption, oberer Bereich: Zylinder 4
+002D86	0x2D86 Zylindergleichstellung, Adaption, oberer Bereich: Zylinder 5
+002D87	0x2D87 Zylindergleichstellung, Adaption, oberer Bereich: Zylinder 6
+002D88	0x2D88 Zylindergleichstellung, Adaption, oberer Bereich: Zylinder 7
+002D89	0x2D89 Zylindergleichstellung, Adaption, oberer Bereich: Zylinder 8
+002D8E	0x2D8E Zylindergleichstellung, Adaption, unterer Bereich: Zylinder 1
+002D8F	0x2D8F Zylindergleichstellung, Adaption, unterer Bereich: Zylinder 2
+002D90	0x2D90 Zylindergleichstellung, Adaption, unterer Bereich: Zylinder 3
+002D91	0x2D91 Zylindergleichstellung, Adaption, unterer Bereich: Zylinder 4
+002D92	0x2D92 Zylindergleichstellung, Adaption, unterer Bereich: Zylinder 5
+002D93	0x2D93 Zylindergleichstellung, Adaption, unterer Bereich: Zylinder 6
+002D94	0x2D94 Zylindergleichstellung, Adaption, unterer Bereich: Zylinder 7
+002D95	0x2D95 Zylindergleichstellung, Adaption, unterer Bereich: Zylinder 8
+002D9A	0x2D9A Zylindergleichstellung, Eigendiagnose: Zylinder 1
+002D9B	0x2D9B Zylindergleichstellung, Eigendiagnose: Zylinder 2
+002D9C	0x2D9C Zylindergleichstellung, Eigendiagnose: Zylinder 3
+002D9D	0x2D9D Zylindergleichstellung, Eigendiagnose: Zylinder 4
+002D9E	0x2D9E Zylindergleichstellung, Eigendiagnose: Zylinder 5
+002D9F	0x2D9F Zylindergleichstellung, Eigendiagnose: Zylinder 6
+002DA0	0x2DA0 Zylindergleichstellung, Eigendiagnose: Zylinder 7
+002DA1	0x2DA1 Zylindergleichstellung, Eigendiagnose: Zylinder 8
+002DBE	0x2DBE Aktive Geschwindigkeitsregelung, gesperrt fur Fahrzyklus
+002DC0	0x2DC0 Langsdynamikmanagement
+002DC3	0x2DC3 Uberwachung Klemme 15
+002DC5	0x2DC5 Momentenanforderung uber CAN, Plausibilitat
+002DE4	0x2DE4 Tankfullstandssensor, links: Signal
+002DE5	0x2DE5 Tankfullstandssensor, rechts: Signal
+002DEB	0x2DEB Powermanagement, Bordnetzuberwachung
+002DEC	0x2DEC Powermanagement, Batterieuberwachung
+002DED	0x2DED Powermanagement, Ruhestromuberwachung
+002E18	0x2E18 Zundung, Zylinder 1
+002E19	0x2E19 Zundung, Zylinder 2
+002E1A	0x2E1A Zundung, Zylinder 3
+002E1B	0x2E1B Zundung, Zylinder 4
+002E1C	0x2E1C Zundung, Zylinder 5
+002E1D	0x2E1D Zundung, Zylinder 6
+002E1E	0x2E1E Zundung, Zylinder 7
+002E1F	0x2E1F Zundung, Zylinder 8
+002E30	0x2E30 Einspritzventil Zylinder 1, Ansteuerung
+002E31	0x2E31 Einspritzventil Zylinder 2, Ansteuerung
+002E32	0x2E32 Einspritzventil Zylinder 3, Ansteuerung
+002E33	0x2E33 Einspritzventil Zylinder 4, Ansteuerung
+002E34	0x2E34 Einspritzventil Zylinder 5, Ansteuerung
+002E35	0x2E35 Einspritzventil Zylinder 6, Ansteuerung
+002E36	0x2E36 Einspritzventil Zylinder 7, Ansteuerung
+002E37	0x2E37 Einspritzventil Zylinder 8, Ansteuerung
+002E63	0x2E63 Entlastungsrelais fur Zundung und Einspritzung
+002E64	0x2E64 Entlastungsrelais fur Zundung und Einspritzung, Schaltverzogerung
+002E65	0x2E65 Relais Mengensteuerventil, elektrisch
+002E68	0x2E68 Klopfsensorsignal 1
+002E69	0x2E69 Klopfsensorsignal 2
+002E6A	0x2E6A Klopfsensorsignal 3
+002E6B	0x2E6B Klopfsensorsignal 4
+002E77	0x2E77 Zundung, Spannungsversorgung
+002E7A	0x2E7A Zundwinkelverstellung im Leerlauf, Kaltstart
+002E7B	0x2E7B Zundwinkelverstellung in Teillast, Kaltstart
+002E7C	0x2E7C Bitserielle Datenschnittstelle, Signal
+002E89	0x2E89 Kuhlmittelpumpe Power Electronic Box, Steuerleitung, elektrisch
+002E8A	0x2E8A Kuhlmittelpumpe Power Electronic Box, Abschaltung
+002E8B	0x2E8B Intelligenter Batteriesensor, Signal
+002E8C	0x2E8C Intelligenter Batteriesensor, Funktion
+002E8D	0x2E8D Intelligenter Batteriesensor, Signalubertragung
+002E8E	0x2E8E Intelligenter Batteriesensor, Kommunikation
+002E9F	0x2E9F Olzustandssensor
+002EA1	0x2EA1 Olzustandssensor, Kommunikation
+002EA2	0x2EA2 Ladeluft-Kuhlsystem
+002EA3	0x2EA3 Ladeluft-Kuhlsystem
+002EA4	0x2EA4 Ladeluft-Kuhlsystem
+002EA5	0x2EA5 Ladeluft-Kuhlsystem
+002EA6	0x2EA6 Ladeluft-Kuhlsystem, leistungsreduzierter Betrieb
+002EA8	0x2EA8 Ladeluft-Kuhlsystem
+002EA9	0x2EA9 Turbolader-Kuhlmittelpumpe, Steuerleitung, elektrisch
+002EAA	0x2EAA Turbolader-Kuhlmittelpumpe, Abschaltung
+002EAB	0x2EAB Ladeluft-Kuhlsystem
+002EAC	0x2EAC Ladeluft-Kuhlsystem, leistungsreduzierter Betrieb
+002EB3	0x2EB3 Ladeluft-Kuhlsystem
+002EB4	0x2EB4 Ladeluft-Kuhlsystem
+002EC3	0x2EC3 LIN Bus, Kommunikationsfehler
+002EE0	0x2EE0 Kuhlmitteltemperatursensor, Signal
+002EE2	0x2EE2 Kuhlmitteltemperatursensor, Plausibilitat: Signal konstant
+002EE3	0x2EE3 Kuhlmitteltemperatursensor, Plausibilitat: Gradient
+002EE7	0x2EE7 Kuhlmitteltemperatursensor, Signal
+002EEA	0x2EEA Temperatursensor Kuhleraustritt, Signal
+002EEB	0x2EEB Temperatursensor Kuhleraustritt, Plausibilitat, Gradient
+002EEC	0x2EEC Temperatursensor Kuhleraustritt, Plausibilitat
+002EF4	0x2EF4 Kennfeldthermostat, Mechanik
+002EF5	0x2EF5 Kennfeldthermostat, Ansteuerung
+002EFE	0x2EFE Elektrolufter, Ansteuerung
+002EFF	0x2EFF Elektrolufter, Eigendiagnose
+002F07	0x2F07 Ansauglufttemperatursensor 2, elektrisch
+002F08	0x2F08 Ansauglufttemperatursensor, Signal
+002F0D	0x2F0D Kuhlerjalousie, Ansteuerung, (GLF)
+002F10	0x2F10 Kuhlerjalousie, unten
+002F11	0x2F11 Kuhlerjalousie, oben
+002F13	0x2F13 Ladelufttemperatursensor, elektrisch
+002F14	0x2F14 Ladelufttemperatursensor 2, elektrisch
+002F15	0x2F15 Ladelufttemperatur
+002F16	0x2F16 Ladelufttemperatur 2
+002F2B	0x2F2B Ansauglufttemperatursensor, Plausibilitat
+002F2C	0x2F2C Ansauglufttemperatur 2
+002F30	0x2F30 Ladelufttemperatursensor
+002F31	0x2F31 Ladelufttemperatursensor 2
+002F36	0x2F36 Luftmassenmesser, Eigendiagnose
+002F37	0x2F37 Luftmassenmesser 2, Eigendiagnose
+002F3A	0x2F3A Luftmassenmesser, Korrektursignal, elektrisch
+002F3B	0x2F3B Luftmassenmesser 2, Korrektursignal, elektrisch
+002F3E	0x2F3E Luftmassenmesser, Korrektursignal, Arbeitsbereich
+002F3F	0x2F3F Luftmassenmesser 2, Korrektursignal, Arbeitsbereich
+002F49	0x2F49 EWS Manipulationsschutz
+002F4A	0x2F4A Schnittstelle EWS-DME
+002F4B	0x2F4B DME, interner Fehler: EWS-Daten
+002F4C	0x2F4C Botschaft EWS-DME fehlerhaft
+002F4D	0x2F4D DME-Sperrung
+002F4E	0x2F4E Fahrzeuggeschwindigkeit, Signal
+002F4F	0x2F4F Fahrzeuggeschwindigkeit, Plausibilitat
+002F58	0x2F58 Startautomatik, Ansteuerung
+002F63	0x2F63 Bremslichtschalter, Plausibilitat
+002F64	0x2F64 Bremslichttestschalter, Plausibilitat
+002F67	0x2F67 Kupplungsschalter, Signal
+002F6C	0x2F6C Abgasklappe, Ansteuerung
+002F71	0x2F71 E-Box-Lufter, Ansteuerung
+002F76	0x2F76 Umgebungsdrucksensor, Signal
+002F77	0x2F77 Umgebungsdrucksensor, Plausibilitat
+002F79	0x2F79 Umgebungsdrucksensor, Nachlauf
+002F7B	0x2F7B Oldruckschalter, Plausibilitat
+002F7E	0x2F7E Motorabstellzeit, Plausibilitat
+002F7F	0x2F7F Motorabstellzeit, Plausibilitat
+002F81	0x2F81 Motorabstellzeit
+002F82	0x2F82 Motorabstellzeit
+002F83	0x2F83 Motorabstellzeit
+002F84	0x2F84 Motorabstellzeit
+002F85	0x2F85 DME, interner Fehler: Innentemperatursensor, Signal
+002F8F	0x2F8F Fahrpedalmodul und Bremspedal, Plausibilitat
+002F91	0x2F91 Drehzahlbegrenzung bei stehendem Fahrzeug
+002F99	0x2F99 Aussentemperatursensor, Plausibilitat
+002F9A	0x2F9A Aussentemperatursensor, Kommunikation
+002F9E	0x2F9E Thermischer Olniveausensor
+002FA3	0x2FA3 Codierung fehlt
+002FA4	0x2FA4 Falscher Datensatz
+002FC1	0x2FC1 Mengensteuerventil
+002FC2	0x2FC2 Mengensteuerventil 2
+002FC6	0x2FC6 Energiesparmodus aktiv
+002FC8	0x2FC8 Kraftstoffhochdruck, Arbeitsbereich
+002FC9	0x2FC9 Kraftstoffhochdruck 2, Arbeitsbereich
+0030A0	0x30A0 Zundspule Zylinder 1, Ansteuerung
+0030A1	0x30A1 Zundspule Zylinder 2, Ansteuerung
+0030A2	0x30A2 Zundspule Zylinder 3, Ansteuerung
+0030A3	0x30A3 Zundspule Zylinder 4, Ansteuerung
+0030A4	0x30A4 Zundspule Zylinder 5, Ansteuerung
+0030A5	0x30A5 Zundspule Zylinder 6, Ansteuerung
+0030A6	0x30A6 Zundspule Zylinder 7, Ansteuerung
+0030A7	0x30A7 Zundspule Zylinder 8, Ansteuerung
+0030BA	0x30BA Injektoren x, y(, z) oder DME, interner Fehler
+0030BB	0x30BB Injektoren x, y(, z) oder DME, interner Fehler
+0030BC	0x30BC Injektoren x, y(, z) oder DME, interner Fehler
+0030BD	0x30BD Injektoren x, y(, z) oder DME, interner Fehler
+0030BE	0x30BE Injektor, Kalibrierung: Plausibilitat
+0030CA	0x30CA Schubumluftventil, Ansteuerung
+0030CB	0x30CB Schubumluftventil 2, Ansteuerung
+0030CF	0x30CF Wastegate, Ansteuerung
+0030D0	0x30D0 Wastegate 2, Ansteuerung
+0030ED	0x30ED Superklopfen Zylinder 1
+0030EE	0x30EE Superklopfen Zylinder 2
+0030EF	0x30EF Superklopfen Zylinder 3
+0030F0	0x30F0 Superklopfen Zylinder 4
+0030F1	0x30F1 Superklopfen Zylinder 5
+0030F2	0x30F2 Superklopfen Zylinder 6
+0030F3	0x30F3 Superklopfen Zylinder 7
+0030F4	0x30F4 Superklopfen Zylinder 8
+0030FC	0x30FC Ladedruckregelung, Ladedruck zu niedrig: Dichtheit
+0030FE	0x30FE Ladedruckregelung, Ladedruck zu hoch
+0030FF	0x30FF Ladedruckregelung, Ladedruck zu niedrig
+003100	0x3100 Ladedruckregelung, Abschaltung
+003108	0x3108 Ladedruckregelung 2, Ladedruck zu niedrig: Dichtheit
+00310A	0x310A Ladedruckregelung 2, Plausibilitat
+00310B	0x310B Ladedruckregelung 2, Plausibilitat
+00315F	0x315F HS-CAN, Botschaft (Radmoment, 0x123)
+003160	0x3160 HL-CAN, Botschaft (APM Service Daten, 0x48A)
+003162	0x3162 HL-CAN, Botschaft (TCM, 0xB4)
+003165	0x3165 HS-CAN, Botschaft (Drehmomentanforderung TCM, 0xA9)
+003166	0x3166 PT-CAN, Botschaft (Status Sitzbelegung Gurtkontakt Fahrer, 0x2F1)
+003167	0x3167 PT-CAN, Botschaft (Status Sitzbelegung Gurtkontakte, 0x2FA)
+003168	0x3168 HL-CAN, Botschaft (Status Kombi, 0x1D7)
+00316A	0x316A PT-CAN, Botschaft (Status Leckdiagnose Drucktank, 0x2E7)
+00316B	0x316B HS-CAN, Botschaft (Temperatur Inverter Antriebsmotoren, 0x385)
+00316C	0x316C HS-CAN, Botschaft (Temperatur PEB-Kuhlkreislauf, 0x386)
+00316D	0x316D PT-CAN, Botschaft (Anforderung Radmoment Antriebstrang Summe FAS, 0x15D)
+00316E	0x316E HS-CAN, Botschaft (Drehmoment HCP, 0xB0)
+00316F	0x316F HS-CAN, Botschaft (Prozessoruberwachung HCP, 0xA6)
+003171	0x3171 HL-CAN, Botschaft (Getriebeoltemperatur, 0x4C9)
+003173	0x3173 HL-CAN, Botschaft (Radmoment, 0xA3)
+003174	0x3174 HS-CAN, Botschaft (Status rekuperatives Bremsen, 0x1C6)
+003175	0x3175 HL-CAN, Botschaft (HCP, 0x2A5)
+003176	0x3176 HS-CAN, Botschaft (Drehmomentsteuerung Motor, 0xB1)
+003177	0x3177 HL-CAN, Botschaft (Drehzahl Antriebsmotor 1, 0xA4)
+003179	0x3179 PT-CAN, Botschaft (Radgeschwindigkeit, 0xCE)
+00317A	0x317A PT-CAN, Botschaft (Austausch EHB3 SBA, 0xE7)
+00317B	0x317B PT-CAN, Botschaft (Status Tursensoren, 0x1E1)
+003180	0x3180 Tankdrucksensor
+003181	0x3181 Tankabsperrventil, Ansteuerung
+003183	0x3183 HL-CAN Bus
+003184	0x3184 HS-CAN Bus
+003185	0x3185 HCP
+003188	0x3188 Tankdrucksensor
+003189	0x3189 Tankabsperrventil
+00CD87	0xCD87 PT-CAN Kommunikationsfehler
+00CD8B	0xCD8B Local-CAN Kommunikationsfehler
+00CD94	0xCD94 Botschaft (Aussentemperatur/Relativzeit, 310)
+00CD98	0xCD98 Botschaft (Drehmomentanforderung DSC, B6)
+00CD9C	0xCD9C Botschaft (Geschwindigkeit, 1A0)
+00CD9D	0xCD9D Botschaft (Getriebedaten, BA)
+00CD9F	0xCD9F Botschaft (Kilometerstand/Reichweite, 330)
+00CDA0	0xCDA0 Botschaft (Klemmenstatus, 130)
+00CDA1	0xCDA1 Botschaft (Lenkradwinkel, C4)
+00CDA4	0xCDA4 Botschaft (Status ARS-Modul, 1AC)
+00CDA5	0xCDA5 Botschaft (Status DSC, 19E)
+00CDA6	0xCDA6 Botschaft (Status Elektrische Kraftstoffpumpe, 335)
+00CDA7	0xCDA7 Botschaft (Status Ruckwartsgang, 3B0)
+00CDA8	0xCDA8 Botschaft (Status KOMBI, 1B4)
+00CDA9	0xCDA9 Botschaft (Warmestrom/Lastmoment Klimaanlage, 1B5)
+00CDAA	0xCDAA Botschaft (Status Crashabschaltung EKP, 135)
+00CDAB	0xCDAB Botschaft (Lampenzustand, 21A)
+00CDAD	0xCDAD Botschaft (Anforderung Radmoment Antriebstrang, BF)
+00CDAE	0xCDAE Botschaft (Uhrzeit/Datum, 2F8)
+00CDAF	0xCDAF Botschaft (Status Anhanger, 2E4)
+00CDB0	0xCDB0 Botschaft (Anzeige Getriebedaten, 1D2)
+00CDB1	0xCDB1 Botschaft (Status Zentralveriegelung, 2FC)
+00CDB9	0xCDB9 Botschaft (Status EMF, 201)
+00CDBA	0xCDBA Botschaft (Stellanforderung EMF, 1A7)
+00FFFF	unbekannter Fehlerort

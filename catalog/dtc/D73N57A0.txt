@@ -1,0 +1,1869 @@
+021200	021200 Energiesparmode aktiv: Fahrzeug ist auf Fertigungs-, Transport- oder Flashmodus eingestellt
+02FF12	Diagnosemaster Test, I14229_ROETst_Appl: Applikations-Dummy-Fehlerspeichereintrag mit Diagnosejob erzeugt
+240000	Drehmomentuberwachung DCC: Drehmomentanforderung nicht plausibel
+240100	Drehmomentuberwachung DCC: unerlaubte Drehmomentanforderung bei betatigter Bremse
+240200	Abgasruckfuhr-Regelung im Regenerationsbetrieb, Regelabweichung: Luftmasse zu niedrig/positive Regelabweichung
+240300	Abgasruckfuhr-Regelung im Regenerationsbetrieb, Regelabweichung: Luftmasse zu hoch/negative Regelabweichung
+240400	Abgasruckfuhr-Regelung, Regelabweichung: Luftmasse zu niedrig/positive Regelabweichung
+240500	Abgasruckfuhr-Regelung, Regelabweichung: Luftmasse zu hoch/negative Regelabweichung
+240600	Generator: keine Kommunikation uber BSD-Schnittstelle
+240700	Generator: Kommunikation uber BSD-Schnittstelle gestort (falsches Register)
+240800	Bremsunterdrucksensor, Plausibilitat: Unterdruckabbau wahrend Bremsvorgang zu gering
+240900	DDE-Steuergerat intern (CoVMErrL2): Kontinuierliche Momentenuberwachung, Vortriebssollmoment zu hoch
+240A00	DDE-Steuergerat intern (CY320): CY320 SPI-Kommunikation fehlerhaft
+240F00	Motorabstellzeit: Motorabstellzeitermittlung fehlerhaft
+241000	Laufruheregler: Korrekturmenge zu hoch
+241100	Laufruheregler: Korrekturmenge zu niedrig
+241200	Einspritzmengenuberwachung (FMO): Mengenfehlerkorrektur uber zulassigem Bereich (Lambda- und Luftmassenwert nicht plausibel zu Einspritzmenge)
+241300	Einspritzmengenuberwachung (FMO): Mengenfehlerkorrektur unter zulassigem Bereich (Lambda- und Luftmassenwert nicht plausibel zu Einspritzmenge)
+241400	Elektrolufter, Diagnoseruckmeldung 1: Lufter leicht schwergangig (Solldrehzahl nicht erreicht)
+241500	Elektrolufter, Diagnoseruckmeldung 2: Lufter stark schwergangig (Solldrehzahl nicht erreicht)
+241600	Elektrolufter, Diagnoseruckmeldung 3: Lufterfehler mit Funktionseinschrankung (Lufter dreht sich nicht)
+241700	Elektrolufter, Diagnoseruckmeldung 4: Lufter defekt (kein Lufterbetrieb moglich)
+241800	Elektrolufter, Ansteuerung: Kurzschluss nach Masse
+241900	Kraftstofffilter: Restlaufleistung niedrig
+241A00	Gluhsteuergerat, Diagnoseruckmeldung: Motorkonfiguration oder Gluhstifttyp passt nicht zum Gluhsteuergerat
+241B00	Gluhsteuergerat, Diagnoseruckmeldung: interner EEPROM Fehler
+241C00	Gluhsteuergerat, Diagnoseruckmeldung: Fehler Kommunikation (von DDE zum LIN-Teilnehmer)
+241D00	Botschaft (ERR_ST_GSG_LIN, 0x17, LIN): Botschaft von Gluhsteuergerat GSG ausgefallen
+241E00	Botschaft (ST_GSG_LIN, 0x18, LIN): Botschaft von Gluhsteuergerat GSG ausgefallen
+241F00	Gluhsteuergerat: Gluhsteuergerat Endstufe Zylinder 1 defekt
+242000	Gluhstift Zylinder 1, Ansteuerung: Unterbrechung
+242100	Gluhstift Zylinder 1, Ansteuerung: Kurzschluss
+242200	Gluhstift Zylinder 1, Ansteuerung: Gluhstiftwiderstand ausserhalb Spezifikation
+242300	Gluhsteuergerat: Gluhsteuergerat Endstufe Zylinder 2 defekt
+242400	Gluhstift Zylinder 2, Ansteuerung: Unterbrechung
+242500	Gluhstift Zylinder 2, Ansteuerung: Kurzschluss
+242600	Gluhstift Zylinder 2, Ansteuerung: Gluhstiftwiderstand ausserhalb Spezifikation
+242700	Gluhsteuergerat: Gluhsteuergerat Endstufe Zylinder 3 defekt
+242800	Gluhstift Zylinder 3, Ansteuerung: Unterbrechung
+242900	Gluhstift Zylinder 3, Ansteuerung: Kurzschluss
+242A00	Gluhstift Zylinder 3, Ansteuerung: Gluhstiftwiderstand ausserhalb Spezifikation
+242B00	Gluhsteuergerat: Gluhsteuergerat Endstufe Zylinder 4 defekt
+242C00	Gluhstift Zylinder 4, Ansteuerung: Unterbrechung
+242D00	Gluhstift Zylinder 4, Ansteuerung: Kurzschluss
+242E00	Gluhstift Zylinder 4, Ansteuerung: Gluhstiftwiderstand ausserhalb Spezifikation
+242F00	Gluhsteuergerat: Gluhsteuergerat Endstufe Zylinder 5 defekt
+243000	Gluhstift Zylinder 5, Ansteuerung: Unterbrechung
+243100	Gluhstift Zylinder 5, Ansteuerung: Kurzschluss
+243200	Gluhstift Zylinder 5, Ansteuerung: Gluhstiftwiderstand ausserhalb Spezifikation
+243300	Gluhsteuergerat: Gluhsteuergerat Endstufe Zylinder 6 defekt
+243400	Gluhstift Zylinder 6, Ansteuerung: Unterbrechung
+243500	Gluhstift Zylinder 6, Ansteuerung: Kurzschluss
+243600	Gluhstift Zylinder 6, Ansteuerung: Gluhstiftwiderstand ausserhalb Spezifikation
+243700	Gluhsteuergerat, Diagnoseruckmeldung: Masseversatz zwischen Gluhsteuergerat und Gluhstifte
+243800	Gluhsteuergerat, Diagnoseruckmeldung: interner Hardware Fehler
+243900	Gluhsteuergerat, Diagnoseruckmeldung: keine Kommunikation
+243A00	Gluhsteuergerat, Diagnoseruckmeldung: Spannung Kl. 30 am Gluhsteuergerat fehlt
+243B00	Gluhsteuergerat, Diagnoseruckmeldung: interne Temperatur zu hoch
+243C00	Gluhsteuergerat, Diagnoseruckmeldung: Spannungsdifferenz Gluhsteuergerat Kl. 30 zu DDE Versorgungsspannung zu hoch
+243D00	Leerlaufdrehzahl, Plausibilitat: Ist-Leerlaufdrehzahl zu hoch
+243E00	Leerlaufdrehzahl, Plausibilitat: Ist-Leerlaufdrehzahl zu niedrig
+243F00	Intelligenter Batteriesensor: keine Kommunikation uber BSD-Schnittstelle
+244000	Motorol, kritische Olviskositat: Anteil Dieseleintrag im Motorol durch haufige Regenerationen zu hoch
+244100	Motorol, kritische Olviskositat: Anteil Dieseleintrag im Motorol durch haufige Regenerationen zu hoch bei minimaler Olbefullung
+244200	Motorol, kritische Olmasse: Dieseleintrag im Motorol durch haufige Regenerationen zu hoch
+244300	Motorol, kritische Olmasse: Min Error
+244400	Motorol, Zustand: kritische Olviskositat oder kritische Olmasse durch Dieseleintrag im Motorol erreicht
+244500	DDE-Steuergerat intern (MonUMaxSupply1): DDE interne Spannung zu hoch
+244600	DDE-Steuergerat intern (MonUMinSupply1): DDE interne Spannung zu niedrig
+244700	Olzustandssensor: Kommunikation uber BSD-Schnittstelle gestort (falsches Register)
+244800	Info - Partikelfiltersystem: Begrenzte Restlaufstrecke des Partikelfilter verfuegbar
+244900	Partikelfiltersystem: Maximale Laufstrecke des Partikelfilters uberschritten
+244A00	Ladedruckregelung Niederdruckstufe, Regelabweichung: Ladedruck zu niedrig/positive Regelabweichung
+244B00	Ladedruckregelung Niederdruckstufe, Regelabweichung: Ladedruck zu hoch/negative Regelabweichung
+244C00	Ladedruckregelung, Regelabweichung: Ladedruck zu niedrig/positive Regelabweichung
+244D00	Ladedruckregelung, Regelabweichung: Ladedruck zu hoch/negative Regelabweichung
+244E00	Umgebungsdrucksensor (im Steuergerat verbaut): Umgebungsdruck zu hoch (nicht plausibel zu Druck vor Partikelfilter und Ladedruck)
+244F00	Umgebungsdrucksensor (im Steuergerat verbaut): Umgebungsdruck zu niedrig (nicht plausibel zu Druck vor Partikelfilter und Ladedruck)
+245000	Partikelfiltersystem: Aschevolumen im Partikelfilter uber Maximum
+245100	Ladedrucksensor: Ladedruck zu hoch (nicht plausibel zu Druck vor Partikelfilter und Umgebungsdruck)
+245200	Ladedrucksensor: Ladedruck zu niedrig (nicht plausibel zu Druck vor Partikelfilter und Umgebungsdruck)
+245300	Partikelfiltersystem: maximaler Differenzdruck uberschritten (Filter verstopft)
+245400	Partikelfiltersystem: minimaler Differenzdruck unterschritten
+245500	Partikelfiltersystem: minimaler Differenzdruck nach Regeneration unterschritten
+245600	Partikelfiltersystem: Motorschutzregeneration wurde aktiviert (Partikelfilter stark beladen)
+245700	Partikelfiltersystem: Partikelfilter stark beladen (Abgasgegendruck hoch)
+245800	Partikelfiltersystem: Partikelfilter stark beladen (Abgasgegendruck uber Maximum)
+245900	Abgasgegendrucksensor: Druck vor Partikelfilter zu hoch (nicht plausibel zu Ladedruck und Umgebungsdruck)
+245A00	Abgasgegendrucksensor: Druck vor Partikelfilter zu niedrig (nicht plausibel zu Ladedruck und Umgebungsdruck)
+245B00	Partikelfiltersystem: maximale Regenerationsdauer uberschritten
+245C00	Partikelfiltersystem: Stromungswiderstand zu hoch (Filter verstopft)
+245D00	Partikelfiltersystem: Stromungswiderstand zu niedrig (Filter defekt oder nicht verbaut)
+245E00	Partikelfiltersystem, Plausibilitat: Differenz zwischen simulierter und korrelierter Russmasse zu hoch
+245F00	Partikelfiltersystem, Plausibilitat: Differenz zwischen simulierter und korrelierter Russmasse zu niedrig
+246000	Partikelfiltersystem: Berechnete Russmasse im Partikelfilter uber Maximum
+246100	Abgasgegendruck nach Turbine, Plausibilitat: Abgasgegendruck nicht plausibel
+246200	Abgastemperatur vor Kat, Plausibilitat: zulassige Temperatur uberschritten
+246300	Abgastemperatur vor Kat wahrend Regeneration, Plausibilitat: zulassige Temperatur uberschritten
+246400	Abgastemperatur vor Kat, Plausibilitat: Temperatur unplausibel hoch
+246500	Abgastemperatur vor Partikelfilter, Plausibilitat: zulassige Temperatur uberschritten
+246600	Abgastemperatur vor Partikelfilter wahrend Regeneration, Plausibilitat: zulassige Temperatur uberschritten
+246700	Abgastemperatur vor Partikelfilter, Plausibilitat: Temperatur unplausibel hoch
+246800	Partikelfiltersystem: Filter ist noch regenerierbar
+246900	Partikelfiltersystem: Filter ist nicht mehr regenerierbar
+246A00	Partikelfiltersystem: zu haufige Regenerationen
+246B00	Ladedrucksensor, Signal: Plausibilitat mit Umgebungsdrucksensor im Leerlauf
+246C00	Plausibilitat Drucksensoren: Druck vor Partikelfilter, Ladedruck und Umgebungsdruck nicht plausibel zueinander
+246D00	DDE-Steuergerat intern (R2S2_MscComm1): R2S2 Baustein 1 MSC-Kommunikation fehlerhaft
+246E00	DDE-Steuergerat intern (R2S2_MscComm2): R2S2 Baustein 2 MSC-Kommunikation fehlerhaft
+246F00	Raildruck-Plausibilitat CPC (gekoppelte Druck/Mengen-Regelung): Stellgrosse von Druckregelventil nicht plausibel
+247000	Raildruck-Plausibilitat CPC (gekoppelte Druck/Mengen-Regelung): Minimaldruck unterschritten
+247100	Raildruck-Plausibilitat CPC (gekoppelte Druck/Mengen-Regelung): Maximaldruck uberschritten
+247200	xDFC_RailCPCTnkLo1: set value of PCV not in plausibility range
+247300	xDFC_RailCPCTnkLo3: minimum rail pressure exceeded
+247400	xDFC_RailCPCTnkLo4: maximum rail pressure exceeded
+247500	Raildruck-Plausibilitat mengengeregelt: Raildruck zu niedrig/positive Regelabweichung
+247600	Raildruck-Plausibilitat mengengeregelt: Raildruck zu niedrig/positive Regelabweichung und Stellgrosse zu hoch
+247700	Raildruck-Plausibilitat mengengeregelt: Raildruck zu hoch bei Maximalansteuerung Mengenregelventil (RA negativ)
+247800	xDFC_RailMeUn22: maximum negative rail pressure deviation with metering unit on lower limit is exceeded (second stage)
+247900	Raildruck-Plausibilitat mengengeregelt: Minimaldruck unterschritten
+247A00	Raildruck-Plausibilitat mengengeregelt: Maximaldruck uberschritten
+247B00	xDFC_RailMeUn42: maximum rail pressure exceeded (second stage)
+247C00	xDFC_RailMeUn5: positive deviation of rail pressure under fast condition exceeded
+247D00	xDFC_RailMeUnTnkLo0: maximum positive deviation of rail pressure exceeded for tank lo detection
+247E00	xDFC_RailMeUnTnkLo1: maximum positive deviation of rail pressure exceeded concerning set flow of fuel for tank lo detection
+247F00	xDFC_RailMeUnTnkLo2: maximum negative rail pressure deviation with metering unit on lower limit is exceeded
+248000	xDFC_RailMeUnTnkLo22: maximum negative rail pressure deviation with metering unit on lower limit is exceeded (second stage)
+248100	xDFC_RailMeUnTnkLo3: minimum rail pressure exceeded for tank lo detection
+248200	xDFC_RailMeUnTnkLo4: maximum rail pressure exceeded
+248300	xDFC_RailMeUnTnkLo42: maximum rail pressure exceeded (second stage)
+248400	xDFC_RailMeUnTnkLo5: positive deviation of rail pressure under fast condition exceeded for tank lo detection
+248500	Raildruck-Plausibilitat druckgeregelt: Raildruck zu niedrig/positive Regelabweichung
+248600	Raildruck-Plausibilitat druckgeregelt: Raildruck zu niedrig/positive Regelabweichung und Ansteuerung Druckregelventil zu hoch
+248700	Raildruck-Plausibilitat druckgeregelt: Raildruck zu hoch/negative Regelabweichung bei Minimalansteuerung Druckregelventil
+248800	xDFC_RailPCV22: maximum negative rail pressure deviation with closed pressure control valve exceeded (second stage)
+248900	Raildruck-Plausibilitat druckgeregelt: Minimaldruck unterschritten
+248A00	Raildruck-Plausibilitat druckgeregelt: Maximaldruck uberschritten
+248B00	xDFC_RailPCV42: maximum rail pressure exceeded (second stage)
+248C00	xDFC_RailPCVTnkLo0: maximum positive deviation of rail pressure exceeded
+248D00	xDFC_RailPCVTnkLo1: maximum positive deviation of rail pressure exceeded concerning set value PCV
+248E00	xDFC_RailPCVTnkLo2: maximum negative rail pressure deviation with closed pressure control valve exceeded
+248F00	xDFC_RailPCVTnkLo22: maximum negative rail pressure deviation with closed pressure control valve exceeded (second stage)
+249000	xDFC_RailPCVTnkLo3: minimum rail pressure exceeded
+249100	xDFC_RailPCVTnkLo4: maximum rail pressure exceeded
+249200	xDFC_RailPCVTnkLo42: maximum rail pressure exceeded (second stage)
+249300	Raildruckuberwachung bei Motorstart: Raildruck bei Motorstart zu niedrig
+249400	Speisespannung 1: Kurzschluss nach Plus oder Masse
+249500	Speisespannung 2: Kurzschluss nach Plus oder Masse
+249600	Speisespannung 3: Kurzschluss nach Plus oder Masse
+249700	Drosselklappensteller: mechanisch defekt (Regelabweichung nahe geschlossener Position)
+249800	Drosselklappensteller: elektrisch oder mechanisch defekt (Lagesensorfehler, Regelabweichung, Motoruberstrom)
+249900	Drosselklappensteller: Ansteuersignal unplausibel, Versorgungsspannung ungultig, Ubertemperatur
+249A00	Drosselklappensteller: elektrisch defekt (EEPROM)
+249B00	Ladedrucksteller: Ladedrucksteller elektrisch oder mechanisch defekt oder Ubertemperatur
+249C00	Ladedrucksteller: Positionssensor im Ladedrucksteller defekt
+249D00	Ladedrucksteller, Ansteuerung: Ansteuersignal Ladedrucksteller unplausibel
+249E00	Ladedrucksteller: Ubertemperaturerkennung im Ladedrucksteller
+249F00	Ladedrucksteller, Ansteuerung: Kurzschluss nach Masse
+24A000	Ladedrucksteller, Statusleitung: Unterbrechung oder Kurzschluss nach Plus
+24A100	Ladedrucksteller, Statusleitung: Kurzschluss nach Masse oder Signal fehlerhaft
+24A200	Reduktionsmittel-Aktivtank Fullstandssensor, Plausibilitat: kontinuierlich gemessener Fullstandswert zu berechnetem Wert nicht plausibel
+24A300	Reduktionsmittel-Heizung, Plausibilitat: Heizungsfreigabe fehlgeschlagen
+24A400	Reduktionsmittel-Aktivtank Temperatur, Plausibilitat: Reduktionsmitteltemperatur zu hoch
+24A500	Drallklappensteller: mechanisch defekt (Regelabweichung nahe geschlossener Position)
+24A600	Drallklappensteller: elektrisch oder mechanisch defekt (Lagesensorfehler, Regelabweichung, Motoruberstrom)
+24A700	Drallklappensteller: Ansteuersignal unplausibel, Versorgungsspannung ungultig, Ubertemperatur
+24A800	Drallklappensteller: elektrisch defekt (EEPROM)
+24A900	Elektrischer Zuheizer: Ubertemperaturerkennung im Zuheizer
+24AA00	Elektrischer Zuheizer 2 (nv): Fehler Zuheizer 2
+24AB00	Elektrischer Zuheizer 3 (nv): Fehler Zuheizer 3
+24AC00	Elektrischer Zuheizer 4 (nv): Fehler Zuheizer 4
+24AD00	Elektrischer Zuheizer, Ansteuerung: Kurzschluss nach Masse
+24AE00	Laufruheregler: Korrekturmenge mehrerer Zylinder ausserhalb des zulassigen Bereichs
+24AF00	Laufruheregler Zylinder 1: Korrekturmenge zu hoch
+24B000	Laufruheregler Zylinder 5: Korrekturmenge zu hoch
+24B100	Laufruheregler Zylinder 3: Korrekturmenge zu hoch
+24B200	Laufruheregler Zylinder 6: Korrekturmenge zu hoch
+24B300	Laufruheregler Zylinder 2: Korrekturmenge zu hoch
+24B400	Laufruheregler Zylinder 4: Korrekturmenge zu hoch
+24B500	Laufruheregler Zylinder 1: Korrekturmenge zu niedrig
+24B600	Laufruheregler Zylinder 5: Korrekturmenge zu niedrig
+24B700	Laufruheregler Zylinder 3: Korrekturmenge zu niedrig
+24B800	Laufruheregler Zylinder 6: Korrekturmenge zu niedrig
+24B900	Laufruheregler Zylinder 2: Korrekturmenge zu niedrig
+24BA00	Laufruheregler Zylinder 4: Korrekturmenge zu niedrig
+24BB00	Nullmengenadaption Injektor Zylinder 1: zulassige gefilterte Ansteuerdauerkorrektur zu hoch
+24BC00	Nullmengenadaption Injektor Zylinder 5: zulassige gefilterte Ansteuerdauerkorrektur zu hoch
+24BD00	Nullmengenadaption Injektor Zylinder 3: zulassige gefilterte Ansteuerdauerkorrektur zu hoch
+24BE00	Nullmengenadaption Injektor Zylinder 6: zulassige gefilterte Ansteuerdauerkorrektur zu hoch
+24BF00	Nullmengenadaption Injektor Zylinder 2: zulassige gefilterte Ansteuerdauerkorrektur zu hoch
+24C000	Nullmengenadaption Injektor Zylinder 4: zulassige gefilterte Ansteuerdauerkorrektur zu hoch
+24C100	Nullmengenadaption Injektor Zylinder 1: zulassige gefilterte Ansteuerdauerkorrektur zu niedrig
+24C200	Nullmengenadaption Injektor Zylinder 5: zulassige gefilterte Ansteuerdauerkorrektur zu niedrig
+24C300	Nullmengenadaption Injektor Zylinder 3: zulassige gefilterte Ansteuerdauerkorrektur zu niedrig
+24C400	Nullmengenadaption Injektor Zylinder 6: zulassige gefilterte Ansteuerdauerkorrektur zu niedrig
+24C500	Nullmengenadaption Injektor Zylinder 2: zulassige gefilterte Ansteuerdauerkorrektur zu niedrig
+24C600	Nullmengenadaption Injektor Zylinder 4: zulassige gefilterte Ansteuerdauerkorrektur zu niedrig
+24C700	Anzahl gewunschter Einspritzungen begrenzt: durch Ladungsbilanz des Booster-Kondensators
+24C800	Anzahl gewunschter Einspritzungen begrenzt: durch Mengenbilanz der Hochdruckpumpe
+24C900	Anzahl gewunschter Einspritzungen begrenzt: durch Steuergerate Software
+24CA00	Anzahl gewunschter Einspritzungen begrenzt: durch Laufzeit
+24CB00	Lambdasonde: unplausible Sauerstoffkonzentration (Signal durch Heizung beeinflusst)
+24CD00	xDFC_RailLeakTst: Error set in case of pressure drop gradient is not in valid range
+24CE00	Luftmassenmesser: Verhaltnis berechnete zu gemessener Luftmasse zu gross
+24CF00	Luftmassenmesser: Verhaltnis berechnete zu gemessener Luftmasse zu klein
+24D000	Schaltbare Luftmassenmesser-Versorgung, Ansteuerung: Unterbrechung
+24D100	Schaltbare Luftmassenmesser-Versorgung, Ansteuerung: Endstufe Ubertemperatur
+24D200	Schaltbare Luftmassenmesser-Versorgung, Ansteuerung: Kurzschluss nach Plus
+24D300	Schaltbare Luftmassenmesser-Versorgung, Ansteuerung: Kurzschluss nach Masse
+24D400	Klimaleistungsausgang, Ansteuerung: Unterbrechung
+24D500	Klimaleistungsausgang, Ansteuerung: Endstufe Ubertemperatur
+24D600	Klimaleistungsausgang, Ansteuerung: Kurzschluss nach Plus
+24D700	Klimaleistungsausgang, Ansteuerung: Kurzschluss nach Masse
+24DA00	Verdichter-Bypassklappe, Ansteuerung: Unterbrechung
+24DB00	Verdichter-Bypassklappe, Ansteuerung: Endstufe Ubertemperatur
+24DC00	Verdichter-Bypassklappe, Ansteuerung: Kurzschluss nach Plus
+24DD00	Verdichter-Bypassklappe, Ansteuerung: Kurzschluss nach Masse
+24DE00	Gesteuerter Thermostat: Unterbrechung
+24DF00	Gesteuerter Thermostat: Endstufe Ubertemperatur
+24E000	Gesteuerter Thermostat: Kurzschluss nach Plus
+24E100	Gesteuerter Thermostat: Kurzschluss nach Masse
+24E200	Kuhlmittelthermostat, Plausibilitat: Gemessene Temperatur zu niedrig im Vergleich zu modellierter Temperatur
+24E400	E-Boxlufter, Ansteuerung: Unterbrechung
+24E500	E-Boxlufter, Ansteuerung: Endstufe Ubertemperatur
+24E600	E-Boxlufter, Ansteuerung: Kurzschluss nach Plus
+24E700	E-Boxlufter, Ansteuerung: Kurzschluss nach Masse
+24E800	AGR-Kuhler Bypassventil, Ansteuerung: Unterbrechung
+24E900	AGR-Kuhler Bypassventil, Ansteuerung: Endstufe Ubertemperatur
+24EA00	AGR-Kuhler Bypassventil, Ansteuerung: Kurzschluss nach Plus
+24EB00	AGR-Kuhler Bypassventil, Ansteuerung: Kurzschluss nach Masse
+24EC00	Motorlager, Ansteuerung: Unterbrechung
+24ED00	Motorlager, Ansteuerung: Endstufe Ubertemperatur
+24EE00	Motorlager, Ansteuerung: Kurzschluss nach Plus
+24EF00	Motorlager, Ansteuerung: Kurzschluss nach Masse
+24F000	Freigabeleitung zum CAS, Ansteuerung: Unterbrechung
+24F100	Freigabeleitung zum CAS, Ansteuerung: Endstufe Ubertemperatur
+24F200	Freigabeleitung zum CAS, Ansteuerung: Kurzschluss nach Plus
+24F300	Freigabeleitung zum CAS, Ansteuerung: Kurzschluss nach Masse
+24F400	Elektrolufter, Ansteuerung: Unterbrechung
+24F500	Elektrolufter, Ansteuerung: Endstufe Ubertemperatur
+24F600	Elektrolufter, Ansteuerung: Kurzschluss nach Plus
+24F700	Kraftstofffilterheizung, Ansteuerung: Unterbrechung
+24F800	Kraftstofffilterheizung, Ansteuerung: Endstufe Ubertemperatur
+24F900	Kraftstofffilterheizung, Ansteuerung: Kurzschluss nach Plus
+24FA00	Kraftstofffilterheizung, Ansteuerung: Kurzschluss nach Masse
+24FB00	Lambdasonde, Ansteuerung Heizung: Kurzschluss nach Plus
+24FC00	Lambdasonde, Ansteuerung Heizung: Kurzschluss nach Masse
+24FD00	Lambdasonde, Ansteuerung Heizung: Endstufe Ubertemperatur
+24FE00	Lambdasonde, Ansteuerung Heizung: Unterbrechung
+24FF00	Lambdasonde, Heizung: Temperatur zu hoch
+250000	Lambdasonde, Heizung: Temperatur zu niedrig
+250100	Mengenregelventil, Ansteuerung: Unterbrechung
+250200	Mengenregelventil, Ansteuerung: Kurzschluss nach Plus
+250300	Mengenregelventil Stromregelung: ADC signal range check high error of metering unit AD-channel
+250400	Mengenregelventil Stromregelung: ADC signal range check low error of metering unit AD-channel
+250500	Raildruckregelventil, Ansteuerung: Unterbrechung
+250600	Raildruckregelventil, Ansteuerung: Kurzschluss nach Plus
+250700	Stromregelung fur Raildruckregelventil: nicht verwendet
+250800	Stromregelung fur Raildruckregelventil: nicht verwendet
+250900	Raildrucksensor, Signal: Unterbrechung oder Kurzschluss nach Plus
+250A00	Raildrucksensor, Signal: Kurzschluss nach Masse
+250F00	Startfreigabeleitung zum CAS, Ansteuerung: Unterbrechung
+251000	Startfreigabeleitung zum CAS, Ansteuerung: Endstufe Ubertemperatur
+251100	Startfreigabeleitung zum CAS, Ansteuerung: Kurzschluss nach Plus
+251200	Startfreigabeleitung zum CAS, Ansteuerung: Kurzschluss nach Masse
+251300	Drosselklappensteller, Ansteuerung: Unterbrechung
+251400	Drosselklappensteller, Ansteuerung: maximaler Strom uberschritten
+251500	Drosselklappensteller, Ansteuerung: Endstufe Ubertemperatur
+251600	Drosselklappensteller Ausgang 1 (DC+), Ansteuerung: Kurzschluss nach Plus
+251700	Drosselklappensteller Ausgang 2 (DC+), Ansteuerung: Kurzschluss nach Plus
+251800	Drosselklappensteller Ausgang 1 (DC-), Ansteuerung: Kurzschluss nach Masse
+251900	Drosselklappensteller Ausgang 2 (DC-), Ansteuerung: Kurzschluss nach Masse
+251A00	Drosselklappensteller, Ansteuerung: Uberlastung
+251B00	Drosselklappensteller, Ansteuerung: temperaturabhangiger maximaler Strom uberschritten
+251C00	Drosselklappensteller, Ansteuerung: Versorgungsspannung zu niedrig
+251D00	Drosselklappensteller, Ansteuerung: Unterbrechung
+251E00	Drosselklappensteller, Ansteuerung: Endstufe Ubertemperatur
+251F00	Drosselklappensteller, Ansteuerung: Kurzschluss nach Plus
+252000	Drosselklappensteller, Ansteuerung: Kurzschluss nach Masse
+252100	Wastegate-Ventil, Ansteuerung: Unterbrechung
+252200	Wastegate-Ventil, Ansteuerung: Endstufe Uebertemperatur
+252300	Wastegate-Ventil, Ansteuerung: Kurzschluss nach Plus
+252400	Wastegate-Ventil, Ansteuerung: Kurzschluss nach Masse
+252500	Ladedrucksteller, Ansteuerung: Unterbrechung
+252600	Ladedrucksteller, Ansteuerung: Endstufe Ubertemperatur
+252700	Ladedrucksteller, Ansteuerung: Kurzschluss nach Plus
+252800	Ladedrucksteller (VNT), Ansteuerung: Unterbrechung
+252900	Ladedrucksteller (VNT), Ansteuerung: Endstufe Ubertemperatur
+252A00	Ladedrucksteller (VNT), Ansteuerung: Kurzschluss nach Plus
+252B00	Ladedrucksteller (VNT), Ansteuerung: Kurzschluss nach Masse
+252C00	Reduktionsmittel Dosierventil, Ansteuerung: Unterbrechung
+252D00	Reduktionsmittel Dosierventil, Ansteuerung: Endstufe Ubertemperatur
+252E00	Reduktionsmittel Dosierventil, Ansteuerung: Minusseite Kurzschluss nach Plus
+252F00	Reduktionsmittel Dosierventil, Ansteuerung: Minusseite Kurzschluss nach Masse
+253000	Reduktionsmittel Forderpumpe, Ansteuerung: Unterbrechung
+253100	Reduktionsmittel Forderpumpe, Ansteuerung: Endstufe Ubertemperatur
+253200	Reduktionsmittel Forderpumpe, Ansteuerung: Kurzschluss nach Plus
+253300	Reduktionsmittel Forderpumpe, Ansteuerung: Kurzschluss nach Masse
+253400	Drallklappensteller, Positionsregelung: Drallklappen zu weit offen/positive Regelabweichung
+253500	Drallklappensteller, Positionsregelung: Drallklappen zu weit offen/positive Regelabweichung nahe geschlossen Position
+253600	Drallklappensteller, Positionsregelung: Drallklappen zu weit geschlossen/negative Regelabweichung
+253700	Drallklappensteller, Positionsregelung: Drallklappen zu weit geschlossen/negative Regelabweichung nahe geschlossen Position
+253800	Elektrischer Zuheizer, Ansteuerung: Unterbrechung
+253900	Elektrischer Zuheizer, Ansteuerung: Endstufe Ubertemperatur
+253A00	Elektrischer Zuheizer, Ansteuerung: Kurzschluss nach Plus
+253B00	Injektoren, Ladungsmessung: Spannungsrohwert der Kapazitatsmessung zu hoch
+253C00	Injektoren, Ladungsmessung: Spannungsrohwert der Kapazitatsmessung zu niedrig
+253D00	Injektoren, Spannungsmessung: Spannungsrohwert der Aktorspannungsmessung zu hoch
+253E00	Injektoren, Spannungsmessung: Spannungsrohwert der Aktorspannungsmessung zu niedrig
+253F00	Injektoren, Ansteuerung: Ansteuerdauer wurde extern verlangert
+254000	DDE-Steuergerat intern (IVPSplyStopDCDC): DC/DC-Wandler kann nicht abgeschaltet werden
+254100	DDE-Steuergerat intern (Injektoren Bank 1, Bufferspannungsmessung): gemessene Bufferspannung zu hoch
+254200	DDE-Steuergerat intern (Injektoren Bank 1, Bufferspannungsmessung): gemessene Bufferspannung zu niedrig
+254300	Reduktionsmittel Drucksensor, Plausibilitat: Reduktionsmitteldruck zu hoch
+254400	Reduktionsmittel Druckaufbau, Plausibilitat: kein Reduktionsmittel Druckaufbau moglich
+254500	Reduktionsmittel Druckabbau, Plausibilitat: Reduktionsmittel Druckabfall beim Rucksaugen zu langsam
+254600	Luftmassenmesser: offset drift (airmass ADC raw value > threshold high)
+254700	Luftmassenmesser: offset drift (airmass ADC raw value < threshold low)
+254800	Luftmassenmesser: Luftmasse zu niedrig (korrigierte Signalfrequenz zu niedrig)
+254900	Luftmassenmesser: Luftmasse zu hoch (korrigierte Signalfrequenz zu hoch)
+254A00	Luftmassenmesser: Luftmasse zu niedrig (Signalfrequenz zu niedrig)
+254B00	Luftmassenmesser: Luftmasse zu hoch (Signalfrequenz zu hoch)
+254C00	Info - Sicherheitsfall: Fahrpedal und Bremse gleichzeitig aktiv
+254D00	Versorgungsspannung: Versorgungsspannung DDE uberschritten
+254E00	Versorgungsspannung: Versorgungsspannung DDE unterschritten
+254F00	Bremslicht-/Bremstestschalter, Signale: Bremssignale im Fahrbetrieb nicht plausibel
+255000	Bremsunterdrucksensor, Signal: Kurzschluss nach Plus
+255100	Bremsunterdrucksensor, Signal: Unterbrechung oder Kurzschluss nach Masse
+255200	Kuhlmitteltemperatursensor, Bereich: obere physikalische Grenze uberschritten
+255300	Kuhlmitteltemperatursensor, Bereich: untere physikalische Grenze unterschritten
+255400	Kuhlmitteltemperatursensor, Signal: Unterbrechung oder Kurzschluss nach Plus
+255500	Kuhlmitteltemperatursensor, Signal: Kurzschluss nach Masse
+255600	AGR-Kuhler Bypassventil Positionssensor, Bereich: obere physikalische Grenze uberschritten
+255700	AGR-Kuhler Bypassventil Positionssensor, Bereich: untere physikalische Grenze unterschritten
+255800	AGR-Kuhler Bypassventil Positionssensor, Signal: Kurzschluss nach Plus
+255900	AGR-Kuhler Bypassventil Positionssensor, Signal: Unterbrechung oder Kurzschluss nach Masse
+255A00	Steuergeratetemperatur: Temperatur zu hoch
+255B00	Abgasruckfuhrsteller, Positionsregelung: Ventil zu weit geschlossen/positive Regelabweichung
+255C00	Abgasruckfuhrsteller, Positionsregelung: Ventil zu weit offen/negative Regelabweichung
+255D00	Abgasruckfuhrsteller, Ansteuerung: Unterbrechung
+255E00	Abgasruckfuhrsteller, Ansteuerung: maximaler Strom uberschritten
+255F00	Abgasruckfuhrsteller, Ansteuerung: Endstufe Ubertemperatur
+256000	Abgasruckfuhrsteller Ausgang 1 (DC+), Ansteuerung: Kurzschluss nach Plus
+256100	Abgasruckfuhrsteller Ausgang 2 (DC-), Ansteuerung: Kurzschluss nach Plus
+256200	Abgasruckfuhrsteller Ausgang 1 (DC+), Ansteuerung: Kurzschluss nach Masse
+256300	Abgasruckfuhrsteller Ausgang 2 (DC-), Ansteuerung: Kurzschluss nach Masse
+256400	Abgasruckfuhrsteller, Ansteuerung: Uberlastung
+256500	Abgasruckfuhrsteller, Ansteuerung: temperaturabhangiger maximaler Strom uberschritten
+256600	Abgasruckfuhrsteller, Ansteuerung: Versorgungsspannung zu niedrig
+256700	Niederdruck Abgasruckfuhrsteller Positionsregelung: Ventil zu weit geschlossen/positive Regelabweichung
+256800	Niederdruck Abgasruckfuhrsteller Positionsregelung: Ventil zu weit offen/negative Regelabweichung
+256900	Niederdruck Abgasruckfuhrsteller, Ansteuerung: Unterbrechung
+256A00	Niederdruck Abgasruckfuhrsteller, Ansteuerung: maximaler Strom uberschritten
+256B00	Niederdruck Abgasruckfuhrsteller, Ansteuerung: Endstufe Ubertemperatur
+256C00	Niederdruck Abgasruckfuhrsteller Ausgang 1 (DC+), Ansteuerung: Kurzschluss nach Plus
+256D00	Niederdruck Abgasruckfuhrsteller Ausgang 2 (DC-), Ansteuerung: Kurzschluss nach Plus
+256E00	Niederdruck Abgasruckfuhrsteller Ausgang 1 (DC+), Ansteuerung: Kurzschluss nach Masse
+256F00	Niederdruck Abgasruckfuhrsteller Ausgang 2 (DC-), Ansteuerung: Kurzschluss nach Masse
+257000	Niederdruck Abgasruckfuhrsteller, Ansteuerung: Uberlastung
+257100	Niederdruck Abgasruckfuhrsteller, Ansteuerung: temperaturabhangiger maximaler Strom uberschritten
+257200	Niederdruck Abgasruckfuhrsteller, Ansteuerung: Versorgungsspannung zu niedrig
+257300	Niederdruck Abgasruckfuhrsteller, Ansteuerung: Unterbrechung
+257400	Niederdruck Abgasruckfuhrsteller, Ansteuerung: Endstufe Ubertemperatur
+257500	Niederdruck Abgasruckfuhrsteller, Ansteuerung: Kurzschluss nach Plus
+257600	Niederdruck Abgasruckfuhrsteller, Ansteuerung: Kurzschluss nach Masse
+257700	Niederdruck Abgasruckfuhrsteller Positionssensor, Signal: Kurzschluss nach Plus
+257800	Niederdruck Abgasruckfuhrsteller Positionssensor, Signal: Unterbrechung oder Kurzschluss nach Masse
+257900	Abgasruckfuhrsteller, Ansteuerung: Unterbrechung
+257A00	Abgasruckfuhrsteller, Ansteuerung: Endstufe Ubertemperatur
+257B00	Abgasruckfuhrsteller, Ansteuerung: Kurzschluss nach Plus
+257C00	Abgasruckfuhrsteller, Ansteuerung: Kurzschluss nach Masse
+257D00	Abgasruckfuhrsteller Positionssensor, Signal: Kurzschluss nach Plus
+257E00	Abgasruckfuhrsteller Positionssensor, Signal: Unterbrechung oder Kurzschluss nach Masse
+257F00	Uberdrehzahlerkennung: Motordrehzahl mechanisch zu hoch
+258000	TD-Drehzahlsignal, Ansteuerung: Unterbrechung
+258100	TD-Drehzahlsignal, Ansteuerung: Kurzschluss nach Plus
+258200	TD-Drehzahlsignal, Ansteuerung: Kurzschluss nach Masse
+258300	Abgasgegendrucksensor, Signal: Signal zu hoch
+258400	Abgastemperatursensor vor Kat, Signal: Signal zu hoch
+258500	Abgastemperatursensor vor Partikelfilter, Signal: Signal zu hoch
+258600	xDFC_EnhSRCMaxT3ExhTMon: Diagnostic Fault Check for enhanced SRC-Max of third exhaust gas temperature
+258700	Abgasgegendrucksensor: Signal zu niedrig
+258800	Abgastemperatursensor vor Kat, Signal: Signal zu niedrig
+258900	Abgastemperatursensor vor Partikelfilter, Signal: Signal zu niedrig
+258A00	xDFC_EnhSRCMinT3ExhTMon: Diagnostic Fault Check for enhanced SRC-Min of third exhaust gas temperature
+258B00	Umgebungsdrucksensor (im Steuergerat verbaut), Bereich: obere physikalische Grenze uberschritten
+258C00	Umgebungsdrucksensor (im Steuergerat verbaut), Bereich: untere physikalische Grenze unterschritten
+258D00	Umgebungsdrucksensor (im Steuergerat verbaut), Signal: Kurzschluss nach Plus
+258E00	Umgebungsdrucksensor (im Steuergerat verbaut), Signal: Unterbrechung oder Kurzschluss nach Masse
+258F00	Aussentemperatursensor, Plausibilitat: Aussentemperatur nicht plausibel
+259000	xDFC_ExhTMonPlaus: Diagnostic Fault check during cold start condition of exhaust-gas temperatures
+259100	Abgastemperatursensor vor Kat, Plausibilitat: Differenz gemessene zu berechneter Abgastemperatur vor Kat zu hoch
+259200	Abgastemperatursensor vor Partikelfilter, Plausibilitat: Differenz gemessene zu berechneter Abgastemperatur vor Partikelfilter zu hoch
+259300	Abgastemperatursensor vor SCR-Kat, Plausibilitat: Differenz gemessene zu berechneter Abgastemperatur vor SCR-Kat zu hoch
+259400	xDFC_ExhTMonT1Plaus: Diagnostic Fault check during cold start condition of first exhaust-gas temperature
+259500	xDFC_ExhTMonT2Plaus: Diagnostic Fault check during cold start condition of second exhaust-gas temperature
+259600	xDFC_ExhTMonT3Plaus: Diagnostic Fault check during cold start condition of third exhaust-gas temperature
+259700	Vorforderdrucksensor, Signal: Unterbrechung oder Kurzschluss nach Plus
+259800	Vorforderdrucksensor, Signal: Kurzschluss nach Masse
+259900	Kraftstofffilter: Filter verstopft
+259A00	Vorfoderdrucksensor vor Kraftstofffilter, Signal: Unterbrechung oder Kurzschluss nach Plus
+259B00	Vorfoderdrucksensor vor Kraftstofffilter, Signal: Kurzschluss nach Masse
+259C00	Kraftstofftemperatursensor, Bereich: obere physikalische Grenze uberschritten
+259D00	Kraftstofftemperatursensor, Bereich: untere physikalische Grenze unterschritten
+259E00	Kraftstofftemperatursensor, Signal: Unterbrechung oder Kurzschluss nach Plus
+259F00	Kraftstofftemperatursensor, Signal: Kurzschluss nach Masse
+25A000	Nullgangsensor, Signal: Periodendauer zu hoch
+25A100	Nullgangsensor, Signal: Periodendauer zu niedrig
+25A200	Nullgangsensor, Signal: Tastverhaltnis zu hoch
+25A300	Nullgangsensor, Signal: Tastverhaltnis zu niedrig
+25A400	Raildruck, Plausibiliat: Raildruck wahrend Raildruckregelung fur Injektoransteuerung zu niedrig
+25A500	Lambdasonde, Signal Nernstspannung: Unterbrechung
+25A600	Lambdasonde, Signal Pumpstrom: Unterbrechung
+25A700	Lambdasonde, Signal virtuelle Masse: Unterbrechung
+25A800	Lambdasonde: Signalspannung zu hoch oder Signal Abgleichstrom Unterbrechung
+25A900	Lambdasonde: Signalspannung zu niedrig
+25AA00	DDE-Steuergerat intern (LSU SPI): Spannungsversorgung am SPI Chip zu niedrig (Lambda-Signalauswertung)
+25AB00	Lambdasonde, Signal Pumpstrom, Nernstspannung oder virtuelle Masse: Kurzschluss nach Plus
+25AC00	Lambdasonde, Signal Pumpstrom, Nernstspannung oder virtuelle Masse: Kurzschluss nach Masse
+25AD00	Mengenregelventil, Ansteuerung: Kurzschluss nach Masse
+25AE00	NOx-Sensor vor DeNOx-Kat, Plausibilitat: Lambda-Signal im Vergleich zu anderen Sensoren unplausibel
+25AF00	NOx-Sensor vor DeNOx-Kat, Bereich binares Lambda: obere physikalische Grenze uberschritten
+25B000	NOx-Sensor vor DeNOx-Kat, Bereich binares Lambda: untere physikalische Grenze unterschritten
+25B100	NOx-Sensor vor DeNOx-Kat, Bereich lineares Lambda: obere physikalische Grenze uberschritten
+25B200	NOx-Sensor vor DeNOx-Kat, Bereich lineares Lambda: untere physikalische Grenze unterschritten
+25B300	NOx-Sensor vor DeNOx-Kat, Plausibilitat Lambda: Sauerstoffkonzentration zu hoch im Schub
+25B400	NOx-Sensor vor DeNOx-Kat, Plausibilitat Lambda: Sauerstoffkonzentration zu niedrig im Schub
+25B500	NOx-Sensor vor DeNOx-Kat, Bereich NOx: obere physikalische Grenze uberschritten
+25B600	NOx-Sensor vor DeNOx-Kat, Bereich NOx: untere physikalische Grenze unterschritten
+25B700	NOx-Sensor vor DeNOx-Kat, Signal NOx, binares Lambda, lineares Lambda oder Heizung: Unterbrechung
+25B800	NOx-Sensor vor DeNOx-Kat, Signal NOx, binares Lambda, lineares Lambda oder Heizung: Kurzschluss
+25B900	NOx-Sensor nach DeNOx-Kat, Plausibilitat: Lambda-Signal im Vergleich zu anderen Sensoren unplausibel
+25BA00	NOx-Sensor nach DeNOx-Kat, Bereich binares Lambda: obere physikalische Grenze uberschritten
+25BB00	NOx-Sensor nach DeNOx-Kat, Bereich binares Lambda: untere physikalische Grenze unterschritten
+25BC00	NOx-Sensor nach DeNOx-Kat, Bereich lineares Lambda: obere physikalische Grenze uberschritten
+25BD00	NOx-Sensor nach DeNOx-Kat, Bereich lineares Lambda: untere physikalische Grenze unterschritten
+25BE00	NOx-Sensor nach DeNOx-Kat, Plausibilitat Lambda: Sauerstoffkonzentration zu hoch im Schub
+25BF00	NOx-Sensor nach DeNOx-Kat, Plausibilitat Lambda: Sauerstoffkonzentration zu niedrig im Schub
+25C000	NOx-Sensor nach DeNOx-Kat, Bereich NOx: obere physikalische Grenze uberschritten
+25C100	NOx-Sensor nach DeNOx-Kat, Bereich NOx: untere physikalische Grenze unterschritten
+25C200	NOx-Sensor nach DeNOx-Kat, Signal NOx, binares Lambda, lineares Lambda oder Heizung: Unterbrechung
+25C300	NOx-Sensor nach DeNOx-Kat, Signal NOx, binares Lambda, lineares Lambda oder Heizung: Kurzschluss
+25C400	Abgasgegendrucksensor, Signal: dynamisch unplausibel
+25C500	Umgebungsdrucksensor (im Steuergerat verbaut): Umgebungsdruck nicht plausibel zu Druck vor Partikelfilter
+25C600	Abgasdifferenzdrucksensor Partikelfilter, Plausibilitat: Schlauchleitungen vertauscht angeschlossen
+25C700	Partikelfiltersystem: Schlauchleitung zum Abgasgegendrucksensor vor Partikelfilter abgefallen
+25C800	Abgasgegendrucksensor: Sensordrift ausserhalb Toleranz
+25C900	Abgastemperatursensor vor Partikelfilter, Plausibilitat: Differenz gemessene zu berechneter Abgastemperatur zu hoch
+25CB00	Oldrucksensor, Signal: Kurzschluss nach Plus
+25CC00	Oldrucksensor, Signal: Kurzschluss nach Masse
+25CD00	Raildruckregelventil, Ansteuerung: Kurzschluss nach Masse
+25CE00	Ladedrucksensor, Bereich: obere physikalische Grenze uberschritten
+25CF00	Ladedrucksensor, Bereich: untere physikalische Grenze unterschritten
+25D000	Ladedrucksensor, Signal: Kurzschluss nach Plus
+25D100	Ladedrucksensor, Signal: Unterbrechung oder Kurzschluss nach Masse
+25D200	Abgasgegendrucksensor vor Partikelfilter, Bereich: obere physikalische Grenze uberschritten
+25D300	Abgasgegendrucksensor vor Partikelfilter, Bereich: untere physikalische Grenze unterschritten
+25D400	Abgasdrucksensor vor Turbine, Bereich: obere physikalische Grenze uberschritten
+25D500	Abgasdrucksensor vor Turbine, Bereich: untere physikalische Grenze unterschritten
+25D600	Fahrpedalmodul Sensor 1, Signal: Kurzschluss nach Plus
+25D700	Fahrpedalmodul Sensor 2, Signal: Kurzschluss nach Plus
+25D800	Fahrpedalmodul Sensor 1, Signal: Unterbrechung oder Kurzschluss nach Masse
+25D900	Fahrpedalmodul Sensor 2, Signal: Unterbrechung oder Kurzschluss nach Masse
+25DA00	Abgasdifferenzdrucksensor Partikelfilter, Signal: Kurzschluss nach Plus
+25DB00	Abgasgegendrucksensor vor Partikelfilter, Signal: Kurzschluss nach Plus
+25DC00	Abgasdrucksensor vor Turbine, Signal: Kurzschluss nach Plus
+25DD00	Abgastemperatursensor vor Katalysator, Signal: Unterbrechung oder Kurzschluss nach Plus
+25DE00	Abgastemperatursensor vor Partikelfilter, Signal: Unterbrechung oder Kurzschluss nach Plus
+25E000	Abgastemperatursensor vor SCR-Kat, Signal: Unterbrechung oder Kurzschluss nach Plus
+25E100	Reduktionsmittel Drucksensor, Signal: Kurzschluss nach Plus
+25E200	Abgasdifferenzdrucksensor Partikelfilter, Signal: Unterbrechung oder Kurzschluss nach Masse
+25E300	Abgasgegendrucksensor vor Partikelfilter, Signal: Unterbrechung oder Kurzschluss nach Masse
+25E400	Abgasdrucksensor vor Turbine, Signal: Unterbrechung oder Kurzschluss nach Masse
+25E500	Abgastemperatursensor vor Katalysator, Signal: Kurzschluss nach Masse
+25E600	Abgastemperatursensor vor Partikelfilter, Signal: Kurzschluss nach Masse
+25E800	Abgastemperatursensor vor SCR-Kat, Signal: Kurzschluss nach Masse
+25E900	Reduktionsmittel Drucksensor, Signal: Unterbrechung oder Kurzschluss nach Masse
+25EA00	xDFC_SigUCatUsT: Signal error for CAN message
+25EB00	xDFC_SigUPmpP: Signal error for CAN message
+25EC00	Abgasdifferenzdrucksensor Partikelfilter, Plausibilitat: Schlauchleitung vor Partikelfilter zum Abgasdifferenzdrucksensor verstopft
+25ED00	Fahrpedalmodul, Plausibilitat: Plausibilitat zwischen Sensor 1 und 2 verletzt
+25EE00	Wake-up-Leitung: Klemme 15 Kurzschluss nach Masse
+25EF00	Ansauglufttemperatursensor: Temperatur zu hoch (Tastverhaltnis zu hoch)
+25F000	Ansauglufttemperatursensor: Temperatur zu niedrig (Tastverhaltnis zu niedrig)
+25F100	Ansauglufttemperatursensor (Referenzsignal fur Luftmassenmesser): Frequenz zu niedrig
+25F200	Ansauglufttemperatursensor (Referenzsignal fur Luftmassenmesser): Frequenz zu hoch
+25F300	Ansauglufttemperatursensor, Signal: Unterbrechung oder Kurzschluss nach Plus/Masse oder Temperatur zu hoch
+25F400	Ansauglufttemperatursensor, Signal: Temperatur zu niedrig
+25F500	Ansauglufttemperatursensor, Signal: Unterbrechung oder Kurzschluss nach Plus
+25F600	Ansauglufttemperatursensor, Signal: Kurzschluss nach Masse
+25F700	Ladelufttemperatursensor, Bereich: obere physikalische Grenze uberschritten
+25F800	Ladelufttemperatursensor, Bereich: untere physikalische Grenze unterschritten
+25F900	Ladelufttemperatursensor, Signal: Unterbrechung oder Kurzschluss nach Plus
+25FA00	Ladelufttemperatursensor, Signal: Kurzschluss nach Masse
+25FB00	Steuergeratetemperatursensor, Bereich: obere physikalische Grenze uberschritten
+25FC00	Steuergeratetemperatursensor, Bereich: untere physikalische Grenze unterschritten
+25FD00	Steuergeratetemperatursensor, Signal: Kurzschluss nach Plus
+25FE00	Steuergeratetemperatursensor, Signal: Unterbrechung oder Kurzschluss nach Masse
+25FF00	Abgastemperatursensor nach Abgasruckfuhrkuhler, Bereich: obere physikalische Grenze uberschritten
+260000	Abgastemperatursensor nach Abgasruckfuhrkuhler, Bereich: untere physikalische Grenze unterschritten
+260100	Abgastemperatursensor nach Abgasruckfuhrkuhler, Signal: Unterbrechung oder Kurzschluss nach Plus
+260200	Abgastemperatursensor nach Abgasruckfuhrkuhler, Signal: Kurzschluss nach Masse
+260300	Abgastemperatursensor nach Niederdruck-Abgasruckfuhrkuhler, Signal: Unterbrechung oder Kurzschluss nach Plus
+260400	Abgastemperatursensor nach Niederdruck-Abgasruckfuhrkuhler, Signal: Kurzschluss nach Masse
+260500	Ladelufttemperatursensor im Luftsammler, Bereich : obere physikalische Grenze uberschritten
+260600	Ladelufttemperatursensor im Luftsammler, Bereich: untere physikalische Grenze unterschritten
+260700	Ladelufttemperatursensor im Luftsammler, Signal: Unterbrechung oder Kurzschluss nach Plus
+260800	Ladelufttemperatursensor im Luftsammler, Signal: Kurzschluss nach Masse
+260900	Abgastemperatursensor vor Katalysator, Bereich: obere physikalische Grenze uberschritten
+260A00	Abgastemperatursensor vor Katalysator, Bereich: untere physikalische Grenze unterschritten
+260B00	Abgastemperatursensor vor Partikelfilter, Bereich: obere physikalische Grenze uberschritten
+260C00	Abgastemperatursensor vor Partikelfilter, Bereich: untere physikalische Grenze unterschritten
+260F00	Drosselklappensteller Positionssensor, Signal: Kurzschluss nach Plus
+261000	Drosselklappensteller Positionssensor, Signal: Unterbrechung oder Kurzschluss nach Masse
+261100	Abgastemperatursensor vor SCR-Kat, Bereich: obere physikalische Grenze uberschritten
+261200	Abgastemperatursensor vor SCR-Kat, Bereich: untere physikalische Grenze unterschritten
+261300	Reduktionsmittel-Druckleitung Heizung, Ansteuerung: Unterbrechung
+261400	Reduktionsmittel-Druckleitung Heizung, Ansteuerung: Kurzschluss nach Plus
+261500	Reduktionsmittel-Druckleitung Heizung, Ansteuerung: Kurzschluss nach Masse
+261600	Reduktionsmittel-Druckleitung Heizungsdiagnose, Signal: Kurzschluss nach Plus
+261700	Reduktionsmittel-Druckleitung Heizungsdiagnose, Signal: Unterbrechung oder Kurzschluss nach Masse
+261800	Reduktionsmittel-Aktivtank Heizung, Ansteuerung: Unterbrechung
+261900	Reduktionsmittel-Aktivtank Heizung, Ansteuerung: Kurzschluss nach Plus
+261A00	Reduktionsmittel-Aktivtank Heizung, Ansteuerung: Kurzschluss nach Masse
+261B00	Reduktionsmittel-Aktivtank Heizungsdiagnose, Signal: Kurzschluss nach Plus
+261C00	Reduktionsmittel-Aktivtank Heizungsdiagnose, Signal: Unterbrechung oder Kurzschluss nach Masse
+261D00	Reduktionsmittel-Passivtank Fullstandssensor, Bereich: obere physikalische Grenze uberschritten
+261E00	Reduktionsmittel-Passivtank Fullstandssensor, Bereich: untere physikalische Grenze unterschritten
+261F00	Reduktionsmittel Drucksensor, Bereich: obere physikalische Grenze uberschritten
+262000	Reduktionsmittel Drucksensor, Bereich: untere physikalische Grenze unterschritten
+262100	Reduktionsmittel Drucksensor, Plausibilitat: Differenzdruck zu hoch
+262200	Reduktionsmittel Drucksensor, Plausibilitat: Differenzdruck zu niedrig
+262300	Reduktionsmittel Umpumpeinheit, Ansteuerung: Unterbrechung
+262400	Reduktionsmittel Umpumpeinheit, Ansteuerung: Kurzschluss nach Plus
+262500	Reduktionsmittel Umpumpeinheit, Ansteuerung: Kurzschluss nach Masse
+262600	Reduktionsmittel Umschaltventil, Ansteuerung: Unterbrechung
+262700	Reduktionsmittel Umschaltventil, Ansteuerung: Kurzschluss nach Plus
+262800	Reduktionsmittel Umschaltventil, Ansteuerung: Kurzschluss nach Masse
+262B00	Reduktionsmittel-Aktivtank Fullstandssensor, Bereich: obere physikalische Grenze uberschritten
+262C00	Reduktionsmittel-Aktivtank Fullstandssensor, Bereich: untere physikalische Grenze unterschritten
+262D00	Reduktionsmittel-Aktivtank Temperatursensor, Signal: Unterbrechung oder Kurzschluss nach Plus
+262E00	Reduktionsmittel-Aktivtank Temperatursensor, Signal: Kurzschluss nach Masse
+262F00	xDFC_UTnkTSig: Signal error for CAN message
+263000	Reduktionsmittel-Aktivtank Temperatursensor, Plausibilitat: Tanktemperatur im Vergleich zu Aussentemperatur zu hoch
+263100	Reduktionsmittel-Aktivtank Temperatursensor, Plausibilitat: Tanktemperatur im Vergleich zu Aussentemperatur zu niedrig
+263200	Drallklappensteller, Ansteuerung: Unterbrechung
+263300	Drallklappensteller, Ansteuerung: maximaler Strom uberschritten
+263400	Drallklappensteller, Ansteuerung: Endstufe Ubertemperatur
+263500	Drallklappensteller Ausgang 1 (DC+), Ansteuerung: Kurzschluss nach Plus
+263600	Drallklappensteller Ausgang 2 (DC+), Ansteuerung: Kurzschluss nach Plus
+263700	Drallklappensteller Ausgang 1 (DC-), Ansteuerung: Kurzschluss nach Masse
+263800	Drallklappensteller Ausgang 2 (DC-), Ansteuerung: Kurzschluss nach Masse
+263900	Drallklappensteller, Ansteuerung: Uberlastung
+263A00	Drallklappensteller, Ansteuerung: temperaturabhangiger maximaler Strom uberschritten
+263B00	Drallklappensteller, Ansteuerung: Versorgungsspannung zu niedrig
+263C00	Drallklappensteller, Ansteuerung: Unterbrechung
+263D00	Drallklappensteller, Ansteuerung: Endstufe Ubertemperatur
+263E00	Drallklappensteller, Ansteuerung: Kurzschluss nach Plus
+263F00	Drallklappensteller, Ansteuerung: Kurzschluss nach Masse
+264000	Drallklappensteller Positionssensor, Signal: Kurzschluss nach Plus
+264100	Drallklappensteller Positionssensor, Signal: Unterbrechung oder Kurzschluss nach Masse
+264200	Fahrgeschwindigkeitssignal: Geschwindigkeitssignal zu hoch
+264300	Fahrgeschwindigkeitssignal: Plausibilitat mit Einspritzmenge und Motordrehzahl
+264400	Fahrgeschwindigkeitssignal uber CAN: Signal fehlerhaft
+264500	Kupplungsschalter, Signal: nicht plausibel mit Gangwechsel
+264600	Niederdruck Abgasruckfuhr-Kuhler, Plausibilitat: Gemessene Temperatur nach Kuhler zu hoch
+264700	Abgasruckfuhr-Kuhler, Plausibilitat: Gemessene Temperatur nach Kuhler zu hoch
+264800	Injektor Zylinder 1, Energieverbrauchsmessung: Energieverbrauch zu hoch
+264900	Injektor Zylinder 5, Energieverbrauchsmessung: Energieverbrauch zu hoch
+264A00	Injektor Zylinder 3, Energieverbrauchsmessung: Energieverbrauch zu hoch
+264B00	Injektor Zylinder 6, Energieverbrauchsmessung: Energieverbrauch zu hoch
+264C00	Injektor Zylinder 2, Energieverbrauchsmessung: Energieverbrauch zu hoch
+264D00	Injektor Zylinder 4, Energieverbrauchsmessung: Energieverbrauch zu hoch
+264E00	Injektor Zylinder 7, Energieverbrauchsmessung: Energieverbrauch zu hoch
+264F00	Injektor Zylinder 8, Energieverbrauchsmessung: Energieverbrauch zu hoch
+265000	Injektor Zylinder 1, Energieverbrauchsmessung: Energieverbrauch zu niedrig
+265100	Injektor Zylinder 5, Energieverbrauchsmessung: Energieverbrauch zu niedrig
+265200	Injektor Zylinder 3, Energieverbrauchsmessung: Energieverbrauch zu niedrig
+265300	Injektor Zylinder 6, Energieverbrauchsmessung: Energieverbrauch zu niedrig
+265400	Injektor Zylinder 2, Energieverbrauchsmessung: Energieverbrauch zu niedrig
+265500	Injektor Zylinder 4, Energieverbrauchsmessung: Energieverbrauch zu niedrig
+265600	Injektor Zylinder 7, Energieverbrauchsmessung: Energieverbrauch zu niedrig
+265700	Injektor Zylinder 8, Energieverbrauchsmessung: Energieverbrauch zu niedrig
+265800	Injektor Zylinder 1, Energieverbrauchsmessung: Lade- oder Entladeenergie nicht plausibel
+265900	Injektor Zylinder 5, Energieverbrauchsmessung: Lade- oder Entladeenergie nicht plausibel
+265A00	Injektor Zylinder 3, Energieverbrauchsmessung: Lade- oder Entladeenergie nicht plausibel
+265B00	Injektor Zylinder 6, Energieverbrauchsmessung: Lade- oder Entladeenergie nicht plausibel
+265C00	Injektor Zylinder 2, Energieverbrauchsmessung: Lade- oder Entladeenergie nicht plausibel
+265D00	Injektor Zylinder 4, Energieverbrauchsmessung: Lade- oder Entladeenergie nicht plausibel
+265E00	Injektor Zylinder 7, Energieverbrauchsmessung: Lade- oder Entladeenergie nicht plausibel
+265F00	Injektor Zylinder 8, Energieverbrauchsmessung: Lade- oder Entladeenergie nicht plausibel
+266000	DDE-Steuergerat intern (Injektor Zylinder 1, Entladezeitregelung): Entladezeitabweichung zu hoch
+266100	DDE-Steuergerat intern (Injektor Zylinder 5, Entladezeitregelung): Entladezeitabweichung zu hoch
+266200	DDE-Steuergerat intern (Injektor Zylinder 3, Entladezeitregelung): Entladezeitabweichung zu hoch
+266300	DDE-Steuergerat intern (Injektor Zylinder 6, Entladezeitregelung): Entladezeitabweichung zu hoch
+266400	DDE-Steuergerat intern (Injektor Zylinder 2, Entladezeitregelung): Entladezeitabweichung zu hoch
+266500	DDE-Steuergerat intern (Injektor Zylinder 4, Entladezeitregelung): Entladezeitabweichung zu hoch
+266600	DDE-Steuergerat intern (Injektor Zylinder 1, Spannungsregelung): Reglereingang unplausibel
+266700	DDE-Steuergerat intern (Injektor Zylinder 5, Spannungsregelung): Reglereingang unplausibel
+266800	DDE-Steuergerat intern (Injektor Zylinder 3, Spannungsregelung): Reglereingang unplausibel
+266900	DDE-Steuergerat intern (Injektor Zylinder 6, Spannungsregelung): Reglereingang unplausibel
+266A00	DDE-Steuergerat intern (Injektor Zylinder 2, Spannungsregelung): Reglereingang unplausibel
+266B00	DDE-Steuergerat intern (Injektor Zylinder 4, Spannungsregelung): Reglereingang unplausibel
+266C00	DDE-Steuergerat intern (Injektor Zylinder 1, Ansteuerspannung): korrigierte Sollansteuerspannung ausserhalb des zulassigen Bereichs
+266D00	DDE-Steuergerat intern (Injektor Zylinder 5, Ansteuerspannung): korrigierte Sollansteuerspannung ausserhalb des zulassigen Bereichs
+266E00	DDE-Steuergerat intern (Injektor Zylinder 3, Ansteuerspannung): korrigierte Sollansteuerspannung ausserhalb des zulassigen Bereichs
+266F00	DDE-Steuergerat intern (Injektor Zylinder 6, Ansteuerspannung): korrigierte Sollansteuerspannung ausserhalb des zulassigen Bereichs
+267000	DDE-Steuergerat intern (Injektor Zylinder 2, Ansteuerspannung): korrigierte Sollansteuerspannung ausserhalb des zulassigen Bereichs
+267100	DDE-Steuergerat intern (Injektor Zylinder 4, Ansteuerspannung): korrigierte Sollansteuerspannung ausserhalb des zulassigen Bereichs
+267200	Injektoren Bank 1, Ansteuerung: Kurzschluss
+267300	Injektoren Bank 2, Ansteuerung: Kurzschluss
+267400	Injektoren Bank 1, Ladeschalter: Kurzschluss
+267500	Injektoren Bank 2, Ladeschalter: Kurzschluss
+267600	DDE-Steuergerat intern (IVDiaChp_0): Injektoren Bank 1, Fehler im Ansteuerbaustein
+267700	DDE-Steuergerat intern (IVDiaChp_1): Injektoren Bank 2, Fehler im Ansteuerbaustein
+267800	Injektor Zylinder 1, Ansteuerung: nicht klassifizierbarer Fehler
+267900	Injektor Zylinder 5, Ansteuerung: nicht klassifizierbarer Fehler
+267A00	Injektor Zylinder 3, Ansteuerung: nicht klassifizierbarer Fehler
+267B00	Injektor Zylinder 6, Ansteuerung: nicht klassifizierbarer Fehler
+267C00	Injektor Zylinder 2, Ansteuerung: nicht klassifizierbarer Fehler
+267D00	Injektor Zylinder 4, Ansteuerung: nicht klassifizierbarer Fehler
+267E00	Injektor Zylinder 1, Ansteuerung: Minusseite Unterbrechung
+267F00	Injektor Zylinder 5, Ansteuerung: Minusseite Unterbrechung
+268000	Injektor Zylinder 3, Ansteuerung: Minusseite Unterbrechung
+268100	Injektor Zylinder 6, Ansteuerung: Minusseite Unterbrechung
+268200	Injektor Zylinder 2, Ansteuerung: Minusseite Unterbrechung
+268300	Injektor Zylinder 4, Ansteuerung: Minusseite Unterbrechung
+268400	Injektor Zylinder 1, Ansteuerung: Kurzschluss
+268500	Injektor Zylinder 5, Ansteuerung: Kurzschluss
+268600	Injektor Zylinder 3, Ansteuerung: Kurzschluss
+268700	Injektor Zylinder 6, Ansteuerung: Kurzschluss
+268800	Injektor Zylinder 2, Ansteuerung: Kurzschluss
+268900	Injektor Zylinder 4, Ansteuerung: Kurzschluss
+268A00	Injektor Zylinder 1, Ansteuerung: Minusseite Kurzschluss zur Plusseite
+268B00	Injektor Zylinder 5, Ansteuerung: Minusseite Kurzschluss zur Plusseite
+268C00	Injektor Zylinder 3, Ansteuerung: Minusseite Kurzschluss zur Plusseite
+268D00	Injektor Zylinder 6, Ansteuerung: Minusseite Kurzschluss zur Plusseite
+268E00	Injektor Zylinder 2, Ansteuerung: Minusseite Kurzschluss zur Plusseite
+268F00	Injektor Zylinder 4, Ansteuerung: Minusseite Kurzschluss zur Plusseite
+269000	Injektor Zylinder 1, Ansteuerung: Minusseite hochohmiger Kurzschluss zur Plusseite
+269100	Injektor Zylinder 5, Ansteuerung: Minusseite hochohmiger Kurzschluss zur Plusseite
+269200	Injektor Zylinder 3, Ansteuerung: Minusseite hochohmiger Kurzschluss zur Plusseite
+269300	Injektor Zylinder 6, Ansteuerung: Minusseite hochohmiger Kurzschluss zur Plusseite
+269400	Injektor Zylinder 2, Ansteuerung: Minusseite hochohmiger Kurzschluss zur Plusseite
+269500	Injektor Zylinder 4, Ansteuerung: Minusseite hochohmiger Kurzschluss zur Plusseite
+269600	Lambdasonde: Dynamik des Sondensignals unplausibel
+269700	DDE-Steuergerat intern (LSU Kalibrierung): Offset der Lambda-Signalauswertung zu hoch (Nullpunktkorrektur)
+269800	DDE-Steuergerat intern (LSU Kalibrierung): Offset der Lambda-Signalauswertung zu niedrig (Nullpunktkorrektur)
+269900	Lambdasonde: Sauerstoffkonzentration unplausibel hoch (bei Volllast)
+269A00	Lambdasonde: Sauerstoffkonzentration unplausibel hoch (im Schubbetrieb)
+269B00	Lambdasonde: Sauerstoffkonzentration unplausibel hoch (bei Teillast)
+269C00	Lambdasonde: Sauerstoffkonzentration unplausibel niedrig (bei Volllast)
+269D00	Lambdasonde: Sauerstoffkonzentration unplausibel niedrig (im Schubbetrieb)
+269E00	Lambdasonde: Sauerstoffkonzentration unplausibel niedrig (bei Teillast)
+269F00	Lambdasonde, Druckkompensation: Kompensationsfaktor zu hoch
+26A000	Lambdasonde, Druckkompensation: Kompensationsfaktor zu niedrig
+26A100	DDE-Steuergerat intern (LSU Referenzwiderstand): Referenzwiderstand zu hoch (Lambda-Temperaturauswertung)
+26A200	DDE-Steuergerat intern (LSU Referenzwiderstand): Referenzwiderstand zu niedrig (Lambda-Temperaturauswertung)
+26A300	Lambdasonde, Temperaturkompensation: Kompensationsfaktor zu hoch
+26A400	Lambdasonde, Temperaturkompensation: Kompensationsfaktor zu niedrig
+26A500	Lambdasonde, Nebenschlusserkennung: Pumpstrom bei kalter Sonde zu niedrig
+26A600	Generator (Layer_BSD): Kommunikation uber BSD-Schnittstelle nicht plausibel
+26A700	Generator (Layer_BSD): keine Kommunikation uber BSD-Schnittstelle
+26A800	Dummyfehler (Layer_FltMngTst): Maximum
+26A900	Dummyfehler (Layer_FltMngTst): Minimum
+26AA00	Dummyfehler (Layer_FltMngTst): Not plausible
+26AB00	Dummyfehler (Layer_FltMngTst): Signal
+26AC00	Generator (Layer_GENELB): Bordnetzspannung im Vergleich zu Generatorsollspannung zu niedrig
+26AD00	xGenerator (Layer_GENELB): Minimum
+26AE00	xGenerator (Layer_GENELB): Not plausible
+26AF00	xGenerator (Layer_GENELB): Signal
+26B000	Generator (Layer_GENEL): elektrischer Fehler
+26B100	Generator (Layer_GENHTB): Uberhitzung (von DDE ermittelt)
+26B200	Generator (Layer_GENHT): Uberhitzung (durch Generatorregler gemeldet)
+26B300	Generator (Layer_GENKOMM): keine Kommunikation uber BSD-Schnittstelle
+26B400	Generator (Layer_GENMECH): mechanischer Fehler
+26B500	Generator (Layer_GEN): Uberhitzung
+26B600	Generator (Layer_GEN): mechanischer Fehler
+26B700	Generator (Layer_GENREGUPL): falscher Generatorregler verbaut
+26B800	Generator (Layer_GEN): elektrischer Fehler
+26B900	Generator (Layer_GENUPL): falscher Generatortyp verbaut
+26BA00	Intelligenter Batteriesensor (Layer_DIBS1): Kommunikation erweitertes BSD Protokoll gestort
+26BB00	Intelligenter Batteriesensor (Layer_DIBS1): falsche Versionsnummer
+26BC00	Intelligenter Batteriesensor (Layer_DIBS1): keine Kommunikation uber BSD-Schnittstelle
+26BD00	Intelligenter Batteriesensor (Layer_DIBS2): interne Temperaturmessung defekt
+26BE00	Intelligenter Batteriesensor (Layer_DIBS2): interne Strommessung defekt
+26BF00	Intelligenter Batteriesensor (Layer_DIBS2): interne Spannungsmessung defekt
+26C000	Intelligenter Batteriesensor (Layer_DIBS3): Kl. 15 Wake-up Kurzschluss nach Masse
+26C100	Intelligenter Batteriesensor (Layer_DIBS3): Kl. 15 Wake-up Plausibilitat
+26C200	Intelligenter Batteriesensor (Layer_DIBS3): Systemfehler
+26C300	Motorprozessgrossen: Abweichung zu hoch
+26C400	xDFC_Layer_MANDETEKMin: Min
+26C500	xDFC_Layer_MANDETEKNpl: Npl
+26C600	xDFC_Layer_MANDETEKSig: Sig
+26C700	Layer_MANHYDR: Maximum
+26C800	Layer_MANHYDR: Minimum
+26C900	Layer_MANHYDR: Not plausible
+26CA00	Layer_MANHYDR: Signal
+26CB00	Layer_MANLUFT: Maximum
+26CC00	Layer_MANLUFT: Minimum
+26CD00	Layer_MANLUFT: Not plausible
+26CE00	Layer_MANLUFT: Signal
+26CF00	Kraftstoff-Vorforderdruckregelung (Layer_NDR1): Kraftstoffvorforderdruck zu niedrig/positive Regelabweichung
+26D000	Kraftstoff-Vorforderdruckregelung (Layer_NDR1): Kraftstoffvorforderdruck zu hoch/negative Regelabweichung
+26D100	Kraftstoff-Vorforderdruckregelung (Layer_NDR1): Leistungsaufnahme Kraftstoffpumpe fur aktuellen Vorforderdruck zu niedrig
+26D200	Kraftstoff-Vorforderdruckregelung (Layer_NDR1): Leistungsaufnahme Kraftstoffpumpe fur aktuellen Vorforderdruck zu hoch
+26D300	Kraftstoff-Vorforderdruckregelung (Layer_NDR2): Kraftstofffilterheizung PTC-Heizelement defekt
+26D400	Kraftstoff-Vorforderdruckregelung (Layer_NDR2): Kraftstofffilterheizung zu haufig aktiviert/Heizleistung zu gering
+26D500	Kraftstoff-Vorforderdruckregelung (Layer_NDR2): Kraftstoffdruck fur aktuelle Kraftstoffpumpen-Ansteuerung zu hoch
+26D600	Kraftstoff-Vorforderdruckregelung (Layer_NDR2): Sig
+26D700	Layer_NGLERN: Maximum
+26D800	Layer_NGLERN: Minimum
+26D900	Layer_NGLERN: Not plausible
+26DA00	Nullgangstellung, Abgleich: Position noch nicht mit Diagnose angelernt
+26DB00	Powermanagement Batterie (Layer_PMBATT): Tiefentladung
+26DC00	Powermanagement Batterie (Layer_PMBATT): Powermanagement defekt
+26DD00	Powermanagement Bordnetz (Layer_PMBN): Uberspannung
+26DE00	Powermanagement Bordnetz (Layer_PMBN): Unterspannung
+26DF00	Powermanagement Bordnetz (Layer_PMBN): Ruhestrom
+26E000	Powermanagement Bordnetz (Layer_PMBN): Batterieloser Betrieb
+26E100	Powermanagement Ruhestrom (Layer_PMRUHVERL): Ruhestromverletzung
+26E200	Olzustandssensor (Layer_QLT): Temperaturmessung gestort
+26E300	Olzustandssensor (Layer_QLT): Niveaumessung gestort oder Sensor nicht im Ol
+26E400	Olzustandssensor (Layer_QLT): Permittivitatsmessung gestort oder Sensor nicht im Ol
+26E500	Olzustandssensor (Layer_QLT): keine Kommunikation uber BSD-Schnittstelle
+26E600	Olniveau: Olniveau zu niedrig
+26E700	Thermischer Olniveausensor (Layer_TOENS): Signal fehlerhaft
+26E800	Thermischer Olniveausensor (Layer_TOENS): Unterbrechung oder Kurzschluss nach Plus/Masse (Signalfrequenz zu niedrig)
+26E900	DDE-Steuergerat intern (MonLimCurr): Sollwertpfad Raildruckregelung wird durch funktionale Steuergerateuberwachung begrenzt
+26EA00	DDE-Steuergerat intern (MonLimLead): Sollwertpfad Luftsystem wird durch funktionale Steuergerateuberwachung begrenzt
+26EB00	DDE-Steuergerat intern (MonLimSet): Mengensollwertpfad wird durch funktionale Steuergerateuberwachung begrenzt
+26EC00	NOx-Sensor vor DeNOx-Kat, Plausibilitat NOx: NOx-Signal Offset zu hoch im Schub
+26ED00	NOx-Sensor vor DeNOx-Kat, Plausibilitat NOx: NOx-Signal Offset zu niedrig
+26EE00	NOx-Sensor vor DeNOx-Kat, Plausibilitat NOx: NOx-Status wahrend der Betriebsmodusumschaltung von fett zu mager zu lange ungultig
+26EF00	NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx: NOx-Signal Offset zu hoch im Schub
+26F000	NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx: NOx-Signal Offset zu niedrig
+26F100	NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx: NOx-Status wahrend der Betriebsmodusumschaltung von fett zu mager zu lange ungultig
+26F200	Raildruckregelventil, Ansteuerung: Stromerhohung bei verzogertem Start aktiv
+26F300	Raildrucksensor, Plausibilitat: Raildrucksignalgradient zu hoch
+26F400	DeNOx-System, Effizienz: Wirkungsgrad zu niedrig
+26F500	DeNOx-System, Effizienz: Wirkungsgrad zu niedrig im Bereich 1 (Fullstandsregelung)
+26F600	DeNOx-System, Effizienz: Wirkungsgrad zu niedrig im Bereich 2 (Online-Dosierung)
+26F700	NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx: erforderliche NOx-Signalanderung nicht plausibel zu NOx-Signal vor DeNOx-Kat bei Lastwechsel
+26F800	Reduktionsmittel Dosierventil, Plausibilitat: Dosierventil klemmt geschlossen
+26F900	Reduktionsmittel Umschaltventil, Plausibilitat: Umschaltventil klemmt geschlossen
+26FB00	Reduktionsmittel-Aktivtank Heizung, Plausibilitat: Temperaturanstieg zu niedrig
+26FC00	Reduktionsmittel Druckregelung, Plausibilitat: Reduktionsmitteldruck zu niedrig
+26FD00	Reduktionsmittel Dosierung, Langzeit-Adaption: Adaptionswert zu hoch
+26FE00	Reduktionsmittel Dosierung, Langzeit-Adaption: Adaptionswert zu niedrig
+26FF00	Luftmassenmesser: Signalabweichung zu hoch im Leerlauf
+270000	Luftmassenmesser: Signalabweichung zu hoch in Vollast
+270100	DDE-Steuergerat intern (ADC): Analog-/Digital-Wandler Einschaltkalibrierung dauert zu lang
+270200	DDE-Steuergerat intern (ADC): Analog-/Digital-Wandler Spannungswandlung dauert zu lang
+270300	DDE-Steuergerat intern (ADC2): Analog-/Digital-Wandler Einschaltkalibrierung dauert zu lang
+270400	DDE-Steuergerat intern (ADC2): Analog-/Digital-Wandler Spannungswandlung dauert zu lang
+270500	Mengendriftkompensation zurucksetzen: Mengendriftkompensation nach Injektor-Tausch nicht zuruckgesetzt
+270600	Tankfullstand: sehr niedriger Tankfullstand erkannt
+270700	Nullgangsensor, Plausibilitat: Nullgangsensor defekt
+270A00	Diagnosemaster Test, I14229_ROE_BufFull: Ubertragung Fehlerspeicher an Diagnosemaster unvollstandig (Sendequeue voll)
+270C00	Injektor Zylinder 1, Injektormengenabgleich: EEPROM-Wert ist 0 oder Checksumme fehlerhaft
+270D00	Injektor Zylinder 5, Injektormengenabgleich: EEPROM-Wert ist 0 oder Checksumme fehlerhaft
+270E00	Injektor Zylinder 3, Injektormengenabgleich: EEPROM-Wert ist 0 oder Checksumme fehlerhaft
+270F00	Injektor Zylinder 6, Injektormengenabgleich: EEPROM-Wert ist 0 oder Checksumme fehlerhaft
+271000	Injektor Zylinder 2, Injektormengenabgleich: EEPROM-Wert ist 0 oder Checksumme fehlerhaft
+271100	Injektor Zylinder 4, Injektormengenabgleich: EEPROM-Wert ist 0 oder Checksumme fehlerhaft
+271200	DDE-Steuergerat intern (IVPSplyDCDCOff_0): DC/DC-Wandler defekt, Bufferkondensator 1 kann nicht geladen werden
+271300	DDE-Steuergerat intern (IVPSplyDCDCOff_1): DC/DC-Wandler defekt, Bufferkondensator 2 kann nicht geladen werden
+271400	DDE-Steuergerat intern (IVPSplyDCDCOff_2): DC/DC-Wandler defekt, Bufferkondensator 3 kann nicht geladen werden
+271500	DDE-Steuergerat intern (IVPSplyDCDCOff_3): DC/DC-Wandler defekt, Bufferkondensator 4 kann nicht geladen werden
+271600	DDE-Steuergerat intern (Mengenabgleich): Checksumme falsch
+271700	DDE-Steuergerat intern (Mengendriftkompensation): Checksumme falsch
+271800	DDE-Steuergerat intern (LSU SPI): unplausible Werte im SPI Chip (Lambda-Signalauswertung)
+271900	Dummyfehler 1: nicht verwendet
+271A00	Thermischer Olniveausensor: Signal fehlerhaft
+271B00	Olniveausensor: keine Kommunikation
+271C00	Raildruckregelventil, Adaption: Adaptionswert zu hoch
+271D00	Raildruckregelventil, Adaption: Adaptionswert zu niedrig
+271E00	Umschaltung Raildruckregelung MeUn: Raildruckregelung wurde durch Diagnose auf Mengenregelung umgeschaltet MeUn
+271F00	Umschaltung Raildruckregelung PCV: Raildruckregelung wurde durch Diagnose auf Druckregelung umgeschaltet PCV
+272000	Reduktionsmittel Tankfullstand: Maximal erlaubte Fahrzyklen wahrend Abstellszenario (Tankfullstand zu niedrig) erreicht
+272100	Partikelfiltersystem: Schlauchleitung oder Abgasgegendrucksensor vor Partikelfilter eingefroren
+272500	Wake-up-Leitung: interner Steuergerate-Fehler (Klemme 15 Auswerteschaltung defekt)
+272600	Reduktionsmittel Dosierventil: Dosierventil langere Zeit uber Grenztemperatur
+272700	transtion mode RgnNrm: too long time spent in transtion mode RgnNrm
+272800	Kuhlmitteltemperatursensor, Plausibilitat: Absolute plausibility test
+272900	Kuhlmitteltemperatursensor, Plausibilitat: kein Temperaturanstieg
+272A00	Kuhlmitteltemperatursensor, Plausibilitat: Temperatur permanent zu hoch
+272B00	DDE-Steuergerat intern (EEP): EEP Fehler beim Loschen
+272C00	DDE-Steuergerat intern (EEP): EEP Fehler beim Lesen
+272D00	DDE-Steuergerat intern (EEP): EEP Fehler beim Schreiben
+272E00	Abgasruckfuhrventil, Plausibilitat: mechanisch defekt nahe geschlossener Position
+272F00	Abgasruckfuhrventil, Plausibilitat: mechanisch defekt nahe offener Position
+273000	Niederdruck Abgasruckfuhrventil, Plausibilitat: mechanisch defekt nahe geschlossener Position
+273100	Niederdruck Abgasruckfuhrventil, Plausibilitat: mechanisch defekt nahe offener Position
+273200	Niederdruck Abgasruckfuhrsteller Position, Langzeit-Drift: Positionsabweichung zu hoch (Aktuell/Neuzustand)
+273300	Niederdruck Abgasruckfuhrventil, Plausibilitat: mechanisch defekt wahrend Offset-lernen
+273400	Niederdruck Abgasruckfuhrventil, Plausibilitat: EEPROM Initwerte gesetzt
+273500	Niederdruck Abgasruckfuhrsteller Position, Kurzzeit-Drift: Positionsabweichung zu hoch (Aktuell/letzter Fahrzyklus)
+273600	Abgasruckfuhrsteller Position, Langzeit-Drift: Positionsabweichung zu hoch (Aktuell/Neuzustand)
+273700	Abgasruckfuhrventil, Plausibilitat: mechanisch defekt wahrend Offset-lernen
+273800	Abgasruckfuhrventil, Plausibilitat: EEPROM Initwerte gesetzt
+273900	Abgasruckfuhrsteller Position, Kurzzeit-Drift: Positionsabweichung zu hoch (Aktuell/letzter Fahrzyklus)
+273A00	DDE-Steuergerat intern (EngICO): Injektorabschaltung bei hoher Drehzahl wahrend Momentenbegrenzung aus Ebene2
+273B00	Nockenwellensensor, Signal: falsches Signal
+273C00	Nockenwellensensor, Signal: kein Signal
+273D00	Drehzahluberwachung: Differenz zwischen Kurbelwellen- und Nockenwellen-Position zu hoch
+273E00	Kurbelwellensensor, Signal: falsches Signal
+273F00	Kurbelwellensensor, Signal: kein Signal
+274000	Kraftstofftemperatursensor, Plausibilitat: Differenz Kraftstofftemperatur zu Referenztemperatur zu hoch
+274100	Kraftstofftemperatursensor Bank 1, Plausibilitat: Differenz Kraftstofftemperatur zu Referenztemperatur zu hoch
+274200	Kraftstofftemperatursensor Bank 2, Plausibilitat: Differenz Kraftstofftemperatur zu Referenztemperatur zu hoch
+274300	Diagnosemodus Kompressionstest: Kompressionstest aktiviert
+274400	Diagnosemodus Hochlauftest: Aussetzerkennung deaktiviert
+274500	Diagnosemodus Einspritzabschaltung: Einspritzungen deaktiviert
+274900	DDE-Hauptrelais: Relais schaltet zu fruh ab oder Unterspannung
+274A00	DDE-Hauptrelais: Relais schaltet zu spat ab
+274B00	Diagnosemodus Mengenregelventil Hysteresetest: Raildruckuberwachung deaktiviert
+274C00	Aussetzererkennung Zylinder 1: Anzahl erkannter Aussetzer zu hoch
+274D00	Aussetzererkennung Zylinder 5: Anzahl erkannter Aussetzer zu hoch
+274E00	Aussetzererkennung Zylinder 3: Anzahl erkannter Aussetzer zu hoch
+274F00	Aussetzererkennung Zylinder 6: Anzahl erkannter Aussetzer zu hoch
+275000	Aussetzererkennung Zylinder 2: Anzahl erkannter Aussetzer zu hoch
+275100	Aussetzererkennung Zylinder 4: Anzahl erkannter Aussetzer zu hoch
+275200	Aussetzererkennung in mehreren Zylindern: Anzahl erkannter Aussetzer zu hoch
+275300	DDE-Steuergerat intern (MoCADCNTP): Hardware Fehler, Analog-/Digital-Wandler NTP fehlerhaft
+275400	DDE-Steuergerat intern (MoCADCTst): Hardware Fehler, Analog-/Digital-Wandler Spannung zu hoch
+275500	DDE-Steuergerat intern (MoCADCVltgRatio): Hardware Fehler, Analog-/Digital-Wandler Spannungsverhaltnis unplausibel
+275600	DDE-Steuergerat intern (MoCComErrCnt): Hardware Fehler, Plausibilisierung von Funktionsrechner und Uberwachungsmodul
+275700	DDE-Steuergerat intern (MoCComSPI): Hardware Fehler, SPI-Kommunikation gestort
+275800	DDE-Steuergerat intern (MoCROMErrXPg): Hardware Fehler, ROM defekt
+275900	DDE-Steuergerat intern (MoCSOPHwNoRdy): Hardware Fehler, Hardware Initialisierung dauert zu lange
+275A00	DDE-Steuergerat intern (MoCSOPLoLi): Hardware Fehler, interne Spannung zu niedrig wahrend Abschaltpfadtest
+275B00	DDE-Steuergerat intern (MoCSOPMM): Hardware Fehler, Watchdog Uberwachungsmodul
+275C00	DDE-Steuergerat intern (MoCSOPTimeOut): Hardware Fehler, Abschaltpfadtest dauert zu lange
+275D00	DDE-Steuergerat intern (MoCSOPUpLi): Hardware Fehler, interne Spannung zu hoch wahrend Abschaltpfadtest
+275E00	Funktionale Steuergerateuberwachung, Fahrpedalmodul: Plausibilitaet zwischen Sensor 1 und 2 verletzt
+275F00	DDE-Steuergerat intern (MoFESpd): Kontinuierliche Momentenuberwachung, Motordrehzahlfehler
+276000	DDE-Steuergerat intern (MoFInjDatPhi): Kontinuierliche Momentenuberwachung, Plausibilitat zwischen Ansteuerbeginn und Einspritzart
+276100	DDE-Steuergerat intern (MoFInjDatQnt): Kontinuierliche Momentenuberwachung, Plausibilitat zwischen Einspritzmenge Ebene 1 und Ebene 2
+276200	DDE-Steuergerat intern (MoFOvR): Kontinuierliche Momentenuberwachung, Schububerwachung
+276300	DDE-Steuergerat intern (MoFVehAccET): Beschleunigungsgefuhrte Momentenuberwachung, Ansteuerdauer nicht plausibel
+276400	DDE-Steuergerat intern (MoFVehAccErrDiff): Beschleunigungsgefuhrte Momentenuberwachung, Ist-Beschleunigung grosser Soll-Beschleunigung
+276500	NOx-Sensor vor DeNOx-Kat, Heizung: Temperatur nach Aufheizphase zu niedrig
+276600	NOx-Sensor nach DeNOx-Kat, Heizung: Temperatur nach Aufheizphase zu niedrig
+276700	Abgastemperatursensor vor Katalysator, Plausibilitat: Differenz gemessene zu berechneter Abgastemperatur zu hoch
+276900	Kennfelder PhyMod_trq2qBasX_MAP falsch appliziert: Kennfeldwerte nicht plausibel
+276A00	Diagnosemodus Hochdrucktest: Raildruckuberwachung deaktiviert
+276B00	Raildrucksensor Offset-Test: Offset Maximum uberschritten
+276C00	Raildrucksensor Offset-Test: Offset Minimum unterschritten
+276D00	EWS-Manipulationsschutz: Check of maximum for DFP_SIA_E1
+276E00	EWS-Manipulationsschutz: Noch kein Secret Key programmiert
+276F00	EWS-Manipulationsschutz: Kein authentisches Response erhalten
+277000	EWS-Manipulationsschutz: Signal check for DFP_SIA_E1
+277100	Schnittstelle EWS-DDE: CAS-Bus HW-Fehler
+277200	Schnittstelle EWS-DDE: Empfangsfehler der CAS-Schnittstelle, Frame-Fehler
+277300	Schnittstelle EWS-DDE: Empfangsfehler der CAS-Schnittstelle, CRC-Fehler
+277400	Schnittstelle EWS-DDE: Timeout EWS4 Telegramm
+277500	DDE-Steuergerat intern (EWS-Daten): EWS-Daten, kein freier Secret Key verfugbar
+277600	DDE-Steuergerat intern (EWS-Daten): EWS-Daten, Schreibfehler FSC
+277700	DDE-Steuergerat intern (EWS-Daten): EWS-Daten, Checksummenfehler
+277800	DDE-Steuergerat intern (EWS-Daten): EWS-Daten, Schreibfehler Secret Key
+277900	Botschaft EWS-DDE fehlerhaft: Empfangsfehler FlexRay
+277A00	Botschaft EWS-DDE fehlerhaft: Empfangsfehler CAN-Bus
+277B00	Botschaft EWS-DDE fehlerhaft: Plausibility check for DFP_SIA_E4
+277C00	Botschaft EWS-DDE fehlerhaft: Timeout EWS4-Telegramm
+277D00	DDE-Steuergerat intern (Recovery visible): Recovery aufgetreten
+277E00	DDE-Steuergerat intern (Recovery locked): Recovery aufgetreten
+277F00	DDE-Steuergerat intern (Recovery suppressed): Recovery aufgetreten
+278400	Info - DDE Steuergerat: EWS-Daten, Secret Keys im RAM unterschiedlich
+278500	Motorabstellzeit, Plausibilitat: Ermittlung Motorabstellzeit nicht plausibel
+278600	Ansauglufttemperatursensor, Plausibilitat: Differenz Startwert zu Referenztemperatur zu hoch
+278700	Ladelufttemperatursensor, Plausibilitat: Differenz Startwert zu Referenztemperatur zu hoch
+278800	Abgastemperatursensor nach Abgasruckfuhrkuhler, Plausibilitat: Differenz Startwert zu Referenztemperatur zu hoch
+278900	Drosselklappensteller Position, Langzeit-Drift: Positionsabweichung zu hoch (Aktuell/Neuzustand)
+278A00	Drosselklappensteller: elektrisch oder mechanisch defekt
+278B00	Drosselklappe, Plausibilitat: Drosselklappe mechanisch defekt wahrend Offset-lernen
+278C00	Drosselklappe, Positionsregelung : Drosselklappe zu weit geschlossen/positive Regelabweichung
+278D00	Drosselklappe, Positionsregelung : Drosselklappe zu weit offen/negative Regelabweichung
+278E00	Drosselklappensteller Position, Kurzzeit-Drift: Positionsabweichung zu hoch (Aktuell/letzter Fahrzyklus)
+278F00	Drallklappe, Plausibilitat: mechanisch defekt
+279000	Drallklappensteller Position, Langzeit-Drift: Positionsabweichung zu hoch (Aktuell/Neuzustand)
+279100	Drallklappe, Plausibilitat: Drallklappe mechanisch defekt wahrend Offset-lernen
+279200	Drallklappe, Plausibilitat: EEPROM Initwerte gesetzt
+279300	Drallklappensteller Position, Kurzzeit-Drift: Positionsabweichung zu hoch (Aktuell/letzter Fahrzyklus)
+279400	Drallklappe, Plausibilitat: Feder gebrochen
+279500	xDFC_FanCtlErrCode6: DFC fur gemeldeten Error Code 6
+279600	xDFC_FanCtlHandshake: DFC fur Handshake Testfehler
+279700	Aktive-Kuhlluftklappe, Diagnoseruckmeldung: Anschlag geschlossen wurde nicht erkannt
+279800	Aktive-Kuhlluftklappe, Diagnoseruckmeldung: Anschlag offen wurde zu fruh erkannt
+279900	Aktive-Kuhlluftklappe, Diagnoseruckmeldung: Anschlag offen wurde nicht erkannt
+279A00	Aktive-Kuhlluftklappe, Diagnoseruckmeldung: Fehler Kommunikation (von DDE zum LIN-Teilnehmer)
+279B00	Aktive-Kuhlluftklappe, Diagnoseruckmeldung: elektrischer Fehler
+279C00	Aktive-Kuhlluftklappe, Diagnoseruckmeldung: Temperaturfehler
+279D00	Aktive-Kuhlluftklappe, Diagnoseruckmeldung: Spannungsfehler
+279E00	Elektrolufter-Spannungsversorgung, Ansteuerung: Unterbrechung
+279F00	Elektrolufter-Spannungsversorgung, Ansteuerung: Endstufe Ubertemperatur
+27A000	Elektrolufter-Spannungsversorgung, Ansteuerung: Kurzschluss nach Plus
+27A100	Elektrolufter-Spannungsversorgung, Ansteuerung: Kurzschluss nach Masse
+27A600	DDE-Steuergerat, Varianten-Codierung: Vergleich Codierprufstempel zu VIN fehlerhaft
+27A700	DDE-Steuergerat, Varianten-Codierung: empfangene Codierdaten unplausibel
+27A800	DDE-Steuergerat, Varianten-Codierung: Varianten-Codierung fehlt oder Neutraldaten verwendet
+27A900	DDE-Steuergerat, Varianten-Codierung: Signatur der Codierdaten ungultig
+27AA00	DDE-Steuergerat, Varianten-Codierung: Abbruch wahrend Codierdaten oder Codierprufstempel schreiben
+27AB00	DDE-Steuergerat intern (Zyklische Authentisierung): Datensatzprufung nicht in Ordnung
+27AC00	DDE-Steuergerat intern (Zyklische Authentisierung): Programmstandsprufung nicht in Ordnung
+27AF00	DDE-Steuergerat intern (MoFBrk): Beschleunigungsgefuhrte Momentenuberwachung, Ebene 2 Bremssignal nicht plausibel
+27B000	xDFC_FanCtlErrCode5: DFC fur gemeldeten Error Code 5
+27B200	Niederdruck Abgasruckfuhr-Kuhler, Plausibilitat: Kuhlerwirkungsgrad zu niedrig
+27B300	xDFC_ASModPIndVolDvtMax: Dfc for TwinTrbn observer
+27B400	xDFC_ASModPIndVolDvtMaxLP: Dfc for TwinTrbn observer
+27B500	xDFC_ASModPIndVolDvtMin: Dfc for TwinTrbn observer
+27B600	xDFC_ASModPIndVolDvtMinLP: Dfc for TwinTrbn observer
+27B700	Abgasdruck vor Turbine, Plausibilitat: Differenz gemessener zu berechnetem Abgasdruck zu hoch
+27B800	Abgasdruck vor Turbine, Plausibilitat: Differenz gemessener zu berechnetem Abgasdruck zu hoch wahrend Ladedruckregelung Niederdruckstufe
+27B900	Abgasdruck vor Turbine, Plausibilitat: Differenz gemessener zu berechnetem Abgasdruck zu niedrig
+27BA00	Abgasdruck vor Turbine, Plausibilitat: Differenz gemessener zu berechnetem Abgasdruck zu niedrig wahrend Ladedruckregelung Niederdruckstufe
+27BB00	Botschaft (Ladedrucksteller-Diagnoseruckmeldung, 0xXX): Signal(e) in Botschaft nicht gultig
+27BC00	Botschaft (Ladedrucksteller-Diagnoseruckmeldung, 0xXX): Botschaft von Ladedrucksteller ausgefallen
+27BD00	Bitserielle Datenschnittstelle BSD: Kurzschluss
+27BE00	Abgastemperaturregler, Regelabweichung: Abweichung zum Temperatursollwert zu hoch (aktuelle Stellgrosse des inneren Regelkreises am Maximalwert)
+27BF00	Abgastemperaturregler, Regelabweichung: Abweichung zum Temperatursollwert zu niedrig (aktuelle Stellgrosse des inneren Regelkreises am Minimalwert)
+27C000	Abgastemperaturregler, Regelabweichung: Abweichung zum Temperatursollwert zu hoch (aktuelle Stellgrosse des ausseren Regelkreises am Maximalwert)
+27C100	Abgastemperaturregler, Regelabweichung: Abweichung zum Temperatursollwert zu niedrig (aktuelle Stellgrosse des ausseren Regelkreises am Minimalwert)
+27C200	Partikelfiltersystem: zu haufige Motorschutzregenerationen
+27C300	Reduktionsmittel Umpumpeinheit: Diagnoseruckmeldung Fensterfehler 1
+27C400	Reduktionsmittel Umpumpeinheit: Diagnoseruckmeldung Fensterfehler 2
+27C500	Reduktionsmittel Umpumpeinheit: Diagnoseruckmeldung Fensterfehler 3
+27C600	Reduktionsmittel Umpumpeinheit: Diagnoseruckmeldung Fensterfehler 4
+27C700	Aussentemperatursensor, Plausibilitat: Aussentemperatur nicht plausibel zu den restlichen Temperatursignalen
+27C800	Ladelufttemperatursensor, Plausibilitat: Ladelufttemperatur nicht plausibel zu den restlichen Temperatursignalen
+27C900	Abgastemperatursensor nach Abgasruckfuhrkuhler, Plausibilitat: Temperatur nach Abgasruckfuhrkuhler nicht plausibel zu den restlichen Temperatursignalen
+27CA00	Abgastemperatursensor nach Niederdruck-Abgasruckfuhrkuhler, Plausibilitat: Temperatur nach Niederdruck-Abgasruckfuhrkuhler nicht plausibel zu den restlichen Temperatursignalen
+27CB00	Ansauglufttemperatursensor, Plausibilitat: Ansauglufttemperatur nicht plausibel zu den restlichen Temperatursignalen
+27CC00	Temperatursensoren, Plausibilitat: Mehrere Temperatursignale zueinander nicht plausibel
+27CD00	Reduktionsmittel Dosierventil, Ansteuerung: Plusseite Kurzschluss nach Plus
+27CE00	Reduktionsmittel Dosierventil, Ansteuerung: Plusseite Kurzschluss nach Masse
+27CF00	Reduktionsmittel Umpumpeinheit, Ansteuerung: Endstufe Ubertemperatur
+27D000	Luftmassenmesser, Bereich: obere physikalische Grenze uberschritten
+27D100	Luftmassenmesser, Bereich: untere physikalische Grenze unterschritten
+27D200	Niederdruck Abgasruckfuhrsteller Positionssensor, Bereich: obere physikalische Grenze uberschritten
+27D500	Niederdruck Abgasruckfuhrsteller Positionssensor, Bereich: untere physikalische Grenze unterschritten
+27D800	Abgasruckfuhrsteller Positionssensor, Bereich: obere physikalische Grenze uberschritten
+27D900	Abgasruckfuhrsteller Positionssensor, Bereich: untere physikalische Grenze unterschritten
+27DA00	Aussentemperatursensor, Bereich: obere physikalische Grenze uberschritten
+27DB00	Aussentemperatursensor, Bereich: untere physikalische Grenze unterschritten
+27DC00	xDFC_ExhFlpLPGovDvtMax: DFC for Governor deviation crossing max threshold
+27DD00	xDFC_ExhFlpLPGovDvtMin: DFC for Governor deviation crossing min threshold
+27DE00	xDFC_ExhFlpLPOL: No load error
+27DF00	xDFC_ExhFlpLPSCB: Short circuit to battery error
+27E000	xDFC_ExhFlpLPSCG: Short circuit to ground error
+27E100	xDFC_ExhFlpLPSRCMax: DFC for signal range check high error
+27E200	xDFC_ExhFlpLPSRCMin: DFC for signal range check low error
+27E300	Vorforderdrucksensor, Offset-Test: Offset ausserhalb des zulassigen Bereichs
+27E400	Abgastemperatursensor nach Niederdruck-Abgasruckfuhrkuhler, Bereich: obere physikalische Grenze uberschritten
+27E500	Abgastemperatursensor nach Niederdruck-Abgasruckfuhrkuhler, Bereich: untere physikalische Grenze unterschritten
+27E600	Reduktionsmittel-Passivtank Fullstandssensor, Plausibilitat: Plausibilitatsfehler
+27E700	Reduktionsmittel-Passivtank Fullstandssensor, Signal: Sensorfehler
+27E800	Reduktionsmittel-Passivtank Fullstandssensor, Signal: Sensoruberwachungsfehler
+27E900	Reduktionsmittel-Aktivtank Fullstandssensor, Plausibilitat: Plausibilitatsfehler
+27EA00	Reduktionsmittel-Aktivtank Fullstandssensor, Signal: Sensorfehler
+27EB00	Reduktionsmittel-Aktivtank Fullstandssensor, Signal: Sensoruberwachungsfehler
+27EC00	Lambdasonde: Dynamik des Sondensignals beim Last-Schub-Ubergang unplausibel (Aktualisierung von OBD-DIUMPR)
+27ED00	Abgastemperaturregler, Plausibilitat: Ansprechzeit des inneren Regelkreises zu hoch
+27EE00	Abgastemperaturregler, Plausibilitat: Ansprechzeit des ausseren Regelkreises zu hoch
+27EF00	Partikelfiltersystem: erhohte Regenerationsdauer
+27F000	Ladeluftschlauch-Uberwachung im Leerlauf: Ladeluftschlauch abgefallen
+27F100	Ladeluftschlauch-Uberwachung: Ladeluftschlauch abgefallen
+27F200	Motorschutz: Motorabschaltung bei Uberdrehzahl
+27F300	Kraftstofftemperatursensor, Plausibilitat: Temperatursignalgradient zu hoch
+27F400	Injektor Zylinder 1, Injektormengenabgleich: IMA-Programmierung fehlt
+27F500	Injektor Zylinder 5, Injektormengenabgleich: IMA-Programmierung fehlt
+27F600	Injektor Zylinder 3, Injektormengenabgleich: IMA-Programmierung fehlt
+27F700	Injektor Zylinder 6, Injektormengenabgleich: IMA-Programmierung fehlt
+27F800	Injektor Zylinder 2, Injektormengenabgleich: IMA-Programmierung fehlt
+27F900	Injektor Zylinder 4, Injektormengenabgleich: IMA-Programmierung fehlt
+27FA00	Aussentemperatursensor, Signal: Unterbrechung oder Kurzschluss nach Plus
+27FB00	Aussentemperatursensor, Signal: Kurzschluss nach Masse
+27FC00	DDE-Steuergerat intern (IVHFreeInjPlcErr): Kollision bei der Programmierung der Einspritzplatze
+27FD00	DDE-Steuergerat intern (MoCSOPErrMMRespByte): Hardware Fehler, Synchronisationsverlust vom Watchdog zur CPU
+27FE00	DDE-Steuergerat intern (MoCSOPErrRespTime): Hardware Fehler, Antwortzeitumschaltung fur den Watchdog funktioniert nicht
+27FF00	DDE-Steuergerat intern (MoCSOPErrSPI): Hardware Fehler, SPI Kommunikationsfehler wahrend des Abschaltpfadtests
+280000	DDE-Steuergerat intern (MoCSOPOSTimeOut): Hardware Fehler, Betriebssystemzeituberschreitung fur Abschaltpfadtestprozess ist uberschritten
+280100	DDE-Steuergerat intern (MoCSOPPSIniTimeOut): Hardware Fehler, keine Einspritzungen moglich
+280200	Partikelfiltersystem, Plausibilitat: Partikelfilter-Effizienz zu niedrig
+280300	Partikelfiltersystem: Regeneration unvollstandig
+280400	Abgastemperatursensor nach Niederdruck-Abgasruckfuhrkuhler, Differenz Startwert zu Referenztemperatur zu hoch
+280500	Abgasruckfuhr-Kuhler, Plausibilitat: Kuhlerwirkungsgrad zu niedrig
+280600	xDFC_UHCExtShCirErr: UHC
+280700	Reduktionsmittel-Druckleitung Heizung: Kurzschluss Heizkreis
+280800	Reduktionsmittel-Druckleitung Heizung: maximale Heizleistung zu niedrig
+280900	Reduktionsmittel-Druckleitung Heizung: maximale Heizleistung zu hoch
+280A00	xDFC_UHCPTCOpCirErr: Monitoring of Maximum Heating Power under Limit
+280B00	xDFC_UHCPTCShCirErr: Monitoring of Maximum Heating Power above Limit
+280C00	NOx-Sensor vor DeNOx-Kat, Versorgungsspannung: Versorgungsspannung am Nox-Sensor zu niedrig
+280D00	NOx-Sensor vor DeNOx-Kat, Signal NOx: NOx-Signal zu lange ungultig
+280E00	NOx-Sensor nach DeNOx-Kat, Versorgungsspannung: Versorgungsspannung am Nox-Sensor zu niedrig
+280F00	NOx-Sensor nach DeNOx-Kat, Signal NOx: NOx-Signal zu lange ungultig
+281000	NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx: Differenz gemessenes zu berechnetem NOx-Signal zu hoch
+281100	NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx: Differenz gemessenes zu berechnetem NOx-Signal zu niedrig
+281200	NOx-Sensor vor DeNOx-Kat, Plausibilitat NOx: Differenz gemessenes zu berechnetem NOx-Signal zu hoch
+281300	NOx-Sensor vor DeNOx-Kat, Plausibilitat NOx: Differenz gemessenes zu berechnetem NOx-Signal zu niedrig
+281400	Reduktionsmittel, Plausibilitat: Schlechte Reduktionsmittel Qualitat erkannt
+281500	Oxidationskatalysator, Plausibilitat: HC-Konvertierung wahrend exothermer Reaktion zu niedrig
+281600	Abgasruckfuhr-Regelung, Funktion: Maximale Zeitdauer bis Abgasruckfuhr-Regelung aktiv uberschritten
+281700	Oldruckschalter, Plausibilitat: Oldruckstatus nicht plausibel zu Motorbetriebszustand
+281800	Ladedruckregelung, Plausibilitat: Maximal zulassiger Ladedruck uberschritten
+281900	Partikelfiltersystem: Unplausibler Abgasgegedrucksprung (ResFlow-Sprung) erkannt
+281A00	Lambdasonde: unplausible Sauerstoffkonzentration (Signal durch Heizung beeinflusst)
+281B00	Lambdasonde nach Kat: unplausible Sauerstoffkonzentration (Signal durch Heizung beeinflusst)
+281C00	Lambdaregelung, Regelabweichung: Lambda zu hoch/negative Regelabweichung (im Fettbetrieb wahrend DeNOx-Kat-Regeneration)
+281D00	Lambdaregelung, Regelabweichung: Lambda zu niedrig/positive Regelabweichung (im Fettbetrieb wahrend DeNOx-Kat-Regeneration)
+281E00	Lambdaregelung, Plausibilitat: Einregeldauer nach Regelungsbeginn zu lang (instabile Lambdavorsteuerung)
+281F00	xDFC_NSCLamBinDynMax: Lambda signal error during new lean mode (Lambda is still rich Down Stream of NSC)
+282000	xDFC_NSCLamBinSlpMax: Lambda signal error at the start of Rich Mode operation (Lambda is rich immediately Down Stream of NSC)
+282100	xDFC_NSCLamBinStkRMMin: Lambda signal error at the end of Rich Mode Operation (Lambda is still lean Down Stream of NSC)
+282200	xDFC_NSCLamDynNSCDsNegMax: Fault check Path for the derivative lambda value downstream NSC
+282300	xDFC_NSCLamDynNSCDsPosMin: Fault check Path for the derivative lambda value downstream NSC
+282400	xDFC_NSCLamDynTrbnDsNegMax: Fault check Path for the derivative lambda value upstream NSC
+282500	xDFC_NSCLamDynTrbnDsPosMin: Fault check Path for the derivative lambda value upstream NSC
+282600	xDFC_NSCNOxDyn: Fault check Path for the dynamic NOx signal
+282700	xDFC_NSCNOxSlipMax: Fault check Path for the NSC NOx slip
+282800	xDFC_NSCNOxStkRM: Fault check Path for the static NOx signal during rich-mixture operation
+282900	NOx-Speicherkat, Plausibilitat: NOx Regenerationswirkungsgrad zu niedrig
+282A00	NOx Speicherkat, Plausibilitat: NSC-Speicherfahigkeit zu niedrig (Reduktionsmittelschlupf zu hoch)
+282B00	Abgasruckfuhrraten-Regelung, Regelabweichung: Abgasruckfuhrrate zu niedrig/positive Regelabweichung
+282C00	Abgasruckfuhrraten-Regelung, Regelabweichung: Abgasruckfuhrrate zu hoch/negative Regelabweichung
+282D00	Lambdasonde, Ansteuerung Heizung: Kurzschluss nach Plus
+282E00	Lambdasonde nach Kat, Ansteuerung Heizung: Kurzschluss nach Plus
+282F00	Lambdasonde, Ansteuerung Heizung: Kurzschluss nach Masse
+283000	Lambdasonde nach Kat, Ansteuerung Heizung: Kurzschluss nach Masse
+283100	Lambdasonde, Ansteuerung Heizung: Endstufe Ubertemperatur
+283200	Lambdasonde nach Kat, Ansteuerung Heizung: Endstufe Ubertemperatur
+283300	Lambdasonde, Ansteuerung Heizung: Unterbrechung
+283400	Lambdasonde nach Kat, Ansteuerung Heizung: Unterbrechung
+283500	Lambdasonde, Heizung: Temperatur zu hoch
+283600	Lambdasonde nach Kat, Heizung: Temperatur zu hoch
+283700	Lambdasonde, Heizung: Temperatur zu niedrig
+283800	Lambdasonde nach Kat, Heizung: Temperatur zu niedrig
+283900	Mengenregelventil, Ansteuerung: Endstufe Ubertemperatur
+283A00	Raildruckregelventil, Ansteuerung: Endstufe Ubertemperatur
+283B00	xDFC_NSCChar: Diagnostic fault check for characteristic of NSC
+283C00	Kuhlmitteltemperatursensor, Signal: CAN Wert nicht plausibel
+283D00	xDFC_EnhSRCMaxT4ExhTMon: Diagnostic Fault Check for enhanced SRC-Max of Fourth exhaust gas temperature
+283E00	xDFC_EnhSRCMaxT5ExhTMon: Diagnostic Fault Check for enhanced SRC-Max of fifth exhaust gas temperature
+283F00	xDFC_EnhSRCMaxT6ExhTMon: Diagnostic Fault Check for enhanced SRC-Max of sixth exhaust gas temperature
+284000	xDFC_EnhSRCMinT4ExhTMon: Diagnostic Fault Check for enhanced SRC-Min of Fourth exhaust gas temperature
+284100	xDFC_EnhSRCMinT5ExhTMon: Diagnostic Fault Check for enhanced SRC-Min of fifth exhaust gas temperature
+284200	xDFC_EnhSRCMinT6ExhTMon: Diagnostic Fault Check for enhanced SRC-Min of sixth exhaust gas temperature
+284300	Abgastemperatursensor vor Kat, Plausibilitat: Abgastemperatur vor Kat nicht plausibel zu den restlichen Abgastemperatursignalen
+284400	Abgastemperatursensor vor Partikelfilter, Plausibilitat: Abgastemperatur vor Partikelfilter nicht plausibel zu den restlichen Abgastemperatursignalen
+284500	Abgastemperatursensor vor SCR-Kat, Plausibilitat: Abgastemperatur vor SCR-Kat nicht plausibel zu den restlichen Abgastemperatursignalen
+284600	Abgastemperatursensor 4, Plausibilitat: Abgastemperatur 4 nicht plausibel zu den restlichen Abgastemperatursignalen
+284700	Abgastemperatursensor 5, Plausibilitat: Abgastemperatur 5 nicht plausibel zu den restlichen Abgastemperatursignalen
+284800	Abgastemperatursensor 6, Plausibilitat: Abgastemperatur 6 nicht plausibel zu den restlichen Abgastemperatursignalen
+284900	Abgastemperatursensoren, Plausibilitat: Mehrere Abgastemperatursignale zueinander nicht plausibel
+284A00	Abgastemperatursensor 4, Plausibilitat: Differenz gemessene zu berechneter Abgastemperatur 4 zu hoch
+284B00	Abgastemperatursensor 5, Plausibilitat: Differenz gemessene zu berechneter Abgastemperatur 5 zu hoch
+284C00	Abgastemperatursensor 6, Plausibilitat: Differenz gemessene zu berechneter Abgastemperatur 6 zu hoch
+284D00	Lambdasonde, Signal Nernstspannung: Unterbrechung
+284E00	Lambdasonde nach Kat, Signal Nernstspannung: Unterbrechung
+284F00	Lambdasonde, Signal Pumpstrom: Unterbrechung
+285000	Lambdasonde nach Kat, Signal Pumpstrom: Unterbrechung
+285100	Lambdasonde, Signal virtuelle Masse: Unterbrechung
+285200	Lambdasonde nach Kat, Signal virtuelle Masse: Unterbrechung
+285300	Lambdasonde: Signalspannung zu hoch oder Signal Abgleichstrom Unterbrechung
+285400	Lambdasonde nach Kat: Signalspannung zu hoch oder Signal Abgleichstrom Unterbrechung
+285500	Lambdasonde: Signalspannung zu niedrig
+285600	Lambdasonde nach Kat: Signalspannung zu niedrig
+285700	DDE-Steuergerat intern (LSU SPI): Spannungsversorgung am SPI Chip zu niedrig (Lambda-Signalauswertung)
+285800	DDE-Steuergerat intern (LSU nach Kat SPI): Spannungsversorgung am SPI Chip zu niedrig (Lambda-Signalauswertung)
+285900	Lambdasonde, Signal Pumpstrom, Nernstspannung oder virtuelle Masse: Kurzschluss nach Plus
+285A00	Lambdasonde nach Kat, Signal Pumpstrom, Nernstspannung oder virtuelle Masse: Kurzschluss nach Plus
+285B00	Lambdasonde, Signal Pumpstrom, Nernstspannung oder virtuelle Masse: Kurzschluss nach Masse
+285C00	Lambdasonde nach Kat, Signal Pumpstrom, Nernstspannung oder virtuelle Masse: Kurzschluss nach Masse
+285D00	DDE-Steuergerat intern (MoFDCS): Kontinuierliche Momentenuberwachung, MSR-Begrenzung nur in Ebene 2 aktiv und in Ebene 1 inaktiv
+285E00	DDE-Steuergerat intern (MoFVSS): Beschleunigungsgefuhrte Momentenuberwachung, Ebene 2 Fahrgeschwindigkeitssignal nicht plausibel
+285F00	Ladedruckunterstutzter Regelklappensteller, Ansteuerung: Unterbrechung
+286000	Ladedruckunterstutzter Regelklappensteller, Ansteuerung: Endstufe Ubertemperatur
+286100	Ladedruckunterstutzter Regelklappensteller, Ansteuerung: Kurzschluss nach Plus
+286200	Ladedruckunterstutzter Regelklappensteller, Ansteuerung: Kurzschluss nach Masse
+286300	DDE-Steuergerat intern (IVDiaChp): Injektoren Bank 1, Fehler im Ansteuerbaustein
+286400	Lambdasonden, Plausibilitat: Differenz der Sauerstoffkonzentrationen zwischen Lambdasonde und Lambdasonde nach Kat zu hoch
+286500	Lambdasonde: Dynamik des Sondensignals unplausibel
+286600	Lambdasonde nach Kat: Dynamik des Sondensignals unplausibel
+286700	Lambdasonde: Dynamik des Sondensignals beim Last-Schub-Ubergang unplausibel (Aktualisierung von OBD-DIUMPR)
+286800	Lambdasonde nach Kat: Dynamik des Sondensignals beim Last-Schub-Ubergang unplausibel (Aktualisierung von OBD-DIUMPR)
+286900	DDE-Steuergerat intern (LSU Kalibrierung): Offset der Lambda-Signalauswertung zu hoch (Nullpunktkorrektur)
+286A00	DDE-Steuergerat intern (LSU nach Kat Kalibrierung): Offset der Lambda-Signalauswertung zu hoch (Nullpunktkorrektur)
+286B00	DDE-Steuergerat intern (LSU Kalibrierung): Offset der Lambda-Signalauswertung zu niedrig (Nullpunktkorrektur)
+286C00	DDE-Steuergerat intern (LSU nach Kat Kalibrierung): Offset der Lambda-Signalauswertung zu niedrig (Nullpunktkorrektur)
+286D00	Lambdasonde: Sauerstoffkonzentration unplausibel hoch (bei Volllast)
+286E00	Lambdasonde nach Kat: Sauerstoffkonzentration unplausibel hoch (bei Volllast)
+286F00	Lambdasonde: Sauerstoffkonzentration unplausibel hoch (im Schubbetrieb)
+287000	Lambdasonde nach Kat: Sauerstoffkonzentration unplausibel hoch (im Schubbetrieb)
+287100	Lambdasonde: Sauerstoffkonzentration unplausibel hoch (bei Teillast)
+287200	Lambdasonde nach Kat: Sauerstoffkonzentration unplausibel hoch (bei Teillast)
+287300	Lambdasonde: Sauerstoffkonzentration unplausibel niedrig (bei Volllast)
+287400	Lambdasonde nach Kat: Sauerstoffkonzentration unplausibel niedrig (bei Volllast)
+287500	Lambdasonde: Sauerstoffkonzentration unplausibel niedrig (im Schubbetrieb)
+287600	Lambdasonde nach Kat: Sauerstoffkonzentration unplausibel niedrig (im Schubbetrieb)
+287700	Lambdasonde: Sauerstoffkonzentration unplausibel niedrig (bei Teillast)
+287800	Lambdasonde nach Kat: Sauerstoffkonzentration unplausibel niedrig (bei Teillast)
+287900	Lambdasonde, Druckkompensation: Kompensationsfaktor zu hoch
+287A00	Lambdasonde nach Kat, Druckkompensation: Kompensationsfaktor zu hoch
+287B00	Lambdasonde, Druckkompensation: Kompensationsfaktor zu niedrig
+287C00	Lambdasonde nach Kat, Druckkompensation: Kompensationsfaktor zu niedrig
+287D00	DDE-Steuergerat intern (LSU Referenzwiderstand): Referenzwiderstand zu hoch (Lambda-Temperaturauswertung)
+287E00	DDE-Steuergerat intern (LSU nach Kat Referenzwiderstand): Referenzwiderstand zu hoch (Lambda-Temperaturauswertung)
+287F00	DDE-Steuergerat intern (LSU Referenzwiderstand): Referenzwiderstand zu niedrig (Lambda-Temperaturauswertung)
+288000	DDE-Steuergerat intern (LSU nach Kat Referenzwiderstand): Referenzwiderstand zu niedrig (Lambda-Temperaturauswertung)
+288100	Lambdasonde, Temperaturkompensation: Kompensationsfaktor zu hoch
+288200	Lambdasonde nach Kat, Temperaturkompensation: Kompensationsfaktor zu hoch
+288300	Lambdasonde, Temperaturkompensation: Kompensationsfaktor zu niedrig
+288400	Lambdasonde nach Kat, Temperaturkompensation: Kompensationsfaktor zu niedrig
+288500	Lambdasonde, Nebenschlusserkennung: Pumpstrom bei kalter Sonde zu niedrig
+288600	Lambdasonde nach Kat, Nebenschlusserkennung: Pumpstrom bei kalter Sonde zu niedrig
+288700	Kupplungsschalter, Plausibilitat: Kupplungssignale Triebstrang offen und leichte Betatigung zueinander nicht plausibel
+288800	Powermanagement (Layer_AEPBATTDEF): Batterie auf Transport geschadigt
+288900	Powermanagement (Layer_AEPBATTENTL): Batterie auf Transport entladen
+288A00	Powermanagement (Layer_AEPBNS): Batterieloser Betrieb
+288B00	Powermanagement, Ruhestromuberwachung (Layer_AEPRUHVERL): Ruhestromverletzung
+288C00	Powermanagement, Batterieuberwachung (Layer_AEPTIEFENTL): Tiefentladung
+288D00	Powermanagement (Layer_AEPUESPG): Uberspannung
+288E00	Powermanagement (Layer_AEPUSPG): Unterspannung
+288F00	Powermanagement (Layer_AEPVERBRED): Verbraucherreduzierung
+289000	Intelligenter Batteriesensor (Layer_IBSELIN): Kommunikation erweitertes IBS Protokoll gestort
+289100	Intelligenter Batteriesensor (Layer_IBSI): interne Strommessung defekt
+289200	Intelligenter Batteriesensor (Layer_IBSSYS): Systemfehler
+289300	Intelligenter Batteriesensor (Layer_IBST): interne Temperaturmessung defekt
+289400	Intelligenter Batteriesensor (Layer_IBSU): interne Spannungsmessung defekt
+289500	Intelligenter Batteriesensor (Layer_IBSWK30): Kl. 15 Wake-up-Leitung Kurzschluss nach Plus
+289600	Intelligenter Batteriesensor (Layer_IBSWK31): Kl. 15 Wake-up-Leitung Kurzschluss nach Masse
+289700	Intelligenter Batteriesensor (Layer_IBSWOP): Kl. 15 Wake-up-Leitung Unterbrechung
+289800	Motorprozessgrossen: Abweichung zu hoch
+289900	Nullgangstellung, Abgleich: Position noch nicht mit Diagnose angelernt
+289A00	Starter-Generator im Riemen (Layer_SGREL): elektronische Bruckenschaltung defekt
+289B00	Starter-Generator im Riemen (Layer_SGRKl50MSA): keine Ansteuerung der Kl. 50 MSA
+289C00	Starter-Generator im Riemen (Layer_SGRMECH): mechanischer Fehler
+289D00	Starter-Generator im Riemen (Layer_SGRMSA): FI_SGRMSA
+289E00	Starter-Generator im Riemen (Layer_SGRSTABB): Startabbruch
+289F00	Starter-Generator im Riemen (Layer_SGRTEMP): Ubertemperatur
+28A000	Starter-Generator im Riemen (Layer_SGRUEBVOLT): Uberspannung
+28A100	Starter-Generator im Riemen (Layer_SGRUVOLT): Unterspannung
+28A200	Drehzahlbegrenzung bei stehendem Fahrzeug: Leerlaufdrehzahl zu lange zu hoch
+28A300	Diagnosemaster Test, I14229_ROE_TxFailed: Erkennung Senden von ResponseOnEvent fehlgeschlagen
+28A400	DDE-Steuergerat intern (IVPSplyStopDCDC_0): DC/DC-Wandler Bank 1 kann nicht abgeschaltet werden
+28A500	DDE-Steuergerat intern (IVPSplyStopDCDC_1): DC/DC-Wandler Bank 2 kann nicht abgeschaltet werden
+28A600	DDE-Steuergerat intern (LSU SPI): unplausible Werte im SPI Chip (Lambda-Signalauswertung)
+28A700	DDE-Steuergerat intern (LSU nach Kat SPI): unplausible Werte im SPI Chip (Lambda-Signalauswertung)
+28A800	xDFC_NSCSDet: Fault check Path for the NSC Sulphur Over Load Detection
+28AF00	Niederdruck-Abgasruckfuhr-Regelung: Soll-Position Niederdruck Abgasruckfuhrventil zu stark begrenzt
+28B000	Luftsystem, Luft- zu AGR-Massenstrom Plausibilitat: gemessene Luftmasse im Vergleich zu berechneter Luftmasse zu niedrig
+28B100	Luftsystem, Luft- zu AGR-Massenstrom Plausibilitat: gemessene Luftmasse im Vergleich zu berechneter Luftmasse zu hoch
+28B200	Intelligenter Batteriesensor, Diagnoseruckmeldung: Fehler Kommunikation (von DDE zum LIN-Teilnehmer)
+28B300	Botschaft (CHGCOND_ST_IBS_LIN, 0xA, LIN): Botschaft von IBS (Intelligenter Batteriesensor) ausgefallen
+28B400	Botschaft (DT_RD_IBS_LIN, 0xF, LIN): Botschaft von IBS (Intelligenter Batteriesensor) ausgefallen
+28B500	Botschaft (ERR_ST_IBS_LIN, 0xB, LIN): Botschaft von IBS (Intelligenter Batteriesensor) ausgefallen
+28B600	Botschaft (SFY_STOR_RSACC_IBS_LIN, 0x10, LIN): Botschaft von IBS (Intelligenter Batteriesensor) ausgefallen
+28B700	Botschaft (Status_Messung_IBS_LIN, 0x11, LIN): Botschaft von IBS (Intelligenter Batteriesensor) ausgefallen
+28B800	Botschaft (VL_IBS_LIN, 0x9, LIN): Botschaft von IBS (Intelligenter Batteriesensor) ausgefallen
+28B900	Intelligenter Batteriesensor, Diagnoseruckmeldung: Knotenfehler aktiv
+28BA00	Intelligenter Batteriesensor, Diagnoseruckmeldung: Knotenfehler Statusanderung
+28BB00	Starter-Generator im Riemen, Diagnoseruckmeldung: Rotor blockiert
+28BC00	Starter-Generator im Riemen, Diagnoseruckmeldung: Fehler Kommunikation (von DDE zum LIN-Teilnehmer)
+28BD00	Starter-Generator im Riemen, Diagnoseruckmeldung: elektronische Bruckenschaltung defekt
+28BE00	Starter-Generator im Riemen, Diagnoseruckmeldung: Fehler Erregerstrom
+28BF00	Starter-Generator im Riemen, Diagnoseruckmeldung: durch Lastabwurf hervorgerufene Uberspannung
+28C000	Botschaft (MB_LIN_STATE, 0x2D, LIN): Botschaft von Starter-Generator im Riemen SGR ausgefallen
+28C100	Starter-Generator im Riemen, Diagnoseruckmeldung: Fehler beim Entmagnetisierungsvorgang
+28C200	Starter-Generator im Riemen, Diagnoseruckmeldung: Ubertemperatur
+28C300	Starter-Generator im Riemen, Diagnoseruckmeldung: Uberspannung
+28C400	Starter-Generator im Riemen, Diagnoseruckmeldung: Fehler Positionssensor
+28C500	Starter-Generator im Riemen, Diagnoseruckmeldung: Startabbruch
+28C600	Starter-Generator im Riemen, Diagnoseruckmeldung: Fehlerstatus fur die gesamten Maschinenzustande
+28C700	Starter-Generator im Riemen, Diagnoseruckmeldung: keine Kommunikation
+28C800	Starter-Generator im Riemen, Diagnoseruckmeldung: Unterspannung
+28C900	Botschaft (ST_AKKS_LIN, 0x33, LIN): Botschaft von Aktive-Kuhlluftklappe ausgefallen
+28CA00	Versorgungsspannung: Fehlererkennungen teilweise durch Uberspannung deaktiviert
+28CB00	Versorgungsspannung: Fehlererkennungen teilweise durch Unterspannung deaktiviert
+28CC00	LIN Bus, Kommunikation: Steuergerat hat sich vom Bus abgeschaltet (Bus off)
+28CD00	LIN Bus, Kommunikation: keine Botschaften von Aktive-Kuhlluftklappe empfangen
+28CE00	LIN Bus, Kommunikation: keine Botschaften von Gluhsteuergerat GSG empfangen
+28CF00	LIN Bus, Kommunikation: keine Botschaften von IBS (Intelligenter Batteriesensor) empfangen
+28D000	LIN Bus, Kommunikation: keine Botschaften von Starter-Generator im Riemen SGR empfangen
+28D100	Oxidationskatalysator, Plausibilitat: HC-Konvertierung wahrend exothermer Reaktion zu niedrig
+28D400	Lambdasonde: Versorgungsspannung zu niedrig
+28D500	Lambdasonde nach Kat: Versorgungsspannung zu niedrig
+28D600	Luftmassenmesser : Signal Unterbrechung oder Kurzschluss nach Plus/Masse
+28D700	Motorentluftungsheizung, Ansteuerung: Unterbrechung
+28D800	Motorentluftungsheizung, Ansteuerung: Endstufe Ubertemperatur
+28D900	Motorentluftungsheizung, Ansteuerung: Kurzschluss nach Plus
+28DA00	Motorentluftungsheizung, Ansteuerung: Kurzschluss nach Masse
+28DB00	Drehzahlsensor Getriebe, Signal: kein Signal
+28DC00	Drehzahlsensor Getriebe, Signal: Signal fehlerhaft
+28DD00	Drehzahlsensor Getriebe, Plausibilitat: maximale Drehzahl uberschritten
+28DE00	Abgasdrucksensor vor Turbine, Plausibilitat: Abgasdruck vor Turbine dynamisch nicht plausibel
+28DF00	Abgastemperatursensor nach Niederdruck-Abgasruckfuhrkuhler, Bereich: obere physikalische Grenze uberschritten
+28E000	Abgastemperatursensor nach Niederdruck-Abgasruckfuhrkuhler, Bereich: untere physikalische Grenze unterschritten
+28E100	Abgastemperatursensor vor Kat, Plausibilitat: Differenz gemessene zu simulierter Abgastemperatur vor Kat zu hoch
+28E200	Abgastemperatursensor vor Katalysator, Signal: Unterbrechung oder Kurzschluss nach Plus
+28E300	Abgastemperatursensor vor Katalysator, Signal: Kurzschluss nach Masse
+28E400	Elektrolufter, Plausibilitat: Lufter antwortet nicht auf Testanfrage
+28E500	Elektrolufter, Plausibilitat: Lufterfehler mit Funktionseinschrankung (Lufter blockiert oder elektrisch defekt)
+28E600	Elektrolufter, Plausibilitat: Lufter defekt (kein Lufterbetrieb moglich)
+28E700	NOx-Sensor nach DeNOx-Kat, Signal binares Lambda: Kurzschluss nach Plus
+28E800	NOx-Sensor nach DeNOx-Kat, Signal binares Lambda: Kurzschluss nach Masse
+28E900	NOx-Sensor nach DeNOx-Kat, Signal lineares Lambda: Kurzschluss nach Plus
+28EA00	NOx-Sensor nach DeNOx-Kat, Signal lineares Lambda: Kurzschluss nach Masse
+28EB00	NOx-Sensor vor DeNOx-Kat, Plausibilitat: NOx-Signal dynamisch zu langsam bei Zug-Schub-Ubergang
+28EC00	Abgasdrucksensor vor Turbine, Plausibilitat: Abgasdruck vor Turbine nicht plausibel zu Umgebungsdruck im Nachlauf
+28ED00	Ladedrucksensor, Plausibilitat: Ladedruck nicht plausibel zu Abgasdruck vor Turbine im Nachlauf
+28EE00	NOx-Sensor vor DeNOx-Kat, Plausibilitat NOx: NOx-Signal Offset Lernwert zu hoch
+28EF00	NOx-Sensor vor DeNOx-Kat, Plausibilitat NOx: NOx-Signal Offset Lernwert zu niedrig
+28F000	NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx: NOx-Signal Offset Lernwert zu hoch
+28F100	NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx: NOx-Signal Offset Lernwert zu niedrig
+28F200	Kupplung, Plausibilitat (Layer_CLTPRTS1): ubertragbares Moment zu niedrig, Kupplung leicht geschadigt
+28F300	Kupplung, Plausibilitat (Layer_CLTPRTS2): ubertragbares Moment zu niedrig, Kupplung geschadigt
+28F400	Kupplung, Plausibilitat (Layer_CLTPRTS3): ubertragbares Moment zu niedrig, Kupplung stark geschadigt
+28F500	DDE-Steuergerat intern (MoCSOPErrNoChk): Hardware Fehler, Abschaltpfadtest oder Injektoransteuerung nicht plausibel
+28F600	DDE-Steuergerat intern (MoFTraDXCCpl): Beschleunigungsgefuhrte Momentenuberwachung, Allrad Erkennung im EEPROM fehlerhaft
+28F700	DDE-Steuergerat intern (MoFTraTypVehCpl): Beschleunigungsgefuhrte Momentenuberwachung, Fahrzeugtyp Erkennung im EEPROM fehlerhaft
+28F800	DDE-Steuergerat intern (CAN-Bus): CAN-Controller defekt
+28F900	DDE-Steuergerat intern (FlexRay): FlexRay-Controller defekt
+28FA00	Olniveausensor, Signal: elektrisch defekt
+28FB00	Olniveausensor, Plausibilitat: Olniveau
+28FC00	Olniveausensor, Plausibilitat: Oltemperatur
+28FD00	Oltemperatursensor, Signal: elektrisch defekt
+28FE00	Oltemperatursensor, Plausibilitat: Oltemperatur
+28FF00	Olzustandssensor, Signal: Olniveau defekt
+290000	Olzustandssensor, Plausibilitat: Olniveau
+290100	Olzustandssensor, Signal: Olqualitat defekt
+290200	Olzustandssensor, Plausibilitat: Olqualitat
+290300	Olzustandssensor, Signal: Oltemperatur defekt
+290400	Olzustandssensor, Plausibilitat: Oltemperatur
+290500	Klemme 15.3, Signal: Kurzschluss nach Plus (Status Klemme 15.3 ein wahrend Klemme 15 aus)
+290600	Klemme 15.3, Signal: Unterbrechung oder Kurzschluss nach Masse (Status Klemme 15.3 aus wahrend Klemme 15 ein)
+290700	Drehzahlsensor Getriebe, Plausibilitat: Differenz zu Motordrehzahl zu hoch
+290800	Raildruckregelungsmodus, Plausibilitat: Unerwunschte Umschaltung von CPC (gekoppelte Druck/Mengen-Regelung) auf Mengenregelung erkannt
+290900	Luftsystem, Luft- zu AGR-Massenstrom Plausibilitat: gemessene Luftmasse im Vergleich zu berechneter Luftmasse zu hoch
+290A00	Luftsystem, Luft- zu AGR-Massenstrom Plausibilitat: gemessene Luftmasse im Vergleich zu berechneter Luftmasse zu hoch und hohe Ladedruckabweichung
+290B00	Luftsystem, Luft- zu AGR-Massenstrom Plausibilitat: gemessene Luftmasse im Vergleich zu berechneter Luftmasse zu niedrig
+290C00	Luftsystem, Luft- zu AGR-Massenstrom Plausibilitat: gemessene Luftmasse im Vergleich zu berechneter Luftmasse zu niedrig und hohe Ladedruckabweichung
+290D00	Olzustandssensor: keine Kommunikation uber BSD-Schnittstelle
+290E00	DDE-Steuergerat intern (MonUMaxSupply2): DDE interne Spannung zu hoch
+290F00	DDE-Steuergerat intern (MonUMinSupply2): DDE interne Spannung zu niedrig
+291000	DFC_BcuEcuBatt: Fehler bei sekundarer Batterie
+291100	DFC_BcuEcuComErr: Fehler Kommunikation
+291200	DFC_BcuEcuEmMod: Ladebetriebsunterbrechung durch z.B. Ubertemperatur(emergency mode)
+291300	DFC_BcuEcuLdErr: Kein Ladebetrieb moglich
+291400	DFC_BcuEcuLinFrmStEnergBn2: LIN Timeout Fehlerpfad fur Botschaft ST_ENERG_GEN_BN2_LIN
+291500	DFC_BcuEcuMonWr: Sensierungsfehler, Leitungsfehler(monitoring wire)
+291600	DFC_BcuEcuSepWr: Fehler des Trennelementes oder Leitungsfehler(separating, element wire)
+291700	DFC_BcuEcuStBn2: Fehler auf der zweiten Spannungsebene
+291800	DFC_InmLINNodeBCUAbsnt: Storage of fault in LIN slave node BCU
+291900	Starter-Generator im Riemen, Diagnoseruckmeldung: keine Ansteuerung der Kl50 MSA
+291A00	Starter-Generator im Riemen, Diagnoseruckmeldung: Hochtemperaturabregelung aktiv
+291B00	Starter-Generator im Riemen, Diagnoseruckmeldung: Start Stop Warnung
+291C00	Starter-Generator im Riemen, Diagnoseruckmeldung: Anlasser Timeout
+291D00	Ladedrucksteller (VNT): Ladedrucksteller elektrisch oder mechanisch defekt oder Ubertemperatur
+291E00	Ladedrucksteller (VNT): Positionssensor im Ladedrucksteller defekt
+291F00	Ladedrucksteller (VNT), Ansteuerung: Ansteuersignal Ladedrucksteller unplausibel
+292000	Ladedrucksteller (VNT): Ubertemperaturerkennung im Ladedrucksteller
+292100	Ladedrucksteller (VNT): Ladedrucksteller elektrisch oder mechanisch defekt oder Ubertemperatur
+292200	Ladedrucksteller (VNT): Positionssensor im Ladedrucksteller defekt oder Unterspannung
+292300	Ladedrucksteller (VNT), Ansteuerung: Ansteuersignal Ladedrucksteller unplausibel
+292400	Ladedrucksteller (VNT): Ubertemperaturerkennung im Ladedrucksteller
+292500	Ladedrucksteller (VNT), Statusleitung: Unterbrechung oder Kurzschluss nach Plus
+292600	Ladedrucksteller (VNT), Statusleitung: Kurzschluss nach Masse oder Signal fehlerhaft
+292700	Reduktionsmittel-Aktivtank Fullstand: Aktivtank ist leer
+292800	Reduktionsmittel-Passivtank Fullstandssensor, Plausibilitat: kontinuierlich gemessener Fullstandswert zu berechnetem Wert nicht plausibel
+292900	Reduktionsmittel-Aktivtank Forderbecher Heizung: Kurzschluss Heizkreis
+292A00	Reduktionsmittel-Aktivtank Heizung: Kurzschluss Heizkreis
+292B00	Reduktionsmittel-Aktivtank Temperatursensor, Signal: DFC_UTnkTVDOffsetChk
+292C00	Reduktionsmittel-Aktivtank Temperatursensor, Plausibilitat: DFC_UTnkTVDPlausChk
+292D00	Kraftstoff-Fullstandssensor 1, Bereich: obere physikalische Grenze uberschritten
+292E00	Kraftstoff-Fullstandssensor 1, Bereich: untere physikalische Grenze unterschritten
+292F00	Kraftstoff-Fullstandssensor 2, Bereich: obere physikalische Grenze uberschritten
+293000	Kraftstoff-Fullstandssensor 2, Bereich: untere physikalische Grenze unterschritten
+293100	Starter-Generator im Riemen, Ansteuerung: Unterbrechung
+293200	Starter-Generator im Riemen, Ansteuerung: Endstufe Ubertemperatur
+293300	Starter-Generator im Riemen, Ansteuerung: Kurzschluss nach Plus
+293400	Starter-Generator im Riemen, Ansteuerung: Kurzschluss nach Masse
+293500	Reduktionsmittel-Heizungsrelais, Ansteuerung: Unterbrechung
+293600	Reduktionsmittel-Heizungsrelais, Ansteuerung: Endstufe Ubertemperatur
+293700	Reduktionsmittel-Heizungsrelais, Ansteuerung: Kurzschluss nach Plus
+293800	Reduktionsmittel-Heizungsrelais, Ansteuerung: Kurzschluss nach Masse
+293900	Reduktionsmittel-Druckleitung Heizung: Unterbrechung Heizkreis
+293A00	Reduktionsmittel-Druckleitung Heizung: maximale Heizleistung zu hoch
+293B00	xDFC_UHCPLPTCShCirErr: Monitoring of Maximum Heating Power above Limit
+293C00	Reduktionsmittel-Aktivtank Forderbecher Heizung: Unterbrechung Heizkreis
+293D00	Reduktionsmittel-Aktivtank Forderbecher Heizung: maximale Heizleistung zu niedrig
+293E00	Reduktionsmittel-Aktivtank Forderbecher Heizung: maximale Heizleistung zu hoch
+293F00	Reduktionsmittel-Aktivtank Heizung: Unterbrechung Heizkreis
+294000	Reduktionsmittel-Aktivtank Heizung: maximale Heizleistung zu niedrig
+294100	Reduktionsmittel-Aktivtank Heizung: maximale Heizleistung zu hoch
+294200	Reduktionsmittel-Aktivtank Forderbecher Heizung, Ansteuerung: Unterbrechung
+294300	Reduktionsmittel-Aktivtank Forderbecher Heizung, Ansteuerung: Kurzschluss nach Plus
+294400	Reduktionsmittel-Aktivtank Forderbecher Heizung, Ansteuerung: Kurzschluss nach Masse
+294500	Reduktionsmittel-Aktivtank Forderbecher Heizungsdiagnose, Signal: Kurzschluss nach Plus
+294600	Reduktionsmittel-Aktivtank Forderbecher Heizungsdiagnose, Signal: Unterbrechung oder Kurzschluss nach Masse
+294700	Starter-Generator im Riemen (Layer_SGRDCDC): DCDC
+294800	Starter-Generator im Riemen (Layer_SGRHTABREG): HTABREG
+294900	Starter-Generator im Riemen (Layer_SGRLINTMOUT): LINTMOUT
+294A00	NOx-Sensor vor DeNOx-Kat, Plausibilitat: The DFC for updating DIUMPR
+294B00	NOx-Sensor vor DeNOx-Kat, Plausibilitat Heizung: Sensortemperatur nach Aufheizphase zu niedrig
+294C00	NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx: korrigiertes NOx-Signal Offset zu hoch
+294D00	NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx: korrigiertes NOx-Signal Offset zu niedrig
+294E00	NOx-Sensor nach DeNOx-Kat, Plausibilitat Heizung: Sensortemperatur nach Aufheizphase zu niedrig
+294F00	NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx: mittlere NOx-Konzentration nicht plausibel zu NOx-Signal vor DeNOx-Kat bei Lastwechsel
+295000	NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx: erforderliche NOx-Signalanderung nicht plausibel zu NOx-Signal vor DeNOx-Kat bei Lastwechsel
+295100	DFC_TECUSPIErr: SPI Error ECU temperature sensor (LM71)
+295200	Reduktionsmittel Forderpumpe: Aufwarmphase nicht erfolgreich abgeschlossen
+295300	Reduktionsmittel Druckregelung, Plausibilitat: Reduktionsmitteldruck zu hoch
+295400	Reduktionsmittel Dosierung, Freigabe: Abgastemperatursensor vor SCR-Kat und nach Kat ausgefallen
+295500	Reduktionsmittel Forderpumpe: Pumpenmotordrehzahl unplausibel
+295600	Reduktionsmittel Forderpumpe: Aufwarmphase dauert zu lang
+295700	Reduktionsmittel Umpumpeinheit: DFC_UPmpReFlNDvt
+295800	Reduktionsmittel Tankfullstand: Maximal erlaubte Restreichweite wahrend Abstellszenario (Tankfullstand zu niedrig) erreicht
+295900	Ladedrucksteller: Ladedrucksteller elektrisch oder mechanisch defekt oder Ubertemperatur
+295A00	Ladedrucksteller: Positionssensor im Ladedrucksteller defekt
+295B00	Ladedrucksteller, Ansteuerung: Ansteuersignal Ladedrucksteller unplausibel
+295C00	Ladedrucksteller: Ubertemperaturerkennung im Ladedrucksteller
+295D00	Kraftstoff-Fullstandssensor 1, Signal: Kurzschluss nach Plus
+295E00	Kraftstoff-Fullstandssensor 1, Signal: Unterbrechung oder Kurzschluss nach Masse
+295F00	Kraftstoff-Fullstandssensor 2, Signal: Kurzschluss nach Plus
+296000	Kraftstoff-Fullstandssensor 2, Signal: Unterbrechung oder Kurzschluss nach Masse
+296100	Abgastemperatursensor vor Katalysator, Plausibilitat: Differenz gemessene zu berechneter Abgastemperatur zu hoch
+296200	Manipulationsschutz SWT: Drehzahlbegrenzung Stufe 1
+296300	Manipulationsschutz SWT: Drehzahlbegrenzung Stufe 2
+296400	Manipulationsschutz SWT: Geschwindigkeitsbegrenzung
+296500	Ladedrucksteller: Ladedrucksteller defekt nahe geschlossener Position
+296600	Ladedrucksteller: Ladedrucksteller defekt nahe offener Position
+296700	DDE-Steuergerat intern (AvlWmom): FlexRay-Sendesignal fehlerhaft berechnet
+296800	DDE-Steuergerat intern (DiffGear): FlexRay-Sendesignal fehlerhaft berechnet
+296900	DDE-Steuergerat intern (GbxFrc): FlexRay-Sendesignal fehlerhaft berechnet
+296A00	DDE-Steuergerat intern (PtSumCootd): FlexRay-Sendesignal fehlerhaft berechnet
+296B00	DDE-Steuergerat intern (PtSumIls): FlexRay-Sendesignal fehlerhaft berechnet
+296C00	DDE-Steuergerat intern (StDrvVeh): FlexRay-Sendesignal fehlerhaft berechnet
+296D00	DDE-Steuergerat intern (StIntfDrasy): FlexRay-Sendesignal fehlerhaft berechnet
+296E00	DDE-Steuergerat intern (StPengPt): FlexRay-Sendesignal fehlerhaft berechnet
+296F00	DDE-Steuergerat intern (SumDtorq): FlexRay-Sendesignal fehlerhaft berechnet
+297000	DDE-Steuergerat intern (stphiStWhlAgQl1): FlexRay-Sendesignal fehlerhaft berechnet
+297100	TD-Drehzahlsignal, Ansteuerung: Endstufe Ubertemperatur
+297200	Olniveau (Layer_MOELNIV): Motorolniveau zu niedrig
+297300	Elektrolufter 2, Ansteuerung: Kurzschluss nach Masse
+297400	Ladedrucksteller: Ladedrucksteller elektrisch oder mechanisch defekt oder Ubertemperatur
+297500	Ladedrucksteller: Positionssensor im Ladedrucksteller defekt
+297600	Ladedrucksteller, Ansteuerung: Ansteuersignal Ladedrucksteller unplausibel
+297700	Ladedrucksteller: Ubertemperaturerkennung im Ladedrucksteller
+297800	Ladedrucksteller: Ladedrucksteller elektrisch oder mechanisch defekt oder Ubertemperatur
+297900	Ladedrucksteller: Positionssensor im Ladedrucksteller defekt
+297A00	Ladedrucksteller, Ansteuerung: Ansteuersignal Ladedrucksteller unplausibel
+297B00	Ladedrucksteller: Ubertemperaturerkennung im Ladedrucksteller
+297C00	Ladedrucksteller, Statusleitung: Unterbrechung oder Kurzschluss nach Plus
+297D00	Ladedrucksteller, Statusleitung: Kurzschluss nach Masse oder Signal fehlerhaft
+297E00	Ladedrucksteller VNT: Ladedrucksteller elektrisch oder mechanisch defekt oder Ubertemperatur
+297F00	Ladedrucksteller VNT: Positionssensor im Ladedrucksteller defekt
+298000	Ladedrucksteller VNT, Ansteuerung: Ansteuersignal Ladedrucksteller unplausibel
+298100	Ladedrucksteller VNT: Ubertemperaturerkennung im Ladedrucksteller
+298200	Ladedrucksteller VNT, Statusleitung: Unterbrechung oder Kurzschluss nach Plus
+298300	Ladedrucksteller VNT, Statusleitung: Kurzschluss nach Masse oder Signal fehlerhaft
+298400	Elektrolufter 2, Ansteuerung: Unterbrechung
+298500	Elektrolufter 2, Ansteuerung: Endstufe Ubertemperatur
+298600	Elektrolufter 2, Ansteuerung: Kurzschluss nach Plus
+298700	Ladedrucksteller, Ansteuerung: Unterbrechung
+298800	Ladedrucksteller, Ansteuerung: maximaler Strom uberschritten
+298900	Ladedrucksteller, Ansteuerung: Endstufe Ubertemperatur
+298A00	Ladedrucksteller Ausgang 1 (DC+), Ansteuerung: Kurzschluss nach Plus
+298B00	Ladedrucksteller Ausgang 2 (DC+), Ansteuerung: Kurzschluss nach Plus
+298C00	Ladedrucksteller Ausgang 1 (DC-), Ansteuerung: Kurzschluss nach Masse
+298D00	Ladedrucksteller Ausgang 2 (DC-), Ansteuerung: Kurzschluss nach Masse
+298E00	Ladedrucksteller, Ansteuerung: Uberlastung
+298F00	Ladedrucksteller, Ansteuerung: temperaturabhangiger maximaler Strom uberschritten
+299000	Ladedrucksteller, Ansteuerung: Versorgungsspannung zu niedrig
+299100	Ladedrucksteller VNT, Ansteuerung: Unterbrechung
+299200	Ladedrucksteller VNT, Ansteuerung: maximaler Strom uberschritten
+299300	Ladedrucksteller VNT, Ansteuerung: Endstufe Ubertemperatur
+299400	Ladedrucksteller VNT Ausgang 1 (DC+), Ansteuerung: Kurzschluss nach Plus
+299500	Ladedrucksteller VNT Ausgang 2 (DC+), Ansteuerung: Kurzschluss nach Plus
+299600	Ladedrucksteller VNT Ausgang 1 (DC-), Ansteuerung: Kurzschluss nach Masse
+299700	Ladedrucksteller VNT Ausgang 2 (DC-), Ansteuerung: Kurzschluss nach Masse
+299800	Ladedrucksteller VNT, Ansteuerung: Uberlastung
+299900	Ladedrucksteller VNT, Ansteuerung: temperaturabhangiger maximaler Strom uberschritten
+299A00	Ladedrucksteller VNT, Ansteuerung: Versorgungsspannung zu niedrig
+299B00	Klimadrucksensor, Signal: Kurzschluss nach Plus
+299C00	Klimadrucksensor, Signal: Unterbrechung oder Kurzschluss nach Masse
+299D00	Ladedrucksteller Position, Langzeit-Drift: Positionsabweichung zu hoch (Aktuell/Neuzustand)
+299E00	Ladedrucksteller, Plausibilitat: Ladedrucksteller VNT mechanisch defekt wahrend Offset-lernen
+299F00	Ladedrucksteller, Positionsregelung: Ladedrucksteller zu weit geschlossen/positive Regelabweichung
+29A000	Ladedrucksteller, Positionsregelung: Ladedrucksteller zu weit offen/negative Regelabweichung
+29A100	Ladedrucksteller Position, Kurzzeit-Drift: Positionsabweichung zu hoch (Aktuell/letzter Fahrzyklus)
+29A200	Ladedrucksteller VNT Position, Langzeit-Drift: Positionsabweichung zu hoch (Aktuell/Neuzustand)
+29A300	Ladedrucksteller VNT, Plausibilitat: Ladedrucksteller VNT mechanisch defekt wahrend Offset-lernen
+29A400	Ladedrucksteller VNT, Positionsregelung: Ladedrucksteller VNT zu weit geschlossen/positive Regelabweichung
+29A500	Ladedrucksteller VNT, Positionsregelung: Ladedrucksteller VNT zu weit offen/negative Regelabweichung
+29A600	Ladedrucksteller VNT Position, Kurzzeit-Drift: Positionsabweichung zu hoch (Aktuell/letzter Fahrzyklus)
+29A700	Abgasruckfuhr-Kuhler, Plausibilitat: reduzierter Kuhlerwirkungsgrad
+29A800	Raildruck-Plausibilitat mengengeregelt: Stellgrosse von Mengenregelventil im Schub nicht plausibel
+29A900	Drallklappensteller: mechanisch defekt (Endanschlagsposition unplausibel)
+29AA00	Lambdasonde nach Kat, Plausibilitat: Dynamik des Sondensignals beim Ubergang mager auf fett unplausibel
+29AB00	Lambdasonde, Plausibilitat: Dynamik des Sondensignals beim Ubergang mager auf fett unplausibel
+29AC00	Relais Vorforderpumpe, Ansteuerung: Kurzschluss nach Plus
+29AD00	Relais Vorforderpumpe, Ansteuerung: Endstufe Ubertemperatur
+29AE00	Relais Vorforderpumpe, Ansteuerung: Kurzschluss nach Masse
+29AF00	Relais Vorforderpumpe, Ansteuerung: Unterbrechung
+29B000	Multifunktionslenkrad, Signal: falsches Signal von MFL (Bit-Anzahl ungultig)
+29B100	Multifunktionslenkrad, Signal: falsches Signal von MFL (Timing)
+29B200	Multifunktionslenkrad, Signal: falsches Signal von MFL (Bit-Kombination ungultig)
+29B300	Multifunktionslenkrad, Signal: kein Signal von MFL
+29B400	Multifunktionslenkrad, Signal: falsches Signal von MFL (Toggle-Bit fehlt)
+29B500	Batteriezustandserkennung (Layer_BZEBTDFK): Batterie defekt
+29B600	Batteriezustandserkennung (Layer_FI_BZETE): Tiefentladung
+29B700	DFC_Layer_GLWECUGK1HIGHRESCOLD: DFC_Layer_GLWECUGK1HIGHRESCOLD
+29B800	DFC_Layer_GLWECUGK1HIGHRESHOT: DFC_Layer_GLWECUGK1HIGHRESHOT
+29B900	DFC_Layer_GLWECUGK1HSS: DFC_Layer_GLWECUGK1HSS
+29BA00	DFC_Layer_GLWECUGK1LOWRESCOLD: DFC_Layer_GLWECUGK1LOWRESCOLD
+29BB00	DFC_Layer_GLWECUGK1LOWRESHOT: DFC_Layer_GLWECUGK1LOWRESHOT
+29BC00	DFC_Layer_GLWECUGK1OL: DFC_Layer_GLWECUGK1OL
+29BD00	DFC_Layer_GLWECUGK1SC: DFC_Layer_GLWECUGK1SC
+29BE00	DFC_Layer_GLWECUGK2HIGHRESCOLD: DFC_Layer_GLWECUGK2HIGHRESCOLD
+29BF00	DFC_Layer_GLWECUGK2HIGHRESHOT: DFC_Layer_GLWECUGK2HIGHRESHOT
+29C000	DFC_Layer_GLWECUGK2HSS: DFC_Layer_GLWECUGK2HSS
+29C100	DFC_Layer_GLWECUGK2LOWRESCOLD: DFC_Layer_GLWECUGK2LOWRESCOLD
+29C200	DFC_Layer_GLWECUGK2LOWRESHOT: DFC_Layer_GLWECUGK2LOWRESHOT
+29C300	DFC_Layer_GLWECUGK2OL: DFC_Layer_GLWECUGK2OL
+29C400	DFC_Layer_GLWECUGK2SC: DFC_Layer_GLWECUGK2SC
+29C500	DFC_Layer_GLWECUGK3HIGHRESCOLD: DFC_Layer_GLWECUGK3HIGHRESCOLD
+29C600	DFC_Layer_GLWECUGK3HIGHRESHOT: DFC_Layer_GLWECUGK3HIGHRESHOT
+29C700	DFC_Layer_GLWECUGK3HSS: DFC_Layer_GLWECUGK3HSS
+29C800	DFC_Layer_GLWECUGK3LOWRESCOLD: DFC_Layer_GLWECUGK3LOWRESCOLD
+29C900	DFC_Layer_GLWECUGK3LOWRESHOT: DFC_Layer_GLWECUGK3LOWRESHOT
+29CA00	DFC_Layer_GLWECUGK3OL: DFC_Layer_GLWECUGK3OL
+29CB00	DFC_Layer_GLWECUGK3SC: DFC_Layer_GLWECUGK3SC
+29CC00	DFC_Layer_GLWECUGK4HIGHRESCOLD: DFC_Layer_GLWECUGK4HIGHRESCOLD
+29CD00	DFC_Layer_GLWECUGK4HIGHRESHOT: DFC_Layer_GLWECUGK4HIGHRESHOT
+29CE00	DFC_Layer_GLWECUGK4HSS: DFC_Layer_GLWECUGK4HSS
+29CF00	DFC_Layer_GLWECUGK4LOWRESCOLD: DFC_Layer_GLWECUGK4LOWRESCOLD
+29D000	DFC_Layer_GLWECUGK4LOWRESHOT: DFC_Layer_GLWECUGK4LOWRESHOT
+29D100	DFC_Layer_GLWECUGK4OL: DFC_Layer_GLWECUGK4OL
+29D200	DFC_Layer_GLWECUGK4SC: DFC_Layer_GLWECUGK4SC
+29D300	DFC_Layer_GLWECUGK5HIGHRESCOLD: DFC_Layer_GLWECUGK5HIGHRESCOLD
+29D400	DFC_Layer_GLWECUGK5HIGHRESHOT: DFC_Layer_GLWECUGK5HIGHRESHOT
+29D500	DFC_Layer_GLWECUGK5HSS: DFC_Layer_GLWECUGK5HSS
+29D600	DFC_Layer_GLWECUGK5LOWRESCOLD: DFC_Layer_GLWECUGK5LOWRESCOLD
+29D700	DFC_Layer_GLWECUGK5LOWRESHOT: DFC_Layer_GLWECUGK5LOWRESHOT
+29D800	DFC_Layer_GLWECUGK5OL: DFC_Layer_GLWECUGK5OL
+29D900	DFC_Layer_GLWECUGK5SC: DFC_Layer_GLWECUGK5SC
+29DA00	DFC_Layer_GLWECUGK6HIGHRESCOLD: DFC_Layer_GLWECUGK6HIGHRESCOLD
+29DB00	DFC_Layer_GLWECUGK6HIGHRESHOT: DFC_Layer_GLWECUGK6HIGHRESHOT
+29DC00	DFC_Layer_GLWECUGK6HSS: DFC_Layer_GLWECUGK6HSS
+29DD00	DFC_Layer_GLWECUGK6LOWRESCOLD: DFC_Layer_GLWECUGK6LOWRESCOLD
+29DE00	DFC_Layer_GLWECUGK6LOWRESHOT: DFC_Layer_GLWECUGK6LOWRESHOT
+29DF00	DFC_Layer_GLWECUGK6OL: DFC_Layer_GLWECUGK6OL
+29E000	DFC_Layer_GLWECUGK6SC: DFC_Layer_GLWECUGK6SC
+29E100	DFC_Layer_GLWECUGNDERR: DFC_Layer_GLWECUGNDERR
+29E200	DFC_Layer_GLWECUINTERR: DFC_Layer_GLWECUINTERR
+29E300	DFC_Layer_GLWECULINTOLIN: DFC_Layer_GLWECULINTOLIN
+29E400	DFC_Layer_GLWECUT30ERR: DFC_Layer_GLWECUT30ERR
+29E500	DFC_Layer_GLWECUTEMPERR: DFC_Layer_GLWECUTEMPERR
+29E600	DFC_Layer_GLWECUUDIFFT30: DFC_Layer_GLWECUUDIFFT30
+29E700	DFC_Layer_NGPLAUS: DFC_Layer_NGPLAUS
+29E800	NOx-Sensor vor DeNOx-Kat, Plausibilitat NOx: korrigiertes NOx-Signal Offset zu hoch
+29E900	NOx-Sensor vor DeNOx-Kat, Plausibilitat NOx: korrigiertes NOx-Signal Offset zu niedrig
+29EA00	DFC_CAClgEta: Diagnostic fault check for charge air coole efficiency
+29EB00	Abgasruckfuhr-Kuhlung, Plausibilitat: AGR-Kuhler Bypassventil defekt oder Kuhlerwirkungsgrad zu niedrig
+29EC00	Raildruck-Plausibilitat mengengeregelt: Raildruckuberhohung (Hysterese-Verhalten)
+29EE00	DDE-Steuergerat intern (AvlWmom): FlexRay-Sendesignal Ebene 1 Ruckrechnung fehlerhaft
+29EF00	DDE-Steuergerat intern (PtSumCootd): FlexRay-Sendesignal Ebene 1 Ruckrechnung fehlerhaft
+29F000	DDE-Steuergerat intern (PtSumIls): FlexRay-Sendesignal Ebene 1 Ruckrechnung fehlerhaft
+29F100	DDE-Steuergerat intern (StIntfDrasy): FlexRay-Sendesignal Ebene 1 Ruckrechnung fehlerhaft
+29F200	DDE-Steuergerat intern (SumDtorq): FlexRay-Sendesignal Ebene 1 Ruckrechnung fehlerhaft
+29F300	DDE-Steuergerat intern (AvlWmom): FlexRay-Sendesignal fehlerhaft berechnet
+29F400	DDE-Steuergerat intern (DiffGear): FlexRay-Sendesignal fehlerhaft berechnet
+29F500	DDE-Steuergerat intern (GbxFrc): FlexRay-Sendesignal fehlerhaft berechnet
+29F600	DDE-Steuergerat intern (PtSumCootd): FlexRay-Sendesignal fehlerhaft berechnet
+29F700	DDE-Steuergerat intern (PtSumIls): FlexRay-Sendesignal fehlerhaft berechnet
+29F800	DDE-Steuergerat intern (StIntfDrasy): FlexRay-Sendesignal fehlerhaft berechnet
+29F900	DDE-Steuergerat intern (StPengPt): FlexRay-Sendesignal fehlerhaft berechnet
+29FA00	DDE-Steuergerat intern (SumDtorq): FlexRay-Sendesignal fehlerhaft berechnet
+29FB00	DFC_SCRCtlRmnDstInfo: Value of the remaining SCR distance within the info range
+29FC00	DFC_SCRCtlRmnDstWrn1: Value of the remaining SCR distance within warning stage 1
+29FD00	DFC_SCRCtlRmnDstWrn2: Value of the remaining SCR distance within warning stage 2
+29FE00	Ladedrucksteller VNT 2: Ladedrucksteller elektrisch oder mechanisch defekt oder Ubertemperatur
+29FF00	Ladedrucksteller VNT 2: Positionssensor im Ladedrucksteller defekt
+2A0000	Ladedrucksteller VNT 2, Ansteuerung: Ansteuersignal Ladedrucksteller unplausibel
+2A0100	Ladedrucksteller VNT 2: Ubertemperaturerkennung im Ladedrucksteller
+2A0200	Ladedrucksteller VNT 2, Statusleitung: Unterbrechung oder Kurzschluss nach Plus
+2A0300	Ladedrucksteller VNT 2, Statusleitung: Kurzschluss nach Masse oder Signal fehlerhaft
+2A0400	Ladedrucksteller VNT 2, Ansteuerung: Kurzschluss nach Masse
+2A0500	Reduktionsmittel-Passivtank Fullstand: Passivtank ist leer
+2A0600	DFC_UPmpReFlPlausErr: Plausibility check of urea tank level
+2A0700	Batteriezustandserkennung (Layer_BZETE): Tiefentladung
+2A0800	Dummyfehler 2: nicht verwendet
+2A0900	Intelligenter Batterie Sensor (Layer_IBSNPL): IBS nicht plausibel
+2A0A00	Intelligenter Batterie Sensor (Layer_IBSWUOP): Kl15-WakeUp-Leitung Unterbrechung
+2A0B00	Intelligenter Batterie Sensor (Layer_IBSWUSC): Kl15-WakeUp-Leitung Kurzschluss
+2A0C00	Intelligentes Starter-Generator-Cluster: Codierung fehlt
+2A0D00	Generator (Layer_ISGGENBUS): keine Kommunikation uber BSD-Schnittstelle
+2A0E00	Generator (Layer_ISGGENEL): elektrischer Fehler
+2A0F00	Generator (Layer_ISGGENELB): Bordnetzspannung im Vergleich zu Generatorsollspannung zu niedrig
+2A1000	Generator (Layer_ISGGENHT): Uberhitzung (durch Generatorregler gemeldet)
+2A1100	Generator (Layer_ISGGENME): mechanischer Fehler
+2A1200	Generator (Layer_ISGGENSUL): Verletzung SULEV-Kriterien
+2A1300	Generator (Layer_ISGGENUP): falscher Generatortyp oder -regler verbaut
+2A1400	Starter-Generator im Riemen (Layer_ISGSGRBUS): keine Kommunikation
+2A1500	Starter-Generator im Riemen (Layer_ISGSGREL): elektronische Bruckenschaltung defekt
+2A1600	Starter-Generator im Riemen (Layer_ISGSGRELB): Bordnetzspannung im Vergleich zu Generatorsollspannung zu niedrig
+2A1700	Starter-Generator im Riemen (Layer_ISGSGRHT): Ubertemperatur
+2A1800	Starter-Generator im Riemen (Layer_ISGSGRME): mechanischer Fehler
+2A1900	Starter-Generator im Riemen (Layer_ISGSGRMSAHWL): Hardwareleitung
+2A1A00	Starter-Generator im Riemen (Layer_ISGSGRMSAPD): Permanente Deaktivierung MSA
+2A1B00	Starter-Generator im Riemen (Layer_ISGSGRMSATD): Temporare Deaktivierung MSA
+2A1C00	Starter-Generator im Riemen (Layer_ISGSGRSENS): Sensorfehler
+2A1D00	Starter-Generator im Riemen (Layer_ISGSGRSUL): Verletzung SULEV-Kriterien
+2A1E00	Starter-Generator im Riemen (Layer_ISGSGRUP): falscher Generatortyp oder -regler verbaut
+2A1F00	Motor Start Stop Automatik MSA: Fehler durch MSA-Sicherheitskonzept erkannt
+2A2000	Hochdruck-Verdichter-2-Umluftklappe, Ansteuerung: Unterbrechung
+2A2100	Hochdruck-Verdichter-2-Umluftklappe, Ansteuerung: Endstufe Ubertemperatur
+2A2200	Hochdruck-Verdichter-2-Umluftklappe, Ansteuerung: Kurzschluss nach Plus
+2A2300	Hochdruck-Verdichter-2-Umluftklappe, Ansteuerung: Kurzschluss nach Masse
+2A2400	Niederdruck-Verdichter-Umgehungsklappe, Ansteuerung: Unterbrechung
+2A2500	Niederdruck-Verdichter-Umgehungsklappe, Ansteuerung: Endstufe Ubertemperatur
+2A2600	Niederdruck-Verdichter-Umgehungsklappe, Ansteuerung: Kurzschluss nach Plus
+2A2700	Niederdruck-Verdichter-Umgehungsklappe, Ansteuerung: Kurzschluss nach Masse
+2A2800	Ladedrucksteller VNT 2, Ansteuerung: Unterbrechung
+2A2900	Ladedrucksteller VNT 2, Ansteuerung: Endstufe Ubertemperatur
+2A2A00	Ladedrucksteller VNT 2, Ansteuerung: Kurzschluss nach Plus
+2A2B00	Nacheinspritzmenge 1, Plausibilitat: Nacheinspritzung PoI1 abgeschaltet oder Abweichung der Ansteuerung vom Sollwert
+2A2C00	Nacheinspritzmenge 2, Plausibilitat: Nacheinspritzung PoI2 abgeschaltet oder Abweichung der Ansteuerung vom Sollwert
+2A2D00	DeNOx-System, Funktion: Maximale Zeitdauer uberschritten bis Dosierung aktiv
+2A2E00	DFC_INVALID: DFC_INVALID
+2A3500	DDE-Steuergerat intern (APPUnFlt): FlexRay-Sendesignal Ebene 1 Ruckrechnung fehlerhaft
+2A3600	DDE-Steuergerat intern (NGbxRed): FlexRay-Sendesignal Ebene 1 Ruckrechnung fehlerhaft
+2A3700	DDE-Steuergerat intern (RTrq): FlexRay-Sendesignal Ebene 1 Ruckrechnung fehlerhaft
+2A3800	DDE-Steuergerat intern (StDrvDirDes): FlexRay-Sendesignal Ebene 1 Ruckrechnung fehlerhaft
+2A3900	DDE-Steuergerat intern (StDrvVeh): FlexRay-Sendesignal Ebene 1 Ruckrechnung fehlerhaft
+2A3A00	DDE-Steuergerat intern (StPengPt): FlexRay-Sendesignal Ebene 1 Ruckrechnung fehlerhaft
+2A3B00	DDE-Steuergerat intern (StTrqWhlStbQl): FlexRay-Sendesignal Ebene 1 Ruckrechnung fehlerhaft
+2A3C00	DDE-Steuergerat intern (APPUnFlt): FlexRay-Sendesignal fehlerhaft berechnet
+2A3D00	DDE-Steuergerat intern (NGbxRed): FlexRay-Sendesignal fehlerhaft berechnet
+2A3E00	DDE-Steuergerat intern (RTrq): FlexRay-Sendesignal fehlerhaft berechnet
+2A3F00	DDE-Steuergerat intern (StDrvDirDes): FlexRay-Sendesignal fehlerhaft berechnet
+2A4000	DDE-Steuergerat intern (StDrvVeh): FlexRay-Sendesignal fehlerhaft berechnet
+2A4100	DDE-Steuergerat intern (StTrqWhlStbQl): FlexRay-Sendesignal fehlerhaft berechnet
+2A4200	Botschaft (ST_AUWP_LIN, 0x38, LIN): Botschaft von Zusatzwasserpumpe ausgefallen
+2A4300	Botschaft (VRS_AUWP_LIN, 0x3A, LIN): Botschaft von Zusatzwasserpumpe ausgefallen
+2A4400	Zusatzwasserpumpe, Diagnoseruckmeldung: Fehler Stromaufnahme
+2A4500	Zusatzwasserpumpe, Diagnoseruckmeldung: Fehler Drehzahlistwert
+2A4600	Zusatzwasserpumpe, Diagnoseruckmeldung: Fehler Drehzahlsollwert
+2A4700	Zusatzwasserpumpe, Diagnoseruckmeldung: Fehler Versionsnummer
+2A4800	Zusatzwasserpumpe, Diagnoseruckmeldung: Fehler Kommunikation
+2A4900	Zusatzwasserpumpe, Diagnoseruckmeldung: Fehler Analogsignal Notlaufeingang
+2A4A00	Zusatzwasserpumpe, Diagnoseruckmeldung: Fehler Gesamtstatus
+2A4B00	Zusatzwasserpumpe, Diagnoseruckmeldung: Status Blockierung
+2A4C00	Zusatzwasserpumpe, Diagnoseruckmeldung: Status Trockenlauf
+2A4D00	Zusatzwasserpumpe, Diagnoseruckmeldung: Status Notlauffunktion
+2A4E00	Zusatzwasserpumpe, Diagnoseruckmeldung: zulassige Elektroniktemperatur uberschritten
+2A4F00	Zusatzwasserpumpe, Diagnoseruckmeldung: zulassige Stromaufnahme uberschritten
+2A5000	Zusatzwasserpumpe, Diagnoseruckmeldung: Status Versorgungsspannung
+2A5100	Zusatzwasserpumpe, Diagnoseruckmeldung: Status Nachlaufphase
+2A5200	Zusatzwasserpumpe, Diagnoseruckmeldung: Fehler Drehzahluberwachung
+2A5300	Zusatzwasserpumpe, Diagnoseruckmeldung: Fehler Temperatur Pumpenelektronik
+2A5400	Zusatzwasserpumpe, Diagnoseruckmeldung: Fehler Versorgungsspannung
+2A5500	LIN Bus, Kommunikation: keine Botschaften von Zusatzwasserpumpe empfangen
+2A5600	Lambdaregelung, Plausibilitat: maximaler Sollwert kann nicht ausgeregelt werden
+2A5700	Lambdaregelung, Plausibilitat: minimaler Sollwert kann nicht ausgeregelt werden
+2A5800	Lambdaregelung, Plausibilitat: Ansprechzeit unplausibel
+2A5900	Kuhlmitteltemperatursensor nach Niederdruck-Ladeluftkuhler, Bereich: obere physikalische Grenze uberschritten
+2A5A00	Kuhlmitteltemperatursensor nach Niederdruck-Ladeluftkuhler, Bereich: untere physikalische Grenze unterschritten
+2A5B00	Kuhlmitteltemperatursensor nach Niederdruck-Ladeluftkuhler, Plausibilitat: Temperatur permanent zu hoch
+2A5C00	Umschaltventil Kuhlmittelkreislauf fur Niederdruck-Ladeluftkuhler, Ansteuerung: Unterbrechung
+2A5D00	Umschaltventil Kuhlmittelkreislauf fur Niederdruck-Ladeluftkuhler, Ansteuerung: Endstufe Ubertemperatur
+2A5E00	Umschaltventil Kuhlmittelkreislauf fur Niederdruck-Ladeluftkuhler, Ansteuerung: Kurzschluss nach Plus
+2A5F00	Umschaltventil Kuhlmittelkreislauf fur Niederdruck-Ladeluftkuhler, Ansteuerung: Kurzschluss nach Masse
+2A6000	Versorgungsspannung Luftmassenmesser: Spannung ausserhalb zulassigem Bereich
+2A6100	Kuhlmitteltemperatursensor nach Niederdruck-Ladeluftkuhler, Signal: Unterbrechung oder Kurzschluss nach Plus
+2A6200	Kuhlmitteltemperatursensor nach Niederdruck-Ladeluftkuhler, Signal: Kurzschluss nach Masse
+2A6300	Kuhlmitteltemperatursensor nach Niederdruck-Ladeluftkuhler, Signal: CAN Wert nicht plausibel
+2A6400	Luftmassenmesser, Driftkompensation (Hitachi): Signalabweichung zu hoch
+2A6500	Luftmassenmesser, Driftkompensation (RB HFM7): Signalabweichung zu hoch
+2A6600	Gluhsteuergerat, Fertigungsmodus aktiv: Gluhen deaktiviert
+2A8C00	Selbsterkennungsstatus Fahrzeugkonfiguration, Plausibilitat: BCU und PCU gleichzeitig gelernt
+2A9F00	Thermischer Olniveausensor, Plausibilitat: Olniveau
+2AA000	Thermischer Olniveausensor, Signal: kein Signal
+2AA100	Thermischer Olniveausensor, Signal: unplausibles Signal
+2AA200	Thermischer Olniveausensor, Plausibilitat: Oltemperatur
+2AD800	Getriebeolkuhlerleitungen Automatikgetriebe (Layer_GRBX_RP_OT): Ubertemperatur
+2AD900	Getriebeolkuhlerleitungen Automatikgetriebe (Layer_GRBX_RP_OT_DMG): Uberhitzung und Vorschadigung
+2AF800	Getriebesteuergerat, Zustandsmeldung: elektrisches oder mechanisches Getriebenotprogramm aktiv
+CD840A	FA-CAN-Bus: Steuergerat hat sich vom Bus abgeschaltet (Bus off)
+CD841F	FlexRay: physikalischer Busfehler
+CD8420	FlexRay: Steuergerat hat sich vom Bus abgeschaltet (Bus off)
+CD8486	A-CAN-Bus: Steuergerat hat sich vom Bus abgeschaltet (Bus off)
+CD8487	DDE-Steuergerat intern (FlexRay): Aufstarten des FlexRay fehlgeschlagen
+CD8BFF	Diagnosemaster Test, I14229_ROETst_Netw: Netzwerk-Dummy-Fehlerspeichereintrag mit Diagnosejob erzeugt
+CD8D01	CCP-CAN-Bus: Steuergerat hat sich vom Bus abgeschaltet (Bus off)
+CD8E01	Sensor-CAN-Bus: Steuergerat hat sich vom Bus abgeschaltet (Bus off)
+CD9400	Botschaft (RQ_AIC, 0x2F9, FA): Signal(e) in Botschaft nicht gultig
+CD9401	Botschaft (RQ_AIC, 0x2F9, FA): Botschaft von IHKA ausgefallen
+CD9402	Botschaft (A_TEMP, 0x2CA, FA): Signal(e) in Botschaft nicht gultig
+CD9403	Botschaft (A_TEMP, 0x2CA, FA): Botschaft von Kombi ausgefallen
+CD9406	Botschaft (AVL_BRTORQ_SUM_ST_PRMSN_IBRK, 43.3.4, FX): Fehler in der Botschaft (Checksummenfehler)
+CD9407	Botschaft (AVL_BRTORQ_SUM_ST_PRMSN_IBRK, 43.3.4, FX): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD9408	Botschaft (AVL_BRTORQ_SUM_ST_PRMSN_IBRK, 43.3.4, FX): Signal(e) in Botschaft nicht gultig
+CD9409	Botschaft (AVL_BRTORQ_SUM_ST_PRMSN_IBRK, 43.3.4, FX): Botschaft von DSC ausgefallen
+CD940E	Botschaft (BEDIENUNG_MSA, 0x195): Signal(e) in Botschaft nicht gultig
+CD940F	Botschaft (BEDIENUNG_MSA, 0x195): Botschaft von IHKA ausgefallen
+CD9410	Botschaft (CODIERUNG_PM, 0x395, FA): Signal(e) in Botschaft nicht gultig
+CD9411	Botschaft (CODIERUNG_PM, 0x395): Signal(e) in Botschaft nicht gultig
+CD9412	Botschaft (BEDIENUNG_TEMPOMAT, 0x194): Fehler in der Botschaft (Checksummenfehler)
+CD9413	Botschaft (BEDIENUNG_TEMPOMAT, 0x194): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD9414	Botschaft (BEDIENUNG_TEMPOMAT, 0x194): Signal(e) in Botschaft nicht gultig
+CD9415	Botschaft (BEDIENUNG_TEMPOMAT, 0x194): Botschaft von SZL ausgefallen
+CD9416	Botschaft (CTR_CRASH_SWO_EKP, 0x135, FA): Signal(e) in Botschaft nicht gultig
+CD9417	Botschaft (CTR_CRASH_SWO_EKP, 0x135, FA): Botschaft von ACSM ausgefallen
+CD9418	SG-Systemzeit: Botschaft (RELATIVZEIT, 0x328, FA) von Kombi wahrend Bus aktiv nicht empfangen
+CD9419	Botschaft (VERZOEGERUNG_ANF_EMF, 0xAE): Fehler in der Botschaft (Checksummenfehler)
+CD941A	Botschaft (VERZOEGERUNG_ANF_EMF, 0xAE): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD941B	Botschaft (VERZOEGERUNG_ANF_EMF, 0xAE): Signal(e) in Botschaft nicht gultig
+CD941C	Botschaft (VERZOEGERUNG_ANF_EMF, 0xAE): Botschaft von EMF ausgefallen
+CD941D	Botschaft (DIAG_OBD_GRB, 0x396, A): Signal(e) in Botschaft nicht gultig
+CD941E	Botschaft (DIAG_OBD_GRB, 0x396, A): Botschaft von Getriebesteuergerat ausgefallen
+CD9421	Botschaft (FAHRZEUGTYP, 0x388): Signal(e) in Botschaft nicht gultig
+CD9422	Botschaft (FAHRZEUGTYP, 0x388, FA): Signal(e) in Botschaft nicht gultig
+CD9423	Botschaft (FLLUPT_GPWSUP, 0x3BE, FA): Signal(e) in Botschaft nicht gultig
+CD9424	Botschaft (FLLUPT_GPWSUP, 0x3BE, FA): Botschaft von CAS ausgefallen
+CD9425	Botschaft (DT_GRDT, 0x1AF, A): Fehler in der Botschaft (Checksummenfehler)
+CD9426	Botschaft (DT_GRDT, 0x1AF, FA): Fehler in der Botschaft (Checksummenfehler)
+CD9427	Botschaft (DT_GRDT, 0x1AF, A): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD9428	Botschaft (DT_GRDT, 0x1AF, FA): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD9429	Botschaft (DT_GRDT, 0x1AF, A): Signal(e) in Botschaft nicht gultig
+CD942A	Botschaft (DT_GRDT, 0x1AF, FA): Signal(e) in Botschaft nicht gultig
+CD942B	Botschaft (DT_GRDT, 0x1AF, A): Botschaft von Getriebesteuergerat ausgefallen
+CD942C	Botschaft (DT_GRDT, 0x1AF, FA): Botschaft von Getriebesteuergerat ausgefallen
+CD942D	Botschaft (KLEMMEN, 0x12F, FA): Fehler in der Botschaft (Checksummenfehler)
+CD942E	Botschaft (KLEMMEN, 0x12F, FA): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD942F	Botschaft (KLEMMEN, 0x12F, FA): Signal(e) in Botschaft nicht gultig
+CD9430	Botschaft (KLEMMEN, 0x12F, FA): Botschaft von CAS ausgefallen
+CD9431	Botschaft (LENKRADWINKEL, 0xC4): Signal(e) in Botschaft nicht gultig
+CD9432	Botschaft (LENKRADWINKEL, 0xC4): Botschaft von DSC ausgefallen
+CD9433	Botschaft (KILOMETERSTAND, 0x330, FA): Signal(e) in Botschaft nicht gultig
+CD9434	Botschaft (KILOMETERSTAND, 0x330, FA): Botschaft von Kombi ausgefallen
+CD9435	Botschaft (STAT_EKP, 0x335): Signal(e) in Botschaft nicht gultig
+CD9436	Botschaft (STAT_EKP, 0x335): Botschaft von EKP ausgefallen
+CD9437	Botschaft (RELATIVZEIT, 0x328, FA): Signal(e) in Botschaft nicht gultig
+CD9438	Botschaft (RELATIVZEIT, 0x328, FA): Botschaft von Kombi ausgefallen
+CD9439	Botschaft (STELLANF_EMF, 0x1A7): Fehler in der Botschaft (Checksummenfehler)
+CD943A	Botschaft (STELLANF_EMF, 0x1A7): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD943B	Botschaft (STELLANF_EMF, 0x1A7): Signal(e) in Botschaft nicht gultig
+CD943C	Botschaft (STELLANF_EMF, 0x1A7): Botschaft von EHB3 ausgefallen
+CD943D	Botschaft (AVL_RPM_WHL, 46.1.2, FX): Fehler in der Botschaft (Checksummenfehler)
+CD943E	Botschaft (AVL_RPM_WHL, 46.1.2, FX): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD943F	Botschaft (AVL_RPM_WHL, 46.1.2, FX): Botschaft von DSC ausgefallen
+CD9440	Botschaft (SSM_Reply, 0xE8): Signal(e) in Botschaft nicht gultig
+CD9441	Botschaft (SSM_Reply, 0xE8): Botschaft von SSM ausgefallen
+CD9444	Botschaft (NOx-Sensor vor DeNOx-Kat, 0x135, Sensor-CAN): Signal(e) in Botschaft nicht gultig
+CD9445	Botschaft (NOx-Sensor vor DeNOx-Kat, 0x135, Sensor-CAN): Botschaft von NOx-Sensor vor DeNOx-Kat ausgefallen
+CD9446	NOx-Sensoren, Anfragemodus: Anfrage Nummern unplausibel
+CD9447	Botschaft (NOx-Sensor nach DeNOx-Kat, 0x130, Sensor-CAN): Signal(e) in Botschaft nicht gultig
+CD9448	Botschaft (NOx-Sensor nach DeNOx-Kat, 0x130, Sensor-CAN): Botschaft von NOx-Sensor nach DeNOx-Kat ausgefallen
+CD944B	Botschaft (CTR_CRASH_SWO_EKP, 0x135): Signal(e) in Botschaft nicht gultig
+CD944C	Botschaft (CTR_CRASH_SWO_EKP, 0x135): Botschaft von SGM_SIM ausgefallen
+CD944D	Botschaft (SLRDI_GLB_FZM, 0x3A5, FA): Botschaft von ZGW ausgefallen
+CD944E	Botschaft (SLRDI_GLB_FZM, 275.4.8, FX): Botschaft von ZGW ausgefallen
+CD944F	Botschaft (V_VEH, 55.3.4, FX): Fehler in der Botschaft (Checksummenfehler)
+CD9450	Botschaft (V_VEH, 55.3.4, FX): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD9451	Botschaft (V_VEH, 55.3.4, FX): Signal(e) in Botschaft nicht gultig
+CD9452	Botschaft (V_VEH, 55.3.4, FX): Botschaft von ICM_QL ausgefallen
+CD9453	Botschaft (ST_STAB_DSC, 47.1.2, FX): Fehler in der Botschaft (Checksummenfehler)
+CD9454	Botschaft (ST_STAB_DSC, 47.1.2, FX): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD9455	Botschaft (ST_STAB_DSC, 47.1.2, FX): Signal(e) in Botschaft nicht gultig
+CD9456	Botschaft (ST_STAB_DSC, 47.1.2, FX): Botschaft von DSC ausgefallen
+CD9459	Botschaft (STAT_EKP, 0x335, A): Signal(e) in Botschaft nicht gultig
+CD945A	Botschaft (STAT_EKP, 0x335, A): Botschaft von EKP ausgefallen
+CD945B	Botschaft (STAT_GANG_RUECKWAERTS, 0x3B0, FA): Signal(e) in Botschaft nicht gultig
+CD945C	Botschaft (STAT_GANG_RUECKWAERTS, 0x3B0, FA): Botschaft von FRMFA ausgefallen
+CD945D	Botschaft (STAT_ZV_KLAPPEN, 0x2FC, FA): Signal(e) in Botschaft nicht gultig
+CD945E	Botschaft (STAT_ZV_KLAPPEN, 0x2FC, FA): Botschaft von CAS ausgefallen
+CD945F	Botschaft (STAT_ARS, 0x1AC): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD9460	Botschaft (STAT_ARS, 0x1AC): Signal(e) in Botschaft nicht gultig
+CD9461	Botschaft (STAT_ARS, 0x1AC): Botschaft von ARS ausgefallen
+CD9462	Botschaft (STAT_DSC, 0x19E): Signal(e) in Botschaft nicht gultig
+CD9463	Botschaft (STAT_DSC, 0x19E): Botschaft von DSC ausgefallen
+CD9464	Botschaft (STAT_SITZBELEGUNG_GURT, 0x2FA): Signal(e) in Botschaft nicht gultig
+CD9465	Botschaft (ST_BLT_CT_SOCCU, 0x297, FA): Signal(e) in Botschaft nicht gultig
+CD9466	Botschaft (STAT_SITZBELEGUNG_GURT, 0x2FA): Botschaft von SI-Bus ausgefallen
+CD9467	Botschaft (ST_BLT_CT_SOCCU, 0x297, FA): Botschaft von ACSM ausgefallen
+CD9468	Botschaft (ST_GRB_ECU, 0x39A, A): Signal(e) in Botschaft nicht gultig
+CD9469	Botschaft (ST_GRB_ECU, 0x39A, FA): Signal(e) in Botschaft nicht gultig
+CD946A	Botschaft (ST_GRB_ECU, 0x39A, A): Botschaft von Getriebesteuergerat ausgefallen
+CD946B	Botschaft (ST_GRB_ECU, 0x39A, FA): Botschaft von Getriebesteuergerat ausgefallen
+CD946C	Botschaft (STATUS_EMF, 0x201): Fehler in der Botschaft (Checksummenfehler)
+CD946D	Botschaft (STATUS_EMF, 0x201): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD946E	Botschaft (STATUS_EMF, 0x201): Signal(e) in Botschaft nicht gultig
+CD946F	Botschaft (STATUS_EMF, 0x201): Botschaft von EMF ausgefallen
+CD9470	Botschaft (STAT_GANG_RUECKWAERTS, 0x3B0): Signal(e) in Botschaft nicht gultig
+CD9471	Botschaft (STAT_GANG_RUECKWAERTS, 0x3B0): Botschaft von Fussraummodul Fahrer FRMFA ausgefallen
+CD9472	Botschaft (AVL_STEA_DV, 59.0.2, FX): Fehler in der Botschaft (Checksummenfehler)
+CD9473	Botschaft (AVL_STEA_DV, 59.0.2, FX): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD9474	Botschaft (AVL_STEA_DV, 59.0.2, FX): Signal(e) in Botschaft nicht gultig
+CD9475	Botschaft (AVL_STEA_DV, 59.0.2, FX): Botschaft von SZL_LWS ausgefallen
+CD9476	Botschaft (KLEMMENSTATUS, 0x130): Fehler in der Botschaft (Checksummenfehler)
+CD9477	Botschaft (KLEMMENSTATUS, 0x130): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD9478	Botschaft (KLEMMENSTATUS, 0x130): Signal(e) in Botschaft nicht gultig
+CD9479	Botschaft (KLEMMENSTATUS, 0x130): Botschaft von CAS ausgefallen
+CD947A	Botschaft (UHRZEIT_DATUM, 0x2F8, FA): Signal(e) in Botschaft nicht gultig
+CD947B	Botschaft (UHRZEIT_DATUM, 0x2F8, FA): Botschaft von Kombi ausgefallen
+CD947C	Botschaft (STAT_ANHAENGER, 0x2E4): Signal(e) in Botschaft nicht gultig
+CD947D	Botschaft (STAT_ANHAENGER, 0x2E4, FA): Signal(e) in Botschaft nicht gultig
+CD947E	Botschaft (STAT_ANHAENGER, 0x2E4): Botschaft von Anhangermodul AHM ausgefallen
+CD947F	Botschaft (STAT_ANHAENGER, 0x2E4, FA): Botschaft von AHM ausgefallen
+CD9480	Botschaft (RQ_TORQ_CRSH_DRDY, 58.1.4, FX): Fehler in der Botschaft (Checksummenfehler)
+CD9481	Botschaft (RQ_TORQ_CRSH_DRDY, 58.1.4, FX): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD9482	Botschaft (RQ_TORQ_CRSH_DRDY, 58.1.4, FX): Signal(e) in Botschaft nicht gultig
+CD9483	Botschaft (RQ_TORQ_CRSH_DRDY, 58.1.4, FX): Botschaft von ICM_QL ausgefallen
+CD9484	Botschaft (RQ_TORQ_CRSH_GRB, 0xB0, A): Fehler in der Botschaft (Checksummenfehler)
+CD9485	Botschaft (RQ_TORQ_CRSH_GRB, 0xB0, A): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD9486	Botschaft (RQ_TORQ_CRSH_GRB, 0xB0, A): Signal(e) in Botschaft nicht gultig
+CD9487	Botschaft (RQ_TORQ_CRSH_GRB, 0xB0, A): Botschaft von Getriebesteuergerat ausgefallen
+CD9488	Botschaft (SOLL_MOM_ANF, 0xBB): Signal(e) in Botschaft nicht gultig
+CD9489	Botschaft (SOLL_MOM_ANF, 0xBB): Botschaft von DXC ausgefallen
+CD948A	Botschaft (DREHMOMENT_ANF_DSC, 0xB6): Fehler in der Botschaft (Checksummenfehler)
+CD948B	Botschaft (DREHMOMENT_ANF_DSC, 0xB6): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD948C	Botschaft (DREHMOMENT_ANF_DSC, 0xB6): Signal(e) in Botschaft nicht gultig
+CD948D	Botschaft (DREHMOMENT_ANF_DSC, 0xB6): Botschaft von DSC ausgefallen
+CD948E	Botschaft (RQ_TORQ_CRSH_GRB, 0xB0, FA): Fehler in der Botschaft (Checksummenfehler)
+CD948F	Botschaft (RQ_TORQ_CRSH_GRB, 0xB0, FA): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD9490	Botschaft (RQ_TORQ_CRSH_GRB, 0xB0, FA): Signal(e) in Botschaft nicht gultig
+CD9491	Botschaft (RQ_TORQ_CRSH_GRB, 0xB0, FA): Botschaft von Getriebesteuergerat ausgefallen
+CD9492	Botschaft (ANF_RADMOM_PT, 0xBF): Fehler in der Botschaft (Checksummenfehler)
+CD9493	Botschaft (ANF_RADMOM_PT, 0xBF): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD9494	Botschaft (ANF_RADMOM_PT, 0xBF): Signal(e) in Botschaft nicht gultig
+CD9495	Botschaft (ANF_RADMOM_PT, 0xBF): Botschaft von LDM/EHB3 ausgefallen
+CD9496	Botschaft (RQ_WMOM_PT_SUM_DRS, 33.1.4, FX): Fehler in der Botschaft (Checksummenfehler)
+CD9497	Botschaft (RQ_WMOM_PT_SUM_DRS, 33.1.4, FX): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD9498	Botschaft (RQ_WMOM_PT_SUM_DRS, 33.1.4, FX): Signal(e) in Botschaft nicht gultig
+CD9499	Botschaft (RQ_WMOM_PT_SUM_DRS, 33.1.4, FX): Botschaft von ICM_QL ausgefallen
+CD949A	Botschaft (VEH_MOD, 0x315): Fehler in der Botschaft (Checksummenfehler)
+CD949B	Botschaft (VEH_MOD, 0x315): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD949C	Botschaft (VEH_MOD, 0x315): Signal(e) in Botschaft nicht gultig
+CD949D	Botschaft (VEH_MOD, 0x315): Botschaft von SZM Schaltzentrum Mittelkonsole ausgefallen
+CD94A0	Botschaft (GESCHWINDIGKEIT, 0x1A0): Signal(e) in Botschaft nicht gultig
+CD94A2	Botschaft (GESCHWINDIGKEIT, 0x1A0): Botschaft von DSC ausgefallen
+CD94A4	Botschaft (DIENSTE-Verbraucherstatus, 0x580-0x5FF): Botschaft von unterschiedlichen Sende-Steuergeraten (AHM , CCC_GW , DWA , IHKA , LM , M_ASK, ...) ausgefallen
+CD94A5	Botschaft (RQ_WMOM_PT_SUM_STAB, 43.1.4, FX): Fehler in der Botschaft (Checksummenfehler)
+CD94A6	Botschaft (RQ_WMOM_PT_SUM_STAB, 43.1.4, FX): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD94A7	Botschaft (RQ_WMOM_PT_SUM_STAB, 43.1.4, FX): Signal(e) in Botschaft nicht gultig
+CD94A8	Botschaft (RQ_WMOM_PT_SUM_STAB, 43.1.4, FX): Botschaft von DSC ausgefallen
+CD94A9	Botschaft (GESCHWINDIGKEIT_RAD, 0xCE): Signal(e) in Botschaft nicht gultig
+CD94AA	Botschaft (GESCHWINDIGKEIT_RAD, 0xCE): Botschaft von DSC ausgefallen
+CD94AB	Botschaft (STAT_ZV_KLAPPEN, 0x2FC): Signal(e) in Botschaft nicht gultig
+CD94AC	Botschaft (STAT_ZV_KLAPPEN, 0x2FC): Botschaft von CAS ausgefallen
+CD94AD	Botschaft (ACLNX_MASSCNTR, 55.0.2, FX): Fehler in der Botschaft (Checksummenfehler)
+CD94AE	Botschaft (ACLNX_MASSCNTR, 55.0.2, FX): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD94AF	Botschaft (ACLNX_MASSCNTR, 55.0.2, FX): Signal(e) in Botschaft nicht gultig
+CD94B0	Botschaft (ACLNX_MASSCNTR, 55.0.2, FX): Botschaft von ICM_QL ausgefallen
+CD94B1	Botschaft (ACLNY_MASSCNTR, 55.0.2, FX): Fehler in der Botschaft (Checksummenfehler)
+CD94B2	Botschaft (ACLNY_MASSCNTR, 55.0.2, FX): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD94B3	Botschaft (ACLNY_MASSCNTR, 55.0.2, FX): Signal(e) in Botschaft nicht gultig
+CD94B4	Botschaft (ACLNY_MASSCNTR, 55.0.2, FX): Botschaft von ICM_QL ausgefallen
+CD94B5	Botschaft (SU_SW_DRDY, 272.4.8, FX): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD94B6	Botschaft (SU_SW_DRDY, 272.4.8, FX): Signal(e) in Botschaft nicht gultig
+CD94B7	Botschaft (SU_SW_DRDY, 272.4.8, FX): Botschaft von ICM_QL ausgefallen
+CD94B8	Botschaft (DISP_RPM_ENG_DYNS, 0xF8, A): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD94B9	Botschaft (DISP_RPM_ENG_DYNS, 0xF8, A): Signal(e) in Botschaft nicht gultig
+CD94BA	Botschaft (DISP_RPM_ENG_DYNS, 0xF8, A): Botschaft von Getriebesteuergerat ausgefallen
+CD94BB	Botschaft (AVL_RPM_WHL, 46.1.2, FX): Signal(e) in Botschaft nicht gultig
+CD94BC	Botschaft (DIENSTE-ID2=68 Elektrische Anforderung Verbraucher, 0x580-0x5FF): Botschaft von diversen Sende-Steuergeraten (DSC, ICM, ...) ausgefallen
+CD94BD	Botschaft (SU_SW_DRDY, 272.4.8, FX): Fehler in der Botschaft (Checksummenfehler)
+CD94BE	Botschaft (FZZSTD, 0x3A0, FA): Signal(e) in Botschaft nicht gultig
+CD94BF	Botschaft (FZZSTD, 0x3A0, FA): Botschaft von JBBF ausgefallen
+CD94C0	Botschaft (OBDSensDiag, 0xXX): Botschaft von Kombi oder Tankmodul ausgefallen
+CD94C1	Botschaft (V_VEH, 55.3.4, FX): Signalqualitat V_VEH_COG unzureichend
+CD94C2	Botschaft (DIAG_OBD_GRB, 0x396, FA): Signal(e) in Botschaft nicht gultig
+CD94C3	Botschaft (DIAG_OBD_GRB, 0x396, FA): Botschaft von Getriebesteuergerat ausgefallen
+CD94C4	Botschaft (DISP_LDM_1, 135.0.2, FX): Signal(e) in Botschaft nicht gultig
+CD94C5	Botschaft (DISP_LDM_1, 135.0.2, FX): Botschaft von ICM_QL ausgefallen
+CD94C6	Botschaft (RQ_PWR_EL_EPS, 234.0.2, FX): Signal(e) in Botschaft nicht gultig
+CD94C7	Botschaft (RQ_PWR_EL_EPS, 234.0.2, FX): Botschaft von EPS ausgefallen
+CD94C8	Botschaft (RQ_PWR_EL_PCU, 0x33F, A): Signal(e) in Botschaft nicht gultig
+CD94C9	Botschaft (RQ_PWR_EL_PCU, 0x33F, A): Botschaft von PCU ausgefallen
+CD94CA	Botschaft (ST_ENERG_GEN_BN2, 0x2AF, A): Signal(e) in Botschaft nicht gultig
+CD94CB	Botschaft (ST_ENERG_GEN_BN2, 0x2AF, A): Botschaft von PCU ausgefallen
+CD94CC	Botschaft (ST_PMA, 231.1.2, FX): Signal(e) in Botschaft nicht gultig
+CD94CD	Botschaft (ST_PMA, 231.1.2, FX): Botschaft von PMA ausgefallen
+CD94CE	Botschaft (ST_VHSS, 263.1.4, FX): Signal(e) in Botschaft nicht gultig
+CD94CF	Botschaft (ST_VHSS, 263.1.4, FX): Botschaft von DSC ausgefallen
+CD94D0	Botschaft (ST_VHSS, 263.1.4, FX): Fehler in der Botschaft (Checksummenfehler)
+CD94D1	Botschaft (ST_VHSS, 263.1.4, FX): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD94D2	Botschaft (ST_VEHSS_PBRK, 0x2DC, FA): Fehler in der Botschaft (Checksummenfehler)
+CD94D3	Botschaft (ST_VEHSS_PBRK, 0x2DC, FA): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD94D4	Botschaft (ST_VEHSS_PBRK, 0x2DC, FA): Signal(e) in Botschaft nicht gultig
+CD94D5	Botschaft (ST_VEHSS_PBRK, 0x2DC, FA): Botschaft von EMF ausgefallen
+CD94D9	Botschaft (DIENSTE-ID2=68 Elektrische Anforderung Verbraucher, 0x580-0x5FF, FA): Signal(e) in Botschaft nicht gultig
+CD94DA	Botschaft (DIENSTE-ID2=68 Elektrische Anforderung Verbraucher, 0x580-0x5FF, FA): Botschaft von diversen Sende-Steuergeraten (DSC, ICM, ...) ausgefallen
+CD94DB	Botschaft (FAHRGESTELLNUMMER, 0x380, FA): Signal(e) in Botschaft nicht gultig
+CD94DC	Getriebesteuergerat, Kommunikation: Getriebekommunikation uber A-CAN und FA-CAN gestort
+CD94DD	Botschaft (DIENSTE-ID2=140 OBD Sensor Diagnosestatus, 0x580-0x5FF, FA): Signal(e) in Botschaft nicht gultig
+CD94DE	Botschaft (DIENSTE-ID2=140 OBD Sensor Diagnosestatus, 0x580-0x5FF, FA): Botschaft von diversen Sende-Steuergeraten (Kombi, ...) ausgefallen
+CD94DF	Botschaft (DIENSTE-ID2=8 Powermanagement Standverbraucher, 0x580-0x5FF, FA): Signal(e) in Botschaft nicht gultig
+CD94E0	Botschaft (DIENSTE-ID2=8 Powermanagement Standverbraucher, 0x580-0x5FF, FA): Botschaft von diversen Sende-Steuergeraten (FRMFA, ZGW, AHM, ...) ausgefallen
+CD94E1	Botschaft (DIENSTE-ID2=21 Anforderung Stufe Elektrolufter, 0x580-0x5FF, FA): Signal(e) in Botschaft nicht gultig
+CD94E2	Botschaft (DIENSTE-ID2=21 Anforderung Stufe Elektrolufter, 0x580-0x5FF, FA): Botschaft von diversen Sende-Steuergeraten (EPS, ICM, ...) ausgefallen
+CD94E3	Botschaft (DIENSTE-ID2=19 Anforderung MSA Funktion, 0x580-0x5FF, FA): Signal(e) in Botschaft nicht gultig
+CD94E4	Botschaft (DIENSTE-ID2=19 Anforderung MSA Funktion, 0x580-0x5FF, FA): Botschaft von diversen Sende-Steuergeraten (DSC, CAS, EGS, SEC1, IHKA, ...) ausgefallen
+CD94E5	Botschaft (DIENSTE-ID2=110 Verbraucherstatus, 0x580-0x5FF, FA): Signal(e) in Botschaft nicht gultig
+CD94E6	Botschaft (DIENSTE-ID2=110 Verbraucherstatus, 0x580-0x5FF, FA): Botschaft von diversen Sende-Steuergeraten (DSC, FRMFA, JBBF, AHM, IHKA, SM, ...) ausgefallen
+CD94E7	Botschaft (AVL_STEA_FTAX, 57.1.2, FX): Fehler in der Botschaft (Checksummenfehler)
+CD94E8	Botschaft (AVL_STEA_FTAX, 57.1.2, FX): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD94E9	Botschaft (AVL_STEA_FTAX, 57.1.2, FX): Signal(e) in Botschaft nicht gultig
+CD94EA	Botschaft (AVL_STEA_FTAX, 57.1.2, FX): Botschaft von ICM_QL ausgefallen
+CD94EB	Botschaft (SLRDI_GLB_FZM, 0x3A5, FA): Signal(e) in Botschaft nicht gultig
+CD94EC	Botschaft (DT_DISP_GRDT, 0x3FD, FA): Signal(e) in Botschaft nicht gultig
+CD94ED	Botschaft (DT_DISP_GRDT, 0x3FD, FA): Botschaft von Getriebesteuergerat ausgefallen
+CD94EE	Botschaft (AVL_RPM_WHL, 46.1.2, FX): Signalqualitat Ist_Drehzahl_Rad_VL unzureichend
+CD94EF	Botschaft (AVL_RPM_WHL, 46.1.2, FX): Signalqualitat Ist_Drehzahl_Rad_VR unzureichend
+CD94F0	Botschaft (AVL_RPM_WHL, 46.1.2, FX): Signalqualitat Ist_Drehzahl_Rad_HL unzureichend
+CD94F1	Botschaft (AVL_RPM_WHL, 46.1.2, FX): Signalqualitat Ist_Drehzahl_Rad_HR unzureichend
+CD94F7	NOx-Sensor nach DeNOx-Kat, Plausibilitat: falscher Sensor verbaut
+CD94F8	NOx-Sensor vor DeNOx-Kat, Plausibilitat: falscher Sensor verbaut
+CD94FC	Botschaft (ST_BLT_CT_SOCCU, 0x297, FA): Fehler in der Botschaft (Checksummenfehler)
+CD94FD	Botschaft (ST_BLT_CT_SOCCU, 0x297, FA): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD94FF	NOx-Sensor nach DeNOx-Kat, Plausibilitat: Kennlinien-Korrekturfaktor im Sensor (Steigung oder Offset) ausserhalb gultigem Bereich
+CD9500	NOx-Sensor vor DeNOx-Kat, Plausibilitat: Kennlinien-Korrekturfaktor im Sensor (Steigung oder Offset) ausserhalb gultigem Bereich
+CD9501	Botschaft (DIAG_OBD_SCR, 0x3EE, A): Signal(e) in Botschaft nicht gultig
+CD9502	Botschaft (DIAG_OBD_SCR, 0x3EE, A): Botschaft von SCR-Steuergerat ausgefallen
+CD9503	Botschaft (RQ_PWR_EL_SCR, 0x188, A): Signal(e) in Botschaft nicht gultig
+CD9504	Botschaft (RQ_PWR_EL_SCR, 0x188, A): Botschaft von SCR-Steuergerat ausgefallen
+CD9505	Botschaft (ST_FFLV_SCRA, 0x40B, A): Signal(e) in Botschaft nicht gultig
+CD9506	Botschaft (ST_FFLV_SCRA, 0x40B, A): Botschaft von SCR-Steuergerat ausgefallen
+CD9507	Botschaft (ST_RESO_SCRA, 0x8A, A): Signal(e) in Botschaft nicht gultig
+CD9508	Botschaft (ST_RESO_SCRA, 0x8A, A): Botschaft von SCR-Steuergerat ausgefallen
+CD9509	Botschaft (RQ_TORQ_CRSH_GRB_2, 0xA0, A): Fehler in der Botschaft (Checksummenfehler)
+CD950A	Botschaft (RQ_TORQ_CRSH_GRB_2, 0xA0, FA): Fehler in der Botschaft (Checksummenfehler)
+CD950B	Botschaft (RQ_TORQ_CRSH_GRB_2, 0xA0, A): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD950C	Botschaft (RQ_TORQ_CRSH_GRB_2, 0xA0, FA): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD950D	Botschaft (RQ_TORQ_CRSH_GRB_2, 0xA0, A): Signal(e) in Botschaft nicht gultig
+CD950E	Botschaft (RQ_TORQ_CRSH_GRB_2, 0xA0, FA): Signal(e) in Botschaft nicht gultig
+CD950F	Botschaft (RQ_TORQ_CRSH_GRB_2, 0xA0, A): Botschaft von Getriebesteuergerat ausgefallen
+CD9510	Botschaft (RQ_TORQ_CRSH_GRB_2, 0xA0, FA): Botschaft von Getriebesteuergerat ausgefallen
+CD9511	Botschaft (STAT_DS_VRFD, 256.3.4, FX): Fehler in der Botschaft (Checksummenfehler)
+CD9512	Botschaft (STAT_DS_VRFD, 256.3.4, FX): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD9513	Botschaft (STAT_DS_VRFD, 256.3.4, FX): Signal(e) in Botschaft nicht gultig
+CD9514	Botschaft (STAT_DS_VRFD, 256.3.4, FX): Botschaft von FRMFA ausgefallen
+CD9515	Botschaft (DT_GRDT, 0x1AF, A, FA): Botschafts- oder Signalfehler von Getriebesteuergerat wahrend Unterspannung
+CD9516	Botschaft (TLT_RW_STEA_FTAX_EFFV, 56.1.2, FX): Fehler in der Botschaft (Checksummenfehler)
+CD9517	Botschaft (TLT_RW_STEA_FTAX_EFFV, 56.1.2, FX): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD9518	Botschaft (TLT_RW_STEA_FTAX_EFFV, 56.1.2, FX): Signal(e) in Botschaft nicht gultig
+CD9519	Botschaft (TLT_RW_STEA_FTAX_EFFV, 56.1.2, FX): Botschaft von ICM_QL ausgefallen
+CD951A	Botschaft (ST_GRB_ECU, 0x39A, A, FA): Botschafts- oder Signalfehler von Getriebesteuergerat wahrend Unterspannung
+CD951B	Botschaft (AVL_STMOM_DV_ACT_AVL_FORC_GRD, 49.0.2, FX): Signal(e) in Botschaft nicht gultig
+CD951C	Botschaft (AVL_STMOM_DV_ACT_AVL_FORC_GRD, 49.0.2, FX): Botschaft von EPS ausgefallen
+CD951D	Botschaft (CALId-CVN von NOx-Sensor vor DeNOx-Kat, 0x362, Sensor-CAN): Botschaft von NOx-Sensor vor DeNOx-Kat ausgefallen
+CD951E	Botschaft (CALId-CVN von NOx-Sensor nach DeNOx-Kat, 0x35B, Sensor-CAN): Botschaft von NOx-Sensor nach DeNOx-Kat ausgefallen
+CD951F	Botschaft (RQ_WMOM_PT_SUM_STAB, 43.1.4, FX): Signal(e) in Botschaft nicht gultig wahrend Unterspannung
+CD9520	Botschaft (RQ_WMOM_PT_SUM_STAB, 43.1.4, FX): Botschaft von DSC ausgefallen wahrend Unterspannung
+CD9523	Botschaft (RQ_WMOM_PT_SUM_STAB_TAR_REPAT_XTRQ_FTAX_BAX, 43.1.4, FX): Fehler in der Botschaft (Checksummenfehler)
+CD9524	Botschaft (RQ_WMOM_PT_SUM_STAB_TAR_REPAT_XTRQ_FTAX_BAX, 43.1.4, FX): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD9525	Botschaft (RQ_WMOM_PT_SUM_STAB_TAR_REPAT_XTRQ_FTAX_BAX, 43.1.4, FX): Signal(e) in Botschaft nicht gultig
+CD9526	Botschaft (RQ_WMOM_PT_SUM_STAB_TAR_REPAT_XTRQ_FTAX_BAX, 43.1.4, FX): Botschaft von DSC ausgefallen
+CD9527	Botschaft (ST_REPAT_XTRQ_FTAX_BAX, 19.3.4, FX): Fehler in der Botschaft (Checksummenfehler)
+CD9528	Botschaft (ST_REPAT_XTRQ_FTAX_BAX, 19.3.4, FX): Botschaft von Sende-Steuergerat nicht aktuell (Alivecounter)
+CD9529	Botschaft (ST_REPAT_XTRQ_FTAX_BAX, 19.3.4, FX): Signal(e) in Botschaft nicht gultig
+CD952A	Botschaft (ST_REPAT_XTRQ_FTAX_BAX, 19.3.4, FX): Botschaft von LMV (Langs Momenten Verteilung) ausgefallen
+CD952B	Botschaft (ST_REPAT_XTRQ_FTAX_BAX, 19.3.4, FX): Signalqualitat Ist_Verteilung_Langsmoment_Vorderachse_Hinterachse unzureichend
+CD952C	Botschaft (RQ_WMOM_PT_SUM_STAB_TAR_REPAT_XTRQ_FTAX_BAX, 43.1.4, FX): Signalqualitat Soll_Verteilung_Langsmoment_Vorderachse_Hinterachse_Stellglied unzureichend
+CD953E	Botschaft (STAT_EKP, 0x335, FA): Signal(e) in Botschaft nicht gultig
+CD953F	Botschaft (STAT_EKP, 0x335, FA): Botschaft von EKP ausgefallen
+FFFFFF	unbekannter Fehlerort

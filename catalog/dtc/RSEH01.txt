@@ -1,0 +1,46 @@
+022600	Energiesparmode aktiv
+02FF26	Dummy Applikation-DTC
+B7FC00	Berechnungsfehler von dem Navigationsrechner
+B7FC01	Daten empfangen von der Head-Unit: unplausibel
+B7FC04	Verbindung RSE zum Infrarot Sender 1 (links): offene Leitung
+B7FC05	Verbindung RSE zum Infrarot Sender 1 (links): Kurzschluss
+B7FC06	Verbindung RSE zum Infrarot Sender 2 (rechts): offene Leitung
+B7FC07	Verbindung RSE zum Infrarot Sender 2 (rechts): Kurzschluss
+B7FC08	Video Eingang 1: kein Video- oder Sync-Signal vorhanden
+B7FC09	Video Eingang 2: kein Video- oder Sync-Signal vorhanden
+B7FC0A	Video Eingang 1: Signal ausserhalb Toleranz
+B7FC0B	Video Eingang 2: Signal ausserhalb Toleranz
+B7FC0C	Video Eingang 3: Signal ausserhalb Toleranz
+B7FC16	DVD Laufwerk Hardware Fehler
+B7FC18	DVD Medium Fehler
+B7FC19	ATC Test negativ: DVD Laufwerk defekt
+B7FC1C	Blende: Kommunikationsfehler
+B7FC1D	Blende: Hardware Fehler
+B7FC1E	Lufter Fehler
+B7FC1F	Interner Spannungsfehler
+B7FC20	Interner Temperatursfehler
+B7FC23	Externe Unterspannung
+B7FC24	Externe Uberspannung
+B7FC25	Ethernet Verbindung RSE High zur Head-Unit: Link Status von dem Ethernet Treiber nicht ok
+B7FC26	Codierungsfehler Arbeitsbereich
+B7FC27	Codierunsfehler Master Bereich
+B7FC28	Codierungsereignis nicht codiert
+B7FC29	Codierungsereignis falsches Fahrzeug
+B7FC2A	Codierungsereignis Datenubertragung fehlgeschlagen
+B7FC2B	Codierungsereignis Signatur Fehler
+B7FC2D	Hauptplatine Hardware Fehler
+B7FC2E	Flash File System fehlerhaft
+B7FC2F	Software Fehler (SWE x)
+B7FC30	Ethernet Verbindung RSE High zur Com-Box: Link Status von dem Ethernet Treiber nicht ok
+B7FC31	Video Eingang 3: kein Video- oder Sync-Signal vorhanden
+B7FC32	Verbindung RSE zum Infrarot Sender 1 (links): unbekannter Zustand
+B7FC33	Verbindung RSE zum Infrarot Sender 2 (rechts): unbekannter Zustand
+D2843F	Empfangerknoten: hat Nachricht nicht abgenommen; Puffer voll
+D28440	Uberwachungsschaltung hat Reset ausgelost
+D28442	Sender- Empfangerbaustein (FOT): Temperatur ubersteigt kritische Schwelle
+D28444	MOST: Ring wacht nicht auf
+D28445	Host hat bei fatalem Fehler vom INIC einen Reset ausgelost
+D28BFF	Dummy Netzwerk-DTC
+D28C01	Ausfall von dem linken hinteren Bildschirm
+D28C02	Ausfall von dem rechten hinteren Bildschirm
+FFFFFF	unbekannter Fehlerort

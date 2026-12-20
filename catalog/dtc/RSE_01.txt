@@ -1,0 +1,40 @@
+022600	Energiesparmode aktiv
+02FF26	Diagnosemastertest: Dummy Applikation-DTC
+B7FC04	Verbindung RSE zum Infrarot Sender 1 (links): offene Leitung
+B7FC05	Verbindung RSE zum Infrarot Sender 1 (links): Kurzschluss
+B7FC06	Verbindung RSE zum Infrarot Sender 2 (rechts): offene Leitung
+B7FC07	Verbindung RSE zum Infrarot Sender 2 (rechts): Kurzschluss
+B7FC08	Video Eingang 1 (FBAS): kein Video- oder Sync-Signal vorhanden
+B7FC09	Video Eingang 2 (FBAS oder Y von YC): kein Video- oder Synch-Signal vorhanden
+B7FC0A	Video Eingang 1 (FBAS): Signal ausserhalb Torleranz
+B7FC0B	Video Eingang 2 (FBAS oder Y von YC): Signal ausserhalb Torleranz
+B7FC0D	Video Eingang(gelb) von AV-in links: Signal ausserhalb Toleranz
+B7FC10	Video Eingang gelb von AV-in rechts: Signal ausserhalb Toleranz
+B7FC16	DVD Laufwerk: Hardware Fehler
+B7FC17	DVD Laufwerk: Software Fehler
+B7FC18	DVD Medium Fehler
+B7FC19	ATC Test negativ: DVD Laufwerk defekt
+B7FC1A	Ausfall der Kommunikation der linken hinteren Bildschirm
+B7FC1B	Ausfall der Kommunikation der rechten hinteren Bildschirm
+B7FC1C	Blende: Kommunikationsfehler
+B7FC1D	Blende: Hardware Fehler
+B7FC1E	Lufter Fehler
+B7FC1F	Interner Spannungsfehler
+B7FC20	Interner Temperaturfehler
+B7FC23	Externe Unterspannung
+B7FC24	Externe Uberspannung
+B7FC28	Codierungsfehler nicht codiert
+B7FC29	Codierungsfehler falsches Fahrzeug
+B7FC2A	Codierungsereignis Datenubertragung fehlgeschlagen
+B7FC2B	Codierungsereignis Signatur Fehler
+B7FC2C	Codierungsereignis ungultige Daten
+B7FC2D	Hauptplatine: Hardware Fehler
+B7FC2E	Flash File System: fehlerhaft
+B7FC2F	Software Fehler (SWE x )
+D2843F	Empfangerknoten: hat Nachricht nicht abgenommen, Puffer voll
+D28440	Uberwachungsschaltung hat Reset ausgelost
+D28442	Sender- Empfangerbaustein (FOT): Temperatur ubersteigt kritische Schwelle
+D28444	MOST: Ring wacht nicht auf
+D28445	Host hat bei fatalem Fehler vom INIC einen Reset ausgelost
+D28BFF	Diagnosemastertest: Dummy Netzwerk-DTC
+FFFFFF	unbekannter Fehlerort

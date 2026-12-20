@@ -1,0 +1,70 @@
+009828	Watchdog-Reset uP
+009829	Clock-Monitor-Reset uP
+00982A	Illegal Opcode uP
+00982B	incorrect body number
+00982C	System time fault
+00982D	Timeout ID 01H (STVL)
+00982E	Timeout ID 02H
+00982F	Timeout ID 03H (STVR)
+009830	Timeout ID 04H
+009831	Timeout ID 05H (SBSL)
+009832	Timeout ID 06H (SASL)
+009833	Timeout ID 07H (SBSR)
+009834	Timeout ID 08H (SASR)
+009835	Timeout ID 09H (SFZ)
+009836	Timeout ID 0AH (SIM)
+009837	Timeout ID 0BH (SASL)
+009838	Timeout ID 0CH (SASR)
+009839	Timeout ID 0DH (SFZ)
+00983A	Timeout ID 0EH
+00983B	Timeout ID 0FH
+00983C	Timeout ID 20H (SSFA)
+00983D	Timeout ID 21H (SSBF)
+00983E	Timeout ID 22H (SSH)
+00983F	Timeout ID 71H (SIM)
+009840	Coding data Checksummen error
+009841	Stack overflow
+009842	Pre-Drive-Check_3 : to few telegrams
+009843	Pre-Drive-Check_3 : Data error in telegrams
+009844	Pre-Drive-Check_3 : Transfer error
+009845	unplausible crash severity
+009846	Short cut or Interruption H/L-Side-Switch detonation circuit1
+009847	Short cut detonation circuit1 to Ground
+009848	Short cut detonation circuit1 to Plus
+009849	Resistor detonation pill detonation circuit1 to few
+00984A	Resistor detonation pill detonation circuit1 to big
+00984B	Resistor detonation pill detonation circuit1 not measured
+00984C	Interruption detonation circuit1
+00984D	Voltage detonation circuit1 n.i.O.
+00984E	Detonation capacity detonation circuit1 n.i.O.
+00984F	Coding/Configuration detonation circuit1 dissonant
+009850	Interruption Discharge circuit detonation circuit1
+009851	Short cut or Interruption H/L-Side-Switch detonation circuit2
+009852	Short cut detonation circuit2 to Ground
+009853	Short cut detonation circuit2 to Plus
+009854	Resistor detonation pill detonation circuit2 to few
+009855	Resistor detonation pill detonation circuit2 to big
+009856	Resistor detonation pill detonation circuit2 not measured
+009857	Interruption detonation circuit2
+009858	Voltage detonation circuit2 n.i.O.
+009859	Detonation capacity detonation circuit2 n.i.O.
+00985A	Coding/Configuration detonation circuit2 dissonant
+00985B	Interruption Discharge circuit detonation circuit2
+00985C	Error Acceleration sensor:Offset to big
+00985D	Error Acceleration sensor:Self check value to big
+00985E	Error Acceleration sensor:Self check value to few
+00985F	Status error Acceleration sensor
+009860	Error in alarm path
+009861	Algorithm-parameter inconsistent
+009862	EAM-parameter inconsistent
+009863	Detonation activated
+009864	COP-Watchdog faulty
+009871	Short cut or Interruption Low side switch detonation circuit1
+009872	Short cut or Interruption High side switch detonation circuit1
+009873	Short cut or Interruption Low side switch detonation circuit2
+009874	Short cut or Interruption High side switch detonation circuit2
+009875	Communication with detonation-IC disturbed
+009876	Voltage control ASE lower limiting value below target
+009877	Voltage control ASE upper limiting value exceeded
+009878	Energy saving mode active
+009879	Coding not complete

@@ -1,0 +1,33 @@
+00A928	Spannungsversorgung Kamera
+00A929	Power PC Watchdog
+00A92A	Verbindung Imager-ECU unterbrochen
+00A92B	Kamera-Kalibrierung
+00A92C	Kalibrierung Out of Range
+00A92D	Energiesparmode aktiv
+00A92E	EEPROM Kommunikation
+00A92F	Spannungsversorgung (Klemme 30)
+00A930	interne Spannungsversorgung (Netzteil 1-3)
+00A931	Aktuator
+00A932	Timeout CAN ID 1A0h (Geschwindigkeit)
+00A933	Timeot CAN ID C8h (Lenkradwinkel oben)
+00A934	Timeout CAN ID C4h (Lenkradwinkel unten)
+00A935	Timeout CAN ID 21Ah (Lampenzustand)
+00A936	Timeout CAN ID 314h (Status Fahrlicht)
+00A937	Timeout CAN ID 2A6h (Bedienung Wischer)
+00A938	Timeout CAN ID 226h (Wischergeschwindigkeit)
+00A939	PPC nicht funktionsfahig
+00A93A	Timeout CAN ID 1B4h (Status Kombi)
+00A93B	Timeout CAN ID 1EEh (operation steering rod)
+00A93D	Timeout CAN ID 130h (Klemmenstatus)
+00A941	Timeout CAN ID 330h (Kilometerstand)
+00A942	Timeout CAN ID 1D6h (Bedienung Audio Telefon)
+00A943	Timeout CAN ID 19Eh (STAT_DSC)
+00A944	Timeout CAN ID 1D0h (Engine_1, Status Motor)
+00A946	Checksummenfehler ECU EEPROM
+00A947	Checksummenfehler Kamera EEPROM
+00A948	ECU nicht korrekt kodiert
+00A949	Algorithm parameter out of range
+00A94A	CPLD error
+00A94B	EEPROM communication ECU
+00E047	Bus Off, Fehler Nr. 3h
+00FFFF	unbekannter Fehlerort

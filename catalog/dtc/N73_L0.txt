@@ -1,0 +1,283 @@
+002712	CDKDMMVE - Actuation of solenoid valve DM-TL
+002713	CDKLSVV - Reversed Lambda probes or plug assignment HDEV control module reversed
+002716	CDKHSHE - Actuation of heating sensor downstream of cat
+00271A	CDKLSV - Lambda probe upstream of cat
+00271B	CDKHSVE - Output heating probe upstream of catalytic converter
+00271C	CDKLSH - Lambda probe downstream of cat
+00271D	CDKHSV - Lambda probes heating upstream of cat
+00271E	CDKHSH - Lambda probes heating downstream of cat
+002721	CDKLASH - Lambda probe ageing downstream of cat
+002728	CDKFRAO - LR adaption multiplicative range2
+00272A	CDKFRAU - LR adaption multiplicative range1
+00272C	CDKRKAT - LR adaption additive per time
+00272E	CDKRKAZ - LR adaption additive per ignition
+002730	CDKFMAS - Mix adaption summ error
+002731	CDKENWS - camshaft controller inlet
+002733	CDKFMAS - Mix adaption summ error Bank2
+002737	CDKWFS - EWS3.3 manipulation guard
+002738	CDKKAT - Catalytic conversion
+002742	CDKMD00 - Failure recognition cyl.1
+002743	CDKMD01 - Failure recognition cyl.7
+002744	CDKMD02 - Failure recognition cyl.5
+002745	CDKMD03 - Failure recognition cyl.11
+002746	CDKMD04 - Failure recognition cyl.3
+002747	CDKMD05 - Failure recognition cyl.9
+002748	CDKMD06 - Failure recognition cyl.6
+002749	CDKMD07 - Failure recognition cyl.12
+00274A	CDKMD08 - Failure recognition cyl.2
+00274B	CDKMD09 - Failure recognition cyl.8
+00274C	CDKMD10 - Failure recognition cyl.4
+00274D	CDKMD11 - Failure recognition cyl.10
+00274E	CDKMD - Failure recognition sum error
+002753	CDKDZKU0 - Monitor magneto 1
+002754	CDKDZKU1 - Control igniter 5
+002755	CDKDZKU2 - Control igniter 3
+002756	CDKDZKU3 - Control igniter 6
+002757	CDKDZKU4 - Control igniter 2
+002758	CDKDZKU5 - Control igniter 4
+002759	CDKDZKU0 - Control igniter 7
+00275A	CDKDZKU1 - Control igniter 11
+00275B	CDKDZKU2 - Control igniter 9
+00275C	CDKDZKU3 - Control igniter 12
+00275D	CDKDZKU4 - Control igniter 8
+00275E	CDKDZKU5 - Monitor magneto 10
+002760	CDKSLS - Secondary air system
+002762	CDKSLV - Secondary air valve
+002764	CDKSLPE - Activate relay for secondary air pump
+002765	CDKSLVE - Activate secondary air valve
+002769	CDKDVEFO - Spring test throttle valve adjuster opening spring
+00276A	CDKSGA - Control module selection
+00276D	CDKTES - Tank ventilation functional check
+002772	CDKTEVE - Activate tank ventilation valve
+002774	CDKCCLOCK - plausibility system clock power module
+002775	CDKUFMV - Engine torque monitor level 2
+002776	CDKMFL - Multi-functional steering wheel interface
+002778	CDKKUPPL - Clutch switch
+002779	CDKURRAM - Control module self-test RAM
+00277A	CDKBREMS - Brake switch
+00277B	CDKURROM - Control module self-test ROM
+00277C	CDKURRST - Control module self-test RESET
+00277D	CDKUB - Battery voltage
+00277E	CDKMDB - Torque limitation level 1
+00277F	CDKN - Crankshaft sensor
+002780	CDKBM - Reference mark sensor
+002781	CDKPH - Camshaft sensor inlet
+002782	CDKPH2 - Camshaft sensor outlet
+002783	CDKLM - Hot film air mass meter
+002785	CDKDK - Throttle valve potentiometer
+002786	CDKDK1P - Throttle valve potentiometer 1
+002787	CDKDK2P - Throttle valve potentiometer 2
+002788	CDKVFZ - Driving speed
+002789	CDKSWE - Poor road recognition
+00278A	CDKTUM - Ambient temperature
+00278B	CDKTM - Engine temperature
+00278C	CDKTA - Intake air temperature
+00278D	CDKTKA - Temperature sensor radiator outlet
+00278E	CDKDDSS - Differential pressure sensor intake pipe
+002791	CDKDVET - Exchanger code without adaption
+002792	CDKDVEL - Throttle valve position monitor
+002793	CDKDVER - DK-Actuator Control devision
+002794	CDKDVEE - Throttle valve adjuster activation
+002795	CDKDVEF - Spring test throttle valve adjuster closing spring
+002796	CDKDVEU - Check bottom stop
+002797	CDKDVEV - Throttle valve adjuster error during amplifier matching
+002798	CDKDVEN - Check emergency air point
+002799	CDKDVEUB - Cancel DV adaption because of environmental conditions
+00279A	CDKDVEUW - Cancel during UMA relearn
+00279B	CDKTHS - Thermostat jamming
+00279C	CDKETS - Activation of thermostat characteristic field cooling
+00279D	CDKMLE - activation engine electric fan
+00279E	CDKAKRE - Activation of exhaust valve
+00279F	CDKLUEA - Output fanA
+0027A0	CDKELS - Activation of E box fan
+0027A2	CDKMLE - engine fan 2 activated
+0027A4	CDKDWA - EWS3.3 EWS-DME interface
+0027B0	CDKTUME - environment temperature sensor, Signal
+0027B1	CDKTUMP - environment temperature sensor, Plausibility
+0027B3	CDKEGFE - Throttle valve/HFM matching activation
+0027B4	CDKDSU - Pressure sensor environment
+0027B5	CDKENWSE - Activation of inlet VANOS
+0027B7	CDKKPE - Activation of fuel pump relay
+0027B8	CDKPDDSS - Plausibility differential pressure sensor
+0027B9	CDKPUE - Environment pressure sensor, Signal
+0027BA	CDKPUR - Environment pressure sensor, Plausibility
+0027BB	CDKANWS - camshaft control outlet
+0027BD	CDKANWSE - Activation of outlet VANOS
+0027C1	CDKPHM - Master camshaft sensor
+0027C2	CDKKOSE - Activation of air conditioning compressor controller
+0027C8	CDKTESG - DM-TL rough leakage
+0027CA	CDKDMPME - Activation of DM-TL pump motor
+0027CB	CDKDMTKNM - DM-TL Very fine leak (0.5 mm) MIL off
+0027CC	CDKDMTK - DM-TL fine leak
+0027CD	CDKDMTL - DM-TL module
+0027CE	CDKUFRLIP - Load-sensor-, wire- or ECU-error
+0027D5	CDKLLR - Idling control defective
+0027D9	CDKDHDMTE - Activation of DM-TL heating
+0027DA	CDKDGEN - Generator error
+0027DC	CDKWCA - EWS3.3 altnerating code saving
+0027E1	CDKUFSPSC - Pedal value sensor monitor
+0027E2	CDKKS1 - Knocking sensor1
+0027E3	CDKKS2 - Knocking sensor2
+0027E4	CDKKS3 - Knocking sensor3
+0027E5	CDKKS3 - Knocking sensor3
+0027E6	CDKKRNT - Knocking control zero test
+0027E7	CDKKROF - Knocking control offset
+0027E8	CDKKRTP - Knocking control test pulse
+0027E9	CDKKRNT2 - Knocking control zero test bank2
+0027EA	CDKCHDEV - CAN timeout HDEV
+0027EC	CDKCGE - CAN-EGS Signal error
+0027ED	CDKCAS - CAN-ASC/DSC signal error
+0027EE	CDKCINS - CAN-instrument cluster signal error
+0027EF	CDKCACC - CAN-ACC signal error
+0027F2	CDKFST - Plausibility tank fill level
+0027F3	CDKCVVT - CAN-Timeout VVT control module
+0027F4	CDKFSTSI - fuel level, signal
+0027F5	CDKFSTP - fuel level, plausibility
+0027F6	CDKFPP - Pedal value sensor
+0027F7	CDKFP1P - Pedal value sensor potentiometer1
+0027F8	CDKFP2P - Pedal value sensor potentiometer2
+0027FA	CDKSTS - Automatic start input
+0027FD	CDKSTA - Automatic start
+0027FE	CDKKROF2 - Knocking control offset bank2
+0027FF	CDKKRTP2 - Knocking control test pulse bank2
+002813	CDKUFSGA - Control module monitor group A
+002814	CDKUFSGB - Control module monitor group B
+002815	CDKUFSGC - Control module monitor group C
+002816	CDKUFNC - Engine speed monitor
+002818	CDKULSU - Voltage monitor probe on air (probe not fitted but connected)
+002819	CDKCDM - time out ECU-coupling
+00281E	CDKSUE - Activation of DISA
+002822	CDKMTOEL - Forced circuit EGS
+002823	CDKHSVSA - Lambda probe heating upstream of cat (in thrust)
+002825	CDKLAVH - Lambda probe ageing downstream of cat
+002827	CDKHELSU - Heating connection to signal path
+002828	CDKCARS - CAN-ARS signal error
+002829	CDKCCAS - CAN-CAS signal error
+00282A	CDKCIHKA - ICAN-HKA signal error
+00282B	CDKCPWML - CAN-PWML signal error
+00282C	CDKCSZL - CAN-SZL signal error
+00282E	CDKBWF - PWG movement
+00283A	CDKOEZS - Error oil level sensor
+00283D	CDKCANA - PT CAN bus off
+00283E	CDKVVTE - VVT enable cable activation
+00283F	CDKPOELS - Plausibility oil pressure switch
+002841	CDKLUVE - Air-encased injection valves activation
+002842	CDKGEN2 - 2. generator error
+002843	CDKPLLSU - Plausibility diagnostic LSU by LSH rear cat
+002844	CDKICLSU - Self-diagnostic CJ125 SPI communication
+002846	CDKANSKE - Activation of intake valve
+002847	CDKDDSA - Pressure switch activation
+002848	CDKHDEVRE - Output relay HDEV SG
+002849	CDKLSUIP - Cable break on pump current
+00284A	CDKLSUKS - Short circuit probe cables against earth or Ub
+00284B	CDKASVE - Control return blocking valve
+00284C	CDKDYLSU - LSU dynamic too slow
+00284F	CDKVAT - Speed display in cluster defective
+002850	CDKDVFFS - VVT guide sensor
+002851	CDKDVFFS2 - VVT-direction sensor (Bank2)
+002852	CDKDVFRS - VVT reference sensor
+002853	CDKDVFRS2 - VVT reference sensor (bank2)
+002854	CDKDVPLA - VVT sensor plausibilisation
+002855	CDKDVPLA2 - VVT sensor plausibilisation (bank2)
+002856	CDKDVUSE - VVT sensor supply voltage
+002857	CDKDVUSE2 - VVT sensor supply voltage (bank2)
+002858	CDKDVLRN - VVT learn function stop
+002859	CDKDVLRN2 - VVT learn function stop (bank2)
+00285A	CDKDVSTE - VVT actuator monitor
+00285B	CDKDVSTE2 - VVT actuator monitor (bank2)
+00285C	CDKDVCAN - VVT-CAN communication
+00285D	CDKDVCAN2 - VVT-CAN communication (bank2)
+00285E	CDKDVFSG - VVT control module internal error
+002860	CDKDVEST - VVT-output
+002862	CDKDVULV - VVT-power supply
+002864	CDKDPMEE - DM-TL pump activation error
+002865	CDKDVPMN - Performance limit VVT emergency operation
+002866	CDKDVAN - VVT stop learning necessary
+002867	CDKDVOVL - VVT system overload
+00286D	CDKEVLE3 - output HDEV9, cable 9
+00286E	CDKEVLE4 - output HDEV12, cable 12
+00286F	CDKEVLE5 - output HDEV8, cable 8
+002870	CDKEVLE6 - output HDEV10, cable 10
+002871	CDKHDEVH1 - high pressure injection valve high side 7
+002872	CDKHDEVH2 - high pressure injection valve high side 11
+002873	CDKHDEVH3 - high pressure injection valve high side 9
+002874	CDKHDEVH4 - high pressure injection valve high side 12
+002875	CDKHDEVH5 - high pressure injection valve high side 8
+002876	CDKHDEVH6 - high pressure injection valve high side 10
+002877	CDKHDEVL1 - high pressure injection valve high side 7
+002878	CDKHDEVL2 - high pressure injection valve high side 11
+00287A	CDKHDEVL3 - high pressure injection valve high side 9
+00287D	CDKHDEVL4 - high pressure injection valve low side 12
+00287E	CDKHDEVL5 - high pressure injection valve low side 8
+00287F	CDKHDEVL6 - high pressure injection valve low side 10
+002880	CDKRBVE - activation return ventilation-valve
+002889	CDKNVRMON - Plausibility monitor RAM backup
+0028C8	CDKFRST - LR deviation
+0028D6	CDKCOD - HO process error, no coding
+0028D7	CDKDGENBS - Generator communication
+0028D8	CDKNVRBUP - RAM backup error
+0028DB	CDKMINHUB - Min stroke adaption stop several times
+0028DC	CDKDGENBS2 - 2. generator communication
+0028DE	CDKHBOOST1 - Boostertimeout high pressure injection valve cyl 1
+0028DF	CDKHBOOST2 - Boostertimeout high pressure injection valve cyl 5
+0028E0	CDKHBOOST3 - Boostertimeout high pressure injection valve cyl 3
+0028E1	CDKHBOOST4 - Boostertimeout high pressure injection valve cyl 6
+0028E2	CDKHBOOST5 - Boostertimeout high pressure injection valve cyl 2
+0028E3	CDKHBOOST6 - Boostertimeout high pressure injection valve cyl 4
+0028E4	CDKHBOOST1 - Boostertimeout high pressure injection valve cyl 7
+0028E5	CDKHBOOST2 - boostertimeout high pressure injector cyl 11
+002901	CDKHBOOST3 - Boostertimeout high pressure injection valve cyl 9
+002902	CDKHBOOST4 - boostertimeout high pressure injector cyl 12
+002903	CDKHBOOST5 - Boostertimeout high pressure injection valve cyl 8
+002904	CDKHBOOST6 - boostertimeout high pressure injector cyl 10
+00290F	CDKDSKV - high pressure sensor test (signal rail pressure sensor)
+002913	CDKEVLE1 - output HDEV1, cable 1
+002914	CDKEVLE2 - output HDEV5 wire 5
+002915	CDKEVLE3 - output HDEV3, cable 3
+002916	CDKEVLE4 - output HDEV6, cable 6
+002917	CDKEVLE5 - output HDEV2, cable 2
+002918	CDKEVLE6 - output HDEV4, cable 4
+002919	CDKEVLE1 - output HDEV7, cable 7
+00291A	CDKEVLE2 - output HDEV11 cable 11
+00291B	CDKHDEVH1 - high pressure injection valve high side 1
+00291C	CDKHDEVH2 - high pressure injection valve high side 5
+00291D	CDKHDEVH3 - high pressure injection valve high side 3
+00291E	CDKHDEVH4 - high pressure injection valve high side 6
+00291F	CDKHDEVK - high pressure injection valve, communication
+002920	CDKHDEVL1 - high pressure injection valve low side 1
+002921	CDKHDEVL2 - high pressure injection valve low side 5
+002922	CDKHDEVL3 - high pressure injection valve low side 3
+002923	CDKHDEVL4 - high pressure injection valve low side 6
+002924	CDKHDR - Rail pressure control
+00292B	CDKLSUIA - LSU matching cable
+00292D	CDKLSUUN - LSU Nernst cell break
+002930	CDKLSUVM - LSU virtual earth break
+002932	CDKMSVE - output pressure control valve
+002937	CDKUFRKC - Function monitor: Lambda plausibilisation
+002940	CDKHDEVH5 - high pressure injection valve high side 2
+002941	CDKHDEVH6 - high pressure injection valve high side 4
+002942	CDKHDEVL5 - high pressure injection valve low side 2
+002943	CDKHDEVL6 - high pressure injection valve low side 4
+002944	CDKUF2SG - DME coupling messages
+00296C	CDKCTXU - CAN timeout TXU
+00296D	CDKMBV - Engine torque bank comparison
+002971	CDKSGAPL - Program and data state plausibilisation of master and slave
+00297C	CDKRLMAX - RL limiting
+00298E	CDKHDEV1 - high pressure injection valve 1
+00298F	CDKHDEV2 - high pressure injection valve 5
+002990	CDKHDEV3 - high pressure injection valve 3
+002991	CDKHDEV4 - high pressure injection valve 6
+002992	CDKHDEV5 - high pressure injection valve 2
+002993	CDKHDEV6 - high pressure injection valve 4
+002994	CDKHDEV1 - high pressure injection valve 7
+002995	CDKHDEV2 - high pressure injection valve 11
+002996	CDKHDEV3 - high pressure injection valve 9
+002997	CDKHDEV4 - high pressure injection valve 12
+002998	CDKHDEV5 - high pressure injection valve 8
+002999	CDKHDEV6 - high pressure injection valve 10
+0029AE	CDKCFC - fuel tank cap open
+00CD87	CDKCANA - PT CAN bus off
+00CD8B	CDKCANB - Local CAN bus off
+00CDC7	CDKCANA - PT CAN bus off
+00CDCB	CDKCANB - Local CAN bus off
+00FFFF	CDKZZZ - unknown error location

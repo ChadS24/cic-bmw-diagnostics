@@ -1,0 +1,181 @@
+022C00	Energiesparmode - aktiv
+02FF2C	Diagnosemaster - Dummy Application DTC
+481E00	Steuergerat Intern - Zulieferer - Nichtfluchtiger Speicher fehlerhaft
+481E01	Steuergerat Intern - Zulieferer - Flashprozess fehlerhaft
+481E02	PMA Funktionsfehler - Hands-On erkannt
+481E03	PMA Funktionsfehler - Geoffnete Tur
+481E04	PMA Funktionsfehler - Falsche Gangwahl
+481E05	PMA Funktionsfehler - Falsche Blinkerwahl
+481E06	PMA Funktionsfehler - Erkannter Schlupf
+481E07	PMA Funktionsfehler - Keine geeignete Einparkroute vorhanden
+481E08	Sensor Links - Sensor intern - Update Sensor Links fehlerhaft
+481E09	Steuergerat Intern - Ubertemperatur
+481E11	Codierung - ungueltige Daten
+481E12	Codierung - Steuergeraet nicht codiert
+481E15	Spannungsversorgung Lokale Unterspannung
+481E16	Spannungsversorgung Lokale Uberspannung
+481E17	Sensorpins - Spannung Sensor links - Kurzschluss nach UBat (KL30)
+481E18	Sensorpins - Spannung Sensor links - Kurzschluss nach Masse (KL31)
+481E19	Reserve_Vorhalt
+481E1A	Reserve_Vorhalt
+481E1B	Sensor Links - Versorgung - Unterspannung vom Steuergerat
+481E1D	Sensor Links - Sensor intern - Flashfehler
+481E1E	Sensor Links - Sensor intern - HW/SW Inkompatibilitat
+481E1F	Update Sensoren - nicht durchgefuhrt
+481E20	Sensor Links - Allgemein - Dejustage erkannt
+481E21	Sensorpins - Spannung Sensor rechts - Kurzschluss nach UBat (KL30)
+481E22	Sensorpins - Spannung Sensor rechts - Kurzschluss nach Masse (KL31)
+481E23	Reserve_Vorhalt
+481E24	Sensorpins - Rechts oder Links - Kurzschluss nach Masse
+481E25	Sensor Rechts - Versorgung - Unter- oder Uberspannung
+481E26	Sensorpins - Rechts oder Links - Kurzschluss nach UBatt
+481E27	Sensor Rechts - Sensor intern - Flashfehler
+481E28	Sensor Rechts - Sensor intern - HW/SW Inkompatibilitat
+481E29	Sensor Rechts - Sensor intern - Update Sensor Rechts fehlerhaft
+481E2A	Sensor Links - Allgemein - Ubertemperatur
+481E2B	Sensor Rechts - Allgemein - Invalid Data Respones
+481E2C	Sensor Links - Versorgung - Unter- oder Uberspannung
+481E2D	Reserve_Vorhalt
+481E2E	Reserve_Vorhalt
+481E2F	Sensor Rechts - Sensor intern - Fehlerbehandlung LIN
+481E30	Sensor Links - Allgemein - Blindheit - Montagefehler
+481E31	Codierung - Transaktion gescheitert
+481E32	Codierung - Signatur fehlerhaft
+481E33	Codierung - Falsches Fahrzeug
+481E3A	Reserve_Vorhalt
+481E3B	Sensor Links - Versorgung - Uberspannung vom Steuergerat
+481E3C	Reserve_Vorhalt
+481E3D	Sensor Rechts - Versorgung - Unterspannung vom Steuergerat
+481E3E	Sensor Rechts - Versorgung - Uberspannung vom Steuergerat
+481E3F	Sensor Rechts - Allgemein - Dejustage erkannt
+481E40	Sensor Rechts - Allgemein - Ubertemperatur
+481E41	Reserve_Vorhalt
+481E42	Reserve_Vorhalt
+481E43	Sensor Links - Sensor intern - Fehlerbehandlung LIN
+481E44	Sensor Rechts - Allgemein - Blindheit - Montagefehler
+481E45	PMA Funktionsfehler - max Einparkgeschwindigkeit uberschritten
+481E46	Reserve_Vorhalt
+481E49	Steuergerat Intern - RAM fehlerhaft
+481E4A	Sensor Links - Sensor intern - Signalpfad fehlerhaft
+481E4B	Sensor Rechts - Sensor intern - Signalpfad fehlerhaft
+481E4C	Sensor Links - Allgemein - Invalid Data Respones
+481E52	Reserve_Vorhalt
+481E53	Reserve_Vorhalt
+481E54	Reserve_Vorhalt
+481E55	Reserve_Vorhalt
+481E56	Reserve_Vorhalt
+481E57	Reserve_Vorhalt
+481E58	Reserve_Vorhalt
+481E59	Reserve_Vorhalt
+481E5A	Reserve_Vorhalt
+481E5B	Reserve_Vorhalt
+481E7D	Steuergerat Intern - ROM fehlerhaft
+481E7E	Sensor Rechts - Sensor intern Parametersatz ungultig - Defaultwerte
+481E7F	Sensor Links - Sensor intern Parametersatz ungultig - Defaultwerte
+D4041F	Busfehler (Flexray) - Physikalischer Bus Fehler
+D40420	Busfehler (Flexray) - Controller Fehler
+D40BFF	Diagnosemaster - Dummy Network DTC
+D40D1E	Busfehler (LIN_X) - Fehler Sensor links
+D40D1F	Busfehler (LIN_X) - Fehler Sensor rechts
+D41428	Botschaftsfehler (Aussentemperatur, ID: A_TEMP) - Timeout
+D4142C	Signalfehler (Aussentemperatur, ID: A_TEMP) - Ungultig
+D4144E	Signalfehler (Fahrgestellnummer, ID: FAHRGESTELLNUMMER) - Ungultig
+D4144F	Botschaftsfehler (Abstandsmeldung PDC Hinten, ID: GAP_PDC_RS) - Timeout
+D41450	Signalfehler (Blinken, ID: BLINKEN) - Ungultig
+D41451	Botschaftsfehler (Blinken, ID: BLINKEN) - Timeout
+D41482	Botschaftsfehler (Fahrgestellnummer, ID: FAHRGESTELLNUMMER) - Timeout
+D4149D	Signalfehler (Status Elektrische-Lenkung Vorderachse, ID: ST_EST) - Qualifier
+D4149E	Signalfehler (Status Funktion PDC, ID: ST_FN_PDC) - Qualifier
+D414AC	Botschaftsfehler (Fahrzeugzustand, ID: FZZSTD) - Timeout
+D414B2	Signalfehler (Fahrzeugzustand, ID: FZZSTD) - Ungultig
+D414B3	Signalfehler (Fahrzeugzustand, ID: FZZSTD) - Undefiniert
+D414B8	Botschaftsfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) - Timeout
+D414BA	Botschaftsfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) - Alive
+D414BE	Signalfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) - Ungultig
+D414BF	Signalfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) - Undefiniert
+D414C2	Botschaftsfehler (Giergeschwindigkeit Fahrzeug, ID: VYAW_VEH) - Timeout
+D414C4	Botschaftsfehler (Giergeschwindigkeit Fahrzeug, ID: VYAW_VEH) - Alive
+D414C8	Signalfehler (Giergeschwindigkeit Fahrzeug, ID: VYAW_VEH) - Ungultig
+D414E8	Botschaftsfehler (Ist Lenkwinkel Vorderachse, ID: AVL_STEA_FTAX) - Timeout
+D414EA	Botschaftsfehler (Ist Lenkwinkel Vorderachse, ID: AVL_STEA_FTAX) - Alive
+D414EE	Signalfehler (Ist Lenkwinkel Vorderachse, ID: AVL_STEA_FTAX) - Ungultig
+D414EF	Signalfehler (Ist Lenkwinkel Vorderachse, ID: AVL_STEA_FTAX) - Undefiniert
+D414F2	Botschaftsfehler (Kilometerstand/Reichweite, ID: KILOMETERSTAND) - Timeout
+D414F6	Signalfehler (Kilometerstand/Reichweite, ID: KILOMETERSTAND) - Ungultig
+D414F8	Botschaftsfehler (Klemmen, ID: KLEMMEN) - Timeout
+D414FA	Botschaftsfehler (Klemmen, ID: KLEMMEN) - Alive
+D414FC	Signalfehler (Klemmen, ID: KLEMMEN) - Ungultig
+D414FD	Signalfehler (Klemmen, ID: KLEMMEN) - Undefiniert
+D41508	Signalfehler (Status Funktion PDC, ID: ST_FN_PDC) - Ungultig
+D41509	Signalfehler (Status Funktion PDC, ID: ST_FN_PDC) - Undefiniert
+D4151C	Signalfehler (Langsbeschleunigung Schwerpunkt, ID: ACLNX_MASSCNTR) - Ungultig
+D4151D	Signalfehler (Langsbeschleunigung Schwerpunkt, ID: ACLNX_MASSCNTR) - Undefiniert
+D41544	Botschaftsfehler (Querbeschleunigung Schwerpunkt, ID: ACLNY_MASSCNTR) - Alive
+D41548	Signalfehler (Querbeschleunigung Schwerpunkt, ID: ACLNY_MASSCNTR) - Ungultig
+D41549	Signalfehler (Querbeschleunigung Schwerpunkt, ID: ACLNY_MASSCNTR) - Undefiniert
+D41570	Botschaftsfehler (Radmoment Antrieb 4, ID: WMOM_DRV_4) - Timeout
+D4157A	Signalfehler (Radmoment Antrieb 4, ID: WMOM_DRV_4) - Ungultig
+D4157B	Signalfehler (Radmoment Antrieb 4, ID: WMOM_DRV_4) - Undefiniert
+D4158C	Botschaftsfehler (Relativzeit, ID: RELATIVZEIT) - Timeout
+D4158E	Signalfehler (Abstandsmeldung PDC Hinten, ID: GAP_PDC_RS) - Ungultig
+D41590	Signalfehler (Relativzeit, ID: RELATIVZEIT) - Ungultig
+D415A0	Botschaftsfehler (Status Anhanger, ID: STAT_ANHAENGER) - Timeout
+D415A4	Signalfehler (Status Anhanger, ID: STAT_ANHAENGER) - Ungultig
+D415A5	Signalfehler (Status Anhanger, ID: STAT_ANHAENGER) - Undefiniert
+D415BC	Botschaftsfehler (Status Stabilisierung DSC, ID: ST_STAB_DSC) - Timeout
+D415C2	Signalfehler (Status Stabilisierung DSC, ID: ST_STAB_DSC) - Ungultig
+D415C4	Botschaftsfehler (Status Elektrische-Lenkung Vorderachse, ID: ST_EST) - Timeout
+D415C6	Botschaftsfehler (Status Elektrische-Lenkung Vorderachse, ID: ST_EST) - Alive
+D415C8	Signalfehler (Status Elektrische-Lenkung Vorderachse, ID: ST_EST) - Ungultig
+D415CA	Botschaftsfehler (Status Lenkung Hinterachse, ID: ST_STE_BAX) - Timeout
+D415D0	Signalfehler (Status Lenkung Hinterachse, ID: ST_STE_BAX) - Ungultig
+D415D1	Signalfehler (Status Lenkung Hinterachse, ID: ST_STE_BAX) - Undefiniert
+D4161C	Botschaftsfehler (Toleranzabgleich Rad, ID: TOMA_WHL) - Timeout
+D41620	Signalfehler (Toleranzabgleich Rad, ID: TOMA_WHL) - Ungultig
+D41621	Signalfehler (Toleranzabgleich Rad, ID: TOMA_WHL) - Undefiniert
+D41638	Botschaftsfehler (Wegstrecke Rad, ID: MILE_WHL) - Timeout
+D4163A	Botschaftsfehler (Wegstrecke Rad, ID: MILE_WHL) - Alive
+D4163E	Signalfehler (Wegstrecke Rad, ID: MILE_WHL) - Ungultig
+D41652	Botschaftsfehler (ZV und Klappenzustand, ID: STAT_ZV_KLAPPEN) - Timeout
+D41656	Signalfehler (ZV und Klappenzustand, ID: STAT_ZV_KLAPPEN) - Ungultig
+D41657	Signalfehler (ZV und Klappenzustand, ID: STAT_ZV_KLAPPEN) - Undefiniert
+D41686	Botschaftsfehler (Parken Langsfuhrung, ID: PKG_LNG) - Timeout
+D41696	Botschaftsfehler (Status Parkassistent 2, ID:ST_PMA_2) - Timeout
+D41697	Botschaftsfehler (Status System Parken 2, ID: ST_SY_PKG_2) Timeout
+D416A7	Botschaftsfehler (Abstandsmeldung PDC Vorne, ID: GAP_PDC_FS) - Timeout
+D416AB	Signalfehler (Abstandsmeldung PDC Vorne, ID: GAP_PDC_FS) - Ungultig
+D4171C	Signalfehler (Parken Langsfuhrung, ID: PKG_LNG) - Ungultig
+D41727	Botschaftsfehler (Status Parkassistent 2, ID:ST_PMA_2) - Alive
+D4172A	Botschaftsfehler (Status System Parken 2, ID: ST_SY_PKG_2) Alive
+D41744	Botschaftsfehler (Daten Antriebsstrang 2, ID: DT_PT_2) - Timeout
+D4176A	Botschaftsfehler (Parken Langsfuhrung, ID: PKG_LNG) - Alive
+D41779	Signalfehler (Status Parkassistent 2, ID:ST_PMA_2) - Ungultig
+D4177A	Signalfehler (Status System Parken 2, ID: ST_SY_PKG_2) Ungultig
+D417BF	Signalfehler (Parken Langsfuhrung, ID: PKG_LNG) - Qualifier
+D417D6	Signalfehler (Status Parkassistent 2, ID:ST_PMA_2) - Qualifier
+D4181C	Signalfehler (Parken Langsfuhrung, ID: PKG_LNG) - Undefiniert
+D41825	Signalfehler (Status Parkassistent 2, ID:ST_PMA_2) - Undefiniert
+D4182A	Signalfehler (Status System Parken 2, ID: ST_SY_PKG_2) Undefiniert
+D418DC	Botschaftsfehler (Status Funktion PDC, ID: ST_FN_PDC) - Timeout
+D41932	Botschaftsfehler (Uhrzeit/Datum, ID: UHRZEIT_DATUM) - Timeout
+D41936	Signalfehler (Uhrzeit/Datum, ID: UHRZEIT_DATUM) - Ungultig
+D41937	Signalfehler (Uhrzeit/Datum, ID: UHRZEIT_DATUM) - Undefiniert
+D419AB	Signalfehler (Daten Antriebsstrang 2, ID: DT_PT_2) - Ungultig
+D41A28	Botschaftsfehler (Status System Parken, ID: ST_SY_PKG) - Timeout
+D41A2C	Signalfehler (Status System Parken, ID: ST_SY_PKG) - Ungultig
+D41A2D	Signalfehler (Status System Parken, ID: ST_SY_PKG) - Undefiniert
+D41A3E	Signalfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) - Qualifier
+D41A3F	Signalfehler (Giergeschwindigkeit Fahrzeug, ID: VYAW_VEH) - Qualifier
+D41A53	Signalfehler (Ist Lenkwinkel Vorderachse, ID: AVL_STEA_FTAX) - Qualifier
+D41A57	Signalfehler (Langsbeschleunigung Schwerpunkt, ID: ACLNX_MASSCNTR) - Qualifier
+D41A62	Signalfehler (Querbeschleunigung Schwerpunkt, ID: ACLNY_MASSCNTR) - Qualifier
+D41A84	Signalfehler (Toleranzabgleich Rad, ID: TOMA_WHL) - Qualifier
+D41A98	Signalfehler (Wegstrecke Rad, ID: MILE_WHL) - Qualifier
+D41B2C	Botschaftsfehler (Langsbeschleunigung Schwerpunkt, ID: ACLNX_MASSCNTR) - Timeout
+D41B2F	Botschaftsfehler (Langsbeschleunigung Schwerpunkt, ID: ACLNX_MASSCNTR) - Alive
+D42C05	Signalfehler (Aussentemperatur, ID: A_TEMP) - Undefiniert
+D42C0A	Signalfehler (Blinken, ID: BLINKEN) - Undefiniert
+D42C0D	Signalfehler (Daten Antriebsstrang 2, ID: DT_PT_2) - Undefiniert
+D42C67	Signalfehler (Status Stabilisierung DSC, ID: ST_STAB_DSC) - Qualifier
+D42D47	Signalfehler (Status Lenkung Hinterachse, ID: ST_STE_BAX) - Qualifier
+FFFFFF	unbekannter Fehlerort

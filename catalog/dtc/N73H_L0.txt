@@ -1,0 +1,195 @@
+000001	Ungultiger Parameter
+000837	FI_BSDGLOB - Fehler Kommunikation global
+000839	FI_TOENS - Oelzustand
+00083A	FI_H2KRNOT - H2 Klopfen Notlauf
+00083B	FI_AKR - Abgasklappe
+00083C	FI_BSD_4 - BSD Kanal
+00083D	FI_ASK - Ansaugklappe
+00083E	FI_RAV - Rucklaufabsperrventil
+00083F	FI_KFKE - Kennfeldthermostat Endstufe
+000840	FI_H2DRE - H2 Druckregler Endstufe
+000841	FI_EBOXL - Endstufe E-Boxluefter
+000842	FI_BH2E - Endstufe Umschaltung B/H2
+000843	FI_FST - Benzin Tankfullstand
+002715	FI_HSV2 - Lambdasonden-Heizung vor Katalysator Bank 2
+00271A	FI_LSV - Lambda-Sonde vor Kat
+00271D	FI_HSV - Lambdasonden-Heizung vor Katalysator
+002722	FI_LSV2 - Lambda-Sonde vor Kat Bank 2
+002731	FI_ENWS - Fehler Einlassnockenwellensteuerung
+002737	FI_EWS - EWS Kommunikation
+002753	FI_ZKU1 - Zundkreisueberwachung Zyl 1
+002754	FI_ZKU5 - Zundkreisueberwachung Zyl 5
+002755	FI_ZKU3 - Zundkreisueberwachung Zyl 3
+002756	FI_ZKU6 - Zundkreisueberwachung Zyl 6
+002757	FI_ZKU2 - Zundkreisueberwachung Zyl 2
+002758	FI_ZKU4 - Zundkreisueberwachung Zyl 4
+002759	FI_ZKU7 - Zundkreisueberwachung Zyl 7
+00275A	FI_ZKU11 - Zundkreisueberwachung Zyl 11
+00275B	FI_ZKU9 - Zundkreisueberwachung Zyl 9
+00275C	FI_ZKU12 - Zundkreisueberwachung Zyl 12
+00275D	FI_ZKU8 - Zundkreisueberwachung Zyl 8
+00275E	FI_ZKU10 - Zundkreisueberwachung Zyl 10
+002760	FI_PH0_PER - Fehler Periode
+002761	FI_PH1_PER - Fehler Periode
+002762	FI_PH0_PSN - Fehler Position
+002769	FI_DKAD_FOE - DK-Adaption Feder oeffnend
+00276C	FI_PH1_PSN - Fehler Position
+002774	FI_T_SYS - Fehler Systemzeit vom Powermodul
+00277D	FI_UB - Batteriespannung
+00277F	FI_NKW - Kurbelwellengeber
+002780	FI_BM - Fehler Bezugsmarke (KW-Geber)
+002781	FI_PHE - Nockenwellengeber Einlass
+002782	FI_PHA - Nockenwellengeber Auslass
+002783	FI_HFM - Luftmassenmesser
+002785	FI_DK - Drosselklappe Gleichlauf Poti1 oder Poti2
+002786	FI_DKPOT1 - Drosselklappe Poti1
+002787	FI_DKPOT2 - Drosselklappe Poti2
+002788	FI_VFZG - Fahrzeuggeschwindigkeit
+002789	FI_CAN_SWE - Schlechtweg-Erkennung
+00278A	FI_TUMG - Fehler Umgebungstemperatur
+00278B	FI_TMOT - Motortemperatur
+00278C	FI_TANS - Sensorspannung Ansauglufttemperatur
+00278D	FI_TKA - Summenfehler Temperatur Kuhlerausgang
+00278E	FI_DPSR - Differenzdrucksensor
+002792	FI_DKPOS - DK-Positionsueberwachung
+002793	FI_DKST_REGB - DK-Steller Regelbereich
+002794	FI_DKST_ANST - DK-Steller Ansteuerung
+002795	FI_DKAD_FS - DK-Adaption Feder schliessend
+002796	FI_DKAD_UMA - DK-Adaption unterer Anschlag
+002797	FI_DKAD_GAIN - DK-Steller Fehler bei Verstaerkerabgleich
+002798	FI_DKAD_NLP - DK-Adaption Notluftposition
+002799	FI_DKAD_UWBD - Abbruch DK-Adaption wegen Umweltbedingung
+00279A	FI_DKST_UMA - DK-Steller Abbruch UMA Neulernen
+00279D	FI_ELUEE - E-Luefter Endstufe
+0027A4	FI_DWA - EWS Leitung
+0027B4	FI_PUS - Umgebungsdrucksensor
+0027B5	FI_ENWSE - Fehlerindex Nockenwellensteuerung Einlass Endstufe
+0027BB	FI_ANWS - Fehler Auslassnockenwellensteuerung
+0027BD	FI_ANWSE - Fehlerindex Nockenwellensteuerung Einlass Endstufe
+0027C1	FI_PHM - Nockenwellengeber - Masternockenwelle
+0027C2	FI_KOSE - Klima- Kompressorsteurung Endstufe
+0027DA	FI_GEN - Fehler Generator
+0027DC	FI_WCA - EWS Speicher
+0027EA	FI_CAN_H2BOX - CAN-H2Box-Fehler
+0027EC	FI_EGS - Fehler Can-Botschaft Automatikgetriebe
+0027ED	FI_ASC - Fehler Can-Botschaft ASC
+0027EE	FI_CAN_KOMBI - Fehler CAN-Botschaft Kombi
+0027F2	FI_TANK_B - Plausibilitaet Tankfuellstand
+0027F3	FI_VVTLC - Fehler LoCan-Botschaft VVT
+0027F7	FI_PWG1 - Pedalwert Poti 1
+0027F8	FI_PWG2 - Pedalwert Poti 2
+002819	FI_CAN_DME - CAN-DME-Fehler
+002828	FI_CAN_ARS - CAN-ARS-Fehler
+002829	FI_CAN_CAS - CAN-CAS-Fehler
+00282A	FI_INS - Fehler Can-Botschaften vom IHKA
+00282B	FI_CAN_PM - CAN-Powermodul-Fehler
+00282C	FI_CAN_SZL - CAN-SZL-Fehler
+00283A	FI_QLT - Oelqualitaet
+00283E	FI_VVTE - VVT Endstufe
+00284F	FI_V_FZG - Geschwindigkeit Fahrzeug vom Kombi
+002850	FI_VVTFFS - VVT - Fuehrungssensor
+002852	FI_VVTFRS - VVT - Referenzsensor
+002854	FI_VVTPLA - VVT - Sensorplausibilisierung
+002856	FI_VVTUSE - VVT - Versorgungsspannung Sensor
+002858	FI_VVTLRN - VVT - Lernfunktion Anschlag
+00285C	FI_CAN_VVT - Fehlermeldung von VVT
+00285E	FI_VVTFSG - VVT-Steuergeraet interner Fehler
+002862	FI_VVTULV - VVT-Leistungsversorgung
+002865	FI_DVPMN - Leistungsbegrenzung VVT
+002866	FI_VVTAN - VVT Anschlaege lernen notwendig
+002867	FI_VVTOVL - VVT-Systemueberlast
+00286D	FI_EVZ9 - Endstufendiagnose Ventilansteuerung H2Box
+00286E	FI_EVZ12 - Endstufendiagnose Ventilansteuerung H2Box
+00286F	FI_EVZ8 - Endstufendiagnose Ventilansteuerung H2Box
+002870	FI_EVZ10 - Endstufendiagnose Ventilansteuerung H2Box
+002871	FI_EVHKS7 - Einspritzventil Highside Kurzschluss7
+002872	FI_EVHKS11 - Einspritzventil Highside Kurzschluss11
+002873	FI_EVHKS9 - Einspritzventil Highside Kurzschluss9
+002874	FI_EVHKS12 - Einspritzventil Highside Kurzschluss12
+002875	FI_EVHKS8 - Einspritzventil Highside Kurzschluss8
+002876	FI_EVHKS10 - Einspritzventil Highside Kurzschluss10
+002877	FI_ESVLB7 - Einspritzventil Lowside Benzin 7
+002878	FI_ESVLB11 - Einspritzventil Lowside Benzin 11
+00287A	FI_ESVLB9 - Einspritzventil Lowside Benzin 9
+00287D	FI_ESVLB12 - Einspritzventil Lowside Benzin 12
+00287E	FI_ESVLB8 - Einspritzventil Lowside Benzin 8
+00287F	FI_ESVLB10 - Einspritzventil Lowside Benzin 10
+002896	FI_PH0_PLA - Fehler Plaubilisierung
+002897	FI_PH1_PLA - Fehler Plaubilisierung
+0028D7	FI_BSD - Fehler Kommunikation
+00290F	FI_DSKV - Benzin Raildrucksensor
+002913	FI_EVZ1 - Endstufendiagnose Ventilansteuerung H2Box
+002914	FI_EVZ5 - Endstufendiagnose Ventilansteuerung H2Box
+002915	FI_EVZ3 - Endstufendiagnose Ventilansteuerung H2Box
+002916	FI_EVZ6 - Endstufendiagnose Ventilansteuerung H2Box
+002917	FI_EVZ2 - Endstufendiagnose Ventilansteuerung H2Box
+002918	FI_EVZ4 - Endstufendiagnose Ventilansteuerung H2Box
+002919	FI_EVZ7 - Endstufendiagnose Ventilansteuerung H2Box
+00291A	FI_EVZ11 - Endstufendiagnose Ventilansteuerung H2Box
+00291B	FI_EVHKS1 - Einspritzventil Highside Kurzschluss1
+00291C	FI_EVHKS5 - Einspritzventil Highside Kurzschluss5
+00291D	FI_EVHKS3 - Einspritzventil Highside Kurzschluss3
+00291E	FI_EVHKS6 - Einspritzventil Highside Kurzschluss6
+00291F	FI_H2BDEF - H2Box-Defaultwerte
+002920	FI_ESVLB1 - Einspritzventil Lowside Benzin 1
+002921	FI_ESVLB5 - Einspritzventil Lowside Benzin 5
+002922	FI_ESVLB3 - Einspritzventil Lowside Benzin 3
+002923	FI_ESVLB6 - Einspritzventil Lowside Benzin 6
+002924	FI_HDR - Benzin Raildruckregler
+002932	FI_MSVE - Endstufendiagnose Mengensteuerventil
+002940	FI_EVHKS2 - Einspritzventil Highside Kurzschluss2
+002941	FI_EVHKS4 - Einspritzventil Highside Kurzschluss4
+002942	FI_ESVLB2 - Einspritzventil Lowside Benzin 2
+002943	FI_ESVLB4 - Einspritzventil Lowside Benzin 4
+002944	FI_CAN_DME_K - CAN-DME-KopplungsFehler
+003001	FI_H2RT_NOT - Temperatur H2-Rail Notumschaltung
+003002	FI_H2RT - Temperatur H2-Rail
+003003	FI_H2RP_NOT - Druck H2-Rail Notumschaltung
+003004	FI_H2RP - Druck H2-Rail
+003005	FI_CAN_NOX - CAN-Nox-Sensor-Fehler
+003007	FI_CAN_CESG - CAN-CE-Steuergerate-Fehler
+003008	FI_CANNOX - CAN NOX H2Box
+003021	FI_EBVLH1 - Einblaseventil Lowside H2 Zyl 1
+003022	FI_EBVLH10 - Einblaseventil Lowside H2 Zyl 10
+003023	FI_EBVLH11 - Einblaseventil Lowside H2 Zyl 11
+003024	FI_EBVLH12 - Einblaseventil Lowside H2 Zyl 12
+003025	FI_EBVLH2 - Einblaseventil Lowside H2 Zyl 2
+003026	FI_EBVLH3 - Einblaseventil Lowside H2 Zyl 3
+003027	FI_EBVLH4 - Einblaseventil Lowside H2 Zyl 4
+003028	FI_EBVLH5 - Einblaseventil Lowside H2 Zyl 5
+003029	FI_EBVLH6 - Einblaseventil Lowside H2 Zyl 6
+003030	FI_EBVLH7 - Einblaseventil Lowside H2 Zyl 7
+003031	FI_EBVLH8 - Einblaseventil Lowside H2 Zyl 8
+003032	FI_EBVLH9 - Einblaseventil Lowside H2 Zyl 9
+003033	FI_H2BBOOST - H2Box-Endstufe Boost-Timeout
+003034	FI_H2BSEG - H2Box-Segmenteingang
+003035	FI_H2BSYS - H2Box-Systemfehler
+003036	FI_H2BUB - H2Box-Betriebspannung
+003037	FI_H2BUSENS - H2Box-Sensorversorgung
+003038	FI_EVHS1 - Einspritzventil Highside 1
+003039	FI_EVHS2 - Einspritzventil Highside 2
+003040	FI_EVHS3 - Einspritzventil Highside 3
+003041	FI_EVHS4 - Einspritzventil Highside 4
+003042	FI_EVHS5 - Einspritzventil Highside 5
+003043	FI_EVHS6 - Einspritzventil Highside 6
+003044	FI_EVHS7 - Einspritzventil Highside 7
+003045	FI_EVHS8 - Einspritzventil Highside 8
+003046	FI_EVHS9 - Einspritzventil Highside 9
+003047	FI_EVHS10 - Einspritzventil Highside 10
+003048	FI_EVHS11 - Einspritzventil Highside 11
+003049	FI_EVHS12 - Einspritzventil Highside 12
+00304A	FI_OELD - Oeldruckschalter
+00304B	FI_USENS_DK - Sensorversorgung Poti Drosselklappe
+00304C	FI_USENS_PWG - Sensorversorgung Poti Pedalwertgeber
+00304D	FI_USENS_HFM - Sensorversorgung HFM
+00304E	FI_H2_AGA - Endstufendiagnose MSV
+00304F	FI_DKPOT12 - Drosselklappe Gleichlauf Poti1 und Poti2
+003050	FI_H2BMODE - H2Box-Modus Eingang Kraftstoffart
+003051	FI_CAN_DSC - CAN-Fehler DSC
+003052	FI_DKAD_OMA - DK-Adaption oberer Anschlag
+003053	FI_DKAD - Summenfehler DK-Adaption
+003054	FI_TKASIG - Signalfehler TKA
+003055	FI_TKAPL - Plaus.fehler TKA
+00CD87	FI_CAN_PT - Sendefehler PT-CAN
+00CD8B	FI_CAN_LO - Sendefehler LO-CAN
+00FFFF	Unbekannter Fehlerort

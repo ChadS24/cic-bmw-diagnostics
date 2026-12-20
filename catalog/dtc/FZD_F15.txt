@@ -1,0 +1,85 @@
+025600	Energiesparmode aktiv
+02FF56	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
+030200	SHD, Relais Offnen, fehlende Aussgangsspannung: Relaiskleber oder Sicherung defekt oder Kurzschluss nach Masse
+030201	SHD, Relais Schliessen, keine Aussgangsspannung: Relaiskleber oder Sicherung defekt oder Kurzschluss nach Masse
+030202	SHD, Relais Offnen: Kurzschluss nach Ubatt oder Relaiskleber
+030203	SHD, Relais Schliessen: Kurzschluss nach Ubatt oder Relaiskleber
+030205	SHD, Hallelement A: Hallelement defekt oder Leitungsunterbrechung
+030206	SHD, Hallelement B: Hallelement defekt oder Leitungsunterbrechung
+030207	SHD, Hallelemente A und B: Motoreinheit defekt oder Leitungsunterbrechung
+030208	SHD: Hallelemente A und B: Kurzschluss Motorzuleitung nach Ubatt oder Relaiskleber oder Einheit mechanisch bewegt
+030209	SHD, Hallelemente A und B: Kurzschluss zwischen Zuleitung oder Motoreinheit defekt
+03020A	SHD, Hallelement A: Kurzschluss nach Masse
+03020B	SHD, Hallelement B: Kurzschluss nach Masse
+03020C	SHD, Hallelement A: Kurzschluss nach Ubatt
+03020D	SHD, Hallelement B: Kurzschluss nach Ubatt
+03020E	SHD, Hallelement A: Leitungsunterbrechung
+03020F	SHD, Hallelement B: Leitungsunterbrechung
+030210	SHD: Hallelemente zeigen falsche Drehrichtung: Verpolung Stecker oder Kabelbaum
+030211	SHD, Bewegung falscher Motor: Verpolung Stecker oder Kabelbaum
+030212	SHD: Timeout Ansteuerung, keine Blockerkennung
+030214	SHD: Nullposition uberfahren, Normierungsverlust
+030215	SHD: ungultige Kennlinie, keine Normierung vorhanden
+030216	SHD: Motortemperatur 90% Schwelle uberschritten
+030217	SHD: Motorlauf wegen Ubertemperatur unterbrochen
+030218	SHD: Kein Motorstart wegen Uberspannung oder Unterspannung
+030219	SHD: Checksumme Codierung fehlerhaft
+03021C	SHD: Keine Initialisierung aufgrund ungultiger Randbedingungen (Motortreiber)
+03021D	SHD: Abschaltung Hallvorsorgung wegen Uberspannung
+03021E	SHD: Motoransteuerung nicht moglich, keine Spannung am Relaiseingang
+030220	SHD: System nicht normiert
+030280	ESH, Relais Offnen, fehlende Aussgangsspannung: Relaiskleber oder Sicherung defekt oder Kurzschluss nach Masse
+030281	ESH, Relais Schliessen, keine Aussgangsspannung: Relaiskleber oder Sicherung defekt oder Kurzschluss nach Masse
+030282	ESH, Relais Offnen: Kurzschluss nach Ubatt oder Relaiskleber
+030283	ESH, Relais Schliessen: Kurzschluss nach Ubatt oder Relaiskleber
+030285	ESH, Hallelement A: Hallelement defekt oder Leitungsunterbrechung
+030286	ESH, Hallelement B: Hallelement defekt oder Leitungsunterbrechung
+030287	ESH, Hallelemente A und B: Motoreinheit defekt oder Leitungsunterbrechung
+030288	ESH: Hallelemente A und B: Kurzschluss Motorzuleitung nach Ubatt oder Relaiskleber oder Einheit mechanisch bewegt
+030289	ESH, Hallelemente A und B: Kurzschluss zwischen Zuleitung oder Motoreinheit defekt
+03028A	ESH, Hallelement A: Kurzschluss nach Masse
+03028B	ESH, Hallelement B: Kurzschluss nach Masse
+03028C	ESH, Hallelement A: Kurzschluss nach Ubatt
+03028D	ESH, Hallelement B: Kurzschluss nach Ubatt
+03028E	ESH, Hallelement A: Leitungsunterbrechung
+03028F	ESH, Hallelement B: Leitungsunterbrechung
+030290	ESH: Hallelemente zeigen falsche Drehrichtung: Verpolung Stecker oder Kabelbaum
+030291	ESH, Bewegung falscher Motor: Verpolung Stecker oder Kabelbaum
+030292	ESH: Timeout Ansteuerung, keine Blockerkennung
+030294	ESH: Nullposition uberfahren, Normierungsverlust
+030295	ESH: ungultige Kennlinie, keine Normierung vorhanden
+030296	ESH: Motortemperatur 90% Schwelle uberschritten
+030297	ESH: Motorlauf wegen Ubertemperatur unterbrochen
+030298	ESH: Kein Motorstart wegen Uberspannung oder Unterspannung
+030299	ESH: Checksumme Codierung fehlerhaft
+03029C	ESH: Keine Initialisierung aufgrund ungultiger Randbedingungen (Motortreiber)
+03029D	ESH: Abschaltung Hallvorsorgung wegen Uberspannung
+03029E	ESH: Motoransteuerung nicht moglich, keine Spannung am Relaiseingang
+0302A0	ESH: System nicht normiert
+801A00	Diebstahlwarnanlage, Ultraschall-Senorik: ein oder zwei Kanale defekt
+801A01	Diebstahlwarnanlage: LED oder Leitung LED Kurzschluss nach Plus
+801A02	Codierung: Steuergerat ist nicht codiert
+801A03	Schiebedach, Bedienschalter: unzulassige Kombination der Schaltereingange
+801A05	Codierung: Fehler bei Codierung aufgetreten
+801A06	Codierung: Signatur fur Daten ungultig
+801A07	Codierung: Codierung passt nicht zum Fahrzeug
+801A08	Codierung: Unplausible Daten wahrend Transaktion
+801A32	Schiebedach, Bedienschalter: Taster hangt
+801A38	Unterspannung erkannt
+801A39	Uberspannung erkannt
+801A4B	SINE: Externe Versorgung Unterspannung
+801A4C	SINE: Interne Versorgung Unterspannung
+801A4D	SINE: EEPROM fehlerhaft
+801A4E	SINE: Aktiver Schutz fehlerhaft
+801A4F	SINE: Aufweckzeit fehlerhaft
+801A50	SINE: Sirenenschaltkreis defekt
+801A51	SINE: Neigungsgeber defekt
+801A52	SINE: Kodierdaten Schreibfehler
+801A53	SINE: Selbsttest timeout
+801A54	Diebstahlwarnanlage: DWA-LED: Kurzschluss nach Masse
+801A55	Diebstahlwarnanlage: Alarm - Details im Alarmspeicher
+801A56	Diebstahlwarnanlage: Panikalarm - Details im Panikspeicher
+DE8468	BODY-CAN Control Module Bus OFF
+DE8BFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
+DE8C5E	LIN Sine, Kommunikationsfehler
+FFFFFF	unbekannter Fehlerort

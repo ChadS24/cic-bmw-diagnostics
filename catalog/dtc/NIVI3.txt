@@ -1,0 +1,80 @@
+025700	Energiesparmode aktiv
+02FF57	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
+800480	NiVi-Steuergerat, FBAS-Ausgang (+): Kurzschluss nach Plus
+800481	NiVi-Steuergerat, FBAS-Ausgang (-): Kurzschluss nach Plus
+800484	LVDS-Leitungen: Defekt erkannt
+800486	NiVi-Steuergerat, Video-Eingangssignal: Kein Sync-Signal oder Video-Signal von Kamera
+800487	NiVi-Kamera: Unterspannung erkannt
+800488	NiVi-Steuergerat: Stromaufnahme der Kamera zu hoch
+80048A	NiVi-Steuergerat: Unterspannung erkannt
+80048B	NiVi-Steuergerat: Uberspannung erkannt
+80048C	NiVi-Kamera: Abschaltung wegen Ubertemperatur
+80048E	NiVi-Kamera: Heizwendel der Linse defekt
+800490	NiVi-Kamera: Kamera dejustiert
+800491	NiVi-Kamera: IR-Sensor defekt
+800492	NiVi-Kamera: Blendenmotor defekt
+800493	NiVi-Kamera: Maximale Anzahl defekter Pixel uberschritten
+800494	NiVi-Kamera: Interner Softwarefehler
+800495	Diebstahlschutz: falsche Zuordnung der Komponenten
+800496	Diebstahlschutz: Freischaltcode fur Steuergerat ungultig
+800497	Diebstahlschutz: Freischaltcode fur Kamera ungultig
+800498	NiVi-Kamera: Eingefrorenes Bild
+800499	NiVi-Steuergerat: Unzulassige Softwarekonfiguration; Codierung nicht durchgefuhrt
+80049A	NiVi-Steuergerat: Interner Softwarefehler
+80049B	NiVi-Steuergerat: Abschaltung wegen Ubertemperatur
+80049C	NiVi-Steuergerat: Interner Hardwarefehler
+80049D	NiVi-Taster: Unzulassigen Tastenstatus erkannt (bei E70)
+80049E	NiVi-Steuergerat: Eingefrorenes Bild
+8004B0	Codierung: Steuergerat nicht codiert
+8004B1	Codierung: Fehler bei Codierung aufgetreten
+8004B2	Codierung: Signatur fur Daten nicht gultig
+8004B3	Codierung: Codierung passt nicht zum Fahrzeug
+8004B4	Codierung: unplausible Daten wahrend der Transaktion
+8004B5	Gezieltes Anleuchten konnte nicht ausgefuhrt werden
+8004B6	Blindheit erkannt
+8004B7	Diebstahlschutz: Freischaltcode fur Sicherheitsfahrzeuge ungultig
+8004B8	NiVi-Kamera: Uberspannung erkannt
+8004B9	NiVi-Kamera: EEPROM Fehler
+8004BA	NiVi-Steuergerat: Fehler ECU DSP Speicher
+DEC401	FA-CAN Physikalischer Busfehler
+DEC40A	FA-CAN Control Module Bus OFF
+DECBFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
+DEE400	Botschaft (0x28A, Bedienung Taster Night-Vision): Ausfall
+DEE402	Botschaft (0x3A0, Fahrzeugzustand): Ausfall
+DEE403	Botschaft (0x1A1, Geschwindigkeit Fahrzeug): Ausfall
+DEE404	Botschaft (0x19F, Giergeschwindigkeit Fahrzeug): Ausfall
+DEE405	Botschaft (0x330, Kilometerstand/Reichweite): Ausfall
+DEE406	Botschaft (0x21A, Lampenzustand): Ausfall
+DEE407	Botschaft (0x199, Langsbeschleunigung Schwerpunkt): Ausfall
+DEE409	Botschaft (0x328, Relativzeit): Ausfall
+DEE40A	Botschaft (0x314, Status Fahrlicht): Ausfall
+DEE40B	Botschaft (0x23A, Status Funkschlussel): Ausfall
+DEE40C	Botschaft (0x380, Fahrgestellnummer): Ausfall
+DEE40D	Botschaft (0x2A5, Status Helligkeit Umgebung): Ausfall
+DEE40E	Botschaft (0x2CA, Aussentemperatur): Ausfall
+DEE410	Botschaft (0x213, Status HUD): Ausfall
+DEE411	Botschaft (0x3F9, Daten Antriebsstrang 2): Ausfall
+DEE412	Botschaft (0x1D7, Status GZA Rechts): Ausfall
+DEE413	Botschaft (0x1BE, Status GZA Links): Ausfall
+DEE414	Botschaft (0x95, Objektdaten blendfreier Fernlicht-Assistent): Ausfall
+DEE415	Botschaft (0x163, Neigung Fahrbahn): Ausfall
+DEE416	Botschaft (Status Objekt Koordination, ID: STAT_OBJ_COOR) - Timeout
+DEE41F	Botschaft (0x12F, Klemmen): Ausfall
+DEEC00	Signal (0x21C) ungultig empfangen: Bedienung Night Vision (Bildzustand Ein / Aus)
+DEEC01	Signal (0x12F) ungultig empfangen: Signal Klemmen Fehler (Status Klemme)
+DEEC03	Signal (0x21C) ungultig empfangen: Bedienung Night Vision(Objekterkennung)
+DEEC04	Signal (0x28A) ungultig empfangen: Bedienung_Taster_Night-Vision
+DEEC07	Signal (0x19F) ungultig empfangen: Giergeschwindigkeit_Fahrzeug
+DEEC09	Signal (0x199) ungultig empfangen: Langsbeschleunigung_Schwerpunkt
+DEEC0A	Signal (0x226) ungultig empfangen: Status_Regensensor
+DEEC0B	Signal (0x314) ungultig empfangen: Status_Sensor_Fahrlicht
+DEEC0C	Signal (0x380) ungultig empfangen: Nummer_Fahrgestell
+DEEC0D	Signal (0x2A5) ungultig empfangen: Wert_Helligkeit_Umgebung
+DEEC0E	Signal (0x2CA) ungultig empfangen: Aussentemperatur
+DEEC0F	Signal (0x252) ungultig empfangen: Position_Wischerblatt
+DEEC10	Signal (0x213) ungultig empfangen: Status_Backlight_HUD
+DEEC11	Signal (0x3F9) ungultig empfangen: Status_Antrieb_Fahrzeug
+DEEC12	Signal (0x95) ungultig empfangen: Objektdaten blendfreier Fernlicht-Assistent
+DEEC13	Signal (0x163) ungultig empfangen: Neigung_Fahrbahn
+DEEC16	Signal STAT_OBJ_COOR:ST_AVAI_CHAIN_WARN (0x21F) is invalid
+FFFFFF	unbekannter Fehlerort

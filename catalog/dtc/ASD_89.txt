@@ -1,0 +1,20 @@
+00AD48	Energy-saving mode active
+00AD49	Internal control unit fault Hardware
+00AD4A	Undervoltage detected
+00AD4B	Overvoltage detected
+00AD4C	RAD ON line: Short circuit to positive or open circuit
+00AD4D	RAD ON line: short circuit to ground
+00AD4E	Control device: detect overtemperature
+00AD4F	Error speaker channel front left (open circuit or short circuit to earth or positive)
+00AD50	Error speaker channel front right (open circuit or short circuit to earth or positive)
+00AD51	Error speaker channel left rear (open circuit or short circuit to earth or positive)
+00AD52	Error speaker channel right rear (open circuit or short circuit to earth or positive)
+00AD53	Coding: Control unit is not encoded
+00AD54	Invalid coding for equalizing
+00AD55	Internal control unit error software
+00D8C4	CAN communication error
+00D8C7	BODY CAN Control Module Bus OFF
+00D8EC	Embassy (motor data, 1D0h): failure or invalid signal
+00D8ED	Message (torque 1, A8h): failure or invalid signal
+00D8FC	Embassy (torque 3, AAh): failure or invalid signal
+00FFFF	unknown fault

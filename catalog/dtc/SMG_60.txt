@@ -1,0 +1,133 @@
+004F00	Ebene 2 Getriebe
+004F01	Ebene 2 RAM
+004F02	Ebene 2 Input
+004F03	Ebene 2 Kupplung
+004F04	Ebene 3
+004F20	NVRAM Laden unplausibel
+004F21	Auswertung ESTATE
+004F22	Adaptionswerte Getriebe
+004F40	Druckbandunterschreitung HE/Hydraulikeinheit
+004F41	Druckbandueberschreitung HE/Hydraulikeinheit
+004F42	Baugruppe HE/Hydraulikeinheit
+004F43	Einschaltdauer HE/Hydraulikeinheit
+004F44	Missbrauch HE/Hydraulikeinheit
+004F45	Getriebetemperatur ueberschritten
+004F60	Getriebeadaption
+004F61	Offsetadaption des Laengsbeschleunigungssensors
+004F62	Kupplungsadaption
+004F63	Entlueftungen
+004F64	Aktionsmodi
+004F65	Energiesparmodi
+004F66	Adaptionsprogramme Getriebe nicht vollstaendig durchgefuehrt
+004F67	Adaptionsprogramme Kupplung nicht vollstaendig durchgefuehrt
+004F80	Getriebeproblem
+004F81	Uebersetzungspruefung unplausibel
+004F82	Einlegehaenger 1/R
+004F83	Einlegehaenger 3/5
+004F84	Einlegehaenger 7/6
+004F85	Einlegehaenger 4/2
+004F86	Kupplung trennt nicht
+004FA0	Ansteuerung Kupplung
+004FA1	Kupplungsueberlastung
+005000	Auswertung Motorhaubenkontakt
+005001	Auswertung Motorhaubenkontakt im Fahrbetrieb
+005002	Auswertung Waehlhebel
+005003	Auswertung Wake up
+005004	Auswertung Programmwahlschalter Plus
+005005	Auswertung Programmwahlschalter Minus
+005006	Auswertung Lenkradschalter +
+005007	Auswertung Lenkradschalter -
+005008	Auswertung Handbremse
+005100	Auswertung Hydrauliktemperatur-Sensor
+005101	Auswertung Hydraulikdrucksensor
+005102	Auswertung Laengsbeschleunigung
+005103	Spannungsversorgung Ubatt
+005104	Spannungsversorgung A
+005105	Spannungsversorgung B
+005106	Auswertung Getriebepositionssensor Schaltstange R/1 Hauptsensor
+005107	Auswertung Getriebepositionssensor Schaltstange R/1 redundanter Sensor
+005108	Auswertung Getriebepositionssensor Schaltstange 5/3
+005109	Auswertung Getriebepositionssensor Schaltstange 2/4
+00510A	Auswertung Getriebepositionssensor Schaltstange 6/7
+00510B	Auswertung Getriebeeingangsdrehzahl
+00510C	Auswertung Motordrehzahl (Sensor)
+00510D	Auswertung Kupplungspositionssensor Hauptsensor
+00510E	Auswertung Kupplungspositionssensor redundanter Sensor
+005200	Auswertung Motordrehzahl (CAN)
+005201	Auswertung Radgeschwindigkeit hinten links
+005202	Auswertung Radgeschwindigkeit hinten rechts
+005203	Auswertung Radgeschwindigkeit vorne links
+005204	Auswertung Radgeschwindigkeit vorne rechts
+005206	Auswertung Betriebsbremssignal
+005208	Auswertung Drehmoment
+005209	Auswertung Fahrpedal
+00520A	Auswertung Lenkwinkel
+00520B	Auswertung Querbeschleunigung
+00520C	Auswertung Laengsbeschleunigung
+00520D	Auswertung Leerlaufdrehzahl
+00520E	Auswertung Status Geschwindigkeitsregelung
+00520F	Auswertung Status Fahrertuer
+005210	Auswertung Status Klemme R, 15 und 50
+005211	Auswertung Schluesselnummer
+005212	Auswertung Status Anhaenger
+005213	Auswertung Status Regelung
+005214	Auswertung Status DSC
+005215	Auswertung Status Verzoegerung
+005216	Auswertung Status Quittierung DSC ASC
+005217	Auswertung Bremsdruck
+005218	Auswertung Drehzahl Temperaturbereich 1
+005219	Auswertung Drehzahl Temperaturbereich 2
+00521A	Auswertung Begrenzerdrehzahl
+00521B	Auswertung Status OBD Steuerfunktionen
+00521C	Auswertung Status Schalter Warmlauf
+005400	Auswertung Shift Lock
+005401	Auswertung Anlasserfreigabe
+005402	Auswertung Hydraulikpumpenrelais
+005403	Ansteuerung Waehlhebel LED R
+005404	Ansteuerung Waehlhebel LED N
+005405	Ansteuerung Waehlhebel LED S/D
+005406	Ansteuerung Relais Getriebeoelpumpe
+005500	Ansteuerung Getriebeventil DRV1
+005501	Ansteuerung Getriebeventil DRV2
+005502	Ansteuerung Getriebeventil PWV1
+005503	Ansteuerung Getriebeventil PWV2
+005504	Ansteuerung Getriebeventil PWV3
+005505	Ansteuerung Getriebeventil PWV4
+005506	Ansteuerung Kupplungsventil
+005507	Spannungsversorgung Magnetventile PWV1, PWV3 und PWV4
+005508	Spannungsversorgung Magnetventile DRV1, DRV2
+005509	Spannungsversorgung Magnetventile PWV2 und Kupplungsventil
+00CF07	Botschaft Bus Off PT CAN
+00CF0B	Bus Off Local CAN
+00CF12	Botschaft Fahrlicht
+00CF13	Botschaft Raddruecke
+00CF14	Botschaft Aussentemperatur Relativzeit
+00CF15	Botschaft Bedienung Getriebewahlschalter
+00CF16	Botschaft Geschwindigkeit
+00CF17	Botschaft Kilometerstand Istwert/Reichweite
+00CF18	Botschaft Klemmenstatus
+00CF19	Botschaft Lenkradwinkel
+00CF1A	Botschaft Radgeschwindigkeit
+00CF1B	Botschaft Radtoleranzabgleich
+00CF1C	Botschaft Status Anhaenger
+00CF1D	Botschaft Status DSC
+00CF1E	Botschaft Status Kombi
+00CF1F	Botschaft ZV Klappenzustand
+00CF20	Botschaft Netzwerk Management
+00CF25	Botschaft DME 1
+00CF26	Botschaft DME 2
+00CF27	Botschaft DME 3
+00CF28	Botschaft Drehmoment 1
+00CF29	Botschaft Drehmoment 3
+00CF2A	Botschaft Motordaten
+00CF2B	Botschaft M-Drive
+00CF30	Botschaft Checkcontrol-Meldung
+00CF31	Botschaft Anzeige Getriebedaten
+00CF32	Botschaft Drehmomentanforderung EGS
+00CF33	Botschaft Verzoegerungsanforderung ACC
+00CF34	Botschaft Getriebedaten
+00CF35	Botschaft SMG 1
+00CF36	Botschaft SMG 2
+00CF37	Botschaft SMG 3
+00CF38	Botschaft Rohdaten Laengsbeschleunigung
+00FFFF	unbekannter Fehlerort

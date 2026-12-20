@@ -1,0 +1,234 @@
+005D8E	- incorrect sensor cluster.
+005D8F	- sensor cluster error internally.
+005D90	- Drehzahlfuehler electrically defective front left.
+005D91	- Drehzahlfuehler front left extrapolation.
+005D92	- Drehzahlfuehler pulse wheel front left periodic monitoring.
+005D93	- Drehzahlfuehler front left detecting starting v_Vergleich.
+005D94	- Drehzahlfuehler front left Langzeitueberwachung.
+005D95	- Drehzahlfuehler front left check for duplicate Impulsradfrequenz.
+005D96	- rotation detection front left.
+005D97	- sensor cluster supply voltage out of valid range.
+005D9A	- pressure sensor front electrically defective left.
+005D9B	- pressure sensor, front left plausibility.
+005D9C	- pressure sensor, front left front plausibility.
+005D9D	- Pressure sensor left front hydraulic leak Front
+005D9E	- pressure sensor, front left p1 gradient error.
+005D9F	- pressure sensor, front left plausibility fine tuning error.
+005DA0	- Drehzahlfuehler front right electrically defective.
+005DA1	- Drehzahlfuehler front right extrapolation.
+005DA2	- Drehzahlfuehler pulse wheel front right periodic monitoring.
+005DA3	- Drehzahlfuehler front right detecting starting v_Vergleich.
+005DA4	- Drehzahlfuehler front right Langzeitueberwachung.
+005DA5	- Drehzahlfuehler front right check for duplicate Impulsradfrequenz.
+005DA6	- rotation detection front right.
+005DA7	- hydraulic leak front or rear axle
+005DAA	- pressure sensor, front right electrically defective.
+005DAB	- pressure sensor, front right plausibility.
+005DAC	- pressure sensor, front right front axle plausibility.
+005DAD	- pressure sensor, front right hydraulic leak Front
+005DAE	- pressure sensor, front right p1 gradient error.
+005DAF	- pressure sensor, front right plausibility fine tuning error.
+005DB0	- Drehzahlfuehler rear electrically defective left.
+005DB1	- Drehzahlfuehler rear left extrapolation.
+005DB2	- Drehzahlfuehler pulse wheel rear left periodic monitoring.
+005DB3	- Drehzahlfuehler rear left detecting starting v_Vergleich.
+005DB4	- Drehzahlfuehler rear left Langzeitueberwachung.
+005DB5	- Drehzahlfuehler rear left check for duplicate Impulsradfrequenz.
+005DB6	- rotation detection, rear left.
+005DBA	5 dBA - pressure sensor rear electrically defective left.
+005DBB	- pressure sensor rear left plausibility.
+005DBC	- pressure sensor rear left rear axle plausibility.
+005DBD	- pressure sensor rear left hydraulic leak rear axle
+005DBE	- pressure sensor rear left p1 gradient error.
+005DBF	- pressure sensor rear left plausibility fine tuning error.
+005DC0	- Drehzahlfuehler right rear electrically defective.
+005DC1	- Drehzahlfuehler rear right extrapolation.
+005DC2	- Drehzahlfuehler pulse wheel rear right periodic monitoring.
+005DC3	- Drehzahlfuehler right rear detecting starting v_Vergleich.
+005DC4	- Drehzahlfuehler rear right Langzeitueberwachung.
+005DC5	- Drehzahlfuehler rear right check for duplicate Impulsradfrequenz.
+005DC6	- rotation detection right rear.
+005DCA	- Pressure sensor right rear electrically defective.
+005DCB	- pressure sensor, rear right plausibility.
+005DCC	- pressure sensor, rear right rear axle plausibility.
+005DCD	- pressure sensor, rear right hydraulic leak rear axle
+005DCE	- pressure sensor, rear right p1 gradient error.
+005DCF	- pressure sensor, rear right plausibility fine tuning error.
+005DD0	- Valve adjustment data are missing.
+005DD1	- RPA EEPROM checksum error.
+005DD2	- missing intake valve adjustment data.
+005DD3	- ECU internal: ECU operating system (OSEC) recognizes ECU internal error
+005DD4	- RPA turned off by the air spring Steuergeraet
+005DD7	- RPA + can not sit up, during the initialization phase are collected no or insufficient calibration, tires for RPA + not suitable
+005DE0	- Lining Wear VA does not / incorrectly initialized.
+005DE1	- Lining Wear HA not / incorrectly initialized.
+005DE2	- Lining Wear VA reaches critical coating thickness.
+005DE3	- Lining Wear HA reaches critical coating thickness.
+005DEC	- Info. FLR (driving power reduction) activated
+005DEF	- Info. WLC (converter Launch Control) off / shut down
+005DF0	- Pump motor defective.
+005DF1	- faulty pump motor connector.
+005DF2	- Valve / ECU_Hardware error ROM / RAM_Check error.
+005DF4	- board power supply voltage <9 Volts.
+005DF5	- Steuergeraet error internally.
+005DF7	- board supply voltage> 18 volts.
+005DF8	- undervoltage Kl30
+005DFF	- pump motor max.speed exceeded.
+005E00	- band end test active.
+005E01	- band end test timeout.
+005E02	- band end test yaw rate sensor calibration error.
+005E03	- band end test yaw rate sensor error.
+005E04	- band end test lateral acceleration sensor error.
+005E05	- band end test lateral acceleration and yaw rate error: reversed.
+005E06	- band end test yaw rate sensor mounted incorrectly.
+005E07	- band end test lateral acceleration sensor mounted incorrectly.
+005E08	- band end test steering angle sensor error.
+005E09	- End-Test brake light switch error.
+005E18	- CAN DME / DDE message implausible.
+005E19	- CAN DME / DDE, engine torque not adjustable.
+005E1A	- CAN DME / DDE signal errors.
+005E1B	- CAN DME / DDE engine torque signal errors.
+005E1C	- PT-CAN HSA signal errors.
+005E1D	- PT-CAN chassis number invalid.
+005E1F	- PT-CAN chassis number wrong / ECU uninitialized.
+005E20	- pressure sensor 1 are electrically defective.
+005E24	- 1 pressure sensor implausible.
+005E25	- 1 pressure sensor implausible fine tuning error.
+005E26	- Power supply sensors.
+005E28	- LDM error: accelerator ueberwachung, LDM braking request opposite accelerator implausible
+005E29	- LDM error: Enable ueberwachung, LDM braking request without approval
+005E2A	- About brake recognition by DCC braking
+005E2B	- Under braking detection by DCC braking
+005E2C	- hydraulic leak Front
+005E2D	- DSC Differenzdruckueberwachung front / rear exceeded the admissible differential pressure
+005E2E	- switch Rueckwaertsgang plausibility.
+005E2F	- temperature sensor.
+005E30	- lateral acceleration sensor signal outside the valid range, or electrically damaged.
+005E31	- lateral acceleration sensor offset error.
+005E32	- lateral acceleration sensor implausible.
+005E33	- lateral acceleration sensor offset error.
+005E34	- Laengsbeschleunigungssensor signal outside the valid range, or electrically damaged.
+005E35	- Laengsbeschleunigungssensor implausible.
+005E36	- Laengsbeschleunigungssensor offset error.
+005E37	- Laengsbeschleunigungssensor self test error.
+005E38	- yaw rate sensor signal outside the valid range, or electrically damaged.
+005E39	- yaw rate sensor offset error.
+005E3A	- yaw rate sensor offset error standstill.
+005E3B	- yaw rate sensor offset error CBIT.
+005E3C	- yaw rate sensor implausible.
+005E3D	- lateral acceleration sensor self test error.
+005E3F	- F-CAN SSL coding errors.
+005E40	- steering angle sensor signal implausible offset.
+005E43	- internal steering angle sensor.
+005E44	- steering angle sensor has lost the initialization
+005E45	- steering angle sensor error in the evaluation of the steering angle signal in DSC
+005E46	- steering angle sensor signal, offset errors
+005E47	- steering angle sensor error terminals Status
+005E48	- steering angle sensor signal fault tolerance check
+005E49	- steering angle sensor initialization error
+005E4E	- DSC sensor offset check.
+005E4F	- DSC permanent control.
+005E50	- F-CAN SSL serial number incorrectly.
+005E51	- F-CAN SSL serial number invalid.
+005E52	- AFS actuator signal implausible.
+005E53	- GMK blocked by AFS.
+005E54	- GMK blocked due to permanent GMK control.
+005E58	- ASC ECU in the wrong vehicle.
+005E59	- coding errors.
+005E5B	- DSC button longer than 10sec pressured or errors.
+005E5C	- RPA button error.
+005E5D	- Bremsfluessigkeitsniveau low / switch defective.
+005E5E	- Brake light switch failure, plausibility errors.
+005E60	- PT-CAN Engine4 signal failure
+005E61	- PT-CAN Engine5 signal failure
+005E62	- PT-CAN gear1 signal failure
+005E63	- PT-CAN Instr_Cluster3 signal failure
+005E64	- PT-CAN Instr_Cluster3 plausibility err_1
+005E65	- PT-CAN Instr_Cluster3 plausibility Fehler_2
+005E66	- F-CAN Engine4 signal failure
+005E67	- PT-CAN DCC signal err_1
+005E68	- PT-CAN DCC signal Fehler_2
+005E70	- Info: due to the driving result from passive getastetem DSC implausible sensor signals, RPA and other additional functions are shut down
+005EFB	- ELUP / vacuum system: Leakage vacuum system
+005EFE	defective vacuum sensor: ELUP / vacuum system - 5EFE
+005EFF	-ELUP / vacuum system: defective electric vacuum pump or control (AE)
+0094B0	- F-CAN SZL steering angle sensor: Sensor error - Synchronization not possible with sub.
+0094B1	- F-CAN SZL steering angle sensor: Sensor error - failed connection test for PDA.
+0094B2	- F-CAN SZL steering angle sensor: Sensor error - ambient brightness too high.
+0094B3	- F-CAN SZL steering angle sensor: Sensor error - no reference track found.
+0094B4	- F-CAN SZL steering angle sensor: Sensor error - Reference track pitch outside the tolerance band
+0094B5	- F-CAN SZL steering angle sensor: Sensor error - Illegal code.
+0094B6	- F-CAN SZL steering angle sensor: Sensor error - angle jump too large.
+0094B7	- F-CAN SZL steering angle sensor: Sensor error - steering angle measurement range exceeded (Overflow round)
+0094B8	- F-CAN SZL steering angle sensor: Sensor error - angle verification by Main and Sub flawed
+0094B9	- F-CAN SZL steering angle sensor: not calibrated sensor - EEPROM defective (after reconnecting the KL30)
+0094BA	- F-CAN SZL steering angle sensor: Sensor error - LWS_BelZeit_0 Internal software error.
+0094BB	- F-CAN SZL steering angle sensor: Sensor error - LWS_VglAbwurf error in the sub steering angle.
+0094BC	- F-CAN SZL steering angle sensor: Sensor error - LWS_CRCFehlInCDB error in EEPROM data.
+0094BD	- F-CAN SZL steering angle sensor: Sensor error - Info: undervoltage, LWS_CRCRamSave error in the RAM area
+0094BE	- F-CAN SZL steering angle sensor: Sensor error - LWS_Winkelpraediktion code disk is defective.
+0094BF	- F-CAN SZL steering angle sensor: Sensor fault - defective LWS_TimeoutSubCom connection to the SUB.
+0094C0	- F-CAN SZL steering angle sensor: Sensor error - LWS_BelTimeout terminal 30 start time is too long.
+0094C1	- F-CAN SZL steering angle sensor: sensor error - Communication error LWS_TimeoutSub Sub.
+0094C2	- F-CAN SZL steering angle sensor: Sensor error - LWS_KeinAbgleich zero point data in error.
+0094C3	- F-CAN SZL steering angle sensor: Sensor error - LWS_ERROR general sensor error.
+0094C4	- F-CAN SZL steering angle sensor: Sensor error - LWS_REF_NOTFOUND no reference track found.
+0094C5	- F-CAN SZL steering angle sensor: Sensor error - LWS_CRCSaveRamCopy error in RAM.
+0094C6	94C5 - F-CAN SZL steering angle sensor: Sensor error - LWS zero CRC error
+0094C7	- F-CAN SZL steering angle sensor: Sensor error - LWS_CRCLwsNullShw zero point data CRC error.
+0094C8	- F-CAN SZL steering angle sensor: Sensor error - LWS_CRCLwsShw configuration data CRC error.
+0094C9	- F-CAN SZL steering angle sensor: Sensor error - LWS_TimeoutEEPROM EEPROM errors.
+0094E0	- F-CAN SZL EEPROM defective - processor defective.
+0094E1	- F-CAN SSL EEPROM defective - Internal car coding.
+009500	- F-CAN SSL undervoltage UBatt <8.5 V.
+009501	- F-CAN SSL overvoltage UBatt> 16.5 V.
+009502	- F-CAN SZL steering angle sensor detected undervoltage
+009503	- F-CAN SSL detected steering angle sensor overvoltage
+009510	- FGR / ACC steering column switch (LST) depends (all tentative switch) - mechanically defective contact
+009511	- FGR / ACC steering column switch (LST) implausible - Invalid combination with cruise switch
+009512	- FGR / ACC steering column switch (LST) electrically defective.
+009518	- wiper switch (SWS) (all tentative switch) - mechanically defective contact.
+009519	- wiper switch (SWS) unplausibel- Invalid combination in the wiper switch
+00951A	- wiper switch (SWS) switch defective - electrically defective.
+009520	- steering wheel MFL: mechanically defective contact.
+00C987	- F-CAN SZL no messages bus off.
+00C994	- (not receive message in administrable time) F-CAN SSL wheel speed communication with DSC, Timeout
+00C995	- F-CAN SSL wheel speed plausibility, communication with DSC, wheel speed> 300 km / h
+00C996	- F-CAN SSL wheel speed plausibility, communication with DSC, wheel speed <300km / h
+00C997	- (not receive message in administrable time) F-CAN SSL Radtoleranzabgleich, communication with DSC, Timeout
+00C998	- F-CAN SSL Radtoleranzabgleich plausibility, communication with DSC, Radtoleranzabgleich <-5%
+00C99A	- F-CAN SSL Radtoleranzabgleich plausibility, communication with DSC, Radtoleranzabgleich> 5%
+00C99B	- F-CAN SSL Sync, no communication with DSC, timeout.
+00C99C	- F-CAN SSL, terminal status, no communication with DSC, timeout.
+00D347	- PT-CAN bus off.
+00D34B	- F-CAN bus off.
+00D354	- PT-CAN DME / DDE_1 - Torque 1 message 168 missing
+00D355	- PT-CAN DME / DDE_2 - Torque 2 message 169 missing
+00D356	- PT-CAN DME / DDE_3 - Torque 3 message 170 missing
+00D357	- PT-CAN transmission 1 - Transmission data message 186 missing
+00D358	- PT-CAN Instrumentcluster_1 - outside temperature / relative time message 784 missing
+00D359	- PT-CAN Instrumentcluster_2 - missing mileage message 816
+00D35A	- PT-CAN Gateway_1 - terminal status message 304 missing
+00D35B	D35 B - PT-CAN LDM Error - message 213: request wheel torque brake, ANF_RADMOM_BREMSE (ID 0xD5)
+00D35C	- PT-CAN ACC_2.
+00D35D	- PT-CAN ACC Long timeout message 419 missing
+00D360	- PT-CAN Motronic_4 plausibility
+00D361	- missing PT-CAN VIN timeout message 896
+00D362	- PT-CAN Motronic_5
+00D363	- PT-CAN Instrument_cluster_3
+00D364	- PT-CAN Operator_Key_Tempo
+00D365	- PT-CAN message air suspension failure
+00D368	- ELUP / vacuum system: PT_CAN message 8Dh STAT_ELUP invalid
+00D36E	- PT-CAN message 310h A_TEMP_RELATIVZEIT missing or invalid, tire temperature model RPA + can not be calculated
+00D370	- F-CAN Sensorcluster_1 message 205 missing
+00D371	- missing F-CAN message Sensorcluster_2 209
+00D372	- F-CAN Sensorcluster_3 message 212 missing
+00D373	- F-CAN SWA-top sensor message 200 or 201 missing
+00D374	- F-CAN SWA raw sensor message 195 missing
+00D375	- F-CAN AFS - exchange AFS DSC message 118 missing
+00D376	- F-CAN AFS message 11F missing
+00D377	matches - PT_CAN_Timeout message 740 (Status_Anhaenger) is missing
+00D378	- PT_CAN_Timeout message 944 (Status_Gang_Rueckwaerts) is missing
+00D379	- missing PT_CAN message 776 Status MSA
+00F14A	- End-Test brake light switch error.
+00FFFF	unknown fault

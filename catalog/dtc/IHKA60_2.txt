@@ -1,0 +1,59 @@
+009C48	Motor Frischluft/Umluft links
+009C49	Motor Frischluft/Umluft rechts
+009C4A	Motor Entfrostung
+009C4B	Motor Beluftung links
+009C4C	Motor Beluftung rechts
+009C4D	Motor Kaltluft
+009C4E	Motor Fussraum links
+009C4F	Motor Fussraum rechts
+009C50	Motor Beluftung Fond
+009C53	PTC-Zuheizer
+009C54	AUC-Sensor
+009C55	Beschlagsensor
+009C56	Standheiz-LED
+009C57	Geblaese-Endstufe
+009C58	Poti links
+009C59	Poti rechts
+009C5A	Poti mitte
+009C5B	Innentemperaturfuhler
+009C5C	Verdampfertemperaturfuhler
+009C5D	Fuhler Warmetauscher rechts
+009C5F	Drucksensor
+009C60	Monitor Drucksensor-Versorgung
+009C61	Fuhler Warmetauscher links
+009C62	Schichtung Fondpoti
+009C63	Solarsensor rechts
+009C64	Beluftungstemperaturfuhler
+009C65	Solarsensor links
+009C66	Monitor Versorgung Beschlagsensor
+009C67	Monitor Versorgung Fondpoti
+009C68	Monitor Versorgung Solarsensoren
+009C69	Monitor Versorgung Kompressorkupplung BASIS
+009C6A	Kompressorkupplung
+009C6B	Zusatzwasserpumpe
+009C6C	Spritzdusenheizung
+009C6D	Wasserventil links
+009C6E	Wasserventil rechts
+009C6F	KMV-Sperrventil
+009C70	Heckscheibenheizung
+009C71	Monitor LIN-Versorgung
+009C72	Innenfuehlergeblaese
+009C73	Checksumme EEPROM
+009CA7	Energiesparmode aktiv
+00E704	K-Can physikalischer Busfehler
+00E706	LIN-Busfehler
+00E707	CAN-Controller, Bus Off
+00E714	Botschaft(KCAN: Powermanagement Batteriespannung, 3BE)
+00E715	Botschaft(KCAN: Kilometerstand/Reichweite, 330)
+00E716	Botschaft(KCAN: Powermanagement Verbrauchersteuerung, 3B3)
+00E717	Botschaft(KCAN: Relativzeit, 328)
+00E718	Botschaft(KCAN: Warmestrom Motor, 1B6)
+00E719	Botschaft(KCAN: Motordaten, 1D0)
+00E71A	Botschaft(KCAN: Klemmenstatus, 130)
+00E71B	Botschaft(KCAN: Aussentemperatur, 2CA)
+00E71C	Botschaft(KCAN: Geschwindigkeit, 1A0)
+00E71D	Botschaft(KCAN: Status Klima SH/ZH Zusatzwasserpumpe, 2EC)
+00E71E	Botschaft(KCAN: Drehmoment 3, AA)
+00E71F	Botschaft(KCAN: Dimmung, 202)
+00E720	Botschaft(KCAN: Status Solarsensor, 3D3)
+00FFFF	unbekannter Fehlerort

@@ -1,0 +1,38 @@
+005FCC	Accel signal front left too small
+005FCD	Accel signal front left too big
+005FCE	Accel Signal Left Front implausible
+005FD0	Accel signal front right too small
+005FD1	Accel signal front right too large
+005FD2	Accel signal front right implausible
+005FD4	Accel signal rear right too small
+005FD5	Accel signal rear right too large
+005FD6	Accel signal rear right implausible
+005FD8	Accel signals generally implausible
+005FE1	maximum steering angle correction value exceeded
+005FE2	CAN Bus off (up VS2)
+005FE4	Valves front OverCurrent
+005FE5	Valves rear OverCurrent
+005FE6	Valve error Front
+005FE7	Valve error rear axle
+005FE8	hard short-circuit valves Front
+005FE9	hard short-circuit valves rear axle
+005FF0	CAN vehicle speed: timeout or invalid
+005FF1	too big deviation: analogue wheel left
+005FF2	too big deviation: analogue wheel right
+005FF3	CAN-wheel front left: deviation too large
+005FF4	CAN-wheel front right: deviation too large
+005FF5	CAN outside temperature: Timeout or invalid
+005FF6	CAN Mileage: Timeout or invalid
+005FF7	CAN steering angle: Timeout or invalid
+005FF8	CAN-wheel speeds: Timeout or invalid
+005FF9	EDCK not coded
+005FFA	Supply voltage Accel sensors: deviation too large
+005FFB	Deviation terminal EDC too big
+005FFC	Deviation terminal 30 too big
+005FFD	Deviation WakeUp line too big
+005FFE	Deviation KL_EDC line too big
+005FFF	CAN Terminal Status: timeout or invalid
+006004	EDCK-SW in developer mode
+00600A	EEPROM error
+00D747	CAN Bus off
+00FFFF	unknown fault

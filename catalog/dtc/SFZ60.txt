@@ -1,0 +1,91 @@
+009AA8	Watchdog-Reset uP
+009AA9	Clock-Monitor-Reset uP
+009AAA	Illegal Opcode uP
+009AAB	incorrect body number
+009AAC	System time fault
+009AAD	Timeout ID 01H (TE_FAT)
+009AAF	Timeout ID 03H (TE_BFT)
+009AB1	Timeout ID 05H (SBSL)
+009AB3	Timeout ID 07H (SBSR)
+009AB5	Timeout ID 09H (SFZ)
+009AB6	Timeout ID 0AH (SGM_SIM)
+009AB7	Timeout ID 0BH (SBSL)
+009AB8	Timeout ID 0CH (SBSR)
+009AB9	Timeout ID 0DH (SFZ)
+009ABA	Timeout ID 0EH (SFZ)
+009ABC	Timeout ID 20H (SBSL)
+009ABD	Timeout ID 21H (SBSR)
+009ABF	Timeout ID 71H (SGM_SIM)
+009AC0	Coding data Checksum error
+009AC1	Coding not complete
+009AC2	Pre-Drive-Check_3 : to few telegrams
+009AC3	Pre-Drive-Check_3 : Data error in telegrams
+009AC4	Pre-Drive-Check_3 : Transfer error
+009AC5	unplausible crash severity
+009AC6	Error Acceleration sensor:Offset to big (x-direction)
+009AC7	Error Acceleration sensor:Self check value to big (x-direction
+009AC8	Error Acceleration sensor:Self check value to few (x-direction
+009AC9	Error Acceleration sensor:Offset to big (y-direction)
+009ACA	Error Acceleration sensor:Self check value to big (y-direction
+009ACB	Error Acceleration sensor:Self check value to few (y-direction
+009ACC	Algorithm-parameter inconsistent
+009ACD	COP-Watchdog faulty
+009AF0	short or (wiring) break H/L-Side-Switch detonation circuit1
+009AF1	short detonation circuit1 after Ground
+009AF2	short detonation circuit1 after Plus
+009AF3	resistor detonation pill detonation circuit1 to few
+009AF4	resistor detonation pill detonation circuit1 to big
+009AF5	resistor detonation pill detonation circuit1 not measured
+009AF6	(wiring) break detonation circuit1
+009AF7	Voltage detonation circuit1 n.i.O.
+009AF8	detonation capacitor detonation circuit1 n.i.O.
+009AF9	Coding/Configuration detonation circuit1 dissonant
+009AFA	(wiring) break Discharge circuit detonation circuit1
+009AFB	short or (wiring) break H/L-Side-Switch detonation circuit2
+009AFC	short detonation circuit2 after Ground
+009AFD	short detonation circuit2 after Plus
+009AFE	resistor detonation pill detonation circuit2 to few
+009AFF	resistor detonation pill detonation circuit2 to big
+009B00	resistor detonation pill detonation circuit2 not measured
+009B01	(wiring) break detonation circuit2
+009B02	Voltage detonation circuit2 n.i.O.
+009B03	detonation capacitor detonation circuit2 n.i.O.
+009B04	Coding/Configuration detonation circuit2 dissonant
+009B05	(wiring) break Discharge circuit detonation circuit2
+009B06	Detonation activated
+009B07	Error at alarm path
+009B09	U-ASE-Control lower value under run
+009B10	U-ASE-Control upper value exceeded
+009B11	rollover modul ingterface error invalid error code
+009B12	rollover modul faulty calibration data
+009B13	rollover modul Coprocessor not available
+009B14	rollover modul ingterface error invalid call
+009B15	rollover modul ingterface error invalid order of calls
+009B16	rollover modul ingterface error illegal Reentrance
+009B17	rollover modul Arming-Path Error from Low-g-Sensor test
+009B18	rollover modul Arming-Path short cut against ground
+009B19	rollover modul Arming-Path short cut to plus
+009B1A	rollover modul Winkelbeschl.-Sensor Self diagnostic circuit error
+009B1B	rollover modul Winkelbeschl.-Sensor Error while starting self diagnostic
+009B1C	rollover modul Winkelbeschl.-Sensor Error while ending self diagnostic
+009B1D	rollover modul Winkelbeschl.-Sensor Zero posiion by initialization faulty
+009B1E	rollover modul Winkelbeschl.-Sensor Error of self-diagnostics
+009B1F	rollover modul Winkelbeschl.-Sensor short cut to plus
+009B20	rollover modul Winkelbeschl.-Sensor short cut against ground
+009B21	rollover modul Vertical acceleration sensor Low-g Self diagnostic error by excitation of deflcetion
+009B22	rollover modul Vertical acceleration sensor Low-g zero bias faulty
+009B23	rollover modul Vertical acceleration sensor Low-g short cut to plus
+009B24	rollover modul Vertical acceleration sensor Low-g short cut against ground
+009B25	rollover modul ingterface error Invalid data from rollover modul
+009B26	rollover modul Coding ot activate rollover faulty
+009B27	rollover modul Arming-Path Error from High-G-Sensor test
+009B29	FeTraWe active
+009B2A	Communication with detonation-IC disturbed
+009B2B	short or (wiring) break Low-Side-Schalter detonation circuit1
+009B2C	short or (wiring) break High-Side-Schalter detonation circuit1
+009B2D	short or (wiring) break Low-Side-Schalter detonation circuit2
+009B2E	short or (wiring) break High-Side-Schalter detonation circuit2
+009B30	rollover modul ingterface error Data logging
+009B32	rollover modul Arming-Path Error Suspicion of short cut to plus
+009B33	EAM-Parameter inconsistent
+009B42	rollover modul Signal on Arming-Line faulty

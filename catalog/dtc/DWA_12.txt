@@ -1,0 +1,44 @@
+025000	Energiesparmode aktiv
+02FF50	Test-DTC, DM_TEST_APPL
+804C00	DWA, Piezo-Schallgeber: interne Leitungsunterbrechung im Sekundarkreis
+804C01	DWA, Piezo-Schallgeber: interner Kurzschluss im Sekundarkreis
+804C02	DWA, Piezo-Schallgeber: interne Leitungsunterbrechung im Primarkreis
+804C03	DWA, Spiegel-LED: defekt oder Leitungsunterbrechung
+804C04	DWA, Spiegel-LED: Kurzschluss nach Masse
+804C05	DWA-Alarm, Details im Alarmspeicher
+804C06	DWA, MUW_Sensor VR: keine Kommunikation
+804C07	DWA, MUW_Sensor HR: keine Kommunikation
+804C08	DWA, MUW_Sensor HL: keine Kommunikation
+804C09	DWA, MUW_Sensor VL: keine Kommunikation
+804C0A	DWA, MUW_Sensor HI: keine Kommunikation
+804C0B	DWA, MUW_Sensor VR: Fehlermeldung
+804C0C	DWA, MUW_Sensor HR: Fehlermeldung
+804C0D	DWA, MUW_Sensor HL: Fehlermeldung
+804C0E	DWA, MUW_Sensor VL: Fehlermeldung
+804C0F	DWA, MUW_Sensor HI: Fehlermeldung
+804C10	DWA, MUW_Sensor LIN-Bus: LIN-Bus gestort
+804C11	Codierung: Steuergerat ist nicht codiert
+804C12	Codierung: Fehler bei Codierung aufgetreten
+804C13	Codierung: Signatur fur Daten ungultig
+804C14	Codierung: Codierung passt nicht zum Fahrzeug
+804C15	Codierung: Unplausible Daten wahrend Transaktion
+804C16	DWA, Interne Versorgung: Unterspannung
+804C17	DWA, Interne Versorgung: Uberspannung
+804C19	DWA, Neigungs-Sensor: interner Fehler beim Selbst-Test
+804C1A	DWA, interner Schaltkreis Spannungsversorgung: fehlerhaft
+804C1B	DWA, Piezo-Schallgeber: interner Kurzschluss im Primarkreis
+804C53	Unterspannung erkannt
+804C54	Uberspannung erkannt
+DD0468	Body-CAN: Control Module Bus Off
+DD0BFF	Test-DTC, DM_TEST_COM
+DD1402	ZEITBOTSCHAFTTIMEOUT_ZGW
+DD1403	Botschaft (12F, Klemmen): Ausfall, Signal ungultig
+DD1404	Botschaft (2FC, ZV und Klappenzustand): Ausfall, Signal ungultig
+DD1405	Botschaft (3D6, Konfiguration DWA CKM): Signal ungultig
+DD1406	Botschaft (256, Challenge Passive Access): Ausfall, Signal ungultig
+DD1407	Botschaft (2A0, Steuerung Zentralverriegelung): Ausfall, Signal ungultig
+DD1408	Botschaft (0EC, Status Zentralverriegelung Tur Schloss): Ausfall, Signal ungultig
+DD1409	Botschaft (23A, Status Funkschlussel): Signal ungultig
+DD140A	Botschaft (2F8, Uhrzeit Datum): Ausfall, Signal ungultig
+DD140B	Botschaft (26E, Steuerung FH SHD Zentrale (Komfort)): Ausfall, Signal ungultig
+FFFFFF	unbekannter Fehlerort

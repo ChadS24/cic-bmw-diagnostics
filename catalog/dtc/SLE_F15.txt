@@ -1,0 +1,76 @@
+021400	Energiesparmode aktiv
+021408	Codierung: Steuergerat ist nicht codiert
+021409	Codierung: Fehler bei Codierdatentransaktion aufgetreten
+02140A	Codierung: Signatur der Codierdaten ungultig
+02140B	Codierung: Codierdaten passen nicht zum Fahrzeug
+02140C	Codierung: Unplausible Daten wahrend Codierdatentransaktion
+02140D	Codierung: Codierdaten nicht qualifiziert
+02FF14	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
+21E600	Ladeanschluss: Gewaltrennung des Ladesteckers erkannt
+21E601	Ladeunterbrechung - Kommunikationausfall
+21E602	Lade-Elektronik: Selbstschutz Notaus
+21E605	Montagemodus aktiv
+21E606	Lade-Elektronik: Hardwarefehler erkannt
+21E60B	Lade-Elektronik: Software-Fehler
+21E615	Lade-Elektronik: Uberspannung am DC-Anschluss
+21E616	Lade-Elektronik: Uberspannung am AC-Anschluss
+21E617	Lade-Elektronik: Unterspannung am DC-Anschluss
+21E618	Lade-Elektronik: Unterspannung am AC-Anschluss
+21E619	Ladeunterbrechung - Temperaturuberschreitung
+21E61A	Ladeunterbrechung - Temperaturunterschreitung
+21E61D	Lade-Elektronik: Unterspannung an 12V Spannungsversorgung
+21E61E	Lade-Elektronik: Uberspannung an 12V Spannungsversorgung
+21E629	Weckleitung 15_WUP unplausibel
+21E680	DC-Laden, Relaisbox: Notoffnung der Schaltschutze
+21E681	AC-Laden: Ladesteckererkennung unplausibel
+21E682	Ladeanschluss: Verriegelung des Ladesteckers, Kurzschluss nach Masse
+21E683	Ladeanschluss: Verriegelung des Ladesteckers, Kurzschluss nach Plus
+21E684	Ladeanschluss: Verriegelung des Ladesteckers, Leitungsunterbrechung
+21E685	Ladeanschlussklappe: Verriegelung, Kurzschluss nach Masse
+21E686	Ladeanschlussklappe: Verriegelung, Kurzschluss nach Plus
+21E687	Ladeanschlussklappe: Verriegelung, Leitungsunterbrechung
+21E688	Entriegelung des Ladesteckers (Typ 1): Dauerbetatigung
+21E689	Ladeanschluss: Verriegelung des Ladesteckers, Zustand unplausibel
+21E68C	Statusanzeige Laden: Ansteuerung, Kurzschluss nach Masse
+21E68D	Statusanzeige Laden: Ansteuerung, Kurzschluss nach Plus
+21E68E	Statusanzeige Laden: Ansteuerung, Leitungsunterbrechung
+21E68F	Suchbeleuchtung Ladeanschluss: Ansteuerung, Kurzschluss nach Masse
+21E690	Suchbeleuchtung Ladeanschluss: Ansteuerung, Kurzschluss nach Plus
+21E691	Ladeanschlussklappe und Ladeanschluss: Status unplausibel
+21E692	PLC Datenleitung, Kommunikationsfehler
+21E693	AC-Laden: PWM-Signal, Frequenz ausserhalb Sollbereich
+21E694	AC-Laden: PWM-Signal, Pegel ausserhalb Sollbereich
+21E695	AC-Laden: PWM-Signal, Pegel kleiner als 1 Volt, Ladestrom unterbrochen
+21E696	AC-Laden: PWM-Signal, Tastverhaltnis ausserhalb Sollbereich
+21E697	Ladeanschlussklappe, Hallsensor: Kurzschluss nach Plus
+21E698	Ladeanschluss: Sensor der Ladesteckerverriegelung, Kurzschluss nach Plus
+21E699	Suchbeleuchtung Ladeanschluss: Ansteuerung, Leitungsunterbrechung
+21E69A	Ladeanschluss: Sensor der Ladesteckerverriegelung, Kurzschluss nach Masse
+21E69B	Ladeanschlussklappe, Hallsensor: Kurzschluss nach Masse
+21E69C	AC-Laden: PWM-Signal, Kurzschluss nach Plus
+21E69D	AC-Laden: kein Ladestecker erkannt obwohl Ladesterckerverriegelung aktiv
+21E69E	AC-Laden, Ladeanschluss an Steuergerat nicht angeschlossen
+21E69F	AC-Laden: unerwartete Spannung an der Ladevorrichtung detektiert
+80557F	AC-Laden, Notbetrieb detektiert
+CE0401	FA-CAN Physikalischer Busfehler
+CE0402	FA-CAN Bus Performance
+CE0403	FA-CAN Bus (+) Open
+CE0404	FA-CAN Bus(+) Low
+CE0405	FA-CAN Bus (+) High
+CE0406	FA-CAN Bus (-) Open
+CE0407	FA-CAN Bus (-) Low
+CE0408	FA-CAN Bus (-) High
+CE0409	FA-CAN Bus (-) shorted to Bus (+)
+CE040A	FA-CAN Control Module Bus OFF
+CE047D	A-CAN Physikalischer Busfehler
+CE047E	A-CAN Bus Performance
+CE047F	A-CAN Bus (+) Open
+CE0480	A-CAN Bus(+) Low
+CE0481	A-CAN Bus (+) High
+CE0482	A-CAN Bus (-) Open
+CE0483	A-CAN Bus (-) Low
+CE0484	A-CAN Bus (-) High
+CE0485	A-CAN Bus (-) shorted to Bus (+)
+CE0486	A-CAN Control Module Bus OFF
+CE0BFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
+FFFFFF	unbekannter Fehlerort

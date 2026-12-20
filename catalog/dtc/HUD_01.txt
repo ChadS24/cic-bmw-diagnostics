@@ -1,0 +1,38 @@
+023D00	Energiesparmode aktiv
+02FF3D	DM_TEST_APPL
+800181	Interner Komponentenfehler: Hintergrundbeleuchtung defekt
+800182	Unterspannung erkannt
+800183	Interner Komponentenfehler: Temperaturfuhler LEDs defekt
+800184	Interner Komponentenfehler: Schrittmotor Hohenverstellung defekt
+800185	Interner Komponentenfehler: Schrittmotor Bildrotation defekt
+800192	LVDS-Leitung: kein Video- oder Sync-Signal erkannt
+800198	Uberspannung erkannt
+8001A1	Ubertemperatur an LEDs erkannt
+8001B7	CODING_EVENT_NOT_CODED
+8001B8	CODING_EVENT_TRANSACTION_FAILED
+8001B9	CODING_EVENT_SIGNATURE_ERROR
+8001BA	CODING_EVENT_WRONG_VEHICLE
+8001BB	CODING_EVENT_INVALID_DATA
+D8440B	K-CAN Bus Defective Detected
+D84414	K-CAN Control Module Bus OFF
+D84BFF	DM_TEST_COM
+D85400	Botschaft (0x23A, Status Funkschluessel): Ausfall
+D85402	Botschaft (0x12F, Klemmen): Ausfall
+D85404	Botschaft (0x393, LCD Helligkeit Regelung): Ausfall
+D85405	Botschaft (0x202, Dimmung): Ausfall
+D85406	Botschaft (0x314, Status Fahrlicht): Ausfall
+D85407	Botschaft (0x330, Kilometerstand): Ausfall
+D85409	Botschaft (0x1B3, Status Anzeige Kombi): Alive
+D8540A	Botschaft (0x3A0, Fahrzeugzustand): Ausfall
+D8540C	Botschaft (3F9h, Daten Antriebsstrang 2): Ausfall
+D86C00	Signal (0x314): ungueltig empfangen: Status Wert Fahrlicht
+D86C01	Signal (0x296): ungueltig empfangen: Bilddaten HUD
+D86C02	Signal (0x12F): ungueltig empfangen: Status Klemme
+D86C03	Signal (0x296): ungueltig empfangen: Hinterleuchtung HUD
+D86C04	Signal (0x393): ungueltig empfangen: Umgebungshelligkeit
+D86C05	Signal (0x202): ungueltig empfangen: Steuerung Beleuchtung Schalter
+D86C06	Signal (0x314): ungueltig empfangen: Status Fahrlicht Grund
+D86C07	Signal (0x330): ungueltig empfangen: Wegstrecke Kilometer
+D86C08	Signal (0x1B3): ungueltig empfangen: Alive-Signal von Instrumentenkombination
+D86C09	Signal(0x3F9): ungueltig empfangen: ST_DRV_VEH
+FFFFFF	unbekannter Fehlerort

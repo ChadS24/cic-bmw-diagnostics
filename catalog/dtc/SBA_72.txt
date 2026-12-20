@@ -1,0 +1,110 @@
+006720	OBD_Code: C1002, Bremskraftverstaerker Spule: allgemeiner elektrischer Fehler
+006721	OBD_Code: C1001, Bremskraftverstaerker: Plausibilitaet
+006725	OBD_Code: C1001, Bremskraftverstaerker schwergaengig
+006726	OBD_Code: C1001, Bremsdruck: Plausibilitaet
+006730	OBD_Code: C1021, Membranwegsensor: Kurzschluss nach Masse
+006731	OBD_Code: C1021, Membranwegsensor: Kurzschluss nach Spannungsversorgung
+006735	OBD_Code: C1020, Membranwegsensor: Signal Wert konstant
+006736	OBD_Code: C1020, Membranwegsensor: Signal Gradient
+006737	OBD_Code: C1020, Membranwegsensor: Signal gestoert
+006738	OBD_Code: C1020, Membranwegsensor: Signal Wert dauerhaft 0
+006739	Bremssystem Volumenbilanz gestoert
+006740	OBD_Code: C1003, Unterdruck im Bremskraftverstaerker zu niedrig (waehrend ELUP und Verbrenner an)
+006741	OBD_Code: C1003, Unterdruck im Bremskraftverstaerker zu niedrig (waehrend ELUP an)
+006742	OBD_Code: C1003, Unterdruck Versorgung: Leckage
+006743	OBD_Code: C1003, Unterdruck Versorgung: Gradient
+006744	OBD_Code: C1030, Unterdruck Sensor Signal 1: elektrischer Fehler
+006745	OBD_Code: C1031, Unterdruck Sensor Signal 2: elektrischer Fehler
+006746	OBD_Code: C1032, Unterdruck Sensor Fehler Plausibilitaet
+006755	Unterdruck Pumpe dauerhaft an
+00675A	OBD_Code: C1040, Ansteuerung ELUP: Spannung auf Rueckleseleitung waehrend Initialisierung zu niedrig
+00675B	OBD_Code: C1040, Ansteuerung ELUP: Spannung auf Rueckleseleitung waehrend Initialisierung zu hoch
+00675C	OBD_Code: C1040, Ansteuerung ELUP: Spannung auf Rueckleseleitung zu niedrig
+00675D	OBD_Code: C1040, Ansteuerung ELUP: Spannung auf Rueckleseleitung zu hoch
+006760	OBD_Code: C1067, Bremspedal Winkelsensor: Signal 1 max elektrischer Bereich
+006761	OBD_Code: C1068, Bremspedal Winkelsensor: Signal 1 min elektrischer Bereich
+006770	OBD_Code: C1067, Bremspedal Winkelsensor: Signal 2 max elektrischer Bereich
+006771	OBD_Code: C1068, Bremspedal Winkelsensor: Signal 2 min elektrischer Bereich
+006780	OBD_Code: C1069, Bremspedal Winkelsensor: Fehler Nullpunkt
+006781	OBD_Code: C1069, Bremspedal Winkelsensor: Kalibrierdaten Fehler Checksumme
+006783	OBD_Code: C1069, Bremspedal Winkelsensor: Abweichung Signal 1 zu 2
+006790	OBD_Code: C1050, Simulator Cut Off Device Drucksensor: elektrischer Fehler
+006791	OBD_Code: C1050, Simulator Cut Off Device Drucksensor: Initialisierungssignal fehlerhaft
+006792	OBD_Code: C1050, Simulator Cut Off Device Drucksensor: unerwartetes Initialisierungssignal erkannt
+006795	OBD_Code: C1051, Simulator Cut Off Device Ventil: elektrischer Fehler
+006799	Simulator Cut Off Device: Ueberwachung erkennt Fehler
+00679A	OBD_Code: C1052, Simulator Cut Off Device: Plausibilitaet
+00679B	Simulator Cut Off Device Test: Timeout
+0067A0	OBD_Code: C1012, Tandemhauptzylinder Drucksensor 1: allgemeiner elektrischer Fehler
+0067A1	OBD_Code: C1010, Tandemhauptzylinder Drucksensor 1: Signal Offset
+0067A4	OBD_Code: C1010, Tandemhauptzylinder Drucksensor 1: Signal Plausibilitaet
+0067A5	OBD_Code: C1013, Tandemhauptzylinder Drucksensor 2: allgemeiner elektrischer Fehler
+0067A6	OBD_Code: C1011, Tandemhauptzylinder Drucksensor 2: Signal Offset
+0067A7	OBD_Code: C1011, Tandemhauptzylinder Drucksensor 2 Signal Plausibilitaet
+0067A8	OBD_Code: C1001, Tandemhauptzylinder Druck: Plausibilitaet
+0067A9	Leckage oder Sensor Fehler im Hydraulikkreis 1
+0067AA	Leckage oder Sensor Fehler im Hydraulikkreis 2
+0067AB	ECU interner Temperatur Sensor: Plausibilitaet
+0067B0	OBD_Code: C1062, Spannungsversorgung Pedalwinkelsensor: Kurzschluss nach Masse
+0067B1	OBD_Code: C1063, Spannungsversorgung Pedalwinkelsensor: Kurzschluss nach +12 Volt
+0067C0	OBD_Code: C1016, Sensor Offset: EEPROM Checksumme fehlerhaft
+0067C1	OBD_Code: C103F, Sensor Spannungsversorgung: elektrischer Fehler
+0067D2	OBD_Code: C1070, Bandende Initialisierung nicht durchgefuehrt oder fehlerhaft
+0067D3	OBD_Code: C1070, Fehler Initialisierung Pedalwinkelsensor
+0067D5	OBD_Code: C1071, Bremsenergierueckgewinnung: Plausibilitaet
+0067D6	OBD_Code: C1071, Schnittstelle HCP: falsches oder kein BUS-Signal fuer Bremsenergierueckgewinnung
+0067D7	OBD_Code: C1072, Schnittstelle EHB3: Signal ST_ABS
+0067D8	OBD_Code: C1072, Schnittstelle EHB3: Signal ST_DSC
+0067D9	OBD_Code: C1072, Schnittstelle EHB3: Signal QU_SER_OVB
+0067DA	OBD_Code: C1072, Schnittstelle EHB3: Signal V_VEH
+0067DB	OBD_Code: C1072, Schnittstelle EHB3: Signal QU_SER_OVB: Timeout Initialisierung
+0067DC	SBA dauerhaft degradiert: zu viele Wechsel zwischen Normalbetrieb und Rueckfallebene
+0067DD	Schnittstelle CAS: Fahrgestellnummer ungueltig
+0067DE	OBD_Code: C1073, keine oder falsche Fahrgestellnummer gespeichert / ECU nicht initialisiert
+0067E0	OBD_Code: C1080, Unterspannung
+0067E5	OBD_Code: C1081, Ueberspannung
+0067E8	OBD_Code: C1070, Produktionsmodus aktiv
+0067FA	OBD_Code: C1072, Schnittstelle EHB3: Signal ST_STBTY
+0067FB	OBD_Code: C1072, Schnittstelle EHB3: Signal ST_VEH_DVCO
+0067FC	OBD_Code: C1072, Schnittstelle EHB3: Signal ST_CLCTR
+0067FD	OBD_Code: U180E, Schnittstelle DME: Signal RPM_ENG
+0067FE	OBD_Code: C1072, Schnittstelle EHB3: Signal RECUPM_MAX_TXU
+0067FF	OBD_Code: U180E, Schnittstelle DME: Signal TAR_WMOM_PT_SUM_COOTD
+006800	OBD_Code: C1082, Hardware Fehler
+006801	OBD_Code: C1082, ECU interner Fehler
+00CB87	OBD_Code: U180C, PT-CAN: Bus Off
+00CB8B	OBD_Code: U180D, HS-CAN: Bus Off
+00CB94	OBD_Code: U180A, PT-CAN: (EHB3-ID_E7h) Austausch EHB3 SBA Timeout
+00CB95	OBD_Code: U180A, PT-CAN: (EHB3-ID_E7h) Austausch EHB3 SBA Alive
+00CB96	OBD_Code: U180A, PT-CAN: (EHB3-ID_E7h) Austausch EHB3 SBA Checksumme
+00CB97	OBD_Code: U180A, PT-CAN: (EHB3-ID_1A0h) Geschwindigkeit Timeout
+00CB98	OBD_Code: U180A, PT-CAN: (EHB3-ID_1A0h) Geschwindigkeit Alive
+00CB99	OBD_Code: U180A, PT-CAN: (EHB3-ID_1A0h) Geschwindigkeit Checksumme
+00CB9A	PT-CAN: (EHB3-ID_CEh) Radgeschwindigkeit Timeout
+00CB9D	OBD_Code: U180A, PT-CAN: (EHB3-ID_19Eh) Status DSC Timeout
+00CB9E	OBD_Code: U180A, PT-CAN: (EHB3-ID_19Eh) Status DSC Alive
+00CB9F	OBD_Code: U180A, PT-CAN: (EHB3-ID_19Eh) Status DSC Checksumme
+00CBA0	PT-CAN: (Kombi-ID_310h) Aussentemperatur/Relativzeit Timeout
+00CBA1	PT-CAN: (Kombi-ID_330h) Kilometerstand/Reichweite Timeout
+00CBA2	PT-CAN: (CAS-ID_130h) Klemmenstatus Timeout
+00CBA3	PT-CAN: (CAS-ID_130h) Klemmenstatus Alive
+00CBA4	PT-CAN: (CAS-ID_130h) Klemmenstatus Checksumme
+00CBA8	PT-CAN: (EGS_EL-ID_BAh) Getriebedaten Timeout
+00CBA9	PT-CAN: (EGS_EL-ID_BAh) Getriebedaten Alive
+00CBAA	PT-CAN: (EGS_EL-ID_BAh) Getriebedaten Checksumme
+00CBAB	OBD_Code: U180E, PT-CAN: (DME1-ID_AAh) Drehmoment 3 Timeout
+00CBAC	OBD_Code: U180E, PT-CAN: (DME1-ID_AAh) Drehmoment 3 Alive
+00CBAD	OBD_Code: U180E, PT-CAN: (DME1-ID_AAh) Drehmoment 3 Checksumme
+00CBAE	PT-CAN: (CAS-ID_380h) Fahrgestellnummer Timeout
+00CBAF	OBD_Code: U180E, PT-CAN: (DME1-ID_DDh) Radmoment Antrieb 5 Timeout
+00CBB0	OBD_Code: U180E, PT-CAN: (DME1-ID_DDh) Radmoment Antrieb 5 Alive
+00CBB1	OBD_Code: U180E, PT-CAN: (DME1-ID_DDh) Radmoment Antrieb 5 Checksumme
+00CBB8	PT-CAN: (CAS-ID_3BEh) Nachlaufzeit Stromversorgung Timeout
+00CBBA	PT-CAN: (EHB3-ID_2B3h) Beschleunigungsdaten Timeout
+00CBBB	PT-CAN: (EHB3-ID_2B3h) Beschleunigungsdaten Alive
+00CBBC	PT-CAN: (EHB3-ID_2B3h) Beschleunigungsdaten Checksumme
+00CBC0	OBD_Code: U180B, HS-CAN: (ID_1C6h) Regenerative Braking Status Timeout
+00CBC1	OBD_Code: U180B, HS-CAN: (ID_1C6h) Regenerative Braking Status Alive
+00CBC2	OBD_Code: U180B, HS-CAN: (ID_1C6h) Regenerative Braking Status Checksumme
+00CBC3	HS-CAN: (HIM-ID_4C1h) PPEI Engine General Status 4 HS Timeout
+00FFFF	unbekannter Fehlerort

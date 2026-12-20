@@ -1,0 +1,39 @@
+00A168	EEPROM does not respond
+00A169	OLIC is not responding
+00A16A	TDA7563 not responding
+00A16B	Error in the power source supply
+00A16C	Error external lighting
+00A16D	Temperature (MOST-FOT, PCB) out of range
+00A16E	Speaker not OK
+00A16F	Error in K CAN test
+00A170	RAD_ON signal (for ext.) AMPL.) without function
+00A171	Checksum ERROR Eeprom
+00A172	Checksum ERROR ext.Flash
+00A174	Coding data CRC error
+00A177	External fan does not work
+00A178	Temperature sensor error
+00A179	Over / under voltage internal voltage
+00A17A	I2C-Amplifier Output
+00A17B	Surge external supply (battery)
+00A17C	ERROR 0xA17C
+00A17D	ERROR 0xA17D
+00A17E	ERROR 0xA17E
+00A17F	ERROR 0xA17F
+00A180	ERROR 0xA180
+00A181	ERROR 0xA181
+00A182	ERROR 0xA182
+00A183	ERROR 0xA183
+00A184	ERROR 0xA184
+00A185	ERROR 0xA185
+00A186	ERROR 0xA186
+00A187	Saving Active
+00E184	K-CAN cable error
+00E187	K-CAN communication error
+00E18C	Device has not removed the Monitoringnachricht or confirmed. (Error_Monitoring).
+00E18D	Centrai device has 3 times unsuccessfully tried to wake up the network. (Error_WakeUp_Failed).
+00E18E	Although shutdown(execute) was sent the light was not. (Error_Light_Not_Off).
+00E18F	Central registry does not match the target configuration (Error_Registry_New).
+00E190	Ring fracture diagnosis was carried out (Error_Ring_Diagnose).
+00E191	Long or frequent unlocks (Error_Unlock_Long).
+00E192	A device has switched off due to over temperature (Error_Temp_Shutdown).
+00FFFF	unknown fault location

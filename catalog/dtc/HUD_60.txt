@@ -1,0 +1,39 @@
+00A4E8	Switch (on/off), overvoltage or undervoltage
+00A4E9	Control NT LED Array
+00A4EA	Backlight LED
+00A4EB	Bordnetvoltage, overvoltage or undervoltage
+00A4EC	Temperature sensor LED
+00A4ED	Interner photo sensor
+00A4EE	Communication Master - Slave disturbed
+00A4EF	EEPROM - Coding data error VDO
+00A4F0	EEPROM - Coding data error BMW
+00A4F1	CAN: No ID
+00A4F2	CAN: Failure Telegram Clamp Status
+00A4F3	CAN: Failure/Error Telegram Display ACC
+00A4F4	CAN: Failure Telegram Speed
+00A4F5	CAN: Failure/Error Telegram Status Kombi
+00A4F6	CAN: Failure Telegram Control Step Cruise Control
+00A4F7	CAN: Failure Telegram LCD luminance
+00A4F8	CAN: Failure Telegram Unit
+00A4F9	CAN: Failure Telegram Status Driving Ligth
+00A4FA	CAN: Failure Telegram Kilometer/Range
+00A4FB	CAN: Failure/Error Telegram Displaycontrol CC-Message
+00A4FC	CAN: Failure Telegram Status Bordcomputer
+00A4FD	CAN: Failure Telegramm Display Kombi/External Display
+00A4FE	CAN: physical error ON
+00A4FF	CAN: Sending has failed
+00A500	CAN: no Acknowledge
+00A501	CAN: Bus off
+00A502	CAN: Signal illegal
+00A503	CAN: Failure Telegram Personalisation Enlarged
+00A504	CAN: Failure Telegram Personalisation Standard
+00A505	CAN: No Answer to Request (580h+3Dh)
+00A506	Energy saving mode active
+00D844	CAN: Low
+00D847	CAN: Bus off or dual ported RAM
+00D84D	Waking Device has tried to wake up the network without success for 3 times. (Error_WakeUp_Failed).
+00D84E	Although Shutdown(Execute) is sent, the ligth was not off. (Error_Light_Not_Off).
+00D850	Ringbruchdiagnostic was executed (Error_Ring_Diagnose).
+00D851	Long and/or frequent Unlocks (Error_Unlock_Long).
+00D852	A Device has shut down its self because of overtemperature (Error_Temp_Shutdown).
+00FFFF	Unknown error location

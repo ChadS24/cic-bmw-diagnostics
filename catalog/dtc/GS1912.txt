@@ -1,0 +1,193 @@
+0055F1	Pressure Control Solenoid A (line pressure) - short to ground
+0055F2	Pressure Control Solenoid A (line pressure) - open or short to battery
+0055F3	Pressure Control Solenoid A (line pressure) - wrong pressure
+0055F4	Pressure Control Solenoid B (C35R) - short to ground
+0055F5	Pressure Control Solenoid B (C35R) - open or short to battery
+0055F6	Pressure Control Solenoid B (C35R) - wrong pressure
+0055F7	Pressure Control Solenoid C (CBR1/C456) - short to ground
+0055F8	Pressure Control Solenoid C (CBR1/C456) - open or short to battery
+0055F9	Pressure Control Solenoid C (CBR1/C456) - wrong pressure
+0055FA	Pressure Control Solenoid D (CB26) - open or short to battery
+0055FB	Pressure Control Solenoid D (CB26) - short to ground
+0055FC	Pressure Control Solenoid D (CB26) - wrong pressure
+0055FD	Pressure Control Solenoid E (C1234) - open or short to battery
+0055FE	Pressure Control Solenoid E (C1234) - short to ground
+0055FF	Pressure Control Solenoid E (C1234) - wrong pressure
+005600	Torque Converter Clutch Pressure Control Solenoid - short to ground
+005601	Torque Converter Clutch Pressure Control Solenoid - open or Short to battery
+005602	Torque Converter Clutch Pressure Control Solenoid - wrong pressure
+005603	Shift Solenoid A - short to ground
+005604	Shift Solenoid A - open or short to battery
+005605	Shift Solenoid B - short to ground
+005606	Shift Solenoid B - open or short to battery
+005607	Shiftlock solenoid - Short to ground
+005608	Shiftlock solenoid - open or short to battery
+005609	Interlock solenoid or Reverse light circuit
+00560A	Interlock solenoid or Reverse light circuit
+005654	Input Speed Sensor - Circuit range/performance
+005655	Input Speed Sensor - Circuit no signal
+005656	Output Speed Sensor - Circuit no signal
+005657	Output Speed Sensor - Circuit range/performance
+005658	Transmission Range Sensor - Circuit Malfunction
+005659	Transmission Fluid Pressure Switch A - low input
+00565A	Transmission Fluid Pressure Switch A - high input
+00565B	Transmission Fluid Pressure Switch B - low input
+00565C	Transmission Fluid Pressure Switch B - high input
+00565D	Transmission Fluid Pressure Switch C - low input
+00565E	Transmission Fluid Pressure Switch C - high input
+00565F	Transmission Fluid Pressure Switch D - low input
+005660	Transmission Fluid Pressure Switch D - high input
+005661	Transmission Fluid Pressure Switch E - low input
+005662	Transmission Fluid Pressure Switch E - high input
+005663	Steptronic Tip up circuit
+005664	Steptronic Tip down circuit
+005665	Manual switch circuit
+005672	Analog Paddles Short to Ground
+005673	Analog Paddles Short to Power
+0056B8	Gear R incorrect ratio
+0056B9	Clutch gears 3, 5, and R - Indicated Neutral test failed
+0056BA	Clutch gears 3, 5, and R - Tie-up test failed
+0056BB	Clutch gears 1,4,5,6 and R - Indicated Neutral test failed
+0056BC	Clutch gears 1,4,5,6 and R - Tie-up test failed
+0056BD	Clutch gears 2 and 6 - Indicated Neutral test failed
+0056BE	Clutch gears 2 and 6 - Tie-up test failed
+0056BF	Clutch gears 1, 2, 3 and 4 - Indicated Neutral test failed
+0056C0	Clutch gears 1, 2, 3 and 4 - Tie-up test failed
+0056C1	Torque Converter Clutch - Stuck Off
+0056C2	Torque Converter Clutch - Stuck On
+0056C3	Shift valve A - No Latch oil
+0056C4	Shift valve A - Stuck on
+0056C5	Shift valve B - Stuck off
+0056C6	Shift valve A - stuck off
+0056C7	Shift valve B - stuck on
+0056C8	Torque converter clutch component slipping
+00571C	Battery Voltage - Low voltage
+00571D	Battery Voltage - High voltage
+00571E	Internal TCU failure : Pressure Control Solenoids supply - circuit low
+00571F	Internal TCU failure : Pressure Control Solenoids supply - circuit high
+005720	External Solenoids supply - circuit low
+005721	External Solenoids supply - circuit high
+005722	Internal TCU failure - Flash ROM checksum error
+005723	Internal TCU failure - EEPROM read failure
+005724	Internal TCU failure - RAM error
+005725	Internal TCU failure - EEPROM write failure
+005726	Internal TCU failure - Processor fault or layer 3 fault
+005728	Transmission controller abnormal reset
+005729	Transmission controller low voltage reset
+00572A	Transmission controller security concept reset
+00572B	Control module programming error
+005780	Transmission Fluid Hot
+005781	Transmission Fluid Temperature Sensor - Circuit Range / Performance
+005782	Transmission Fluid Temperature Sensor - Circuit Low Input
+005783	Transmission Fluid Temperature Sensor - Circuit High Input
+005785	Internal Temperature Sensor - Performance
+005786	Internal Temperature Sensor - Circuit Low Input
+005787	Internal Temperature Sensor - Circuit High Input
+005788	Hot Mode shutdown
+005789	Hot Mode Message 1
+00578A	Hot Mode Message 2
+00578B	Transmission Fluid Temperature Sensor - plausibility
+00578C	Internal Power-up Temperature Sensor - plausibility
+00578D	Internal Substrate Temperature Sensor - plausibility
+00578E	Transmission Fluid deteriorated
+00578F	Internal Power-up Temperature Sensor - Performance
+0057B3	Lost communication with Torque1
+0057B5	Lost communication with Torque3
+0057B6	Lost communication with Engine1
+0057B9	Lost communication with Geschwindigkeit
+0057BA	Lost communication with Status DSC
+0057BB	Lost communication with Radgeschwindigkeit
+0057BC	Lost communication with Kilometerstand/Reichweite (Kombi)
+0057C0	Lost communication with Outside Temperature Relative Time
+0057C1	Lost communication with Wheel Tolerance Comparision
+0057C2	Lost communication with Instrument Pack Status
+0057C3	Lost communication with Control Speed Cruise Control
+0057C5	Lost communication with Torque Request DSC
+0057C7	Lost communication with Torque2
+0057C8	Lost communication with Steering Wheel Angle DSC
+0057C9	Lost communication with Brake Pressure Wheel DSC
+0057CA	Lost communication with Acceleration data
+0057CB	Lost communication with Drehmomentanforderung DSC
+0057CC	Lost communication with Engine2
+0057D0	Lost communication with Automatic Stability Control 1
+0057D1	Lost communication with Automatic Stability Control 2
+0057D2	Lost communication with Automatic Stability Control 3
+0057D3	Lost communication with Automatic Stability Control 4
+0057D4	Lost communication with DME1
+0057D5	Lost communication with DME2
+0057D6	Lost communication with DME3
+0057D7	Lost communication with Instrumentation 2
+0057D8	Lost communication with Instrumentation 3
+0057D9	Lost communication with DME4
+0057DB	Lost communication with Wheel moment powertrain 2
+0057DE	Lost communication with OBD Data Motor (CAN11h)
+0057DF	Lost communication with OBD Data Motor (BN2000)
+0057E0	Lost communication with Automatic Stability Control 5
+0057E4	Invalid Data Received from Torque1
+0057E6	Invalid Data Received from Torque3
+0057E7	Invalid Data Received from Engine1
+0057EA	Invalid Data Received from Geschwindigkeit
+0057EB	Invalid Data Received from Status DSC
+0057EC	Invalid Data Received from Drehmomentanforderung DSC
+0057EF	Invalid Data Received from Torque2
+0057F0	Message Monitoring Torque 1 Checksum Error
+0057F1	Message Monitoring Torque 3 Checksum Error
+0057F4	Message Monitoring Status DSC Checksum Error
+0057F6	Message Monitoring Geschwindigkeit Checksum Error
+0057FA	Invalid Data Received from Acceleration data
+0057FB	Message Monitoring Torque 2 Checksum Error
+0057FC	Message Monitoring Drehmomentanforderung DSC Checksum Error
+005800	Message Monitoring Acceleration data
+005816	Engine Control Module error : CAN torque signal
+005817	Engine Control Module error : CAN torque reduction
+00581A	Dynamic Stability Control error : CAN Left Front Wheel Speed
+00581B	Dynamic Stability Control error : CAN Right Front Wheel Speed
+00581C	Dynamic Stability Control error : CAN Left Rear Wheel Speed
+00581D	Dynamic Stability Control error : CAN Right Rear Wheel Speed
+00581E	Engine Control Module error : CAN Engine Speed
+00581F	Car Access System error : CAN Terminal 15 Signal
+005820	CAN Wheel speed Comparision to Transmission Output Speed
+005821	Engine Control Module error : CAN Brake switch signal
+005822	Engine Control Module error : CAN engine temperature signal
+005823	Engine Control Module error : CAN accelerator pedal signal
+005838	Transmission Fluid Temperature Sensor Low Range - Performance
+005848	Transmission Fluid Temperature Sensor Middle Range - Performance
+005858	Transmission Fluid Temperature Sensor High Range - Performance
+005868	Internal Power-up Temperature Sensor Low Range - Performance
+005878	Internal Power-up Temperature Sensor Middle Range - Performance
+005888	Internal Power-up Temperature Sensor High Range - Performance
+005898	Internal Temperature Sensor Low Range - Performance
+0058A8	Internal Temperature Sensor Middle Range - Performance
+0058B8	Internal Temperature Sensor High Range - Performance
+0058C2	Internal Power-up Temperature Sensor - Circuit Low Input
+0058D1	Internal Power-up Temperature Sensor - Circuit High Input
+00CF07	CAN Bus Monitoring
+00CF14	Lost communication with Car Access System : Klemmenstatus
+00CF15	Lost communication with Drehmomentanforderung ACC
+00CF16	Lost communication with Bedienung Getriebewahlschalter
+00CF17	Lost communication with Gateway : Vehicle Modus
+00CF18	Lost communication with Trailer Module Status
+00CF19	Lost communication with Longitudinal Dynamics Management : Request Powertrain Wheel Torque
+00CF1A	Lost communication with Car Access System : Status Door Lock System
+00CF1B	Lost communication with Brake Switch
+00CF1C	Lost communication with DME
+00CF1D	Lost communication with DSC
+00CF1E	Lost communication with KOMBI
+00CF1F	Invalid Data Received from Car Access System : Klemmenstatus
+00CF20	Invalid Data Received from Drehmomentanforderung ACC
+00CF21	Invalid Data Received from Bedienung Getriebewahlschalter
+00CF22	Invalid Data Received from Gateway : Vehicle Modus
+00CF23	Invalid Data Received from Instrument Pack Status
+00CF24	Invalid Data Received from Longitudinal Dynamics Management : Request Powertrain Wheel Torque
+00CF25	Invalid Data Received from Engine Controller
+00CF26	Invalid Data Received from DSC Controller
+00CF27	Message Monitoring Car Access System : Klemmenstatus Checksum Error
+00CF28	Message Monitoring Drehmomentanforderung ACC Checksum Error
+00CF29	Message Monitoring Gateway : Vehicle Modus Checksum Error
+00CF2A	Message Monitoring Instrument Pack Status Checksum Error
+00CF2B	Message Monitoring Longitudinal Dynamics Management : Request Powertrain Wheel Torque Checksum Error
+00CF2C	Message Monitoring Engine controller
+00CF2D	Message Monitoring DSC controller
+00CF2E	Invalid Data Received from Automatic Stability Control 5
+00CF2F	Message Monitoring Automatic Stability Control 5
+00FFFF	unbekannter Fehlerort
