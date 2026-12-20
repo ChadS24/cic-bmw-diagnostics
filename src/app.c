@@ -1,0 +1,495 @@
+#include "app.h"
+#include <pthread.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+enum { P_MAIN, P_ECU, P_FAULT, P_CONFIRM };
+enum { A_NONE, A_SCAN, A_CLEARALL, A_ECU, A_BACK, A_READ, A_CLEARECU, A_FAULT,
+       A_NEXT, A_PREV, A_CONFIRM, A_CANCEL };
+enum { J_NONE, J_SCAN, J_READ, J_CLEAR };
+
+struct BdApp {
+    BdConfig cfg;
+    BdCatalog cat;
+    int cat_ok, quit, started, spanish;
+    pthread_mutex_t mu;
+    pthread_cond_t cv;
+    pthread_t th;
+    int page, ecu_sel, fault_sel, offset, confirm_ecu; /* confirm_ecu -1 = all */
+    int job, job_arg, busy;
+    char progress[64], msg[96];
+    unsigned n;
+    BdEcu ecu[BD_MAX_ECU];
+    unsigned char act[BD_ROWS_MAX];
+    int arg[BD_ROWS_MAX];
+};
+
+#define T(a, es, en) ((a)->spanish ? (es) : (en))
+
+/* ---- text helpers ------------------------------------------------------- */
+
+static void cpy(char *dst, unsigned cap, const char *src)
+{
+    unsigned n = (unsigned)strlen(src);
+    if (n >= cap) {
+        n = cap - 1u;
+        while (n && ((unsigned char)src[n] & 0xc0u) == 0x80u) n--;   /* UTF-8 boundary */
+    }
+    memcpy(dst, src, n);
+    dst[n] = 0;
+}
+
+typedef struct { char (*rows)[BD_ROW_MAX]; int n, max; BdApp *a; } Out;
+
+static void put(Out *o, int act, int arg, const char *text)
+{
+    if (o->n >= o->max) return;
+    cpy(o->rows[o->n], BD_ROW_MAX, text);
+    o->a->act[o->n] = (unsigned char)act;
+    o->a->arg[o->n] = arg;
+    o->n++;
+}
+
+/* Sets how many items fit and returns the first index to show. */
+static void page_window(BdApp *a, Out *o, int total, int *first, int *last)
+{
+    int avail = o->max - o->n, per;
+    if (total <= avail) { *first = 0; *last = total; a->offset = 0; return; }
+    per = avail - 2;
+    if (a->offset >= total) a->offset = 0;
+    a->offset -= a->offset % per;
+    if (a->offset) put(o, A_PREV, a->offset > per ? a->offset - per : 0, T(a, "\xe2\x97\x82 Anteriores", "\xe2\x97\x82 Previous"));
+    *first = a->offset;
+    *last = a->offset + per < total ? a->offset + per : total;
+}
+
+static const char *ecu_name(const BdEcu *e)
+{
+    return e->def ? e->def->name : "";
+}
+
+static const char *ecu_short(const BdEcu *e, char *buf)
+{
+    if (e->def) return e->def->sgbd;
+    sprintf(buf, "ECU %02X", e->addr);
+    return buf;
+}
+
+static unsigned total_dtc(const BdApp *a)
+{
+    unsigned i, t = 0;
+    for (i = 0; i < a->n; i++) t += a->ecu[i].total;
+    return t;
+}
+
+/* ---- rows ---------------------------------------------------------------- */
+
+static void fault_label(BdApp *a, const BdEcu *e, const BdDtc *d, char *out, unsigned cap)
+{
+    char text[100] = "";
+    char mark = e->proto == 'U' && BD_UDS_FAILED(d->status) ? '!' : ' ';
+    if (!e->def || bd_catalog_text(&a->cat, e->def->sgbd, d->code, text, sizeof text))
+        cpy(text, sizeof text, T(a, "(sin descripci\xc3\xb3n)", "(no description)"));
+    if (e->proto == 'U') snprintf(out, cap, "%c%06lX %s", mark, d->code, text);
+    else snprintf(out, cap, "%c%04lX %s", mark, d->code, text);
+}
+
+static void rows_main(BdApp *a, Out *o)
+{
+    unsigned i;
+    int first, last;
+    if (a->busy) put(o, A_NONE, 0, a->progress);
+    else put(o, A_SCAN, 0, T(a, "Iniciar diagnosis completa", "Start full diagnosis"));
+    put(o, A_CLEARALL, 0, T(a, "Borrar todas las aver\xc3\xad" "as", "Clear all faults"));
+    if (a->n) {
+        char b[64];
+        snprintf(b, sizeof b, T(a, "\xc3\x9altima diagnosis: %u unidades, %u aver\xc3\xad" "as",
+                                   "Last diagnosis: %u units, %u faults"), a->n, total_dtc(a));
+        put(o, A_NONE, 0, b);
+    }
+    if (a->msg[0]) put(o, A_NONE, 0, a->msg);
+    page_window(a, o, (int)a->n, &first, &last);
+    for (i = (unsigned)first; i < (unsigned)last; i++) {
+        const BdEcu *e = &a->ecu[i];
+        char b[BD_ROW_MAX * 2], sb[16];
+        if (e->state == 2) snprintf(b, sizeof b, "(?) %s %s", ecu_short(e, sb), ecu_name(e));
+        else snprintf(b, sizeof b, "(%u) %s %s", e->total, ecu_short(e, sb), ecu_name(e));
+        put(o, A_ECU, (int)i, b);
+    }
+    if (last < (int)a->n) put(o, A_NEXT, last, T(a, "Siguientes \xe2\x96\xb8", "Next \xe2\x96\xb8"));
+}
+
+static void rows_ecu(BdApp *a, Out *o)
+{
+    const BdEcu *e = &a->ecu[a->ecu_sel];
+    unsigned i;
+    int first, last;
+    char b[BD_ROW_MAX * 2], sb[16];
+    put(o, A_BACK, 0, T(a, "\xe2\x80\xb9 Atr\xc3\xa1s", "\xe2\x80\xb9 Back"));
+    snprintf(b, sizeof b, "%s %s", ecu_short(e, sb), ecu_name(e));
+    put(o, A_NONE, 0, b);
+    put(o, A_READ, 0, T(a, "Leer aver\xc3\xad" "as", "Read faults"));
+    put(o, A_CLEARECU, 0, T(a, "Borrar aver\xc3\xad" "as de esta unidad", "Clear faults of this unit"));
+    if (a->busy) put(o, A_NONE, 0, a->progress);
+    else if (e->state == 0) put(o, A_NONE, 0, T(a, "Sin leer", "Not read"));
+    else if (e->state == 2) put(o, A_NONE, 0, T(a, "Lectura no disponible", "Read not available"));
+    else if (!e->total) put(o, A_NONE, 0, T(a, "Sin aver\xc3\xad" "as", "No faults"));
+    page_window(a, o, (int)e->count, &first, &last);
+    for (i = (unsigned)first; i < (unsigned)last; i++) {
+        fault_label(a, e, &e->dtc[i], b, sizeof b);
+        put(o, A_FAULT, (int)i, b);
+    }
+    if (last < (int)e->count) put(o, A_NEXT, last, T(a, "Siguientes \xe2\x96\xb8", "Next \xe2\x96\xb8"));
+    if (e->total > e->count && last >= (int)e->count)
+        put(o, A_NONE, 0, T(a, "(lista recortada)", "(list truncated)"));
+}
+
+static void rows_fault(BdApp *a, Out *o)
+{
+    const BdEcu *e = &a->ecu[a->ecu_sel];
+    const BdDtc *d = &e->dtc[a->fault_sel];
+    char text[200] = "", b[120];
+    unsigned len, cut;
+    put(o, A_BACK, 0, T(a, "\xe2\x80\xb9 Atr\xc3\xa1s", "\xe2\x80\xb9 Back"));
+    if (e->proto == 'U') snprintf(b, sizeof b, T(a, "C\xc3\xb3" "digo: %06lX", "Code: %06lX"), d->code);
+    else snprintf(b, sizeof b, T(a, "C\xc3\xb3" "digo: %04lX", "Code: %04lX"), d->code);
+    put(o, A_NONE, 0, b);
+    if (!e->def || bd_catalog_text(&a->cat, e->def->sgbd, d->code, text, sizeof text))
+        cpy(text, sizeof text, T(a, "(sin descripci\xc3\xb3n)", "(no description)"));
+    len = (unsigned)strlen(text);
+    for (cut = 0; cut < len && o->n < o->max - 4; ) {
+        unsigned take = len - cut > 58u ? 58u : len - cut;
+        char part[64];
+        if (take == 58u) {                         /* break on a space when possible */
+            unsigned k = take;
+            while (k > 30u && text[cut + k] != ' ') k--;
+            if (text[cut + k] == ' ') take = k;
+        }
+        memcpy(part, text + cut, take);
+        part[take] = 0;
+        put(o, A_NONE, 0, part);
+        cut += take;
+        while (text[cut] == ' ') cut++;
+    }
+    snprintf(b, sizeof b, T(a, "Estado: %02X", "Status: %02X"), d->status);
+    if (e->proto == 'U') {
+        char s[96];
+        snprintf(s, sizeof s, "%s%s%s", BD_UDS_FAILED(d->status) ? T(a, " presente", " active") : T(a, " almacenada", " stored"),
+                 BD_UDS_CONFIRMED(d->status) ? T(a, ", confirmada", ", confirmed") : "",
+                 BD_UDS_LAMP(d->status) ? T(a, ", testigo", ", lamp") : "");
+        strncat(b, s, sizeof b - strlen(b) - 1u);
+    }
+    put(o, A_NONE, 0, b);
+    put(o, A_NONE, 0, T(a, "Contexto: pendiente de lectura ampliada", "Context: extended read pending"));
+}
+
+static void rows_confirm(BdApp *a, Out *o)
+{
+    char b[BD_ROW_MAX * 2], sb[16];
+    put(o, A_CANCEL, 0, T(a, "Cancelar", "Cancel"));
+    if (a->confirm_ecu < 0)
+        snprintf(b, sizeof b, T(a, "Confirmar: borrar aver\xc3\xad" "as de %u unidades", "Confirm: clear faults of %u units"), a->n);
+    else
+        snprintf(b, sizeof b, T(a, "Confirmar: borrar %s", "Confirm: clear %s"), ecu_short(&a->ecu[a->confirm_ecu], sb));
+    put(o, A_CONFIRM, 0, b);
+    put(o, A_NONE, 0, T(a, "Veh\xc3\xad" "culo parado y contacto dado", "Vehicle stopped, ignition on"));
+    put(o, A_NONE, 0, T(a, "Se guarda el informe anterior", "The previous report is saved first"));
+}
+
+int bd_rows(BdApp *a, char rows[][BD_ROW_MAX], int max)
+{
+    Out o;
+    if (!a || max < 8) return 0;
+    if (max > (int)BD_ROWS_MAX) max = (int)BD_ROWS_MAX;
+    o.rows = rows; o.n = 0; o.max = max; o.a = a;
+    pthread_mutex_lock(&a->mu);
+    memset(a->act, 0, sizeof a->act);
+    if (!a->cat_ok) put(&o, A_NONE, 0, T(a, "Cat\xc3\xa1logo no encontrado", "Catalog not found"));
+    else if (a->page == P_ECU && (unsigned)a->ecu_sel < a->n) rows_ecu(a, &o);
+    else if (a->page == P_FAULT && (unsigned)a->ecu_sel < a->n &&
+             (unsigned)a->fault_sel < a->ecu[a->ecu_sel].count) rows_fault(a, &o);
+    else if (a->page == P_CONFIRM && (a->confirm_ecu < 0 ? a->n : (unsigned)a->confirm_ecu < a->n)) rows_confirm(a, &o);
+    else { a->page = P_MAIN; rows_main(a, &o); }
+    pthread_mutex_unlock(&a->mu);
+    return o.n;
+}
+
+/* ---- select -------------------------------------------------------------- */
+
+static void start_job(BdApp *a, int job, int arg)
+{
+    a->job = job; a->job_arg = arg; a->busy = 1; a->msg[0] = 0;
+    pthread_cond_signal(&a->cv);
+}
+
+int bd_select(BdApp *a, int row)
+{
+    int act, arg;
+    if (!a || row < 0 || row >= (int)BD_ROWS_MAX) return 0;
+    pthread_mutex_lock(&a->mu);
+    act = a->act[row]; arg = a->arg[row];
+    switch (act) {
+    case A_BACK:
+        a->offset = 0;
+        a->page = a->page == P_FAULT ? P_ECU : P_MAIN;
+        break;
+    case A_NEXT:
+    case A_PREV: a->offset = arg; break;                /* arg = first item of the target page */
+    case A_ECU: a->ecu_sel = arg; a->page = P_ECU; a->offset = 0; break;
+    case A_FAULT: a->fault_sel = arg; a->page = P_FAULT; break;
+    case A_CANCEL: a->page = a->confirm_ecu < 0 ? P_MAIN : P_ECU; break;
+    case A_SCAN: if (!a->busy) start_job(a, J_SCAN, 0); break;
+    case A_READ: if (!a->busy) start_job(a, J_READ, a->ecu_sel); break;
+    case A_CLEARALL:
+        if (a->busy) break;
+        if (!a->n) { cpy(a->msg, sizeof a->msg, T(a, "Haz primero una diagnosis", "Run a diagnosis first")); break; }
+        a->confirm_ecu = -1; a->page = P_CONFIRM;
+        break;
+    case A_CLEARECU:
+        if (a->busy) break;
+        a->confirm_ecu = a->ecu_sel; a->page = P_CONFIRM;
+        break;
+    case A_CONFIRM:
+        if (a->busy) break;
+        start_job(a, J_CLEAR, a->confirm_ecu);
+        a->page = a->confirm_ecu < 0 ? P_MAIN : P_ECU;
+        break;
+    default: break;
+    }
+    pthread_mutex_unlock(&a->mu);
+    return 0;
+}
+
+/* ---- worker -------------------------------------------------------------- */
+
+static int bd_query(BdApp *a, unsigned addr, const unsigned char *req, unsigned n,
+                    unsigned char *resp, unsigned *rn, unsigned *nrc, unsigned ms)
+{
+    BdTransport *t = &a->cfg.transport;
+    return t->query(t->ctx, addr, req, n, resp, rn, nrc, ms);
+}
+
+static void set_progress(BdApp *a, const char *text)
+{
+    pthread_mutex_lock(&a->mu);
+    cpy(a->progress, sizeof a->progress, text);
+    pthread_mutex_unlock(&a->mu);
+    if (a->cfg.refresh) a->cfg.refresh(a->cfg.ctx);
+}
+
+static void read_dtc(BdApp *a, unsigned idx)
+{
+    unsigned char resp[512u];
+    unsigned rn = 0, nrc = 0, total = 0;
+    BdDtc tmp[BD_MAX_DTC];
+    char proto;
+    unsigned addr;
+    int r, n = -1;
+    pthread_mutex_lock(&a->mu);
+    proto = a->ecu[idx].proto; addr = a->ecu[idx].addr;
+    pthread_mutex_unlock(&a->mu);
+    r = proto == 'U' ? bd_query(a, addr, BD_REQ_UDS_DTC, 3, resp, &rn, &nrc, 3000u)
+                     : bd_query(a, addr, BD_REQ_KWP_DTC, 4, resp, &rn, &nrc, 3000u);
+    if (r == 0) n = proto == 'U' ? bd_dtc_uds(resp, rn, tmp, BD_MAX_DTC, &total)
+                                 : bd_dtc_kwp(resp, rn, tmp, BD_MAX_DTC, &total);
+    pthread_mutex_lock(&a->mu);
+    if (n < 0) { a->ecu[idx].state = 2; a->ecu[idx].count = a->ecu[idx].total = 0; }
+    else {
+        a->ecu[idx].state = 1; a->ecu[idx].count = (unsigned)n; a->ecu[idx].total = total;
+        memcpy(a->ecu[idx].dtc, tmp, (unsigned)n * sizeof tmp[0]);
+    }
+    pthread_mutex_unlock(&a->mu);
+}
+
+static void save_report(BdApp *a, const char *name)
+{
+    char path[400];
+    FILE *f;
+    unsigned i, k;
+    if (!a->cfg.data_dir || strlen(a->cfg.data_dir) + strlen(name) + 2u >= sizeof path) return;
+    sprintf(path, "%s/%s", a->cfg.data_dir, name);
+    f = fopen(path, "w");
+    if (!f) return;
+    pthread_mutex_lock(&a->mu);
+    for (i = 0; i < a->n; i++) {
+        const BdEcu *e = &a->ecu[i];
+        fprintf(f, "ECU\t%02X\t%c\t%s\t%u\n", e->addr, e->proto, e->def ? e->def->sgbd : "-", e->total);
+        for (k = 0; k < e->count; k++) fprintf(f, "DTC\t%06lX\t%02X\n", e->dtc[k].code, e->dtc[k].status);
+    }
+    pthread_mutex_unlock(&a->mu);
+    fclose(f);
+}
+
+static void do_scan(BdApp *a)
+{
+    unsigned addrs[2][160], na[2], i, p, step = 0, steps;
+    char pb[64];
+    int quit = 0;
+    static const char kinds[2] = {'K', 'U'};
+    pthread_mutex_lock(&a->mu); a->n = 0; a->offset = 0; pthread_mutex_unlock(&a->mu);
+    if (a->cfg.transport.open(a->cfg.transport.ctx, 0)) {
+        pthread_mutex_lock(&a->mu);
+        cpy(a->msg, sizeof a->msg, T(a, "Sin acceso al servicio de diagn\xc3\xb3stico", "Diagnosis service unavailable"));
+        pthread_mutex_unlock(&a->mu);
+        return;
+    }
+    for (p = 0; p < 2; p++) na[p] = bd_catalog_addresses(&a->cat, kinds[p], NULL, addrs[p], 160u);
+    steps = na[0] + na[1];
+    for (p = 0; p < 2 && !quit; p++) {
+        for (i = 0; i < na[p] && !quit; i++) {
+            unsigned char resp[512u];
+            unsigned rn = 0, nrc = 0, diag = 0, dup, k;
+            unsigned long index = 0;
+            char var[5] = "*";
+            const BdEcuDef *def = NULL;
+            int r, ok;
+            step++;
+            pthread_mutex_lock(&a->mu); quit = a->quit; pthread_mutex_unlock(&a->mu);
+            snprintf(pb, sizeof pb, T(a, "Diagnosis %u/%u (%u unidades)", "Diagnosis %u/%u (%u units)"),
+                     step, steps, a->n);
+            set_progress(a, pb);
+            r = p == 0 ? bd_query(a, addrs[p][i], BD_REQ_KWP_IDENT, 2, resp, &rn, &nrc, 250u)
+                       : bd_query(a, addrs[p][i], BD_REQ_UDS_IDENT, 3, resp, &rn, &nrc, 250u);
+            if (r != 0) continue;
+            ok = p == 0 ? bd_ident_kwp(resp, rn, &diag, var) == 0
+                        : bd_ident_uds(resp, rn, &index) == 0;
+            if (!ok) continue;
+            if (p == 1) diag = (unsigned)index;
+            dup = 0;
+            for (k = 0; k < a->n; k++) if (a->ecu[k].addr == addrs[p][i]) dup = 1;
+            if (dup || a->n >= BD_MAX_ECU) continue;
+            def = bd_catalog_find(&a->cat, kinds[p], addrs[p][i], diag, p == 0 ? var : NULL, NULL);
+            pthread_mutex_lock(&a->mu);
+            memset(&a->ecu[a->n], 0, sizeof a->ecu[0]);
+            a->ecu[a->n].def = def; a->ecu[a->n].addr = addrs[p][i]; a->ecu[a->n].proto = kinds[p];
+            k = a->n++;
+            pthread_mutex_unlock(&a->mu);
+            read_dtc(a, k);
+        }
+    }
+    pthread_mutex_lock(&a->mu);
+    if (!a->n) cpy(a->msg, sizeof a->msg, T(a, "No respondi\xc3\xb3 ninguna unidad", "No unit answered"));
+    pthread_mutex_unlock(&a->mu);
+    a->cfg.transport.close(a->cfg.transport.ctx);
+    save_report(a, "last.txt");
+}
+
+static void do_read(BdApp *a, int idx)
+{
+    if (a->cfg.transport.open(a->cfg.transport.ctx, 0)) return;
+    read_dtc(a, (unsigned)idx);
+    a->cfg.transport.close(a->cfg.transport.ctx);
+    save_report(a, "last.txt");
+}
+
+static void do_clear(BdApp *a, int which)
+{
+    unsigned i, from, to, cleared = 0, failed = 0;
+    char b[96];
+    save_report(a, "before-clear.txt");
+    if (a->cfg.transport.open(a->cfg.transport.ctx, 1)) {
+        pthread_mutex_lock(&a->mu);
+        cpy(a->msg, sizeof a->msg, T(a, "Sin acceso al servicio de diagn\xc3\xb3stico", "Diagnosis service unavailable"));
+        pthread_mutex_unlock(&a->mu);
+        return;
+    }
+    pthread_mutex_lock(&a->mu);
+    from = which < 0 ? 0u : (unsigned)which; to = which < 0 ? a->n : (unsigned)which + 1u;
+    pthread_mutex_unlock(&a->mu);
+    for (i = from; i < to; i++) {
+        unsigned char resp[512u];
+        unsigned rn = 0, nrc = 0, addr;
+        char proto;
+        int r;
+        pthread_mutex_lock(&a->mu); addr = a->ecu[i].addr; proto = a->ecu[i].proto; pthread_mutex_unlock(&a->mu);
+        snprintf(b, sizeof b, T(a, "Borrando %u/%u", "Clearing %u/%u"), i - from + 1u, to - from);
+        set_progress(a, b);
+        r = proto == 'U' ? bd_query(a, addr, BD_REQ_UDS_CLEAR, 4, resp, &rn, &nrc, 5000u)
+                         : bd_query(a, addr, BD_REQ_KWP_CLEAR, 3, resp, &rn, &nrc, 5000u);
+        if (r == 0) cleared++; else failed++;
+        read_dtc(a, i);                                  /* verify */
+    }
+    a->cfg.transport.close(a->cfg.transport.ctx);
+    pthread_mutex_lock(&a->mu);
+    {
+        unsigned left = 0;
+        for (i = from; i < to; i++) left += a->ecu[i].total;
+        snprintf(a->msg, sizeof a->msg, T(a, "Borrado: %u ok, %u rechazadas, quedan %u", "Cleared: %u ok, %u rejected, %u left"),
+                 cleared, failed, left);
+    }
+    pthread_mutex_unlock(&a->mu);
+    save_report(a, "last.txt");
+}
+
+static void *worker(void *arg)
+{
+    BdApp *a = (BdApp *)arg;
+    for (;;) {
+        int job, jarg;
+        pthread_mutex_lock(&a->mu);
+        while (!a->job && !a->quit) pthread_cond_wait(&a->cv, &a->mu);
+        if (a->quit) { pthread_mutex_unlock(&a->mu); break; }
+        job = a->job; jarg = a->job_arg;
+        pthread_mutex_unlock(&a->mu);
+        if (job == J_SCAN) do_scan(a);
+        else if (job == J_READ) do_read(a, jarg);
+        else if (job == J_CLEAR) do_clear(a, jarg);
+        pthread_mutex_lock(&a->mu);
+        a->job = J_NONE; a->busy = 0; a->progress[0] = 0;
+        pthread_mutex_unlock(&a->mu);
+        if (a->cfg.refresh) a->cfg.refresh(a->cfg.ctx);
+    }
+    return NULL;
+}
+
+/* ---- lifecycle ----------------------------------------------------------- */
+
+BdApp *bd_create(const BdConfig *cfg)
+{
+    BdApp *a = (BdApp *)calloc(1, sizeof *a);
+    if (!a) return NULL;
+    a->cfg = *cfg;
+    a->confirm_ecu = -1;
+    pthread_mutex_init(&a->mu, NULL);
+    pthread_cond_init(&a->cv, NULL);
+    a->cat_ok = cfg->catalog_dir && bd_catalog_load(&a->cat, cfg->catalog_dir) == 0;
+    if (pthread_create(&a->th, NULL, worker, a)) { bd_destroy(a); return NULL; }
+    a->started = 1;
+    return a;
+}
+
+void bd_destroy(BdApp *a)
+{
+    if (!a) return;
+    if (a->started) {
+        pthread_mutex_lock(&a->mu);
+        a->quit = 1;
+        pthread_cond_signal(&a->cv);
+        pthread_mutex_unlock(&a->mu);
+        pthread_join(a->th, NULL);
+    }
+    bd_catalog_free(&a->cat);
+    pthread_mutex_destroy(&a->mu);
+    pthread_cond_destroy(&a->cv);
+    free(a);
+}
+
+void bd_language(BdApp *a, int spanish)
+{
+    pthread_mutex_lock(&a->mu); a->spanish = spanish ? 1 : 0; pthread_mutex_unlock(&a->mu);
+}
+
+int bd_idle(BdApp *a)
+{
+    int idle;
+    pthread_mutex_lock(&a->mu); idle = !a->busy && !a->job; pthread_mutex_unlock(&a->mu);
+    return idle;
+}
+
+unsigned bd_ecu_count(BdApp *a)
+{
+    unsigned n;
+    pthread_mutex_lock(&a->mu); n = a->n; pthread_mutex_unlock(&a->mu);
+    return n;
+}
