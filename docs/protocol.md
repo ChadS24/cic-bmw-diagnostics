@@ -16,3 +16,12 @@ ISO 14229 bits (failed, confirmed, lamp).
 
 Open points: functional (0xDF) broadcast scan, extended fault data (KWP `17 <code>`), response timing of
 real ECUs, fault texts in Spanish/English.
+
+## Extended data (KWP `17 <code16>` -> `57 01 <code16> <status> <body>`)
+
+Layout is not uniform. `tools/bmw_detail.py` feeds a response of distinct bytes to the PRG job
+`FS_LESEN_DETAIL`, finds where the frequency (HFK), LZ counter and km (x8) are, takes the environment
+list per fault from `FORTTEXTE` (UW_1..24, DDE family) or `FUMWELTMATRIX`, and keeps an SGBD only if our
+decoding equals the oracle on three faults (171 of 375 KWP SGBDs; DDE D73N57B0 included). Failures:
+variable art/symptom bytes, digital bit environments, positions not found. Those units show "format not
+verified" instead of guessing. KWP status byte: bit6 present, bit5 stored, bit7 lamp.

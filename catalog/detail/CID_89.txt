@@ -1,0 +1,16 @@
+P	0	-1	1	3
+U	7	1	0	1	2	-40	Grad C	Exterior Temperature
+U	8	2	0	1	10	0	Grad C	Current LCD Temperature
+U	9	2	0	1	10	0	Grad C	Max LCD Temperature
+U	10	4	1	1	1	0	Sekunden	Current LCD lighting time operation counter
+M	00A468	7,8,9,10
+M	00A469	7,8,9,10
+M	00A46A	7,8,9,10
+M	00A46B	7,8,9,10
+M	00A46C	7,8,9,10
+M	00A46D	7,8,9,10
+M	00A47E	7,8,9,10
+M	00A47F	7,8,9,10
+M	00E5C4	7,8,9,10
+M	00E5C7	7,8,9,10
+M	00FFFF	7,8,9,10

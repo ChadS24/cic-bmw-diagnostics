@@ -1,4 +1,6 @@
 #include "proto.h"
+#include "detail.h"
+#include <stdio.h>
 #include <string.h>
 
 const unsigned char BD_REQ_KWP_IDENT[2] = {0x1a, 0x80};
@@ -50,4 +52,39 @@ int bd_dtc_uds(const unsigned char *r, unsigned n, BdDtc *out, unsigned max, uns
         out[i].status = p[3];
     }
     return (int)(count < max ? count : max);
+}
+
+int bd_detail_decode(const unsigned char *r, unsigned n, const BdDetail *d, BdDetailOut *out)
+{
+    const unsigned char *b;
+    unsigned body, i, p, need;
+    memset(out, 0, sizeof *out);
+    if (!r || n < 6u || r[0] != 0x57 || r[1] != 0x01 || !d) return -1;
+    b = r + 5; body = n - 5u;
+    need = (unsigned)d->uw;
+    for (i = 0; i < d->n; i++) need += d->u[i].width;
+    if (d->uw < 0 || body != need) return -1;
+    if (d->hfk >= 0) { out->has_hfk = 1; out->hfk = b[d->hfk]; }
+    if (d->lz >= 0) { out->has_lz = 1; out->lz = b[d->lz]; }
+    if (d->km >= 0) { out->has_km = 1; out->km = ((unsigned long)b[d->km] << 8 | b[d->km + 1]) * 8UL; }
+    p = (unsigned)d->uw;
+    for (i = 0; i < d->n; i++) {
+        const BdUw *u = &d->u[i];
+        unsigned long raw = 0;
+        unsigned k;
+        for (k = 0; k < u->width; k++) raw = raw << 8 | b[p + k];
+        if (u->kind == 2) {
+            char *t = out->text[i];
+            for (k = 0; k < u->width; k++) t += sprintf(t, "%02X", b[p + k]);
+        } else {
+            double v = u->kind == 1 ? (u->width == 1 ? (double)(signed char)raw : u->width == 2 ? (double)(short)raw : (double)(long)raw)
+                                    : (double)raw;
+            v = v * u->mul / u->div + u->add;
+            if (v > 99999.0 || v < -99999.0) sprintf(out->text[i], "%.0f", v);
+            else sprintf(out->text[i], "%.2f", v);
+        }
+        p += u->width;
+    }
+    out->n = d->n;
+    return 0;
 }

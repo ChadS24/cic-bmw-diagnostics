@@ -9,8 +9,8 @@ static int fails;
 #define CHECK(c) do { if (!(c)) { printf("FAIL %s:%d %s\n", __FILE__, __LINE__, #c); fails++; } } while (0)
 
 static const char DDE_IDENT[] = "5a80000008510221000200105744200903200808023036534c03030100000000000781187530002226303038395a4b30303038395a4b304136534c42";
-static int dde_faults = 3, clear_open, scan_clear_seen, clears, opens, queries;
-static int allow;
+static int dde_faults = 3, clears, opens, queries;
+static int allow, detail_reads;
 
 static int hex(const char *h, unsigned char *o)
 {
@@ -45,6 +45,13 @@ static int t_query(void *c, unsigned t, const unsigned char *req, unsigned n,
     if (n == 4 && req[0] == 0x18) {
         if (t == 0x12 && dde_faults) { *rn = (unsigned)hex("58034a5e214a5f6140e921", resp); return 0; }
         resp[0] = 0x58; resp[1] = 0; *rn = 2; return 0;
+    }
+    if (n == 3 && req[0] == 0x17 && t == 0x12) {
+        unsigned i;
+        resp[0] = 0x57; resp[1] = 1; resp[2] = req[1]; resp[3] = req[2]; resp[4] = 0x21;
+        for (i = 0; i < 37; i++) resp[5 + i] = (unsigned char)(0x11 + 3 * i);
+        *rn = 42; detail_reads++;
+        return 0;
     }
     if (req[0] == 0x14) {
         if (!allow) return -1;
@@ -101,12 +108,21 @@ int main(void)
     bd_select(a, r);                                  /* open DDE */
     n = bd_rows(a, rows, 32);
     CHECK(!strcmp(rows[0], "\xe2\x80\xb9 Atr\xc3\xa1s"));
-    r = find(rows, n, "4A5E Gluhstift Zylinder 2");
+    r = find(rows, n, "4A5E  Almacenada");           /* list = code + state only */
     CHECK(r >= 0);
-    CHECK(find(rows, n, "4A5F Gluhsteuergerat") >= 0 && find(rows, n, "40E9 ") >= 0);
-    bd_select(a, r);                                  /* fault detail */
+    CHECK(find(rows, n, "4A5F  Presente") >= 0 && find(rows, n, "40E9  Almacenada") >= 0);
+    CHECK(find(rows, n, "Gluhstift") < 0);            /* no description in the list */
+    bd_select(a, r);                                  /* detail page + extended read */
+    wait_idle(a);
+    CHECK(detail_reads == 1);
     n = bd_rows(a, rows, 32);
-    CHECK(find(rows, n, "digo: 4A5E") >= 0 && find(rows, n, "Gluhstift") >= 0 && find(rows, n, "Estado: 21") >= 0);
+    CHECK(find(rows, n, "4A5E  Almacenada") >= 0 && find(rows, n, "Gluhstift Zylinder 2") >= 0);
+    CHECK(find(rows, n, "Estado: 21") >= 0);
+    CHECK(find(rows, n, "Frecuencia: 26 veces") >= 0 && find(rows, n, "Kilometraje: 65816 km") >= 0);
+    CHECK(find(rows, n, "Contador LZ: 29") >= 0);
+    CHECK(find(rows, n, "Regenerationsstatus: 0x6B6E7174") >= 0);
+    CHECK(find(rows, n, "Motordrehzahl: 4884.50 rpm") >= 0);        /* EdiabasLib oracle: 4884.5 */
+    CHECK(find(rows, n, "368.63 bar") >= 0);                        /* oracle: 368.627439 */
     bd_select(a, 0);                                  /* back to ECU */
     n = bd_rows(a, rows, 32);
     r = find(rows, n, "Borrar aver\xc3\xad" "as de esta unidad");

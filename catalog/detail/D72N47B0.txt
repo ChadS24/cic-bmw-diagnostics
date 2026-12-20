@@ -1,0 +1,2028 @@
+P	3	4	5	7
+U	5	1	0	1	1	-40	degC	Kuhlmitteltemperatur (Sensorwert vor der Korrektur)
+U	D	1	0	1	1	0	km/h	Fahrzeuggeschwindigkeit
+U	12E	1	0	100	1	0	mV	Erfasste Batteriespannung
+U	15F	2	0	0.076295	1	0	mV	Pedalwertgebersignal 1 - Spannungsrohwert
+U	160	2	0	0.076295	1	0	mV	Pedalwertgebersignal 2 - Spannungsrohwert
+U	161	1	0	0.392157	1	0	%	gefiltertes Pedalwertgebersignal
+U	162	2	0	0.012207	1	0	%	Pedalwertgeberposition
+U	163	1	0	1	1	0	-	Status des Fuhrungssignals zur weiteren Berechnung des Fahrerwunsches
+U	1AE	2	0	1	1	0	s	Abstellzeit
+U	1AF	2	0	0.1	1	0	V	Vorgabe Generator-Sollspannung (Ausgabewert)
+U	1B0	2	0	0.001526	1	0	-	Korrekturwert Abschaltung
+U	1B1	2	0	0.003052	1	0	-	Abstand zur Startfahigkeitsgrenze
+U	1B2	2	0	0.08	1	-200	A	Batteriestrom von IBS gemessen
+U	1B4	1	0	1	1	0	-	Status Standverbraucher 2 registriert
+U	1B5	1	0	14.9333	1	0	min	Ruhestromzeit - History 2
+U	1B6	1	0	14.9333	1	0	min	Ruhestromzeit - History 3
+U	1B7	1	0	14.9333	1	0	min	Ruhestromzeit - History 4
+U	1B8	2	0	0.009237	1	-50	degC	Batterietemperatur
+U	1B9	2	0	0.00025	1	6	V	Batteriespannung von IBS gemessen
+U	1BE	1	0	1	1	0	-	Status - Entladung
+U	1C0	1	0	0.1	1	0	V	Bordnetzspannung - Sollwert
+U	1C2	2	0	0.1	1	0	mA	Mengenregelventil - Stromsollwert von der Raildruckregelung
+U	1C5	2	0	0.003052	1	-100	mm3/s	Mengenregelventil - Volumenstromsollwert der Raildruckregelung
+U	1C8	1	0	7.84314	1	0	mA	Mengenregelventil - Stromsollwert von der Raildruckregelung
+U	1C9	1	0	7.84314	1	0	mA	Mengenregelventil - Sollwert des Ansteuerstromes
+U	1CA	1	0	1	1	0	-	Mengenregelventil - Zustand der Stellwertsteuerung
+U	1D1	1	0	0.854902	1	-48	degC	Ausgabewert Motoroltemperatur fur LoCAN
+U	1F4	2	0	0.091554	1	0	hPa	Ladedruck-Sollwert
+U	1F6	2	0	1	1	0	hPa	Ladedruck-Sollwert (Niederdruckstufe)
+U	1F7	2	0	1	1	0	hPa	Basis-Ladedruck-Sollwert
+U	1F8	2	0	1	1	0	hPa	Basis-Ladedruck-Sollwert (Niederdruckstufe)
+U	1F9	2	0	0.999985	1	-32767	hPa	Regelabweichung des Ladedruckreglers
+U	1FA	2	0	0.999985	1	-32767	hPa	Regelabweichung des Ladedruckreglers (Niederdruckstufe)
+U	259	2	0	0.061036	1	0	mA	Raildruckregelventil - Strom-Istwert gefiltert
+U	25D	2	0	0.045777	1	0	bar	Raildruckregelventil - Drucksollwert von der Raildruckregelung
+U	25F	1	0	1	1	0	-	Raildruckregelventil - Zustand der Stellwertsteuerung
+U	260	1	0	7.84314	1	0	mA	Raildruckregelventil - Sollwert des Ansteuerstromes
+U	261	1	0	7.84314	1	0	mA	Raildruckregelventil - Strom-Istwert gefiltert
+U	262	1	0	0.003922	1	0.5	-	Raildruckregelventil - Adaptionsfaktor fur die Kennlinie
+U	2DE	1	0	23.5294	1	0	hPa	Kraftstoffvorforderdruck - gefiltert
+U	2DF	1	0	13.7255	1	0	mV	Kraftstoffvorforderdruck - Spannungsrohwert vom Sensor
+U	2F8	1	0	1	1	0	-	Status der Dieselfilterheizung
+U	322	1	0	1	1	0	-	Reglergang fur Vorforderpumpe an FPC
+U	323	1	0	1	1	0	W	Leistung EKP (U*I) gefiltert
+U	324	1	0	0.1	1	0	V	Spannung EKP
+U	325	2	0	1	1	0	-	Zahler fur die Lernfunktion Dieselfilterheizung
+U	326	2	0	0.1	1	0	W	gelernte Leistung der EKP zur Ansteuerung der Dieselfilterheizung
+U	328	2	0	0.030518	1	-1000	%	Gelerntes Tastverhaltnis fur FPC zur Ansteuerung der Dieselfilterheizung
+U	32A	2	0	1	1	0	-	Zaehler fuer die Lernfunktion Dieselfilter-Heizung
+U	32B	2	0	0.1	1	0	W	gelernte Leistung der EKP zur Ansteuerung der Dieselfilterheizung
+U	387	1	0	0.490196	1	0	l	Tankfullstand - Kraftstoff
+U	388	1	0	1	1	-50	degC	Kraftstofftemperatur
+U	3DE	2	0	0.003815	1	0	km/h	Durchschnittsgeschwindigkeit seit der letzten erfolgreichen Regeneration
+U	3E0	2	0	0.038148	1	500	hPa	Abgasdruck vor Turbine - ungefiltert
+U	3E9	2	0	0.015259	1	0	g	Olaschemasse
+U	3EA	2	0	0.015259	1	0	g	Russmasse
+U	3EB	4	0	1	1	0	m	gefahrene Strecke seit der letzten erfolgreichen Regeneration
+U	3EF	1	0	1	1	0	-	Status - Betriebsbereich fur die Partikelfilterdruckplausibilisierung
+U	3F0	2	0	1	1	0	hPa	Abgasgegendruck vor Partikelfilter - korrigiert
+U	3F1	2	0	0.0001	1	0	hPa/(m^3/h)	Gefilterter Stromungswiderstand des Partikelfilters
+U	3F2	1	0	0.00549	1	-0.2	hPa/(m^3/h)	Gefilterter Stromungswiderstand des Partikelfilters
+U	3F4	1	0	10	1	0	km	durchschnittliches Regenerationsintervall
+U	405	2	0	0.01	1	0	g	Partikelmasse additiv korrigiert
+U	406	2	0	0.01	1	0	g	kontinuierlich simulierte Partikelmasse
+U	41C	2	0	0.076295	1	0	mV	Spannungsrohwert - Abgasdruck vor Partikelfilter
+U	41F	2	0	0.076295	1	0	mV	Abgastemperatur vor Katalysator - Rohwert
+U	420	2	0	0.091554	1	0	hPa	Abgasdruck vor Partikelfilter
+U	422	1	0	3.72549	1	-50	degC	Abgastemperatur vor Katalysator - korrigierter Wert
+U	423	1	0	3.33333	1	-50	degC	Abgastemperatur vor Partikelfilter - korrigierter Wert
+U	425	1	0	4.70588	1	-200	hPa	korrigierter Differenzdruck
+U	426	2	0	0.045777	1	-1000	hPa	gefilterter Differenzdruck des Partikelfilters
+U	427	1	0	4.70588	1	-200	hPa	gefilterter Differenzdruck des Partikelfilters
+U	429	1	0	0.784314	1	-100	hPa	Offset fur Partikelfilter-Differenzdruck
+U	42B	1	0	4.11765	1	-50	hPa	Rohwert des korrigierten Absolutgegendruckes
+U	42D	1	0	4.11765	1	-50	degC	Abgastemperatur vor Katalysator
+U	42F	1	0	4.11765	1	-50	degC	Abgastemperatur vor Partikelfilter
+U	43D	2	0	0.076295	1	0	mV	Rohspannungswert fur Druck vor Verdichter (aus dem ADC)
+U	44C	2	0	10	1	0	km	Olkilometer
+U	44D	1	0	0.292969	1	0	mm	Langmittelwert-Niveau fur den Tester
+U	44E	1	0	0.292969	1	0	mm	OriMw korrigiert
+U	44F	1	0	0.292969	1	0	mm	Kurzmittelwert-Niveau fur den Tester
+U	459	1	0	0.292969	1	0	mm	vorgezogener Niveaumittelwert
+U	45A	1	0	0.292969	1	0	mm	Niveauwert fur die Peilstabanzeige
+U	45B	1	0	0.292969	1	0	mm	alter Niveauwert vor Abstellen des Motors
+U	45C	1	0	0.292969	1	0	mm	Letzter angeforderter Wert fur die Peilstabanzeige
+U	503	1	0	0.392157	1	0	mg/hub	Einspritzmenge - Sollwert ohne Mengenausgleichsregelung
+U	518	1	0	1	1	0	-	aktueller Motorstatus
+U	51A	2	0	0.1	1	0	s	aktuelle Zeitdauer im momentanen Systemzustand
+U	51F	2	0	0.003891	1	0	-	Freigabebedingung des Partikelsensor-Zustandsautomaten
+U	520	1	0	1	1	0	-	Zustand des Partikelsensor-Zustandsautomaten
+U	525	2	0	0.001526	1	0	uA	Gemessenener und gefilterter Sensorstrom
+U	526	1	0	0.078431	1	0	V	Versorgungsspannung am Sensorsteuergeraet
+U	529	2	0	0.011444	1	-50	degC	Abgastemperatur am bauort
+U	569	2	0	0.001526	1	0	%	Tastverhaeltnis Ansteuerung Zusatzwasserpumpe NT-AGR
+U	56A	2	0	0.001526	1	0	%	Tastverhaeltnis Ansteuerung Umschaltventil NT-AGR
+U	56F	2	0	0.003052	1	-50	degC	Kuehlmittelsensortemperatur vor NT-AGR-Kuehler
+U	570	2	0	0.076295	1	0	mV	Sensorrohspannung - Kuehlmitteltemperatur vor NT-AGR-Kuehler
+U	582	2	0	0.012207	1	-400	%	Gemittelter Wert der letzten drei gespeicherten Eigendiagnosewerte vom NOx-Sensor vor SCR
+U	583	2	0	0.012207	1	-400	%	Maximaler Eigendiagnosewert aller gelaufenen Diangnosezyklen vom NOx-Sensor vor SCR
+U	584	2	0	0.012207	1	-400	%	Minimaler Eigendiagnosewert aller gelaufenen Diangnosezyklen vom NOx-Sensor vor SCR
+U	585	2	0	0.012207	1	-400	%	Gespeicherter Eigendiagnosewert vom NOx-Sensor vor SCR - Index 0
+U	586	2	0	0.012207	1	-400	%	Gespeicherter Eigendiagnosewert vom NOx-Sensor vor SCR - Index 1
+U	587	2	0	0.012207	1	-400	%	Gespeicherter Eigendiagnosewert vom NOx-Sensor vor SCR - Index 2
+U	589	2	0	0.012207	1	-400	%	Gemittelter Wert der letzten drei gespeicherten Eigendiagnosewerte vom NOx-Sensor nach SCR
+U	58A	2	0	0.012207	1	-400	%	Maximaler Eigendiagnosewert aller gelaufenen Diangnosezyklen vom NOx-Sensor nach SCR
+U	58B	2	0	0.012207	1	-400	%	Minimaler Eigendiagnosewert aller gelaufenen Diangnosezyklen vom NOx-Sensor nach SCR
+U	58C	2	0	0.012207	1	-400	%	Erster gespeicherter Eigendiagnosewert vom NOx-Sensor nach SCR 0
+U	58D	2	0	0.012207	1	-400	%	Erster gespeicherter Eigendiagnosewert vom NOx-Sensor nach SCR 1
+U	58E	2	0	0.012207	1	-400	%	Erster gespeicherter Eigendiagnosewert vom NOx-Sensor nach SCR 2
+U	5AA	4	2	1	1	0	hex	Betriebsart - Status
+U	5EB	2	0	1	1	0	-	Tag Zahler absolut
+U	5EF	4	0	1	1	0	-	Statuswort Signalfehler LIN
+U	5F0	4	0	1	1	0	-	Statuswort Signalfehler CAN
+U	5F3	1	0	1	1	0	-	Turkontaktstatus - Fahrer vorne
+U	604	2	0	0.5	1	0	rpm	Drehzahl Getriebeturbine
+U	606	1	0	1	1	0	-	Status DSC
+U	607	1	0	1	1	-40	degC	Getriebeoltemperatur
+U	608	1	0	1	1	-40	degC	Getriebeoltemperatur-Layer
+U	609	1	0	1.52941	1	-40	degC	modellierte Temperatur am Getriebeausgang-Layer
+U	60A	1	0	1	1	0	-	Status Anhanger
+U	60C	4	0	1	1	0	km	DSMEnv_lSumEnv
+U	60D	4	0	1	1	0	-	DSMEnv_ctrSecEnv
+U	60E	1	0	1	1	0	-	DSMEnv_ctEntryEnv
+U	60F	1	0	1	1	0	-	DSMEnv_stECUEnv
+U	610	1	0	1	1	0	-	DSMEnv_stEntryStateEnv
+U	611	2	0	0.1	1	0	rpm	modellierte Turbinendrehzahl (GOTM-Automatikgetriebe)
+U	640	1	0	1	1	0	-	Status - Raildruckregelmodus
+U	641	2	0	0.045777	1	0	bar	Raildruck - Sollwert
+U	643	1	0	7.84314	1	0	bar	Raildruck - Sollwert
+U	645	1	0	1	1	0	-	Raildruckregelung-Status des Zustandsautomaten
+U	675	2	0	0.1	1	0	bar	linearisierter Wert des Kraftstoffdrucksensors
+U	676	1	0	7.84314	1	0	bar	maximaler Raildruck der letzten 10ms
+U	6AE	1	0	1	1	0	-	Status Nullgangerkennung
+U	6B0	1	0	1	1	0	-	Statuswort fur Olniveaucheck
+U	6B7	4	0	1	1	0	-	Status MSA-System-Abschaltverhinderer (MSA2)
+U	6BD	1	0	0.392157	1	0	%	Tastverhaltnis Nullgangsensor
+U	6BE	2	0	0.001526	1	0	%	Nullgangposition - Layer
+U	6BF	2	0	0.001526	1	0	%	Nullgangwert vom Tester (Layer)
+U	6CD	2	0	0.114443	1	-2500	Nm	Inneres Moment fur den Set-Pfad nach der Uberwachungsbegrenzung
+U	708	2	0	0.1	1	0	kg/h	gesamter HFM-Luftmassenstrom
+U	70A	2	0	0.000122	1	0	-	Normiertes Luftstromverhaltnis
+U	70E	1	0	6.27451	1	0	mg/hub	Luftmasse pro Zylinder
+U	70F	2	0	0.030518	1	0	us	Rohwert der Luftmassenperiode
+U	76F	2	0	0.01	1	-100	degC	Temperatur nach dem Ladeluftkuhler
+U	772	2	0	0.1	1	-273.14	degC	Lufttemperatur an der HFM-Position
+U	773	1	0	15.6863	1	0	hPa	Ladedruck - Istwert
+U	774	1	0	1	1	-50	degC	Lufttemperatur HFM - aus Sensorkennlinie
+U	77C	1	0	1	1	-40	degC	Lufttemperatur nach Ladeluftkuhler
+U	793	2	0	0.01	1	0	-	AGR-Rate - Sollwert
+U	79F	1	0	6.27451	1	0	mg/hub	Luftmasse - Sollwert
+U	7AA	2	0	0.1	1	0	mg/hub	dynamisch adaptierte Luftmasse
+U	7AD	2	0	0.012207	1	0	%	AGR-Rate - Istwert geschatzt
+U	7C6	1	0	1	1	0	-	Status der Klimaanlage (ein/aus)
+U	7D2	2	0	0.114443	1	-2500	Nm	aktuelles Kupplungsmoment
+U	804	1	0	0.392157	1	0	%	Drallklappe - Ausgangstastverhaltnis
+U	805	2	0	0.001526	1	0	%	Drallklappe - Sollposition
+U	809	1	0	0.392157	1	0	%	Drallklappe - Istposition aus Sensorkennlinie
+U	834	1	0	1	1	0	-	Status - ACC ist nicht aktiv (fur Uberwachung)
+U	835	1	0	1	1	0	-	Status des Reglereingriffs - inaktiv/aktiv
+U	836	4	0	1.5e-05	1	0	Nm	Zulassiges Sollmoment der Ebene-1 Beschleunigungsuberwachung
+U	837	1	0	1	1	0	-	Selbsterkennung ACC
+U	838	4	0	1.5e-05	1	0	Nm	Vortriebssollmoment nach Koordination mit ESP-Eingriffen (Radmoment)
+U	839	1	0	1	1	0	-	Cruise Control ist aktiv
+U	83A	1	0	1	1	0	-	Status Kurbelwellensignalauswertung
+U	83B	1	0	1	1	0	-	Zustand der Nockenwellenauswertung
+U	83C	2	0	0.003891	1	0	mg/Hub	Wunschmenge Haupteinspritzung
+U	83D	2	0	0.003891	1	0	mg/Hub	Wunschmenge Voreinspritzung 1
+U	83E	2	0	0.003891	1	0	mg/Hub	Wunschmenge Voreinspritzung 2
+U	840	2	0	0.003891	1	0	mg/Hub	Sollmenge Nacheinspritzung 2
+U	843	1	0	1	1	0	-	Einspritzmengenbegrenzungs-Anforderung der Steuergerate Uberwachung
+U	845	1	0	1	1	0	-	Statusbit fur Anfrage einer Fehlerreaktion der Funktionsrechneruberwachung
+U	846	1	0	1	1	0	-	Statusbit fur Anfrage einer Fehlerreaktion der Funktionsuberwachung
+U	847	1	0	1	1	0	-	Irreversibles Fehlerbit aus Prufung mit Leerlauftestimpulsverfahren
+U	848	1	0	1	1	0	-	Irreversibles Fehlerbit aus Prufung der Testspannung in der ADC Uberwachung
+U	849	2	0	1	1	0	mV	Spannung am ADC fur Fahrpedalsignal 2
+U	84A	2	0	1	1	0	mV	Spannung am ADC Testspannungs-Eingang
+U	84D	1	0	1	1	0	-	Zahler, um die Anzahl der Korrekturen des Antwortzahlers zu zahlen
+U	84E	1	0	1	1	0	-	Info an Ebene 1: Watchdogabschaltung aktiv
+U	864	4	0	1	1	0	us	Diagnosezahler fur die Zeit des ROM-Checks uber die Bereiche der Wiederholungsprufung
+U	865	1	0	1	1	0	-	Variable zur Deaktivierung des kompletten ROM-Checks uber Code
+U	866	1	0	1	1	0	-	Variable zur Deaktivierung des kompletten ROM-Checks uber Daten
+U	867	1	0	1	1	0	-	Anforderung fur die Erkennung einer Verlangerung des Nachlaufs
+U	868	2	0	1	1	0	-	Anzahl der Wiederholungen bis die Hardware bereit ist um den Abschaltpfadtest durchzufuhren
+U	869	1	0	1	1	0	-	Anzahl von Versuchen um eine Einspritzung abzusetzen
+U	86A	2	0	1	1	0	-	Bytezahler fur die Antwort zum Uberwachungsmodul
+U	86B	2	0	1	1	0	-	Fehlerzahler beim Setzen der Antwortzeit (response time)
+U	86C	1	0	1	1	0	-	Anzahl der ausgelosten Resets im Abschaltpfadtest
+U	86D	1	0	1	1	0	-	Ruckgabewert von IVHSOPTst als Array
+U	86E	1	0	1	1	0	-	Statusvariable des CJ945 Uberspannung-Erkennungs-latch
+U	86F	4	0	1	1	0	-	Uberwachungsmodul-Antwortzeit (response time)
+U	870	1	0	1	1	0	-	Unplausibilitat bei Vergleich der beiden Fahrpedalsignale
+U	871	1	0	1	1	0	-	Info fur Ebene 1: Fehlerreaktion aus Ebene 2 angefordert
+U	872	1	0	19.5312	1	0	mV	Aktueller Wert fur Fahrpedalsignal 1
+U	873	1	0	9.76562	1	0	mV	Aktueller Wert fur Fahrpedalsignal 2
+U	874	1	0	1	1	0	-	Kupplungszustand
+U	875	1	0	1	1	0	-	Status der temporaren Defekterkennung der DSC-Botschaft
+U	876	1	0	1	1	0	-	Status des ASR-Eingriffes in der Funktionsuberwachung
+U	877	2	0	1	1	0	Nm	angefordertes Motormoment von MSR-Steuerung
+U	878	2	0	1	1	0	Nm	Rohwert der Momentenanforderung der DCS CAN Botschaft
+U	879	1	0	40	1	0	rpm	In Funktionsuberwachung berechnete Motordrehzahl
+U	87A	1	0	1	1	0	-	Kennung 1 fur Synchronisation in der Funktionsuberwachung
+U	87B	1	0	1	1	0	-	Kennung 2 fur Synchronisation in der Funktionsuberwachung
+U	87C	1	0	1	1	0	-	Status der Zulassigkeit des MSR-Eingriffs aus der Ebene 2 an die Ebene 1
+U	87D	1	0	1	1	0	-	Zylindernummer einspritzplatzspezifisch
+U	87E	1	0	1	1	0	-	Einspritztyp einspritzplatzspezifisch
+U	87F	1	0	1	1	0	-	Status allgemeiner Drehzahlanforderungen
+U	880	1	0	1	1	0	-	Status der Zulassigkeit des Getriebeeingriffs in der Funktionsuberwachung
+U	881	1	0	1	1	0	-	Bitcodierter Status der Beschleunigungsuberwachung in der Funktionsuberwachung
+U	882	2	0	0.001	1	0	m/s^2	Fahrzeugbeschleunigung fur die Funktionsuberwachung
+U	883	1	0	1	1	0	-	MoFVSS_stErrVSS
+U	884	2	0	0.01	1	0	km/h	Fahrzeuggeschwindigkeit mit berechnetem Ersatzwert bei Fehler in der Funktionsuberwachung
+U	886	2	0	1	1	0	-	Ringspeicher mit den letzten 8 Reset-ID's 1
+U	887	2	0	1	1	0	-	Ringspeicher mit den letzten 8 Reset-ID's 2
+U	888	2	0	1	1	0	-	Ringspeicher mit den letzten 8 Reset-ID's 3
+U	889	2	0	1	1	0	-	Ringspeicher mit den letzten 8 Reset-ID's 4
+U	88D	1	0	1	1	0	-	Freigabe fur Momentenanforderungen aus der Schleppmomentenregelung (MSR)
+U	88E	1	0	1	1	0	-	Neutralwert fur Momentenanforderungen aus der Schleppmomentenregelung (MSR) empfangen
+U	88F	4	0	1.5e-05	1	0	Nm	MSR-Eingriffsmoment (Getriebeausgangsmoment)
+U	890	2	0	1	1	0	-	Status MSR Eingriff
+U	891	1	0	1	1	0	-	Erhohender Stabilitatseingriff von Ebene 1 verboten
+U	892	1	0	1	1	0	-	MoFVSS_stSlip
+U	893	2	0	1	1	0	-	MoFVSS_stErrWhlSpd
+U	894	1	0	1	1	0	-	MoFVSS_stFrzWhlSpd
+U	895	1	0	1	1	0	-	MoFVSS_stFrzVSS
+U	94E	1	0	1	1	0	-	Low Level Fehler fur CY33x 0
+U	9C5	1	0	0.392157	1	0	%	Elektrolufter - Ausgangstastverhaltnis
+U	9CE	2	0	0.15259	1	-5000	rpm	Drehzahl des E-Luefters
+U	A2C	2	0	0.001	1	0	-	Der aus LSU gemessene Lambdawert 0
+U	A8D	1	0	1	1	0	-	Status des Oldrucks
+U	A8E	2	0	1	1	0	-	Status der Plausibilisierung des Oldruckschalters
+U	AF8	2	0	10	1	0	s	aktuelle Motorabstellzeit
+U	B1E	1	0	0.392157	1	0	%	Drosselklappe - Istposition aus Sensorkennlinie
+U	B23	1	0	0.392157	1	0	%	Drosselklappe - Ausgangstastverhaltnis
+U	B25	4	0	0.1	1	0	Nm	MSR Eingriffsmoment (Radmoment)
+U	B26	1	0	1	1	0	-	Statusinfo der MSR-Eingriffuberwachung
+U	B27	1	0	1	1	0	-	Status - Fehler redundanter DSC-Eingriff
+U	B2B	1	0	0.784314	1	-100	%	Drosselklappe - Sollposition
+U	B40	2	0	0.004578	1	0	km/h	Fahrzeuggeschwindigkeit
+U	B42	1	0	1	1	0	km/h	Fahrzeuggeschwindigkeit
+U	BB3	1	0	0.392157	1	0	%	AGR-Ventil - Istposition aus Sensorkennlinie
+U	BBA	1	0	0.392157	1	0	%	AGR-Ventil - Ausgangstastverhaltnis
+U	BC1	1	0	0.784314	1	-100	%	AGR-Ventil - Sollposition
+U	BC6	1	0	0.392157	1	0	%	Niederdruck-AGR-Ventil - Istposition korrigiert
+U	BEA	2	0	0.003052	1	0	%	Ladedrucksteller - Solltastverhaltnis
+U	BED	1	0	0.392157	1	0	%	Ladedrucksteller - Ausgangstastverhaltnis
+U	BF3	1	0	0.392157	1	0	%	Ladedrucksteller - Istposition aus Sensorkennlinie
+U	C0A	1	0	0.392157	1	0	%	Niederdruck-Ladedrucksteller - Ausgangstastverhaltnis
+U	C0D	1	0	0.392157	1	0	%	Hochdruck-VNT-Steller - Ausgangstastverhaltnis
+U	C0E	1	0	0.392157	1	0	%	Hochdruck-VNT-Steller - Istposition Rohwert
+U	C0F	1	0	0.392157	1	0	%	Hochdruck-VNT-Steller - Istposition aus Sensorkennlinie
+U	C1E	1	0	2.35294	1	600	hPa	Umgebungsdruck
+U	C80	2	0	0.048829	1	-1600	kg/h	Referenzgasmassenstrom in den Motor
+U	C84	1	0	7.84314	1	0	m^3/h	berechneter Abgasvolumenstrom im Partikelfilter
+U	C8A	1	0	0.588235	1	-50	kg/h	AGR-Massenstrom
+U	C94	2	0	1	1	0	hPa	Abgasdruck vor Turbine
+U	CA6	2	0	0.01	1	0	-	AGR-Rate - Istwert
+U	D48	1	0	1	1	0	-	Hochdruck Verdichter-Bypass - Status
+U	EA6	1	0	1	1	0	-	Aktueller Gang
+U	ED8	1	0	1	1	0	-	entprellter Wert der Klemme 15
+U	F0A	1	0	1	1	0	-	Kupplungsstatusinformation
+U	FAA	1	0	1	1	0	-	Info zum Envram Check
+U	FAB	1	0	0.392157	1	0	%	Maximaler Fuellstand des ERCOSEK User Stack (im EEPROM gespeichert)
+U	FAC	1	0	0.392157	1	0	%	Maximaler Fuellstand der Context Save Area (CSA) (im EEPROM gespeichert)
+U	FD3	1	0	1	1	-40	degC	Umgebungstemperatur
+U	1069	2	0	1	1	0	bar	Bremsunterdruck
+U	106A	2	0	0.2	1	0	mV	Bremsunterdruck - Spannungsrohwert des Sensors
+U	106B	1	0	1	1	0	-	Meldung Bremse betatigt
+U	106C	1	0	1	1	0	-	Status des Bremslichtschalters
+U	10CC	1	0	1	1	0	-	Generatorstatus
+U	10CE	2	0	1	1	0	min	Abstellzeit in Minuten
+U	10D3	2	0	0.0182	1	0	Ah	Entlademenge wahrend Zeit mit erhohtem Ruhestrom
+U	10DF	2	0	0.005	1	0	-	Dynamofeld vom Regler (BSD, LIN, SGR)
+U	10E1	2	0	0.125	1	0	A	Generatorstrom (ISG)
+U	10E2	2	0	0.00125	1	0	A	Erregerstrom (ISG)
+U	10E7	1	0	1	1	0	-	Maschinenkennung (nach USM)
+U	10E9	1	0	1	1	-50	degC	Chiptemperatur vom Regler (BSD, LIN, SGR - Auflosung 1 C)
+U	10EA	1	0	1	1	0	-	Erkennung Typ (BSD, LIN, SGR)
+U	10EC	2	0	1	1	0	-	Aktueller Status Generator (ISG)
+U	10ED	1	0	0.1	1	0	s	Sollwert Load- Response- Zeit Generator
+U	112F	1	0	0.392157	1	0	%	Sollwert fur das Tastverhaltnis der Dosierventilendstufe
+U	1135	2	0	45.7771	1	0	g	Harnstoffverbrauch seit letztem Umpumpvorgang
+U	1139	1	0	4.11765	1	-50	degC	Temperatur vor SCR-Katalysator
+U	113C	1	0	4.11765	1	-50	degC	Gewichtete mittlere Temperatur des SCR Katalysators
+U	113D	2	0	0.031281	1	-50	degC	Temperatur der Harnstoff-Wasser-Losung
+U	113F	2	0	0.076295	1	0	mV	Sensorrohspannung des Temperatursensors der Harnstoff-Wasser-Losung
+U	1140	2	0	0.122072	1	0	hPa	Pumpendruck des SCR-Systems
+U	1141	1	0	31.3725	1	0	hPa	Pumpendruck des SCR-Systems
+U	1142	2	0	0.076295	1	0	mV	Sensorrohspannung des Drucksensors der HWL-Pumpe
+U	1143	2	0	0.032044	1	-100	ppm	Signal von NOx-Sensor 2 (Offset-korrigiert)
+U	1145	2	0	0.032044	1	-100	ppm	Signal von NOx-Sensor 1 (Offset-korrigiert)
+U	114A	2	0	0.022889	1	0	kg/h	Feld der Abgasmassenstrome 0
+U	115C	1	0	0.392157	1	0	%	Dosierventil - Ausgangstastverhaltnis
+U	1161	1	0	0.392157	1	0	%	Reduktionsmittel-Forderpumpe - Ausgangstastverhaltnis
+U	1162	1	0	1	1	0	-	Status der Tanktemperatur und Auftauen der Druckleitung
+U	1171	1	0	1	1	0	-	Status - digitaler Ausgangs zum 4/2 Wegeventil (Sollwert)
+U	1174	2	0	0.003052	1	0	-	Langzeitadaptionsfaktor
+U	117B	2	0	0.000763	1	0	-	letzter gespeicherter Quotient aus OBD-SCR-Kat (Verhaltnis Grenz-/Istwirkungsgrad) - Kennfeld 1 0
+U	118F	2	0	0.032044	1	-100	ppm	Sensoroffset durch Schubkalibrierung (Downstream)
+U	1193	2	0	0.032044	1	-100	ppm	Durchschnittliches NOx-Offset-Signal (nach SCR-Kat)
+U	1195	2	0	1	1	0	hPa	Abgasdruck vor Turbine - aus Sensorkennlinie
+U	1197	2	0	0.001526	1	0	%	Tastverhaltnis fur den PWM-Ausgang (fur zweipoligen Sensor)
+U	1198	2	0	0.001526	1	0	%	Tastverhaltnis fur den PWM-Ausgang Passivtank (fur zweipoligen Sensor)
+U	1199	2	0	0.5	1	0	g	Resttankmenge Aktivtank
+U	11A2	2	0	0.500008	1	0	mA	aktueller Stromspiegel der Tankheizung
+U	11A3	2	0	0.500008	1	0	mA	aktueller Stromspiegel der Druckleitung bzw. Fordermodulheizung
+U	1205	1	0	0.01	1	-0.55	-	Regelfaktor NOx-Regler
+U	1487	4	0	1	1	0	-	Lowlevel Fehlermeldung fur CY33x vorverarbeitet pro Zylinder 0
+U	1488	4	0	1	1	0	-	Lowlevel Fehlermeldung fur CY33x vorverarbeitet pro Zylinder 1
+U	1489	4	0	1	1	0	-	Lowlevel Fehlermeldung fur CY33x vorverarbeitet pro Zylinder 2
+U	148A	4	0	1	1	0	-	Lowlevel Fehlermeldung fur CY33x vorverarbeitet pro Zylinder 3
+U	14BE	2	0	0.001526	1	-50	mg/hub	I-Anteil der aktuellen zylinderindividuellen Korrekturmenge fur Zylinder 1 (in Zundfolge)
+U	14BF	2	0	0.001526	1	-50	mg/hub	I-Anteil der aktuellen zylinderindividuellen Korrekturmenge fur Zylinder 2 (in Zundfolge)
+U	14C0	2	0	0.001526	1	-50	mg/hub	I-Anteil der aktuellen zylinderindividuellen Korrekturmenge fur Zylinder 3 (in Zundfolge)
+U	14C1	2	0	0.001526	1	-50	mg/hub	I-Anteil der aktuellen zylinderindividuellen Korrekturmenge fur Zylinder 4 (in Zundfolge)
+U	14C2	2	0	0.001526	1	-50	mg/hub	I-Anteil der aktuellen zylinderindividuellen Korrekturmenge fur Zylinder 5 (in Zundfolge)
+U	14C3	2	0	0.001526	1	-50	mg/hub	I-Anteil der aktuellen zylinderindividuellen Korrekturmenge fur Zylinder 6 (in Zundfolge)
+U	14D3	2	0	0.01	1	-327.67	mg/Hub	Korrekturmenge der FMO fur abgasrelevante Regelkreise
+U	15E2	1	0	1	1	0	-	Zustand Synchronisation
+U	15E3	1	0	1	1	0	-	Zustand Betriebsmodus
+U	15E6	1	0	1	1	0	-	Auswahl der Motordrehzahl
+U	160C	1	0	6	1	0	degC	aktuelle Gluhtemperatur
+U	1645	4	0	1	1	0	-	Zahler Tuningwahrscheinlichkeit Nicht-AGR-Fall gesamt
+U	1647	2	0	0.001526	1	0	-	Tuningwahrscheinlichkeit Nicht-AGR-Fall
+U	1649	2	0	1	1	0	-	max. Tuningwahrscheinlichkeit im Nicht-AGR-Fall
+U	164B	2	0	3.1e-05	1	-1	-	mittlere Abweichung der Sauerstoffkonzentration
+U	164C	1	0	0.392157	1	0	%	Ringspeicher der Manipulationswahrscheinlichkeit 0
+U	164D	1	0	0.392157	1	0	%	Ringspeicher der Manipulationswahrscheinlichkeit 1
+U	164E	1	0	0.392157	1	0	%	Ringspeicher der Manipulationswahrscheinlichkeit 2
+U	164F	1	0	0.392157	1	0	%	Ringspeicher der Manipulationswahrscheinlichkeit 3
+U	1650	1	0	0.392157	1	0	%	Ringspeicher der Manipulationswahrscheinlichkeit 4
+U	1660	2	0	10	1	0	km	Ringspeicher Kilometerstand 0
+U	1661	2	0	10	1	0	km	Ringspeicher Kilometerstand 1
+U	1662	2	0	10	1	0	km	Ringspeicher Kilometerstand 2
+U	1663	2	0	10	1	0	km	Ringspeicher Kilometerstand 3
+U	1664	2	0	10	1	0	km	Ringspeicher Kilometerstand 4
+U	16A8	2	0	1	1	0	-	ID der letzten Resetursache (Recovery - Messgrosse)
+U	16A9	4	2	1	1	0	hex	Adresse an der der letzte Reset ausgelost wurde (Recovery - Messgrosse)
+U	16AA	2	0	8	1	0	km	Kilometerstand (Auflosung 8 km) (Recovery - Messgrosse)
+U	16AB	1	0	6.27451	1	0	mg/Hub	Luftmasse pro Zylinder (Recovery - Messgrosse)
+U	16AC	2	0	0.091554	1	0	rpm	Motordrehzahl (Recovery - Messgrosse)
+U	16AD	1	0	7.84314	1	0	bar	maximaler Raildruck (Recovery - Messgrosse)
+U	16AF	1	0	1	1	-50	degC	Motortemperatur (Recovery - Messgrosse)
+U	16B0	1	0	100	1	0	mV	Batteriespannung (Recovery - Messgrosse)
+U	16B1	4	0	1	1	0	-	Benutzerspezifischer Wert der letzten Resetursache (Recovery - Messgrosse)
+U	16DB	2	0	0.007782	1	-255	degC	SG-interne Temperatur (Signal-Rohwert)
+U	170C	2	0	0.4	1	0	us	Mittelwert der durchschnittlichen momentenwirksamen Ansteuerdauer pro Zylinder
+U	170D	1	0	19.5312	1	0	mV	Position des Fahrpedals fur die Funktionsuberwachung
+U	170E	1	0	1	1	0	-	Kennung fur Freigabebedingung der Fehlerprufung fur die Diagnose
+U	1710	1	0	40	1	0	rpm	Motordrehzahl in der Funktionsuberwachung
+U	1711	1	0	1	1	0	-	Synchronisationsstatus der Drehzahluberwachung
+U	1712	4	0	1	1	0	-	Winkeluhrstand aus vorhergehendem Aufruf der Motordrehzahluberwachung
+U	1718	1	0	1	1	0	-	Statusinformation uber laufende Einspritzungen
+U	171A	1	0	1	1	0	-	Plausibilisierter Motorteststatus der Funktionsuberwachung
+U	1729	2	0	1	1	0	-	Status aller Freigabe Bits fur die Schububerwachung
+U	172A	1	0	0.390625	1	0	%	Fahrpedalwert der Uberwachungsfunktionen
+U	1739	2	0	0.114443	1	-2500	Nm	zulassiges Moment der externen Eingriffe in der Funktionsuberwachung
+U	173E	2	0	0.114443	1	-2500	Nm	zulassiges Moment der Fahrzeugfunktionen
+U	1752	1	0	1	1	0	-	Informationen fur Ebene 1, 2 zum Status der Synchronisation des Abschatpfadtests und der Frage-Antwort-Kommunikation
+U	1758	1	0	1	1	0	-	Status Info der ADC-Uberwachung
+U	175A	2	0	0.000977	1	0	1/1	Ratiometriekorrekturfaktor in der Funktionsuberwachung
+U	175B	1	0	1	1	0	-	Fehlerzahlerruckmeldung von Uberwachungsmodul
+U	175C	1	0	1	1	0	-	Fehlerzahler im Funktionsrechner fur Fehler vom Uberwachungsmodul
+U	175D	1	0	1	1	0	-	Status Bitleiste fur Kommunikation mit Uberwachungsmodul
+U	175E	1	0	1	1	0	-	Fehlerzahler fur SPI-Ubertragungen in Kommunikation mit Uberwachungsmodul
+U	175F	4	0	1	1	0	-	Erweiterte Frage von Uberwachungsmodul
+U	1760	4	0	1	1	0	-	Antwort auf Frage vom Uberwachungsmodul
+U	1762	1	0	1	1	0	-	Fehlerhafte ROM-Page fur Einfachfehler im kompletten ROM-Check
+U	1763	1	0	1	1	0	-	Pointer fur aktuell zu prufende Page des kompletten ROM-Checks
+U	1764	1	0	1	1	0	-	Statusvariable zur Synchronisation von Abschaltpfadtest und Frage-/Antwort-Kommunikation (Test ist abgeschlossen)
+U	1767	1	0	1	1	0	-	Status der Kommunikation via SPI-Bus zum Uberwachungsmodul
+U	176A	1	0	20	1	0	-	Zahler fur die Anzahl der Aufrufe an aktiven Abschaltpfad-Test
+U	176C	1	0	8	1	0	-	Anzahl der Wiederholungen des Abschaltpfadtests (Realisierung einer Zeituberwachung)
+U	176D	1	0	1	1	0	-	Debuginfo des Abschaltpfad-Tests 0
+U	178D	2	0	1	1	0	-	Fehlerzahler fur SPI-Ubertragungen zum Uberwachungsmodul oder zum CJ945/R2S2
+U	178E	2	0	1	1	0	-	Statusvariable des Abschaltpfad-Tests
+U	1881	2	0	0.5	1	0	rpm	Motordrehzahl
+M	002E3B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	002E3C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	002E3D	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	002E3F	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	002E40	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	002E41	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	002E42	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	002E43	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	002E44	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	002E45	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	002E46	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	002E47	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0032ED	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0032EE	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0032EF	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	003E81	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	003E82	1881,5,676,503,70E,773,12E,C1E,518,1B4,1B9,1AF,1C0,1B5,1B6,1B7,1B8,1B2,10E1,1AE,1B1,1B0,1BE
+M	003E83	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,388,EA6,7D2,F0A,6B7,6AE,6BE,6BF,6BD,1069,106A,5F3
+M	003E84	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,388,EA6,7D2,F0A,6B7,6AE,6BE,6BF,6BD,1069,106A,5F3
+M	003E85	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	003E86	1881,5,676,503,70E,773,12E,C1E,518,1B4,10DF,1B1,1B9,1AF,10CC,1B8,10CE,5EB,1B5,1B6,1B7,10D3
+M	003E87	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	003E88	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	003E89	1881,5,676,503,70E,773,12E,C1E,518,51A,D,EA6,5AA,9C5,16DB,FD3,774,77C,1D1,422,AF8,BB3,1B1,10E1
+M	003E8A	1881,5,676,503,70E,773,12E,C1E,518,51A,D,EA6,5AA,9C5,16DB,FD3,774,77C,1D1,422,AF8,BB3,1B1,10E1
+M	003E90	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	003E91	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	003EAA	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	003EBA	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	003EC0	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	003EC1	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	003ECA	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	003EE0	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	003EE1	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	003EE2	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	003EF0	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	003F00	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	003F01	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	003F03	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	003F10	1881,5,676,503,70E,773,12E,C1E,518,162,161,163,15F,160,843,845,1758,848,84A,870,871,170D,872,873
+M	003F11	1881,5,676,503,70E,773,12E,C1E,518,162,161,163,15F,160,843,845,1758,848,84A,870,871,170D,872,873
+M	003F20	1881,5,676,503,70E,773,12E,C1E,518,162,161,163,15F,160,843,845,1758,848,84A,870,871,170D,872,873
+M	003F21	1881,5,676,503,70E,773,12E,C1E,518,162,161,163,15F,160,843,845,1758,848,84A,870,871,170D,872,873
+M	003F25	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	003F30	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	003F31	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	003F35	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	003F40	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	003F41	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	003F50	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	003F53	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	003F62	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	003F70	1881,5,676,503,70E,773,12E,C1E,518,708,70A,5AA,FD3,B40,809,772,C80,B1E,BB3,70F,3E0
+M	003F71	1881,5,676,503,70E,773,12E,C1E,518,708,70A,5AA,FD3,B40,809,772,C80,B1E,BB3,70F,3E0
+M	003F80	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	003F81	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	003F90	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	003F91	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	003FF0	1881,5,676,503,70E,773,12E,C1E,518,708,70A,5AA,FD3,B40,809,772,C80,B1E,BB3,70F,3E0
+M	003FF1	1881,5,676,503,70E,773,12E,C1E,518,708,70A,5AA,FD3,B40,809,772,C80,B1E,BB3,70F,3E0
+M	004000	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004001	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004010	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004011	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004020	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004021	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004060	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004061	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004073	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004083	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004093	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0040A4	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	0040B4	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	0040D4	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	0040E0	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0040E9	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	004120	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004121	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,60C,60D,60F,60E,610
+M	00412E	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00412F	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004130	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004134	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,388,EA6,7D2,F0A,6B7,6AE,6BE,6BF,6BD,1069,106A,5F3
+M	004139	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,388,EA6,7D2,F0A,6B7,6AE,6BE,6BF,6BD,1069,106A,5F3
+M	00413E	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,388,EA6,7D2,F0A,6B7,6AE,6BE,6BF,6BD,1069,106A,5F3
+M	00413F	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,388,EA6,7D2,F0A,6B7,6AE,6BE,6BF,6BD,1069,106A,5F3
+M	004141	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004152	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004153	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004160	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004161	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004162	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004165	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004166	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	00416F	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,388,EA6,7D2,F0A,6B7,6AE,6BE,6BF,6BD,1069,106A,5F3
+M	004175	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004176	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004180	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	004183	1881,5,676,503,70E,773,12E,C1E,518,C84,5AA,425,427,42B,3F0,405,406,3F2,3EB,B1E,422,B40,3E9,A2C
+M	004185	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004186	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004187	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004191	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	00419A	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	00419B	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	0041A2	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	0041A3	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	0041A5	1881,5,676,503,70E,773,12E,C1E,518,5EF,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	0041AA	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	0041AB	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	0041AE	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0041B0	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	0041BA	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	0041BB	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	0041BD	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	0041BE	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	0041BF	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	0041C6	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	0041C7	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	0041C8	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	0041CD	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	0041D1	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	0041D7	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0041DE	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	0041DF	1881,5,676,503,70E,773,12E,C1E,518,14BE,14BF,14C0,14C1,14C2,14C3,388,FD3,643,640,675,EA6,2DE,1C2,259
+M	0041E0	1881,5,676,503,70E,773,12E,C1E,518,14BE,14BF,14C0,14C1,14C2,14C3,388,FD3,643,640,675,EA6,2DE,1C2,259
+M	0041E1	1881,5,676,503,70E,773,12E,C1E,518,14BE,14BF,14C0,14C1,14C2,14C3,388,FD3,643,640,675,EA6,2DE,1C2,259
+M	0041E2	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	0041E3	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	0041E4	1881,5,676,503,70E,773,12E,C1E,518,14BE,14BF,14C0,14C1,14C2,14C3,388,FD3,643,640,675,EA6,2DE,1C2,259
+M	0041E7	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0041EA	1881,5,676,503,70E,773,12E,C1E,518,14BE,14BF,14C0,14C1,14C2,14C3,388,FD3,643,640,675,EA6,2DE,1C2,259
+M	0041EB	1881,5,676,503,70E,773,12E,C1E,518,14BE,14BF,14C0,14C1,14C2,14C3,388,FD3,643,640,675,EA6,2DE,1C2,259
+M	0041ED	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0041F0	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0041F1	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0041F2	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0041F3	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0041F7	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0041FA	1881,5,676,503,70E,773,12E,C1E,518,582,583,584,585,586,587,589,58A,58B,58C,58D,58E
+M	0041FB	1881,5,676,503,70E,773,12E,C1E,518,582,583,584,585,586,587,589,58A,58B,58C,58D,58E
+M	0041FC	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0041FD	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0041FE	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0041FF	1881,5,676,503,70E,773,12E,C1E,518,51A,D,FD3,77C,422,BB3,5AA,569,56A,56F,570,9CE,608
+M	004200	1881,5,676,503,70E,773,12E,C1E,518,51A,D,FD3,77C,422,BB3,5AA,569,56A,56F,570,9CE,608
+M	004201	1881,5,676,503,70E,773,12E,C1E,518,51A,D,FD3,77C,422,BB3,5AA,569,56A,56F,570,9CE,608
+M	004202	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004205	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004206	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004207	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004208	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00420A	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00420C	1881,5,676,503,70E,773,12E,C1E,518,FAC,FAB,FAA,51A
+M	00420D	1881,5,676,503,70E,773,12E,C1E,518,FAC,FAB,FAA,51A
+M	004210	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004215	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	004216	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	004217	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004218	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	00421A	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	00421C	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	00421D	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	004220	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	004225	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004226	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004227	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	004228	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	00422B	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	00422C	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	00422D	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	00422E	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	00422F	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	004230	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	004235	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004236	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004237	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	004238	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	00423B	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	00423C	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	00423D	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	004240	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	004245	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004246	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004247	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	004248	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	00424B	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	00424C	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	004250	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	004255	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	004256	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	004257	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	004258	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00425A	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	00425B	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	00425C	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	00425D	1881,5,676,503,70E,773,12E,C1E,518,162,161,163,15F,160,843,845,1758,848,84A,870,871,170D,872,873
+M	00425E	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	00425F	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	004260	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	004264	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	004265	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	004266	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	004267	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004268	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	004269	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	00426B	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	00426C	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	00426D	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	00426F	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	004270	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	004274	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	004275	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004276	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004277	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	004278	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	004279	1881,5,676,503,70E,773,12E,C1E,518,51A,44F,459,1D1,D,10CE
+M	00427B	1881,5,676,503,70E,773,12E,C1E,518,32A,32B,328,51A,FD3,388,2DE,2F8,387,322,641,640
+M	00427C	1881,5,676,503,70E,773,12E,C1E,518,32A,32B,328,51A,FD3,388,2DE,2F8,387,322,641,640
+M	00427D	1881,5,676,503,70E,773,12E,C1E,518,32A,32B,328,51A,FD3,388,2DE,2F8,387,322,641,640
+M	00427F	1881,5,676,503,70E,773,12E,C1E,518,32A,32B,328,51A,FD3,388,2DE,2F8,387,322,641,640
+M	004280	1881,5,676,503,70E,773,12E,C1E,518,32A,32B,328,51A,FD3,388,2DE,2F8,387,322,641,640
+M	004284	1881,5,676,503,70E,773,12E,C1E,518,32A,32B,328,51A,FD3,388,2DE,2F8,387,322,641,640
+M	004285	1881,5,676,503,70E,773,12E,C1E,518,32A,32B,328,51A,FD3,388,2DE,2F8,387,322,641,640
+M	004286	1881,5,676,503,70E,773,12E,C1E,518,32A,32B,328,51A,FD3,388,2DE,2F8,387,322,641,640
+M	004289	1881,5,676,503,70E,773,12E,C1E,518,32A,32B,328,51A,FD3,388,2DE,2F8,387,322,641,640
+M	00428A	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	00428B	1881,5,676,503,70E,773,12E,C1E,518,D,161,D48,77C,BED,BB3,809,B1E,420,422,A2C,5AA,1FA,1F8,C0A
+M	00428C	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	00428D	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00428F	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004290	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004291	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004293	1881,5,676,503,70E,773,12E,C1E,518,16A9,16A8,16B1,886,887,888,889,16AA,16AC,16B0,16AF,16AD,16AB,FAA
+M	004299	1881,5,676,503,70E,773,12E,C1E,518,51A,D,FD3,77C,422,BB3,5AA,569,56A,56F,570,9CE,608
+M	00429A	1881,5,676,503,70E,773,12E,C1E,518,D,161,D48,77C,BED,BB3,809,B1E,420,422,A2C,5AA,1FA,1F8,C0A
+M	00429B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00429C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00429D	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00429F	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0042A4	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0042A5	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0042A8	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0042A9	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	0042AB	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	0042AC	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	0042AD	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	0042AF	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	0042B0	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	0042B3	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	0042B4	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	0042B5	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0042B6	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	0042B7	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	0042B8	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	0042B9	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,114A,525,1143,51F,520,529,42D,42F,526,3F1,1139
+M	0042BB	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,114A,525,1143,51F,520,529,42D,42F,526,3F1,1139
+M	0042BC	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,114A,525,1143,51F,520,529,42D,42F,526,3F1,1139
+M	0042BD	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,114A,525,1143,51F,520,529,42D,42F,526,3F1,1139
+M	0042BF	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,114A,525,1143,51F,520,529,42D,42F,526,3F1,1139
+M	0042C4	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	0042C5	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,114A,525,1143,51F,520,529,42D,42F,526,3F1,1139
+M	0042C6	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,114A,525,1143,51F,520,529,42D,42F,526,3F1,1139
+M	0042C8	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,114A,525,1143,51F,520,529,42D,42F,526,3F1,1139
+M	0042C9	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,114A,525,1143,51F,520,529,42D,42F,526,3F1,1139
+M	0042CF	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,114A,525,1143,51F,520,529,42D,42F,526,3F1,1139
+M	0042D4	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,114A,525,1143,51F,520,529,42D,42F,526,3F1,1139
+M	0042D9	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,114A,525,1143,51F,520,529,42D,42F,526,3F1,1139
+M	0042DD	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,114A,525,1143,51F,520,529,42D,42F,526,3F1,1139
+M	0042DF	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,114A,525,1143,51F,520,529,42D,42F,526,3F1,1139
+M	0042E0	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	0042E1	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,114A,525,1143,51F,520,529,42D,42F,526,3F1,1139
+M	0042E2	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	0042E3	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	0042F0	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	0042F1	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	0042F2	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	0042F3	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	0042F9	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	0042FC	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	0042FD	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	0042FE	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0042FF	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004300	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004301	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004304	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004309	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00430E	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004310	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004311	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004312	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004313	1881,5,676,503,70E,773,12E,C1E,518,774,77C,7AA,793,C8A,CA6,3E0,14D3,5AA,EA6,B1E,BED,809,BB3
+M	004314	1881,5,676,503,70E,773,12E,C1E,518,774,77C,7AA,793,C8A,CA6,3E0,14D3,5AA,EA6,B1E,BED,809,BB3
+M	004319	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	00431D	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004320	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004322	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004323	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004324	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004329	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00432A	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00432B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00432C	1881,5,676,503,70E,773,12E,C1E,518,51A,44F,459,1D1,D,10CE
+M	00432D	1881,5,676,503,70E,773,12E,C1E,518,51A,44F,459,1D1,D,10CE
+M	00432E	1881,5,676,503,70E,773,12E,C1E,518,51A,44F,459,1D1,D,10CE
+M	00432F	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004330	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004331	1881,5,676,503,70E,773,12E,C1E,518,51A,44F,459,1D1,D,10CE
+M	004334	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004339	1881,5,676,503,70E,773,12E,C1E,518,51A,44F,459,1D1,D,10CE
+M	00433A	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00433B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00433C	1881,5,676,503,70E,773,12E,C1E,518,51A,44F,459,1D1,D,10CE
+M	00433D	1881,5,676,503,70E,773,12E,C1E,518,51A,44F,459,1D1,D,10CE
+M	00433E	1881,5,676,503,70E,773,12E,C1E,518,51A,44F,459,1D1,D,10CE
+M	00433F	1881,5,676,503,70E,773,12E,C1E,518,51A,44F,459,1D1,D,10CE
+M	004340	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004341	1881,5,676,503,70E,773,12E,C1E,518,51A,44F,459,1D1,D,10CE
+M	004342	1881,5,676,503,70E,773,12E,C1E,518,51A,44F,459,1D1,D,10CE
+M	004343	1881,5,676,503,70E,773,12E,C1E,518,51A,44F,459,1D1,D,10CE
+M	004344	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004346	1881,5,676,503,70E,773,12E,C1E,518,51A,44F,459,1D1,D,10CE
+M	004347	1881,5,676,503,70E,773,12E,C1E,518,51A,44F,459,1D1,D,10CE
+M	004348	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004349	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00434A	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00434B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00434C	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00434D	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00434E	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00434F	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004350	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004352	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004353	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004354	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004356	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004357	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004358	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004359	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00435A	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00435B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00435C	1881,5,676,503,70E,773,12E,C1E,518
+M	00435D	1881,5,676,503,70E,773,12E,C1E,518
+M	00435E	1881,5,676,503,70E,773,12E,C1E,518
+M	004360	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004361	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004363	1881,5,676,503,70E,773,12E,C1E,518
+M	004364	1881,5,676,503,70E,773,12E,C1E,518
+M	004366	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004367	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00436A	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00436B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004371	1881,5,676,503,70E,773,12E,C1E,518,582,583,584,585,586,587,589,58A,58B,58C,58D,58E
+M	004372	1881,5,676,503,70E,773,12E,C1E,518,582,583,584,585,586,587,589,58A,58B,58C,58D,58E
+M	004375	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004376	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004377	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	00437A	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00437B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00437C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00437D	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004380	1881,5,676,503,70E,773,12E,C1E,518,51A,D,FD3,77C,422,BB3,5AA,569,56A,56F,570,9CE,608
+M	004381	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004383	1881,5,676,503,70E,773,12E,C1E,518,51A,D,FD3,77C,422,BB3,5AA,569,56A,56F,570,9CE,608
+M	004384	1881,5,676,503,70E,773,12E,C1E,518,51A,D,FD3,77C,422,BB3,5AA,569,56A,56F,570,9CE,608
+M	004386	1881,5,676,503,70E,773,12E,C1E,518,51A,D,FD3,77C,422,BB3,5AA,569,56A,56F,570,9CE,608
+M	004387	1881,5,676,503,70E,773,12E,C1E,518,51A,D,FD3,77C,422,BB3,5AA,569,56A,56F,570,9CE,608
+M	004388	1881,5,676,503,70E,773,12E,C1E,518,51A,D,FD3,77C,422,BB3,5AA,569,56A,56F,570,9CE,608
+M	004389	1881,5,676,503,70E,773,12E,C1E,518,51A,D,FD3,77C,422,BB3,5AA,569,56A,56F,570,9CE,608
+M	00438E	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004390	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004391	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004393	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004394	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004395	1881,5,676,503,70E,773,12E,C1E,518,51A,D,FD3,77C,422,BB3,5AA,569,56A,56F,570,9CE,608
+M	004396	1881,5,676,503,70E,773,12E,C1E,518,51A,D,FD3,77C,422,BB3,5AA,569,56A,56F,570,9CE,608
+M	004398	1881,5,676,503,70E,773,12E,C1E,518,51A,D,FD3,77C,422,BB3,5AA,569,56A,56F,570,9CE,608
+M	004399	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00439B	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	00439D	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	00439E	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	00439F	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,388,EA6,7D2,F0A,6B7,6AE,6BE,6BF,6BD,1069,106A,5F3
+M	0043A0	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0043A1	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0043A2	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0043A3	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0043A6	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043A7	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043A8	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043A9	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043AA	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0043AB	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043AC	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043AE	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043AF	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043B6	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043B7	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043B8	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043BA	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043BB	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043BC	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043BF	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043C0	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	0043C1	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043C2	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043C3	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043C6	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043C7	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043C8	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043CA	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043CB	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043CD	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043CF	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043D0	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043D1	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	0043D2	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043D3	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043D4	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043D6	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043D7	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043D8	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043D9	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043DE	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043E0	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043E1	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043E2	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	0043E3	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	0043E4	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043E6	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043E7	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043E8	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043E9	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043EC	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043EE	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043F0	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0043F1	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0043F2	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0043F3	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0043F4	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043F6	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043F7	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043F8	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043F9	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043FA	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043FB	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043FC	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	0043FD	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0043FE	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	004400	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	004401	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	004402	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	004403	1881,5,676,503,70E,773,12E,C1E,518,16A9,16A8,16B1,886,887,888,889,16AA,16AC,16B0,16AF,16AD,16AB,FAA
+M	004404	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	004406	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	004407	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	004408	1881,5,676,503,70E,773,12E,C1E,518,51A,5AA,B42,3F4,3DE,160C,BB3
+M	004409	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00440A	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00440B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00440C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00440D	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004415	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004416	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004418	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00441C	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004425	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004426	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00442C	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004435	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004436	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00443C	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004445	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004446	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004447	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004448	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00444C	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004455	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004456	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004457	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004458	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00445C	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	00446C	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004470	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004471	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004472	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004473	1881,5,676,503,70E,773,12E,C1E,518,16A9,16A8,16B1,886,887,888,889,16AA,16AC,16B0,16AF,16AD,16AB,FAA
+M	004476	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004477	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00447A	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00447B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00447C	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	00447D	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004481	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004482	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004483	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004486	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	00448A	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00448B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00448C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00448D	1881,5,676,503,70E,773,12E,C1E,518,51A,B40,FD3,161,6CD,EA6,F0A,106B,60A,606,604,607,609,611
+M	004490	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004492	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,388,EA6,7D2,F0A,6B7,6AE,6BE,6BF,6BD,1069,106A,5F3
+M	004493	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,388,EA6,7D2,F0A,6B7,6AE,6BE,6BF,6BD,1069,106A,5F3
+M	004494	1881,5,676,503,70E,773,12E,C1E,518,1B4,1B9,1AF,1C0,1B8,1B2,10E1,1AE,1B1,10E9,10DF,10EC,10ED,10E7,10EA
+M	004499	1881,5,676,503,70E,773,12E,C1E,518,51A,B40,FD3,161,6CD,EA6,F0A,106B,60A,606,604,607,609,611
+M	00449A	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	00449B	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	0044B9	1881,5,676,503,70E,773,12E,C1E,518,51A,B40,FD3,161,6CD,EA6,F0A,106B,60A,606,604,607,609,611
+M	0044BE	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	0044BF	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	0044C0	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0044C1	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0044C2	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0044C3	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0044C4	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	0044C9	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	0044CA	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	0044CB	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	0044CC	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	0044CD	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	0044CE	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	0044CF	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	0044D1	1881,5,676,503,70E,773,12E,C1E,518,774,77C,7AA,793,C8A,CA6,3E0,14D3,5AA,EA6,B1E,BED,809,BB3
+M	0044DA	1881,5,676,503,70E,773,12E,C1E,518,774,77C,7AA,793,C8A,CA6,3E0,14D3,5AA,EA6,B1E,BED,809,BB3
+M	0044DB	1881,5,676,503,70E,773,12E,C1E,518,774,77C,7AA,793,C8A,CA6,3E0,14D3,5AA,EA6,B1E,BED,809,BB3
+M	0044DC	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	0044DD	1881,5,676,503,70E,773,12E,C1E,518,774,77C,7AA,793,C8A,CA6,3E0,14D3,5AA,EA6,B1E,BED,809,BB3
+M	0044E0	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	0044E1	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	0044EA	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	0044EB	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	0044EC	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	0044ED	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	0044F1	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	0044F2	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	0044F3	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	0044FA	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	0044FB	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	0044FC	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	0044FD	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004500	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004501	1881,5,676,503,70E,773,12E,C1E,518,774,77C,7AA,793,C8A,CA6,3E0,14D3,5AA,EA6,B1E,BED,809,BB3,7AD
+M	004502	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004503	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004505	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004507	1881,5,676,503,70E,773,12E,C1E,518,774,77C,7AA,793,C8A,CA6,3E0,14D3,5AA,EA6,B1E,BED,809,BB3,7AD
+M	004508	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00450C	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	00450D	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	004511	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00451C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00451D	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00451E	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00451F	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004520	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004521	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	004522	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004523	1881,5,676,503,70E,773,12E,C1E,518,10E9,10E2,10DF,1B9,1AF,1B8,1B2,1B4,10EC,1AE,7C6,FD3,ED8
+M	00452A	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00452B	1881,5,676,503,70E,773,12E,C1E,518,10E9,10E2,10DF,1B9,1AF,1B8,1B2,1B4,10EC,1AE,7C6,FD3,ED8
+M	00452C	1881,5,676,503,70E,773,12E,C1E,518,10E9,10E2,10DF,1B9,1AF,1B8,1B2,1B4,10EC,1AE,7C6,FD3,ED8
+M	00452D	1881,5,676,503,70E,773,12E,C1E,518,10E9,10E2,10DF,1B9,1AF,1B8,1B2,1B4,10EC,1AE,7C6,FD3,ED8
+M	00452E	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00452F	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	004530	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	004531	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	004532	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	004533	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	004535	1881,5,676,503,70E,773,12E,C1E,518,5EF,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004537	1881,5,676,503,70E,773,12E,C1E,518,5EF,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00453E	1881,5,676,503,70E,773,12E,C1E,518,5EF,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00453F	1881,5,676,503,70E,773,12E,C1E,518,5EF,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004540	1881,5,676,503,70E,773,12E,C1E,518,5EF,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004542	1881,5,676,503,70E,773,12E,C1E,518,5EF,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004543	1881,5,676,503,70E,773,12E,C1E,518,5EF,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00454E	1881,5,676,503,70E,773,12E,C1E,518,5EF,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00454F	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004551	1881,5,676,503,70E,773,12E,C1E,518,10E9,10E2,10DF,1B9,1AF,1B8,1B2,1B4,10EC,1AE,7C6,FD3,ED8
+M	004552	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,388,EA6,7D2,F0A,6B7,6AE,6BE,6BF,6BD,1069,106A,5F3
+M	004553	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004556	1881,5,676,503,70E,773,12E,C1E,518,5EF,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00455C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00455D	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00455E	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00455F	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004560	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004561	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004562	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004563	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004565	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004566	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00456C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00456D	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00456E	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00456F	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004570	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004571	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004572	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004573	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004577	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004578	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00457A	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	00457B	1881,5,676,503,70E,773,12E,C1E,518,5EF,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00457C	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	00457D	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	00457E	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	00457F	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004580	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004581	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004582	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004583	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004585	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004586	1881,5,676,503,70E,773,12E,C1E,518,835,836,838,83C,83D,83E,840,173E,170C,881,882,884,6CD
+M	004587	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,2DF,2F8,387,1C2,323,322,324,641,640,259,25F,325,326
+M	004588	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00458A	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	00458B	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00458C	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00458D	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00458E	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,388,EA6,7D2,F0A,6B7,6AE,6BE,6BF,6BD,1069,106A,5F3
+M	00458F	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,388,EA6,7D2,F0A,6B7,6AE,6BE,6BF,6BD,1069,106A,5F3
+M	004590	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004591	1881,5,676,503,70E,773,12E,C1E,518,14BE,14BF,14C0,14C1,14C2,14C3,388,FD3,643,640,675,EA6,2DE,1C2,259
+M	004592	1881,5,676,503,70E,773,12E,C1E,518,14BE,14BF,14C0,14C1,14C2,14C3,388,FD3,643,640,675,EA6,2DE,1C2,259
+M	004593	1881,5,676,503,70E,773,12E,C1E,518,14BE,14BF,14C0,14C1,14C2,14C3,388,FD3,643,640,675,EA6,2DE,1C2,259
+M	004595	1881,5,676,503,70E,773,12E,C1E,518,14BE,14BF,14C0,14C1,14C2,14C3,388,FD3,643,640,675,EA6,2DE,1C2,259
+M	004596	1881,5,676,503,70E,773,12E,C1E,518,14BE,14BF,14C0,14C1,14C2,14C3,388,FD3,643,640,675,EA6,2DE,1C2,259
+M	00459A	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	00459B	1881,5,676,503,70E,773,12E,C1E,518,14BE,14BF,14C0,14C1,14C2,14C3,388,FD3,643,640,675,EA6,2DE,1C2,259
+M	00459C	1881,5,676,503,70E,773,12E,C1E,518,14BE,14BF,14C0,14C1,14C2,14C3,388,FD3,643,640,675,EA6,2DE,1C2,259
+M	00459D	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	0045A0	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	0045A1	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0045AA	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	0045B7	1881,5,676,503,70E,773,12E,C1E,518,774,77C,7AA,793,C8A,CA6,3E0,14D3,5AA,EA6,B1E,BED,809,BB3
+M	0045B8	1881,5,676,503,70E,773,12E,C1E,518,774,77C,7AA,793,C8A,CA6,3E0,14D3,5AA,EA6,B1E,BED,809,BB3
+M	0045BC	1881,5,676,503,70E,773,12E,C1E,518,774,77C,7AA,793,C8A,CA6,3E0,14D3,5AA,EA6,B1E,BED,809,BB3
+M	0045BD	1881,5,676,503,70E,773,12E,C1E,518,774,77C,7AA,793,C8A,CA6,3E0,14D3,5AA,EA6,B1E,BED,809,BB3
+M	0045C0	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	0045C1	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0045C2	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	0045C3	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,1174,117B,1140,115C,B1E,809,BB3,BC6
+M	0045C6	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	0045C7	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	0045C8	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	0045D1	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	0045D2	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	0045D3	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	0045D6	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	0045D7	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	0045D8	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	0045E1	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	0045E2	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	0045E6	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	0045E7	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	0045E8	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	0045F1	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004600	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004601	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004602	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004603	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004604	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004606	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004607	1881,5,676,503,70E,773,12E,C1E,518,708,70A,5AA,FD3,B40,809,772,C80,B1E,BB3,70F,3E0
+M	004608	1881,5,676,503,70E,773,12E,C1E,518,708,70A,5AA,FD3,B40,809,772,C80,B1E,BB3,70F,3E0
+M	004609	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	00460E	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004610	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004611	1881,5,676,503,70E,773,12E,C1E,518,708,70A,5AA,FD3,B40,809,772,C80,B1E,BB3,70F,3E0
+M	004612	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004613	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004618	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004620	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004621	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004622	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004628	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00462A	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00462B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004630	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004631	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004633	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004634	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004635	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004636	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004638	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004639	1881,5,676,503,70E,773,12E,C1E,518,C84,5AA,425,427,42B,3F0,405,406,3F2,3EB,B1E,422,B40,3E9,A2C
+M	00463E	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004640	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004642	1881,5,676,503,70E,773,12E,C1E,518,5EF,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004644	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004649	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00464A	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	00464B	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	00464C	1881,5,676,503,70E,773,12E,C1E,518,5EF,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00464D	1881,5,676,503,70E,773,12E,C1E,518,5EF,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00464E	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00464F	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004651	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004652	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004653	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004654	1881,5,676,503,70E,773,12E,C1E,518,843,868,869,176C,86A,86B,178D,86C,1767,86D,86E,1764,86F,176D,178E
+M	004655	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004656	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004657	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004658	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004659	1881,5,676,503,70E,773,12E,C1E,518,843,868,869,176C,86A,86B,178D,86C,1767,86D,86E,1764,86F,176D,178E
+M	00465B	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00465C	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00465D	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00465E	1881,5,676,503,70E,773,12E,C1E,518,843,868,869,176C,86A,86B,178D,86C,1767,86D,86E,1764,86F,176D,178E
+M	00465F	1881,5,676,503,70E,773,12E,C1E,518,843,868,869,176C,86A,86B,178D,86C,1767,86D,86E,1764,86F,176D,178E
+M	004660	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004661	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004662	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004664	1881,5,676,503,70E,773,12E,C1E,518,843,868,869,176C,86A,86B,178D,86C,1767,86D,86E,1764,86F,176D,178E
+M	004665	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004666	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004667	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004669	1881,5,676,503,70E,773,12E,C1E,518,843,868,869,176C,86A,86B,178D,86C,1767,86D,86E,1764,86F,176D,178E
+M	004670	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004674	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004677	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004678	1881,5,676,503,70E,773,12E,C1E,518,1B4,10DF,1B1,1B9,1AF,10CC,1B8,10CE,5EB,1B5,1B6,1B7,10D3
+M	004679	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00467C	1881,5,676,503,70E,773,12E,C1E,518,1B4,1B9,1AF,1C0,1B5,1B6,1B7,1B8,1B2,10E1,1AE,1B1,1B0,1BE
+M	00467D	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004680	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004682	1881,5,676,503,70E,773,12E,C1E,518,1B4,1B9,1AF,1C0,1B8,1B2,10E1,1AE,1B1,10E9,10DF,10EC,10ED,10E7,10EA
+M	004683	1881,5,676,503,70E,773,12E,C1E,518,1B4,1B9,1AF,1C0,1B5,1B6,1B7,1B8,1B2,10E1,1AE,1B1,1B0,1BE
+M	004684	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004685	1881,5,676,503,70E,773,12E,C1E,518,1B4,1B9,1AF,1C0,1B5,1B6,1B7,1B8,1B2,10E1,1AE,1B1,1B0,1BE
+M	004686	1881,5,676,503,70E,773,12E,C1E,518,1B4,1B9,1AF,1C0,1B8,1B2,10E1,1AE,1B1,10E9,10DF,10EC,10ED,10E7,10EA
+M	004687	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004688	1881,5,676,503,70E,773,12E,C1E,518,1B4,1B9,1AF,1C0,1B8,1B2,10E1,1AE,1B1,10E9,10DF,10EC,10ED,10E7,10EA
+M	004689	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	00468C	1881,5,676,503,70E,773,12E,C1E,518,1B4,1B9,1AF,1C0,1B8,1B2,10E1,1AE,1B1,10E9,10DF,10EC,10ED,10E7,10EA
+M	00468D	1881,5,676,503,70E,773,12E,C1E,518,1B4,1B9,1AF,1C0,1B8,1B2,10E1,1AE,1B1,10E9,10DF,10EC,10ED,10E7,10EA
+M	00468E	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	00468F	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004690	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004692	1881,5,676,503,70E,773,12E,C1E,518,1B4,1B9,1AF,1C0,1B8,1B2,10E1,1AE,1B1,10E9,10DF,10EC,10ED,10E7,10EA
+M	004693	1881,5,676,503,70E,773,12E,C1E,518,1B4,1B9,1AF,1C0,1B8,1B2,10E1,1AE,1B1,10E9,10DF,10EC,10ED,10E7,10EA
+M	004694	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004695	1881,5,676,503,70E,773,12E,C1E,518,1B4,1B9,1AF,1C0,1B8,1B2,10E1,1AE,1B1,10E9,10DF,10EC,10ED,10E7,10EA
+M	004696	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004697	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004698	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004699	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	00469A	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00469B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00469C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00469E	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	00469F	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	0046A4	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	0046A5	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0046A6	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0046A7	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	0046A8	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0046A9	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	0046AA	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	0046AB	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0046AC	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0046AD	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0046AE	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	0046AF	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0046B4	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	0046B5	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,388,EA6,7D2,F0A,6B7,6AE,6BE,6BF,6BD,1069,106A,5F3
+M	0046B7	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	0046B9	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	0046BA	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	0046BE	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	0046BF	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0046C0	1881,5,676,503,70E,773,12E,C1E,518,843,845,846,175E,84D,175C,175B,176A,175D,84E,1752,175F,1760,178E
+M	0046C1	1881,5,676,503,70E,773,12E,C1E,518,843,845,846,175E,84D,175C,175B,176A,175D,84E,1752,175F,1760,178E
+M	0046C4	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0046C7	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	0046C9	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0046CE	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0046CF	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0046D4	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0046D5	1881,5,676,503,70E,773,12E,C1E,518,D,161,D48,77C,BED,BB3,809,B1E,420,422,A2C,5AA,1FA,1F8,C0A
+M	0046D6	1881,5,676,503,70E,773,12E,C1E,518,D,161,D48,77C,BED,BB3,809,B1E,420,422,A2C,5AA,1FA,1F8,C0A
+M	0046D7	1881,5,676,503,70E,773,12E,C1E,518,D,161,D48,77C,BED,BB3,809,B1E,420,422,A2C,5AA,1FA,1F8,C0A
+M	0046D8	1881,5,676,503,70E,773,12E,C1E,518,D,161,D48,77C,BED,BB3,809,B1E,420,422,A2C,5AA,1FA,1F8,C0A
+M	0046D9	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0046DE	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0046DF	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0046E1	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0046E4	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0046E5	1881,5,676,503,70E,773,12E,C1E,518,D,161,D48,77C,BED,BB3,809,B1E,420,422,A2C,5AA,1FA,1F8,C0A
+M	0046E6	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0046E7	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0046E8	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	0046E9	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0046EB	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0046EE	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0046F2	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	0046F3	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0046F4	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0046F6	1881,5,676,503,70E,773,12E,C1E,518,D,161,D48,77C,BED,BB3,809,B1E,420,422,A2C,5AA,1FA,1F8,C0A
+M	0046F9	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0046FE	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004702	1881,5,676,503,70E,773,12E,C1E,518,1B4,1B9,1AF,1C0,1B5,1B6,1B7,1B8,1B2,10E1,1AE,1B1,1B0,1BE
+M	004704	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004706	1881,5,676,503,70E,773,12E,C1E,518,1B4,1B9,1AF,1C0,1B5,1B6,1B7,1B8,1B2,10E1,1AE,1B1,1B0,1BE
+M	004707	1881,5,676,503,70E,773,12E,C1E,518,D,161,D48,77C,BED,BB3,809,B1E,420,422,A2C,5AA,1FA,1F8,C0A
+M	004708	1881,5,676,503,70E,773,12E,C1E,518,D,161,D48,77C,BED,BB3,809,B1E,420,422,A2C,5AA,1FA,1F8,C0A
+M	004709	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	00470B	1881,5,676,503,70E,773,12E,C1E,518,1B4,1B9,1AF,1C0,1B5,1B6,1B7,1B8,1B2,10E1,1AE,1B1,1B0,1BE
+M	00470C	1881,5,676,503,70E,773,12E,C1E,518,1B4,1B9,1AF,1C0,1B5,1B6,1B7,1B8,1B2,10E1,1AE,1B1,1B0,1BE
+M	00470E	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004711	1881,5,676,503,70E,773,12E,C1E,518,843,868,869,176C,86A,86B,178D,86C,1767,86D,86E,1764,86F,176D,178E
+M	004712	1881,5,676,503,70E,773,12E,C1E,518,843,868,869,176C,86A,86B,178D,86C,1767,86D,86E,1764,86F,176D,178E
+M	004713	1881,5,676,503,70E,773,12E,C1E,518,843,868,869,176C,86A,86B,178D,86C,1767,86D,86E,1764,86F,176D,178E
+M	004714	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004716	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004719	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	00471C	1881,5,676,503,70E,773,12E,C1E,518,1B4,1B9,1AF,1C0,1B5,1B6,1B7,1B8,1B2,10E1,1AE,1B1,1B0,1BE
+M	004721	1881,5,676,503,70E,773,12E,C1E,518,1B4,10DF,1B1,1B9,1AF,10CC,1B8,10CE,5EB,1B5,1B6,1B7,10D3
+M	004722	1881,5,676,503,70E,773,12E,C1E,518,1B4,10DF,1B1,1B9,1AF,10CC,1B8,10CE,5EB,1B5,1B6,1B7,10D3
+M	004724	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004729	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	00472C	1881,5,676,503,70E,773,12E,C1E,518,1B4,10DF,1B1,1B9,1AF,10CC,1B8,10CE,5EB,1B5,1B6,1B7,10D3
+M	00472D	1881,5,676,503,70E,773,12E,C1E,518,1B4,10DF,1B1,1B9,1AF,10CC,1B8,10CE,5EB,1B5,1B6,1B7,10D3
+M	00472E	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	00472F	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004730	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004731	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004733	1881,5,676,503,70E,773,12E,C1E,518,1B4,10DF,1B1,1B9,1AF,10CC,1B8,10CE,5EB,1B5,1B6,1B7,10D3
+M	004737	1881,5,676,503,70E,773,12E,C1E,518,1B4,10DF,1B1,1B9,1AF,10CC,1B8,10CE,5EB,1B5,1B6,1B7,10D3
+M	004738	1881,5,676,503,70E,773,12E,C1E,518,1B4,10DF,1B1,1B9,1AF,10CC,1B8,10CE,5EB,1B5,1B6,1B7,10D3
+M	00473C	1881,5,676,503,70E,773,12E,C1E,518,1B4,10DF,1B1,1B9,1AF,10CC,1B8,10CE,5EB,1B5,1B6,1B7,10D3
+M	00473D	1881,5,676,503,70E,773,12E,C1E,518,1B4,10DF,1B1,1B9,1AF,10CC,1B8,10CE,5EB,1B5,1B6,1B7,10D3
+M	004740	1881,5,676,503,70E,773,12E,C1E,518,834,106B,837,839,843,106C,874,B26,172A,1718,170C,1729,87F,880,5AA
+M	004741	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004742	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004743	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004744	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004746	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004748	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004749	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	00474C	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	00474D	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	00474E	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	00474F	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004751	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	004752	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	004754	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004755	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	004756	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	004758	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	004759	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	00475C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00475D	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,388,EA6,7D2,F0A,6B7,6AE,6BE,6BF,6BD,1069,106A,5F3
+M	00475E	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	00475F	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004760	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	004764	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004769	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	00476E	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	00476F	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004774	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	004779	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	00477E	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	00477F	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004780	1881,5,676,503,70E,773,12E,C1E,518,843,845,846,175A,1758,847,848,849,84A,170E,170D,872,873
+M	004784	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	004789	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	00478E	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	00478F	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	004794	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	004799	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	00479E	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	00479F	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	0047A4	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	0047A9	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	0047AE	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	0047AF	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	0047B4	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	0047B9	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	0047BE	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	0047BF	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	0047C4	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	0047C9	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	0047CE	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	0047CF	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	0047E4	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0047E9	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0047EE	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0047EF	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0047F4	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0047F9	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0047FE	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0047FF	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004804	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004809	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	00480A	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	00480B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00480C	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	00480D	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	00480F	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004811	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	004812	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	004813	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	004814	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004815	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	004817	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	004818	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	004819	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00481A	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	00481B	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	00481C	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	00481D	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	00481F	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004820	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004821	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004822	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004823	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004824	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004825	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	004827	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	004828	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	004829	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00482A	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00482B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00482C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00482D	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	00482E	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00482F	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004830	1881,5,676,503,70E,773,12E,C1E,518,708,70A,5AA,FD3,B40,809,772,C80,B1E,BB3,70F,3E0
+M	004831	1881,5,676,503,70E,773,12E,C1E,518,708,70A,5AA,FD3,B40,809,772,C80,B1E,BB3,70F,3E0
+M	004833	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	004834	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004835	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	004837	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	004838	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	004839	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00483A	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	00483B	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	00483C	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	00483D	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	00483E	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00483F	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004840	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	004842	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	004843	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	004844	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004845	1881,5,676,503,70E,773,12E,C1E,518,D,5AA,774,77C,BB3,809,B1E,420,422,BED,BEA,1F9,1F7,79F,BF3
+M	004847	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004848	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004849	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00484B	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	00484C	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	00484D	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	00484E	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00484F	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004851	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004852	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004853	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004854	1881,5,676,503,70E,773,12E,C1E,518,1647,1645,1649,164B,164C,1660,164D,1661,164E,1662,164F,1663,1650,1664
+M	004855	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004858	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00485A	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00485B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00485C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00485D	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004860	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004861	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004862	1881,5,676,503,70E,773,12E,C1E,518,774,77C,7AA,793,C8A,CA6,3E0,14D3,5AA,EA6,B1E,BED,809,BB3
+M	004865	1881,5,676,503,70E,773,12E,C1E,518,774,77C,7AA,793,C8A,CA6,3E0,14D3,5AA,EA6,B1E,BED,809,BB3
+M	004868	1881,5,676,503,70E,773,12E,C1E,518,774,77C,7AA,793,C8A,CA6,3E0,14D3,5AA,EA6,B1E,BED,809,BB3
+M	00486A	1881,5,676,503,70E,773,12E,C1E,518,774,77C,7AA,793,C8A,CA6,3E0,14D3,5AA,EA6,B1E,BED,809,BB3
+M	00486B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00486C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004871	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004872	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004873	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00487E	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	004894	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004899	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00489E	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0048A0	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	0048A1	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	0048A5	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	0048A6	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	0048A7	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	0048A8	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	0048A9	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	0048B0	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	0048B1	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	0048B4	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,388,EA6,7D2,F0A,6B7,6AE,6BE,6BF,6BD,1069,106A,5F3
+M	0048B8	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	0048BA	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	0048BB	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	0048BD	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	0048BF	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	0048C0	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	0048C1	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	0048C8	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	0048CC	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	0048CD	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	0048D0	1881,5,676,503,70E,773,12E,C1E,518,77C,774,422,C8A,C84,C94,5AA,BB3,B1E,BED,D,43D,1195,420,426
+M	0048D1	1881,5,676,503,70E,773,12E,C1E,518,77C,774,422,C8A,C84,C94,5AA,BB3,B1E,BED,D,43D,1195,420,426
+M	0048D8	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	0048DC	1881,5,676,503,70E,773,12E,C1E,518,77C,774,422,C8A,C84,C94,5AA,BB3,B1E,BED,D,43D,1195,420,426
+M	0048DD	1881,5,676,503,70E,773,12E,C1E,518,77C,774,422,C8A,C84,C94,5AA,BB3,B1E,BED,D,43D,1195,420,426
+M	0048E0	1881,5,676,503,70E,773,12E,C1E,518,77C,774,422,C8A,C84,C94,5AA,BB3,B1E,BED,D,43D,1195,420,426
+M	0048E1	1881,5,676,503,70E,773,12E,C1E,518,77C,774,422,C8A,C84,C94,5AA,BB3,B1E,BED,D,43D,1195,420,426
+M	0048E4	1881,5,676,503,70E,773,12E,C1E,518,843,845,846,175A,1758,847,848,849,84A,170E,170D,872,873
+M	0048E8	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	0048EC	1881,5,676,503,70E,773,12E,C1E,518,77C,774,422,C8A,C84,C94,5AA,BB3,B1E,BED,D,43D,1195,420,426
+M	0048ED	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	0048EF	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0048F1	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	0048F2	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0048F5	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	0048F6	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	0048F8	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	0048FA	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	0048FB	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	0048FC	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	0048FE	1881,5,676,503,70E,773,12E,C1E,518,708,70A,5AA,FD3,B40,809,772,C80,B1E,BB3,70F,3E0
+M	004901	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	004902	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	004903	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	004905	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004906	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004908	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004909	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00490A	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	00490C	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	00490D	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	004910	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004911	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	004914	1881,5,676,503,70E,773,12E,C1E,518,843,875,B26,B27,876,877,878,87C,1739,88D,88E,B25,88F,890,891
+M	004915	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	004916	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	004918	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	00491A	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	00491B	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	00491D	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	004921	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	004922	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004923	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004926	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004927	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004928	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	00492C	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	00492D	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004931	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004939	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,2DF,2F8,387,1C2,323,322,324,641,640,259,25F,325,326
+M	00493B	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00493E	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,2DF,2F8,387,1C2,323,322,324,641,640,259,25F,325,326
+M	00493F	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,2DF,2F8,387,1C2,323,322,324,641,640,259,25F,325,326
+M	004941	1881,5,676,503,70E,773,12E,C1E,518,843,868,869,176C,86A,86B,178D,86C,1767,86D,86E,1764,86F,176D,178E
+M	004944	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,2DF,2F8,387,1C2,323,322,324,641,640,259,25F,325,326
+M	004945	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004946	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004949	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00494A	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004951	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004952	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004953	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004955	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004956	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004958	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	00495C	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	00495D	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004961	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004962	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004963	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004965	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004966	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004968	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	00496B	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	00496C	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	00496D	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004976	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004977	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004979	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,388,EA6,7D2,F0A,6B7,6AE,6BE,6BF,6BD,1069,106A,5F3
+M	00497B	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00497C	1881,5,676,503,70E,773,12E,C1E,518,77C,774,422,C8A,C84,C94,5AA,BB3,B1E,BED,D,43D,1195,420,426
+M	00497D	1881,5,676,503,70E,773,12E,C1E,518,77C,774,422,C8A,C84,C94,5AA,BB3,B1E,BED,D,43D,1195,420,426
+M	00497E	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	00497F	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004986	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004987	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004988	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	00498B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00498C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004990	1881,5,676,503,70E,773,12E,C1E,518,77C,774,422,C8A,C84,C94,5AA,BB3,B1E,BED,D,43D,1195,420,426
+M	004991	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004992	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004993	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004995	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004996	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004998	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00499B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00499C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0049A1	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0049A2	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	0049A3	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	0049A5	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0049A6	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0049AB	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0049B7	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	0049B8	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	0049BE	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	0049C1	1881,5,676,503,70E,773,12E,C1E,518,5EF,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	0049C9	1881,5,676,503,70E,773,12E,C1E,518,843,845,846,864,865,866,1762,1763,867,87D,87E,5AA
+M	0049CB	1881,5,676,503,70E,773,12E,C1E,518,5EF,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	0049CD	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0049D0	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0049D1	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0049D4	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	0049D5	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0049D9	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	0049DC	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0049DD	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0049E1	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0049E2	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0049E4	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0049E5	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0049E6	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0049E7	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	0049E8	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0049EB	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0049EC	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0049ED	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	0049EF	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0049F0	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0049F1	1881,5,676,503,70E,773,12E,C1E,518
+M	0049F2	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	0049F3	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	0049F5	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0049F6	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0049F7	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	0049F9	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0049FC	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0049FD	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0049FE	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	0049FF	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A00	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A01	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A02	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A03	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A04	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A09	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A0B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A0C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A0D	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A0E	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A0F	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A10	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A11	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A12	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A14	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A19	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A1B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A1C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A1D	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A1E	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A1F	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A21	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A24	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A29	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A2A	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A2B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A2D	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A2E	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A2F	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A34	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A39	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A3B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A3C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A3D	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A3E	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A3F	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A44	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A49	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A4B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A4C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A4D	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A4E	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A4F	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A52	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A53	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A54	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A59	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A5B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A5C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A5D	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A5E	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A5F	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A64	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A69	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A6B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A6E	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A6F	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A70	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A72	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A74	1881,5,676,503,70E,773,12E,C1E,518,5EF,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004A79	1881,5,676,503,70E,773,12E,C1E,518,5EF,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004A7D	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A7E	1881,5,676,503,70E,773,12E,C1E,518,5EF,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004A7F	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A89	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004A91	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A95	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004A9C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004AA6	1881,5,676,503,70E,773,12E,C1E,518,845,846,883,893,895,894,892,883,882,884
+M	004AA7	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004AA8	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004AAA	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004AAB	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004AAD	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004AB1	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004AB2	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004AB3	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004AB5	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004AB6	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004AB7	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004AB8	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004ABA	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004ABB	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004ABC	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	004ABD	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004AC1	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004AC2	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004AC3	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004AC5	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	004ACA	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004ACB	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004ACD	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004AD1	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004AD2	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004AD4	1881,5,676,503,70E,773,12E,C1E,518,843,868,869,176C,86A,86B,178D,86C,1767,86D,86E,1764,86F,176D,178E
+M	004AD5	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004AD6	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004ADA	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004ADB	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004ADC	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004ADE	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004ADF	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004AE0	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004AE1	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004AE2	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004AE3	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004AE4	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004AE5	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004AE6	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004AE9	1881,5,676,503,70E,773,12E,C1E,518,16A9,16A8,16B1,886,887,888,889,16AA,16AC,16B0,16AF,16AD,16AB,FAA
+M	004AEB	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004AEC	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004AED	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004AEE	1881,5,676,503,70E,773,12E,C1E,518,16A9,16A8,16B1,886,887,888,889,16AA,16AC,16B0,16AF,16AD,16AB,FAA
+M	004AEF	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004AF2	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004AF4	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004AF5	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004AF6	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004AF9	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004AFA	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,388,EA6,7D2,F0A,6B7,6AE,6BE,6BF,6BD,1069,106A,5F3
+M	004AFB	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,388,EA6,7D2,F0A,6B7,6AE,6BE,6BF,6BD,1069,106A,5F3
+M	004AFE	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004AFF	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004B00	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004B04	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004B05	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004B06	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004B09	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004B0E	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004B0F	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004B12	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004B13	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004B14	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004B15	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004B16	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004B19	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	004B1A	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,2DF,2F8,387,1C2,323,322,324,641,640,259,25F,325,326
+M	004B1B	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,2DF,2F8,387,1C2,323,322,324,641,640,259,25F,325,326
+M	004B1C	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,2DF,2F8,387,1C2,323,322,324,641,640,259,25F,325,326
+M	004B1D	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,2DF,2F8,387,1C2,323,322,324,641,640,259,25F,325,326
+M	004B1E	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	004B1F	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	004B22	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004B24	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	004B25	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004B26	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004B29	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	004B2C	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004B2D	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004B2E	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	004B2F	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	004B31	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004B32	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004B39	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	004B3A	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004B3B	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004B3E	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	004B3F	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	004B41	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004B42	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004B43	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004B4A	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004B4B	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004B4C	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004B4D	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004B50	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004B51	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004B52	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004B53	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004B60	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004B61	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004B62	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004B63	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004B64	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	004B69	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	004B6A	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004B6B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004B6C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004B6E	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	004B70	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004B72	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004B73	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004B74	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	004B79	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	004B7C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004B7D	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004B7E	1881,5,676,503,70E,773,12E,C1E,518,77C,774,422,C8A,C84,C94,5AA,BB3,B1E,BED,D,43D,1195,420,426
+M	004B7F	1881,5,676,503,70E,773,12E,C1E,518,77C,774,422,C8A,C84,C94,5AA,BB3,B1E,BED,D,43D,1195,420,426
+M	004B80	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004B81	1881,5,676,503,70E,773,12E,C1E,518,774,77C,7AA,793,C8A,CA6,3E0,14D3,5AA,EA6,B1E,BED,809,BB3,7AD
+M	004B82	1881,5,676,503,70E,773,12E,C1E,518,774,77C,7AA,793,C8A,CA6,3E0,14D3,5AA,EA6,B1E,BED,809,BB3,7AD
+M	004B83	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004B8C	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004B8D	1881,5,676,503,70E,773,12E,C1E,518,774,77C,7AA,793,C8A,CA6,3E0,14D3,5AA,EA6,B1E,BED,809,BB3,7AD
+M	004B90	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004B91	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004B92	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004B93	1881,5,676,503,70E,773,12E,C1E,518,C84,5AA,425,427,42B,3F0,405,406,3F2,3EB,B1E,422,B40,3E9,A2C
+M	004B94	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004B99	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004B9C	1881,5,676,503,70E,773,12E,C1E,518,C84,5AA,425,427,42B,3F0,405,406,3F2,3EB,B1E,422,B40,3E9,A2C
+M	004B9D	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004BA0	1881,5,676,503,70E,773,12E,C1E,518,708,70A,5AA,FD3,B40,809,772,C80,B1E,BB3,70F,3E0
+M	004BA1	1881,5,676,503,70E,773,12E,C1E,518,708,70A,5AA,FD3,B40,809,772,C80,B1E,BB3,70F,3E0
+M	004BA2	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004BA3	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004BA5	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004BA6	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004BA8	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004BAB	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004BAC	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004BAD	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004BAE	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004BAF	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004BB2	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004BB3	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004BB4	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004BB9	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004BBA	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004BBC	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004BBD	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004BBE	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004BBF	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004BC0	1881,5,676,503,70E,773,12E,C1E,518,708,70A,5AA,FD3,B40,809,772,C80,B1E,BB3,70F,3E0
+M	004BC1	1881,5,676,503,70E,773,12E,C1E,518,708,70A,5AA,FD3,B40,809,772,C80,B1E,BB3,70F,3E0
+M	004BC2	1881,5,676,503,70E,773,12E,C1E,518,708,70A,5AA,FD3,B40,809,772,C80,B1E,BB3,70F,3E0
+M	004BC3	1881,5,676,503,70E,773,12E,C1E,518,C84,5AA,425,427,42B,3F0,405,406,3F2,3EB,B1E,422,B40,3E9,A2C
+M	004BC4	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004BC5	1881,5,676,503,70E,773,12E,C1E,518,708,70A,5AA,FD3,B40,809,772,C80,B1E,BB3,70F,3E0
+M	004BC6	1881,5,676,503,70E,773,12E,C1E,518,708,70A,5AA,FD3,B40,809,772,C80,B1E,BB3,70F,3E0
+M	004BC8	1881,5,676,503,70E,773,12E,C1E,518,C84,5AA,425,427,42B,3F0,405,406,3F2,3EB,B1E,422,B40,3E9,A2C
+M	004BC9	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004BCA	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004BCB	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004BCC	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004BCD	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004BCE	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004BCF	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004BD3	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004BD4	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004BD5	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004BD6	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004BD7	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004BD8	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004BD9	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004BDA	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,2DF,2F8,387,1C2,323,322,324,641,640,259,25F,325,326
+M	004BDB	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,2DF,2F8,387,1C2,323,322,324,641,640,259,25F,325,326
+M	004BDC	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,2DF,2F8,387,1C2,323,322,324,641,640,259,25F,325,326
+M	004BDD	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,2DF,2F8,387,1C2,323,322,324,641,640,259,25F,325,326
+M	004BDE	1881,5,676,503,70E,773,12E,C1E,518,16A9,16A8,16B1,886,887,888,889,16AA,16AC,16B0,16AF,16AD,16AB,FAA
+M	004BDF	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004BE2	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004BE3	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004BE4	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004BE5	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004BE6	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004BE7	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004BE8	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004BEB	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,2DF,2F8,387,1C2,323,322,324,641,640,259,25F,325,326
+M	004BED	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,2DF,2F8,387,1C2,323,322,324,641,640,259,25F,325,326
+M	004BEE	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004BF0	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004BF1	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004BF2	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004BF3	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004BF4	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004BF5	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004BF6	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004BF7	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004BF8	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004BF9	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004BFC	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004BFD	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004BFE	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004C00	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004C01	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004C02	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004C03	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004C04	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004C06	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004C07	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004C08	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004C09	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004C0B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004C0C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004C0D	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004C0E	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004C0F	1881,5,676,503,70E,773,12E,C1E,518,D,388,422,94E,1487,1488,1489,148A
+M	004C10	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004C11	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004C12	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004C13	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004C15	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004C16	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004C17	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004C18	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004C1B	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004C1C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004C1D	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	004C20	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004C21	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004C22	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004C23	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004C25	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	004C26	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	004C27	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004C28	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004C2B	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	004C2C	1881,5,676,503,70E,773,12E,C1E,518,708,70A,5AA,FD3,B40,809,772,C80,B1E,BB3,70F,3E0
+M	004C2D	1881,5,676,503,70E,773,12E,C1E,518,708,70A,5AA,FD3,B40,809,772,C80,B1E,BB3,70F,3E0
+M	004C3C	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004C3D	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004C4D	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004C4E	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004C4F	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004C50	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004C51	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004C52	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004C5B	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004C5E	1881,5,676,503,70E,773,12E,C1E,518,C84,5AA,425,427,42B,3F0,405,406,3F2,3EB,B1E,422,B40,3E9,A2C
+M	004C60	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004C61	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004C63	1881,5,676,503,70E,773,12E,C1E,518,C84,5AA,425,427,42B,3F0,405,406,3F2,3EB,B1E,422,B40,3E9,A2C
+M	004C67	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004C68	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004C6B	1881,5,676,503,70E,773,12E,C1E,518,C84,5AA,425,427,42B,3F0,405,406,3F2,3EB,B1E,422,B40,3E9,A2C
+M	004C6C	1881,5,676,503,70E,773,12E,C1E,518,C84,5AA,425,427,42B,3F0,405,406,3F2,3EB,B1E,422,B40,3E9,A2C
+M	004C6D	1881,5,676,503,70E,773,12E,C1E,518,C84,5AA,425,427,42B,3F0,405,406,3F2,3EB,B1E,422,B40,3E9,A2C
+M	004C70	1881,5,676,503,70E,773,12E,C1E,518,C84,5AA,425,427,42B,3F0,405,406,3F2,3EB,B1E,422,B40,3E9,A2C
+M	004C72	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004C77	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004C78	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004C7B	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004C7C	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004C7D	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004C81	1881,5,676,503,70E,773,12E,C1E,518,77C,774,422,C8A,C84,C94,5AA,BB3,B1E,BED,D,43D,1195,420,426
+M	004C82	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004C83	1881,5,676,503,70E,773,12E,C1E,518,77C,774,422,C8A,C84,C94,5AA,BB3,B1E,BED,D,43D,1195,420,426
+M	004C87	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004C88	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004C89	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004C8B	1881,5,676,503,70E,773,12E,C1E,518,77C,774,422,C8A,C84,C94,5AA,BB3,B1E,BED,D,43D,1195,420,426
+M	004C8C	1881,5,676,503,70E,773,12E,C1E,518,77C,774,422,C8A,C84,C94,5AA,BB3,B1E,BED,D,43D,1195,420,426
+M	004C8D	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004C8F	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004C91	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004C92	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004C93	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004C94	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004C97	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004C98	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004C99	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004C9B	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004C9C	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004C9E	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	004C9F	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	004CA0	1881,5,676,503,70E,773,12E,C1E,518,44E,44F,459,44D,44C,1D1,D,10CE,45A,45B,6B0,45C,A8E,A8D
+M	004CA1	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004CA4	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	004CA7	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,2DF,2F8,387,1C2,323,322,324,641,640,259,25F,325,326
+M	004CA8	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,2DF,2F8,387,1C2,323,322,324,641,640,259,25F,325,326
+M	004CA9	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	004CAE	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	004CAF	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004CB0	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004CB1	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004CB4	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,388,EA6,7D2,F0A,6B7,6AE,6BE,6BF,6BD,1069,106A,5F3
+M	004CB7	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004CB8	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004CB9	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,388,EA6,7D2,F0A,6B7,6AE,6BE,6BF,6BD,1069,106A,5F3
+M	004CBE	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,388,EA6,7D2,F0A,6B7,6AE,6BE,6BF,6BD,1069,106A,5F3
+M	004CD7	1881,5,676,503,70E,773,12E,C1E,518,835,836,838,83C,83D,83E,840,173E,170C,881,882,884,6CD
+M	004CD8	1881,5,676,503,70E,773,12E,C1E,518,835,836,838,83C,83D,83E,840,173E,170C,881,882,884,6CD
+M	004CD9	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004CE0	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004CE1	1881,5,676,503,70E,773,12E,C1E,518,14BE,14BF,14C0,14C1,14C2,14C3,388,FD3,643,640,675,EA6,2DE,1C2,259
+M	004CE2	1881,5,676,503,70E,773,12E,C1E,518,14BE,14BF,14C0,14C1,14C2,14C3,388,FD3,643,640,675,EA6,2DE,1C2,259
+M	004CE3	1881,5,676,503,70E,773,12E,C1E,518,14BE,14BF,14C0,14C1,14C2,14C3,388,FD3,643,640,675,EA6,2DE,1C2,259
+M	004CE4	1881,5,676,503,70E,773,12E,C1E,518,388,2DE,322,641,640,645,1C9,1C8,260,261,25F,262,25D,1C5,1CA
+M	004CE6	1881,5,676,503,70E,773,12E,C1E,518,14BE,14BF,14C0,14C1,14C2,14C3,388,FD3,643,640,675,EA6,2DE,1C2,259
+M	004CE7	1881,5,676,503,70E,773,12E,C1E,518,14BE,14BF,14C0,14C1,14C2,14C3,388,FD3,643,640,675,EA6,2DE,1C2,259
+M	004CE8	1881,5,676,503,70E,773,12E,C1E,518,14BE,14BF,14C0,14C1,14C2,14C3,388,FD3,643,640,675,EA6,2DE,1C2,259
+M	004CF0	1881,5,676,503,70E,773,12E,C1E,518,14BE,14BF,14C0,14C1,14C2,14C3,388,FD3,643,640,675,EA6,2DE,1C2,259
+M	004CF1	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004CF2	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004CF3	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004CF6	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004D00	1881,5,676,503,70E,773,12E,C1E,518,C84,5AA,425,427,42B,3F0,405,406,3F2,3EB,B1E,422,B40,3E9,A2C
+M	004D01	1881,5,676,503,70E,773,12E,C1E,518,C84,5AA,425,427,42B,3F0,405,406,3F2,3EB,B1E,422,B40,3E9,A2C
+M	004D02	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004D03	1881,5,676,503,70E,773,12E,C1E,518,C84,5AA,425,427,42B,3F0,405,406,3F2,3EB,B1E,422,B40,3E9,A2C
+M	004D08	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004D10	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004D11	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004D12	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004D13	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004D16	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004D17	1881,5,676,503,70E,773,12E,C1E,518,113C,1135,1145,1143,118F,1193,5AA,117B,1140,115C,B1E,809,BB3,1205
+M	004D18	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004D20	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004D21	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004D22	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004D2A	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004D2B	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004D2C	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004D2D	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004D32	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004D33	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004D35	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004D36	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004D37	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004D3A	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004D3B	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004D3C	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004D3D	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004D40	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004D41	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004D42	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004D43	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004D44	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004D4A	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004D4C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004D4D	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004D51	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004D52	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004D57	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004D58	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004D5C	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004D5D	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004D5F	1881,5,676,503,70E,773,12E,C1E,518,843,845,846,175A,1758,847,848,849,84A,170E,170D,872,873
+M	004D62	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004D64	1881,5,676,503,70E,773,12E,C1E,518,843,868,869,176C,86A,86B,178D,86C,1767,86D,86E,1764,86F,176D,178E
+M	004D66	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004D69	1881,5,676,503,70E,773,12E,C1E,518,162,161,163,15F,160,843,845,1758,848,84A,870,871,170D,872,873
+M	004D6C	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004D6D	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004D6E	1881,5,676,503,70E,773,12E,C1E,518,15E3,15E6,15E2,83A,83B,843,845,846,1710,879,1711,87A,87B,1712,171A
+M	004D6F	1881,5,676,503,70E,773,12E,C1E,518,843,845,846,864,865,866,1762,1763,867,87D,87E,5AA
+M	004D70	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004D71	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004D72	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004D76	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004D80	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004D82	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004D83	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004D84	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004D86	1881,5,676,503,70E,773,12E,C1E,518,1141,113D,1142,113F,112F,115C,11A3,11A2,1161,1197,1198,1171,1199,FD3,1162
+M	004D87	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004D88	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004D8C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004D8D	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004D8F	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004D90	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004D91	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004D95	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004D96	1881,5,676,503,70E,773,12E,C1E,518,77C,774,422,C8A,C84,C94,5AA,BB3,B1E,BED,D,43D,1195,420,426
+M	004D97	1881,5,676,503,70E,773,12E,C1E,518,77C,774,422,C8A,C84,C94,5AA,BB3,B1E,BED,D,43D,1195,420,426
+M	004D99	1881,5,676,503,70E,773,12E,C1E,518,C84,5AA,425,427,42B,3F0,405,406,3F2,3EB,B1E,422,B40,3E9,A2C
+M	004D9C	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004D9D	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004DA0	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004DA1	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004DA2	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004DA7	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,B1E,809,BB3,BC1,BBA
+M	004DA9	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004DAC	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004DAD	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004DAE	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004DAF	1881,5,676,503,70E,773,12E,C1E,518,420,C84,5AA,425,429,3EF,B1E,422,3F1,41C,41F,D,3E9,3EA,A2C
+M	004DB1	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	004DB2	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	004DB3	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	004DB4	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004DB5	1881,5,676,503,70E,773,12E,C1E,518,D,77C,D48,BED,C0A,BB3,809,B1E,1195,5AA,1F4,1F6,C0D,C0E,C0F
+M	004DB6	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004DB7	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004DBC	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004DBD	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004DBF	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004DC0	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004DC2	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004DC3	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004DC5	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004DDC	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004DDD	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004DE4	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004DEC	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004DED	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004DEE	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	004DF0	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004DF1	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004DF2	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004DF3	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004DF7	1881,5,676,503,70E,773,12E,C1E,518,835,836,838,83C,83D,83E,840,173E,170C,881,882,884,6CD
+M	004DF9	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004DFB	1881,5,676,503,70E,773,12E,C1E,518,774,76F,FD3,388,422,423,AF8,5AA,B40,C8A,708
+M	004DFC	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004DFD	1881,5,676,503,70E,773,12E,C1E,518,5F0,D,161,774,77C,388,BED,1B9,1AF,420,422,51A,1AE,EA6
+M	004DFE	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004DFF	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004E04	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004E09	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004E0E	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004E0F	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004E14	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004E19	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004E1E	1881,5,676,503,70E,773,12E,C1E,518,D,161,FD3,77C,422,5AA,BED,BB3,B1E,B2B,B23,805,809,804
+M	004E1F	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A
+M	00CD87	1881,5,676,503,70E,773,12E,C1E,518,D,161,774,77C,BED,BB3,809,B1E,420,422,A2C,5AA,388,EA6,51A

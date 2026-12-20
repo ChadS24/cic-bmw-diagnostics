@@ -3,6 +3,7 @@
  *   <dir>/catalog/dtc/<SGBD>.txt  CODE6HEX<TAB>text (German for now) */
 #ifndef BD_CATALOG_H
 #define BD_CATALOG_H
+#include "detail.h"
 typedef struct {
     char series[6], proto, var[5], sgbd[16], group[12], name[56];
     unsigned addr, diag;       /* diag: KWP 16-bit index, UDS 24-bit index */
@@ -22,6 +23,9 @@ unsigned bd_catalog_addresses(const BdCatalog *c, char proto, const char *allowe
                               unsigned *out, unsigned max);
 /* Fault text for sgbd/code; 0 found, -1 unknown. */
 int bd_catalog_text(const BdCatalog *c, const char *sgbd, unsigned long code, char *out, unsigned cap);
+/* Extended-data layout and environment list for one fault (KWP). 0 found,
+ * -1 when the SGBD has no verified detail file or the fault has no entry. */
+int bd_catalog_detail(const BdCatalog *c, const char *sgbd, unsigned long code, BdDetail *d);
 /* Series list helpers: `list` is "E90\0E91\0\0". */
 int bd_series_has(const char *list, const char *series);
 #endif

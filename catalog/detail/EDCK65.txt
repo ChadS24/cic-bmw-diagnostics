@@ -1,0 +1,57 @@
+P	0	1	2	4
+U	1	2	0	0.1	1	0	km/h	CAN-Fahrzeuggeschwindigkeit
+U	2	2	1	0.1	1	0	Grad	CAN-Lenkwinkel
+U	3	2	1	0.1	1	0	Grad C	Aussentemperatur
+U	4	2	0	6.141	1000	0	Volt	Versorgungsspannung Beschl.-Sensoren
+U	5	2	0	17.37	1000	0	Volt	Spannung Klemme EDC
+U	6	2	0	17.37	1000	0	Volt	Spannung Klemme 30
+U	8	2	0	0.1	1	0	km/h	analog Radgeschwindigkeit links
+U	9	2	0	0.1	1	0	km/h	analog Radgeschwindigkeit rechts
+U	A	2	0	0.1	1	0	km/h	CAN-Radgeschwindigkeit links
+U	B	2	0	0.1	1	0	km/h	CAN-Radgeschwindigkeit rechts
+U	C	2	0	4.888	1000	0	Volt	Beschl.-Sensor vorne links
+U	D	2	0	4.888	1000	0	Volt	Beschl.-Sensor vorne rechts
+U	E	2	0	4.888	1000	0	Volt	Beschl.-Sensor hinten rechts
+U	F	2	1	0.1	1	0	Grad	Lenkwinkel-Korrekturwert
+U	2A	2	0	1	1	0	1	Datensatzdatum ab STV19
+U	2B	2	0	1	1	0	1	Datensatzuhrzeit ab STV19
+U	35	2	0	4.888	1000	0	Ampere	Ventilstrom vorne
+U	36	2	0	4.888	1000	0	Ampere	Ventilstrom hinten
+U	40	2	0	1	1	0	1	leer
+M	005FCC	4,C
+M	005FCD	4,C
+M	005FCE	4,C
+M	005FD0	4,D
+M	005FD1	4,D
+M	005FD2	4,D
+M	005FD4	4,E
+M	005FD5	4,E
+M	005FD6	4,E
+M	005FD8	4,3
+M	005FE1	2,F
+M	005FE2	6,3
+M	005FE4	3,35
+M	005FE5	3,36
+M	005FE6	3,1
+M	005FE7	3,1
+M	005FE8	3,5
+M	005FE9	3,5
+M	005FF0	6
+M	005FF1	1,8
+M	005FF2	1,9
+M	005FF3	1,A
+M	005FF4	1,B
+M	005FF5	6
+M	005FF6	6
+M	005FF7	6
+M	005FF8	6
+M	005FF9	2A,2B
+M	005FFA	4,5
+M	005FFB	5,6
+M	005FFC	6,5
+M	005FFD	5,6
+M	005FFE	5,6
+M	005FFF	6
+M	006004	40,40
+M	00600A	6,3
+M	00D747	6,3

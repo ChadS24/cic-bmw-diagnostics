@@ -7,7 +7,8 @@
 enum { P_MAIN, P_ECU, P_FAULT, P_CONFIRM };
 enum { A_NONE, A_SCAN, A_CLEARALL, A_ECU, A_BACK, A_READ, A_CLEARECU, A_FAULT,
        A_NEXT, A_PREV, A_CONFIRM, A_CANCEL };
-enum { J_NONE, J_SCAN, J_READ, J_CLEAR };
+enum { J_NONE, J_SCAN, J_READ, J_CLEAR, J_DETAIL };
+enum { D_NONE, D_LOADING, D_OK, D_NA, D_ERR };
 
 struct BdApp {
     BdConfig cfg;
@@ -23,6 +24,9 @@ struct BdApp {
     BdEcu ecu[BD_MAX_ECU];
     unsigned char act[BD_ROWS_MAX];
     int arg[BD_ROWS_MAX];
+    int dstate;                     /* extended data of the open fault */
+    unsigned dn;
+    char dl[BD_DETAIL_UW + 4][BD_ROW_MAX];
 };
 
 #define T(a, es, en) ((a)->spanish ? (es) : (en))
@@ -85,14 +89,21 @@ static unsigned total_dtc(const BdApp *a)
 
 /* ---- rows ---------------------------------------------------------------- */
 
+/* KWP status (BMW): bit6 present, bit5 stored, bit7 warning lamp.
+ * UDS (ISO 14229): bit0 testFailed = present, bit3 confirmed. */
+static int dtc_present(char proto, unsigned st) { return proto == 'U' ? (int)BD_UDS_FAILED(st) : (int)((st >> 6) & 1u); }
+static int dtc_lamp(char proto, unsigned st) { return proto == 'U' ? (int)BD_UDS_LAMP(st) : (int)((st >> 7) & 1u); }
+
+static const char *state_word(BdApp *a, char proto, unsigned st)
+{
+    if (dtc_present(proto, st)) return T(a, "Presente", "Present");
+    return T(a, "Almacenada", "Stored");
+}
+
 static void fault_label(BdApp *a, const BdEcu *e, const BdDtc *d, char *out, unsigned cap)
 {
-    char text[100] = "";
-    char mark = e->proto == 'U' && BD_UDS_FAILED(d->status) ? '!' : ' ';
-    if (!e->def || bd_catalog_text(&a->cat, e->def->sgbd, d->code, text, sizeof text))
-        cpy(text, sizeof text, T(a, "(sin descripci\xc3\xb3n)", "(no description)"));
-    if (e->proto == 'U') snprintf(out, cap, "%c%06lX %s", mark, d->code, text);
-    else snprintf(out, cap, "%c%04lX %s", mark, d->code, text);
+    snprintf(out, cap, e->proto == 'U' ? "%06lX  %s%s" : "%04lX  %s%s", d->code,
+             state_word(a, e->proto, d->status), dtc_lamp(e->proto, d->status) ? "  MIL" : "");
 }
 
 static void rows_main(BdApp *a, Out *o)
@@ -150,15 +161,16 @@ static void rows_fault(BdApp *a, Out *o)
     const BdEcu *e = &a->ecu[a->ecu_sel];
     const BdDtc *d = &e->dtc[a->fault_sel];
     char text[200] = "", b[120];
-    unsigned len, cut;
+    unsigned len, cut, i;
+    int first, last;
     put(o, A_BACK, 0, T(a, "\xe2\x80\xb9 Atr\xc3\xa1s", "\xe2\x80\xb9 Back"));
-    if (e->proto == 'U') snprintf(b, sizeof b, T(a, "C\xc3\xb3" "digo: %06lX", "Code: %06lX"), d->code);
-    else snprintf(b, sizeof b, T(a, "C\xc3\xb3" "digo: %04lX", "Code: %04lX"), d->code);
+    snprintf(b, sizeof b, e->proto == 'U' ? "%06lX  %s%s" : "%04lX  %s%s", d->code,
+             state_word(a, e->proto, d->status), dtc_lamp(e->proto, d->status) ? "  MIL" : "");
     put(o, A_NONE, 0, b);
     if (!e->def || bd_catalog_text(&a->cat, e->def->sgbd, d->code, text, sizeof text))
         cpy(text, sizeof text, T(a, "(sin descripci\xc3\xb3n)", "(no description)"));
     len = (unsigned)strlen(text);
-    for (cut = 0; cut < len && o->n < o->max - 4; ) {
+    for (cut = 0; cut < len && o->n < 5; ) {
         unsigned take = len - cut > 58u ? 58u : len - cut;
         char part[64];
         if (take == 58u) {                         /* break on a space when possible */
@@ -172,16 +184,21 @@ static void rows_fault(BdApp *a, Out *o)
         cut += take;
         while (text[cut] == ' ') cut++;
     }
-    snprintf(b, sizeof b, T(a, "Estado: %02X", "Status: %02X"), d->status);
-    if (e->proto == 'U') {
-        char s[96];
-        snprintf(s, sizeof s, "%s%s%s", BD_UDS_FAILED(d->status) ? T(a, " presente", " active") : T(a, " almacenada", " stored"),
-                 BD_UDS_CONFIRMED(d->status) ? T(a, ", confirmada", ", confirmed") : "",
-                 BD_UDS_LAMP(d->status) ? T(a, ", testigo", ", lamp") : "");
-        strncat(b, s, sizeof b - strlen(b) - 1u);
-    }
+    snprintf(b, sizeof b, T(a, "Estado: %02X (%s)", "Status: %02X (%s)"), d->status,
+             e->proto == 'U' ? (BD_UDS_CONFIRMED(d->status) ? T(a, "confirmada", "confirmed") : T(a, "no confirmada", "unconfirmed"))
+                             : ((d->status >> 5) & 1u ? T(a, "guardada", "saved") : T(a, "no guardada", "not saved")));
     put(o, A_NONE, 0, b);
-    put(o, A_NONE, 0, T(a, "Contexto: pendiente de lectura ampliada", "Context: extended read pending"));
+    if (a->dstate == D_LOADING) put(o, A_NONE, 0, T(a, "Leyendo datos ampliados...", "Reading extended data..."));
+    else if (a->dstate == D_NA) put(o, A_NONE, 0, e->proto == 'U' ? T(a, "Datos ampliados UDS: pendiente", "UDS extended data: pending")
+                                                                  : T(a, "Datos ampliados: formato sin verificar", "Extended data: format not verified"));
+    else if (a->dstate == D_ERR) put(o, A_NONE, 0, T(a, "Datos ampliados no disponibles", "Extended data not available"));
+    else if (a->dstate == D_OK) {
+        int room = o->max - o->n;
+        page_window(a, o, (int)a->dn, &first, &last);
+        (void)room;
+        for (i = (unsigned)first; i < (unsigned)last; i++) put(o, A_NONE, 0, a->dl[i]);
+        if (last < (int)a->dn) put(o, A_NEXT, last, T(a, "Siguientes \xe2\x96\xb8", "Next \xe2\x96\xb8"));
+    }
 }
 
 static void rows_confirm(BdApp *a, Out *o)
@@ -233,11 +250,16 @@ int bd_select(BdApp *a, int row)
     case A_BACK:
         a->offset = 0;
         a->page = a->page == P_FAULT ? P_ECU : P_MAIN;
+        if (a->page == P_ECU) a->dstate = D_NONE;
         break;
     case A_NEXT:
     case A_PREV: a->offset = arg; break;                /* arg = first item of the target page */
     case A_ECU: a->ecu_sel = arg; a->page = P_ECU; a->offset = 0; break;
-    case A_FAULT: a->fault_sel = arg; a->page = P_FAULT; break;
+    case A_FAULT:
+        a->fault_sel = arg; a->page = P_FAULT; a->offset = 0; a->dn = 0;
+        a->dstate = D_NONE;
+        if (!a->busy) { a->dstate = D_LOADING; start_job(a, J_DETAIL, a->ecu_sel); }
+        break;
     case A_CANCEL: a->page = a->confirm_ecu < 0 ? P_MAIN : P_ECU; break;
     case A_SCAN: if (!a->busy) start_job(a, J_SCAN, 0); break;
     case A_READ: if (!a->busy) start_job(a, J_READ, a->ecu_sel); break;
@@ -383,6 +405,51 @@ static void do_read(BdApp *a, int idx)
     save_report(a, "last.txt");
 }
 
+static void do_detail(BdApp *a, int idx)
+{
+    unsigned char resp[512], q[3] = {0x17, 0, 0};
+    unsigned rn = 0, nrc = 0, i, n = 0, addr, fault;
+    unsigned long code;
+    char proto, sgbd[20] = "";
+    BdDetail d;
+    BdDetailOut out;
+    int spanish, r, state = D_NA;
+    char lines[BD_DETAIL_UW + 4][BD_ROW_MAX];
+    pthread_mutex_lock(&a->mu);
+    proto = a->ecu[idx].proto; addr = a->ecu[idx].addr; fault = (unsigned)a->fault_sel;
+    code = a->ecu[idx].dtc[fault].code; spanish = a->spanish;
+    if (a->ecu[idx].def) cpy(sgbd, sizeof sgbd, a->ecu[idx].def->sgbd);
+    pthread_mutex_unlock(&a->mu);
+    if (proto == 'K' && sgbd[0] && bd_catalog_detail(&a->cat, sgbd, code, &d) == 0) {
+        q[1] = (unsigned char)(code >> 8); q[2] = (unsigned char)code;
+        state = D_ERR;
+        if (!a->cfg.transport.open(a->cfg.transport.ctx, 0)) {
+            r = bd_query(a, addr, q, 3, resp, &rn, &nrc, 3000u);
+            a->cfg.transport.close(a->cfg.transport.ctx);
+            if (r == 0 && resp[0] == 0x57 && rn >= 5 && ((unsigned)resp[2] << 8 | resp[3]) == (code & 0xffffu) &&
+                bd_detail_decode(resp, rn, &d, &out) == 0) {
+                char b[100];
+                if (out.has_hfk) { snprintf(b, sizeof b, spanish ? "Frecuencia: %u veces" : "Frequency: %u times", out.hfk); cpy(lines[n++], BD_ROW_MAX, b); }
+                if (out.has_km) { snprintf(b, sizeof b, spanish ? "Kilometraje: %lu km" : "Mileage: %lu km", out.km); cpy(lines[n++], BD_ROW_MAX, b); }
+                if (out.has_lz) { snprintf(b, sizeof b, spanish ? "Contador LZ: %u" : "LZ counter: %u", out.lz); cpy(lines[n++], BD_ROW_MAX, b); }
+                for (i = 0; i < out.n && n < BD_DETAIL_UW + 4; i++) {
+                    const char *unit = d.u[i].unit;
+                    if (!strcmp(unit, "-") || !strcmp(unit, "hex")) unit = "";
+                    snprintf(b, sizeof b, d.u[i].kind == 2 ? "%.36s: 0x%s %s" : "%.36s: %s %s", d.u[i].name, out.text[i], unit);
+                    cpy(lines[n++], BD_ROW_MAX, b);
+                }
+                state = D_OK;
+            }
+        }
+    }
+    pthread_mutex_lock(&a->mu);
+    if (a->page == P_FAULT && a->ecu_sel == idx && (unsigned)a->fault_sel == fault) {
+        a->dstate = state; a->dn = n;
+        for (i = 0; i < n; i++) memcpy(a->dl[i], lines[i], BD_ROW_MAX);
+    }
+    pthread_mutex_unlock(&a->mu);
+}
+
 static void do_clear(BdApp *a, int which)
 {
     unsigned i, from, to, cleared = 0, failed = 0;
@@ -435,6 +502,7 @@ static void *worker(void *arg)
         if (job == J_SCAN) do_scan(a);
         else if (job == J_READ) do_read(a, jarg);
         else if (job == J_CLEAR) do_clear(a, jarg);
+        else if (job == J_DETAIL) do_detail(a, jarg);
         pthread_mutex_lock(&a->mu);
         a->job = J_NONE; a->busy = 0; a->progress[0] = 0;
         pthread_mutex_unlock(&a->mu);

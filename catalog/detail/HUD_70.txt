@@ -1,0 +1,46 @@
+P	0	1	2	4
+U	1	1	0	1	10	0	Volt	Bordnetzspannung
+U	2	2	0	1	1	0	Stunden	Betriebsdauer
+U	3	1	2	1	1	0	Hex	LED Kette ausgefallen
+U	9	2	2	1	1	0	Hex	Node Position Register
+U	B	2	1	1	1	0	Grad C	Temperatur LED Array
+U	C	2	2	1	1	0	Hex	Anfrage ID
+U	F	1	2	1	1	0	Hex	Kein Acknowledge
+U	11	1	2	1	1	0	Hex	Signal ungultig
+U	AA	1	2	1	1	0	Hex	ohne Bedeutung
+M	00A4E8	2,B,1,AA
+M	00A4EA	2,B,1,3
+M	00A4EB	2,B,1,AA
+M	00A4EC	2,B,1,AA
+M	00A4ED	2,B,1
+M	00A4EF	2,1
+M	00A4F0	2,1
+M	00A4F1	1
+M	00A4F2	1
+M	00A4F3	1
+M	00A4F4	1
+M	00A4F5	1
+M	00A4F6	1
+M	00A4F7	1
+M	00A4F8	1
+M	00A4F9	1
+M	00A4FA	1
+M	00A4FB	1
+M	00A4FC	2,B,1,AA
+M	00A4FD	2,B,1,AA
+M	00A4FE	2,B,1,AA
+M	00A4FF	1
+M	00A500	1,F
+M	00A501	1
+M	00A502	1,11
+M	00A503	1
+M	00A504	1
+M	00A505	C
+M	00A507	1
+M	00D844	1
+M	00D847	1
+M	00D84E	1
+M	00D850	1,AA,9
+M	00D851	1
+M	00D852	1
+M	00FFFF	1

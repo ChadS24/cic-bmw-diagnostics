@@ -1,0 +1,377 @@
+P	3	4	5	7
+U	0	1	0	1	1	0	-	---
+U	3	1	0	0.3906	1	0	%	Berechnete Last (rml)
+U	5	1	0	0.0078	1	0	-	Regelfaktor Bank1 (fr_u)
+U	6	1	0	0.0078	1	0	-	Adaptionsfaktor Bank1 (fra_u)
+U	7	1	0	0.0078	1	0	-	Regelfaktor Bank2 (fr2_u)
+U	8	1	0	0.0078	1	0	-	Adaptionsfaktor Bank2 (fra_u2)
+U	A	1	0	40	1	0	/min	Motordrehzahl (nmot)
+U	B	1	0	1	1	0	km/h	Fahrzeuggeschwindigkeit (vfzg_u)
+U	11	1	0	4	1	0	kg/h	Luftmassenfluss (ml)
+U	12	1	0	0.75	1	-48	Grad C	Motortemperatur (tmot)
+U	13	1	0	0.75	1	-48	Grad C	Ansauglufttemperatur (tans)
+U	14	1	0	0.0942	1	0	V	Versorgungsspannung (ub)
+U	15	1	0	0.3922	1	0	% DK	Winkel DK bez. auf DK-Anschl. (wdkba)
+U	16	1	0	0.00522	1	-0.2	V	Sondenspannung v. Kat Bank1 (usvk)
+U	17	1	0	0.00522	1	-0.2	V	Sondenspannung h. Kat Bank1 (ushk)
+U	18	1	0	0.00522	1	-0.2	V	Sondenspannung v. Kat Bank2 (usvk2)
+U	19	1	0	0.00522	1	-0.2	V	Sondenspannung h. Kat Bank2 (ushk2)
+U	1A	1	0	0.75	1	0	%	relative Luftfuellung (rl)
+U	1B	1	0	0.0195	1	0	V	Spannung PWG Poti1 (upwg1_u)
+U	1C	1	0	0.0195	1	0	V	Spannung PWG Poti2 (upwg2_u)
+U	1D	1	0	0.0195	1	0	V	verdoppelte Spannung PWG Poti2 (upwg2d_u)
+U	1E	1	0	1	1	0	bin	skapfad
+U	1F	1	0	1	1	0	bin	eagspfad
+U	20	1	0	1	1	0	bin	mpfad
+U	21	1	0	0.3906	1	0	%	Istmoment bei M.-vergleich (mi_duf)
+U	22	1	0	1	1	0	bin	rstpfad
+U	23	1	0	0.3922	1	0	%	normierter Fahrpedalwinkel (wped)
+U	24	1	0	0.75	1	-48	Grd C	Umgebungstemperatur (tumg)
+U	25	1	0	0.75	1	-48	Grd C	Motortemp.-Ersatzwert aus Modell (tmew)
+U	26	1	0	0.0195	1	0	V	Spannung DK-Poti1 (udkp1_u)
+U	27	1	0	0.0195	1	0	V	Spannung DK-Poti2 (udkp2_u)
+U	28	1	0	0.3906	1	0	%	Sollwert DK bez. auf unteren Anschl.(wdks)
+U	29	1	0	5	1	-50	Grd C	Abgastemp. v. Kat aus Modell (tabgm)
+U	2A	1	0	5	1	-50	Grd C	Abgastemp. v. Kat aus Modell Bank2(tabgm2)
+U	2B	1	0	5	1	-50	Grd C	Kat-Temperatur aus Modell (tkatm)
+U	2C	1	0	5	1	-50	Grd C	Kat-Temperatur aus Modell Bank2(tkatm2)
+U	2D	1	0	0.0195	1	0	V	Spannung LS-Heizung v. Kat (uhsv)
+U	2E	1	0	0.0195	1	0	V	Spannung LS-Heizung v. Kat Bank2 (uhsv2)
+U	2F	1	0	0.0195	1	0	V	Spannung LS-Heizung h. Kat (uhsh)
+U	30	1	0	0.0195	1	0	V	Spannung LS-Heizung h. Kat Bank2 (uhsh2)
+U	31	1	0	64	1	0	Ohm	Innenwiderstand LS v. Kat (rinv)
+U	32	1	0	64	1	0	Ohm	Innenwiderstand LS v. Kat Bank2 (rinv2)
+U	33	1	0	64	1	0	Ohm	Innenwiderstand LS h. Kat (rinh)
+U	34	1	0	64	1	0	Ohm	Innenwiderstand LS h. Kat Bank2 (rinh2)
+U	35	1	0	5	1	0	hPa	Umgebungdruck (pu)
+U	36	1	0	0.04	1	0	s	gef Periodendauer LS v. Kat (tpsvkmf)
+U	37	1	0	0.04	1	0	s	gef Periodendauer LS v. Kat B2 (tpsvkmf2)
+U	3C	1	0	1	1	0	l	Tankfuellstand (tfst)
+U	40	1	0	0.3906	1	0	%	Ist-Moment der Fkt-ueberwachung (mi-um)
+U	43	1	0	0.3906	1	0	%	ind. Sollmoment vor Begrenzung (mizsolv)
+U	64	1	0	0.3922	1	0	%	Winkel DK in Notluftpunkt (wdknlp)
+U	65	1	0	0.0195	1	0	V	Spannung Dk-Poti1 unt. Anschlag (udkp1a_u)
+U	6B	1	0	0.3922	1	0	%	Tastverhaelnis E-Luefter (taml)
+U	70	1	0	1.25	1	0	km/h	vfzg2
+U	71	1	0	0.0196	1	0	V	ADC HFM (adhfm)
+U	72	1	0	0.0196	1	0	V	ADC TM (adtm)
+U	73	1	0	0.0196	1	0	V	ADC TA (adta)
+U	74	1	0	0.0196	1	0	V	ADC TKA (adtka)
+U	75	1	0	0.0196	1	0	V	ADC DSU (addsu)
+U	76	1	0	0.3921	1	0	% DK	Sollwert DK in NLP-Stellung (wdknlpr)
+U	77	1	0	0.0196	1	0	V	Integratorw. KR Testimpuls (ikrmet)
+U	78	1	0	5	1	-50	Grad C	gef. Kat-Temperatur aus Modell (tkatm)
+U	79	1	0	5	1	-50	Grad C	gef. Kat-Temperatur aus Modell B2(tkatm2)
+U	80	1	1	23.844	1	0	V/s	Integratorgradient Nulltest KR (igod)
+U	81	1	0	0.0196	1	0	V	Integratorwert KR Messanfang (ikrma)
+U	82	1	0	0.0625	1	0	-	Lambda-Sollwert (lamsons)
+U	85	1	0	0.0078	1	0	-	Mittelwert Lambdaregelfaktor (frm)
+U	8C	1	0	25.6	1	0	s	Zeit nach Start (tnse_u)
+U	8D	1	0	0.625	1	0	V	norm. Referenzpegel KR SW-Zyl0 (rkrn_u_0)
+U	8E	1	0	0.625	1	0	V	norm. Referenzpegel KR SW-Zyl1 (rkrn_u_1)
+U	8F	1	0	0.625	1	0	V	norm. Referenzpegel KR SW-Zyl2 (rkrn_u_2)
+U	90	1	0	0.625	1	0	V	norm. Referenzpegel KR SW-Zyl3 (rkrn_u_3)
+U	91	1	0	0.625	1	0	V	norm. Referenzpegel KR SW-Zyl4 (rkrn_u_4)
+U	92	1	0	0.625	1	0	V	norm. Referenzpegel KR SW-Zyl5 (rkrn_u_5)
+U	93	1	0	0.625	1	0	V	norm. Referenzpegel KR SW-Zyl6 (rkrn_u_6)
+U	94	1	0	0.625	1	0	V	norm. Referenzpegel KR SW-Zyl7 (rkrn_u_7)
+U	9D	1	1	0.000488	1	0	-	I-Anteil der stetigen LRHK (dlahi_u)
+U	9F	1	1	0.004883	1	0	V	Korrekturfak. LSU-Spannung (kusvk_u)
+U	A1	1	0	1	1	0	bin	StatusByte LSU unplausibel (lsunpstat)
+U	A2	1	0	1	1	0	bin	StatusByte LSU unplausibel B2(lsunpstat2)
+U	A3	1	0	4	1	0	kg/h	Abgasmassenfluss gefiltert (msabg)
+U	A4	1	0	4	1	0	kg/h	Abgasmassenfluss gefiltert Bank2(msabg2)
+U	A8	1	0	0.01953	1	0	V	LSU-Spannung vKat (ADC) (uulsuv_u)
+U	A9	1	0	0.01953	1	0	V	LSU-Spannung vKat Bank2 (ADC)(uulsuv2_u)
+U	AA	1	0	0.015625	1	0	-	Dynamikwert LSU-Sonde (dynlsu_u)
+U	B0	1	1	0.00195	1	0	-	Lambdaamplitude nach Filterung (lamsam_u)
+U	B2	1	0	0.0625	1	0	-	Lambda-Istwert vKat (lamsoni_u)
+U	BA	1	0	0.1	1	10.6	V	Generatorspannung (ugen)
+U	BB	1	0	0.39215	1	0	%	vom Generator empf. Lastsignal (dffgen)
+U	BE	1	0	1536	1	0	-	Betriebsstundenzaehler (top_u)
+U	BF	1	0	5	1	-50	Grd C	Abgastemperatur Kat. aus Modell (tikatm)
+U	C0	1	0	5	1	-50	Grd C	Abgastemperatur Kat. aus Modell B2(tikatm2)
+U	C1	1	0	0.0625	1	0	-	Lambdasondenistwert korr.(lamzak)
+U	C2	1	0	0.0625	1	0	-	Lambdasondenistwert korr. Bank2(lamzak2)
+U	C3	1	0	0.390625	1	0	%	VVT-Sollwert (vvt_sw)
+U	C4	1	0	0.390625	1	0	%	VVT-Sollwert Bank2(vvt_sw2)
+U	C5	1	0	0.390625	1	0	%	VVT-Istwert (vvt_iw)
+U	C6	1	0	0.390625	1	0	%	VVT-Istwert Bank2(vvt_iw2)
+U	C7	1	0	1	1	0	bin	Betriebsartenbyte VVT(B_fe)
+U	C9	1	0	1	1	0	-	Fehlerstatus SSG-Diagnose (stssgerr)
+U	CC	1	0	0.0078	1	0	-	Mittelwert Lambdaregelfaktor gefreezt (frm)
+U	CD	1	0	0.0625	1	0	-	Lambda-Sollwert gefreezt (lamsons)
+U	CE	1	0	0.015625	1	0	-	Korrekturfaktor Hohe gefreezt (fho_u)
+U	CF	1	0	0.75	1	-48	Grd C	Motorstarttemperatur gefreezt (tmst)
+U	D0	1	0	0.0078	1	0	-	Mittelwert Lambdaregelfaktor gefreezt B2(frm2)
+U	D1	1	0	0.0625	1	0	-	Lambda-Sollwert gefreezt Bank2 (lamsons2)
+U	D2	1	0	0.015625	1	0	-	Korrekturfaktor Hohe gefreezt B2(fho_u)
+U	D3	1	0	0.75	1	-48	Grd C	Motorstarttemperatur gefreezt (tmst)
+U	FF	1	0	1	1	0	-	---
+M	002712	A,12,14,B
+M	002713	12,8C,6,8
+M	002714	79,30,2C,34
+M	002715	2E,8C,14,B
+M	002716	A,12,13,14
+M	002717	A,12,13,14
+M	00271A	A1,A8,29,17
+M	00271B	2D,8C,14
+M	00271C	2B,8C,33,17
+M	00271D	2D,8C,14,B
+M	00271E	78,2F,2B,33
+M	00271F	A,29,31,36
+M	002720	A,29,31,36
+M	002721	A,2B,33,17
+M	002722	A2,A9,2A,19
+M	002723	2D,8C,14
+M	002724	2C,8C,34,19
+M	002725	A,2A,32,37
+M	002726	A,2A,32,37
+M	002727	A,2C,34,19
+M	002728	A,1A,13,3C
+M	002729	A,1A,13,3C
+M	00272A	A,1A,13,3C
+M	00272B	A,1A,13,3C
+M	00272C	A,1A,3C,5
+M	00272D	A,1A,3C,7
+M	00272E	A,1A,3C,5
+M	00272F	A,1A,3C,7
+M	002731	A,1A,12,14
+M	002732	A,1A,12,14
+M	002737	A,12,14,8C
+M	002738	A3,1A,BF,C1
+M	002739	16,5,6,3C
+M	00273A	18,7,8,3C
+M	00273D	A4,1A,C0,C2
+M	002742	A,1A,12,3C
+M	002743	A,1A,12,3C
+M	002744	A,1A,12,3C
+M	002745	A,1A,12,3C
+M	002746	A,1A,12,3C
+M	002747	A,1A,12,3C
+M	002748	A,1A,12,3C
+M	002749	A,1A,12,3C
+M	00274E	A,1A,12,3C
+M	002753	A,12,3,14
+M	002754	A,12,3,14
+M	002755	A,12,3,14
+M	002756	A,12,3,14
+M	002757	A,12,3,14
+M	002758	A,12,3,14
+M	002759	A,12,3,14
+M	00275A	A,12,3,14
+M	002760	CC,CD,CE,CF
+M	002761	D0,D1,D2,D3
+M	002762	A,11,14,5
+M	002763	A,11,14,7
+M	002764	A,12,13,14
+M	002765	A,12,13,14
+M	002769	14,13,15,64
+M	00276B	A,12,13,14
+M	00276D	A,1A,24,35
+M	00276E	A,1A,24,35
+M	002772	A,12,14,B
+M	002773	A,12,14,B
+M	002775	A,1A,20,21
+M	002776	A,12,14,B
+M	002777	A,1A,1F,1E
+M	002778	A,12,B,14
+M	002779	A,1A,1F,22
+M	00277A	A,12,B,14
+M	00277B	A,1A,1F,22
+M	00277C	A,1A,1F,22
+M	00277D	A,14,24,12
+M	00277E	A,23,1A,12
+M	00277F	A,12,24,14
+M	002780	A,12,24,14
+M	002781	A,12,24,14
+M	002782	A,12,24,14
+M	002783	A,13,15,71
+M	002785	A,15,26,27
+M	002786	A,28,24,27
+M	002787	A,28,24,26
+M	002788	A,1A,70,14
+M	002789	A,1A,B,8C
+M	00278A	12,13,24,14
+M	00278B	25,13,A,72
+M	00278C	A,12,24,73
+M	00278D	A,12,24,74
+M	00278E	A,1A,12,14
+M	00278F	A,1A,14,B
+M	002790	A,12,13,14
+M	002791	14,26,64,76
+M	002792	14,13,15,28
+M	002793	14,13,15,28
+M	002794	14,12,15,28
+M	002795	14,13,15,64
+M	002796	14,13,26,65
+M	002797	14,13,26,65
+M	002798	14,13,64,76
+M	002799	A,14,13,23
+M	00279A	A,14,13,23
+M	00279B	A,12,13,74
+M	00279C	A,12,13,14
+M	00279D	A,12,14,6B
+M	00279E	A,12,14,B
+M	00279F	A,12,14,6B
+M	0027A0	A,12,14,B
+M	0027A4	A,12,14,8C
+M	0027A6	A,12,14,5
+M	0027A7	A,12,14,7
+M	0027A8	A,12,14,5
+M	0027A9	A,12,14,7
+M	0027AA	A,12,14,7
+M	0027AB	A,12,14,5
+M	0027AC	A,12,14,7
+M	0027AD	A,12,14,5
+M	0027B3	11,15,13,35
+M	0027B4	A,B,24,75
+M	0027B5	A,12,14,B
+M	0027B6	A,12,14,B
+M	0027B7	A,12,14,B
+M	0027B8	A,1A,12,C7
+M	0027BB	A,1A,12,14
+M	0027BC	A,1A,12,14
+M	0027BD	A,12,14,B
+M	0027BE	A,12,14,B
+M	0027BF	A,12,24,14
+M	0027C0	A,12,24,14
+M	0027C1	A,12,24,14
+M	0027C2	A,12,14,B
+M	0027C3	A,14,12,13
+M	0027C8	0,0,0,0
+M	0027CA	A,12,14,B
+M	0027CB	3C,35,24,14
+M	0027CC	3C,35,24,14
+M	0027CE	A,1A,43,40
+M	0027CD	3C,35,24,14
+M	0027D5	A,1A,14,15
+M	0027D9	A,14,24,B
+M	0027DA	14,BA,A,BB
+M	0027DC	A,12,14,8C
+M	0027E1	1B,1C,23,1F
+M	0027E2	A,1A,8D,94
+M	0027E3	A,1A,92,8F
+M	0027E4	A,1A,8E,91
+M	0027E5	A,1A,93,90
+M	0027E6	A,1A,14,80
+M	0027E7	A,1A,14,81
+M	0027E8	A,1A,77,81
+M	0027E9	A,1A,14,80
+M	0027EA	A,1A,14,8C
+M	0027EB	A,1A,14,8C
+M	0027EC	A,1A,14,8C
+M	0027ED	A,1A,14,8C
+M	0027EE	A,1A,14,8C
+M	0027EF	A,1A,14,8C
+M	0027F0	A,1A,14,B
+M	0027F1	A,1A,14,B
+M	0027F2	A,3C,14,B
+M	0027F3	A,1A,14,8C
+M	0027F5	A,1A,14,8C
+M	0027F6	A,23,1B,1D
+M	0027F7	A,23,1B,1D
+M	0027F8	A,23,1B,1D
+M	0027F9	A,12,14,B
+M	0027FA	A,14,12,8C
+M	0027FB	A,12,14,B
+M	0027FD	A,1A,14,B
+M	0027FE	A,1A,14,81
+M	0027FF	A,1A,77,81
+M	00280A	A,12,1A,FF
+M	002812	A,12,13,14
+M	002813	14,13,A,12
+M	002814	14,13,A,12
+M	002815	14,13,A,12
+M	002816	A,15,1F,23
+M	002818	9D,A8,17,85
+M	00281D	FF,FF,FF,FF
+M	00281E	A,12,13,23
+M	00281F	9D,A8,17,85
+M	002820	12,A,13,23
+M	002821	18,A,13,23
+M	002822	A,12,13,14
+M	002823	2D,A8,29,B
+M	002824	2E,A9,2A,B
+M	002825	82,B2,2B,17
+M	002827	82,A8,29,3C
+M	002828	A,1A,14,8C
+M	002829	A,1A,14,8C
+M	00282A	A,1A,14,8C
+M	00282B	A,1A,14,8C
+M	00282C	A,1A,14,8C
+M	00282D	82,A8,29,3C
+M	00282E	A,23,1B,1D
+M	002830	82,B2,2B,17
+M	002832	9D,A8,17,85
+M	002833	9F,8C,14,A8
+M	002834	A8,82,29,9F
+M	002835	14,2D,A8,9F
+M	002836	AA,B0,A8,85
+M	00283A	A,14,12,3C
+M	00283E	A,12,14,B
+M	00283F	A,12,1A,8C
+M	002841	A,12,14,B
+M	002843	9D,A8,17,85
+M	002844	9F,8C,14,A8
+M	002849	A8,82,29,9F
+M	00284A	14,2D,A8,9F
+M	00284C	AA,B0,A8,85
+M	00284F	A,1A,70,14
+M	002850	A,14,12,C5
+M	002851	A,14,12,C6
+M	002852	A,14,12,C5
+M	002853	A,14,12,C6
+M	002854	A,14,12,C3
+M	002855	A,14,12,C4
+M	002856	A,14,12,24
+M	002857	A,14,12,24
+M	002858	A,14,12,24
+M	002859	A,14,12,24
+M	00285A	A,14,12,C5
+M	00285B	A,14,12,C6
+M	00285C	A,14,12,8C
+M	00285D	A,14,12,8C
+M	00285E	A,14,12,24
+M	00285F	A,14,12,24
+M	002860	A,14,12,C5
+M	002861	A,14,12,C6
+M	002862	A,14,12,24
+M	002863	A,14,12,24
+M	002864	FF,FF,FF,FF
+M	002865	A,14,12,C5
+M	002866	A,14,12,BE
+M	002867	A,8C,12,C5
+M	002868	A,8C,12,C6
+M	00287C	A,14,12,35
+M	002880	A,14,1A,29
+M	002889	14,BE,12,24
+M	0028C8	A,14,12,8C
+M	0028C9	A,14,12,8C
+M	0028D2	A,14,12,35
+M	0028D3	A,14,35,75
+M	0028D4	A,12,14,B
+M	0028D5	A,12,14,B
+M	0028D6	14,A,8C,FF
+M	0028D7	A,14,13,BB
+M	0028D8	A,14,12,0
+M	0028DB	12,BE,A,1A
+M	0028DC	0,0,0,0
+M	002908	0,0,0,0
+M	002909	0,0,0,0
+M	00292B	A8,82,29,8C
+M	00292C	A8,82,29,8C
+M	00292D	A8,82,29,9F
+M	00292E	A8,82,29,9F
+M	002930	14,A8,82,9F
+M	002931	14,A8,82,9F
+M	00297D	B,23,A,C9
+M	002981	A,3,3,3
+M	00299B	A,14
+M	00299C	A,14
+M	00299D	A,14
+M	0029A8	0,0,0,0
+M	0029AE	0,0,0,0
+M	00CD87	A,14,13,B
+M	00CD8B	A,14,13,B
+M	00CDA1	0,0,0,0

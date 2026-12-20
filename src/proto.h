@@ -3,6 +3,7 @@
  * (EdiabasLib IDENT_FUNKTIONAL) notes live in docs/protocol.md. */
 #ifndef BD_PROTO_H
 #define BD_PROTO_H
+#include "detail.h"
 #define BD_MAX_DTC 64u
 
 typedef struct { unsigned long code; unsigned status; } BdDtc;
