@@ -111,7 +111,7 @@ static void rows_main(BdApp *a, Out *o)
     unsigned i;
     int first, last;
     if (a->busy) put(o, A_NONE, 0, a->progress);
-    else put(o, A_SCAN, 0, T(a, "Iniciar diagnosis completa", "Start full diagnosis"));
+    else put(o, A_SCAN, 0, T(a, "Diagnosis autom\xc3\xa1tica", "Automatic diagnosis"));
     put(o, A_CLEARALL, 0, T(a, "Borrar todas las aver\xc3\xad" "as", "Clear all faults"));
     if (a->n) {
         char b[64];
@@ -232,6 +232,16 @@ int bd_rows(BdApp *a, char rows[][BD_ROW_MAX], int max)
     return o.n;
 }
 
+/* Use the actual first row from the last render, even during a refresh. */
+int bd_has_back(BdApp *a)
+{
+    int present;
+    pthread_mutex_lock(&a->mu);
+    present = a->act[0] == A_BACK || a->act[0] == A_CANCEL;
+    pthread_mutex_unlock(&a->mu);
+    return present;
+}
+
 /* ---- select -------------------------------------------------------------- */
 
 static void start_job(BdApp *a, int job, int arg)
@@ -343,6 +353,53 @@ static void save_report(BdApp *a, const char *name)
     fclose(f);
 }
 
+/* CAS.PRG STATUS_FAHRGESTELLNUMMER. Keep the VIN local to this call. */
+static int vehicle_series(BdApp *a, char series[4])
+{
+    static const unsigned char req[] = {0x22, 0x10, 0x10};
+    unsigned char r[512];
+    unsigned n = 0, nrc, i;
+    char path[360], line[32];
+    FILE *fp;
+    int rc = bd_query(a, 0x40, req, 3, r, &n, &nrc, 500);
+    if (rc < 0) return -1;
+    if (rc || n != 20 || memcmp(r, "\x62\x10\x10", 3)) return 0;
+    for (i = 3; i < n; ++i)
+        if (!r[i] || !strchr("0123456789ABCDEFGHJKLMNPRSTUVWXYZ", r[i])) return 0;
+    snprintf(path, sizeof path, "%s/catalog/types.txt", a->cat.dir);
+    fp = fopen(path, "r");
+    if (!fp) return 0;
+    while (fgets(line, sizeof line, fp)) {
+        if (strlen(line) >= 8 && !memcmp(line, r + 6, 4) && line[4] == ' ' && line[5] == 'E') {
+            memcpy(series, line + 5, 3);
+            break;
+        }
+    }
+    fclose(fp);
+    return 0;
+}
+
+/* Intersect responders with the original physical address lists. Never
+ * allow a functional destination into the individual fault/clear paths. */
+static int discover_vehicle(BdApp *a, unsigned addr[2][160], unsigned na[2], char series[4])
+{
+    unsigned char seen[2][256] = {{0}};
+    unsigned p, i, count[2] = {0, 0};
+    BdTransport *t = &a->cfg.transport;
+    if (vehicle_series(a, series) < 0 || t->discover(t->ctx, 'K', seen[0]) < 0 ||
+        (!series[0] && t->discover(t->ctx, 'U', seen[1]) < 0)) return -1;
+    for (p = 0; p < 2; ++p)
+        for (i = 0; i < na[p]; ++i) {
+            unsigned id = addr[p][i];
+            if (id < 256 && id != 0xdf && id != 0xef && seen[p][id])
+                addr[p][count[p]++] = id;
+        }
+    /* Reject sparse replies and a missing CAS after a successful CAS read. */
+    if (count[0] + count[1] < 3 || (series[0] && !seen[0][0x40])) return 0;
+    na[0] = count[0]; na[1] = count[1];
+    return 1;
+}
+
 static void do_scan(BdApp *a)
 {
     unsigned addrs[2][160], na[2], i, p, step = 0, steps;
@@ -357,6 +414,29 @@ static void do_scan(BdApp *a)
         return;
     }
     for (p = 0; p < 2; p++) na[p] = bd_catalog_addresses(&a->cat, kinds[p], NULL, addrs[p], 160u);
+    if (a->cfg.transport.discover) {
+        char series[4] = {0};
+        int fast;
+        set_progress(a, T(a, "Identificando el coche", "Identifying vehicle"));
+        fast = discover_vehicle(a, addrs, na, series);
+        if (fast < 0) {
+            BdTransport *t = &a->cfg.transport;
+            t->close(t->ctx);
+            if (t->open(t->ctx, 0)) {
+                pthread_mutex_lock(&a->mu);
+                cpy(a->msg, sizeof a->msg, T(a, "Error de transporte", "Transport error"));
+                pthread_mutex_unlock(&a->mu);
+                return;
+            }
+        }
+        if (fast <= 0)
+            for (p = 0; p < 2; p++) na[p] = bd_catalog_addresses(&a->cat, kinds[p], NULL, addrs[p], 160u);
+        pthread_mutex_lock(&a->mu);
+        snprintf(a->msg, sizeof a->msg, "%s%s%s", series, series[0] ? " - " : "",
+                 fast > 0 ? T(a, "Unidades detectadas", "Detected units")
+                          : T(a, "Barrido completo", "Full scan"));
+        pthread_mutex_unlock(&a->mu);
+    }
     steps = na[0] + na[1];
     for (p = 0; p < 2 && !quit; p++) {
         for (i = 0; i < na[p] && !quit; i++) {

@@ -18,6 +18,8 @@ typedef struct BdTransport {
                  unsigned char *resp, unsigned *rn, unsigned *nrc, unsigned timeout_ms);
     void (*close)(void *ctx);
     void *ctx;
+    /* Mark physical sources of valid functional identification replies. */
+    int (*discover)(void *ctx, char proto, unsigned char seen[256]);
 } BdTransport;
 
 typedef struct {
@@ -43,6 +45,7 @@ void bd_destroy(BdApp *a);               /* joins the worker */
 void bd_language(BdApp *a, int spanish);
 int bd_rows(BdApp *a, char rows[][BD_ROW_MAX], int max);
 /* Returns 1 when the module should leave (never now: BACK handled by CFW). */
+int bd_has_back(BdApp *a);
 int bd_select(BdApp *a, int row);
 /* Test hooks. */
 int bd_idle(BdApp *a);

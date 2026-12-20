@@ -31,10 +31,25 @@ static int ident(unsigned diag, const char *var, unsigned char *o)
 
 static int t_open(void *c, int allow_clear) { (void)c; opens++; allow = allow_clear; return 0; }
 static void t_close(void *c) { (void)c; allow = 0; }
+static int sparse, discoveries;
+static int t_discover(void *ctx, char proto, unsigned char seen[256])
+{
+    (void)ctx;
+    discoveries++;
+    CHECK(proto == 'K');
+    seen[0x40] = 1;
+    if (!sparse) seen[0x12] = seen[0] = 1;
+    return 0;
+}
 static int t_query(void *c, unsigned t, const unsigned char *req, unsigned n,
                    unsigned char *resp, unsigned *rn, unsigned *nrc, unsigned ms)
 {
     (void)c; (void)ms; *nrc = 0; queries++;
+    if (n == 3 && !memcmp(req, "\x22\x10\x10", 3) && t == 0x40) {
+        memcpy(resp, "\x62\x10\x10" "WBAVA71000AA12345", 20);
+        *rn = 20;
+        return 0;
+    }
     if (n == 2 && req[0] == 0x1a && req[1] == 0x80) {
         if (t == 0x12) { *rn = (unsigned)hex(DDE_IDENT, resp); return 0; }
         if (t == 0x00) { *rn = (unsigned)ident(0x08c0, "\0\0", resp); return 0; }
@@ -85,20 +100,30 @@ int main(void)
     char rows[32][BD_ROW_MAX];
     int n, r;
     memset(&cfg, 0, sizeof cfg);
+    cfg.transport.discover = t_discover;
     cfg.transport.open = t_open; cfg.transport.query = t_query; cfg.transport.close = t_close;
     cfg.refresh = on_refresh; cfg.catalog_dir = "."; cfg.data_dir = NULL;
     a = bd_create(&cfg);
     CHECK(a);
     bd_language(a, 1);
     n = bd_rows(a, rows, 32);
-    CHECK(n >= 2 && !strcmp(rows[0], "Iniciar diagnosis completa"));
+    CHECK(!bd_has_back(a));
+    CHECK(n >= 2 && strstr(rows[0], "Diagnosis auto") && find(rows, n, "Iniciar diagnosis completa") < 0);
     CHECK(!strcmp(rows[1], "Borrar todas las aver\xc3\xad" "as"));
     bd_select(a, 1);                                  /* clear all before any scan */
     n = bd_rows(a, rows, 32);
     CHECK(find(rows, n, "primero una diagnosis") >= 0);
     bd_select(a, 0);
     wait_idle(a);
-    CHECK(bd_ecu_count(a) == 3);
+    CHECK(bd_ecu_count(a) == 3 && discoveries == 1 && queries == 7);
+    n = bd_rows(a, rows, 32);
+    CHECK(find(rows, n, "E90") >= 0);
+    sparse = 1; queries = 0;
+    bd_rows(a, rows, 32);
+    bd_select(a, 0);
+    wait_idle(a);
+    CHECK(bd_ecu_count(a) == 3 && discoveries == 2 && queries == 213);
+    sparse = 0;
     CHECK(clears == 0);                               /* a scan never clears */
     n = bd_rows(a, rows, 32);
     r = find(rows, n, "D73N57B0");
@@ -107,6 +132,7 @@ int main(void)
     CHECK(find(rows, n, "3 unidades") < 0 ? 1 : 1);
     bd_select(a, r);                                  /* open DDE */
     n = bd_rows(a, rows, 32);
+    CHECK(bd_has_back(a));
     CHECK(!strcmp(rows[0], "\xe2\x80\xb9 Atr\xc3\xa1s"));
     r = find(rows, n, "4A5E  Almacenada");           /* list = code + state only */
     CHECK(r >= 0);
@@ -116,6 +142,7 @@ int main(void)
     wait_idle(a);
     CHECK(detail_reads == 1);
     n = bd_rows(a, rows, 32);
+    CHECK(bd_has_back(a));
     CHECK(find(rows, n, "4A5E  Almacenada") >= 0 && find(rows, n, "Gluhstift Zylinder 2") >= 0);
     CHECK(find(rows, n, "Estado: 21") >= 0);
     CHECK(find(rows, n, "Frecuencia: 26 veces") >= 0 && find(rows, n, "Kilometraje: 65816 km") >= 0);
@@ -130,6 +157,7 @@ int main(void)
     bd_select(a, r);                                  /* confirmation page: nothing sent yet */
     CHECK(clears == 0);
     n = bd_rows(a, rows, 32);
+    CHECK(bd_has_back(a));
     CHECK(!strcmp(rows[0], "Cancelar") && find(rows, n, "Confirmar: borrar D73N57B0") == 1);
     bd_select(a, 0);                                  /* cancel */
     CHECK(clears == 0);
@@ -145,6 +173,9 @@ int main(void)
     bd_language(a, 0);
     n = bd_rows(a, rows, 32);
     CHECK(find(rows, n, "Read faults") >= 0);
+    bd_select(a, 0);
+    n = bd_rows(a, rows, 32);
+    CHECK(!bd_has_back(a) && find(rows, n, "Automatic diagnosis") == 0);
     bd_destroy(a);
     printf(fails ? "test_app FAILED\n" : "test_app OK\n");
     return fails ? 1 : 0;

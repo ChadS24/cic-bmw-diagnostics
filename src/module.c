@@ -79,6 +79,8 @@ static int mod_select(void *self, int row)
 static int32_t mod_event(void *self, uint32_t kind, uint32_t id, const void *parcel)
 {
     (void)self;
+    if (kind == CICFW_MOD_EV_BACK_POLICY)
+        return id && bd_has_back(g_app) ? CICFW_BACK_PROVIDED : 0;
     if (kind == CICFW_MOD_EV_DATA_UPDATE && id == 238u && parcel && g_host && g_host->parcel_bytes) {
         unsigned char b[16];
         int n = g_host->parcel_bytes(g_host->ctx, parcel, b, sizeof b);

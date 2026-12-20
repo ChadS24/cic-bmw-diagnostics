@@ -3,7 +3,7 @@
  *
  * Un plugin `type=native` es un .so que el runtime carga dentro de HmiMain con
  * dlopen y exporta cicfw_module_query. El módulo:
- *   - publica las filas de su página en la lista Apps (el runtime añade "« Volver");
+ *   - publica las filas de su página en la lista Apps (en acceso directo se sale con BACK del iDrive);
  *   - recibe la fila elegida;
  *   - puede entrar/salir de la pantalla completa reservada (terminalUI 20) y recibe
  *     las teclas del iDrive (raAction 112) y demás eventos reservados mientras tanto;
@@ -40,6 +40,12 @@ extern "C" {
 #define CICFW_MOD_EV_DATA_UPDATE 2u /* raDataRequestModel reservado (230..243) */
 #define CICFW_MOD_EV_FOCUS       3u /* id 1: la página del módulo vuelve a mostrarse */
 #define CICFW_MOD_EV_KEY         4u /* id=key; parcel=CicFwKeyEventV1 prestado */
+/* CFW 0.8.10+. Consultado tras rows() si hay filas y CFW va a añadir Volver.
+ * id = número de filas del módulo, parcel = NULL. Devolver CICFW_BACK_PROVIDED
+ * solo si ya hay una fila Atrás/Cancelar. Un 1 genérico conserva Volver.
+ * Desde 0.8.11 la entrada directa omite la consulta y la fila adicional. */
+#define CICFW_MOD_EV_BACK_POLICY 6u
+#define CICFW_BACK_PROVIDED 0x4241434b
 #define CICFW_MOD_EV_VISIBILITY  5u /* id=0 oculto, 1 visible; parcel=NULL */
 #define CICFW_HOST_CAP_HMI_PAGE 4u
 #define CICFW_HOST_CAP_KEY        1u
@@ -133,7 +139,8 @@ typedef struct CicFwHostV1 {
  * rows:     escribe hasta max filas; devuelve cuántas (0..max).
  * select:   fila elegida (0..n-1 del último rows). CICFW_SEL_STAY o CICFW_SEL_BACK.
  * event:    eventos reservados (ver CICFW_MOD_EV_*). parcel es un bmw::Parcel
- *           prestado durante la llamada (NULL en FOCUS). Devuelve 1 si lo atiende.
+ *           prestado durante la llamada (NULL en FOCUS y BACK_POLICY). Devuelve 1 si lo atiende,
+ *           salvo BACK_POLICY que usa el valor específico indicado arriba.
  *           Puede ser NULL.
  */
 typedef struct CicFwModuleV1 {

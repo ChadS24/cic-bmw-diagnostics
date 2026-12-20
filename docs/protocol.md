@@ -14,7 +14,20 @@ E87 SGBDs such as JBBF87 serve E90 too, so the scan matches by identity and igno
 The status byte is shown raw for KWP (bit meaning still to be verified against the oracle). UDS uses
 ISO 14229 bits (failed, confirmed, lamp).
 
-Open points: functional (0xDF) broadcast scan, extended fault data (KWP `17 <code>`), response timing of
+## Automatic discovery
+
+Since 0.2.0 the plugin reads CAS 40 / 22 10 10, VIN characters 4-7 mapped
+through catalog/types.txt (unique W codes from local NCS E-series AT tables).
+E89X IDENT_FUNKTIONAL uses EF / 1A 80. For unknown series also try F01
+DF / 22 F1 50. Only physical catalog addresses with validated replies are
+rechecked individually. Below three candidates, missing known CAS or transport
+failure triggers the full scan. This cannot detect all partial replies.
+The minimum count is checked before individual identification. A transport error
+requires reopening the session. If reopening fails, the UI reports an error.
+Since 0.2.1 the complete scan is only a fallback. The chassis helps select the protocol,
+while identity matching keeps shared ECUs eligible. No VIN is persisted. Functional routing still needs vehicle validation.
+
+Open points: extended fault data (KWP `17 <code>`), response timing of
 real ECUs, fault texts in Spanish/English.
 
 ## Extended data (KWP `17 <code16>` -> `57 01 <code16> <status> <body>`)

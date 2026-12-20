@@ -1,4 +1,4 @@
-CFW 398716ad55f15853eb969bdb519d87f3d4176abf
-include/cicfw/diag.h, include/cicfw/module.h, src/diag/moip.c copied verbatim.
+CFW 398716ad55f15853eb969bdb519d87f3d4176abf: include/cicfw/diag.h and src/diag/moip.c.
+include/cicfw/module.h matches the local CFW 0.8.11 SDK (Back policy since 0.8.10).
 Clear-DTC (14 FF 00 / FF FF / FF FF FF) is always allowed by the library; the
 confirmation gate lives in src/app.c. Update by copying again and rebuilding.

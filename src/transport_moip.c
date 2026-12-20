@@ -57,7 +57,30 @@ static void t_close(void *ctx)
     g_open = 0;
 }
 
+static int discover(void *ctx, char proto, unsigned char seen[256])
+{
+    static CicFwDiagFrame frames[128]; /* single worker, keep off SH4 stack */
+    int i, count;
+    unsigned diag;
+    unsigned long index;
+    char var[5];
+    (void)ctx;
+    if (!g_open) return -1;
+    count = proto == 'K'
+        ? cicfw_diag_collect(&g_moip, 0xef, BD_REQ_KWP_IDENT, 2, frames, 128, 800, 400)
+        : cicfw_diag_collect(&g_moip, 0xdf, BD_REQ_UDS_IDENT, 3, frames, 128, 800, 400);
+    if (count < 0 || count == 128) return -1;
+    for (i = 0; i < count; ++i) {
+        CicFwDiagFrame *f = &frames[i];
+        if (f->source >= 256) continue;
+        if (proto == 'K' ? !bd_ident_kwp(f->bytes, f->size, &diag, var)
+                         : !bd_ident_uds(f->bytes, f->size, &index))
+            seen[f->source] = 1;
+    }
+    return 0;
+}
+
 void bd_moip_transport(BdTransport *t)
 {
-    t->open = t_open; t->query = t_query; t->close = t_close; t->ctx = NULL;
+    t->discover = discover; t->open = t_open; t->query = t_query; t->close = t_close; t->ctx = NULL;
 }
