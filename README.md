@@ -8,7 +8,7 @@ clears them, like a handheld tester. It is a CFW `native` module using the origi
 
 *In-car scan showing 17 control units and 8 faults. The photo does not identify the software version.*
 
-**Automatic discovery in 0.2.2 has been tested on the bench. Vehicle validation is pending.**
+**Automatic discovery in 0.2.4 has been tested on the bench. Vehicle validation is pending.**
 
 | Area | State |
 |---|---|
@@ -22,7 +22,7 @@ clears them, like a handheld tester. It is a CFW `native` module using the origi
 
 ## Use
 
-With BMW Diagnostics 0.2.2 and CFW 0.8.11, select **Vehicle information > BMW Diagnostics**
+With BMW Diagnostics 0.2.4 and CFW 0.8.14, select **Vehicle information > BMW Diagnostics**
 with `REMOTE_HMI` active. The installed module opens directly. A matching USB package
 offers **Install** if the entry exists but the module is missing. Without the package,
 use **Settings > CFW**. An update to a loaded module can require a restart.
@@ -37,7 +37,7 @@ use **Settings > CFW**. An update to a loaded module can require a restart.
 
 The adapter answers `CICFW_MOD_EV_BACK_POLICY` using `bd_has_back()` on the last rendered list.
 CFW 0.8.10 respects the module's Back or Cancel action. Earlier releases can show two exits.
-CFW 0.8.11 skips the query and extra exit on nonempty direct lists. This navigation still needs a vehicle test.
+CFW 0.8.14 skips the query and extra exit on nonempty direct lists. This navigation still needs a vehicle test.
 
 1. Select **Automatic diagnosis** to start a scan. Opening the plugin alone sends no diagnostic requests.
    The plugin uses the CAS VIN type key and functional identification to find candidate ECUs.

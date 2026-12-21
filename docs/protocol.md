@@ -19,8 +19,7 @@ ISO 14229 bits (failed, confirmed, lamp).
 Since 0.2.0 the plugin reads CAS 40 / 22 10 10, VIN characters 4-7 mapped
 through catalog/types.txt (unique W codes from local NCS E-series AT tables).
 E89X IDENT_FUNKTIONAL uses EF / 1A 80. For unknown series also try F01
-DF / 22 F1 50. Only physical catalog addresses with validated replies are
-rechecked individually. Below three candidates, missing known CAS or transport
+DF / 22 F1 50. The physical engine address 12 is probed directly even when absent from group replies (1500 ms). Other physical identification requests have a 500 ms timeout. Other physical addresses need a validated group reply for the fast scan. Below three candidates, missing known CAS or transport
 failure triggers the full scan. This cannot detect all partial replies.
 The minimum count is checked before individual identification. A transport error
 requires reopening the session. If reopening fails, the UI reports an error.

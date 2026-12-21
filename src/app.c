@@ -384,18 +384,28 @@ static int vehicle_series(BdApp *a, char series[4])
 static int discover_vehicle(BdApp *a, unsigned addr[2][160], unsigned na[2], char series[4])
 {
     unsigned char seen[2][256] = {{0}};
-    unsigned p, i, count[2] = {0, 0};
+    unsigned p, i, count[2] = {0, 0}, responders = 0;
     BdTransport *t = &a->cfg.transport;
     if (vehicle_series(a, series) < 0 || t->discover(t->ctx, 'K', seen[0]) < 0 ||
         (!series[0] && t->discover(t->ctx, 'U', seen[1]) < 0)) return -1;
     for (p = 0; p < 2; ++p)
         for (i = 0; i < na[p]; ++i) {
             unsigned id = addr[p][i];
-            if (id < 256 && id != 0xdf && id != 0xef && seen[p][id])
+            if (id >= 256 || id == 0xdf || id == 0xef) continue;
+            if (seen[p][id]) ++responders;
+            /* Probe the physical engine even if the group reply missed it.
+             * An extra probe must never count towards the fast scan threshold. */
+            if (seen[p][id] || (id == 0x12 && (!p || (!series[0] && !seen[0][id]))))
                 addr[p][count[p]++] = id;
         }
     /* Reject sparse replies and a missing CAS after a successful CAS read. */
-    if (count[0] + count[1] < 3 || (series[0] && !seen[0][0x40])) return 0;
+    if (a->cfg.log) {
+        char line[96];
+        snprintf(line, sizeof line, "discovery responders=%u engine12 KWP=%u UDS=%u",
+                 responders, (unsigned)seen[0][0x12], (unsigned)seen[1][0x12]);
+        a->cfg.log(a->cfg.ctx, line);
+    }
+    if (responders < 3 || (series[0] && !seen[0][0x40])) return 0;
     na[0] = count[0]; na[1] = count[1];
     return 1;
 }
@@ -451,8 +461,16 @@ static void do_scan(BdApp *a)
             snprintf(pb, sizeof pb, T(a, "Diagnosis %u/%u (%u unidades)", "Diagnosis %u/%u (%u units)"),
                      step, steps, a->n);
             set_progress(a, pb);
-            r = p == 0 ? bd_query(a, addrs[p][i], BD_REQ_KWP_IDENT, 2, resp, &rn, &nrc, 250u)
-                       : bd_query(a, addrs[p][i], BD_REQ_UDS_IDENT, 3, resp, &rn, &nrc, 250u);
+            {
+                unsigned timeout = addrs[p][i] == 0x12 ? 1500u : 500u;
+                r = bd_query(a, addrs[p][i], p ? BD_REQ_UDS_IDENT : BD_REQ_KWP_IDENT,
+                             p ? 3u : 2u, resp, &rn, &nrc, timeout);
+                if (addrs[p][i] == 0x12 && a->cfg.log) {
+                    char line[96];
+                    snprintf(line, sizeof line, "engine12 ident proto=%c rc=%d bytes=%u nrc=%02X", kinds[p], r, rn, nrc);
+                    a->cfg.log(a->cfg.ctx, line);
+                }
+            }
             if (r != 0) continue;
             ok = p == 0 ? bd_ident_kwp(resp, rn, &diag, var) == 0
                         : bd_ident_uds(resp, rn, &index) == 0;

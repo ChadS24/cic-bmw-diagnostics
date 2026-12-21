@@ -38,6 +38,7 @@ typedef struct {
     void *ctx;
     const char *data_dir;         /* reports; NULL = none */
     const char *catalog_dir;      /* contains catalog/ */
+    void (*log)(void *ctx, const char *line);
 } BdConfig;
 
 BdApp *bd_create(const BdConfig *cfg);   /* starts the worker */

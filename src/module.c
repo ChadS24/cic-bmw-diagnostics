@@ -35,6 +35,12 @@ static void on_refresh(void *ctx)
     if (h && h->refresh) h->refresh(h->ctx);
 }
 
+static void on_log(void *ctx, const char *line)
+{
+    const CicFwHostV1 *h = (const CicFwHostV1 *)ctx;
+    if (h->log) h->log(h->ctx, line);
+}
+
 static void on_sleep(unsigned ms) { (void)ms; }
 
 static int mod_init(const CicFwHostV1 *host, void **self)
@@ -47,7 +53,7 @@ static int mod_init(const CicFwHostV1 *host, void **self)
     snprintf(g_data, sizeof g_data, "%s", host->struct_size >= offsetof(CicFwHostV1, data_dir) + sizeof host->data_dir &&
              host->data_dir ? host->data_dir : g_dir);
     bd_moip_transport(&cfg.transport);
-    cfg.refresh = on_refresh; cfg.sleep_ms = on_sleep; cfg.ctx = (void *)host;
+    cfg.log = on_log; cfg.refresh = on_refresh; cfg.sleep_ms = on_sleep; cfg.ctx = (void *)host;
     cfg.data_dir = g_data; cfg.catalog_dir = g_dir;
     g_app = bd_create(&cfg);
     if (!g_app) return -1;

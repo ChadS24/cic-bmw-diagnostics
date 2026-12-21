@@ -39,6 +39,7 @@ static int t_discover(void *ctx, char proto, unsigned char seen[256])
     CHECK(proto == 'K');
     seen[0x40] = 1;
     if (!sparse) seen[0x12] = seen[0] = 1;
+    if (sparse == 2) seen[0x18] = seen[0] = 1;
     return 0;
 }
 static int t_query(void *c, unsigned t, const unsigned char *req, unsigned n,
@@ -50,8 +51,11 @@ static int t_query(void *c, unsigned t, const unsigned char *req, unsigned n,
         *rn = 20;
         return 0;
     }
+    if ((n == 2 && req[0] == 0x1a && req[1] == 0x80) ||
+        (n == 3 && req[0] == 0x22 && req[1] == 0xf1 && req[2] == 0x50))
+        CHECK(ms == (t == 0x12 ? 1500u : 500u));
     if (n == 2 && req[0] == 0x1a && req[1] == 0x80) {
-        if (t == 0x12) { *rn = (unsigned)hex(DDE_IDENT, resp); return 0; }
+        if (t == 0x12) { if (ms < 1000) return 2; *rn = (unsigned)hex(DDE_IDENT, resp); return 0; }
         if (t == 0x00) { *rn = (unsigned)ident(0x08c0, "\0\0", resp); return 0; }
         if (t == 0x40) { *rn = (unsigned)ident(0x06a0, "\0\0", resp); return 0; }
         return 2;
@@ -123,6 +127,11 @@ int main(void)
     bd_select(a, 0);
     wait_idle(a);
     CHECK(bd_ecu_count(a) == 3 && discoveries == 2 && queries == 213);
+    sparse = 2; queries = 0;
+    bd_rows(a, rows, 32);
+    bd_select(a, 0);
+    wait_idle(a);
+    CHECK(bd_ecu_count(a) == 3 && discoveries == 3 && queries == 8);
     sparse = 0;
     CHECK(clears == 0);                               /* a scan never clears */
     n = bd_rows(a, rows, 32);
