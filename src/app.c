@@ -6,7 +6,7 @@
 
 enum { P_MAIN, P_ECU, P_FAULT, P_CONFIRM };
 enum { A_NONE, A_SCAN, A_CLEARALL, A_ECU, A_BACK, A_READ, A_CLEARECU, A_FAULT,
-       A_NEXT, A_PREV, A_CONFIRM, A_CANCEL };
+       A_NEXT, A_PREV, A_CONFIRM, A_CANCEL, A_FILTER };
 enum { J_NONE, J_SCAN, J_READ, J_CLEAR, J_DETAIL };
 enum { D_NONE, D_LOADING, D_OK, D_NA, D_ERR };
 
@@ -18,6 +18,7 @@ struct BdApp {
     pthread_cond_t cv;
     pthread_t th;
     int page, ecu_sel, fault_sel, offset, confirm_ecu; /* confirm_ecu -1 = all */
+    int only_faults;                /* unit list shows only units with faults */
     int job, job_arg, busy;
     char progress[64], msg[96];
     unsigned n;
@@ -106,29 +107,49 @@ static void fault_label(BdApp *a, const BdEcu *e, const BdDtc *d, char *out, uns
              state_word(a, e->proto, d->status), dtc_lamp(e->proto, d->status) ? "  MIL" : "");
 }
 
+/* Units with faults first (most faults on top), then unreadable, then clean; stable. */
+static int rank(const BdEcu *e) { return e->state == 2 ? 1 : (e->total ? 2 : 0); }
+
 static void rows_main(BdApp *a, Out *o)
 {
-    unsigned i;
+    unsigned i, j, idx[BD_MAX_ECU], shown = 0;
     int first, last;
     if (a->busy) put(o, A_NONE, 0, a->progress);
     else put(o, A_SCAN, 0, T(a, "Diagnosis autom\xc3\xa1tica", "Automatic diagnosis"));
-    put(o, A_CLEARALL, 0, T(a, "Borrar todas las aver\xc3\xad" "as", "Clear all faults"));
     if (a->n) {
         char b[64];
-        snprintf(b, sizeof b, T(a, "\xc3\x9altima diagnosis: %u unidades, %u aver\xc3\xad" "as",
-                                   "Last diagnosis: %u units, %u faults"), a->n, total_dtc(a));
+        snprintf(b, sizeof b, T(a, "%u unidades  \xc2\xb7  %u aver\xc3\xad" "as", "%u units  \xc2\xb7  %u faults"),
+                 a->n, total_dtc(a));
         put(o, A_NONE, 0, b);
     }
     if (a->msg[0]) put(o, A_NONE, 0, a->msg);
-    page_window(a, o, (int)a->n, &first, &last);
-    for (i = (unsigned)first; i < (unsigned)last; i++) {
+    if (!a->n) return;
+    put(o, A_FILTER, 0, a->only_faults ? T(a, "Mostrar: unidades con aver\xc3\xad" "as", "Show: units with faults")
+                                       : T(a, "Mostrar: todas las unidades", "Show: all units"));
+    for (i = 0; i < a->n; i++) {
         const BdEcu *e = &a->ecu[i];
+        if (a->only_faults && !rank(e)) continue;
+        for (j = shown; j > 0; j--) {          /* insertion: rank, then fault count */
+            const BdEcu *p = &a->ecu[idx[j - 1]];
+            if (rank(p) > rank(e) || (rank(p) == rank(e) && p->total >= e->total)) break;
+            idx[j] = idx[j - 1];
+        }
+        idx[j] = i;
+        shown++;
+    }
+    if (!shown) put(o, A_NONE, 0, T(a, "Ninguna unidad con aver\xc3\xad" "as", "No unit with faults"));
+    o->max--;                                   /* room for Clear all at the end */
+    page_window(a, o, (int)shown, &first, &last);
+    for (i = (unsigned)first; i < (unsigned)last; i++) {
+        const BdEcu *e = &a->ecu[idx[i]];
         char b[BD_ROW_MAX * 2], sb[16];
         if (e->state == 2) snprintf(b, sizeof b, "(?) %s %s", ecu_short(e, sb), ecu_name(e));
         else snprintf(b, sizeof b, "(%u) %s %s", e->total, ecu_short(e, sb), ecu_name(e));
-        put(o, A_ECU, (int)i, b);
+        put(o, A_ECU, (int)idx[i], b);
     }
-    if (last < (int)a->n) put(o, A_NEXT, last, T(a, "Siguientes \xe2\x96\xb8", "Next \xe2\x96\xb8"));
+    if (last < (int)shown) put(o, A_NEXT, last, T(a, "Siguientes \xe2\x96\xb8", "Next \xe2\x96\xb8"));
+    o->max++;
+    put(o, A_CLEARALL, 0, T(a, "Borrar todas las aver\xc3\xad" "as", "Clear all faults"));
 }
 
 static void rows_ecu(BdApp *a, Out *o)
@@ -140,12 +161,16 @@ static void rows_ecu(BdApp *a, Out *o)
     put(o, A_BACK, 0, T(a, "\xe2\x80\xb9 Atr\xc3\xa1s", "\xe2\x80\xb9 Back"));
     snprintf(b, sizeof b, "%s %s", ecu_short(e, sb), ecu_name(e));
     put(o, A_NONE, 0, b);
-    put(o, A_READ, 0, T(a, "Leer aver\xc3\xad" "as", "Read faults"));
-    put(o, A_CLEARECU, 0, T(a, "Borrar aver\xc3\xad" "as de esta unidad", "Clear faults of this unit"));
     if (a->busy) put(o, A_NONE, 0, a->progress);
     else if (e->state == 0) put(o, A_NONE, 0, T(a, "Sin leer", "Not read"));
     else if (e->state == 2) put(o, A_NONE, 0, T(a, "Lectura no disponible", "Read not available"));
     else if (!e->total) put(o, A_NONE, 0, T(a, "Sin aver\xc3\xad" "as", "No faults"));
+    else {
+        snprintf(b, sizeof b, T(a, "%u aver\xc3\xad" "as  \xc2\xb7  %s %02X", "%u faults  \xc2\xb7  %s %02X"),
+                 e->total, e->proto == 'U' ? "UDS" : "KWP", e->addr);
+        put(o, A_NONE, 0, b);
+    }
+    o->max -= 2;                                /* room for the two actions at the end */
     page_window(a, o, (int)e->count, &first, &last);
     for (i = (unsigned)first; i < (unsigned)last; i++) {
         fault_label(a, e, &e->dtc[i], b, sizeof b);
@@ -154,6 +179,9 @@ static void rows_ecu(BdApp *a, Out *o)
     if (last < (int)e->count) put(o, A_NEXT, last, T(a, "Siguientes \xe2\x96\xb8", "Next \xe2\x96\xb8"));
     if (e->total > e->count && last >= (int)e->count)
         put(o, A_NONE, 0, T(a, "(lista recortada)", "(list truncated)"));
+    o->max += 2;
+    put(o, A_READ, 0, e->state == 1 ? T(a, "Leer de nuevo", "Read again") : T(a, "Leer aver\xc3\xad" "as", "Read faults"));
+    put(o, A_CLEARECU, 0, T(a, "Borrar aver\xc3\xad" "as de esta unidad", "Clear faults of this unit"));
 }
 
 static void rows_fault(BdApp *a, Out *o)
@@ -272,6 +300,7 @@ int bd_select(BdApp *a, int row)
         break;
     case A_CANCEL: a->page = a->confirm_ecu < 0 ? P_MAIN : P_ECU; break;
     case A_SCAN: if (!a->busy) start_job(a, J_SCAN, 0); break;
+    case A_FILTER: a->only_faults = !a->only_faults; a->offset = 0; break;
     case A_READ: if (!a->busy) start_job(a, J_READ, a->ecu_sel); break;
     case A_CLEARALL:
         if (a->busy) break;
@@ -379,6 +408,20 @@ static int vehicle_series(BdApp *a, char series[4])
     return 0;
 }
 
+/* Every open goes through here so a failure always leaves its cause in the log. */
+static int open_transport(BdApp *a, int allow_clear)
+{
+    BdTransport *t = &a->cfg.transport;
+    int rc = t->open(t->ctx, allow_clear);
+    const char *s = t->status ? t->status(t->ctx) : "";
+    if (a->cfg.log && (rc || s[0])) {
+        char line[440];
+        snprintf(line, sizeof line, "transport open rc=%d %s", rc, s);
+        a->cfg.log(a->cfg.ctx, line);
+    }
+    return rc;
+}
+
 /* Intersect responders with the original physical address lists. Never
  * allow a functional destination into the individual fault/clear paths. */
 static int discover_vehicle(BdApp *a, unsigned addr[2][160], unsigned na[2], char series[4])
@@ -414,12 +457,13 @@ static void do_scan(BdApp *a)
 {
     unsigned addrs[2][160], na[2], i, p, step = 0, steps;
     char pb[64];
-    int quit = 0;
+    int quit = 0, rc;
     static const char kinds[2] = {'K', 'U'};
     pthread_mutex_lock(&a->mu); a->n = 0; a->offset = 0; pthread_mutex_unlock(&a->mu);
-    if (a->cfg.transport.open(a->cfg.transport.ctx, 0)) {
+    if ((rc = open_transport(a, 0)) != 0) {
         pthread_mutex_lock(&a->mu);
-        cpy(a->msg, sizeof a->msg, T(a, "Sin acceso al servicio de diagn\xc3\xb3stico", "Diagnosis service unavailable"));
+        snprintf(a->msg, sizeof a->msg, T(a, "Sin acceso al servicio de diagn\xc3\xb3stico (E%d)",
+                                             "Diagnosis service unavailable (E%d)"), -rc);
         pthread_mutex_unlock(&a->mu);
         return;
     }
@@ -432,7 +476,7 @@ static void do_scan(BdApp *a)
         if (fast < 0) {
             BdTransport *t = &a->cfg.transport;
             t->close(t->ctx);
-            if (t->open(t->ctx, 0)) {
+            if (open_transport(a, 0)) {
                 pthread_mutex_lock(&a->mu);
                 cpy(a->msg, sizeof a->msg, T(a, "Error de transporte", "Transport error"));
                 pthread_mutex_unlock(&a->mu);
@@ -489,7 +533,12 @@ static void do_scan(BdApp *a)
         }
     }
     pthread_mutex_lock(&a->mu);
-    if (!a->n) cpy(a->msg, sizeof a->msg, T(a, "No respondi\xc3\xb3 ninguna unidad", "No unit answered"));
+    if (!a->n) {
+        const char *s = a->cfg.transport.status ? a->cfg.transport.status(a->cfg.transport.ctx) : "";
+        if (!strncmp(s, "registry ", 9)) s += 9;    /* offered instances, short enough for the row */
+        snprintf(a->msg, sizeof a->msg, "%s%s%.*s%s", T(a, "Sin respuesta", "No unit answered"),
+                 s[0] ? " (" : "", (int)strcspn(s, ";") > 36 ? 36 : (int)strcspn(s, ";"), s, s[0] ? ")" : "");
+    }
     pthread_mutex_unlock(&a->mu);
     a->cfg.transport.close(a->cfg.transport.ctx);
     save_report(a, "last.txt");
@@ -497,7 +546,7 @@ static void do_scan(BdApp *a)
 
 static void do_read(BdApp *a, int idx)
 {
-    if (a->cfg.transport.open(a->cfg.transport.ctx, 0)) return;
+    if (open_transport(a, 0)) return;
     read_dtc(a, (unsigned)idx);
     a->cfg.transport.close(a->cfg.transport.ctx);
     save_report(a, "last.txt");
@@ -521,7 +570,7 @@ static void do_detail(BdApp *a, int idx)
     if (proto == 'K' && sgbd[0] && bd_catalog_detail(&a->cat, sgbd, code, &d) == 0) {
         q[1] = (unsigned char)(code >> 8); q[2] = (unsigned char)code;
         state = D_ERR;
-        if (!a->cfg.transport.open(a->cfg.transport.ctx, 0)) {
+        if (!open_transport(a, 0)) {
             r = bd_query(a, addr, q, 3, resp, &rn, &nrc, 3000u);
             a->cfg.transport.close(a->cfg.transport.ctx);
             if (r == 0 && resp[0] == 0x57 && rn >= 5 && ((unsigned)resp[2] << 8 | resp[3]) == (code & 0xffffu) &&
@@ -551,11 +600,13 @@ static void do_detail(BdApp *a, int idx)
 static void do_clear(BdApp *a, int which)
 {
     unsigned i, from, to, cleared = 0, failed = 0;
+    int rc;
     char b[96];
     save_report(a, "before-clear.txt");
-    if (a->cfg.transport.open(a->cfg.transport.ctx, 1)) {
+    if ((rc = open_transport(a, 1)) != 0) {
         pthread_mutex_lock(&a->mu);
-        cpy(a->msg, sizeof a->msg, T(a, "Sin acceso al servicio de diagn\xc3\xb3stico", "Diagnosis service unavailable"));
+        snprintf(a->msg, sizeof a->msg, T(a, "Sin acceso al servicio de diagn\xc3\xb3stico (E%d)",
+                                             "Diagnosis service unavailable (E%d)"), -rc);
         pthread_mutex_unlock(&a->mu);
         return;
     }

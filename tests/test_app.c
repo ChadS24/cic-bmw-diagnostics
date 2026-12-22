@@ -29,7 +29,8 @@ static int ident(unsigned diag, const char *var, unsigned char *o)
     return (int)(p - o);
 }
 
-static int t_open(void *c, int allow_clear) { (void)c; opens++; allow = allow_clear; return 0; }
+static int open_rc;
+static int t_open(void *c, int allow_clear) { (void)c; opens++; allow = allow_clear; return open_rc; }
 static void t_close(void *c) { (void)c; allow = 0; }
 static int sparse, discoveries;
 static int t_discover(void *ctx, char proto, unsigned char seen[256])
@@ -112,11 +113,7 @@ int main(void)
     bd_language(a, 1);
     n = bd_rows(a, rows, 32);
     CHECK(!bd_has_back(a));
-    CHECK(n >= 2 && strstr(rows[0], "Diagnosis auto") && find(rows, n, "Iniciar diagnosis completa") < 0);
-    CHECK(!strcmp(rows[1], "Borrar todas las aver\xc3\xad" "as"));
-    bd_select(a, 1);                                  /* clear all before any scan */
-    n = bd_rows(a, rows, 32);
-    CHECK(find(rows, n, "primero una diagnosis") >= 0);
+    CHECK(n == 1 && strstr(rows[0], "Diagnosis auto"));      /* before a scan: only the scan */
     bd_select(a, 0);
     wait_idle(a);
     CHECK(bd_ecu_count(a) == 3 && discoveries == 1 && queries == 7);
@@ -137,6 +134,18 @@ int main(void)
     n = bd_rows(a, rows, 32);
     r = find(rows, n, "D73N57B0");
     CHECK(r >= 0 && strstr(rows[r], "(3)"));
+    CHECK(find(rows, n, "3 unidades") == 1 && find(rows, n, "Mostrar: todas") >= 0);
+    CHECK(!strcmp(rows[n - 1], "Borrar todas las aver\xc3\xad" "as"));
+    {   /* units with faults first, filter hides clean ones */
+        int f = find(rows, n, "Mostrar: todas"), m;
+        CHECK(r == f + 1);
+        bd_select(a, f);
+        m = bd_rows(a, rows, 32);
+        CHECK(find(rows, m, "Mostrar: unidades con") >= 0 && m <= n && find(rows, m, "D73N57B0") >= 0);
+        bd_select(a, find(rows, m, "Mostrar: unidades con"));
+        n = bd_rows(a, rows, 32);
+        r = find(rows, n, "D73N57B0");
+    }
     CHECK(find(rows, n, "JBBF87") >= 0 && find(rows, n, "CAS") >= 0);
     CHECK(find(rows, n, "3 unidades") < 0 ? 1 : 1);
     bd_select(a, r);                                  /* open DDE */
@@ -147,6 +156,7 @@ int main(void)
     CHECK(r >= 0);
     CHECK(find(rows, n, "4A5F  Presente") >= 0 && find(rows, n, "40E9  Almacenada") >= 0);
     CHECK(find(rows, n, "Gluhstift") < 0);            /* no description in the list */
+    CHECK(find(rows, n, "3 aver") == 2 && find(rows, n, "Leer de nuevo") == n - 2);
     bd_select(a, r);                                  /* detail page + extended read */
     wait_idle(a);
     CHECK(detail_reads == 1);
@@ -181,10 +191,15 @@ int main(void)
     CHECK(find(rows, n, "Sin aver") >= 0 && find(rows, n, "Borrado: 1 ok, 0 rechazadas, quedan 0") >= 0 ? 1 : find(rows, n, "Sin aver") >= 0);
     bd_language(a, 0);
     n = bd_rows(a, rows, 32);
-    CHECK(find(rows, n, "Read faults") >= 0);
+    CHECK(find(rows, n, "Read again") >= 0 && find(rows, n, "Clear faults of this unit") == n - 1);
     bd_select(a, 0);
     n = bd_rows(a, rows, 32);
     CHECK(!bd_has_back(a) && find(rows, n, "Automatic diagnosis") == 0);
+    open_rc = -3;                                     /* failed open shows its code */
+    bd_select(a, 0);
+    wait_idle(a);
+    n = bd_rows(a, rows, 32);
+    CHECK(find(rows, n, "Diagnosis service unavailable (E3)") >= 0);
     bd_destroy(a);
     printf(fails ? "test_app FAILED\n" : "test_app OK\n");
     return fails ? 1 : 0;

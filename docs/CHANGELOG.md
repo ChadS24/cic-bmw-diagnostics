@@ -1,0 +1,43 @@
+# Changelog
+
+Versions follow `version` in `packaging/plugin.ini`.
+
+## 0.3.1 - Automatic diagnosis route
+
+- The app finds by itself the diagnosis tester that reaches the car's units: F7, FA, F4 and then the other
+  instances offered by the CIC. Cars that do not offer F7 no longer stop at *Diagnosis service unavailable*.
+- *No unit answered* shows the diagnosis instances the CIC offers. The plugin log records them with the result
+  per tester.
+- *Diagnosis service unavailable* shows a code: E1 connection failed, E2 network off, E3 service not ready.
+  The plugin log records the cause.
+
+## 0.3.0 - Clearer menus
+
+- Unit list: units with faults first (most faults on top), then unreadable, then clean units.
+- Unit list: summary *N units · M faults* under the scan row and a **Show** row that switches between all
+  units and only units with faults. *Clear all faults* moves to the end and appears after a diagnosis.
+- Unit page: fault count with protocol and address under the name; *Read again* and *Clear faults of this
+  unit* move to the end of the list.
+- Host test runner puts the compiler's runtime first on `PATH` on Windows.
+
+## 0.2.4
+
+- Scan logging goes through the CFW host log.
+
+## 0.2.2
+
+- Automatic discovery: CAS vehicle type, functional identification and direct identification of the
+  engine unit, with a full address sweep as fallback.
+- Back navigation integrated with the CFW Back policy.
+- Vehicle photo and PolyForm Noncommercial license.
+
+## 0.2.0
+
+- Fault list shows code and state; the fault page reads the extended data (frequency, mileage, LZ counter,
+  environment values) on opening.
+
+## 0.1.0
+
+- Native BMW HMI plugin: scan, fault list, fault text from the catalog, clear per unit or all with
+  confirmation and report.
+- E/F-series catalog generated from the EDIABAS PRG files.

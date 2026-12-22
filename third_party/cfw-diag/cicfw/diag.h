@@ -6,7 +6,7 @@
  *   CIC registers as diagnosis model 06/<tester>, sends FktID 0050 OpType 0 (Start)
  *   with payload [tester, ecu, service...]; the gateway answers OpType 0C with
  *   [ecu, tester, response...]. Tester F7 or FA reaches PT-CAN (DDE 0x12, KWP);
- *   F4 reaches only K-CAN (JBE, CAS, KOMBI). Full reference: docs/moip-api.md.
+ *   F4 reaches only K-CAN (JBE, CAS, KOMBI). Full reference: docs/develop/moip-api.md.
  *
  * Blocking I/O: never call these from the HMI thread. One session belongs to
  * one thread. Deadlines are absolute cicfw_clock_ms() values (uint32 wrap).
@@ -39,6 +39,7 @@ typedef struct {
     int registered;       /* REG_MODEL sent */
     unsigned most_error;  /* last MOST error code (0 = none) */
     unsigned most_info;
+    unsigned char models[32]; /* bitmap of the 06/xx instances in the registry */
     unsigned char rx[2048];
 } CicFwMoip;
 
@@ -86,6 +87,17 @@ int cicfw_moip_open(CicFwMoip *m, unsigned port, cicfw_u32 deadline);
  * An instance missing from the registry is still tried (result -3 is
  * reserved for the default tester). */
 int cicfw_moip_open_as(CicFwMoip *m, unsigned port, unsigned tester, cicfw_u32 deadline);
+/* Find the tester that reaches the ECUs of this car, without assuming F7. Opens
+ * F7, FA, F4 and then every other 06/E0..06/FE instance of the registry, and
+ * sends read-only identification to 12, 40 and 10. F7 or FA is taken on any
+ * reply (negative ones count), another tester preferably when 12 answers.
+ * *route: 0 = search; set to the tester found. A nonzero value is opened
+ * directly, so keep it between calls. When nothing answers the first tester
+ * that opened stays in use and *route remains 0. each_ms limits each open.
+ * note (optional): registry and result per tester, for the app log.
+ * Result as cicfw_moip_open(); -3 = network or registry not ready. */
+int cicfw_moip_open_auto(CicFwMoip *m, unsigned port, unsigned *route, unsigned each_ms,
+                         char *note, unsigned note_size);
 /* send: 0 sent, -1 refused/I/O. tester must equal the session tester. */
 int cicfw_moip_send(void *ctx, unsigned target, unsigned tester,
                     const unsigned char *req, unsigned size, cicfw_u32 deadline);

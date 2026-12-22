@@ -13,13 +13,15 @@
 
 /* Transport result: 0 positive, 1 negative (nrc set), 2 timeout, -1 error. */
 typedef struct BdTransport {
-    int (*open)(void *ctx, int allow_clear);           /* 0 ok */
+    int (*open)(void *ctx, int allow_clear);   /* 0 ok, -1 connection, -2 network off, -3 not ready */
     int (*query)(void *ctx, unsigned target, const unsigned char *req, unsigned n,
                  unsigned char *resp, unsigned *rn, unsigned *nrc, unsigned timeout_ms);
     void (*close)(void *ctx);
     void *ctx;
     /* Mark physical sources of valid functional identification replies. */
     int (*discover)(void *ctx, char proto, unsigned char seen[256]);
+    /* Optional: detail of the last open (attempts and state) for the log. */
+    const char *(*status)(void *ctx);
 } BdTransport;
 
 typedef struct {

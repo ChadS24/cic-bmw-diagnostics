@@ -1,6 +1,8 @@
 /* MOIP diagnosis transport. Protocol derived from MOIP-IOC-USB 1.6, which got
  * JBE replies in the car (CICD16.TXT, 2026-12-20). See include/cicfw/diag.h. */
 #include "cicfw/diag.h"
+#include <stdarg.h>
+#include <stdio.h>
 #include <string.h>
 #include <errno.h>
 
@@ -182,6 +184,19 @@ static int xfer(Sock s, Byte *b, unsigned n, int wr, cicfw_u32 deadline)
     return 1;
 }
 
+/* Registry frame already validated by cicfw_moip_parse: keep the 06/xx instances. */
+static void track_models(CicFwMoip *m, unsigned len, int change)
+{
+    unsigned i = m->rx[9] ? 12u : 13u;
+    if (change == 4) memset(m->models, 0, sizeof m->models);
+    for (; i + 3u < len; i += 4u) {
+        unsigned inst = m->rx[i + 3];
+        if (m->rx[i + 2] != 6) continue;
+        if (change >= 3) m->models[inst >> 3] |= (Byte)(1u << (inst & 7u));
+        else m->models[inst >> 3] &= (Byte)~(1u << (inst & 7u));
+    }
+}
+
 /* 1 event, 0 timeout, -1 I/O or malformed. */
 static int next_event(CicFwMoip *m, CicFwMoipEvent *ev, cicfw_u32 deadline)
 {
@@ -199,6 +214,7 @@ static int next_event(CicFwMoip *m, CicFwMoipEvent *ev, cicfw_u32 deadline)
     case CICFW_MOIP_EV_STATUS: if (ev->a >= 0) m->network = ev->a; break;
     case CICFW_MOIP_EV_REGISTRY:
         if (ev->a == 4) m->snapshot = 1;
+        track_models(m, len, ev->a);
         if (ev->a == 4 || ev->a < 2 || ev->b) m->gateway = ev->b;
         break;
     case CICFW_MOIP_EV_ERROR: m->most_error = (unsigned)ev->a; m->most_info = (unsigned)ev->b; break;
@@ -225,7 +241,14 @@ int cicfw_moip_open(CicFwMoip *m, unsigned port, cicfw_u32 deadline)
     return cicfw_moip_open_as(m, port, CICFW_DIAG_TESTER, deadline);
 }
 
+static int open_session(CicFwMoip *m, unsigned port, unsigned tester, int need_listed, cicfw_u32 deadline);
+
 int cicfw_moip_open_as(CicFwMoip *m, unsigned port, unsigned tester, cicfw_u32 deadline)
+{
+    return open_session(m, port, tester, tester == CICFW_DIAG_TESTER, deadline);
+}
+
+static int open_session(CicFwMoip *m, unsigned port, unsigned tester, int need_listed, cicfw_u32 deadline)
 {
     static const Byte hello[] = {0, 8, 6, 0xdb, 0, 1, 0, 2};   /* version offer 1.2 */
     static const Byte regready[] = {0, 4, 1, 9};
@@ -261,7 +284,7 @@ int cicfw_moip_open_as(CicFwMoip *m, unsigned port, unsigned tester, cicfw_u32 d
     /* Wait for the registry with 06/<tester> and network on (status 04). In
      * 1.7 the run that registered while network was still unknown (01) lost
      * its socket on TX; the run that saw 04 first could send. */
-    while (!(m->snapshot && m->network == 1 && (m->gateway || tester != CICFW_DIAG_TESTER))) {
+    while (!(m->snapshot && m->network == 1 && (m->gateway || !need_listed))) {
         int r = next_event(m, &ev, deadline);
         if (r < 0) goto fail;
         if (r == 0) { cicfw_moip_close(m); return m->network == 0 ? -2 : -3; }
@@ -315,6 +338,92 @@ int cicfw_moip_receive(void *ctx, CicFwDiagFrame *frame, cicfw_u32 deadline)
         if (ev.type == CICFW_MOIP_EV_ERROR) return -1;
         if (ev.type == CICFW_MOIP_EV_DIAG) { *frame = ev.frame; return 1; }
     }
+}
+
+static void add_note(char *note, unsigned size, const char *format, ...)
+{
+    va_list args;
+    unsigned used;
+    if (!note || !size) return;
+    used = (unsigned)strlen(note);
+    if (used + 1u >= size) return;
+    va_start(args, format);
+    vsnprintf(note + used, size - used, format, args);
+    va_end(args);
+    note[size - 1u] = 0;
+}
+
+/* First target that answers anything to an identification request, or -1.
+ * Silence keeps the session open; an I/O or MOST error ends the probe. */
+static int probe_route(CicFwMoip *m)
+{
+    static const struct { Byte target, size, req[3]; } probe[] = {
+        {0x12, 2, {0x1a, 0x80, 0}}, {0x12, 3, {0x22, 0xf1, 0x50}},
+        {0x40, 2, {0x1a, 0x80, 0}}, {0x40, 3, {0x22, 0xf1, 0x50}},
+        {0x10, 3, {0x22, 0xf1, 0x50}}};
+    static CicFwDiagFrame f;                       /* 0.5 KiB: keep it off small stacks */
+    unsigned i, guard;
+    for (i = 0; i < sizeof probe / sizeof probe[0]; i++) {
+        cicfw_u32 deadline;
+        if (cicfw_moip_send(m, probe[i].target, m->tester, probe[i].req, probe[i].size,
+                            cicfw_clock_ms() + 1000u)) return -1;
+        deadline = cicfw_clock_ms() + 500u;
+        for (guard = 0; guard < 64u; guard++) {
+            int r = cicfw_moip_receive(m, &f, deadline);
+            if (r < 0) return -1;
+            if (!r) break;
+            if (f.target == m->tester && f.size &&
+                (f.source == 0x12 || f.source == 0x40 || f.source == 0x10)) return (int)f.source;
+        }
+    }
+    return -1;
+}
+
+int cicfw_moip_open_auto(CicFwMoip *m, unsigned port, unsigned *route, unsigned each_ms,
+                         char *note, unsigned note_size)
+{
+    Byte candidate[12] = {CICFW_DIAG_TESTER, 0xfa, 0xf4};
+    unsigned n = 3, i, j, best = 0, usable = 0, listed = 0;
+    int first = 0;
+    if (note && note_size) note[0] = 0;
+    if (*route) {
+        int rc = open_session(m, port, *route, 0, cicfw_clock_ms() + each_ms);
+        if (rc) add_note(note, note_size, "tester %02X open=%d net=%d", *route, rc, m->network);
+        return rc;
+    }
+    for (i = 0; i < n; i++) {
+        int rc = open_session(m, port, candidate[i], 0, cicfw_clock_ms() + each_ms), reply = -1;
+        if (m->snapshot && !listed) {
+            listed = 1;
+            add_note(note, note_size, "registry 06:");
+            for (j = 0; j < 256u; j++) {
+                unsigned k;
+                if (!(m->models[j >> 3] & (1u << (j & 7u)))) continue;
+                add_note(note, note_size, " %02X", j);
+                for (k = 0; k < n && candidate[k] != j; k++) {}
+                if (k == n && j >= 0xe0u && j < 0xffu && n < sizeof candidate) candidate[n++] = (Byte)j;
+            }
+        }
+        if (rc) {
+            add_note(note, note_size, "; %02X open=%d net=%d", candidate[i], rc, m->network);
+            if (!first) first = rc;
+            if (!m->snapshot || m->network != 1) return first;  /* service problem, not a route one */
+            continue;
+        }
+        if (!usable) usable = candidate[i];
+        reply = probe_route(m);
+        if (reply < 0) add_note(note, note_size, "; %02X silent err=%02X", candidate[i], m->most_error);
+        else add_note(note, note_size, "; %02X reply=%02X", candidate[i], (unsigned)reply);
+        if (reply == 0x12 || (reply >= 0 && i < 2u)) {
+            *route = candidate[i];
+            return 0;
+        }
+        if (reply >= 0 && !best) best = candidate[i];
+        cicfw_moip_close(m);
+    }
+    if (best) *route = best;
+    else if (!(best = usable)) return first ? first : -1;
+    return open_session(m, port, best, 0, cicfw_clock_ms() + each_ms);
 }
 
 int cicfw_diag_query(CicFwMoip *m, unsigned target, const unsigned char *req, unsigned n,

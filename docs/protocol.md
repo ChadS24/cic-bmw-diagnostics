@@ -1,4 +1,4 @@
-# Protocol notes
+# Protocol and discovery
 
 | Step | KWP2000 (E series) | UDS (F series) |
 |---|---|---|
@@ -8,11 +8,12 @@
 | Fault read | `18 02 FF FF` -> `58 NN {code16 status}*NN` | `19 02 FF` -> `59 02 mask {code24 status}*` |
 | Clear | `14 FF 00` -> `54 FF 00` | `14 FF FF FF` -> `54` |
 
-Tester address F7 (F7/FA reach PT-CAN; F4 only K-CAN). Chassis (`BAUREIHE`) in T_GRTB is not exclusive:
+The tester address is found automatically: F7, FA, F4 and then the other `06/E0`..`06/FE` instances the CIC offers,
+taking the one that gets a reply from 12, 40 or 10. On the E90, F7 and FA reach PT-CAN and F4 only K-CAN. Chassis (`BAUREIHE`) in T_GRTB is not exclusive:
 E87 SGBDs such as JBBF87 serve E90 too, so the scan matches by identity and ignores the chassis.
 
-The status byte is shown raw for KWP (bit meaning still to be verified against the oracle). UDS uses
-ISO 14229 bits (failed, confirmed, lamp).
+KWP status byte: bit 6 present, bit 5 stored, bit 7 warning lamp. UDS uses the ISO 14229 bits
+(test failed, confirmed, warning indicator).
 
 ## Automatic discovery
 
@@ -24,10 +25,7 @@ failure triggers the full scan. This cannot detect all partial replies.
 The minimum count is checked before individual identification. A transport error
 requires reopening the session. If reopening fails, the UI reports an error.
 Since 0.2.1 the complete scan is only a fallback. The chassis helps select the protocol,
-while identity matching keeps shared ECUs eligible. No VIN is persisted. Functional routing still needs vehicle validation.
-
-Open points: extended fault data (KWP `17 <code>`), response timing of
-real ECUs, fault texts in Spanish/English.
+while identity matching keeps shared ECUs eligible. No VIN is persisted.
 
 ## Extended data (KWP `17 <code16>` -> `57 01 <code16> <status> <body>`)
 

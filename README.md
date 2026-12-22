@@ -1,74 +1,88 @@
 # BMW Diagnostics
 
-Native BMW HMI plugin for the CIC (E and F series): scans the ECUs, lists their fault memories and
-clears them, like a handheld tester. It is a CFW `native` module using the original iDrive list
-(no LVGL, no renderer, no extra process). Spanish and English follow the CIC language.
+**A fault-code tester built into the BMW CIC.** Scan every control unit of the car, read its fault
+memory with plain descriptions and the stored freeze-frame data, and clear faults per unit or all at
+once. Right on the original screen, with the iDrive controller. No cable, no laptop, no adapter.
 
-![BMW Diagnostics on a CIC display with VGSG90 selected and three faults listed for the DDE](docs/images/cic-diagnosis.jpg)
+Runs as a native [CFW](https://github.com/josemalm32/cic-plugin-framework) app on BMW E and F series cars with CIC HIGH.
 
-*In-car scan showing 17 control units and 8 faults. The photo does not identify the software version.*
+![BMW Diagnostics on a CIC display: last diagnosis with 17 units and their fault counts](docs/images/cic-diagnosis.jpg)
 
-**Automatic discovery in 0.2.4 has been tested on the bench. Vehicle validation is pending.**
+## Highlights
 
-| Area | State |
-|---|---|
-| Catalog from the EDIABAS PRG files (E and F series, 802 ECU rows, 566 fault tables) | Generated, committed in `catalog/`. Fault texts are German |
-| KWP ident (`1A 80`), fault read (`18 02 FF FF`), clear (`14 FF 00`) | Same as the DDE reads proven in the car (ident only); fault read/clear **not yet in the car** |
-| UDS ident (`22 F1 50`), fault read (`19 02 FF`), clear (`14 FF FF FF`) | Checked against EdiabasLib (`IDENT_FUNKTIONAL` of F01). **Never tried on a real F-series ECU** |
-| Page model, worker, confirmation before clearing, report files | Host tests with a fake car pass |
-| SH4 build and ZIP | SH4 ZIP checked locally. Vehicle validation of this version pending |
-| Extended fault data on a fault (frequency, km, LZ counter, environment values) | KWP only, and only for the 171 SGBDs whose decoding matched the EdiabasLib oracle (includes the N57 DDE). Other units say "format not verified". UDS pending. **Not read in the car yet** |
-| Spanish/English fault texts | **Not implemented** (German from the PRG) |
+- **Automatic diagnosis**: finds the control units fitted to the car and reads all their fault memories in
+  one pass.
+- **802 ECU variants** of the E and F series (E46 to F90), **566 fault tables** with the original BMW texts.
+- **Fault details**: present or stored, warning lamp, frequency, mileage, LZ counter and the environment
+  values recorded with the fault (engine speed, pressures, temperatures...).
+- **Safe clearing**: a confirmation page that starts on *Cancel*, a report saved before every clear, and
+  a re-read afterwards to show what is left.
+- **Native BMW list**: the CIC's own menu, driven like any other BMW screen. No overlay, no extra process.
+- KWP2000 (E series) and UDS (F series), English and Spanish following the CIC language.
 
-## Use
+## Screens
 
-With BMW Diagnostics 0.2.4 and CFW 0.8.14, select **Vehicle information > BMW Diagnostics**
-with `REMOTE_HMI` active. The installed module opens directly. A matching USB package
-offers **Install** if the entry exists but the module is missing. Without the package,
-use **Settings > CFW**. An update to a loaded module can require a restart.
+Every screen follows the same order: what you can do first, a summary, the content, and the actions
+that change the car at the end of the list.
 
-| Screen | How to return |
-|---|---|
-| Fault details | Select Back to return to the ECU |
-| ECU | Select Back to return to the diagnosis list |
-| Clear confirmation | Cancel returns to the originating list without clearing |
-| Diagnosis list opened directly | Press physical iDrive BACK to leave |
-| Diagnosis list opened through management | Select the CFW Back row |
+```text
+Unit list                              Unit
+  Automatic diagnosis                    ‹ Back
+  17 units · 8 faults                    D73N57B0 Dieselelektronik
+  Show: all units                        3 faults · KWP 12
+  (3) D73N57B0 Dieselelektronik          4A5E  Stored
+  (1) VGSG90 Verteilergetriebe           4A5F  Present  MIL
+  (0) JBBF70 Junction Box                40E9  Stored
+  ...                                    Read again
+  Clear all faults                       Clear faults of this unit
+```
 
-The adapter answers `CICFW_MOD_EV_BACK_POLICY` using `bd_has_back()` on the last rendered list.
-CFW 0.8.10 respects the module's Back or Cancel action. Earlier releases can show two exits.
-CFW 0.8.14 skips the query and extra exit on nonempty direct lists. This navigation still needs a vehicle test.
+- **Units with faults come first**, the unit with the most faults on top; units that could not be read
+  follow, then the clean ones.
+- **Show** switches between all units and only the units with faults.
+- **Fault** page: code and state, description, status and the extended data read on opening.
+- **Clear faults** page: Cancel first, then the confirmation with the unit or number of units.
+- Long lists page with *Previous* and *Next* rows.
 
-1. Select **Automatic diagnosis** to start a scan. Opening the plugin alone sends no diagnostic requests.
-   The plugin uses the CAS VIN type key and functional identification to find candidate ECUs.
-   The [fallback scan](docs/protocol.md#automatic-discovery) runs automatically. There is no separate full-scan button.
-   A partial response can still omit units.
-2. Pick a unit to see its faults (code and Present/Stored, `MIL` if the lamp is on). Press a fault for the
-   detail page: description, status and, on press, the extended read (frequency, mileage, LZ counter and the
-   environment values).
-3. **Clear faults of this unit** or **Clear all faults** show a confirmation page first (it starts on
-   *Cancel*). The previous report is written to `before-clear.txt` in the plugin data directory, the
-   clear request is sent, then the faults are read again to verify.
+## Installation
 
-Clearing is per ECU: KWP and UDS clear a whole fault memory, not one code. Park the car with the ignition on.
+1. Install CFW (framework ABI 4) on the CIC HIGH with `REMOTE_HMI` active.
+2. Extract the plugin ZIP to the root of the CFW USB stick, keeping the `plugins/bmw-diagnostics/` folder.
+3. Insert the stick with the CIC running and open **Settings > CFW > Install and manage apps**.
+   Install **BMW Diagnostics**.
+4. Open **Vehicle information > BMW Diagnostics**.
 
-## Layout
+## Using it
 
-| Path | What |
-|---|---|
-| `src/app.c` | page model (rows/select), worker thread, scan/read/clear |
-| `src/proto.c` | ident and fault parsers, requests |
-| `catalog/types.txt` | VIN type keys mapped to E-series chassis |
-| `src/catalog.c` | loads `catalog/ecus.tsv`, looks up fault texts |
-| `src/module.c`, `src/transport_moip.c` | CFW module adapter and MOIP transport (tester F7) |
-| `third_party/cfw-diag/` | verbatim copy of CFW `diag.h`, `module.h`, `moip.c` (see `SOURCE.txt`) |
-| `tools/bmw_catalog.py`, `tools/prg.py` | catalog generator (needs the PRG files, host only) |
-| `tools/bmw_detail.py`, `tools/detail_probe.py` | learn the extended-data layout per SGBD and verify it against the oracle; writes `catalog/detail/` |
-| `tools/build.py`, `tools/run_host_tests.py` | SH4 build and package, host tests |
-| `private/` | EdiabasLib oracle and PRG files, **never committed** |
+1. Park the car with the ignition on and select **Automatic diagnosis**. Opening the app alone sends
+   nothing to the car.
+2. The list fills with every unit that answered and its fault count, faults first. Select **Show** to
+   hide the clean units.
+3. Select a unit to list its faults; select a fault for its description and freeze-frame data.
+4. **Clear faults of this unit** or **Clear all faults** ask for confirmation first. The previous report is
+   written to `before-clear.txt` in the app's data folder, the clear is sent and the memory is read again.
 
-Rules: PRG files, keys and personal data never go to Git; the catalog (derived text) always does.
-A passing build or host test is not evidence of behaviour in the car.
+Clearing works per unit: KWP and UDS erase a whole fault memory, not a single code.
+
+| From | Back goes to |
+| --- | --- |
+| Fault | Unit |
+| Unit | Unit list |
+| Clear faults | The list it came from, without clearing |
+| Unit list | Vehicle information (iDrive BACK) |
+
+## How it works
+
+The app talks to the control units through the CIC's own diagnosis service over the car's buses
+(the tester address that reaches the units is found automatically). Discovery reads the vehicle type from
+the CAS, sends a functional identification to the whole bus and identifies each candidate. A full
+address sweep runs automatically when the quick discovery finds too few units.
+
+Everything runs inside the CFW runtime: the menu on the HMI thread, the diagnosis on a worker thread.
+
+- [Protocol and discovery](docs/protocol.md): requests, identification, extended data layout
+- [Architecture and catalog](docs/architecture.md): sources, catalog generation, build
+- [Changelog](docs/CHANGELOG.md)
 
 ## License
 

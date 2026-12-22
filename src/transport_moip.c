@@ -4,15 +4,22 @@
 
 static CicFwMoip g_moip;
 static int g_open;
+static unsigned g_route;            /* tester that reached an ECU, 0 = not found yet */
+static char g_status[400];
 
 static int t_open(void *ctx, int allow_clear)
 {
     (void)ctx; (void)allow_clear;   /* CFW always allows clear-all; app.c gates it */
     if (g_open) { cicfw_moip_close(&g_moip); g_open = 0; }
-    if (cicfw_moip_open(&g_moip, 0, cicfw_clock_ms() + 10000u)) return -1;
-    g_open = 1;
-    return 0;
+    {
+        /* Found once per HmiMain run, then reused. */
+        int rc = cicfw_moip_open_auto(&g_moip, 0, &g_route, 8000u, g_status, sizeof g_status);
+        g_open = !rc;
+        return rc;
+    }
 }
+
+static const char *t_status(void *ctx) { (void)ctx; return g_status; }
 
 /* Like cicfw_diag_query but a timeout keeps the session open: a scan probes many
  * absent addresses and a reopen costs about 2 s each. */
@@ -83,4 +90,5 @@ static int discover(void *ctx, char proto, unsigned char seen[256])
 void bd_moip_transport(BdTransport *t)
 {
     t->discover = discover; t->open = t_open; t->query = t_query; t->close = t_close; t->ctx = NULL;
+    t->status = t_status;
 }
