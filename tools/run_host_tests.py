@@ -25,6 +25,7 @@ def main():
         exe = out / (name + ('.exe' if os.name == 'nt' else ''))
         subprocess.check_call(['gcc', *INC, *sources, '-o', str(exe)], cwd=ROOT)
         subprocess.check_call([str(exe)], cwd=ROOT, env=env)
+    subprocess.check_call([sys.executable, str(ROOT / 'tests/test_link.py')], cwd=ROOT, env=env)
 
 
 if __name__ == '__main__':

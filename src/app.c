@@ -328,7 +328,10 @@ static int bd_query(BdApp *a, unsigned addr, const unsigned char *req, unsigned 
                     unsigned char *resp, unsigned *rn, unsigned *nrc, unsigned ms)
 {
     BdTransport *t = &a->cfg.transport;
-    return t->query(t->ctx, addr, req, n, resp, rn, nrc, ms);
+    int rc = t->query(t->ctx, addr, req, n, resp, rn, nrc, ms);
+    const char *s = t->status ? t->status(t->ctx) : "";
+    if (a->cfg.log && s[0]) a->cfg.log(a->cfg.ctx, s);      /* why a request or the session failed */
+    return rc;
 }
 
 static void set_progress(BdApp *a, const char *text)

@@ -101,8 +101,10 @@ int cicfw_moip_open_auto(CicFwMoip *m, unsigned port, unsigned *route, unsigned 
 /* send: 0 sent, -1 refused/I/O. tester must equal the session tester. */
 int cicfw_moip_send(void *ctx, unsigned target, unsigned tester,
                     const unsigned char *req, unsigned size, cicfw_u32 deadline);
-/* receive: 1 frame, 0 timeout, -1 I/O, MOST error or registration lost
- * (see most_error). Processing notifications are consumed silently. */
+/* receive: 1 frame, 0 timeout, -1 I/O, network off or MOST error. With
+ * most_error set only this request failed and the session is still usable.
+ * Replies over CICFW_DIAG_MAX are truncated. Processing notifications are
+ * consumed silently, and so is a registry notice that drops 06/<tester>. */
 int cicfw_moip_receive(void *ctx, CicFwDiagFrame *frame, cicfw_u32 deadline);
 void cicfw_moip_close(void *ctx);
 
@@ -121,8 +123,8 @@ int cicfw_diag_query(CicFwMoip *m, unsigned target, const unsigned char *req, un
  * `max` frames are held, or `idle_ms` pass without a new reply after the
  * first one, or `response_ms` pass with none. Positive (req[0]+0x40) and
  * negative (7F req[0] nrc) replies are stored in order of arrival.
- * Returns the number of stored frames (0 = silence), -1 on refusal/I/O/MOST
- * error (session closed). */
+ * MOST errors are skipped. Returns the number of stored frames (0 = silence),
+ * -1 on refusal or I/O error (session closed). */
 int cicfw_diag_collect(CicFwMoip *m, unsigned target, const unsigned char *req, unsigned size,
                        CicFwDiagFrame *frames, unsigned max,
                        unsigned response_ms, unsigned idle_ms);

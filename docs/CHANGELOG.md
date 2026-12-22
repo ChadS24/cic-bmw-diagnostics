@@ -2,6 +2,14 @@
 
 Versions follow `version` in `packaging/plugin.ini`.
 
+## 0.3.2 - A diagnosis survives lost connections
+
+- When the connection with the CIC's diagnosis service is lost, the app reconnects and repeats the read instead
+  of leaving the remaining units out of the list. Clearing faults is never repeated by itself.
+- Notices about an earlier session, an error from one unit or a very long fault list no longer end the diagnosis.
+- Very long fault lists show the faults that fit.
+- The plugin log records why each request or connection failed.
+
 ## 0.3.1 - Automatic diagnosis route
 
 - The app finds by itself the diagnosis tester that reaches the car's units: F7, FA, F4 and then the other

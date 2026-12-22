@@ -20,7 +20,7 @@ typedef struct BdTransport {
     void *ctx;
     /* Mark physical sources of valid functional identification replies. */
     int (*discover)(void *ctx, char proto, unsigned char seen[256]);
-    /* Optional: detail of the last open (attempts and state) for the log. */
+    /* Optional: detail of the last open, or of a query that failed (empty otherwise). */
     const char *(*status)(void *ctx);
 } BdTransport;
 

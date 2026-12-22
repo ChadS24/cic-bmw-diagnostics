@@ -27,12 +27,16 @@ int bd_ident_uds(const unsigned char *r, unsigned n, unsigned long *index)
     return 0;
 }
 
+/* A reply that fills the 512 byte transport buffer was cut: keep its whole records. */
+#define BD_CUT 512u
+
 int bd_dtc_kwp(const unsigned char *r, unsigned n, BdDtc *out, unsigned max, unsigned *total)
 {
     unsigned i, count;
-    if (!r || n < 2u || r[0] != 0x58 || n != 2u + 3u * r[1]) return -1;
+    if (!r || n < 2u || r[0] != 0x58 || (n != 2u + 3u * r[1] && !(n == BD_CUT && 2u + 3u * r[1] > n))) return -1;
     count = r[1];
     if (total) *total = count;
+    if (count > (n - 2u) / 3u) count = (n - 2u) / 3u;
     for (i = 0; i < count && i < max; i++) {
         out[i].code = (unsigned long)r[2 + 3 * i] << 8 | r[3 + 3 * i];
         out[i].status = r[4 + 3 * i];
@@ -43,7 +47,7 @@ int bd_dtc_kwp(const unsigned char *r, unsigned n, BdDtc *out, unsigned max, uns
 int bd_dtc_uds(const unsigned char *r, unsigned n, BdDtc *out, unsigned max, unsigned *total)
 {
     unsigned i, count;
-    if (!r || n < 3u || r[0] != 0x59 || r[1] != 0x02 || (n - 3u) % 4u) return -1;
+    if (!r || n < 3u || r[0] != 0x59 || r[1] != 0x02 || ((n - 3u) % 4u && n != BD_CUT)) return -1;
     count = (n - 3u) / 4u;
     if (total) *total = count;
     for (i = 0; i < count && i < max; i++) {

@@ -125,8 +125,9 @@ int cicfw_moip_parse(const unsigned char *b, unsigned len, unsigned tester, CicF
     if (!b[4] && !b[5] && b[6] == 2 && b[8] == 10 && b[9] <= 1 && b[10] == 12 && !b[11]) {
         int change = b[9] ? 4 : (len > 12u ? b[12] : -1);
         i = b[9] ? 12u : 13u;
-        if (change < 0 || (!b[9] && change > 3) || (len - i) % 4u) return -1;
-        if (change < 2 && i != len) return -1;
+        /* An unusual registry notice says nothing about our requests: skip it. */
+        if (change < 0 || (!b[9] && change > 3) || (len - i) % 4u) return 0;
+        if (change < 2 && i != len) return 0;
         ev->type = CICFW_MOIP_EV_REGISTRY; ev->a = change; ev->b = 0;
         for (; i < len; i += 4u)
             if (b[i + 2] == 6 && b[i + 3] == tester) ev->b = change >= 3;
@@ -136,11 +137,11 @@ int cicfw_moip_parse(const unsigned char *b, unsigned len, unsigned tester, CicF
     if (b[6] == 6 && b[7] == tester && !b[8] && b[9] == 0x50) {
         switch (b[10]) {
         case 0x0c: case 0x0d:
-            if (len < 15u || len - 14u > CICFW_DIAG_MAX) return -1;
+            if (len < 15u) return 0;
             ev->type = CICFW_MOIP_EV_DIAG;
             ev->frame.source = b[12]; ev->frame.target = b[13];
-            ev->frame.size = len - 14u;
-            memcpy(ev->frame.bytes, b + 14, len - 14u);
+            ev->frame.size = len - 14u > CICFW_DIAG_MAX ? CICFW_DIAG_MAX : len - 14u; /* long reply: truncated */
+            memcpy(ev->frame.bytes, b + 14, ev->frame.size);
             return 0;
         case 0x0a: case 0x0b:
             ev->type = CICFW_MOIP_EV_PROCESSING; return 0;
@@ -205,7 +206,16 @@ static int next_event(CicFwMoip *m, CicFwMoipEvent *ev, cicfw_u32 deadline)
     int r = xfer(s, m->rx, 4, 0, deadline);
     if (r <= 0) return r;
     len = (unsigned)m->rx[0] << 8 | m->rx[1];
-    if (len < 4u || len > sizeof m->rx) return -1;
+    if (len < 4u) return -1;
+    if (len > sizeof m->rx) {                   /* larger than any frame we use: read past it */
+        cicfw_u32 limit = cicfw_clock_ms() + 2000u;
+        for (len -= 4u; len; len -= (unsigned)r) {
+            r = len > sizeof m->rx ? (int)sizeof m->rx : (int)len;
+            if (xfer(s, m->rx, (unsigned)r, 0, limit) != 1) return -1;
+        }
+        memset(ev, 0, sizeof *ev);
+        return 1;
+    }
     /* A frame header was read: finish it even past the caller's deadline. */
     if (len > 4u && xfer(s, m->rx + 4, len - 4u, 0, cicfw_clock_ms() + 1000u) != 1) return -1;
     if (cicfw_moip_parse(m->rx, len, m->tester, ev)) return -1;
@@ -299,7 +309,7 @@ static int open_session(CicFwMoip *m, unsigned port, unsigned tester, int need_l
         if (r < 0) goto fail;
         if (r == 0) break;
         if (m->network == 0) { cicfw_moip_close(m); return -2; }
-        if (m->listed && !m->gateway) goto fail;
+        /* Losing 06/<tester> here can be the farewell of our own previous session. */
     }
     return 0;
 fail:
@@ -334,7 +344,7 @@ int cicfw_moip_receive(void *ctx, CicFwDiagFrame *frame, cicfw_u32 deadline)
     for (;;) {
         int r = next_event(m, &ev, deadline);
         if (r <= 0) return r;
-        if (m->network == 0 || (m->listed && !m->gateway)) return -1;
+        if (m->network == 0) return -1;
         if (ev.type == CICFW_MOIP_EV_ERROR) return -1;
         if (ev.type == CICFW_MOIP_EV_DIAG) { *frame = ev.frame; return 1; }
     }
@@ -472,6 +482,7 @@ int cicfw_diag_collect(CicFwMoip *m, unsigned target, const unsigned char *req, 
         CicFwDiagFrame f;
         int r = cicfw_moip_receive(m, &f, deadline);
         if (r == 0) break;
+        if (r < 0 && m->most_error) { m->most_error = 0; continue; } /* one ECU's error, others still answer */
         if (r < 0) goto fail;
         if (f.target != m->tester || !f.size) continue;
         if (f.size == 3 && f.bytes[0] == 0x7f && f.bytes[1] == req[0]) {
