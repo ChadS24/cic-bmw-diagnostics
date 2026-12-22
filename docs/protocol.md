@@ -5,7 +5,7 @@
 | Ident request | `1A 80` | `22 F1 50` |
 | Ident reply | `5A 80 <8 bytes> <diag16> <var 2 ASCII>...` (DDE in the car: diag `0010`, var `5744`) | `62 F1 50 <index24>` (EdiabasLib oracle, F01) |
 | Catalog key | address + diag + var (`*` = any) | address + index |
-| Fault read | `18 02 FF FF` -> `58 NN {code16 status}*NN` | `19 02 FF` -> `59 02 mask {code24 status}*` |
+| Fault read | `18 02 FF FF` -> `58 NN {code16 status}*NN` | `19 02 0C` -> `59 02 mask {code24 status}*` |
 | Clear | `14 FF 00` -> `54 FF 00` | `14 FF FF FF` -> `54` |
 
 The tester address is found automatically: F7, FA, F4 and then the other `06/E0`..`06/FE` instances the CIC offers,
@@ -13,7 +13,8 @@ taking the one that gets a reply from 12, 40 or 10. On the E90, F7 and FA reach 
 E87 SGBDs such as JBBF87 serve E90 too, so the scan matches by identity and ignores the chassis.
 
 KWP status byte: bit 6 present, bit 5 stored, bit 7 warning lamp. UDS uses the ISO 14229 bits
-(test failed, confirmed, warning indicator).
+(0 test failed, 2 pending, 3 confirmed, 7 warning indicator). Records with none of bits 0, 2 and 3 are not faults and
+are discarded, also when a unit ignores the mask of the request.
 
 ## Automatic discovery
 

@@ -71,6 +71,11 @@ class Car:
             return [frame(t, 12, bytes([ecu, t]) + b'\x62\xf1\x50' + ident.to_bytes(3, 'big'))]
         if req[:2] == b'\x19\x02':
             dtc = b'\x59\x02\xff' + b'\x12\x34\x56\x2c' * (300 if self.fault == 'long' and ecu != 0x12 else 1)
+            if self.fault == 'untested':        # F10, 2026-12-22: 1518 "faults", most units showing 127
+                known = [bytes([1, i >> 8, i & 255, 0x50]) for i in range(300)]
+                known[3:3] = [b'\x12\x34\x56\x2f']
+                known = [d for d in known if d[3] & req[2]] if ecu != 0x12 else known[:60]   # 12 ignores the mask
+                dtc = b'\x59\x02\xff' + b''.join(known)
             return [frame(t, 12, bytes([ecu, t]) + dtc)]
         return [frame(t, 12, bytes([ecu, t, 0x7F, req[0], 0x11]))]
 
@@ -114,7 +119,7 @@ def main():
     subprocess.check_call(['gcc', '-Isrc', '-Ithird_party/cfw-diag', '-std=gnu99', '-Wall', '-Wextra', '-pthread', *SOURCES,
                            *(['-lws2_32'] if os.name == 'nt' else []), '-o', str(exe)], cwd=ROOT)
     failed = 0
-    for fault in ('none', 'withdraw', 'drop', 'most', 'long', 'registry'):
+    for fault in ('none', 'withdraw', 'drop', 'most', 'long', 'registry', 'untested'):
         car = Car(fault)
         out = subprocess.run([str(exe)], cwd=ROOT, env=env, capture_output=True, text=True, encoding='utf-8',
                              errors='replace', timeout=200).stdout
@@ -122,6 +127,9 @@ def main():
         rows = [l[4:] for l in out.splitlines() if l.startswith('ROW (')]
         unread = [l for l in rows if l.startswith('(?)')]
         ok = len(rows) == len(UNITS) and len(unread) == (1 if fault == 'most' else 0)
+        many = [l for l in rows if l.startswith('(127+)')]
+        ok = ok and len(many) == (len(UNITS) - 1 if fault == 'long' else 0)
+        ok = ok and (fault in ('most', 'long') or all(l.startswith('(1) ') for l in rows))
         print('%-9s units=%d/%d unread=%d sessions=%d %s' % (fault, len(rows), len(UNITS), len(unread), car.sessions,
                                                            'OK' if ok else 'FAIL'))
         if not ok:
