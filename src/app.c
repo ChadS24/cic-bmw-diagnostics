@@ -88,16 +88,24 @@ static unsigned total_dtc(const BdApp *a)
     return t;
 }
 
+static int any_cut(const BdApp *a)
+{
+    unsigned i;
+    for (i = 0; i < a->n; i++) if (a->ecu[i].cut) return 1;
+    return 0;
+}
+
 /* ---- rows ---------------------------------------------------------------- */
 
 /* KWP status (BMW): bit6 present, bit5 stored, bit7 warning lamp.
- * UDS (ISO 14229): bit0 testFailed = present, bit3 confirmed. */
+ * UDS (ISO 14229): bit0 testFailed = present, bit3 confirmed = stored, bit2 pending. */
 static int dtc_present(char proto, unsigned st) { return proto == 'U' ? (int)BD_UDS_FAILED(st) : (int)((st >> 6) & 1u); }
 static int dtc_lamp(char proto, unsigned st) { return proto == 'U' ? (int)BD_UDS_LAMP(st) : (int)((st >> 7) & 1u); }
 
 static const char *state_word(BdApp *a, char proto, unsigned st)
 {
     if (dtc_present(proto, st)) return T(a, "Presente", "Present");
+    if (proto == 'U' && !BD_UDS_CONFIRMED(st)) return T(a, "Pendiente", "Pending");
     return T(a, "Almacenada", "Stored");
 }
 
@@ -108,7 +116,7 @@ static void fault_label(BdApp *a, const BdEcu *e, const BdDtc *d, char *out, uns
 }
 
 /* Units with faults first (most faults on top), then unreadable, then clean; stable. */
-static int rank(const BdEcu *e) { return e->state == 2 ? 1 : (e->total ? 2 : 0); }
+static int rank(const BdEcu *e) { return e->state == 2 ? 1 : (e->total || e->cut ? 2 : 0); }
 
 static void rows_main(BdApp *a, Out *o)
 {
@@ -118,8 +126,8 @@ static void rows_main(BdApp *a, Out *o)
     else put(o, A_SCAN, 0, T(a, "Diagnosis autom\xc3\xa1tica", "Automatic diagnosis"));
     if (a->n) {
         char b[64];
-        snprintf(b, sizeof b, T(a, "%u unidades  \xc2\xb7  %u aver\xc3\xad" "as", "%u units  \xc2\xb7  %u faults"),
-                 a->n, total_dtc(a));
+        snprintf(b, sizeof b, T(a, "%u unidades  \xc2\xb7  %u%s aver\xc3\xad" "as", "%u units  \xc2\xb7  %u%s faults"),
+                 a->n, total_dtc(a), any_cut(a) ? "+" : "");
         put(o, A_NONE, 0, b);
     }
     if (a->msg[0]) put(o, A_NONE, 0, a->msg);
@@ -144,7 +152,7 @@ static void rows_main(BdApp *a, Out *o)
         const BdEcu *e = &a->ecu[idx[i]];
         char b[BD_ROW_MAX * 2], sb[16];
         if (e->state == 2) snprintf(b, sizeof b, "(?) %s %s", ecu_short(e, sb), ecu_name(e));
-        else snprintf(b, sizeof b, "(%u) %s %s", e->total, ecu_short(e, sb), ecu_name(e));
+        else snprintf(b, sizeof b, "(%u%s) %s %s", e->total, e->cut ? "+" : "", ecu_short(e, sb), ecu_name(e));
         put(o, A_ECU, (int)idx[i], b);
     }
     if (last < (int)shown) put(o, A_NEXT, last, T(a, "Siguientes \xe2\x96\xb8", "Next \xe2\x96\xb8"));
@@ -164,10 +172,10 @@ static void rows_ecu(BdApp *a, Out *o)
     if (a->busy) put(o, A_NONE, 0, a->progress);
     else if (e->state == 0) put(o, A_NONE, 0, T(a, "Sin leer", "Not read"));
     else if (e->state == 2) put(o, A_NONE, 0, T(a, "Lectura no disponible", "Read not available"));
-    else if (!e->total) put(o, A_NONE, 0, T(a, "Sin aver\xc3\xad" "as", "No faults"));
+    else if (!e->total && !e->cut) put(o, A_NONE, 0, T(a, "Sin aver\xc3\xad" "as", "No faults"));
     else {
-        snprintf(b, sizeof b, T(a, "%u aver\xc3\xad" "as  \xc2\xb7  %s %02X", "%u faults  \xc2\xb7  %s %02X"),
-                 e->total, e->proto == 'U' ? "UDS" : "KWP", e->addr);
+        snprintf(b, sizeof b, T(a, "%u%s aver\xc3\xad" "as  \xc2\xb7  %s %02X", "%u%s faults  \xc2\xb7  %s %02X"),
+                 e->total, e->cut ? "+" : "", e->proto == 'U' ? "UDS" : "KWP", e->addr);
         put(o, A_NONE, 0, b);
     }
     o->max -= 2;                                /* room for the two actions at the end */
@@ -177,7 +185,7 @@ static void rows_ecu(BdApp *a, Out *o)
         put(o, A_FAULT, (int)i, b);
     }
     if (last < (int)e->count) put(o, A_NEXT, last, T(a, "Siguientes \xe2\x96\xb8", "Next \xe2\x96\xb8"));
-    if (e->total > e->count && last >= (int)e->count)
+    if ((e->total > e->count || e->cut) && last >= (int)e->count)
         put(o, A_NONE, 0, T(a, "(lista recortada)", "(list truncated)"));
     o->max += 2;
     put(o, A_READ, 0, e->state == 1 ? T(a, "Leer de nuevo", "Read again") : T(a, "Leer aver\xc3\xad" "as", "Read faults"));
@@ -358,9 +366,10 @@ static void read_dtc(BdApp *a, unsigned idx)
     if (r == 0) n = proto == 'U' ? bd_dtc_uds(resp, rn, tmp, BD_MAX_DTC, &total)
                                  : bd_dtc_kwp(resp, rn, tmp, BD_MAX_DTC, &total);
     pthread_mutex_lock(&a->mu);
-    if (n < 0) { a->ecu[idx].state = 2; a->ecu[idx].count = a->ecu[idx].total = 0; }
+    if (n < 0) { a->ecu[idx].state = 2; a->ecu[idx].count = a->ecu[idx].total = 0; a->ecu[idx].cut = 0; }
     else {
         a->ecu[idx].state = 1; a->ecu[idx].count = (unsigned)n; a->ecu[idx].total = total;
+        a->ecu[idx].cut = proto == 'U' && rn == BD_CUT;   /* KWP states its count */
         memcpy(a->ecu[idx].dtc, tmp, (unsigned)n * sizeof tmp[0]);
     }
     pthread_mutex_unlock(&a->mu);

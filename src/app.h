@@ -29,6 +29,7 @@ typedef struct {
     unsigned addr; char proto;
     int state;                 /* 0 not read, 1 read, 2 read failed */
     unsigned count, total;     /* stored / reported */
+    int cut;                   /* the reply did not fit: there may be more than total */
     BdDtc dtc[BD_MAX_DTC];
 } BdEcu;
 

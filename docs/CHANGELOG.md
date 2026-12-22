@@ -2,6 +2,13 @@
 
 Versions follow `version` in `packaging/plugin.ini`.
 
+## 0.3.3 - Only real faults on F series
+
+- UDS units: only pending and confirmed faults are read and counted. The list used to include every code the unit
+  knows whose self-test had not finished, so a healthy car could show more than a thousand faults.
+- UDS faults are shown as *Present*, *Stored* or *Pending*.
+- When a fault list does not fit in one answer the count ends in `+` instead of looking exact.
+
 ## 0.3.2 - A diagnosis survives lost connections
 
 - When the connection with the CIC's diagnosis service is lost, the app reconnects and repeats the read instead

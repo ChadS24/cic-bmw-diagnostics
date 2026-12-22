@@ -21,6 +21,15 @@ int main(void)
     { unsigned char u[] = {0x59,2,0xff,0x02,0x00,0x00,0x09,0xa0,0x12,0x34,0x28};
       CHECK(bd_dtc_uds(u, sizeof u, d, 4, &total) == 2 && d[0].code == 0x20000 && d[1].code == 0xa01234 && BD_UDS_FAILED(d[0].status) && !BD_UDS_FAILED(d[1].status));
       CHECK(bd_dtc_uds(u, sizeof u - 1, d, 4, &total) < 0); }
+    {   /* The request asks for faults only; codes that were just never tested do not count. */
+        static unsigned char u[3 + 4 * 100] = {0x59,2,0xff};
+        unsigned i;
+        for (i = 0; i < 100; i++) { u[3 + 4 * i + 2] = (unsigned char)i; u[3 + 4 * i + 3] = i % 2 ? 0x50 : 0x40; }
+        u[3 + 4 * 70 + 3] = 0x2f; u[3 + 4 * 90 + 3] = 0x44;
+        CHECK(!memcmp(BD_REQ_UDS_DTC, "\x19\x02\x0c", 3));
+        CHECK(bd_dtc_uds(u, sizeof u, d, 4, &total) == 2 && total == 2 && d[0].code == 70 && d[1].code == 90);
+        CHECK(bd_dtc_uds(u, sizeof u, d, 1, &total) == 1 && total == 2);
+    }
     printf(fails ? "test_proto FAILED\n" : "test_proto OK\n");
     return fails;
 }

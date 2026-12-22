@@ -7,7 +7,7 @@ const unsigned char BD_REQ_KWP_IDENT[2] = {0x1a, 0x80};
 const unsigned char BD_REQ_KWP_DTC[4] = {0x18, 0x02, 0xff, 0xff};
 const unsigned char BD_REQ_KWP_CLEAR[3] = {0x14, 0xff, 0x00};
 const unsigned char BD_REQ_UDS_IDENT[3] = {0x22, 0xf1, 0x50};
-const unsigned char BD_REQ_UDS_DTC[3] = {0x19, 0x02, 0xff};
+const unsigned char BD_REQ_UDS_DTC[3] = {0x19, 0x02, 0x0c};   /* pending or confirmed */
 const unsigned char BD_REQ_UDS_CLEAR[4] = {0x14, 0xff, 0xff, 0xff};
 
 int bd_ident_kwp(const unsigned char *r, unsigned n, unsigned *diag, char var[5])
@@ -27,8 +27,7 @@ int bd_ident_uds(const unsigned char *r, unsigned n, unsigned long *index)
     return 0;
 }
 
-/* A reply that fills the 512 byte transport buffer was cut: keep its whole records. */
-#define BD_CUT 512u
+/* Of a cut reply (BD_CUT) the whole records are kept. */
 
 int bd_dtc_kwp(const unsigned char *r, unsigned n, BdDtc *out, unsigned max, unsigned *total)
 {
@@ -46,16 +45,20 @@ int bd_dtc_kwp(const unsigned char *r, unsigned n, BdDtc *out, unsigned max, uns
 
 int bd_dtc_uds(const unsigned char *r, unsigned n, BdDtc *out, unsigned max, unsigned *total)
 {
-    unsigned i, count;
+    unsigned i, count, faults = 0;
     if (!r || n < 3u || r[0] != 0x59 || r[1] != 0x02 || ((n - 3u) % 4u && n != BD_CUT)) return -1;
     count = (n - 3u) / 4u;
-    if (total) *total = count;
-    for (i = 0; i < count && i < max; i++) {
+    for (i = 0; i < count; i++) {
         const unsigned char *p = r + 3 + 4 * i;
-        out[i].code = (unsigned long)p[0] << 16 | (unsigned long)p[1] << 8 | p[2];
-        out[i].status = p[3];
+        if (!BD_UDS_FAULT(p[3])) continue;
+        if (faults < max) {
+            out[faults].code = (unsigned long)p[0] << 16 | (unsigned long)p[1] << 8 | p[2];
+            out[faults].status = p[3];
+        }
+        faults++;
     }
-    return (int)(count < max ? count : max);
+    if (total) *total = faults;
+    return (int)(faults < max ? faults : max);
 }
 
 int bd_detail_decode(const unsigned char *r, unsigned n, const BdDetail *d, BdDetailOut *out)

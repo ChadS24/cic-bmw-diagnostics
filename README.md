@@ -13,7 +13,7 @@ Runs as a native [CFW](https://github.com/josemalm32/cic-plugin-framework) app o
 - **Automatic diagnosis**: finds the control units fitted to the car and reads all their fault memories in
   one pass.
 - **802 ECU variants** of the E and F series (E46 to F90), **566 fault tables** with the original BMW texts.
-- **Fault details**: present or stored, warning lamp, frequency, mileage, LZ counter and the environment
+- **Fault details**: present, stored or pending, warning lamp, frequency, mileage, LZ counter and the environment
   values recorded with the fault (engine speed, pressures, temperatures...).
 - **Safe clearing**: a confirmation page that starts on *Cancel*, a report saved before every clear, and
   a re-read afterwards to show what is left.
