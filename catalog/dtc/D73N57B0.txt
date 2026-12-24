@@ -1,1117 +1,1117 @@
-002E3B	EWS-Manipulationsschutz
-002E3C	EWS-Manipulationsschutz
-002E3D	Schnittstelle EWS-DDE
-002E3F	Schnittstelle EWS-DDE
-002E40	Schnittstelle EWS-DDE
-002E41	Schnittstelle EWS-DDE
-002E42	DDE-Steuergerat intern (EWS-Daten)
-002E43	DDE-Steuergerat intern (EWS-Daten)
-002E44	DDE-Steuergerat intern (EWS-Daten)
-002E45	DDE-Steuergerat intern (EWS-Daten)
-002E46	Botschaft EWS-DDE fehlerhaft
-002E47	Botschaft EWS-DDE fehlerhaft
-003E90	Kurbelwellensensor, Signal
-003E91	Kurbelwellensensor, Signal
-003EAA	Raildruck-Plausibilitat CPC (gekoppelte Druck/Mengen-Regelung)
-003EBA	Raildruck-Plausibilitat CPC (gekoppelte Druck/Mengen-Regelung)
-003EC0	Nockenwellensensor, Signal
-003EC1	Nockenwellensensor, Signal
-003ECA	Raildruck-Plausibilitat CPC (gekoppelte Druck/Mengen-Regelung)
-003EE0	Kuhlmitteltemperatursensor, Signal
-003EE1	Kuhlmitteltemperatursensor, Signal
-003EE2	Kuhlmitteltemperatursensor, Signal
-003EED	Powermanagement Ruhestrom (Layer_PMRUHVERL)
-003EF0	Kuhlmitteltemperatursensor, Plausibilitat
-003EFB	Olniveau
-003EFC	Thermischer Olniveausensor (Layer_TOENS)
-003EFD	Thermischer Olniveausensor (Layer_TOENS)
-003F00	Ladedrucksensor, Signal
-003F01	Ladedrucksensor, Signal
-003F03	Ladedrucksensor, Signal
-003F10	Fahrpedalmodul Sensor 1, Signal
-003F11	Fahrpedalmodul Sensor 1, Signal
-003F20	Fahrpedalmodul Sensor 2, Signal
-003F21	Fahrpedalmodul Sensor 2, Signal
-003F25	Ladeluftschlauch-Uberwachung
-003F30	Raildrucksensor, Signal
-003F31	Raildrucksensor, Signal
-003F35	Ladeluftschlauch-Uberwachung im Leerlauf
-003F40	Raildrucksensor Offset-Test
-003F41	Raildrucksensor Offset-Test
-003F50	Fahrgeschwindigkeitssignal
-003F53	Fahrgeschwindigkeitssignal
-003F62	Fahrgeschwindigkeitssignal uber CAN
-003F70	Ansauglufttemperatursensor, Signal
-003F71	Ansauglufttemperatursensor, Signal
-003F80	Umgebungstemperatursensor, Signal
-003F81	Umgebungstemperatursensor, Signal
-003F90	Oldrucksensor, Signal
-003F91	Oldrucksensor, Signal
-003FC0	Luftmassenmesser
-003FD0	Luftmassenmesser
-003FF0	Luftmassenmesser
-003FF1	Luftmassenmesser
-004000	Kraftstofftemperatursensor, Signal
-004001	Kraftstofftemperatursensor, Signal
-004010	Abgasgegendrucksensor vor Partikelfilter, Signal
-004011	Abgasgegendrucksensor vor Partikelfilter, Signal
-004020	Abgastemperatursensor vor Partikelfilter, Signal
-004021	Abgastemperatursensor vor Partikelfilter, Signal
-004060	Umgebungsdrucksensor (im Steuergerat verbaut), Signal
-004061	Umgebungsdrucksensor (im Steuergerat verbaut), Signal
-004073	Kupplungsschalter, Signal
-004083	Bremslicht-/Bremstestschalter, Signale
-004093	Info - Sicherheitsfall
-0040A4	Abgasruckfuhrsteller Position, Langzeit-Drift
-0040B4	Abgasruckfuhrsteller Position, Kurzzeit-Drift
-0040D4	Abgasruckfuhrsteller, Positionsregelung
+002E3B	EWS tamper protection
+002E3C	EWS tamper protection
+002E3D	Interface EWS-DDE
+002E3F	Interface EWS-DDE
+002E40	Interface EWS-DDE
+002E41	Interface EWS-DDE
+002E42	DDE control unit internal (EWS data)
+002E43	DDE control unit internal (EWS data)
+002E44	DDE control unit internal (EWS data)
+002E45	DDE control unit internal (EWS data)
+002E46	Message EWS-DDE faulty
+002E47	Message EWS-DDE faulty
+003E90	Crankshaft sensor, signal
+003E91	Crankshaft sensor, signal
+003EAA	Rail pressure plausibility CPC (coupled pressure/quantity control)
+003EBA	Rail pressure plausibility CPC (coupled pressure/quantity control)
+003EC0	Camshaft sensor, signal
+003EC1	Camshaft sensor, signal
+003ECA	Rail pressure plausibility CPC (coupled pressure/quantity control)
+003EE0	Coolant temperature sensor, signal
+003EE1	Coolant temperature sensor, signal
+003EE2	Coolant temperature sensor, signal
+003EED	Power management closed-circuit current (Layer_PMRUHVERL)
+003EF0	Coolant temperature sensor, plausibility
+003EFB	Oil level
+003EFC	Thermal oil level sensor (Layer_TOENS)
+003EFD	Thermal oil level sensor (Layer_TOENS)
+003F00	Boost pressure sensor, signal
+003F01	Boost pressure sensor, signal
+003F03	Boost pressure sensor, signal
+003F10	Accelerator pedal module sensor 1, signal
+003F11	Accelerator pedal module sensor 1, signal
+003F20	Accelerator pedal module sensor 2, signal
+003F21	Accelerator pedal module sensor 2, signal
+003F25	Charge air hose monitoring
+003F30	Rail pressure sensor, signal
+003F31	Rail pressure sensor, signal
+003F35	Charge air hose monitoring at idle
+003F40	Rail pressure sensor offset test
+003F41	Rail pressure sensor offset test
+003F50	Road speed signal
+003F53	Road speed signal
+003F62	Road speed signal via CAN
+003F70	Intake air temperature sensor, signal
+003F71	Intake air temperature sensor, signal
+003F80	Ambient temperature sensor, signal
+003F81	Ambient temperature sensor, signal
+003F90	Oil pressure sensor, signal
+003F91	Oil pressure sensor, signal
+003FC0	Air mass meter
+003FD0	Air mass meter
+003FF0	Air mass meter
+003FF1	Air mass meter
+004000	Fuel temperature sensor, signal
+004001	Fuel temperature sensor, signal
+004010	Exhaust back pressure sensor before particulate filter, signal
+004011	Exhaust back pressure sensor before particulate filter, signal
+004020	Exhaust temperature sensor before particulate filter, signal
+004021	Exhaust temperature sensor before particulate filter, signal
+004060	Ambient pressure sensor (installed in control unit), signal
+004061	Ambient pressure sensor (installed in control unit), signal
+004073	Clutch switch, signal
+004083	Brake light/brake test switch, signals
+004093	Info - safety case
+0040A4	Exhaust gas recirculation actuator position, long-term drift
+0040B4	Exhaust gas recirculation actuator position, short-term drift
+0040D4	Exhaust gas recirculation actuator, position control
 0040E0	Generator
-0040E9	Abgasruckfuhrsteller, Positionsregelung
-004120	DDE-Hauptrelais
-004121	DDE-Hauptrelais
-00412E	Botschaft (STAT_ZV_KLAPPEN, 0x2FC)
-00412F	Botschaft (STAT_ZV_KLAPPEN, 0x2FC)
-004130	Drallklappensteller, Ansteuerung
-004134	Nullgangsensor, Signal
-004139	Nullgangsensor, Signal
-00413E	Nullgangsensor, Signal
-00413F	Nullgangsensor, Signal
-004141	Drallklappensteller, Ansteuerung
-004152	Drallklappensteller, Ansteuerung
-004153	Drallklappensteller, Ansteuerung
-004165	Partikelfiltersystem
-004166	Partikelfiltersystem
-00416F	Nullgangstellung, Abgleich
-004175	Abgastemperatursensor vor Partikelfilter, Signal
-004176	Abgastemperatursensor vor Partikelfilter, Signal
-004180	Ladedrucksteller, Ansteuerung
-004185	Abgastemperatursensor vor Kat, Signal
-004186	Abgastemperatursensor vor Kat, Signal
-004191	Ladedrucksteller, Ansteuerung
-00419A	Umgebungsdrucksensor (im Steuergerat verbaut)
-00419B	Umgebungsdrucksensor (im Steuergerat verbaut)
-0041A2	Ladedrucksteller, Ansteuerung
-0041A3	Ladedrucksteller, Ansteuerung
-0041AA	Ladedrucksensor
-0041AB	Ladedrucksensor
-0041B0	Abgasruckfuhrsteller, Ansteuerung
-0041BA	Abgasgegendrucksensor
-0041BB	Abgasgegendrucksensor
-0041CD	Plausibilitat Drucksensoren
-0041D1	Abgasruckfuhrsteller, Ansteuerung
-0041D7	Lambdasonde, Signal Nernstspannung
-0041E2	Abgasruckfuhrsteller, Ansteuerung
-0041E3	Abgasruckfuhrsteller, Ansteuerung
-0041E7	Lambdasonde, Signal Pumpstrom
-0041ED	DDE-Steuergerat intern (Zyklische Authentisierung)
-0041F0	Elektrolufter, Ansteuerung
-0041F1	Elektrolufter, Ansteuerung
-0041F2	Elektrolufter, Ansteuerung
-0041F3	Elektrolufter, Ansteuerung
-0041F7	Lambdasonde, Signal virtuelle Masse
-0041FD	DDE-Steuergerat intern (Zyklische Authentisierung)
-004205	Lambdasonde, Ansteuerung Heizung
-004206	Lambdasonde, Ansteuerung Heizung
-004207	Lambdasonde, Ansteuerung Heizung
-004208	Lambdasonde, Ansteuerung Heizung
-004217	Lambdasonde
-004225	Lambdasonde
-004226	Lambdasonde
-004235	DDE-Steuergerat intern (LSU Kalibrierung)
-004236	DDE-Steuergerat intern (LSU Kalibrierung)
-004245	DDE-Steuergerat intern (LSU Referenzwiderstand)
-004246	DDE-Steuergerat intern (LSU Referenzwiderstand)
-004258	DDE-Steuergerat intern (LSU SPI)
-00425D	Fahrpedalmodul, Plausibilitat
-004267	Lambdasonde, Nebenschlusserkennung
-004275	Lambdasonde, Heizung
-004276	Lambdasonde, Heizung
-00428B	Ladedruckregelung Niederdruckstufe, Regelabweichung
-004293	DDE-Steuergerat intern (Recovery locked)
-00429A	Ladedruckregelung Niederdruckstufe, Regelabweichung
-0042B5	Drehzahluberwachung
-0042E2	Umschaltung Raildruckregelung PCV
-0042F2	Umschaltung Raildruckregelung MeUn
-004300	Mengenregelventil, Ansteuerung
-00430E	Botschaft (FAHRZEUGTYP, 0x388)
-004310	Mengenregelventil, Ansteuerung
-004320	Mengenregelventil, Ansteuerung
-004324	Kuhlluftklappensystem
-004329	Kuhlluftklappensystem
-00432A	Umgebungsdrucksensor (im Steuergerat verbaut), Bereich
-00432B	Umgebungsdrucksensor (im Steuergerat verbaut), Bereich
-00432F	Kuhlluftklappensystem
-004330	Raildruckregelventil, Ansteuerung
-004334	Kuhlluftklappensystem
-00433A	Ladedrucksensor, Bereich
-00433B	Ladedrucksensor, Bereich
-004340	Raildruckregelventil, Ansteuerung
-004344	Kuhlluftklappensystem, Ansteuerung
-004349	Kuhlluftklappensystem, Ansteuerung
-00434A	Kuhlmitteltemperatursensor, Bereich
-00434B	Kuhlmitteltemperatursensor, Bereich
-00434E	Kuhlluftklappensystem, Ansteuerung
-00434F	Kuhlluftklappensystem, Ansteuerung
-004350	Raildruckregelventil, Ansteuerung
-00435A	Kraftstofftemperatursensor, Bereich
-00435B	Kraftstofftemperatursensor, Bereich
-004360	Stromregelung fur Raildruckregelventil
-004361	Stromregelung fur Raildruckregelventil
-00436A	Ladelufttemperatursensor, Bereich
-00436B	Ladelufttemperatursensor, Bereich
-00437D	Drehmomentuberwachung DCC
-004390	Ladelufttemperatursensor, Signal
-004391	Ladelufttemperatursensor, Signal
-00439F	Nullgangsensor, Plausibilitat
-0043A0	Startfreigabeleitung zum CAS, Ansteuerung
-0043A1	Startfreigabeleitung zum CAS, Ansteuerung
-0043A2	Startfreigabeleitung zum CAS, Ansteuerung
-0043A3	Startfreigabeleitung zum CAS, Ansteuerung
-0043C0	Drosselklappensteller, Ansteuerung
-0043D1	Drosselklappensteller, Ansteuerung
-0043E2	Drosselklappensteller, Ansteuerung
-0043E3	Drosselklappensteller, Ansteuerung
-0043F0	Elektrischer Zuheizer, Ansteuerung
-0043F1	Elektrischer Zuheizer, Ansteuerung
-0043F2	Elektrischer Zuheizer, Ansteuerung
-0043F3	Elektrischer Zuheizer, Ansteuerung
-0043FD	Lambdasonde
-004403	DDE-Steuergerat intern (Recovery suppressed)
-00440A	Lambdasonde
-00440B	Lambdasonde
-004413	Injektor Zylinder 1, Ansteuerung
-00441C	Injektor Zylinder 1, Ansteuerung
-004423	Injektor Zylinder 2, Ansteuerung
-00442C	Injektor Zylinder 2, Ansteuerung
-004433	Injektor Zylinder 3, Ansteuerung
-00443C	Injektor Zylinder 3, Ansteuerung
-004443	Injektor Zylinder 4, Ansteuerung
-004445	Botschaft (DREHMOMENT_ANF_AFS, 0xB9)
-004446	Botschaft (DREHMOMENT_ANF_AFS, 0xB9)
-004447	Botschaft (DREHMOMENT_ANF_AFS, 0xB9)
-004448	Botschaft (DREHMOMENT_ANF_AFS, 0xB9)
-00444C	Injektor Zylinder 4, Ansteuerung
-004453	Injektor Zylinder 5, Ansteuerung
-004457	Botschaft (LENKRADWINKEL, 0xC4)
-004458	Botschaft (LENKRADWINKEL, 0xC4)
-00445C	Injektor Zylinder 5, Ansteuerung
-004463	Injektor Zylinder 6, Ansteuerung
-00446C	Injektor Zylinder 6, Ansteuerung
-004473	DDE-Steuergerat intern (Recovery visible)
-004477	Intelligenter Batterie Sensor
-00447A	Lambdasonde
-00447B	Lambdasonde
-00448A	Lambdasonde
-00448B	Lambdasonde
-00449A	Ladedrucksteller, Statusleitung
-00449B	Ladedrucksteller, Statusleitung
-0044C0	Anzahl gewunschter Einspritzungen begrenzt
-0044C1	Anzahl gewunschter Einspritzungen begrenzt
-0044C2	Anzahl gewunschter Einspritzungen begrenzt
-0044C3	Anzahl gewunschter Einspritzungen begrenzt
-0044CC	Ladedrucksteller
-0044CF	Partikelfiltersystem
-0044DC	Ladedrucksteller
-0044EC	Ladedrucksteller, Ansteuerung
-0044FC	Ladedrucksteller
-004501	Abgasruckfuhr-Regelung, Regelabweichung
-004507	Abgasruckfuhr-Regelung, Regelabweichung
-004521	Ladedruckregelung, Regelabweichung
-00452A	Info - Partikelfiltersystem
-004530	Ladedruckregelung, Regelabweichung
-004560	Raildruck-Plausibilitat mengengeregelt
-004570	Raildruck-Plausibilitat mengengeregelt
-004577	Botschaft (CTR_CRASH_SWO_EKP, 0x135)
-004578	Botschaft (CTR_CRASH_SWO_EKP, 0x135)
-00457A	Abgastemperatur vor Kat, Plausibilitat
-00457D	Abgastemperatur vor Kat, Plausibilitat
-004580	Raildruck-Plausibilitat mengengeregelt
-004587	Kraftstofffilter
-00458A	Abgastemperatur vor Kat wahrend Regeneration, Plausibilitat
-004590	Raildruck-Plausibilitat mengengeregelt
-00459A	Abgastemperatur vor Partikelfilter, Plausibilitat
-00459D	Abgastemperatur vor Partikelfilter, Plausibilitat
-0045A0	Raildruck-Plausibilitat mengengeregelt
-0045A1	Gluhsteuergerat, Bandmodus aktiv
-0045AA	Abgastemperatur vor Partikelfilter wahrend Regeneration, Plausibilitat
-004600	Raildruck-Plausibilitat druckgeregelt
-004610	Raildruck-Plausibilitat druckgeregelt
-004612	Lambdaregelung, Plausibilitat
-004613	Lambdaregelung, Plausibilitat
-004618	Umgebungsdrucksensor (im Steuergerat verbaut)
-004620	Raildruck-Plausibilitat druckgeregelt
-004621	Lambdaregelung, Plausibilitat
-004628	Partikelfiltersystem
-004630	Raildruck-Plausibilitat druckgeregelt
-004634	Partikelfiltersystem
-004638	Botschaft (DIENSTE-Verbraucherstatus, 0x580-0x5FF)
-004639	Partikelfiltersystem
-004640	Raildruck-Plausibilitat druckgeregelt
-004644	Botschaft (VERZOEGERUNG_ANF_EMF, 0xAE)
-004649	Botschaft (VERZOEGERUNG_ANF_EMF, 0xAE)
-00464A	Drosselklappe, Positionsregelung
-00464B	Drosselklappe, Positionsregelung
-00464E	Botschaft (VERZOEGERUNG_ANF_EMF, 0xAE)
-00464F	Botschaft (VERZOEGERUNG_ANF_EMF, 0xAE)
-004654	DDE-Steuergerat intern (MoCSOPPSIniTimeOut)
-004656	DDE-Steuergerat intern (LSU SPI)
-004659	DDE-Steuergerat intern (MoCSOPOSTimeOut)
-00465E	DDE-Steuergerat intern (MoCSOPErrSPI)
-00465F	DDE-Steuergerat intern (MoCSOPErrRespTime)
-004660	Versorgungsspannung
-004661	Versorgungsspannung
-004664	DDE-Steuergerat intern (MoCSOPErrMMRespByte)
-004665	Partikelfiltersystem
-004666	Partikelfiltersystem
-004667	Partikelfiltersystem
-004669	DDE-Steuergerat intern (IVHFreeInjPlcErr)
-004670	Speisespannung 1
-004674	FMO Einspritzmengen-Beobachter
-004677	Drosselklappensteller
-004679	FMO Einspritzmengen-Beobachter
-004680	Speisespannung 2
-004684	Drallklappensteller, Positionsregelung
-004687	Drosselklappensteller
-004689	Drallklappensteller, Positionsregelung
-004690	Speisespannung 3
-004697	Drosselklappensteller
-0046A4	NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx
-0046A7	Drallklappensteller
-0046A9	NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx
-0046AA	Drosselklappensteller Position, Langzeit-Drift
-0046AE	NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx
-0046B4	NOx-Sensor vor DeNOx-Kat, Plausibilitat NOx
-0046B7	Drallklappensteller
-0046B9	NOx-Sensor vor DeNOx-Kat, Plausibilitat NOx
-0046BA	Drosselklappensteller Position, Kurzzeit-Drift
-0046BE	NOx-Sensor vor DeNOx-Kat, Plausibilitat NOx
-0046C0	DDE-Steuergerat intern (MoCComErrCnt)
-0046C1	DDE-Steuergerat intern (MoCComSPI)
-0046C7	Drallklappensteller
-0046D5	Verdichter-Bypassklappe, Ansteuerung
-0046D6	Verdichter-Bypassklappe, Ansteuerung
-0046D7	Verdichter-Bypassklappe, Ansteuerung
-0046D8	Verdichter-Bypassklappe, Ansteuerung
-0046E5	Wastegate-Ventil, Ansteuerung
-0046F6	Wastegate-Ventil, Ansteuerung
-004707	Wastegate-Ventil, Ansteuerung
-004708	Wastegate-Ventil, Ansteuerung
-004711	DDE-Steuergerat intern (MoCSOPMM)
-004712	DDE-Steuergerat intern (MoCSOPUpLi)
-004713	DDE-Steuergerat intern (MoCSOPLoLi)
-004716	Dummyfehler 1
-00471E	NOx-Sensor vor DeNOx-Kat, Heizung
-00471F	NOx-Sensor nach DeNOx-Kat, Heizung
-004724	NOx-Sensor nach DeNOx-Kat, Plausibilitat Lambda
-004729	NOx-Sensor nach DeNOx-Kat, Plausibilitat Lambda
-00472E	NOx-Sensor nach DeNOx-Kat, Bereich NOx
-00472F	NOx-Sensor nach DeNOx-Kat, Bereich NOx
-004730	Mengenregelventil Stromregelung
-004731	Mengenregelventil Stromregelung
-004740	DDE-Steuergerat intern (MoFOvR)
-004742	Lambdasonde, Plausibilitat
-004743	Lambdasonde nach Kat, Plausibilitat
-004744	NOx-Sensor nach DeNOx-Kat, Signal NOx, binares Lambda, lineares Lambda oder Heizung
-004749	NOx-Sensor nach DeNOx-Kat, Signal NOx, binares Lambda, lineares Lambda oder Heizung
-00474E	NOx-Sensor nach DeNOx-Kat, Plausibilitat
-00474F	NOx-Sensor vor DeNOx-Kat, Plausibilitat
-004754	NOx-Sensor vor DeNOx-Kat, Bereich NOx
-004759	NOx-Sensor vor DeNOx-Kat, Bereich NOx
-00475E	NOx-Sensor vor DeNOx-Kat, Signal NOx, binares Lambda, lineares Lambda oder Heizung
-00475F	NOx-Sensor vor DeNOx-Kat, Signal NOx, binares Lambda, lineares Lambda oder Heizung
-004760	Olniveau (Layer_MOELNIV)
-004764	NOx-Sensor vor DeNOx-Kat, Bereich lineares Lambda
-004769	NOx-Sensor vor DeNOx-Kat, Bereich lineares Lambda
-00476E	NOx-Sensor vor DeNOx-Kat, Plausibilitat Lambda
-00476F	NOx-Sensor vor DeNOx-Kat, Plausibilitat Lambda
-004774	Niederdruck Abgasruckfuhrsteller Position, Langzeit-Drift
-004779	Niederdruck Abgasruckfuhrsteller Position, Kurzzeit-Drift
-00477E	NOx-Sensor vor DeNOx-Kat, Bereich binares Lambda
-00477F	NOx-Sensor vor DeNOx-Kat, Bereich binares Lambda
-004780	DDE-Steuergerat intern (MoCADCTst)
-004784	Niederdruck Abgasruckfuhrsteller Positionssensor, Signal
-004789	Niederdruck Abgasruckfuhrsteller Positionssensor, Signal
-00478E	Niederdruck Abgasruckfuhrventil, Plausibilitat
-00478F	Niederdruck Abgasruckfuhrventil, Plausibilitat
-004794	Niederdruck Abgasruckfuhrsteller, Ansteuerung
-004799	Niederdruck Abgasruckfuhrsteller, Ansteuerung
-00479E	Niederdruck Abgasruckfuhrsteller, Ansteuerung
-00479F	Niederdruck Abgasruckfuhrventil, Plausibilitat
-0047A4	Niederdruck Abgasruckfuhrsteller Ausgang 2 (DC-), Ansteuerung
-0047A9	Niederdruck Abgasruckfuhrsteller, Ansteuerung
-0047AE	Niederdruck Abgasruckfuhrsteller, Ansteuerung
-0047AF	Niederdruck Abgasruckfuhrsteller, Ansteuerung
-0047B4	Niederdruck Abgasruckfuhrsteller, Ansteuerung
-0047B9	Niederdruck Abgasruckfuhrsteller Ausgang 1 (DC+), Ansteuerung
-0047BE	Niederdruck Abgasruckfuhrsteller Ausgang 2 (DC-), Ansteuerung
-0047BF	Niederdruck Abgasruckfuhrsteller Ausgang 1 (DC+), Ansteuerung
-0047C4	Niederdruck Abgasruckfuhrsteller Positionsregelung
-0047C9	Niederdruck Abgasruckfuhrsteller Positionsregelung
-0047CE	Niederdruck Abgasruckfuhrsteller, Ansteuerung
-0047CF	Niederdruck Abgasruckfuhrsteller, Ansteuerung
-00480A	Partikelfiltersystem
-00480B	TD-Drehzahlsignal, Ansteuerung
-00480E	Botschaft (NOx-Sensor nach DeNOx-Kat, 0x130, Sensor-CAN)
-00480F	Botschaft (NOx-Sensor nach DeNOx-Kat, 0x130, Sensor-CAN)
-004814	DDE-Steuergerat intern (R2S2_MscComm1)
-004819	DDE-Steuergerat intern (R2S2_MscComm2)
-00481A	Partikelfiltersystem
-00481F	Botschaft (NOx-Sensor vor DeNOx-Kat, 0x135, Sensor-CAN)
-004820	Klimaleistungsausgang, Ansteuerung
-004821	Klimaleistungsausgang, Ansteuerung
-004822	Klimaleistungsausgang, Ansteuerung
-004823	Klimaleistungsausgang, Ansteuerung
-004824	Botschaft (ANF_RADMOM_PT, 0xBF)
-004829	Botschaft (ANF_RADMOM_PT, 0xBF)
-00482A	Energiesparmode aktiv
-00482B	Energiesparmode aktiv
-00482C	Energiesparmode aktiv
-00482E	Botschaft (ANF_RADMOM_PT, 0xBF)
-00482F	Botschaft (ANF_RADMOM_PT, 0xBF)
-004830	Ansauglufttemperatursensor
-004831	Ansauglufttemperatursensor
-004834	Botschaft (DREHMOMENT_ANF_DKG, 0xB8)
-004839	Botschaft (DREHMOMENT_ANF_DKG, 0xB8)
-00483D	Drosselklappensteller
-00483E	Botschaft (DREHMOMENT_ANF_DKG, 0xB8)
-00483F	Botschaft (DREHMOMENT_ANF_DKG, 0xB8)
-004844	Botschaft (GETRIEBEDATEN_3, 0x3B1)
-004849	Botschaft (GETRIEBEDATEN_3, 0x3B1)
-00484E	Botschaft (GETRIEBEDATEN_3, 0x3B1)
-00484F	Botschaft (GETRIEBEDATEN_3, 0x3B1)
-004851	Abgasruckfuhr-Kuhler, Plausibilitat
-004854	Motorprozessgrossen
-00485A	AGR-Kuhler Bypassventil, Ansteuerung
-00485B	AGR-Kuhler Bypassventil, Ansteuerung
-00485C	AGR-Kuhler Bypassventil, Ansteuerung
-00485D	AGR-Kuhler Bypassventil, Ansteuerung
-004862	Luftsystem, Luft- zu AGR-Massenstrom Plausibilitat
-004865	Luftsystem, Luft- zu AGR-Massenstrom Plausibilitat
-004868	Luftsystem, Luft- zu AGR-Massenstrom Plausibilitat
-00486A	Luftsystem, Luft- zu AGR-Massenstrom Plausibilitat
-00486B	NOx-Sensor vor DeNOx-Kat, Plausibilitat
-00486C	NOx-Sensor nach DeNOx-Kat, Plausibilitat
-004871	NOx-Sensor vor DeNOx-Kat, Plausibilitat
-004872	NOx-Sensor nach DeNOx-Kat, Plausibilitat
-00487E	Abgasruckfuhrventil, Plausibilitat
-00488F	Info - DDE Steuergerat
-004894	TD-Drehzahlsignal, Ansteuerung
-004899	TD-Drehzahlsignal, Ansteuerung
-00489E	TD-Drehzahlsignal, Ansteuerung
-0048A5	Botschaft (VEH_MOD, 0x315)
-0048A6	Botschaft (VEH_MOD, 0x315)
-0048A7	Botschaft (VEH_MOD, 0x315)
-0048A8	Botschaft (VEH_MOD, 0x315)
-0048A9	Raildrucksensor, Plausibilitat
-0048B4	Bremsunterdrucksensor, Plausibilitat
-0048BF	Niederdruck Abgasruckfuhrventil, Plausibilitat
-0048CE	DDE-Steuergerat intern (ADC2)
-0048D0	Abgasdrucksensor vor Turbine, Plausibilitat
-0048D1	Abgasdrucksensor vor Turbine, Plausibilitat
-0048D9	DDE-Steuergerat intern (ADC2)
-0048DC	Ladedrucksensor, Plausibilitat
-0048DD	Ladedrucksensor, Plausibilitat
-0048E0	Umgebungsdrucksensor (im Steuergerat verbaut), Plausibilitat
-0048E1	Umgebungsdrucksensor (im Steuergerat verbaut), Plausibilitat
-0048E4	DDE-Steuergerat intern (MoCADCNTP)
-0048EC	Drucksensoren, Plausibilitat
-0048ED	Temperatursensor 5, Plausibilitat
-0048EF	NOx-Sensoren, Anfragemodus
-0048F1	Ladedrucksteller VNT
-0048F2	DDE-Steuergerat intern (Antriebsstrang CAN Bus)
-0048F5	Ladedrucksteller VNT, Ansteuerung
-0048F6	Ladedrucksteller VNT
-0048F8	Ladedrucksteller VNT
-0048FA	Ladedrucksteller VNT
-0048FB	Ladedrucksteller VNT, Statusleitung
-0048FC	Ladedrucksteller VNT, Statusleitung
-0048FE	Ansauglufttemperatursensor, Plausibilitat
-004901	Ladedrucksteller VNT
-004902	Ladedrucksteller VNT
-004903	Ladedrucksteller VNT, Ansteuerung
-004905	Raildruckregelungsmodus, Plausibilitat
-004906	Drehzahlsensor Getriebe, Plausibilitat
-004909	Mengendriftkompensation zurucksetzen
-00490A	Olzustandssensor, Plausibilitat
-00490C	Olzustandssensor, Signal
-00490D	Olzustandssensor, Plausibilitat
+0040E9	Exhaust gas recirculation actuator, position control
+004120	DDE main relay
+004121	DDE main relay
+00412E	Message (STAT_ZV_KLAPPEN, 0x2FC)
+00412F	Message (STAT_ZV_KLAPPEN, 0x2FC)
+004130	Swirl flap actuator, activation
+004134	Neutral gear sensor, signal
+004139	Neutral gear sensor, signal
+00413E	Neutral gear sensor, signal
+00413F	Neutral gear sensor, signal
+004141	Swirl flap actuator, activation
+004152	Swirl flap actuator, activation
+004153	Swirl flap actuator, activation
+004165	Particulate filter system
+004166	Particulate filter system
+00416F	Neutral gear position, calibration
+004175	Exhaust temperature sensor before particulate filter, signal
+004176	Exhaust temperature sensor before particulate filter, signal
+004180	Boost pressure actuator, activation
+004185	Exhaust temperature sensor before catalytic converter, signal
+004186	Exhaust temperature sensor before catalytic converter, signal
+004191	Boost pressure actuator, activation
+00419A	Ambient pressure sensor (installed in control unit)
+00419B	Ambient pressure sensor (installed in control unit)
+0041A2	Boost pressure actuator, activation
+0041A3	Boost pressure actuator, activation
+0041AA	Boost pressure sensor
+0041AB	Boost pressure sensor
+0041B0	Exhaust gas recirculation actuator, activation
+0041BA	Exhaust back pressure sensor
+0041BB	Exhaust back pressure sensor
+0041CD	Plausibility pressure sensors
+0041D1	Exhaust gas recirculation actuator, activation
+0041D7	Oxygen sensor, signal Nernst voltage
+0041E2	Exhaust gas recirculation actuator, activation
+0041E3	Exhaust gas recirculation actuator, activation
+0041E7	Oxygen sensor, signal pump current
+0041ED	DDE control unit internal (cyclic authentication)
+0041F0	Electric fan, activation
+0041F1	Electric fan, activation
+0041F2	Electric fan, activation
+0041F3	Electric fan, activation
+0041F7	Oxygen sensor, signal virtual ground
+0041FD	DDE control unit internal (cyclic authentication)
+004205	Oxygen sensor, heating activation
+004206	Oxygen sensor, heating activation
+004207	Oxygen sensor, heating activation
+004208	Oxygen sensor, heating activation
+004217	Oxygen sensor
+004225	Oxygen sensor
+004226	Oxygen sensor
+004235	DDE control unit internal (LSU calibration)
+004236	DDE control unit internal (LSU calibration)
+004245	DDE control unit internal (LSU reference resistor)
+004246	DDE control unit internal (LSU reference resistor)
+004258	DDE control unit internal (LSU SPI)
+00425D	Accelerator pedal module, plausibility
+004267	Oxygen sensor, shunt detection
+004275	Oxygen sensor, heating
+004276	Oxygen sensor, heating
+00428B	Boost pressure control low-pressure stage, control deviation
+004293	DDE control unit internal (Recovery locked)
+00429A	Boost pressure control low-pressure stage, control deviation
+0042B5	Engine speed monitoring
+0042E2	Switchover rail pressure control PCV
+0042F2	Switchover rail pressure control MeUn
+004300	Quantity control valve, activation
+00430E	Message (FAHRZEUGTYP, 0x388)
+004310	Quantity control valve, activation
+004320	Quantity control valve, activation
+004324	Cooling air flap system
+004329	Cooling air flap system
+00432A	Ambient pressure sensor (installed in control unit), range
+00432B	Ambient pressure sensor (installed in control unit), range
+00432F	Cooling air flap system
+004330	Rail pressure control valve, activation
+004334	Cooling air flap system
+00433A	Boost pressure sensor, range
+00433B	Boost pressure sensor, range
+004340	Rail pressure control valve, activation
+004344	Cooling air flap system, activation
+004349	Cooling air flap system, activation
+00434A	Coolant temperature sensor, range
+00434B	Coolant temperature sensor, range
+00434E	Cooling air flap system, activation
+00434F	Cooling air flap system, activation
+004350	Rail pressure control valve, activation
+00435A	Fuel temperature sensor, range
+00435B	Fuel temperature sensor, range
+004360	Current control for rail pressure control valve
+004361	Current control for rail pressure control valve
+00436A	Charge air temperature sensor, range
+00436B	Charge air temperature sensor, range
+00437D	Torque monitoring DCC
+004390	Charge air temperature sensor, signal
+004391	Charge air temperature sensor, signal
+00439F	Neutral gear sensor, plausibility
+0043A0	Start enable line to CAS, activation
+0043A1	Start enable line to CAS, activation
+0043A2	Start enable line to CAS, activation
+0043A3	Start enable line to CAS, activation
+0043C0	Throttle actuator, activation
+0043D1	Throttle actuator, activation
+0043E2	Throttle actuator, activation
+0043E3	Throttle actuator, activation
+0043F0	Electric auxiliary heater, activation
+0043F1	Electric auxiliary heater, activation
+0043F2	Electric auxiliary heater, activation
+0043F3	Electric auxiliary heater, activation
+0043FD	Oxygen sensor
+004403	DDE control unit internal (Recovery suppressed)
+00440A	Oxygen sensor
+00440B	Oxygen sensor
+004413	Injector cylinder 1, activation
+00441C	Injector cylinder 1, activation
+004423	Injector cylinder 2, activation
+00442C	Injector cylinder 2, activation
+004433	Injector cylinder 3, activation
+00443C	Injector cylinder 3, activation
+004443	Injector cylinder 4, activation
+004445	Message (DREHMOMENT_ANF_AFS, 0xB9)
+004446	Message (DREHMOMENT_ANF_AFS, 0xB9)
+004447	Message (DREHMOMENT_ANF_AFS, 0xB9)
+004448	Message (DREHMOMENT_ANF_AFS, 0xB9)
+00444C	Injector cylinder 4, activation
+004453	Injector cylinder 5, activation
+004457	Message (LENKRADWINKEL, 0xC4)
+004458	Message (LENKRADWINKEL, 0xC4)
+00445C	Injector cylinder 5, activation
+004463	Injector cylinder 6, activation
+00446C	Injector cylinder 6, activation
+004473	DDE control unit internal (Recovery visible)
+004477	Intelligent battery sensor
+00447A	Oxygen sensor
+00447B	Oxygen sensor
+00448A	Oxygen sensor
+00448B	Oxygen sensor
+00449A	Boost pressure actuator, status line
+00449B	Boost pressure actuator, status line
+0044C0	Number of requested injections limited
+0044C1	Number of requested injections limited
+0044C2	Number of requested injections limited
+0044C3	Number of requested injections limited
+0044CC	Boost pressure actuator
+0044CF	Particulate filter system
+0044DC	Boost pressure actuator
+0044EC	Boost pressure actuator, activation
+0044FC	Boost pressure actuator
+004501	Exhaust gas recirculation control, control deviation
+004507	Exhaust gas recirculation control, control deviation
+004521	Boost pressure control, control deviation
+00452A	Info - particulate filter system
+004530	Boost pressure control, control deviation
+004560	Rail pressure plausibility quantity-controlled
+004570	Rail pressure plausibility quantity-controlled
+004577	Message (CTR_CRASH_SWO_EKP, 0x135)
+004578	Message (CTR_CRASH_SWO_EKP, 0x135)
+00457A	Exhaust temperature before catalytic converter, plausibility
+00457D	Exhaust temperature before catalytic converter, plausibility
+004580	Rail pressure plausibility quantity-controlled
+004587	Fuel filter
+00458A	Exhaust temperature before catalytic converter during regeneration, plausibility
+004590	Rail pressure plausibility quantity-controlled
+00459A	Exhaust temperature before particulate filter, plausibility
+00459D	Exhaust temperature before particulate filter, plausibility
+0045A0	Rail pressure plausibility quantity-controlled
+0045A1	Glow control unit, production line mode active
+0045AA	Exhaust temperature before particulate filter during regeneration, plausibility
+004600	Rail pressure plausibility pressure-controlled
+004610	Rail pressure plausibility pressure-controlled
+004612	Lambda control, plausibility
+004613	Lambda control, plausibility
+004618	Ambient pressure sensor (installed in control unit)
+004620	Rail pressure plausibility pressure-controlled
+004621	Lambda control, plausibility
+004628	Particulate filter system
+004630	Rail pressure plausibility pressure-controlled
+004634	Particulate filter system
+004638	Message (DIENSTE consumer status, 0x580-0x5FF)
+004639	Particulate filter system
+004640	Rail pressure plausibility pressure-controlled
+004644	Message (VERZOEGERUNG_ANF_EMF, 0xAE)
+004649	Message (VERZOEGERUNG_ANF_EMF, 0xAE)
+00464A	Throttle valve, position control
+00464B	Throttle valve, position control
+00464E	Message (VERZOEGERUNG_ANF_EMF, 0xAE)
+00464F	Message (VERZOEGERUNG_ANF_EMF, 0xAE)
+004654	DDE control unit internal (MoCSOPPSIniTimeOut)
+004656	DDE control unit internal (LSU SPI)
+004659	DDE control unit internal (MoCSOPOSTimeOut)
+00465E	DDE control unit internal (MoCSOPErrSPI)
+00465F	DDE control unit internal (MoCSOPErrRespTime)
+004660	Supply voltage
+004661	Supply voltage
+004664	DDE control unit internal (MoCSOPErrMMRespByte)
+004665	Particulate filter system
+004666	Particulate filter system
+004667	Particulate filter system
+004669	DDE control unit internal (IVHFreeInjPlcErr)
+004670	Supply voltage 1
+004674	FMO injection quantity observer
+004677	Throttle actuator
+004679	FMO injection quantity observer
+004680	Supply voltage 2
+004684	Swirl flap actuator, position control
+004687	Throttle actuator
+004689	Swirl flap actuator, position control
+004690	Supply voltage 3
+004697	Throttle actuator
+0046A4	NOx sensor after DeNOx catalytic converter, plausibility NOx
+0046A7	Swirl flap actuator
+0046A9	NOx sensor after DeNOx catalytic converter, plausibility NOx
+0046AA	Throttle actuator position, long-term drift
+0046AE	NOx sensor after DeNOx catalytic converter, plausibility NOx
+0046B4	NOx sensor before DeNOx catalytic converter, plausibility NOx
+0046B7	Swirl flap actuator
+0046B9	NOx sensor before DeNOx catalytic converter, plausibility NOx
+0046BA	Throttle actuator position, short-term drift
+0046BE	NOx sensor before DeNOx catalytic converter, plausibility NOx
+0046C0	DDE control unit internal (MoCComErrCnt)
+0046C1	DDE control unit internal (MoCComSPI)
+0046C7	Swirl flap actuator
+0046D5	Compressor bypass flap, activation
+0046D6	Compressor bypass flap, activation
+0046D7	Compressor bypass flap, activation
+0046D8	Compressor bypass flap, activation
+0046E5	Wastegate valve, activation
+0046F6	Wastegate valve, activation
+004707	Wastegate valve, activation
+004708	Wastegate valve, activation
+004711	DDE control unit internal (MoCSOPMM)
+004712	DDE control unit internal (MoCSOPUpLi)
+004713	DDE control unit internal (MoCSOPLoLi)
+004716	Dummy error 1
+00471E	NOx sensor before DeNOx catalytic converter, heating
+00471F	NOx sensor after DeNOx catalytic converter, heating
+004724	NOx sensor after DeNOx catalytic converter, plausibility lambda
+004729	NOx sensor after DeNOx catalytic converter, plausibility lambda
+00472E	NOx sensor after DeNOx catalytic converter, range NOx
+00472F	NOx sensor after DeNOx catalytic converter, range NOx
+004730	Quantity control valve current control
+004731	Quantity control valve current control
+004740	DDE control unit internal (MoFOvR)
+004742	Oxygen sensor, plausibility
+004743	Oxygen sensor after catalytic converter, plausibility
+004744	NOx sensor after DeNOx catalytic converter, signal NOx, binary lambda, linear lambda or heating
+004749	NOx sensor after DeNOx catalytic converter, signal NOx, binary lambda, linear lambda or heating
+00474E	NOx sensor after DeNOx catalytic converter, plausibility
+00474F	NOx sensor before DeNOx catalytic converter, plausibility
+004754	NOx sensor before DeNOx catalytic converter, range NOx
+004759	NOx sensor before DeNOx catalytic converter, range NOx
+00475E	NOx sensor before DeNOx catalytic converter, signal NOx, binary lambda, linear lambda or heating
+00475F	NOx sensor before DeNOx catalytic converter, signal NOx, binary lambda, linear lambda or heating
+004760	Oil level (Layer_MOELNIV)
+004764	NOx sensor before DeNOx catalytic converter, range linear lambda
+004769	NOx sensor before DeNOx catalytic converter, range linear lambda
+00476E	NOx sensor before DeNOx catalytic converter, plausibility lambda
+00476F	NOx sensor before DeNOx catalytic converter, plausibility lambda
+004774	Low-pressure exhaust gas recirculation actuator position, long-term drift
+004779	Low-pressure exhaust gas recirculation actuator position, short-term drift
+00477E	NOx sensor before DeNOx catalytic converter, range binary lambda
+00477F	NOx sensor before DeNOx catalytic converter, range binary lambda
+004780	DDE control unit internal (MoCADCTst)
+004784	Low-pressure exhaust gas recirculation actuator position sensor, signal
+004789	Low-pressure exhaust gas recirculation actuator position sensor, signal
+00478E	Low-pressure exhaust gas recirculation valve, plausibility
+00478F	Low-pressure exhaust gas recirculation valve, plausibility
+004794	Low-pressure exhaust gas recirculation actuator, activation
+004799	Low-pressure exhaust gas recirculation actuator, activation
+00479E	Low-pressure exhaust gas recirculation actuator, activation
+00479F	Low-pressure exhaust gas recirculation valve, plausibility
+0047A4	Low-pressure exhaust gas recirculation actuator output 2 (DC-), activation
+0047A9	Low-pressure exhaust gas recirculation actuator, activation
+0047AE	Low-pressure exhaust gas recirculation actuator, activation
+0047AF	Low-pressure exhaust gas recirculation actuator, activation
+0047B4	Low-pressure exhaust gas recirculation actuator, activation
+0047B9	Low-pressure exhaust gas recirculation actuator output 1 (DC+), activation
+0047BE	Low-pressure exhaust gas recirculation actuator output 2 (DC-), activation
+0047BF	Low-pressure exhaust gas recirculation actuator output 1 (DC+), activation
+0047C4	Low-pressure exhaust gas recirculation actuator position control
+0047C9	Low-pressure exhaust gas recirculation actuator position control
+0047CE	Low-pressure exhaust gas recirculation actuator, activation
+0047CF	Low-pressure exhaust gas recirculation actuator, activation
+00480A	Particulate filter system
+00480B	TD speed signal, activation
+00480E	Message (NOx sensor after DeNOx catalytic converter, 0x130, sensor CAN)
+00480F	Message (NOx sensor after DeNOx catalytic converter, 0x130, sensor CAN)
+004814	DDE control unit internal (R2S2_MscComm1)
+004819	DDE control unit internal (R2S2_MscComm2)
+00481A	Particulate filter system
+00481F	Message (NOx sensor before DeNOx catalytic converter, 0x135, sensor CAN)
+004820	Air conditioning power output, activation
+004821	Air conditioning power output, activation
+004822	Air conditioning power output, activation
+004823	Air conditioning power output, activation
+004824	Message (ANF_RADMOM_PT, 0xBF)
+004829	Message (ANF_RADMOM_PT, 0xBF)
+00482A	Energy saving mode active
+00482B	Energy saving mode active
+00482C	Energy saving mode active
+00482E	Message (ANF_RADMOM_PT, 0xBF)
+00482F	Message (ANF_RADMOM_PT, 0xBF)
+004830	Intake air temperature sensor
+004831	Intake air temperature sensor
+004834	Message (DREHMOMENT_ANF_DKG, 0xB8)
+004839	Message (DREHMOMENT_ANF_DKG, 0xB8)
+00483D	Throttle actuator
+00483E	Message (DREHMOMENT_ANF_DKG, 0xB8)
+00483F	Message (DREHMOMENT_ANF_DKG, 0xB8)
+004844	Message (GETRIEBEDATEN_3, 0x3B1)
+004849	Message (GETRIEBEDATEN_3, 0x3B1)
+00484E	Message (GETRIEBEDATEN_3, 0x3B1)
+00484F	Message (GETRIEBEDATEN_3, 0x3B1)
+004851	Exhaust gas recirculation cooler, plausibility
+004854	Engine process variables
+00485A	EGR cooler bypass valve, activation
+00485B	EGR cooler bypass valve, activation
+00485C	EGR cooler bypass valve, activation
+00485D	EGR cooler bypass valve, activation
+004862	Air system, air to EGR mass flow plausibility
+004865	Air system, air to EGR mass flow plausibility
+004868	Air system, air to EGR mass flow plausibility
+00486A	Air system, air to EGR mass flow plausibility
+00486B	NOx sensor before DeNOx catalytic converter, plausibility
+00486C	NOx sensor after DeNOx catalytic converter, plausibility
+004871	NOx sensor before DeNOx catalytic converter, plausibility
+004872	NOx sensor after DeNOx catalytic converter, plausibility
+00487E	Exhaust gas recirculation valve, plausibility
+00488F	Info - DDE control unit
+004894	TD speed signal, activation
+004899	TD speed signal, activation
+00489E	TD speed signal, activation
+0048A5	Message (VEH_MOD, 0x315)
+0048A6	Message (VEH_MOD, 0x315)
+0048A7	Message (VEH_MOD, 0x315)
+0048A8	Message (VEH_MOD, 0x315)
+0048A9	Rail pressure sensor, plausibility
+0048B4	Brake vacuum sensor, plausibility
+0048BF	Low-pressure exhaust gas recirculation valve, plausibility
+0048CE	DDE control unit internal (ADC2)
+0048D0	Exhaust pressure sensor before turbine, plausibility
+0048D1	Exhaust pressure sensor before turbine, plausibility
+0048D9	DDE control unit internal (ADC2)
+0048DC	Boost pressure sensor, plausibility
+0048DD	Boost pressure sensor, plausibility
+0048E0	Ambient pressure sensor (installed in control unit), plausibility
+0048E1	Ambient pressure sensor (installed in control unit), plausibility
+0048E4	DDE control unit internal (MoCADCNTP)
+0048EC	Pressure sensors, plausibility
+0048ED	Temperature sensor 5, plausibility
+0048EF	NOx sensors, request mode
+0048F1	Boost pressure actuator VNT
+0048F2	DDE control unit internal (drivetrain CAN bus)
+0048F5	Boost pressure actuator VNT, activation
+0048F6	Boost pressure actuator VNT
+0048F8	Boost pressure actuator VNT
+0048FA	Boost pressure actuator VNT
+0048FB	Boost pressure actuator VNT, status line
+0048FC	Boost pressure actuator VNT, status line
+0048FE	Intake air temperature sensor, plausibility
+004901	Boost pressure actuator VNT
+004902	Boost pressure actuator VNT
+004903	Boost pressure actuator VNT, activation
+004905	Rail pressure control mode, plausibility
+004906	Transmission speed sensor, plausibility
+004909	Reset quantity drift compensation
+00490A	Oil condition sensor, plausibility
+00490C	Oil condition sensor, signal
+00490D	Oil condition sensor, plausibility
 004910	CAN Bus B
-004911	Olzustandssensor, Signal
-004914	DDE-Steuergerat intern (MoFDCS)
-004915	Olzustandssensor, Plausibilitat
-004916	Olzustandssensor, Signal
-004917	Injektoren Bank 1, Ladeschalter
-004918	Oltemperatursensor, Plausibilitat
-004919	DDE-Steuergerat intern (ADC)
-00491A	Oltemperatursensor, Signal
-00491B	Olniveausensor, Plausibilitat
-00491D	Olniveausensor, Plausibilitat
-00491E	DDE-Steuergerat intern (ADC)
-00491F	Injektor Zylinder 6, Ansteuerung
-004921	Olniveausensor, Signal
-004924	Injektor Zylinder 5, Ansteuerung
-004929	Injektor Zylinder 4, Ansteuerung
-00492E	Injektor Zylinder 3, Ansteuerung
-00492F	Injektor Zylinder 2, Ansteuerung
-004934	Injektor Zylinder 1, Ansteuerung
-004939	Vorfoderdrucksensor vor Kraftstofffilter, Signal
-00493B	Botschaft (Powermanagement Standverbraucher, 0x580-0x5FF ID2=8)
-00493E	Vorfoderdrucksensor vor Kraftstofffilter, Signal
-00493F	Vorforderdrucksensor, Signal
-004941	DDE-Steuergerat intern (MoCSOPErrNoChk)
-004942	Starter-Generator im Riemen (Layer_SGRUVOLT)
-004943	Starter-Generator im Riemen (Layer_SGRUEBVOLT)
-004944	Vorforderdrucksensor, Signal
-004945	Botschaft (DIENSTE Anforderung MSA Funktion, 0x580-0x5FF ID2=19)
-004946	Botschaft (DIENSTE Anforderung Stufe Elektrolufter, 0x580-0x5FF ID2=21)
-004949	Gluhsteuergerat, Diagnoseruckmeldung
-00494A	Gluhsteuergerat, Diagnoseruckmeldung
-004954	DDE-Steuergerat intern (IVPSplyDCDCOff_0)
-004959	DDE-Steuergerat intern (IVPSplyDCDCOff_1)
-004964	Schaltbare Luftmassenmesser-Versorgung, Ansteuerung
-004969	Schaltbare Luftmassenmesser-Versorgung, Ansteuerung
-00496B	NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx
-00496C	NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx
-00496D	NOx-Sensor vor DeNOx-Kat, Plausibilitat NOx
-00496E	Schaltbare Luftmassenmesser-Versorgung, Ansteuerung
-00496F	Schaltbare Luftmassenmesser-Versorgung, Ansteuerung
-004976	NOx-Sensor vor DeNOx-Kat, Plausibilitat NOx
-004979	Freigabeleitung zum CAS, Ansteuerung
-00497B	Botschaft (OBDSensDiag, 0x580-0x5FF ID2=140)
-00497C	Abgasdrucksensor vor Turbine, Plausibilitat
-00497D	Abgasdrucksensor vor Turbine, Plausibilitat
-00497E	Botschaft (STAT_GANG_RUECKWAERTS, 0x3B0)
-00497F	Botschaft (STAT_GANG_RUECKWAERTS, 0x3B0)
-004986	Abgastemperatursensor vor Katalysator, Signal
-004987	Abgastemperatursensor vor Katalysator, Signal
-004988	Abgastemperatursensor vor Kat, Plausibilitat
-00498B	Abgastemperatursensor nach Niederdruck-Abgasruckfuhrkuhler, Bereich
-00498C	Abgastemperatursensor nach Niederdruck-Abgasruckfuhrkuhler, Bereich
-00498E	Olniveausensor
-004990	Abgasdrucksensor vor Turbine, Plausibilitat
-004991	Botschaft (STAT_KOMBI, 0x1B4)
-004992	Botschaft (STAT_KOMBI, 0x1B4)
-004993	Botschaft (STAT_KOMBI, 0x1B4)
-004995	Drehzahlsensor Getriebe, Plausibilitat
-004996	Drehzahlsensor Getriebe, Signal
-004998	Drehzahlsensor Getriebe, Signal
-00499B	Lambdasonde nach Kat
-00499C	Lambdasonde
-0049A1	LIN Bus, Kommunikation
-0049A2	Botschaft (A_TEMP_RELATIVZEIT, 0x310)
-0049A3	Botschaft (A_TEMP_RELATIVZEIT, 0x310)
-0049A5	LIN Bus, Kommunikation
-0049A6	LIN Bus, Kommunikation
-0049AB	Kupplung, Plausibilitat (Layer_CLTPRTS3)
-0049AC	Starter-Generator im Riemen, Diagnoseruckmeldung
-0049AF	Thermischer Olniveausensor
-0049B1	Starter-Generator im Riemen, Diagnoseruckmeldung
-0049B2	Starter-Generator im Riemen, Diagnoseruckmeldung
-0049B5	Starter-Generator im Riemen, Diagnoseruckmeldung
-0049B6	Starter-Generator im Riemen, Diagnoseruckmeldung
-0049B7	Botschaft (STAT_EKP, 0x335)
-0049B8	Botschaft (STAT_EKP, 0x335)
-0049BB	Starter-Generator im Riemen, Diagnoseruckmeldung
-0049BC	Starter-Generator im Riemen, Diagnoseruckmeldung
-0049BD	Starter-Generator im Riemen, Diagnoseruckmeldung
-0049BE	Drallklappe, Plausibilitat
-0049C1	Botschaft (MB_LIN_STATE, 0x2D, LIN)
-0049C2	Starter-Generator im Riemen, Diagnoseruckmeldung
-0049C7	Starter-Generator im Riemen, Diagnoseruckmeldung
-0049C8	Starter-Generator im Riemen, Diagnoseruckmeldung
-0049C9	DDE-Steuergerat intern (MoCROMErrXPg)
-0049CB	Starter-Generator im Riemen, Diagnoseruckmeldung
-0049CC	Starter-Generator im Riemen, Diagnoseruckmeldung
-0049D4	Raildruckregelventil, Ansteuerung
-0049D9	Abgasgegendruck nach Turbine, Plausibilitat
-0049E4	Lambdasonde, Signal Pumpstrom, Nernstspannung oder virtuelle Masse
-0049E7	Drosselklappensteller
-0049EF	Lambdasonde, Signal Pumpstrom, Nernstspannung oder virtuelle Masse
+004911	Oil condition sensor, signal
+004914	DDE control unit internal (MoFDCS)
+004915	Oil condition sensor, plausibility
+004916	Oil condition sensor, signal
+004917	Injectors bank 1, charging switch
+004918	Oil temperature sensor, plausibility
+004919	DDE control unit internal (ADC)
+00491A	Oil temperature sensor, signal
+00491B	Oil level sensor, plausibility
+00491D	Oil level sensor, plausibility
+00491E	DDE control unit internal (ADC)
+00491F	Injector cylinder 6, activation
+004921	Oil level sensor, signal
+004924	Injector cylinder 5, activation
+004929	Injector cylinder 4, activation
+00492E	Injector cylinder 3, activation
+00492F	Injector cylinder 2, activation
+004934	Injector cylinder 1, activation
+004939	Pre-supply pressure sensor before fuel filter, signal
+00493B	Message (power management stationary consumers, 0x580-0x5FF ID2=8)
+00493E	Pre-supply pressure sensor before fuel filter, signal
+00493F	Pre-supply pressure sensor, signal
+004941	DDE control unit internal (MoCSOPErrNoChk)
+004942	Belt-driven starter generator (Layer_SGRUVOLT)
+004943	Belt-driven starter generator (Layer_SGRUEBVOLT)
+004944	Pre-supply pressure sensor, signal
+004945	Message (DIENSTE request MSA function, 0x580-0x5FF ID2=19)
+004946	Message (DIENSTE request electric fan stage, 0x580-0x5FF ID2=21)
+004949	Glow control unit, diagnostic feedback
+00494A	Glow control unit, diagnostic feedback
+004954	DDE control unit internal (IVPSplyDCDCOff_0)
+004959	DDE control unit internal (IVPSplyDCDCOff_1)
+004964	Switchable air mass meter supply, activation
+004969	Switchable air mass meter supply, activation
+00496B	NOx sensor after DeNOx catalytic converter, plausibility NOx
+00496C	NOx sensor after DeNOx catalytic converter, plausibility NOx
+00496D	NOx sensor before DeNOx catalytic converter, plausibility NOx
+00496E	Switchable air mass meter supply, activation
+00496F	Switchable air mass meter supply, activation
+004976	NOx sensor before DeNOx catalytic converter, plausibility NOx
+004979	Enable line to CAS, activation
+00497B	Message (OBDSensDiag, 0x580-0x5FF ID2=140)
+00497C	Exhaust pressure sensor before turbine, plausibility
+00497D	Exhaust pressure sensor before turbine, plausibility
+00497E	Message (STAT_GANG_RUECKWAERTS, 0x3B0)
+00497F	Message (STAT_GANG_RUECKWAERTS, 0x3B0)
+004986	Exhaust temperature sensor before catalytic converter, signal
+004987	Exhaust temperature sensor before catalytic converter, signal
+004988	Exhaust temperature sensor before catalytic converter, plausibility
+00498B	Exhaust temperature sensor after low-pressure EGR cooler, range
+00498C	Exhaust temperature sensor after low-pressure EGR cooler, range
+00498E	Oil level sensor
+004990	Exhaust pressure sensor before turbine, plausibility
+004991	Message (STAT_KOMBI, 0x1B4)
+004992	Message (STAT_KOMBI, 0x1B4)
+004993	Message (STAT_KOMBI, 0x1B4)
+004995	Transmission speed sensor, plausibility
+004996	Transmission speed sensor, signal
+004998	Transmission speed sensor, signal
+00499B	Oxygen sensor after catalytic converter
+00499C	Oxygen sensor
+0049A1	LIN bus, communication
+0049A2	Message (A_TEMP_RELATIVZEIT, 0x310)
+0049A3	Message (A_TEMP_RELATIVZEIT, 0x310)
+0049A5	LIN bus, communication
+0049A6	LIN bus, communication
+0049AB	Clutch, plausibility (Layer_CLTPRTS3)
+0049AC	Belt-driven starter generator, diagnostic feedback
+0049AF	Thermal oil level sensor
+0049B1	Belt-driven starter generator, diagnostic feedback
+0049B2	Belt-driven starter generator, diagnostic feedback
+0049B5	Belt-driven starter generator, diagnostic feedback
+0049B6	Belt-driven starter generator, diagnostic feedback
+0049B7	Message (STAT_EKP, 0x335)
+0049B8	Message (STAT_EKP, 0x335)
+0049BB	Belt-driven starter generator, diagnostic feedback
+0049BC	Belt-driven starter generator, diagnostic feedback
+0049BD	Belt-driven starter generator, diagnostic feedback
+0049BE	Swirl flap, plausibility
+0049C1	Message (MB_LIN_STATE, 0x2D, LIN)
+0049C2	Belt-driven starter generator, diagnostic feedback
+0049C7	Belt-driven starter generator, diagnostic feedback
+0049C8	Belt-driven starter generator, diagnostic feedback
+0049C9	DDE control unit internal (MoCROMErrXPg)
+0049CB	Belt-driven starter generator, diagnostic feedback
+0049CC	Belt-driven starter generator, diagnostic feedback
+0049D4	Rail pressure control valve, activation
+0049D9	Exhaust back pressure after turbine, plausibility
+0049E4	Oxygen sensor, signal pump current, Nernst voltage or virtual ground
+0049E7	Throttle actuator
+0049EF	Oxygen sensor, signal pump current, Nernst voltage or virtual ground
 0049F0	CAN Bus C
 0049F1	CAN Bus D
-0049F2	Botschaft (GESCHWINDIGKEIT_RAD, 0xCE)
-0049F3	Botschaft (GESCHWINDIGKEIT_RAD, 0xCE)
-0049F4	Motorabstellzeit, Plausibilitat
-0049F5	DDE-Steuergerat intern (LSU nach Kat SPI)
-0049F6	Lambdasonde nach Kat, Nebenschlusserkennung
-0049F7	Drallklappensteller
-0049F9	DDE-Steuergerat intern (MonUMinSupply1)
-0049FC	DDE-Steuergerat intern (LSU nach Kat Referenzwiderstand)
-0049FD	DDE-Steuergerat intern (LSU nach Kat Referenzwiderstand)
-0049FE	DDE-Steuergerat intern (MonUMaxSupply1)
-0049FF	Gluhsteuergerat, Diagnoseruckmeldung
-004A00	Lambdasonde nach Kat, Druckkompensation
-004A01	Lambdasonde nach Kat, Druckkompensation
-004A02	WakeUp-Leitung (BN 12h) bzw. Klemme 15 (BN 11h)
-004A03	WakeUp-Leitung (BN 12h) bzw. Klemme 15 (BN 11h)
-004A04	Gluhsteuergerat, Diagnoseruckmeldung
+0049F2	Message (GESCHWINDIGKEIT_RAD, 0xCE)
+0049F3	Message (GESCHWINDIGKEIT_RAD, 0xCE)
+0049F4	Engine off time, plausibility
+0049F5	DDE control unit internal (LSU after cat SPI)
+0049F6	Oxygen sensor after catalytic converter, shunt detection
+0049F7	Swirl flap actuator
+0049F9	DDE control unit internal (MonUMinSupply1)
+0049FC	DDE control unit internal (LSU after cat reference resistor)
+0049FD	DDE control unit internal (LSU after cat reference resistor)
+0049FE	DDE control unit internal (MonUMaxSupply1)
+0049FF	Glow control unit, diagnostic feedback
+004A00	Oxygen sensor after catalytic converter, pressure compensation
+004A01	Oxygen sensor after catalytic converter, pressure compensation
+004A02	Wake-up line (BN 12h) or terminal 15 (BN 11h)
+004A03	Wake-up line (BN 12h) or terminal 15 (BN 11h)
+004A04	Glow control unit, diagnostic feedback
 004A07	Generator (Layer_BSD)
 004A08	Generator (Layer_BSD)
-004A09	Gluhsteuergerat, Diagnoseruckmeldung
-004A0B	Lambdasonde nach Kat
-004A0C	Lambdasonde nach Kat
-004A0D	Lambdasonde nach Kat
-004A0E	Gluhsteuergerat, Diagnoseruckmeldung
-004A0F	Gluhsteuergerat, Diagnoseruckmeldung
-004A10	Bitserielle Datenschnittstelle BSD
-004A11	Lambdasonde nach Kat
-004A12	Lambdasonde nach Kat
-004A14	Gluhstift Zylinder 6, Ansteuerung
+004A09	Glow control unit, diagnostic feedback
+004A0B	Oxygen sensor after catalytic converter
+004A0C	Oxygen sensor after catalytic converter
+004A0D	Oxygen sensor after catalytic converter
+004A0E	Glow control unit, diagnostic feedback
+004A0F	Glow control unit, diagnostic feedback
+004A10	Bit-serial data interface BSD
+004A11	Oxygen sensor after catalytic converter
+004A12	Oxygen sensor after catalytic converter
+004A14	Glow plug cylinder 6, activation
 004A15	Generator (Layer_GEN)
 004A17	Generator (Layer_GEN)
 004A18	Generator (Layer_GEN)
-004A19	Gluhstift Zylinder 6, Ansteuerung
-004A1B	Lambdasonde nach Kat
-004A1C	DDE-Steuergerat intern (LSU nach Kat Kalibrierung)
-004A1D	DDE-Steuergerat intern (LSU nach Kat Kalibrierung)
-004A1E	Gluhstift Zylinder 6, Ansteuerung
-004A1F	Gluhsteuergerat
-004A20	Lambdasonde nach Kat
-004A21	Lambdasonde nach Kat
-004A24	Gluhstift Zylinder 5, Ansteuerung
-004A25	Intelligenter Batterie Sensor (Layer_DIBS1)
-004A27	Intelligenter Batterie Sensor (Layer_DIBS1)
-004A28	Intelligenter Batterie Sensor (Layer_DIBS1)
-004A29	Gluhstift Zylinder 5, Ansteuerung
-004A2A	Lambdasonde nach Kat, Signal Pumpstrom, Nernstspannung oder virtuelle Masse
-004A2B	Lambdasonde nach Kat, Signal Pumpstrom, Nernstspannung oder virtuelle Masse
-004A2D	DDE-Steuergerat intern (LSU nach Kat SPI)
-004A2E	Gluhstift Zylinder 5, Ansteuerung
-004A2F	Gluhsteuergerat
-004A34	Gluhstift Zylinder 4, Ansteuerung
-004A35	Intelligenter Batterie Sensor (Layer_DIBS2)
-004A37	Intelligenter Batterie Sensor (Layer_DIBS2)
-004A38	Intelligenter Batterie Sensor (Layer_DIBS2)
-004A39	Gluhstift Zylinder 4, Ansteuerung
-004A3B	Lambdasonde nach Kat
-004A3C	Lambdasonde nach Kat
-004A3D	Lambdasonde nach Kat, Signal virtuelle Masse
-004A3E	Gluhstift Zylinder 4, Ansteuerung
-004A3F	Gluhsteuergerat
-004A44	Gluhstift Zylinder 3, Ansteuerung
-004A45	Intelligenter Batterie Sensor (Layer_DIBS3)
-004A47	Intelligenter Batterie Sensor (Layer_DIBS3)
-004A48	Intelligenter Batterie Sensor (Layer_DIBS3)
-004A49	Gluhstift Zylinder 3, Ansteuerung
-004A4B	Lambdasonde nach Kat, Signal Pumpstrom
-004A4C	Lambdasonde nach Kat, Signal Nernstspannung
-004A4D	Lambdasonde nach Kat, Heizung
-004A4E	Gluhstift Zylinder 3, Ansteuerung
-004A4F	Gluhsteuergerat
-004A52	Lambdasonde nach Kat, Heizung
-004A53	Lambdasonde nach Kat, Ansteuerung Heizung
-004A54	Gluhstift Zylinder 2, Ansteuerung
-004A56	Powermanagement Batterie (Layer_PMBATT)
-004A58	Powermanagement Batterie (Layer_PMBATT)
-004A59	Gluhstift Zylinder 2, Ansteuerung
-004A5B	Lambdasonde nach Kat, Ansteuerung Heizung
-004A5C	Lambdasonde nach Kat, Ansteuerung Heizung
-004A5D	Lambdasonde nach Kat, Ansteuerung Heizung
-004A5E	Gluhstift Zylinder 2, Ansteuerung
-004A5F	Gluhsteuergerat
-004A64	Gluhstift Zylinder 1, Ansteuerung
-004A65	Powermanagement Bordnetz (Layer_PMBN)
-004A66	Powermanagement Bordnetz (Layer_PMBN)
-004A67	Powermanagement Bordnetz (Layer_PMBN)
-004A68	Powermanagement Bordnetz (Layer_PMBN)
-004A69	Gluhstift Zylinder 1, Ansteuerung
-004A6B	Lambdasonde nach Kat
+004A19	Glow plug cylinder 6, activation
+004A1B	Oxygen sensor after catalytic converter
+004A1C	DDE control unit internal (LSU after cat calibration)
+004A1D	DDE control unit internal (LSU after cat calibration)
+004A1E	Glow plug cylinder 6, activation
+004A1F	Glow control unit
+004A20	Oxygen sensor after catalytic converter
+004A21	Oxygen sensor after catalytic converter
+004A24	Glow plug cylinder 5, activation
+004A25	Intelligent battery sensor (Layer_DIBS1)
+004A27	Intelligent battery sensor (Layer_DIBS1)
+004A28	Intelligent battery sensor (Layer_DIBS1)
+004A29	Glow plug cylinder 5, activation
+004A2A	Oxygen sensor after catalytic converter, signal pump current, Nernst voltage or virtual ground
+004A2B	Oxygen sensor after catalytic converter, signal pump current, Nernst voltage or virtual ground
+004A2D	DDE control unit internal (LSU after cat SPI)
+004A2E	Glow plug cylinder 5, activation
+004A2F	Glow control unit
+004A34	Glow plug cylinder 4, activation
+004A35	Intelligent battery sensor (Layer_DIBS2)
+004A37	Intelligent battery sensor (Layer_DIBS2)
+004A38	Intelligent battery sensor (Layer_DIBS2)
+004A39	Glow plug cylinder 4, activation
+004A3B	Oxygen sensor after catalytic converter
+004A3C	Oxygen sensor after catalytic converter
+004A3D	Oxygen sensor after catalytic converter, signal virtual ground
+004A3E	Glow plug cylinder 4, activation
+004A3F	Glow control unit
+004A44	Glow plug cylinder 3, activation
+004A45	Intelligent battery sensor (Layer_DIBS3)
+004A47	Intelligent battery sensor (Layer_DIBS3)
+004A48	Intelligent battery sensor (Layer_DIBS3)
+004A49	Glow plug cylinder 3, activation
+004A4B	Oxygen sensor after catalytic converter, signal pump current
+004A4C	Oxygen sensor after catalytic converter, signal Nernst voltage
+004A4D	Oxygen sensor after catalytic converter, heating
+004A4E	Glow plug cylinder 3, activation
+004A4F	Glow control unit
+004A52	Oxygen sensor after catalytic converter, heating
+004A53	Oxygen sensor after catalytic converter, heating activation
+004A54	Glow plug cylinder 2, activation
+004A56	Power management battery (Layer_PMBATT)
+004A58	Power management battery (Layer_PMBATT)
+004A59	Glow plug cylinder 2, activation
+004A5B	Oxygen sensor after catalytic converter, heating activation
+004A5C	Oxygen sensor after catalytic converter, heating activation
+004A5D	Oxygen sensor after catalytic converter, heating activation
+004A5E	Glow plug cylinder 2, activation
+004A5F	Glow control unit
+004A64	Glow plug cylinder 1, activation
+004A65	Power management vehicle electrical system (Layer_PMBN)
+004A66	Power management vehicle electrical system (Layer_PMBN)
+004A67	Power management vehicle electrical system (Layer_PMBN)
+004A68	Power management vehicle electrical system (Layer_PMBN)
+004A69	Glow plug cylinder 1, activation
+004A6B	Oxygen sensor after catalytic converter
 004A6C	xDFC_NSCSDet
-004A6D	DDE-Steuergerat intern (IVPSplyStopDCDC_1)
-004A6E	Gluhstift Zylinder 1, Ansteuerung
-004A6F	Gluhsteuergerat
-004A70	Kennfelder PhyMod_trq2qBasX_MAP falsch appliziert
-004A71	DDE-Steuergerat intern (IVPSplyStopDCDC_0)
-004A72	Drehzahlbegrenzung bei stehendem Fahrzeug
-004A74	Botschaft (ST_GSG_LIN, 0x18, LIN)
-004A79	Botschaft (Fehler_Status_GSG_LIN, 0x17, LIN)
-004A7A	Starter-Generator im Riemen (Layer_SGRTEMP)
-004A7B	Starter-Generator im Riemen (Layer_SGRSTABB)
-004A7D	Drehmomentuberwachung DCC
-004A7E	Gluhsteuergerat, Diagnoseruckmeldung
-004A7F	Gluhsteuergerat, Diagnoseruckmeldung
-004A81	Starter-Generator im Riemen (Layer_SGRMSA)
-004A82	Starter-Generator im Riemen (Layer_SGRMECH)
-004A83	Starter-Generator im Riemen (Layer_SGRKL50MSA)
-004A84	Kraftstofffilter
-004A89	Botschaft (GETRIEBEDATEN, 0xBA)
-004A8A	Dummyfehler (Layer_FltMngTst)
-004A8B	Dummyfehler (Layer_FltMngTst)
-004A8C	Dummyfehler (Layer_FltMngTst)
-004A8D	Dummyfehler (Layer_FltMngTst)
-004A8E	DDE-Steuergerat intern (Injektor Zylinder 1, Entladezeitregelung)
-004A8F	DDE-Steuergerat intern (Injektor Zylinder 2, Entladezeitregelung)
-004A90	Starter-Generator im Riemen (Layer_SGREL)
-004A91	Kupplung, Plausibilitat (Layer_CLTPRTS2)
-004A94	DDE-Steuergerat intern (Injektor Zylinder 3, Entladezeitregelung)
-004A95	Kupplung, Plausibilitat (Layer_CLTPRTS1)
-004A99	DDE-Steuergerat intern (Injektor Zylinder 4, Entladezeitregelung)
-004A9A	Ladedruckunterstutzter Regelklappensteller, Ansteuerung
-004A9B	Ladedruckunterstutzter Regelklappensteller, Ansteuerung
+004A6D	DDE control unit internal (IVPSplyStopDCDC_1)
+004A6E	Glow plug cylinder 1, activation
+004A6F	Glow control unit
+004A70	Characteristic maps PhyMod_trq2qBasX_MAP incorrectly applied
+004A71	DDE control unit internal (IVPSplyStopDCDC_0)
+004A72	Engine speed limitation with vehicle stationary
+004A74	Message (ST_GSG_LIN, 0x18, LIN)
+004A79	Message (Fehler_Status_GSG_LIN, 0x17, LIN)
+004A7A	Belt-driven starter generator (Layer_SGRTEMP)
+004A7B	Belt-driven starter generator (Layer_SGRSTABB)
+004A7D	Torque monitoring DCC
+004A7E	Glow control unit, diagnostic feedback
+004A7F	Glow control unit, diagnostic feedback
+004A81	Belt-driven starter generator (Layer_SGRMSA)
+004A82	Belt-driven starter generator (Layer_SGRMECH)
+004A83	Belt-driven starter generator (Layer_SGRKL50MSA)
+004A84	Fuel filter
+004A89	Message (GETRIEBEDATEN, 0xBA)
+004A8A	Dummy error (Layer_FltMngTst)
+004A8B	Dummy error (Layer_FltMngTst)
+004A8C	Dummy error (Layer_FltMngTst)
+004A8D	Dummy error (Layer_FltMngTst)
+004A8E	DDE control unit internal (injector cylinder 1, discharge time control)
+004A8F	DDE control unit internal (injector cylinder 2, discharge time control)
+004A90	Belt-driven starter generator (Layer_SGREL)
+004A91	Clutch, plausibility (Layer_CLTPRTS2)
+004A94	DDE control unit internal (injector cylinder 3, discharge time control)
+004A95	Clutch, plausibility (Layer_CLTPRTS1)
+004A99	DDE control unit internal (injector cylinder 4, discharge time control)
+004A9A	Boost pressure-assisted control flap actuator, activation
+004A9B	Boost pressure-assisted control flap actuator, activation
 004A9C	Generator
-004A9D	Ladedruckunterstutzter Regelklappensteller, Ansteuerung
-004A9E	DDE-Steuergerat intern (Injektor Zylinder 5, Entladezeitregelung)
-004A9F	DDE-Steuergerat intern (Injektor Zylinder 6, Entladezeitregelung)
-004AA4	DDE-Steuergerat intern (Injektor Zylinder 1, Spannungsregelung)
-004AA5	Ladedruckunterstutzter Regelklappensteller, Ansteuerung
-004AA6	DDE-Steuergerat intern (MoFVSS)
-004AA7	Botschaft (STAT_ANHAENGER, 0x2E4)
-004AA8	Botschaft (STAT_ANHAENGER, 0x2E4)
-004AA9	DDE-Steuergerat intern (Injektor Zylinder 2, Spannungsregelung)
-004AAA	Abgastemperatursensor 6, Plausibilitat
-004AAB	Abgastemperatursensor 5, Plausibilitat
-004AAD	Abgastemperatursensor vor SCR-Kat, Plausibilitat
-004AAE	DDE-Steuergerat intern (Injektor Zylinder 3, Spannungsregelung)
-004AAF	DDE-Steuergerat intern (Injektor Zylinder 4, Spannungsregelung)
-004AB1	Abgastemperatursensoren, Plausibilitat
-004AB2	Elektrischer Zuheizer
-004AB3	Abgastemperatursensor 6, Plausibilitat
-004AB4	DDE-Steuergerat intern (Injektor Zylinder 5, Spannungsregelung)
-004AB5	Abgastemperatursensor 5, Plausibilitat
-004AB6	Abgastemperatursensor 4, Plausibilitat
-004AB7	Botschaft (UHRZEIT_DATUM, 0x2F8)
-004AB8	Botschaft (UHRZEIT_DATUM, 0x2F8)
-004AB9	DDE-Steuergerat intern (Injektor Zylinder 6, Spannungsregelung)
-004ABA	Abgastemperatursensor vor SCR-Kat, Plausibilitat
-004ABB	Abgastemperatursensor vor Partikelfilter, Plausibilitat
-004ABC	Olzustandssensor
-004ABD	Abgastemperatursensor vor Kat, Plausibilitat
-004ABE	DDE-Steuergerat intern (Injektor Zylinder 1, Ansteuerspannung)
-004ABF	DDE-Steuergerat intern (Injektor Zylinder 2, Ansteuerspannung)
+004A9D	Boost pressure-assisted control flap actuator, activation
+004A9E	DDE control unit internal (injector cylinder 5, discharge time control)
+004A9F	DDE control unit internal (injector cylinder 6, discharge time control)
+004AA4	DDE control unit internal (injector cylinder 1, voltage control)
+004AA5	Boost pressure-assisted control flap actuator, activation
+004AA6	DDE control unit internal (MoFVSS)
+004AA7	Message (STAT_ANHAENGER, 0x2E4)
+004AA8	Message (STAT_ANHAENGER, 0x2E4)
+004AA9	DDE control unit internal (injector cylinder 2, voltage control)
+004AAA	Exhaust temperature sensor 6, plausibility
+004AAB	Exhaust temperature sensor 5, plausibility
+004AAD	Exhaust temperature sensor before SCR catalytic converter, plausibility
+004AAE	DDE control unit internal (injector cylinder 3, voltage control)
+004AAF	DDE control unit internal (injector cylinder 4, voltage control)
+004AB1	Exhaust temperature sensors, plausibility
+004AB2	Electric auxiliary heater
+004AB3	Exhaust temperature sensor 6, plausibility
+004AB4	DDE control unit internal (injector cylinder 5, voltage control)
+004AB5	Exhaust temperature sensor 5, plausibility
+004AB6	Exhaust temperature sensor 4, plausibility
+004AB7	Message (UHRZEIT_DATUM, 0x2F8)
+004AB8	Message (UHRZEIT_DATUM, 0x2F8)
+004AB9	DDE control unit internal (injector cylinder 6, voltage control)
+004ABA	Exhaust temperature sensor before SCR catalytic converter, plausibility
+004ABB	Exhaust temperature sensor before particulate filter, plausibility
+004ABC	Oil condition sensor
+004ABD	Exhaust temperature sensor before catalytic converter, plausibility
+004ABE	DDE control unit internal (injector cylinder 1, activation voltage)
+004ABF	DDE control unit internal (injector cylinder 2, activation voltage)
 004AC1	xDFC_EnhSRCMinT6ExhTMon
-004AC2	Elektrischer Zuheizer 2 (nv)
+004AC2	Electric auxiliary heater 2 (nv)
 004AC3	xDFC_EnhSRCMinT5ExhTMon
-004AC4	DDE-Steuergerat intern (Injektor Zylinder 3, Ansteuerspannung)
-004AC5	Oelqualitaetssensor
-004AC9	DDE-Steuergerat intern (Injektor Zylinder 4, Ansteuerspannung)
+004AC4	DDE control unit internal (injector cylinder 3, activation voltage)
+004AC5	Oil quality sensor
+004AC9	DDE control unit internal (injector cylinder 4, activation voltage)
 004ACA	xDFC_EnhSRCMinT4ExhTMon
 004ACB	xDFC_EnhSRCMaxT6ExhTMon
 004ACD	xDFC_EnhSRCMaxT5ExhTMon
-004ACE	DDE-Steuergerat intern (Injektor Zylinder 5, Ansteuerspannung)
-004ACF	DDE-Steuergerat intern (Injektor Zylinder 6, Ansteuerspannung)
+004ACE	DDE control unit internal (injector cylinder 5, activation voltage)
+004ACF	DDE control unit internal (injector cylinder 6, activation voltage)
 004AD1	xDFC_EnhSRCMaxT4ExhTMon
-004AD2	Elektrischer Zuheizer 3 (nv)
+004AD2	Electric auxiliary heater 3 (nv)
 004AD3	xDFC_NSCChar
-004AD4	DDE-Steuergerat intern (MoCSOPHwNoRdy)
-004AD5	Nullmengenadaption Injektor Zylinder 1
-004AD6	Nullmengenadaption Injektor Zylinder 1
-004ADA	Raildruckregelventil, Ansteuerung
-004ADB	Mengenregelventil, Ansteuerung
-004ADC	NOx Speicherkat, Plausibilitat
-004ADE	Drallklappe, Plausibilitat
-004ADF	Tankfullstand
-004AE0	Blow By -Heizung (Nordland) oder E-Boxlufter (Heissland), Ansteuerung
-004AE1	Blow By -Heizung (Nordland) oder E-Boxlufter (Heissland), Ansteuerung
-004AE2	Blow By -Heizung (Nordland) oder E-Boxlufter (Heissland), Ansteuerung
-004AE3	Blow By -Heizung (Nordland) oder E-Boxlufter (Heissland), Ansteuerung
-004AE4	Drallklappensteller, Ansteuerung
-004AE5	Nullmengenadaption Injektor Zylinder 2
-004AE6	Nullmengenadaption Injektor Zylinder 2
-004AE9	DDE-Steuergerat intern (EEP)
-004AEB	NOx Speicherkat, Plausibilitat
+004AD4	DDE control unit internal (MoCSOPHwNoRdy)
+004AD5	Zero quantity adaptation injector cylinder 1
+004AD6	Zero quantity adaptation injector cylinder 1
+004ADA	Rail pressure control valve, activation
+004ADB	Quantity control valve, activation
+004ADC	NOx storage catalytic converter, plausibility
+004ADE	Swirl flap, plausibility
+004ADF	Tank fill level
+004AE0	Blow-by heater (cold climate) or E-box fan (hot climate), activation
+004AE1	Blow-by heater (cold climate) or E-box fan (hot climate), activation
+004AE2	Blow-by heater (cold climate) or E-box fan (hot climate), activation
+004AE3	Blow-by heater (cold climate) or E-box fan (hot climate), activation
+004AE4	Swirl flap actuator, activation
+004AE5	Zero quantity adaptation injector cylinder 2
+004AE6	Zero quantity adaptation injector cylinder 2
+004AE9	DDE control unit internal (EEP)
+004AEB	NOx storage catalytic converter, plausibility
 004AEC	xDFC_NSCNOxStkRM
 004AED	xDFC_NSCNOxSlipMax
-004AEE	DDE-Steuergerat intern (EEP)
-004AEF	Botschaft (GETRIEBEDATEN, 0xBA)
-004AF0	Steuergeratetemperatursensor, Signal
-004AF1	Steuergeratetemperatursensor, Signal
+004AEE	DDE control unit internal (EEP)
+004AEF	Message (GETRIEBEDATEN, 0xBA)
+004AF0	Control unit temperature sensor, signal
+004AF1	Control unit temperature sensor, signal
 004AF2	xDFC_NSCNOxDyn
 004AF3	xDFC_NSCLamDynTrbnDsPosMin
-004AF4	Drallklappensteller Ausgang 1 (DC-), Ansteuerung
-004AF5	Nullmengenadaption Injektor Zylinder 3
-004AF6	Nullmengenadaption Injektor Zylinder 3
-004AF9	Drallklappensteller Ausgang 2 (DC-), Ansteuerung
-004AFA	Bremsunterdrucksensor, Signal
-004AFB	Bremsunterdrucksensor, Signal
+004AF4	Swirl flap actuator output 1 (DC-), activation
+004AF5	Zero quantity adaptation injector cylinder 3
+004AF6	Zero quantity adaptation injector cylinder 3
+004AF9	Swirl flap actuator output 2 (DC-), activation
+004AFA	Brake vacuum sensor, signal
+004AFB	Brake vacuum sensor, signal
 004AFC	xDFC_NSCLamDynTrbnDsNegMax
 004AFD	xDFC_NSCLamDynNSCDsPosMin
-004AFE	Drallklappensteller, Ansteuerung
-004AFF	Drallklappensteller, Ansteuerung
-004B00	Steuergeratetemperatur
-004B01	Lambdaregelung, Plausibilitat
-004B02	Lambdaregelung, Regelabweichung
-004B03	Lambdaregelung, Regelabweichung
-004B04	Drallklappensteller, Ansteuerung
-004B05	Nullmengenadaption Injektor Zylinder 4
-004B06	Nullmengenadaption Injektor Zylinder 4
-004B09	Drallklappensteller, Ansteuerung
+004AFE	Swirl flap actuator, activation
+004AFF	Swirl flap actuator, activation
+004B00	Control unit temperature
+004B01	Lambda control, plausibility
+004B02	Lambda control, control deviation
+004B03	Lambda control, control deviation
+004B04	Swirl flap actuator, activation
+004B05	Zero quantity adaptation injector cylinder 4
+004B06	Zero quantity adaptation injector cylinder 4
+004B09	Swirl flap actuator, activation
 004B0C	xDFC_NSCLamDynNSCDsNegMax
 004B0D	xDFC_NSCLamBinStkRMMin
-004B0E	Drallklappensteller Ausgang 1 (DC+), Ansteuerung
-004B0F	Drallklappensteller Ausgang 2 (DC+), Ansteuerung
-004B10	Laufruheregler
-004B11	Laufruheregler
-004B12	Botschaft (GESCHWINDIGKEIT, 0x1A0)
-004B13	Botschaft (GESCHWINDIGKEIT, 0x1A0)
-004B14	Drallklappensteller, Ansteuerung
-004B15	Nullmengenadaption Injektor Zylinder 5
-004B16	Nullmengenadaption Injektor Zylinder 5
-004B19	Abgasruckfuhrsteller, Ansteuerung
-004B1A	Kraftstofffilterheizung, Ansteuerung
-004B1B	Kraftstofffilterheizung, Ansteuerung
-004B1C	Kraftstofffilterheizung, Ansteuerung
-004B1D	Kraftstofffilterheizung, Ansteuerung
-004B1E	Abgasruckfuhrsteller, Ansteuerung
-004B1F	Abgasruckfuhrsteller, Ansteuerung
+004B0E	Swirl flap actuator output 1 (DC+), activation
+004B0F	Swirl flap actuator output 2 (DC+), activation
+004B10	Smooth running controller
+004B11	Smooth running controller
+004B12	Message (GESCHWINDIGKEIT, 0x1A0)
+004B13	Message (GESCHWINDIGKEIT, 0x1A0)
+004B14	Swirl flap actuator, activation
+004B15	Zero quantity adaptation injector cylinder 5
+004B16	Zero quantity adaptation injector cylinder 5
+004B19	Exhaust gas recirculation actuator, activation
+004B1A	Fuel filter heating, activation
+004B1B	Fuel filter heating, activation
+004B1C	Fuel filter heating, activation
+004B1D	Fuel filter heating, activation
+004B1E	Exhaust gas recirculation actuator, activation
+004B1F	Exhaust gas recirculation actuator, activation
 004B21	xDFC_NSCLamBinSlpMax
-004B22	Elektrolufter
+004B22	Electric fan
 004B23	xDFC_NSCLamBinDynMax
-004B24	Abgasruckfuhrsteller Ausgang 1 (DC+), Ansteuerung
-004B25	Nullmengenadaption Injektor Zylinder 6
-004B26	Nullmengenadaption Injektor Zylinder 6
-004B29	Abgasruckfuhrsteller Ausgang 2 (DC-), Ansteuerung
-004B2A	Ladedruckregelung, Plausibilitat
-004B2C	Botschaft (BEDIENUNG_MSA, 0x195)
-004B2D	Botschaft (BEDIENUNG_MSA, 0x195)
-004B2E	Abgasruckfuhrsteller Ausgang 1 (DC+), Ansteuerung
-004B2F	Abgasruckfuhrsteller Ausgang 2 (DC-), Ansteuerung
-004B32	Elektrolufter
-004B39	Abgasruckfuhrsteller, Ansteuerung
-004B3A	NOx-Sensor nach DeNOx-Kat, Signal lineares Lambda
-004B3B	NOx-Sensor nach DeNOx-Kat, Signal lineares Lambda
-004B3E	Abgasruckfuhrsteller, Ansteuerung
-004B3F	Abgasruckfuhrsteller, Ansteuerung
-004B41	NOx-Sensor nach DeNOx-Kat, Signal binares Lambda
-004B42	Elektrolufter
-004B43	NOx-Sensor nach DeNOx-Kat, Signal binares Lambda
-004B4A	Botschaft (DREHMOMENT_ANF_STE, 0xB1)
-004B4B	Botschaft (DREHMOMENT_ANF_STE, 0xB1)
-004B4C	Botschaft (DREHMOMENT_ANF_STE, 0xB1)
-004B4D	Botschaft (DREHMOMENT_ANF_STE, 0xB1)
-004B50	DDE-Steuergerat intern (Mengenabgleich)
-004B60	DDE-Steuergerat intern (Mengendriftkompensation)
-004B64	Motorol, kritische Olmasse
-004B69	Motorol, kritische Olmasse
-004B6A	NOx-Sensor vor DeNOx-Kat, Plausibilitat
-004B6C	Blow By -Heizung, Ansteuerung
-004B6E	Motorol, Zustand
-004B70	Blow By -Heizung, Ansteuerung
-004B72	Blow By -Heizung, Ansteuerung
-004B73	Blow By -Heizung, Ansteuerung
-004B74	Motorol, kritische Olviskositat
-004B79	Motorol, kritische Olviskositat
-004B7C	Versorgungsspannung
-004B7D	Versorgungsspannung
-004B7E	Abgasdrucksensor vor Turbine, Signal
-004B7F	Abgasdrucksensor vor Turbine, Signal
-004B81	Abgasruckfuhrraten-Regelung, Regelabweichung
-004B82	Abgasruckfuhrraten-Regelung, Regelabweichung
-004B83	Botschaft (NACHTANKMENGE, 0x311)
-004B8C	Abgasruckfuhr-Regelung, Funktion
-004B8D	Niederdruck-Abgasruckfuhr-Regelung
-004B90	Raildruckuberwachung bei Motorstart
-004B91	Oxidationskatalysator, Plausibilitat
-004B92	Abgastemperatursensor nach Niederdruck-Abgasruckfuhrkuhler, Plausibilitat
-004B93	Partikelfiltersystem
-004B94	Injektoren Bank 1, Ansteuerung
-004B99	Injektoren Bank 2, Ansteuerung
-004B9C	Partikelfiltersystem, Plausibilitat
-004B9D	Injektor Zylinder 4, Injektormengenabgleich
-004BA0	Ansauglufttemperatursensor, Signal
-004BA1	Ansauglufttemperatursensor, Signal
-004BA2	Injektor Zylinder 2, Injektormengenabgleich
-004BA3	Injektor Zylinder 6, Injektormengenabgleich
-004BA4	Injektoren, Spannungsmessung
-004BA5	Injektor Zylinder 3, Injektormengenabgleich
-004BA6	Injektor Zylinder 5, Injektormengenabgleich
-004BA8	Injektor Zylinder 1, Injektormengenabgleich
-004BA9	Injektoren, Spannungsmessung
-004BAE	Injektor Zylinder 1, Ansteuerung
-004BAF	Injektor Zylinder 2, Ansteuerung
-004BB4	Injektor Zylinder 3, Ansteuerung
-004BB9	Injektor Zylinder 4, Ansteuerung
-004BBA	Partikelfiltersystem
-004BBE	Injektor Zylinder 5, Ansteuerung
-004BBF	Injektor Zylinder 6, Ansteuerung
-004BC0	Luftmassenmesser
-004BC1	Luftmassenmesser
-004BC2	Luftmassenmesser
-004BC3	Abgastemperaturregler, Plausibilitat
-004BC4	Injektor Zylinder 1, Ansteuerung
-004BC5	Ansauglufttemperatursensor (Referenzsignal fur Luftmassenmesser)
-004BC6	Ansauglufttemperatursensor (Referenzsignal fur Luftmassenmesser)
-004BC8	Abgastemperaturregler, Plausibilitat
-004BC9	Injektor Zylinder 2, Ansteuerung
-004BCA	Diagnosemodus Kompressionstest
-004BCE	Injektor Zylinder 3, Ansteuerung
-004BCF	Injektor Zylinder 4, Ansteuerung
-004BD4	Injektor Zylinder 5, Ansteuerung
-004BD5	Motorlager, Ansteuerung
-004BD6	Motorlager, Ansteuerung
-004BD7	Motorlager, Ansteuerung
-004BD8	Motorlager, Ansteuerung
-004BD9	Injektor Zylinder 6, Ansteuerung
-004BDA	Kraftstoff-Vorforderdruckregelung (Layer_NDR1)
-004BDB	Kraftstoff-Vorforderdruckregelung (Layer_NDR1)
-004BDC	Kraftstoff-Vorforderdruckregelung (Layer_NDR1)
-004BDD	Kraftstoff-Vorforderdruckregelung (Layer_NDR1)
-004BDE	DDE-Steuergerat intern (EEP)
-004BDF	Botschaft (CODIERUNG_PM, 0x395)
-004BE2	Botschaft (GETRIEBEDATEN, 0xBA)
-004BE3	Botschaft (GETRIEBEDATEN, 0xBA)
-004BE4	Uberdrehzahlerkennung
-004BE5	Botschaft (GETRIEBEDATEN_2, 0x1A2)
-004BE6	Botschaft (GETRIEBEDATEN_2, 0x1A2)
-004BE7	Botschaft (GETRIEBEDATEN_2, 0x1A2)
-004BE8	Botschaft (GETRIEBEDATEN_2, 0x1A2)
-004BEA	Kraftstoff-Vorforderdruckregelung (Layer_NDR2)
-004BEB	Kraftstoff-Vorforderdruckregelung (Layer_NDR2)
-004BED	Kraftstoff-Vorforderdruckregelung (Layer_NDR2)
+004B24	Exhaust gas recirculation actuator output 1 (DC+), activation
+004B25	Zero quantity adaptation injector cylinder 6
+004B26	Zero quantity adaptation injector cylinder 6
+004B29	Exhaust gas recirculation actuator output 2 (DC-), activation
+004B2A	Boost pressure control, plausibility
+004B2C	Message (BEDIENUNG_MSA, 0x195)
+004B2D	Message (BEDIENUNG_MSA, 0x195)
+004B2E	Exhaust gas recirculation actuator output 1 (DC+), activation
+004B2F	Exhaust gas recirculation actuator output 2 (DC-), activation
+004B32	Electric fan
+004B39	Exhaust gas recirculation actuator, activation
+004B3A	NOx sensor after DeNOx catalytic converter, signal linear lambda
+004B3B	NOx sensor after DeNOx catalytic converter, signal linear lambda
+004B3E	Exhaust gas recirculation actuator, activation
+004B3F	Exhaust gas recirculation actuator, activation
+004B41	NOx sensor after DeNOx catalytic converter, signal binary lambda
+004B42	Electric fan
+004B43	NOx sensor after DeNOx catalytic converter, signal binary lambda
+004B4A	Message (DREHMOMENT_ANF_STE, 0xB1)
+004B4B	Message (DREHMOMENT_ANF_STE, 0xB1)
+004B4C	Message (DREHMOMENT_ANF_STE, 0xB1)
+004B4D	Message (DREHMOMENT_ANF_STE, 0xB1)
+004B50	DDE control unit internal (quantity calibration)
+004B60	DDE control unit internal (quantity drift compensation)
+004B64	Engine oil, critical oil mass
+004B69	Engine oil, critical oil mass
+004B6A	NOx sensor before DeNOx catalytic converter, plausibility
+004B6C	Blow-by heater, activation
+004B6E	Engine oil, condition
+004B70	Blow-by heater, activation
+004B72	Blow-by heater, activation
+004B73	Blow-by heater, activation
+004B74	Engine oil, critical oil viscosity
+004B79	Engine oil, critical oil viscosity
+004B7C	Supply voltage
+004B7D	Supply voltage
+004B7E	Exhaust pressure sensor before turbine, signal
+004B7F	Exhaust pressure sensor before turbine, signal
+004B81	Exhaust gas recirculation rate control, control deviation
+004B82	Exhaust gas recirculation rate control, control deviation
+004B83	Message (NACHTANKMENGE, 0x311)
+004B8C	Exhaust gas recirculation control, function
+004B8D	Low-pressure exhaust gas recirculation control
+004B90	Rail pressure monitoring at engine start
+004B91	Oxidation catalytic converter, plausibility
+004B92	Exhaust temperature sensor after low-pressure EGR cooler, plausibility
+004B93	Particulate filter system
+004B94	Injectors bank 1, activation
+004B99	Injectors bank 2, activation
+004B9C	Particulate filter system, plausibility
+004B9D	Injector cylinder 4, injector quantity calibration
+004BA0	Intake air temperature sensor, signal
+004BA1	Intake air temperature sensor, signal
+004BA2	Injector cylinder 2, injector quantity calibration
+004BA3	Injector cylinder 6, injector quantity calibration
+004BA4	Injectors, voltage measurement
+004BA5	Injector cylinder 3, injector quantity calibration
+004BA6	Injector cylinder 5, injector quantity calibration
+004BA8	Injector cylinder 1, injector quantity calibration
+004BA9	Injectors, voltage measurement
+004BAE	Injector cylinder 1, activation
+004BAF	Injector cylinder 2, activation
+004BB4	Injector cylinder 3, activation
+004BB9	Injector cylinder 4, activation
+004BBA	Particulate filter system
+004BBE	Injector cylinder 5, activation
+004BBF	Injector cylinder 6, activation
+004BC0	Air mass meter
+004BC1	Air mass meter
+004BC2	Air mass meter
+004BC3	Exhaust temperature controller, plausibility
+004BC4	Injector cylinder 1, activation
+004BC5	Intake air temperature sensor (reference signal for air mass meter)
+004BC6	Intake air temperature sensor (reference signal for air mass meter)
+004BC8	Exhaust temperature controller, plausibility
+004BC9	Injector cylinder 2, activation
+004BCA	Diagnostic mode compression test
+004BCE	Injector cylinder 3, activation
+004BCF	Injector cylinder 4, activation
+004BD4	Injector cylinder 5, activation
+004BD5	Engine mount, activation
+004BD6	Engine mount, activation
+004BD7	Engine mount, activation
+004BD8	Engine mount, activation
+004BD9	Injector cylinder 6, activation
+004BDA	Fuel pre-supply pressure control (Layer_NDR1)
+004BDB	Fuel pre-supply pressure control (Layer_NDR1)
+004BDC	Fuel pre-supply pressure control (Layer_NDR1)
+004BDD	Fuel pre-supply pressure control (Layer_NDR1)
+004BDE	DDE control unit internal (EEP)
+004BDF	Message (CODIERUNG_PM, 0x395)
+004BE2	Message (GETRIEBEDATEN, 0xBA)
+004BE3	Message (GETRIEBEDATEN, 0xBA)
+004BE4	Overspeed detection
+004BE5	Message (GETRIEBEDATEN_2, 0x1A2)
+004BE6	Message (GETRIEBEDATEN_2, 0x1A2)
+004BE7	Message (GETRIEBEDATEN_2, 0x1A2)
+004BE8	Message (GETRIEBEDATEN_2, 0x1A2)
+004BEA	Fuel pre-supply pressure control (Layer_NDR2)
+004BEB	Fuel pre-supply pressure control (Layer_NDR2)
+004BED	Fuel pre-supply pressure control (Layer_NDR2)
 004BEE	xDFC_EnhSRCMaxT3ExhTMon
-004BF0	NOx-Sensor nach DeNOx-Kat, Signal NOx
-004BF1	NOx-Sensor nach DeNOx-Kat, Versorgungsspannung
-004BF2	Botschaft (WAERMESTROM_KLIMA, 0x1B5)
-004BF3	Botschaft (WAERMESTROM_KLIMA, 0x1B5)
-004BF4	Abgasdifferenzdrucksensor Partikelfilter, Signal
-004BF5	NOx-Sensor vor DeNOx-Kat, Signal NOx
-004BF6	NOx-Sensor vor DeNOx-Kat, Versorgungsspannung
-004BF7	Botschaft (KILOMETERSTAND, 0x330)
-004BF8	Botschaft (KILOMETERSTAND, 0x330)
-004BF9	Abgasdifferenzdrucksensor Partikelfilter, Signal
+004BF0	NOx sensor after DeNOx catalytic converter, signal NOx
+004BF1	NOx sensor after DeNOx catalytic converter, supply voltage
+004BF2	Message (WAERMESTROM_KLIMA, 0x1B5)
+004BF3	Message (WAERMESTROM_KLIMA, 0x1B5)
+004BF4	Exhaust differential pressure sensor particulate filter, signal
+004BF5	NOx sensor before DeNOx catalytic converter, signal NOx
+004BF6	NOx sensor before DeNOx catalytic converter, supply voltage
+004BF7	Message (KILOMETERSTAND, 0x330)
+004BF8	Message (KILOMETERSTAND, 0x330)
+004BF9	Exhaust differential pressure sensor particulate filter, signal
 004BFC	xDFC_ExhFlpLPSRCMin
 004BFD	xDFC_ExhFlpLPSRCMax
 004BFE	xDFC_EnhSRCMinT3ExhTMon
-004C00	Botschaft (BEDIENUNG_TEMPOMAT, 0x194)
-004C01	Botschaft (BEDIENUNG_TEMPOMAT, 0x194)
-004C02	Botschaft (BEDIENUNG_TEMPOMAT, 0x194)
-004C03	Botschaft (BEDIENUNG_TEMPOMAT, 0x194)
-004C04	Abgastemperatursensor vor Kat, Plausibilitat
-004C05	Lambdasonde
-004C06	Botschaft (STAT_ARS, 0x1AC)
-004C07	Botschaft (STAT_ARS, 0x1AC)
-004C08	Botschaft (STAT_ARS, 0x1AC)
-004C09	Abgastemperatursensor vor Partikelfilter, Plausibilitat
+004C00	Message (BEDIENUNG_TEMPOMAT, 0x194)
+004C01	Message (BEDIENUNG_TEMPOMAT, 0x194)
+004C02	Message (BEDIENUNG_TEMPOMAT, 0x194)
+004C03	Message (BEDIENUNG_TEMPOMAT, 0x194)
+004C04	Exhaust temperature sensor before catalytic converter, plausibility
+004C05	Oxygen sensor
+004C06	Message (STAT_ARS, 0x1AC)
+004C07	Message (STAT_ARS, 0x1AC)
+004C08	Message (STAT_ARS, 0x1AC)
+004C09	Exhaust temperature sensor before particulate filter, plausibility
 004C0B	xDFC_ExhFlpLPSCG
 004C0C	xDFC_ExhFlpLPSCB
 004C0D	xDFC_ExhFlpLPOL
-004C0E	Abgastemperatursensor vor SCR-Kat, Plausibilitat
-004C0F	DDE-Steuergerat intern (IVDiaChp_0)
+004C0E	Exhaust temperature sensor before SCR catalytic converter, plausibility
+004C0F	DDE control unit internal (IVDiaChp_0)
 004C10	xDFC_ExhFlpLPGovDvtMin
 004C11	xDFC_ExhFlpLPGovDvtMax
-004C12	Botschaft (STAT_DSC, 0x19E)
-004C13	Botschaft (STAT_DSC, 0x19E)
-004C15	Botschaft (KLEMMENSTATUS, 0x130)
-004C16	Botschaft (KLEMMENSTATUS, 0x130)
-004C17	Botschaft (KLEMMENSTATUS, 0x130)
-004C18	Botschaft (KLEMMENSTATUS, 0x130)
-004C1B	Umgebungstemperatursensor, Bereich
-004C1C	Umgebungstemperatursensor, Bereich
-004C1D	Abgasruckfuhrsteller Positionssensor, Bereich
-004C20	Botschaft (DREHMOMENT_ANF_DSC, 0xB6)
-004C21	Botschaft (DREHMOMENT_ANF_DSC, 0xB6)
-004C22	Botschaft (DREHMOMENT_ANF_DSC, 0xB6)
-004C23	Botschaft (DREHMOMENT_ANF_DSC, 0xB6)
-004C25	Abgasruckfuhrsteller Positionssensor, Bereich
-004C26	Niederdruck Abgasruckfuhrsteller Positionssensor, Bereich
-004C27	Botschaft (GESCHWINDIGKEIT, 0x1A0)
-004C28	Botschaft (GESCHWINDIGKEIT, 0x1A0)
-004C2A	Injektoren, Ansteuerung
-004C2B	Niederdruck Abgasruckfuhrsteller Positionssensor, Bereich
-004C2C	Luftmassenmesser, Bereich
-004C2D	Luftmassenmesser, Bereich
-004C3C	Botschaft (SOLL_MOM_ANF, 0xBB)
-004C3D	Botschaft (SOLL_MOM_ANF, 0xBB)
-004C4E	Raildruckregelventil, Adaption
-004C4F	Raildruckregelventil, Adaption
-004C50	Abgastemperatursensor nach Niederdruck-Abgasruckfuhrkuhler, Plausibilitat
-004C51	Abgastemperatursensor nach Abgasruckfuhrkuhler, Plausibilitat
-004C52	Ladelufttemperatursensor, Plausibilitat
-004C59	Injektoren Bank 2, Ladeschalter
-004C5B	Umgebungstemperatursensor, Plausibilitat
-004C5E	Partikelfiltersystem
-004C63	Partikelfiltersystem
-004C6B	Abgastemperaturregler, Regelabweichung
-004C6C	Abgastemperaturregler, Regelabweichung
-004C6D	Abgastemperaturregler, Regelabweichung
-004C70	Abgastemperaturregler, Regelabweichung
-004C77	Botschaft (Ladedrucksteller-Diagnoseruckmeldung, 0xXX)
-004C78	Botschaft (Ladedrucksteller-Diagnoseruckmeldung, 0xXX)
-004C7D	Temperatursensoren, Plausibilitat
-004C81	Abgasdruck vor Turbine, Plausibilitat
-004C82	Botschaft (OBDSensDiag, 0xXX)
-004C83	Abgasdruck vor Turbine, Plausibilitat
-004C87	Niederdruck Abgasruckfuhr-Kuhler, Plausibilitat
-004C88	Abgasruckfuhr-Kuhler, Plausibilitat
-004C89	Kuhlmittelthermostat, Plausibilitat
-004C8B	Abgasdruck vor Turbine, Plausibilitat
-004C8C	Abgasdruck vor Turbine, Plausibilitat
+004C12	Message (STAT_DSC, 0x19E)
+004C13	Message (STAT_DSC, 0x19E)
+004C15	Message (KLEMMENSTATUS, 0x130)
+004C16	Message (KLEMMENSTATUS, 0x130)
+004C17	Message (KLEMMENSTATUS, 0x130)
+004C18	Message (KLEMMENSTATUS, 0x130)
+004C1B	Ambient temperature sensor, range
+004C1C	Ambient temperature sensor, range
+004C1D	Exhaust gas recirculation actuator position sensor, range
+004C20	Message (DREHMOMENT_ANF_DSC, 0xB6)
+004C21	Message (DREHMOMENT_ANF_DSC, 0xB6)
+004C22	Message (DREHMOMENT_ANF_DSC, 0xB6)
+004C23	Message (DREHMOMENT_ANF_DSC, 0xB6)
+004C25	Exhaust gas recirculation actuator position sensor, range
+004C26	Low-pressure exhaust gas recirculation actuator position sensor, range
+004C27	Message (GESCHWINDIGKEIT, 0x1A0)
+004C28	Message (GESCHWINDIGKEIT, 0x1A0)
+004C2A	Injectors, activation
+004C2B	Low-pressure exhaust gas recirculation actuator position sensor, range
+004C2C	Air mass meter, range
+004C2D	Air mass meter, range
+004C3C	Message (SOLL_MOM_ANF, 0xBB)
+004C3D	Message (SOLL_MOM_ANF, 0xBB)
+004C4E	Rail pressure control valve, adaptation
+004C4F	Rail pressure control valve, adaptation
+004C50	Exhaust temperature sensor after low-pressure EGR cooler, plausibility
+004C51	Exhaust temperature sensor after EGR cooler, plausibility
+004C52	Charge air temperature sensor, plausibility
+004C59	Injectors bank 2, charging switch
+004C5B	Ambient temperature sensor, plausibility
+004C5E	Particulate filter system
+004C63	Particulate filter system
+004C6B	Exhaust temperature controller, control deviation
+004C6C	Exhaust temperature controller, control deviation
+004C6D	Exhaust temperature controller, control deviation
+004C70	Exhaust temperature controller, control deviation
+004C77	Message (boost pressure actuator diagnostic feedback, 0xXX)
+004C78	Message (boost pressure actuator diagnostic feedback, 0xXX)
+004C7D	Temperature sensors, plausibility
+004C81	Exhaust pressure before turbine, plausibility
+004C82	Message (OBDSensDiag, 0xXX)
+004C83	Exhaust pressure before turbine, plausibility
+004C87	Low-pressure exhaust gas recirculation cooler, plausibility
+004C88	Exhaust gas recirculation cooler, plausibility
+004C89	Coolant thermostat, plausibility
+004C8B	Exhaust pressure before turbine, plausibility
+004C8C	Exhaust pressure before turbine, plausibility
 004C8D	xDFC_ASModPIndVolDvtMinLP
-004C8F	DDE-Steuergerat intern (CY320)
+004C8F	DDE control unit internal (CY320)
 004C91	xDFC_ASModPIndVolDvtMin
 004C92	xDFC_ASModPIndVolDvtMaxLP
 004C93	xDFC_ASModPIndVolDvtMax
-004C94	AGR-Kuhler Bypassventil Positionssensor, Signal
-004C97	Botschaft (ST_DVRG Fahrererkennung, 0x2F1)
-004C98	Botschaft (ST_DVRG Fahrererkennung, 0x2F1)
-004C99	AGR-Kuhler Bypassventil Positionssensor, Signal
-004C9B	Botschaft (ST_DVRG Fahrererkennung, 0x2F1)
-004C9C	Botschaft (ST_DVRG Fahrererkennung, 0x2F1)
-004C9E	Abgasruckfuhrventil, Plausibilitat
-004C9F	Abgasruckfuhrventil, Plausibilitat
-004CA0	Oldruckschalter, Plausibilitat
-004CA1	Motorschutz
-004CA4	Abgasruckfuhrventil, Plausibilitat
-004CA7	Kraftstofftemperatursensor, Plausibilitat
-004CA8	Vorforderdrucksensor, Offset-Test
-004CA9	Abgasruckfuhrsteller Positionssensor, Signal
+004C94	EGR cooler bypass valve position sensor, signal
+004C97	Message (ST_DVRG driver recognition, 0x2F1)
+004C98	Message (ST_DVRG driver recognition, 0x2F1)
+004C99	EGR cooler bypass valve position sensor, signal
+004C9B	Message (ST_DVRG driver recognition, 0x2F1)
+004C9C	Message (ST_DVRG driver recognition, 0x2F1)
+004C9E	Exhaust gas recirculation valve, plausibility
+004C9F	Exhaust gas recirculation valve, plausibility
+004CA0	Oil pressure switch, plausibility
+004CA1	Engine protection
+004CA4	Exhaust gas recirculation valve, plausibility
+004CA7	Fuel temperature sensor, plausibility
+004CA8	Pre-supply pressure sensor, offset test
+004CA9	Exhaust gas recirculation actuator position sensor, signal
 004CAA	Generator (Layer_GENEL)
-004CAE	Abgasruckfuhrsteller Positionssensor, Signal
-004CAF	DDE-Steuergerat intern (EngICO)
-004CB0	Botschaft (Status_Klemmenanforderung, 0x365)
-004CB1	Botschaft (Status_Klemmenanforderung, 0x365)
-004CB4	Freigabeleitung zum CAS, Ansteuerung
-004CB7	Kupplungsschalter, Plausibilitat
-004CB8	Botschaft (ANZEIGE_GETRIEBE, 0x1D2)
-004CB9	Freigabeleitung zum CAS, Ansteuerung
+004CAE	Exhaust gas recirculation actuator position sensor, signal
+004CAF	DDE control unit internal (EngICO)
+004CB0	Message (Status_Klemmenanforderung, 0x365)
+004CB1	Message (Status_Klemmenanforderung, 0x365)
+004CB4	Enable line to CAS, activation
+004CB7	Clutch switch, plausibility
+004CB8	Message (ANZEIGE_GETRIEBE, 0x1D2)
+004CB9	Enable line to CAS, activation
 004CBA	Generator (Layer_GENELB)
 004CBB	Generator (Layer_GENELB)
 004CBC	Generator (Layer_GENELB)
 004CBD	Generator (Layer_GENELB)
-004CBE	Freigabeleitung zum CAS, Ansteuerung
-004CC6	Ladedrucksteller
-004CC7	Ladedrucksteller, Ansteuerung
-004CC8	Ladedrucksteller
+004CBE	Enable line to CAS, activation
+004CC6	Boost pressure actuator
+004CC7	Boost pressure actuator, activation
+004CC8	Boost pressure actuator
 004CCA	Generator (Layer_GENHT)
-004CD0	Ladedrucksteller
-004CD1	Ladedrucksteller
-004CD2	Ladedrucksteller
-004CD7	DDE-Steuergerat intern (MoFVehAccET)
-004CD8	DDE-Steuergerat intern (MoFVehAccErrDiff)
-004CD9	Elektrolufter
+004CD0	Boost pressure actuator
+004CD1	Boost pressure actuator
+004CD2	Boost pressure actuator
+004CD7	DDE control unit internal (MoFVehAccET)
+004CD8	DDE control unit internal (MoFVehAccErrDiff)
+004CD9	Electric fan
 004CDA	Generator (Layer_GENHTB)
-004CE0	Partikelfiltersystem
-004CE1	Aussetzererkennung Zylinder 1
-004CE2	Aussetzererkennung Zylinder 5
-004CE3	Aussetzererkennung Zylinder 3
-004CE4	Raildruck, Plausibiliat
-004CE6	Aussetzererkennung Zylinder 6
-004CE7	Aussetzererkennung Zylinder 2
-004CE8	Aussetzererkennung Zylinder 4
-004CE9	Injektor Zylinder 1, Injektormengenabgleich
+004CE0	Particulate filter system
+004CE1	Misfire detection cylinder 1
+004CE2	Misfire detection cylinder 5
+004CE3	Misfire detection cylinder 3
+004CE4	Rail pressure, plausibility
+004CE6	Misfire detection cylinder 6
+004CE7	Misfire detection cylinder 2
+004CE8	Misfire detection cylinder 4
+004CE9	Injector cylinder 1, injector quantity calibration
 004CEA	Generator (Layer_GENKOMM)
-004CEE	Injektor Zylinder 2, Injektormengenabgleich
-004CEF	Injektor Zylinder 3, Injektormengenabgleich
-004CF0	Aussetzererkennung in mehreren Zylindern
-004CF1	Kuhlmitteltemperatursensor, Plausibilitat
-004CF2	Kuhlmitteltemperatursensor, Plausibilitat
-004CF3	Abgasgegendrucksensor, Signal
-004CF4	Injektor Zylinder 4, Injektormengenabgleich
-004CF6	Kraftstofftemperatursensor, Plausibilitat
-004CF9	Injektor Zylinder 5, Injektormengenabgleich
+004CEE	Injector cylinder 2, injector quantity calibration
+004CEF	Injector cylinder 3, injector quantity calibration
+004CF0	Misfire detection in several cylinders
+004CF1	Coolant temperature sensor, plausibility
+004CF2	Coolant temperature sensor, plausibility
+004CF3	Exhaust back pressure sensor, signal
+004CF4	Injector cylinder 4, injector quantity calibration
+004CF6	Fuel temperature sensor, plausibility
+004CF9	Injector cylinder 5, injector quantity calibration
 004CFA	Generator (Layer_GENMECH)
-004CFE	Injektor Zylinder 6, Injektormengenabgleich
-004D00	Abgasgegendrucksensor, Signal
-004D01	Abgasgegendrucksensor
-004D03	Abgasgegendrucksensor
+004CFE	Injector cylinder 6, injector quantity calibration
+004D00	Exhaust back pressure sensor, signal
+004D01	Exhaust back pressure sensor
+004D03	Exhaust back pressure sensor
 004D0A	Generator (Layer_GENREGUPL)
-004D13	Partikelfiltersystem
+004D13	Particulate filter system
 004D1A	Generator (Layer_GENUPL)
-004D2A	Botschaft (STATUS_EMF, 0x201)
-004D2B	Botschaft (STATUS_EMF, 0x201)
-004D2C	Botschaft (STATUS_EMF, 0x201)
-004D2D	Botschaft (STATUS_EMF, 0x201)
-004D3A	Botschaft (STELLANF_EMF, 0x1A7)
-004D3B	Botschaft (STELLANF_EMF, 0x1A7)
-004D3C	Botschaft (STELLANF_EMF, 0x1A7)
-004D3D	Botschaft (STELLANF_EMF, 0x1A7)
-004D40	Partikelfiltersystem
-004D44	Lambdasonden, Plausibilitat
-004D4A	Partikelfiltersystem
-004D4C	Lambdasonde, Druckkompensation
-004D4D	Lambdasonde, Druckkompensation
-004D5F	DDE-Steuergerat intern (MoCADCVltgRatio)
-004D62	Abgasruckfuhr-Kuhler, Plausibilitat
-004D64	DDE-Steuergerat intern (MoCSOPTimeOut)
-004D66	Niederdruck Abgasruckfuhr-Kuhler, Plausibilitat
-004D69	Funktionale Steuergerateuberwachung, Fahrpedalmodul
-004D6C	Abgastemperatursensor vor Partikelfilter, Bereich
-004D6D	Abgastemperatursensor vor Partikelfilter, Bereich
-004D6E	DDE-Steuergerat intern (MoFESpd)
-004D6F	DDE-Steuergerat intern (MoFInjDatPhi)
-004D70	Drosselklappe, Plausibilitat
-004D71	Abgastemperatursensor vor Katalysator, Bereich
-004D72	Abgastemperatursensor vor Katalysator, Bereich
-004D76	Ladelufttemperatursensor, Plausibilitat
-004D77	Ladelufttemperatursensor im Luftsammler, Signal
-004D78	Ladelufttemperatursensor im Luftsammler, Signal
-004D7C	Ladelufttemperatursensor im Luftsammler, Bereich
-004D7D	Ladelufttemperatursensor im Luftsammler, Bereich
-004D80	Abgastemperatursensor nach Abgasruckfuhrkuhler, Plausibilitat
-004D82	Abgastemperatursensor nach Niederdruck-Abgasruckfuhrkuhler, Signal
-004D83	Abgastemperatursensor nach Niederdruck-Abgasruckfuhrkuhler, Signal
-004D84	Abgasdifferenzdrucksensor Partikelfilter, Plausibilitat
-004D87	Abgastemperatursensor nach Abgasruckfuhrkuhler, Signal
-004D88	Abgastemperatursensor nach Abgasruckfuhrkuhler, Signal
-004D8C	Steuergeratetemperatursensor, Bereich
-004D8D	Steuergeratetemperatursensor, Bereich
-004D8F	Abgastemperatursensor vor Partikelfilter, Plausibilitat
-004D90	Abgastemperatursensor nach Abgasruckfuhrkuhler, Bereich
-004D91	Abgastemperatursensor nach Abgasruckfuhrkuhler, Bereich
-004D95	Umgebungstemperatursensor, Plausibilitat
-004D96	Abgasdrucksensor vor Turbine, Bereich
-004D97	Abgasdrucksensor vor Turbine, Bereich
-004D99	Partikelfiltersystem
-004D9C	Abgasgegendrucksensor vor Partikelfilter, Bereich
-004D9D	Abgasgegendrucksensor vor Partikelfilter, Bereich
-004DA0	Abgasdifferenzdrucksensor Partikelfilter, Plausibilitat
-004DA1	AGR-Kuhler Bypassventil Positionssensor, Bereich
-004DA2	AGR-Kuhler Bypassventil Positionssensor, Bereich
-004DA7	Niederdruck Abgasruckfuhrsteller, Ansteuerung
-004DA9	Partikelfiltersystem, Plausibilitat
-004DAC	Drosselklappensteller, Ansteuerung
-004DAD	Drosselklappensteller, Ansteuerung
-004DAE	Partikelfiltersystem, Plausibilitat
-004DAF	Partikelfiltersystem
-004DB1	Ladedrucksteller VNT, Ansteuerung
-004DB2	Ladedrucksteller VNT, Ansteuerung
-004DB3	Ladedrucksteller VNT, Ansteuerung
-004DB4	EWS-Manipulationsschutz
-004DB5	Ladedrucksteller VNT, Ansteuerung
-004DB6	Drosselklappensteller Ausgang 2 (DC-), Ansteuerung
-004DB7	Drosselklappensteller Ausgang 1 (DC-), Ansteuerung
-004DBC	Drosselklappensteller Ausgang 2 (DC+), Ansteuerung
-004DBD	Drosselklappensteller Ausgang 1 (DC+), Ansteuerung
-004DBF	EWS-Manipulationsschutz
-004DC0	Drosselklappensteller, Ansteuerung
-004DC2	Drosselklappensteller, Ansteuerung
-004DC3	Drosselklappensteller, Ansteuerung
-004DC5	Drosselklappensteller, Ansteuerung
-004DC6	Laufruheregler Zylinder 4
-004DC7	Laufruheregler Zylinder 2
-004DCC	Laufruheregler Zylinder 6
-004DCD	Laufruheregler Zylinder 3
-004DD0	Laufruheregler Zylinder 5
-004DD1	Laufruheregler Zylinder 1
-004DD7	Laufruheregler Zylinder 4
-004DDA	Laufruheregler Zylinder 2
-004DDB	Laufruheregler Zylinder 6
-004DDC	Botschaft (ANZEIGE_GETRIEBE, 0x1D2)
-004DDD	Botschaft (ANZEIGE_GETRIEBE, 0x1D2)
-004DE4	Botschaft EWS-DDE fehlerhaft
-004DE5	Laufruheregler Zylinder 3
-004DE6	Laufruheregler Zylinder 5
-004DE7	Laufruheregler Zylinder 1
-004DEB	Laufruheregler
-004DEC	Leerlaufdrehzahl, Plausibilitat
-004DED	Leerlaufdrehzahl, Plausibilitat
-004DEE	Botschaft EWS-DDE fehlerhaft
-004DF0	Botschaft (DREHMOMENT_ANF_EGS, 0xB5)
-004DF1	Botschaft (DREHMOMENT_ANF_EGS, 0xB5)
-004DF2	Botschaft (DREHMOMENT_ANF_EGS, 0xB5)
-004DF3	Botschaft (DREHMOMENT_ANF_EGS, 0xB5)
-004DF7	DDE-Steuergerat intern (CoVMErrL2)
-004DF9	Drosselklappensteller Positionssensor, Signal
-004DFB	Motorabstellzeit
-004DFC	Botschaft (SSM_Reply, 0xE8)
-004DFD	Botschaft (SSM_Reply, 0xE8)
-004DFE	Drosselklappensteller Positionssensor, Signal
-004DFF	Drallklappensteller, Positionsregelung
-004E04	Drallklappensteller, Positionsregelung
-004E09	Drallklappe, Plausibilitat
-004E0E	Drallklappensteller Position, Langzeit-Drift
-004E0F	Drallklappe, Plausibilitat
-004E14	Drallklappensteller Position, Kurzzeit-Drift
-004E19	Drallklappensteller Positionssensor, Signal
-004E1E	Drallklappensteller Positionssensor, Signal
-004E1F	Elektrischer Zuheizer 4 (nv)
-00CD87	Antriebsstrang CAN Bus
+004D2A	Message (STATUS_EMF, 0x201)
+004D2B	Message (STATUS_EMF, 0x201)
+004D2C	Message (STATUS_EMF, 0x201)
+004D2D	Message (STATUS_EMF, 0x201)
+004D3A	Message (STELLANF_EMF, 0x1A7)
+004D3B	Message (STELLANF_EMF, 0x1A7)
+004D3C	Message (STELLANF_EMF, 0x1A7)
+004D3D	Message (STELLANF_EMF, 0x1A7)
+004D40	Particulate filter system
+004D44	Oxygen sensors, plausibility
+004D4A	Particulate filter system
+004D4C	Oxygen sensor, pressure compensation
+004D4D	Oxygen sensor, pressure compensation
+004D5F	DDE control unit internal (MoCADCVltgRatio)
+004D62	Exhaust gas recirculation cooler, plausibility
+004D64	DDE control unit internal (MoCSOPTimeOut)
+004D66	Low-pressure exhaust gas recirculation cooler, plausibility
+004D69	Functional control unit monitoring, accelerator pedal module
+004D6C	Exhaust temperature sensor before particulate filter, range
+004D6D	Exhaust temperature sensor before particulate filter, range
+004D6E	DDE control unit internal (MoFESpd)
+004D6F	DDE control unit internal (MoFInjDatPhi)
+004D70	Throttle valve, plausibility
+004D71	Exhaust temperature sensor before catalytic converter, range
+004D72	Exhaust temperature sensor before catalytic converter, range
+004D76	Charge air temperature sensor, plausibility
+004D77	Charge air temperature sensor in intake manifold, signal
+004D78	Charge air temperature sensor in intake manifold, signal
+004D7C	Charge air temperature sensor in intake manifold, range
+004D7D	Charge air temperature sensor in intake manifold, range
+004D80	Exhaust temperature sensor after EGR cooler, plausibility
+004D82	Exhaust temperature sensor after low-pressure EGR cooler, signal
+004D83	Exhaust temperature sensor after low-pressure EGR cooler, signal
+004D84	Exhaust differential pressure sensor particulate filter, plausibility
+004D87	Exhaust temperature sensor after EGR cooler, signal
+004D88	Exhaust temperature sensor after EGR cooler, signal
+004D8C	Control unit temperature sensor, range
+004D8D	Control unit temperature sensor, range
+004D8F	Exhaust temperature sensor before particulate filter, plausibility
+004D90	Exhaust temperature sensor after EGR cooler, range
+004D91	Exhaust temperature sensor after EGR cooler, range
+004D95	Ambient temperature sensor, plausibility
+004D96	Exhaust pressure sensor before turbine, range
+004D97	Exhaust pressure sensor before turbine, range
+004D99	Particulate filter system
+004D9C	Exhaust back pressure sensor before particulate filter, range
+004D9D	Exhaust back pressure sensor before particulate filter, range
+004DA0	Exhaust differential pressure sensor particulate filter, plausibility
+004DA1	EGR cooler bypass valve position sensor, range
+004DA2	EGR cooler bypass valve position sensor, range
+004DA7	Low-pressure exhaust gas recirculation actuator, activation
+004DA9	Particulate filter system, plausibility
+004DAC	Throttle actuator, activation
+004DAD	Throttle actuator, activation
+004DAE	Particulate filter system, plausibility
+004DAF	Particulate filter system
+004DB1	Boost pressure actuator VNT, activation
+004DB2	Boost pressure actuator VNT, activation
+004DB3	Boost pressure actuator VNT, activation
+004DB4	EWS tamper protection
+004DB5	Boost pressure actuator VNT, activation
+004DB6	Throttle actuator output 2 (DC-), activation
+004DB7	Throttle actuator output 1 (DC-), activation
+004DBC	Throttle actuator output 2 (DC+), activation
+004DBD	Throttle actuator output 1 (DC+), activation
+004DBF	EWS tamper protection
+004DC0	Throttle actuator, activation
+004DC2	Throttle actuator, activation
+004DC3	Throttle actuator, activation
+004DC5	Throttle actuator, activation
+004DC6	Smooth running controller cylinder 4
+004DC7	Smooth running controller cylinder 2
+004DCC	Smooth running controller cylinder 6
+004DCD	Smooth running controller cylinder 3
+004DD0	Smooth running controller cylinder 5
+004DD1	Smooth running controller cylinder 1
+004DD7	Smooth running controller cylinder 4
+004DDA	Smooth running controller cylinder 2
+004DDB	Smooth running controller cylinder 6
+004DDC	Message (ANZEIGE_GETRIEBE, 0x1D2)
+004DDD	Message (ANZEIGE_GETRIEBE, 0x1D2)
+004DE4	Message EWS-DDE faulty
+004DE5	Smooth running controller cylinder 3
+004DE6	Smooth running controller cylinder 5
+004DE7	Smooth running controller cylinder 1
+004DEB	Smooth running controller
+004DEC	Idle speed, plausibility
+004DED	Idle speed, plausibility
+004DEE	Message EWS-DDE faulty
+004DF0	Message (DREHMOMENT_ANF_EGS, 0xB5)
+004DF1	Message (DREHMOMENT_ANF_EGS, 0xB5)
+004DF2	Message (DREHMOMENT_ANF_EGS, 0xB5)
+004DF3	Message (DREHMOMENT_ANF_EGS, 0xB5)
+004DF7	DDE control unit internal (CoVMErrL2)
+004DF9	Throttle actuator position sensor, signal
+004DFB	Engine off time
+004DFC	Message (SSM_Reply, 0xE8)
+004DFD	Message (SSM_Reply, 0xE8)
+004DFE	Throttle actuator position sensor, signal
+004DFF	Swirl flap actuator, position control
+004E04	Swirl flap actuator, position control
+004E09	Swirl flap, plausibility
+004E0E	Swirl flap actuator position, long-term drift
+004E0F	Swirl flap, plausibility
+004E14	Swirl flap actuator position, short-term drift
+004E19	Swirl flap actuator position sensor, signal
+004E1E	Swirl flap actuator position sensor, signal
+004E1F	Electric auxiliary heater 4 (nv)
+00CD87	Powertrain CAN bus

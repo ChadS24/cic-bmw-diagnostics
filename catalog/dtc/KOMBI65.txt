@@ -11,7 +11,7 @@
 00931A	HEBELGEBER2
 00931B	AUSSENTEMPERATUR
 00931C	KURZSCHUSS_DISPLAYHEIZUNG
-00931D	BORDNETZSPANNUNG, UEBERSPANNUNG ODER UNTERSPANNUNG
+00931D	VEHICLE ELECTRICAL SYSTEM VOLTAGE, OVERVOLTAGE OR UNDERVOLTAGE
 00931E	EEPROM: CHECKSUM ERROR CODING DATA VDO
 009327	ZGM_ALIVE_ERROR
 00A3A8	CAN_NO_ID_ERROR
@@ -52,8 +52,8 @@
 00E105	CAN HIGH ERROR
 00E106	GROUND SHIFT ERROR
 00E107	CAN BUS OFF
-00E10C	Empfaenger hat eine Nachricht nicht abgenommen (Error_NAK)
-00E10E	Obwohl Shutdown (Execute) geschickt wurde ging das Licht nicht aus. (Error_Light_Not_Off).
-00E110	Ringbruchdiagnose wurde durchgefuehrt (Error_Ring_Diagnose).
-00E111	Lange und/oder haeufige Unlocks (Error_Unlock_Long).
+00E10C	Receiver did not accept a message (Error_NAK)
+00E10E	Although shutdown (Execute) was sent the light did not go out. (Error_Light_Not_Off).
+00E110	Ring break diagnosis was performed (Error_Ring_Diagnose).
+00E111	Long and/or frequent unlocks (Error_Unlock_Long).
 00FFFF	UNKNOWN ERROR

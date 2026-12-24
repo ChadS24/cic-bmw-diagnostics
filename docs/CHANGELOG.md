@@ -2,6 +2,13 @@
 
 Versions follow `version` in `packaging/plugin.ini`.
 
+## Unreleased - English catalog
+
+- Fault texts, unit names and freeze-frame value names are in English. About 33,000 catalog texts were German,
+  even in BMW's English PRG set; they are translated, and clearly wrong English (such as "Embassy" for message
+  or "barrel" for cylinder) is corrected. Signal and message names stay as BMW writes them.
+- `tools/de_en.tsv` holds the translations; the catalog generators apply it, so a regenerated catalog stays English.
+
 ## 0.3.3 - Only real faults on F series
 
 - UDS units: only pending and confirmed faults are read and counted. The list used to include every code the unit

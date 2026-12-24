@@ -1,20 +1,20 @@
-023500	Energiesparmode aktiv
-023508	Codierung: Steuergerat ist nicht codiert
-023509	Codierung: Fehler bei Codierdatentransaktion aufgetreten
-02350A	Codierung: Signatur der Codierdaten ungultig
-02350B	Codierung: Codierdaten passen nicht zum Fahrzeug
-02350C	Codierung: Unplausible Daten wahrend Codierdatentransaktion
-02FF35	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
-806180	Interner Steuergeratefehler
-806181	Uberspannung erkannt
-806182	Unterspannung erkannt
-806184	Falsche Sprache von HeadUnit angefordert
-806185	Interner Steuergeratefehler: RAM Error
-806186	Interner Steuergeratefehler: ROM Error
-D64415	IuK-CAN Physikalischer Busfehler
+023500	Energy saving mode active
+023508	Coding: control unit is not coded
+023509	Coding: error occurred during coding data transaction
+02350A	Coding: signature of the coding data invalid
+02350B	Coding: coding data do not match the vehicle
+02350C	Coding: implausible data during coding data transaction
+02FF35	Dummy fault memory entry in component error area for test purposes only
+806180	Internal control unit error
+806181	Overvoltage detected
+806182	Undervoltage detected
+806184	Wrong language requested by head unit
+806185	Internal control unit error: RAM Error
+806186	Internal control unit error: ROM Error
+D64415	IuK-CAN physical bus error
 D6441E	IuK-CAN Control Module Bus OFF
-D6445F	BODY-CAN Physikalischer Busfehler
+D6445F	BODY-CAN physical bus error
 D64468	BODY-CAN Control Module Bus OFF
-D64BFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
-D65404	Botschaft (0x3C, CON_VEH): Ausfall (Sender ZGW sendet nicht)
-FFFFFF	unbekannter Fehlerort
+D64BFF	Dummy fault memory entry in network error area for test purposes only
+D65404	Message (0x3C, CON_VEH): failure (transmitter ZGW not transmitting)
+FFFFFF	unknown fault location

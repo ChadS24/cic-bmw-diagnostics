@@ -1,92 +1,92 @@
 P	3	4	5	7
-U	10	1	0	9.99024	1	0	Kg/h	Luftmasse Rohwert
-U	77	1	0	58.9353	1	0	mA	Zumesseinheit-Stromregelung gefilterter Strom-Istwert
-U	78	1	0	0.500122	1	0	l	Tankfullstand
-U	7A	1	0	23.5402	1	0	mbar	Kraftstoffvorforderdruck
-U	7B	1	0	0.4	1	0	W	Leistung der EKP
-U	7D	1	0	21.6545	1	0	mV	Rohwert des Niederdruckes
-U	81	1	0	6.30154	1	0	mg/Hub	Luftmasse pro Zylinder
-U	85	1	0	0.787692	1	0	%	Tastverhaltnis Zuheizer
-U	86	1	0	0.787402	1	0	%	Pedalwertgeber
-U	88	1	0	0.787402	1	0	%	durch BPA Diagnose gemeldete Position des BPA
-U	89	1	0	21.6545	1	0	mV	Spannung Pedalwertgeber 1
-U	8A	1	0	21.6545	1	0	mV	Spannung Pedalwertgeber 2
-U	8B	1	0	9.84615	1	0	mbar	Umgebungsdruck
-U	8C	1	0	21.6545	1	0	mV	Spannung Umgebungsdrucksensor
-U	8F	1	0	0.787692	1	0	%	Tastverhaltnis Ladedrucksteller
-U	91	1	0	9.84615	1	0	mbar	Ladedruck Istwert
-U	92	1	0	21.6545	1	0	mV	Spannung Ladedruckfuhler
-U	93	1	0	0.162926	1	0	V	Batteriespannung
-U	94	1	0	1	1	0	-	Status Verdichter-Bypassklappe
-U	95	1	0	1.00392	1	-50.2694	C	Kuhlmitteltemperatur
-U	96	1	0	21.6545	1	0	mV	Spannung Kuhlmitteltemperatursensor
-U	98	1	0	1	1	0	-	Abluftklappenansteuerung
-U	99	1	0	0.787692	1	0	%	Tastverhaltnis Abgasruckfuhrsteller
-U	9B	1	0	1	1	0	-	Regenerationsanforderung fur Abgasnachbehandlung
-U	9D	1	0	1	1	0	-	Status Synchronisation
-U	9E	1	0	27.5825	1	0	1/min	Motordrehzahl
-U	9F	1	0	29.2571	1	-2486.86	Nm	aktuelles ruckgerechnetes inneres Motormoment
-U	A0	1	0	1.00392	1	-50.2694	C	Kraftstofftemperatur
-U	A1	1	0	21.6545	1	0	mV	Spannung Kraftstofftemperaturfuhler
-U	A2	1	0	0.787692	1	0	%	Tastverhaltnis Elektrolufter
-U	A3	1	0	1	1	0	-	Unentprellter Zustand des Kraftstofffilters
-U	A6	1	0	1	1	0	-	Zustand der Gluhanzeige
-U	A9	1	0	1	1	0	-	Herkunft des letzten Reset
-U	AA	1	0	1	1	0	-	Steuergeratinterne Recovery-Adresse (low word, low byte)
-U	AB	1	0	1	1	0	-	Steuergeratinterne Recovery-Adresse (low word, high byte)
-U	AC	1	0	1	1	0	-	Steuergeratinterne Recovery-Adresse (high word, low byte)
-U	AD	1	0	1.00392	1	-50.2694	C	Ansauglufttemperatur
-U	AE	1	0	1.00392	1	-50.2694	C	Ladelufttemperatur
-U	B0	1	0	21.6545	1	0	mV	Spannung Ladelufttemperatursensor
-U	B2	1	0	240.941	1	0	-	Abstellzeit
-U	B3	1	0	0.1	1	0	V	Sollwert Generatorspannung
-U	B4	1	0	1	1	0	-	Nummer des ersten fehlerhaften EEP Blocks
-U	B6	1	0	0.393846	1	0	mg/Hub	Einspritzmenge
-U	B8	1	0	29.2571	1	-2486.86	Nm	Leerlaufreglermoment
-U	B9	1	0	0.787692	1	0	%	Tastverhaltnis Wastegate-Ventil
-U	BD	1	0	0.002341	1	-0.299593	-	Sauerstoffkonzentration
-U	BE	1	0	0.787692	1	0	%	Tastverhaltnis Mengenregelventil
-U	BF	1	0	1	1	0	-	Ausgangssignal Oldruckschalter
-U	C2	1	0	3.33008	1	-50.0246	C	Abgastemperatur vor Oxidationskatalysator
-U	C4	1	0	21.6545	1	0	mV	Spannung Abgastemperatursensor vor Oxidationskatalysator
-U	C7	1	0	0.787692	1	0	%	Tastverhaltnis Raildruckregelventil
-U	C8	1	0	9.84615	1	0	mbar	Abgasgegendruck vor Partikelfilter
-U	CA	1	0	3.33008	1	-50.0246	C	Abgastemperatur vor Partikelfilter
-U	CC	1	0	21.6545	1	0	mV	Spannung Abgasgegendrucksensor
-U	CE	1	0	21.6545	1	0	mV	Spannung Abgastemperatursensor vor Partikelfilter
-U	D0	1	0	8.35918	1	0	m^3/h	Abgasvolumenstrom im Partikelfilter
-U	D3	1	0	0.999024	1	0	g	Aschenmasse im Partikelfilter
-U	D4	1	0	0.999024	1	0	g	Russmasse im Partikelfilter
-U	D5	1	0	0.999024	1	0	g	Simulierte Russmasse im Partikelfilter
-U	D8	1	0	9.84615	1	0	mbar	Differenzdruck uber Partikelfilter
-U	DE	1	0	0.999024	1	0	l/h	Vorfordermenge Sollwert
-U	DF	1	0	7.87692	1	0	bar	Raildruck Ist
-U	E0	1	0	21.6545	1	0	mV	Spannung Raildrucksensor
-U	E1	1	0	7.87692	1	0	bar	Raildruck Soll
-U	E2	1	0	0.787692	1	0	%	Tastverhaltnis Drosselklappe
-U	E4	1	0	0.787692	1	0	%	Tastverhaltnis Drallklappen
-U	E5	1	0	0.986988	1	0	km/h	Fahrzeuggeschwindigkeit
-U	E7	1	0	9.84615	1	0	mbar	Korrigierter Druck vor Partikelfilter
-U	E8	1	0	1	1	0	-	Drucksensor - Plausibilisierung
-U	EC	1	0	39.3846	1	0	us	Momentenwirksame Injektoransteuerdauer
-U	ED	1	0	10	1	0	ms	Zeit seit Aktivierung Schububerwachung
-U	EE	1	0	29.2571	1	-2486.86	Nm	Motormoment Sollwert
-U	EF	1	0	0.393846	1	0	mg/Hub	Einspritzmenge
-U	F0	1	0	1.04167	1	-102.083	-	Korrekturwert Abschaltung
-U	F1	1	0	1.04167	1	-102.083	-	Abstand zur Startfaehigkeitsgrenze
-U	F2	1	0	3.92431	1	-200	A	Batteriestrom von IBS gemessen
-U	F3	1	0	10	1	0	km	Kilometer seit letztem Olwechsel
-U	F4	1	0	0.292969	1	0	mm	Olniveau - Kurzzeitmittelwert
-U	F5	1	0	0.292969	1	0	mm	Olniveau - Langzeitmittelwert
-U	F6	1	0	0.292969	1	0	mm	Olniveau - Orientierungsmittelwert
-U	F8	1	0	1	1	0	-	Status Standverbraucher 1
-U	F9	1	0	1	1	0	-	Status Standverbraucher 2 und Klemmenstatus
-U	FA	1	0	14.9333	1	0	min	Ruhestromzeit zwischen 80 mA und 200 mA
-U	FB	1	0	14.9333	1	0	min	Ruhestromzeit zwischen 200 mA und 1000 mA
-U	FC	1	0	14.9333	1	0	min	Ruhestromzeit uber 1000 mA
-U	FD	1	0	0.784674	1	-50.2192	C	Motoroltemperatur fur CAN
-U	FE	1	0	0.784674	1	-50.2192	C	Batterietemperatur
-U	FF	1	0	0.064	1	6	V	Batteriespannung von IBS gemessen
+U	10	1	0	9.99024	1	0	Kg/h	Air mass raw value
+U	77	1	0	58.9353	1	0	mA	Metering unit current ctrl filtered act. curr.
+U	78	1	0	0.500122	1	0	l	Tank fill level
+U	7A	1	0	23.5402	1	0	mbar	Fuel supply pressure
+U	7B	1	0	0.4	1	0	W	Power of EKP
+U	7D	1	0	21.6545	1	0	mV	Raw value of low pressure
+U	81	1	0	6.30154	1	0	mg/Hub	Air mass per cylinder
+U	85	1	0	0.787692	1	0	%	Duty cycle supplementary heater
+U	86	1	0	0.787402	1	0	%	Accelerator pedal sensor
+U	88	1	0	0.787402	1	0	%	BPA position reported by BPA diagnosis
+U	89	1	0	21.6545	1	0	mV	Voltage accelerator pedal sensor 1
+U	8A	1	0	21.6545	1	0	mV	Voltage accelerator pedal sensor 2
+U	8B	1	0	9.84615	1	0	mbar	Ambient pressure
+U	8C	1	0	21.6545	1	0	mV	Voltage ambient pressure sensor
+U	8F	1	0	0.787692	1	0	%	Duty cycle boost pressure actuator
+U	91	1	0	9.84615	1	0	mbar	Boost pressure actual value
+U	92	1	0	21.6545	1	0	mV	Voltage boost pressure sensor
+U	93	1	0	0.162926	1	0	V	Battery voltage
+U	94	1	0	1	1	0	-	Status compressor bypass flap
+U	95	1	0	1.00392	1	-50.2694	C	Coolant temperature
+U	96	1	0	21.6545	1	0	mV	Voltage coolant temperature sensor
+U	98	1	0	1	1	0	-	Exhaust air flap activation
+U	99	1	0	0.787692	1	0	%	Duty cycle EGR actuator
+U	9B	1	0	1	1	0	-	Regeneration request for exhaust aftertreatment
+U	9D	1	0	1	1	0	-	Status synchronization
+U	9E	1	0	27.5825	1	0	1/min	Engine speed
+U	9F	1	0	29.2571	1	-2486.86	Nm	current back-calculated inner engine torque
+U	A0	1	0	1.00392	1	-50.2694	C	Fuel temperature
+U	A1	1	0	21.6545	1	0	mV	Voltage fuel temperature sensor
+U	A2	1	0	0.787692	1	0	%	Duty cycle electric fan
+U	A3	1	0	1	1	0	-	Undebounced state of fuel filter
+U	A6	1	0	1	1	0	-	State of glow indicator
+U	A9	1	0	1	1	0	-	Origin of last reset
+U	AA	1	0	1	1	0	-	Ctrl unit recovery addr. (low word, low byte)
+U	AB	1	0	1	1	0	-	Ctrl unit recovery addr. (low word, high byte)
+U	AC	1	0	1	1	0	-	Ctrl unit recovery addr. (high word, low byte)
+U	AD	1	0	1.00392	1	-50.2694	C	Intake air temperature
+U	AE	1	0	1.00392	1	-50.2694	C	Charge air temperature
+U	B0	1	0	21.6545	1	0	mV	Voltage charge air temperature sensor
+U	B2	1	0	240.941	1	0	-	Engine-off time
+U	B3	1	0	0.1	1	0	V	Setpoint alternator voltage
+U	B4	1	0	1	1	0	-	Number of first faulty EEP block
+U	B6	1	0	0.393846	1	0	mg/Hub	Injection quantity
+U	B8	1	0	29.2571	1	-2486.86	Nm	Idle controller torque
+U	B9	1	0	0.787692	1	0	%	Duty cycle wastegate valve
+U	BD	1	0	0.002341	1	-0.299593	-	Oxygen concentration
+U	BE	1	0	0.787692	1	0	%	Duty cycle quantity control valve
+U	BF	1	0	1	1	0	-	Output signal oil pressure switch
+U	C2	1	0	3.33008	1	-50.0246	C	Exhaust temperature before oxidation catalyst
+U	C4	1	0	21.6545	1	0	mV	Voltage exh. temp. sensor before oxidation cat.
+U	C7	1	0	0.787692	1	0	%	Duty cycle rail pressure control valve
+U	C8	1	0	9.84615	1	0	mbar	Exhaust back pressure before particulate filter
+U	CA	1	0	3.33008	1	-50.0246	C	Exhaust temperature before particulate filter
+U	CC	1	0	21.6545	1	0	mV	Voltage exhaust back pressure sensor
+U	CE	1	0	21.6545	1	0	mV	Voltage exhaust temp. sensor before DPF
+U	D0	1	0	8.35918	1	0	m^3/h	Exhaust volume flow in particulate filter
+U	D3	1	0	0.999024	1	0	g	Ash mass in particulate filter
+U	D4	1	0	0.999024	1	0	g	Soot mass in particulate filter
+U	D5	1	0	0.999024	1	0	g	Simulated soot mass in particulate filter
+U	D8	1	0	9.84615	1	0	mbar	Differential pressure across particulate filter
+U	DE	1	0	0.999024	1	0	l/h	Pre-supply quantity setpoint
+U	DF	1	0	7.87692	1	0	bar	Rail pressure actual
+U	E0	1	0	21.6545	1	0	mV	Voltage rail pressure sensor
+U	E1	1	0	7.87692	1	0	bar	Rail pressure setpoint
+U	E2	1	0	0.787692	1	0	%	Duty cycle throttle valve
+U	E4	1	0	0.787692	1	0	%	Duty cycle swirl flaps
+U	E5	1	0	0.986988	1	0	km/h	Vehicle speed
+U	E7	1	0	9.84615	1	0	mbar	Corrected pressure before particulate filter
+U	E8	1	0	1	1	0	-	Pressure sensor - plausibility check
+U	EC	1	0	39.3846	1	0	us	Torque-effective injector activation duration
+U	ED	1	0	10	1	0	ms	Time since activation of overrun monitoring
+U	EE	1	0	29.2571	1	-2486.86	Nm	Engine torque setpoint
+U	EF	1	0	0.393846	1	0	mg/Hub	Injection quantity
+U	F0	1	0	1.04167	1	-102.083	-	Correction value shutoff
+U	F1	1	0	1.04167	1	-102.083	-	Distance to starting capability limit
+U	F2	1	0	3.92431	1	-200	A	Battery current measured by IBS
+U	F3	1	0	10	1	0	km	Kilometers since last oil change
+U	F4	1	0	0.292969	1	0	mm	Oil level - short-term average
+U	F5	1	0	0.292969	1	0	mm	Oil level - long-term average
+U	F6	1	0	0.292969	1	0	mm	Oil level - orientation average
+U	F8	1	0	1	1	0	-	Status standby consumer 1
+U	F9	1	0	1	1	0	-	Status standby consumer 2 and terminal status
+U	FA	1	0	14.9333	1	0	min	Closed-circuit current time 80 mA to 200 mA
+U	FB	1	0	14.9333	1	0	min	Closed-circ. current time 200 mA to 1000 mA
+U	FC	1	0	14.9333	1	0	min	Closed-circuit current time above 1000 mA
+U	FD	1	0	0.784674	1	-50.2192	C	Engine oil temperature for CAN
+U	FE	1	0	0.784674	1	-50.2192	C	Battery temperature
+U	FF	1	0	0.064	1	6	V	Battery voltage measured by IBS
 M	003E90	9E,95,DF,B6,81,91,86,93,E5,9D
 M	003E91	9E,95,DF,B6,81,91,86,93,E5,9D
 M	003EB0	9E,95,DF,B6,81,91,86,93,E5,8B

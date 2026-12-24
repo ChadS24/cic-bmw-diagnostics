@@ -1,8 +1,9 @@
-"""German -> English texts for the catalog.
+"""English texts for the catalog.
 
-Many texts of the EDIABAS PRGs are German, even in the English PRG set. tools/de_en.tsv maps each
-German catalog text, exactly as the generators write it (ASCII, umlauts dropped), to its English
-text: one pair per line, German<TAB>English. Texts without an entry stay as they are.
+Many texts of the EDIABAS PRGs are German, even in the English PRG set, and much of the English is a
+poor machine translation ("Embassy" for message). tools/de_en.tsv maps each such catalog text, exactly
+as the generators write it (ASCII, umlauts dropped), to its English text: one pair per line,
+source<TAB>English. Texts without an entry stay as they are.
 
 bmw_catalog.py and bmw_detail.py apply the table when they write the catalog. To apply it to a
 catalog that already exists (fault texts, ECU names, extended-data names):
@@ -69,7 +70,7 @@ def main(cat):
     info = Path(cat) / 'catalog.json'
     if info.exists():
         data = json.loads(info.read_text(encoding='ascii'))
-        data['translated'] = stats['dtc']
+        data['translated'] = data.get('translated', 0) + stats['dtc']   # a second run adds nothing
         info.write_text(json.dumps(data, indent=1), encoding='ascii')
     print(json.dumps(stats))
 

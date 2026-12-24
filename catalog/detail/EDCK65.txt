@@ -1,23 +1,23 @@
 P	0	1	2	4
-U	1	2	0	0.1	1	0	km/h	CAN-Fahrzeuggeschwindigkeit
-U	2	2	1	0.1	1	0	Grad	CAN-Lenkwinkel
-U	3	2	1	0.1	1	0	Grad C	Aussentemperatur
-U	4	2	0	6.141	1000	0	Volt	Versorgungsspannung Beschl.-Sensoren
-U	5	2	0	17.37	1000	0	Volt	Spannung Klemme EDC
-U	6	2	0	17.37	1000	0	Volt	Spannung Klemme 30
-U	8	2	0	0.1	1	0	km/h	analog Radgeschwindigkeit links
-U	9	2	0	0.1	1	0	km/h	analog Radgeschwindigkeit rechts
-U	A	2	0	0.1	1	0	km/h	CAN-Radgeschwindigkeit links
-U	B	2	0	0.1	1	0	km/h	CAN-Radgeschwindigkeit rechts
-U	C	2	0	4.888	1000	0	Volt	Beschl.-Sensor vorne links
-U	D	2	0	4.888	1000	0	Volt	Beschl.-Sensor vorne rechts
-U	E	2	0	4.888	1000	0	Volt	Beschl.-Sensor hinten rechts
-U	F	2	1	0.1	1	0	Grad	Lenkwinkel-Korrekturwert
-U	2A	2	0	1	1	0	1	Datensatzdatum ab STV19
-U	2B	2	0	1	1	0	1	Datensatzuhrzeit ab STV19
-U	35	2	0	4.888	1000	0	Ampere	Ventilstrom vorne
-U	36	2	0	4.888	1000	0	Ampere	Ventilstrom hinten
-U	40	2	0	1	1	0	1	leer
+U	1	2	0	0.1	1	0	km/h	CAN vehicle speed
+U	2	2	1	0.1	1	0	Grad	CAN steering angle
+U	3	2	1	0.1	1	0	Grad C	Outside temperature
+U	4	2	0	6.141	1000	0	Volt	Supply voltage accel. sensors
+U	5	2	0	17.37	1000	0	Volt	Voltage terminal EDC
+U	6	2	0	17.37	1000	0	Volt	Voltage terminal 30
+U	8	2	0	0.1	1	0	km/h	analog wheel speed left
+U	9	2	0	0.1	1	0	km/h	analog wheel speed right
+U	A	2	0	0.1	1	0	km/h	CAN wheel speed left
+U	B	2	0	0.1	1	0	km/h	CAN wheel speed right
+U	C	2	0	4.888	1000	0	Volt	Accel. sensor front left
+U	D	2	0	4.888	1000	0	Volt	Accel. sensor front right
+U	E	2	0	4.888	1000	0	Volt	Accel. sensor rear right
+U	F	2	1	0.1	1	0	Grad	Steering angle correction value
+U	2A	2	0	1	1	0	1	Data record date from STV19
+U	2B	2	0	1	1	0	1	Data record time from STV19
+U	35	2	0	4.888	1000	0	Ampere	Valve current front
+U	36	2	0	4.888	1000	0	Ampere	Valve current rear
+U	40	2	0	1	1	0	1	empty
 M	005FCC	4,C
 M	005FCD	4,C
 M	005FCE	4,C

@@ -13,44 +13,44 @@
 00271C	VANOS control intake bank 2
 00271D	VANOS control outlet Bank 2
 00271E	camshaft synchronization
-00271F	Speed ??limitation when the vehicle
+00271F	Speed limitation when the vehicle
 002720	ECU internal error INJ-processor control
 002722	Fuel pressure sensor electrical diagnostic
-002724	Lambda probe diagnosis before electrical Kat Bank 1
-002725	Lambda probe diagnosis before electrical Kat Bank 2
-002726	Lambda probe plausibility before Kat Bank 1
-002727	Lambda probe plausibility before Kat Bank 2
-002728	Lambda probe diagnosis before push-Kat Bank 1
-002729	Lambda probe diagnosis before push-Kat Bank 2
-00272A	Lambda probe electrical diagnosis by Kat Bank 1
-00272B	Lambda probe electrical diagnosis by Kat Bank 2
-00272C	Lambda probe diagnosis output stage heating by Kat Bank 1
-00272D	Lambda probe diagnosis output stage heating by Kat Bank 2
+002724	Lambda probe diagnosis before electrical cat Bank 1
+002725	Lambda probe diagnosis before electrical cat Bank 2
+002726	Lambda probe plausibility before cat Bank 1
+002727	Lambda probe plausibility before cat Bank 2
+002728	Lambda probe diagnosis before push-cat Bank 1
+002729	Lambda probe diagnosis before push-cat Bank 2
+00272A	Lambda probe electrical diagnosis after cat Bank 1
+00272B	Lambda probe electrical diagnosis after cat Bank 2
+00272C	Lambda probe diagnosis output stage heating after cat Bank 1
+00272D	Lambda probe diagnosis output stage heating after cat Bank 2
 002737	Filling plausibility diagnosis cold start strategy Bank 1
 002738	Filling plausibility diagnosis cold start strategy Bank 2
 002739	Air mass meter secondary air electrical diagnostic
-00273A	Oxygen Sensor Vibration test to Kat Bank 1
-00273B	Oxygen Sensor Vibration test to Kat Bank 2
-00273C	Lambda probe partial / Vollastdiagnose before Kat Bank 1
-00273D	Lambda probe partial / Vollastdiagnose before Kat Bank 2
-00273E	Lambda probe diagnosis output stage heating before Kat Bank 1
-00273F	Lambda probe diagnosis output stage heating before Kat Bank 2
-002740	Lambda probe heating controller diagnosis before Kat Bank 1
-002741	Lambda probe heating controller diagnosis before Kat Bank 2
-002742	Lambda probe diagnosis heater resistance before Kat Bank 1
-002743	Lambda probe diagnosis heater resistance before Kat Bank 2
+00273A	Oxygen Sensor oscillation test after Kat Bank 1
+00273B	Oxygen Sensor oscillation test after Kat Bank 2
+00273C	Lambda probe partial / full load diagnosis before cat Bank 1
+00273D	Lambda probe partial / full load diagnosis before cat Bank 2
+00273E	Lambda probe diagnosis output stage heating before cat Bank 1
+00273F	Lambda probe diagnosis output stage heating before cat Bank 2
+002740	Lambda probe heating controller diagnosis before cat Bank 1
+002741	Lambda probe heating controller diagnosis before cat Bank 2
+002742	Lambda probe diagnosis heater resistance before cat Bank 1
+002743	Lambda probe diagnosis heater resistance before cat Bank 2
 002744	INDEX_52_INJ
 002745	INDEX_53_INJ
-002746	Lambda probe reference resistance diagnosis before Kat Bank 1
-002747	Lambda probe reference resistance diagnosis before Kat Bank 2
-002748	Lambda probe before Kat, evaluation component in the control unit Bank 1
-002749	Lambda probe before Kat, evaluation component in the control unit Bank 2
-00274A	Lambda sensor pump current mismatch errors before Kat Bank 1
-00274B	Lambda sensor pump current mismatch errors before Kat Bank 2
-00274E	Lambda probe error Nernstleitung before Kat Bank 1
-00274F	Lambda probe error Nernstleitung before Kat Bank 2
-002750	Lambda probe error pump current line before Kat Bank 1
-002751	Lambda probe error pump current line before Kat Bank 2
+002746	Lambda probe reference resistance diagnosis before cat Bank 1
+002747	Lambda probe reference resistance diagnosis before cat Bank 2
+002748	Lambda probe before cat, evaluation component in the control unit Bank 1
+002749	Lambda probe before cat, evaluation component in the control unit Bank 2
+00274A	Lambda sensor pump current mismatch errors before cat Bank 1
+00274B	Lambda sensor pump current mismatch errors before cat Bank 2
+00274E	Lambda probe error Nernst line before cat Bank 1
+00274F	Lambda probe error Nernst line before cat Bank 2
+002750	Lambda probe error pump current line before cat Bank 1
+002751	Lambda probe error pump current line before cat Bank 2
 002752	INDEX_66_INJ
 002753	Ignition cylinder 1 Control electric diagnosis
 002754	Ignition cylinder 2 control electrical diagnostic
@@ -82,13 +82,13 @@
 00276E	Injector cylinder 8 electrical diagnostic
 00276F	INDEX_95_INJ
 002770	INDEX_96_INJ
-002771	Lambda sensor dynamic diagnosis before Kat Bank 1
-002772	Lambda sensor dynamic diagnosis before Kat Bank 2
+002771	Lambda sensor dynamic diagnosis before cat Bank 1
+002772	Lambda sensor dynamic diagnosis before cat Bank 2
 002776	DMTL pump
 002777	DMTL valve
 002778	DMTL heating
 002779	DMTL leakage detection
-00277A	DMTL pump moisture demolition
+00277A	DMTL pump moisture abort
 00277B	Fuel Cap message
 00277C	Lambda probe diagnosis trimming control Bank 1
 00277D	Lambda probe diagnosis trimming control bank 2
@@ -109,16 +109,16 @@
 00278F	IBS communications
 002790	IBS implausible
 002791	IBS generally
-002792	Power management board network
+002792	Power management vehicle electrical system
 002793	Power management battery
-002794	Under pressure sensor Mastervac electrical diagnostic
+002794	Vacuum sensor Mastervac electrical diagnosis
 002796	Engine emergency program activated
-002798	EWS3 interface Pruefstand
-002799	EWS3 Pruefstand
+002798	EWS3 interface test bench
+002799	EWS3 test bench
 00279A	Oil condition sensor (electrical fault)
 00279B	INDEX_139_INJ
 00279C	INDEX_140_INJ
-00279D	Power management battery quiescent current injury
+00279D	Power management battery closed-circuit current violation
 00279E	Oil Condition Sensor
 00279F	E-box fan control electrical diagnostic
 0027A0	ECU internal error
@@ -139,17 +139,17 @@
 0027AF	Secondary air pump
 0027B0	Secondary air system throughput Bank 1
 0027B1	Secondary air system throughput Bank 2
-0027B2	Secondary air system throughput backbone
+0027B2	Secondary air system throughput main section
 0027B3	Energy-saving mode active
-0027B4	Gear Empty streets switch manual transmission
+0027B4	Gear neutral switch manual transmission
 0027B5	Clutch switch manual transmission
 0027B6	INDEX_166_INJ
 0027B7	Vacuum pump Mastervac electrical diagnostic
 0027B8	Electric fan control electrical diagnostic
-0027BA	Fuel system LAMBDA / Fullungsplausi - Bank 1
-0027BB	Fuel system LAMBDA / Fullungsplausi - Bank 2
-0027BC	Katschutz Bank 1
-0027BD	Katschutz Bank 2
+0027BA	Fuel system LAMBDA / charge plausibility - Bank 1
+0027BB	Fuel system LAMBDA / charge plausibility - Bank 2
+0027BC	Catalytic converter protection bank 1
+0027BD	Catalytic converter protection bank 2
 0027C0	MSA hardware line
 0027C1	Info tank empty at fault entry
 0027C3	DMTL leakage detection
@@ -157,18 +157,18 @@
 0027C5	Air mass meter secondary air plausibility
 0027C6	Lambda probe adaption trimming control Bank 1
 0027C7	Lambda probe adaption trimming control bank 2
-0027C8	Lambda probe electrical diagnosis by Kat Bank 1
-0027C9	Lambda probe electrical diagnosis by Kat Bank 2
+0027C8	Lambda probe electrical diagnosis after cat Bank 1
+0027C9	Lambda probe electrical diagnosis after cat Bank 2
 0027CA	Gradient monitoring Lambda probe after catalytic converter Bank 1
 0027CB	Gradient monitoring Lambda probe after catalytic converter Bank 2
-0027CC	Lambda probe heating power by Kat Bank 1
-0027CD	Lambda probe heating power by Kat Bank 2
-0027CE	Fuel pressure / -Modellvergleich
+0027CC	Lambda probe heating power after cat Bank 1
+0027CD	Lambda probe heating power after cat Bank 2
+0027CE	Fuel pressure / model comparison
 0027CF	Fuel pressure build fuel pump flow
 0027D0	Fuel pressure control adaptation
 0027D1	Transmission temperature sensor manual transmission
-0027D2	Lambda probe Bank1 before Kat, evaluation module in the control unit
-0027D4	Lambda probe Bank2 prior Kat, evaluation module in the control unit
+0027D2	Lambda probe Bank1 before cat, evaluation module in the control unit
+0027D4	Lambda probe Bank2 prior cat, evaluation module in the control unit
 0027D9	INDEX_201_INJ
 0027DA	INDEX_202_INJ
 0027DB	INDEX_203_INJ
@@ -177,8 +177,8 @@
 0027DE	INDEX_206_INJ
 0027DF	Tank sensor left electrical fault
 0027E0	Tank sensor right electrical fault
-0027E1	Lambda probe SLOPE diagnosis by Kat Bank 1
-0027E2	Lambda probe SLOPE diagnosis by Kat Bank 2
+0027E1	Lambda probe SLOPE diagnosis after cat Bank 1
+0027E2	Lambda probe SLOPE diagnosis after cat Bank 2
 0027E3	Differential pressure sensor Mastervac plausibility
 0027E4	Vacuum pump Mastervac plausibility
 0027E5	Reduction EKP control
@@ -189,8 +189,8 @@
 0027EA	EWS4 CAS communication
 0027EB	EWS4 CAN communication
 0027EC	EWS4 internal errors
-0027EE	Dead skinny-fat bank 1 lambda probe after catalyst
-0027EF	Dead skinny-fat bank 2 lambda probe after catalyst
+0027EE	Dead time lean-rich bank 1 lambda probe after catalyst
+0027EF	Dead time lean-rich bank 2 lambda probe after catalyst
 002AF8	SG internally IGN error memory test
 002AF9	Coolant temperature sensor
 002AFA	Coolant temperature sensor plausibility
@@ -198,7 +198,7 @@
 002AFC	INDEX_4_IGN
 002AFD	Relative time plausibility
 002AFE	Voltage at terminal 87
-002AFF	Speed ??reduction operation range
+002AFF	Speed reduction operation range
 002B00	ECU temperature sensor
 002B01	Power supply to pin 111,219,514
 002B02	Power supply to pin 124.512
@@ -275,7 +275,7 @@
 002B4E	Misfiring With Damaging Exhaust more cylinders
 002B4F	Status DC / DC converter for DSC (white marking harness)
 002B50	Dual clutch transmission request plausibility
-002B51	Embassy 0x420 (status EKP)
+002B51	Message 0x420 (status EKP)
 002B52	INDEX_90_IGN
 002B53	INDEX_91_IGN
 002B54	SG internal error
@@ -284,10 +284,10 @@
 002B57	Engine emergency program activated
 002B58	Idle controller monitoring
 002B59	Coolant flow monitoring
-002B5A	Plausibility toel at QLT sensor
+002B5A	Plausibility oil temperature at QLT sensor
 002B5B	Throttle fault condition Bank 1
 002B5C	Throttle fault condition Bank 2
-002B5D	Cruise control shedding
+002B5D	Cruise control cancellation
 002B5E	Simultaneous operation of accelerator and brake
 002B5F	Starting line-CAS control electrical diagnostic
 002B60	INDEX_104_IGN
@@ -304,12 +304,12 @@
 002B6B	M-ignition Cylinder. 5
 002B6C	M-ignition Cylinder. 6
 002B6D	M-ignition Cylinder. 7
-002B6E	M-ignition Cylinder. 8th
+002B6E	M-ignition Cylinder. 8
 002B6F	INDEX_119_IGN
 002B70	INDEX_120_IGN
 002B71	INDEX_121_IGN
 002B72	Transmission oil pump
-002B73	Hinterachsgetriebetemperatursensor
+002B73	Rear axle differential temperature sensor
 002B74	INDEX_124_IGN
 002B75	INDEX_125_IGN
 002B76	INDEX_126_IGN
@@ -317,37 +317,37 @@
 00CD87	PT CAN bus communication error
 00CD8B	Bus Off idle actuator-CAN
 00CD93	Bus Off throttle CAN
-00CD94	Embassy 0x310 (outdoor temperature)
-00CD95	Embassy 0x194 (operation FGR)
-00CD98	Embassy 0xB6 (torque requirement DSC)
-00CD9B	Embassy 0x315 (Vehicle Mode)
+00CD94	Message 0x310 (outdoor temperature)
+00CD95	Message 0x194 (operation FGR)
+00CD98	Message 0xB6 (torque requirement DSC)
+00CD9B	Message 0x315 (Vehicle Mode)
 00CD9C	Message 0x1A0 (vehicle speed)
-00CD9D	Embassy 0xBA (transmission data)
-00CD9E	Embassy 0x1A2 (transmission data 2)
-00CD9F	Embassy 0x330 (mileage)
-00CDA0	Embassy 0x130 (terminal status)
-00CDA1	Embassy 0xC4 (steering angle)
-00CDA5	Embassy 0x19E (Status DSC)
-00CDA7	Embassy 0x3B0 (status reverse)
-00CDA8	Embassy 0x1B4 (status Kombi)
-00CDA9	Embassy 0x1B5 (air requirement)
-00CDAA	Embassy 0x135 (crash shutdown)
+00CD9D	Message 0xBA (transmission data)
+00CD9E	Message 0x1A2 (transmission data 2)
+00CD9F	Message 0x330 (mileage)
+00CDA0	Message 0x130 (terminal status)
+00CDA1	Message 0xC4 (steering angle)
+00CDA5	Message 0x19E (Status DSC)
+00CDA7	Message 0x3B0 (status reverse)
+00CDA8	Message 0x1B4 (status instrument cluster)
+00CDA9	Message 0x1B5 (air requirement)
+00CDAA	Message 0x135 (crash shutdown)
 00CDAD	INDEX_175_INJ
-00CDAF	Embassy 0x24e (trailer status)
-00CDB0	Embassy 0x1D2 (display data transmission)
-00CDB4	Embassy 0x3B1 (transmission data 3)
+00CDAF	Message 0x24e (trailer status)
+00CDB0	Message 0x1D2 (display data transmission)
+00CDB4	Message 0x3B1 (transmission data 3)
 00CDB6	0x2FC message (reception ZV and flaps state)
-00CDB7	Embassy 0x326 (EDC reception status)
-00CDB8	Embassy 0xB8 (torque requirement dual clutch transmission)
-00CDB9	Embassy 0x195 (operation button MSA)
-00CDBA	Embassy 0x2F1 (Status driver recognition)
-00CDBB	Embassy 0xCE (wheel speeds)
-00CDBC	Embassy 0x1D6 (operation button M-Drive)
+00CDB7	Message 0x326 (EDC reception status)
+00CDB8	Message 0xB8 (torque requirement dual clutch transmission)
+00CDB9	Message 0x195 (operation button MSA)
+00CDBA	Message 0x2F1 (Status driver recognition)
+00CDBB	Message 0xCE (wheel speeds)
+00CDBC	Message 0x1D6 (operation button M-Drive)
 00CDBD	Idle controller CAN message Bank 1
-00CDBE	Embassy 0x1A3 (longitudinal acceleration)
+00CDBE	Message 0x1A3 (longitudinal acceleration)
 00CDBF	Throttle CAN message Bank 1
 00CDC0	Throttle CAN message bank 2
 00CDC1	INDEX_115_INJ
-00CDC2	Embassy 0x580-0x5FF (OBD error)
-00CDC3	Embassy 0x374 (Radtoleranzabgleich)
+00CDC2	Message 0x580-0x5FF (OBD error)
+00CDC3	Message 0x374 (wheel tolerance calibration)
 00FFFF	unknown fault

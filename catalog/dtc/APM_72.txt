@@ -1,14 +1,14 @@
-010A8D	Auxiliary Power Module (APM): Bordnetz 14 V, Unterspannung
-010A8E	Auxiliary Power Module (APM): Bordnetz 14 V, Uberspannung
-010A8F	Auxiliary Power Module (APM): Abschaltung
-010AF7	Kuhlkreislauf Auxiliary Power Module (APM): Ubertemperatur
-010AFE	Auxiliary Power Module (APM): Spannungswandlung 14 V nach Hochvolt, Hochvoltbordnetz Unterspannung
-010AFF	Auxiliary Power Module (APM): Spannungswandlung Hochvolt nach 14 V, Bordnetz 14 V Unterspannung
-011ABC	Auxiliary Power Module (APM): Hochvoltbordnetz Unterspannung
-011ABD	Auxiliary Power Module (APM): Hochvoltbordnetz Uberspannung
-011B90	Auxiliary Power Module (APM): Bordnetz 14 V, Uberstrom
-011B91	Auxiliary Power Module (APM): Hochvoltbordnetz, Uberstrom
-01C073	Auxiliary Power Module (APM): HL-CAN Bus Kommunikationsfehler
-01C594	Auxiliary Power Module (APM): Unplausible Werte vom Hybrid Control Processor (HCP)
-01D89A	Auxiliary Power Module (APM): Botschaft vom Hybrid Controller Processor (HCP) fehlt
-FFFFFF	unbekannter Fehlerort
+010A8D	Auxiliary Power Module (APM): vehicle electrical system 14 V, undervoltage
+010A8E	Auxiliary Power Module (APM): vehicle electrical system 14 V, overvoltage
+010A8F	Auxiliary Power Module (APM): shutdown
+010AF7	Cooling circuit Auxiliary Power Module (APM): overtemperature
+010AFE	Auxiliary Power Module (APM): voltage conversion 14 V to high voltage, high-voltage electrical system undervoltage
+010AFF	Auxiliary Power Module (APM): voltage conversion high voltage to 14 V, vehicle electrical system 14 V undervoltage
+011ABC	Auxiliary Power Module (APM): high-voltage electrical system undervoltage
+011ABD	Auxiliary Power Module (APM): high-voltage electrical system overvoltage
+011B90	Auxiliary Power Module (APM): vehicle electrical system 14 V, overcurrent
+011B91	Auxiliary Power Module (APM): high-voltage electrical system, overcurrent
+01C073	Auxiliary Power Module (APM): HL-CAN bus communication error
+01C594	Auxiliary Power Module (APM): implausible values from Hybrid Control Processor (HCP)
+01D89A	Auxiliary Power Module (APM): message from Hybrid Controller Processor (HCP) missing
+FFFFFF	unknown fault location

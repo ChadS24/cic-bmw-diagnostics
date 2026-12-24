@@ -1,122 +1,122 @@
-026900	Energiesparmode aktiv
-02FF69	DM_TEST_APPL, DTC fur Absicherung Funktion Diagnosemaster (wird durch Telegramm gesetzt, nie durch Funktionssoftware)
-802D80	Hallgeber SLV: Kurzschluss nach Minus
-802D81	Hallgeber SLV: Kurzschluss nach Plus oder Unterbrechung
-802D82	Hallgeber SHV: Kurzschluss nach Minus
-802D83	Hallgeber SHV: Kurzschluss nach Plus oder Unterbrechung
-802D84	Hallgeber LNV: Kurzschluss nach Minus
-802D85	Hallgeber LNV: Kurzschluss nach Plus oder Unterbrechung
-802D86	Hallgeber SNV: Kurzschluss nach Minus
-802D87	Hallgeber SNV: Kurzschluss nach Plus oder Unterbrechung
-802D88	Hallgeber KHV: Kurzschluss nach Minus
-802D89	Hallgeber KHV: Kurzschluss nach Plus oder Unterbrechung
-802D8C	Hallgeber STV: Kurzschluss nach Minus
-802D8D	Hallgeber STV: Kurzschluss nach Plus oder Unterbrechung
-802D8E	Hallgeber LBV: Kurzschluss nach Minus
-802D8F	Hallgeber LBV: Kurzschluss nach Plus oder Unterbrechung
-802D90	Hallgeber LKV: Kurzschluss nach Minus
-802D91	Hallgeber LKV: Kurzschluss nach Plus oder Unterbrechung
-802D92	Motor SLV: Uberlast oder Kurzschluss Motor oder Kurzschluss Low-Side nach Plus oder Kurzschluss High-Side nach Minus
-802D93	Motor SLV: Kurzschluss Low-Side nach Minus oder Unterbrechung
-802D94	Motor SHV: Uberlast oder Kurzschluss Motor oder Kurzschluss Low-Side nach Plus oder Kurzschluss High-Side nach Minus
-802D95	Motor SHV: Kurzschluss Low-Side nach Minus oder Unterbrechung
-802D96	Motor LNV: Uberlast oder Kurzschluss Motor oder Kurzschluss Low-Side nach Plus oder Kurzschluss High-Side nach Minus
-802D97	Motor LNV: Kurzschluss Low-Side nach Minus oder Unterbrechung
-802D98	Motor SNV: Uberlast oder Kurzschluss Motor oder Kurzschluss Low-Side nach Plus oder Kurzschluss High-Side nach Minus
-802D99	Motor SNV: Kurzschluss Low-Side nach Minus oder Unterbrechung
-802D9A	Motor KHV: Uberlast oder Kurzschluss Motor oder Kurzschluss Low-Side nach Plus oder Kurzschluss High-Side nach Minus
-802D9B	Motor KHV: Kurzschluss Low-Side nach Minus oder Unterbrechung
-802D9C	Motor FEH: Uberlast oder Kurzschluss Motor oder Kurzschluss Low-Side nach Plus oder Kurzschluss High-Side nach Minus
-802D9D	Motor FEH: Kurzschluss Low-Side nach Minus oder Unterbrechung
-802D9E	Motor STV: Uberlast oder Kurzschluss Motor oder Kurzschluss Low-Side nach Plus oder Kurzschluss High-Side nach Minus
-802D9F	Motor STV: Kurzschluss Low-Side nach Minus oder Unterbrechung
-802DA0	Motor LBV: Uberlast oder Kurzschluss Motor oder Kurzschluss Low-Side nach Plus oder Kurzschluss High-Side nach Minus
-802DA1	Motor LBV: Kurzschluss Low-Side nach Minus oder Unterbrechung
-802DA2	Motor LKV: Uberlast oder Kurzschluss Motor oder Kurzschluss Low-Side nach Plus oder Kurzschluss High-Side nach Minus
-802DA3	Motor LKV: Kurzschluss Low-Side nach Minus oder Unterbrechung
-802DA4	Temperaturfuhler Heizfeld Kissen: Kurzschluss nach Plus
-802DA5	Temperaturfuhler Heizfeld Kissen: Unterbrechung oder Kurzschluss nach Minus
-802DA6	Temperaturfuhler Heizfeld Kissen: Fuhler defekt
-802DA7	Temperaturfuhler Heizfeld Lehne: Kurzschluss nach Plus
-802DA8	Temperaturfuhler Heizfeld Lehne: Unterbrechung oder Kurzschluss nach Minus
-802DA9	Temperaturfuhler Heizfeld Lehne: Fuhler defekt
-802DAA	Heizfeld Kissen: Kurzschluss nach Plus oder Uberlast
-802DAB	Heizfeld Kissen: Kurzschluss nach Minus oder Unterbrechung
-802DAC	Heizfeld Lehne: Kurzschluss nach Plus oder Uberlast
-802DAD	Heizfeld Lehne: Kurzschluss nach Minus oder Unterbrechung
-802DAF	Versorgung Sitzklima: Kurzschluss nach Minus oder Uberlast
-802DB0	Versorgung Sitzklima: Kurzschluss nach Plus oder Unterbrechung
-802DB1	Steuerung Sitzklima Kissen: Kurzschluss nach Minus oder Unterbrechung
-802DB2	Steuerung Sitzklima Kissen: Kurzschluss nach Plus
-802DB3	Steuerung Sitzklima Kissen: Mindestens ein Lufter in Alarmzustand
-802DB4	Steuerung Sitzklima Lehne: Kurzschluss nach Minus oder Unterbrechung
-802DB5	Steuerung Sitzklima Lehne: Kurzschluss nach Plus
-802DB6	Steuerung Sitzklima Lehne: Mindestens ein Lufter in Alarmzustand
-802DB7	Motor Aktivsitz: Nockenmotor Kurzschluss oder Unterbrechung, Nockenschalter Kurzschluss oder Unterbrechung
-802DB8	Magnet Aktivsitz: Kurzschluss nach Minus oder Uberlast
-802DB9	Magnet Aktivsitz: Kurzschluss nach Plus oder Unterbrechung
-802DBA	Ventilblock Lordosenstutze: Kurzschluss nach Minus oder Uberlast
-802DBB	Ventilblock Lordosenstutze: Kurzschluss nach Plus oder Ventil nicht gesteckt
-802DBC	Pumpe Lordosenstutze: Kurzschluss nach Minus oder Uberlast
-802DBD	Pumpe Lordosenstutze: Kurzschluss nach Plus oder Unterbrechung
-802DBE	Schalter SVS: Kurzschluss nach Minus
-802DBF	Schalter SVS: Kurzschluss nach Plus oder Unterbrechung
-802DC0	Schalter SVS: Schalter hangt
-802DC1	Schalter FEH: Beidseitiger Kurzschluss nach Minus
-802DC2	Schalter FEH: Schalter hangt
-802DC3	Schalter LVK: Kurzschluss nach Minus
-802DC4	Schalter LVK: Kurzschluss nach Plus oder Unterbrechung
-802DC5	Schalter LVK: Schalter defekt
-802DC6	Schalter LIN: Schalter hangt
-802DC7	UKB: Adaptionsbereichsueberschreitung bei Verstellung vor
-802DC8	UKB: Adaptionsbereichsueberschreitung bei Verstellung zuruck
-802DCA	Sitzpositionsubergabe Frau/Mann: Kein Versenden der Sitzposition wegen fehlender oder ungultiger Kalibrierung (SLV vorne)
-802DCE	Versorgungsspannung Relais (30s): Kurzschluss nach Minus oder Treiber defekt
-802DCF	Versorgungsspannung Relais (30s): Kurzschluss nach Plus
-802DD3	Uberspannung erkannt
-802DD4	Unterspannung erkannt
-802DD5	Schalter LIN: Fehler Uberlastung PWM (Beleuchtung)
-802DD6	Schalter LIN: Fehler im EEPROM
-802E00	Codierung: Steuergerat nicht codiert
-802E01	Codierung: Fehler bei Codierung aufgetreten
-802E02	Codierung: Signatur fur Daten ungultig
-802E03	Codierung: Codierung passt nicht zum Fahrzeug
-802E04	Codierung: Unplausible Daten wahrend Transaktion
-802E05	UKB: Abschaltung UKB wegen fehlender Kalibrierung (SLV hinten)
-802E06	Kennfeld Sitzbeluftung: eingeschrankte Verstellung wegen fehlender Kalibrierung (SLV hinten und/oder SNV oben)
-802E07	Schalter LIN: Falsche Variant ID
-802E08	PIA: Portierung wegen fehlender Kalibrierung eingeschrankt
-802E09	Massage Druckverteiler: Kurzschluss nach Minus oder Uberlast
-802E10	Massage Druckverteiler: Kurzschluss nach Plus oder Unterbrechung
-802E11	Massage Druckverteiler: Pumpenanforderung ausgeblieben
-802E12	Uberwachung Leiterplattentemperatur: Abschaltung Sitzverstellung wegen Ubertemperatur
-802E13	Uberwachung Leiterplattentemperatur: Abschaltung Sitzheizung wegen Ubertemperatur
-802E14	Interner Steuergratefehler: EEPROM defekt
-802E15	Interner Steuergeratefehler: Versorgungsspannung (U12s oder U12h)
-802E16	Interner Steuergeratefehler: Checksummenfehler im UKB Datenbereich
-802E17	Interner Steuergeratefehler: Unplausibler Wert bei der Strommessung fur UKB
-802E18	Heizung: Abschaltung wegen Heizleistungsbegrenzung im Kissen
-802E19	Heizung: Abschaltung wegen Heizleistungsbegrenzung in der Lehne
-802E1A	Gepaeckraumschalter LIN: Schalter hangt
-802E1B	Gepaeckraumschalter LIN: Fehler Uberlastung PWM (Beleuchtung)
-802E1C	Gepaeckraumschalter LIN: Fehler im EEPROM
-802E1D	Gepaeckraumschalter LIN: Falsche Variant ID
-802E1F	F07 Fondsitz Multifunktion : eingeschrankte Verstellung wegen fehlender Kalibrierung (SLV vorne und/oder LNV hinten)
-802E20	Motor SLV: Abschaltung durch Motorverstellzeitbegrenzung
-802E21	Motor SHV: Abschaltung durch Motorverstellzeitbegrenzung
-802E22	Motor LNV: Abschaltung durch Motorverstellzeitbegrenzung
-802E23	Motor SNV: Abschaltung durch Motorverstellzeitbegrenzung
-802E24	Motor KHV: Abschaltung durch Motorverstellzeitbegrenzung
-802E25	Motor FEH: Abschaltung durch Motorverstellzeitbegrenzung
-802E26	Motor STV: Abschaltung durch Motorverstellzeitbegrenzung
-802E27	Motor LBV: Abschaltung durch Motorverstellzeitbegrenzung
-802E28	Motor LKV: Abschaltung durch Motorverstellzeitbegrenzung
-802E29	Kennfeld Lehnenklappung: eingeschrankte Verstellung wegen fehlender Kalibrierung (SLV hinten und/oder SHV unten und/oder KHV unten)
-802E2A	Kennfeld KHV: eingeschrankte Verstellung wegen fehlender Kalibrierung (SHV unten und/oder LNV vorne und/oder KHV unten)
-E3440B	K-CAN Bus: Defekt erkannt
+026900	Energy saving mode active
+02FF69	DM_TEST_APPL, DTC for validation of diagnostic master function (set by telegram, never by function software)
+802D80	Hall sensor SLV: short circuit to ground
+802D81	Hall sensor SLV: short circuit to B+ or interruption
+802D82	Hall sensor SHV: short circuit to ground
+802D83	Hall sensor SHV: short circuit to B+ or interruption
+802D84	Hall sensor LNV: short circuit to ground
+802D85	Hall sensor LNV: short circuit to B+ or interruption
+802D86	Hall sensor SNV: short circuit to ground
+802D87	Hall sensor SNV: short circuit to B+ or interruption
+802D88	Hall sensor KHV: short circuit to ground
+802D89	Hall sensor KHV: short circuit to B+ or interruption
+802D8C	Hall sensor STV: short circuit to ground
+802D8D	Hall sensor STV: short circuit to B+ or interruption
+802D8E	Hall sensor LBV: short circuit to ground
+802D8F	Hall sensor LBV: short circuit to B+ or interruption
+802D90	Hall sensor LKV: short circuit to ground
+802D91	Hall sensor LKV: short circuit to B+ or interruption
+802D92	Motor SLV: overload or short circuit motor or short circuit low side to B+ or short circuit high side to ground
+802D93	Motor SLV: short circuit low side to ground or open circuit
+802D94	Motor SHV: overload or short circuit motor or short circuit low side to B+ or short circuit high side to ground
+802D95	Motor SHV: short circuit low side to ground or open circuit
+802D96	Motor LNV: overload or short circuit motor or short circuit low side to B+ or short circuit high side to ground
+802D97	Motor LNV: short circuit low side to ground or open circuit
+802D98	Motor SNV: overload or short circuit motor or short circuit low side to B+ or short circuit high side to ground
+802D99	Motor SNV: short circuit low side to ground or open circuit
+802D9A	Motor KHV: overload or short circuit motor or short circuit low side to B+ or short circuit high side to ground
+802D9B	Motor KHV: short circuit low side to ground or open circuit
+802D9C	Motor FEH: overload or short circuit motor or short circuit low side to B+ or short circuit high side to ground
+802D9D	Motor FEH: short circuit low side to ground or open circuit
+802D9E	Motor STV: overload or short circuit motor or short circuit low side to B+ or short circuit high side to ground
+802D9F	Motor STV: short circuit low side to ground or open circuit
+802DA0	Motor LBV: overload or short circuit motor or short circuit low side to B+ or short circuit high side to ground
+802DA1	Motor LBV: short circuit low side to ground or open circuit
+802DA2	Motor LKV: overload or short circuit motor or short circuit low side to B+ or short circuit high side to ground
+802DA3	Motor LKV: short circuit low side to ground or open circuit
+802DA4	Temperature sensor heating zone cushion: short circuit to B+
+802DA5	Temperature sensor heating zone cushion: open circuit or short circuit to ground
+802DA6	Temperature sensor heating zone cushion: sensor defective
+802DA7	Temperature sensor heating zone backrest: short circuit to B+
+802DA8	Temperature sensor heating zone backrest: open circuit or short circuit to ground
+802DA9	Temperature sensor heating zone backrest: sensor defective
+802DAA	Heating element cushion: short circuit to B+ or overload
+802DAB	Heating element cushion: short circuit to ground or interruption
+802DAC	Heating element backrest: short circuit to B+ or overload
+802DAD	Heating element backrest: short circuit to ground or interruption
+802DAF	Supply seat climate: short circuit to ground or overload
+802DB0	Supply seat climate: short circuit to B+ or open circuit
+802DB1	Seat climate control cushion: short circuit to ground or open circuit
+802DB2	Seat climate control cushion: short circuit to B+
+802DB3	Seat climate control cushion: at least one fan in alarm state
+802DB4	Seat climate control backrest: short circuit to ground or open circuit
+802DB5	Seat climate control backrest: short circuit to B+
+802DB6	Seat climate control backrest: at least one fan in alarm state
+802DB7	Motor active seat: cam motor short circuit or open circuit, cam switch short circuit or open circuit
+802DB8	Active seat solenoid: short circuit to ground or overload
+802DB9	Active seat solenoid: short circuit to B+ or open circuit
+802DBA	Lumbar support valve block: short circuit to ground or overload
+802DBB	Lumbar support valve block: short circuit to B+ or valve not connected
+802DBC	Lumbar support pump: short circuit to ground or overload
+802DBD	Lumbar support pump: short circuit to B+ or open circuit
+802DBE	Switch SVS: short circuit to ground
+802DBF	Switch SVS: short circuit to B+ or open circuit
+802DC0	Switch SVS: switch stuck
+802DC1	Switch FEH: short circuit to ground on both sides
+802DC2	Switch FEH: switch stuck
+802DC3	Switch LVK: short circuit to ground
+802DC4	Switch LVK: short circuit to B+ or open circuit
+802DC5	Switch LVK: switch defective
+802DC6	Switch LIN: switch stuck
+802DC7	UKB: adaptation range exceeded during forward adjustment
+802DC8	UKB: adaptation range exceeded during backward adjustment
+802DCA	Seat position transfer woman/man: seat position not sent due to missing or invalid calibration (SLV front)
+802DCE	Supply voltage relay (30s): short circuit to ground or driver defective
+802DCF	Supply voltage relay (30s): short circuit to B+
+802DD3	Overvoltage detected
+802DD4	Undervoltage detected
+802DD5	Switch LIN: error overload PWM (lighting)
+802DD6	Switch LIN: error in EEPROM
+802E00	Coding: control unit not coded
+802E01	Coding: error occurred during coding
+802E02	Coding: signature for data invalid
+802E03	Coding: coding does not match the vehicle
+802E04	Coding: implausible data during transaction
+802E05	UKB: shutdown of UKB due to missing calibration (SLV rear)
+802E06	Characteristic map seat ventilation: restricted adjustment due to missing calibration (SLV rear and/or SNV up)
+802E07	Switch LIN: wrong variant ID
+802E08	PIA: porting restricted due to missing calibration
+802E09	Massage pressure distributor: short circuit to ground or overload
+802E10	Massage pressure distributor: short circuit to B+ or open circuit
+802E11	Massage pressure distributor: pump request not received
+802E12	Monitoring circuit board temperature: seat adjustment shutdown due to overtemperature
+802E13	Monitoring circuit board temperature: seat heating shutdown due to overtemperature
+802E14	Internal control unit error: EEPROM defective
+802E15	Internal control unit error: supply voltage (U12s or U12h)
+802E16	Internal control unit error: checksum error in UKB data area
+802E17	Internal control unit error: implausible value in current measurement for UKB
+802E18	Heating: shutdown due to heating power limitation in cushion
+802E19	Heating: shutdown due to heating power limitation in backrest
+802E1A	Luggage compartment switch LIN: switch stuck
+802E1B	Luggage compartment switch LIN: error overload PWM (lighting)
+802E1C	Luggage compartment switch LIN: error in EEPROM
+802E1D	Luggage compartment switch LIN: wrong variant ID
+802E1F	F07 rear seat multifunction : restricted adjustment due to missing calibration (SLV front and/or LNV rear)
+802E20	Motor SLV: shutdown by motor adjustment time limitation
+802E21	Motor SHV: shutdown by motor adjustment time limitation
+802E22	Motor LNV: shutdown by motor adjustment time limitation
+802E23	Motor SNV: shutdown by motor adjustment time limitation
+802E24	Motor KHV: shutdown by motor adjustment time limitation
+802E25	Motor FEH: shutdown by motor adjustment time limitation
+802E26	Motor STV: shutdown by motor adjustment time limitation
+802E27	Motor LBV: shutdown by motor adjustment time limitation
+802E28	Motor LKV: shutdown by motor adjustment time limitation
+802E29	Characteristic map backrest folding: restricted adjustment due to missing calibration (SLV rear and/or SHV down and/or KHV down)
+802E2A	Characteristic map KHV: restricted adjustment due to missing calibration (SHV down and/or LNV front and/or KHV down)
+E3440B	K-CAN bus: defect detected
 E34414	K-CAN: Control Module Bus OFF
-E34BFF	DM_TEST_COM, DTC fur Absicherung Funktion Diagnosemaster (wird durch Telegramm gesetzt, nie durch Funktionssoftware)
-E34C1E	LIN-Bus: Sitzverstellschalter antwortet nicht
-E34C1F	LIN-Bus: Gepaeckraumschalter antwortet nicht
-E36C00	Signal (0x23A) ungultig empfangen: Nummer_Schlussel_Personalisierung_Aktuell
-FFFFFF	unbekannter Fehlerort
+E34BFF	DM_TEST_COM, DTC for validation of diagnostic master function (set by telegram, never by function software)
+E34C1E	LIN bus: seat adjustment switch not responding
+E34C1F	LIN bus: luggage compartment switch not responding
+E36C00	Signal (0x23A) received invalid: Nummer_Schlussel_Personalisierung_Aktuell
+FFFFFF	unknown fault location

@@ -1,21 +1,21 @@
-021700	Energiesparmode aktiv
+021700	Energy saving mode active
 02FF17	DM_TEST_APPL
-481B00	Motorspannung zu hoch
-481B01	Motorspannung zu niedrig
-481B02	Motorstrom zu hoch
-481B03	Motorstrom zu niedrig
-481B04	Motorstrom fehlt
-481B05	Drehzahl fehlt
-481B06	Drehzahl zu hoch
-481B07	Drehzahl zu niedrig
-481B08	Ubertemperatur Level 3
-481B09	Ubertemperatur Level 2
-481B0A	Notlauf-/Testkodierung
-481B0B	Kodierdaten defekt (CRC-Fehler)
-481B0C	SG unkodiert
-481B0D	Crash- Abschaltung
-481B0E	Regelart unplausibel
-481B13	Tankleerfahrt
+481B00	Motor voltage too high
+481B01	Motor voltage too low
+481B02	Motor current too high
+481B03	Motor current too low
+481B04	Motor current missing
+481B05	Speed missing
+481B06	Speed too high
+481B07	Speed too low
+481B08	Overtemperature level 3
+481B09	Overtemperature level 2
+481B0A	Emergency mode/test coding
+481B0B	Coding data defective (CRC error)
+481B0C	Control unit not coded
+481B0D	Crash cut-off
+481B0E	Control mode implausible
+481B13	Tank run dry
 481B20	MOTORSPANNUNG_B_ZU_NIEDRIG
 481B21	MOTORSPANNUNG_C_ZU_NIEDRIG
 481B22	MOTORSTROM_B_ZU_HOCH
@@ -25,10 +25,10 @@
 481B26	MOTORSTROM_B_FEHLT
 481B27	MOTORSTROM_C_FEHLT
 481B28	KODIERUNGSFEHLER_EC_DC
-481B2B	Saugstrahlpumpenfunktion defekt
-481B2C	Montagemode Werk / Pumpensperre
+481B2B	Suction jet pump function defective
+481B2C	Assembly mode plant / pump lock
 CEC40A	FA-CAN Control Module Bus OFF
 CEC486	A-CAN Control Module Bus OFF
 CECBFF	DM_TEST_COM
-CED400	Timeout CAN-Botschaft Fordermenge
-FFFFFF	unbekannter Fehlerort
+CED400	Timeout CAN message delivery quantity
+FFFFFF	unknown fault location

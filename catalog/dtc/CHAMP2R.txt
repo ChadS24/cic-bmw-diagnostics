@@ -1,74 +1,74 @@
-00C508	Verbindung Head-Unit zum Diversity: Leitungsunterbrechung
-00C50A	Verbindung Head-Unit zum Diversity: Kurzschluss nach Masse
-00C50C	Verbindung Diversity zu den Antennen: Leitungsunterbrechung
-00C50D	Verbindung Head-Unit zum DAB L-Band Antennenfuss: Leitungsunterbrechung
-00C50F	Verbindung Head-Unit zum DAB L-Band Antennenfuss: Kurzschluss nach Masse
-00C511	Verbindung Head-Unit zum DAB Band III Antennenfuss: Leitungsunterbrechung
-00C513	Verbindung Head-Unit zum DAB Band III Antennenfuss: Kurzschluss nach Masse
-00C517	Verbindung Head-Unit zum GPS-Antennenfuss: Leitungsunterbrechung
-00C519	Verbindung Head-Unit zum GPS-Antennenfuss: Kurzschluss nach Masse
-00C51F	GPS Empfanger: defekt
-00C520	Gyro: defekt
-00C529	Kein GPS Empfang in den letzten 20 Kilometern
-00C52F	Internes Signal bezuglich horizontaler Fahrtrichtung: unplausibel
-00C530	Internes Signal bezuglich vertikaler Fahrtrichtung: unplausibel
-00C53A	Berechnungsfehler von dem Navigationsrechner
-00C53C	Verbindung Head-Unit zum Aux-In Box: Leitungsunterbrechung
-00C540	Lautsprecherausgangsleitungen vorne links: Leitungsunterbrechung
-00C541	Lautsprecherausgangsleitungen vorne links: Kurzschluss nach Plus
-00C542	Lautsprecherausgangsleitungen vorne links: Kurzschluss nach Masse
-00C543	Lautsprecherausgangsleitungen vorne links: Kurzschluss zwischen den 2 Leitungen
-00C544	Lautsprecherausgangsleitungen vorne rechts: Leitungsunterbrechung
-00C545	Lautsprecherausgangsleitungen vorne rechts: Kurzschluss nach Plus
-00C546	Lautsprecherausgangsleitungen vorne rechts: Kurzschluss nach Masse
-00C547	Lautsprecherausgangsleitungen vorne rechts: Kurzschluss zwischen den 2 Leitungen
-00C548	Lautsprecherausgangsleitungen hinten links: Leitungsunterbrechung
-00C549	Lautsprecherausgangsleitungen hinten links: Kurzschluss nach Plus
-00C54A	Lautsprecherausgangsleitungen hinten links: Kurzschluss nach Masse
-00C54B	Lautsprecherausgangsleitungen hinten links: Kurzschluss zwischen den 2 Leitungen
-00C54C	Lautsprecherausgangsleitungen hinten rechts: Leitungsunterbrechung
-00C54D	Lautsprecherausgangsleitungen hinten rechts: Kurzschluss nach Plus
-00C54E	Lautsprecherausgangsleitungen hinten rechts: Kurzschluss nach Masse
-00C54F	Lautsprecherausgangsleitungen hinten rechts: Kurzschluss zwischen den 2 Leitungen
-00C562	FBAS-Eingang 3: kein Signal vorhanden
-00C566	A4A: interner Steuergeratefehler (DRM-Chip defekt)
-00C569	RAD ON Leitung: Kurzschluss nach Masse
-00C56D	Verbindung Head-Unit zum Mikrophon 1: Leitungsunterbrechung
-00C580	FB Hardware Fehler
-00C583	Lufter Fehler
-00C585	Interner Temperaturfehler (Temp. uber 85 C)
-00C587	Das Einschlafen von der Head-Unit wird verhindert
-00C588	Externe Unterspannung
-00C589	Externe Uberspannung
-00C58A	Flash Ethernet Verbindung: Link Status von dem Ethernet Treiber nicht ok
-00C58C	Verbindung Head-Unit zur USB Benutzer Schnittstelle: Kurzschluss nach Masse
-00C59E	Die von einer PIA-Funktion gelieferte aktuelle Profilnummer unterscheidet sich von der in der Head Unit vermerkten
-00C59F	Codierungsfehler Arbeitsbereich
-00C5A0	Codierunsfehler Master Bereich
-00C5A1	Hauptplatine Hardware Fehler
-00C5A2	Flash File System fehlerhaft
-00C5A3	Schwerwiegender Software Fehler: Software neu flashen
-00C5AA	Video Verbindung: keine oder ungultige Codierdaten-Informationen fur die angeforderte Verbindung Quelle %s zu Senke %s. Verbindung nicht hergestellt
-00C5AE	Verbindung Head-Unit zum SDARS Antennenfuss: Leitungsunterbrechung
-00C5AF	Verbindung Head-Unit zum SDARS Antennenfuss: Kurzschluss
-00C5B1	Flashspeicher (SD-Karte/INAND) Hardware Fehler
-00C5B2	Verbindung Head-Unit zum Bluetooth Antennenfuss: Leitungsunterbrechung
-00C5B5	Bluetooth Chip: defekt
-00C5B6	CD Laufwerk Hardware Fehler
-00C5B7	Medium Fehler im CD Laufwerk
-00C5B8	ATC Test negativ: CD Laufwerk defekt
-00E1C4	K-CAN Leitungsfehler
-00E1C7	K-CAN Kommunikationsfehler
-00E1CC	Device hat die Monitoringnachricht nicht abgenommen oder bestaetigt (Error_Monitoring)
-00E1CD	Weckendes Device hat 3 mal erfolglos versucht das Netzwerk zu wecken (Error_WakeUp_Failed)
-00E1CF	Zentrale Registry stimmt nicht mit der Sollkonfiguration ueberein (Error_Registry_New)
-00E1D0	Ringbruchdiagnose wurde durchgefuehrt (Error_Ring_Diagnose)
-00E1D2	Ein Device hat sich wegen Uebertemperatur abgeschaltet (Error_Temp_Shutdown)
-00E1E0	Signal Drehgeschwindigkeit des Rades: nicht vorhanden
-00E1E1	Signal Drehgeschwindigkeit des Rades: unplausibel
-00E1E2	Signal Ruckwertsgang: unplausibel
-00E1E3	Signal Ruckwertsgang: nicht vorhanden
-00E1E9	Ausfall von dem forderen Bildschirm
-00E1EA	Default GW Tabelle lasst Flashen und Kodieren vor der ersten Kodierung nicht zu
-00E1EB	Die Head Unit hat das Telegramm Status_Funkschlussel vom CAS-Steuergerat nicht erhalten
-00FFFF	unbekannter Fehlerort
+00C508	Connection head unit to diversity: open circuit
+00C50A	Connection head unit to diversity: short circuit to ground
+00C50C	Connection diversity to antennas: open circuit
+00C50D	Connection head unit to DAB L-band antenna base: open circuit
+00C50F	Connection head unit to DAB L-band antenna base: short circuit to ground
+00C511	Connection head unit to DAB band III antenna base: open circuit
+00C513	Connection head unit to DAB band III antenna base: short circuit to ground
+00C517	Connection head unit to GPS antenna base: open circuit
+00C519	Connection head unit to GPS antenna base: short circuit to ground
+00C51F	GPS receiver: defective
+00C520	Gyro: defective
+00C529	No GPS reception in the last 20 kilometers
+00C52F	Internal signal relating to horizontal direction of travel: implausible
+00C530	Internal signal relating to vertical direction of travel: implausible
+00C53A	Calculation error of navigation computer
+00C53C	Connection head unit to Aux-In box: open circuit
+00C540	Loudspeaker output lines front left: open circuit
+00C541	Loudspeaker output lines front left: short circuit to B+
+00C542	Loudspeaker output lines front left: short circuit to ground
+00C543	Loudspeaker output lines front left: short circuit between the 2 lines
+00C544	Loudspeaker output lines front right: open circuit
+00C545	Loudspeaker output lines front right: short circuit to B+
+00C546	Loudspeaker output lines front right: short circuit to ground
+00C547	Loudspeaker output lines front right: short circuit between the 2 lines
+00C548	Loudspeaker output lines rear left: open circuit
+00C549	Loudspeaker output lines rear left: short circuit to B+
+00C54A	Loudspeaker output lines rear left: short circuit to ground
+00C54B	Loudspeaker output lines rear left: short circuit between the 2 lines
+00C54C	Loudspeaker output lines rear right: open circuit
+00C54D	Loudspeaker output lines rear right: short circuit to B+
+00C54E	Loudspeaker output lines rear right: short circuit to ground
+00C54F	Loudspeaker output lines rear right: short circuit between the 2 lines
+00C562	CVBS input 3: no signal present
+00C566	A4A: internal control unit error (DRM chip defective)
+00C569	RAD ON line: short circuit to ground
+00C56D	Connection head unit to microphone 1: open circuit
+00C580	FB hardware error
+00C583	Fan error
+00C585	Internal temperature error (temp. above 85 C)
+00C587	Head unit is prevented from going to sleep
+00C588	External undervoltage
+00C589	External overvoltage
+00C58A	Flash Ethernet connection: link status from Ethernet driver not OK
+00C58C	Connection head unit to USB user interface: short circuit to ground
+00C59E	The current profile number supplied by a PIA function differs from that stored in the head unit
+00C59F	Coding error working range
+00C5A0	Coding error master range
+00C5A1	Main board hardware error
+00C5A2	Flash file system faulty
+00C5A3	Serious software error: reflash software
+00C5AA	Video connection: no or invalid coding data information for the requested connection source %s to sink %s. Connection not established
+00C5AE	Connection head unit to SDARS antenna base: open circuit
+00C5AF	Connection head unit to SDARS antenna base: short circuit
+00C5B1	Flash memory (SD card/INAND) hardware error
+00C5B2	Connection head unit to Bluetooth antenna base: open circuit
+00C5B5	Bluetooth chip: defective
+00C5B6	CD drive hardware error
+00C5B7	Media error in CD drive
+00C5B8	ATC test negative: CD drive defective
+00E1C4	K-CAN line error
+00E1C7	K-CAN communication error
+00E1CC	Device has not accepted or confirmed the monitoring message (Error_Monitoring)
+00E1CD	Waking device has tried unsuccessfully 3 times to wake the network (Error_WakeUp_Failed)
+00E1CF	Central registry does not match the target configuration (Error_Registry_New)
+00E1D0	Ring break diagnosis was performed (Error_Ring_Diagnose)
+00E1D2	A device has switched off due to overtemperature (Error_Temp_Shutdown)
+00E1E0	Signal rotational speed of wheel: not present
+00E1E1	Signal rotational speed of wheel: implausible
+00E1E2	Signal reverse gear: implausible
+00E1E3	Signal reverse gear: not present
+00E1E9	Failure of front screen
+00E1EA	Default GW table does not allow flashing and coding before first coding
+00E1EB	The head unit has not received the telegram Status_Funkschlussel from the CAS control unit
+00FFFF	unknown fault location

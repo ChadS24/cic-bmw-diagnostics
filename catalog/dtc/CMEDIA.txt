@@ -1,42 +1,42 @@
-023600	Energiesparmode aktiv
-02FF36	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
+023600	Energy saving mode active
+02FF36	Dummy fault memory entry in component error area for test purposes only
 B7F180	Software Reset
-B7F181	Mikrofon 1: Kurzschluss nach Plus
-B7F182	Mikrofon 2: Kurzschluss nach Plus
-B7F183	Bluetooth-Antenne: Kurzschluss nach Plus
-B7F184	AUX-Verbindung rechts: Kurzschluss nach Plus
-B7F185	AUX-Verbindung links: Kurzschluss nach Plus
-B7F186	AUX-Verbindung links: Kurzschluss nach Masse
-B7F187	AUX-Verbindung rechts: Kurzschluss nach Masse
-B7F188	Mikrofon 1: Kurzschluss nach Masse
-B7F189	Mikrofon 2: Kurzschluss nach Masse
-B7F18A	USB-Anschluss: Abschaltung wegen Uberlastung
-B7F18B	Snap-in-Adapter (USB-Anschluss): Abschaltung wegen Uberlastung
-B7F191	Mikrofon 2: Unterbrechung
-B7F192	Mikrofon 1: Unterbrechung
-B7F193	Bluetooth-Antenne: Unterbrechung
-B7F1A0	interner Steuergeratefehler (ERROR RAM)
-B7F1A1	interner Steuergeratefehler (Flash Speicher)
-B7F1A2	interner Steuergeratefehler (INIC PCode)
-B7F1A3	interner Steuergeratefehler (DRM Chip)
-B7F1A4	interner Steuergeratefehler (USB Chip)
-B7F1A5	interner Steuergeratefehler (Ethernet Chip)
-B7F1A6	interner Steuergeratefehler (FPGA)
-B7F1A7	interner Steuergeratefehler (Bluecore Chip)
-B7F1B0	Codierung: Steuergerat ist nicht codiert
-B7F1B1	Codierung: Fehler bei Codierung aufgetreten
-B7F1B2	Codierung: Signatur fur Daten ungultig
-B7F1B3	Codierung: Codierung passt nicht zum Fahrzeug
-B7F1B4	Codierung: Unplausible Daten wahrend Transaktion
-B7F1B5	Uberspannung
-B7F1B6	ungultige Bluetooth-Adresse
-B7F2E0	KISU Speicher oder Dateisystem defekt
-B7F2E1	KISU Inkonsistenter Systemzustand
+B7F181	Microphone 1: short circuit to B+
+B7F182	Microphone 2: short circuit to B+
+B7F183	Bluetooth antenna: short circuit to B+
+B7F184	AUX connection right: short circuit to B+
+B7F185	AUX connection left: short circuit to B+
+B7F186	AUX connection left: short circuit to ground
+B7F187	AUX connection right: short circuit to ground
+B7F188	Microphone 1: short circuit to ground
+B7F189	Microphone 2: short circuit to ground
+B7F18A	USB port: shutdown due to overload
+B7F18B	Snap-in adapter (USB port): shutdown due to overload
+B7F191	Microphone 2: open circuit
+B7F192	Microphone 1: open circuit
+B7F193	Bluetooth antenna: open circuit
+B7F1A0	internal control unit error (ERROR RAM)
+B7F1A1	internal control unit error (flash memory)
+B7F1A2	internal control unit error (INIC PCode)
+B7F1A3	internal control unit error (DRM chip)
+B7F1A4	internal control unit error (USB chip)
+B7F1A5	internal control unit error (Ethernet chip)
+B7F1A6	internal control unit error (FPGA)
+B7F1A7	internal control unit error (Bluecore chip)
+B7F1B0	Coding: control unit is not coded
+B7F1B1	Coding: error occurred during coding
+B7F1B2	Coding: signature for data invalid
+B7F1B3	Coding: coding does not match the vehicle
+B7F1B4	Coding: implausible data during transaction
+B7F1B5	Overvoltage
+B7F1B6	invalid Bluetooth address
+B7F2E0	KISU memory or file system defective
+B7F2E1	KISU inconsistent system state
 B7F2E3	Hardware Reset
-B7F2E4	KISU Systemmonitor: Deinstallation nach Dauerreset
-B7F2EF	KISU Unspezifizierter Systemdefekt oder inkonsistenter Systemzustand
-D6843F	MOST: Empfanger hat Nachricht nicht abgenommen
-D68442	Abschaltung Ubertemperatur
+B7F2E4	KISU system monitor: uninstallation after continuous reset
+B7F2EF	KISU unspecified system defect or inconsistent system state
+D6843F	MOST: receiver did not accept message
+D68442	Overtemperature shutdown
 D68445	MOST: Reset
-D68BFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fuer Testzwecke
-FFFFFF	unbekannter Fehlerort
+D68BFF	Dummy fault memory entry in network error area for test purposes only
+FFFFFF	unknown fault location

@@ -1,52 +1,52 @@
-024300	Energiesparmode aktiv
-024308	Codierung: Steuergerat ist nicht codiert
-024309	Codierung: Fehler bei Codierdatentransaktion aufgetreten
-02430A	Codierung: Signatur der Codierdaten ungultig
-02430B	Codierung: Codierdaten passen nicht zum Fahrzeug
-02430C	Codierung: Unplausible Daten wahrend Codierdatentransaktion
-02FF43	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
-805980	Abblendlicht defekt
-805981	Fernlicht defekt
-805982	Abbiegelicht defekt
-805983	Tagfahrlicht defekt
-80599E	Ausfall Temperatursensor intern
-80599F	Ausfall Temperatursensor 1
-8059A0	Ausfall Temperatursensor 2
-8059A1	Ausfall Temperatursensor 3
-8059A2	Ausfall Temperatursensor 4
-8059A3	Ubertemperatur
-8059A4	Ubertemperaturabschaltung Abblendlicht
-8059A9	Lufter 1 defekt
-8059AA	Lufter 2 defekt
-8059C6	Ausfall Rechts-Linkserkennung
-8059C7	Fehler Hardwarecodierung LED Binning 1
-8059C8	interner Steuergeratefehler
-8059C9	Unterspannung
-8059CA	Uberspannung
-8059CB	Codierdaten passen nicht zum Verbauort (Fahrer- /Beifahrerseite)
-8059CC	Fehler Hardwarecodierung LED Binning 3
-8059CD	Fehler Hardwarecodierung LED Binning 4
-8059CE	Fehler Hardwarecodierung LED Binning 5
-8059CF	Fehler Hardwarecodierung LED Binning 6
-8059D0	Fehler Hardwarecodierung LED Binning 7
-8059D1	CRC-Fehler Codierdaten
-8059D2	Fehler Hardwarecodierung LED Binning 2
-D9C50B	B2-CAN Physikalischer Busfehler
-D9CBFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
-D9D400	Botschaft 0x1E4 (CTR_LP_EX_2) - Timeout
-D9D401	Botschaft 0x1E4 (CTR_LP_EX_2) - CRC-Fehler
-D9D402	Botschaft 0x1E4 (CTR_LP_EX_2) - Fehler Alive-Counter
-D9D403	Botschaft 0x2EB (CTR_LP_EX) - Timeout
-D9D406	Botschaft 0x1E4 (CTR_LP_EX_2) - Signal CTR_FN_DIPB_LH ungultig
-D9D407	Botschaft 0x1E4 (CTR_LP_EX_2) - Signal CTR_LDSTR_LOWB_LH ungultig
-D9D408	Botschaft 0x1A1 (V_VEH) - Timeout
-D9D409	Botschaft 0x1A1 (V_VEH) - CRC-Fehler
-D9D40A	Botschaft 0x1A1 (V_VEH) - Fehler Alive-Counter
-D9D40B	Botschaft 0x1A1 (V_VEH) - Signal V_VEH_COG ungultig
-D9D40C	Botschaft 0x12F (KLEMMEN) - Timeout
-D9D40D	Botschaft 0x12F (KLEMMEN) - CRC-Fehler
-D9D40E	Botschaft 0x12F (KLEMMEN) - Fehler Alive-Counter
-D9D40F	Botschaft 0x12F (KLEMMEN) - Signal ST_KL ungultig
-D9D410	Botschaft 0x1AE (ST_OP_LP_EX) - Timeout
-D9D411	Botschaft 0x1AE (ST_OP_LP_EX) - Signal ST_LP_SW ungultig
-FFFFFF	unbekannter Fehlerort
+024300	Energy saving mode active
+024308	Coding: control unit is not coded
+024309	Coding: error occurred during coding data transaction
+02430A	Coding: signature of the coding data invalid
+02430B	Coding: coding data do not match the vehicle
+02430C	Coding: implausible data during coding data transaction
+02FF43	Dummy fault memory entry in component error area for test purposes only
+805980	Low beam defective
+805981	High beam defective
+805982	Cornering light defective
+805983	Daytime running light defective
+80599E	Failure temperature sensor internal
+80599F	Failure temperature sensor 1
+8059A0	Failure temperature sensor 2
+8059A1	Failure temperature sensor 3
+8059A2	Failure temperature sensor 4
+8059A3	Overtemperature
+8059A4	Overtemperature shutdown low beam
+8059A9	Fan 1 defective
+8059AA	Fan 2 defective
+8059C6	Failure right/left detection
+8059C7	Error hardware coding LED binning 1
+8059C8	internal control unit error
+8059C9	Undervoltage
+8059CA	Overvoltage
+8059CB	Coding data do not match installation location (driver's/passenger's side)
+8059CC	Error hardware coding LED binning 3
+8059CD	Error hardware coding LED binning 4
+8059CE	Error hardware coding LED binning 5
+8059CF	Error hardware coding LED binning 6
+8059D0	Error hardware coding LED binning 7
+8059D1	CRC error coding data
+8059D2	Error hardware coding LED binning 2
+D9C50B	B2-CAN physical bus error
+D9CBFF	Dummy fault memory entry in network error area for test purposes only
+D9D400	Message 0x1E4 (CTR_LP_EX_2) - timeout
+D9D401	Message 0x1E4 (CTR_LP_EX_2) - CRC error
+D9D402	Message 0x1E4 (CTR_LP_EX_2) - alive counter error
+D9D403	Message 0x2EB (CTR_LP_EX) - timeout
+D9D406	Message 0x1E4 (CTR_LP_EX_2) - signal CTR_FN_DIPB_LH invalid
+D9D407	Message 0x1E4 (CTR_LP_EX_2) - signal CTR_LDSTR_LOWB_LH invalid
+D9D408	Message 0x1A1 (V_VEH) - timeout
+D9D409	Message 0x1A1 (V_VEH) - CRC error
+D9D40A	Message 0x1A1 (V_VEH) - alive counter error
+D9D40B	Message 0x1A1 (V_VEH) - signal V_VEH_COG invalid
+D9D40C	Message 0x12F (KLEMMEN) - timeout
+D9D40D	Message 0x12F (KLEMMEN) - CRC error
+D9D40E	Message 0x12F (KLEMMEN) - alive counter error
+D9D40F	Message 0x12F (KLEMMEN) - signal ST_KL invalid
+D9D410	Message 0x1AE (ST_OP_LP_EX) - timeout
+D9D411	Message 0x1AE (ST_OP_LP_EX) - signal ST_LP_SW invalid
+FFFFFF	unknown fault location

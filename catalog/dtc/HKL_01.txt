@@ -1,45 +1,45 @@
-026B00	Energiesparmode aktiv
-02FF6B	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
-801701	Interner Steuergeratefehler
-801703	Unterspannung erkannt
-801704	Uberspannung erkannt
-801706	HKL Spielschutz aktiv
-801707	HKL-Motor links: Kurzschluss nach Plus
-801708	HKL-Motor links: Kurzschluss nach Minus oder KL30 Sicherung defekt
-801709	HKL-Motor links: Unterbrechung
-801710	HKL-Motor rechts: Kurzschluss nach Plus
-801711	HKL-Motor rechts: Kurzschluss nach Minus oder KL30 Sicherung defekt
-801712	HKL-Motor rechts: Unterbrechung
-801713	HKL-Hallsensor 1 links: Kurzschluss nach Minus oder Unterbrechung
-801714	HKL-Hallsensor 1 links: Kurzschluss nach Plus
-801715	HKL-Hallsensor 2 links: Kurzschluss nach Minus oder Unterbrechung
-801716	HKL-Hallsensor 2 links: Kurzschluss nach Plus
-801717	HKL-Hallsensor 1 rechts: Kurzschluss nach Minus oder Unterbrechung
-801718	HKL-Hallsensor 1 rechts: Kurzschluss nach Plus
-801719	HKL-Hallsensor 2 rechts: Kurzschluss nach Minus oder Unterbrechung
-801720	HKL-Hallsensor 2 rechts: Kurzschluss nach Plus
-801727	HKL-Taste innen Beleuchtung: Kurzschluss nach Minus
-801728	HKL-Taste innen Beleuchtung: Kurzschluss nach Plus
-801729	HKL-Taste innen Beleuchtung: Unterbrechung
-801730	HKL-Sensorversorgungsspannung Hallsensor
-801732	Manueller Schliessvorgang nach Abschaltung HKL
-80175F	HKFM Buzzer: Kurzschluss nach Minus
-801760	HKFM Buzzer: Kurzschluss nach Plus
-801771	Codierung: Steuergerat ist nicht codiert
-801772	Codierung: Fehler bei Codierung aufgetreten
-801773	Codierung: Signatur fur Daten ungultig
-801774	Codierung: Codierung passt nicht zum Fahrzeug
-801775	Codierung: Unplausible Daten wahrend Transaktion
-E3C40B	K-CAN Physikalischer Busfehler
+026B00	Energy saving mode active
+02FF6B	Dummy fault memory entry in component error area for test purposes only
+801701	Internal control unit error
+801703	Undervoltage detected
+801704	Overvoltage detected
+801706	HKL repeated-operation protection active
+801707	HKL motor left: short circuit to B+
+801708	HKL motor left: short circuit to ground or KL30 fuse defective
+801709	HKL motor left: interruption
+801710	HKL motor right: short circuit to B+
+801711	HKL motor right: short circuit to ground or KL30 fuse defective
+801712	HKL motor right: interruption
+801713	HKL Hall sensor 1 left: short circuit to ground or interruption
+801714	HKL Hall sensor 1 left: short circuit to B+
+801715	HKL Hall sensor 2 left: short circuit to ground or interruption
+801716	HKL Hall sensor 2 left: short circuit to B+
+801717	HKL Hall sensor 1 right: short circuit to ground or interruption
+801718	HKL Hall sensor 1 right: short circuit to B+
+801719	HKL Hall sensor 2 right: short circuit to ground or interruption
+801720	HKL Hall sensor 2 right: short circuit to B+
+801727	HKL inner button lighting: short circuit to ground
+801728	HKL inner button lighting: short circuit to B+
+801729	HKL inner button lighting: interruption
+801730	HKL sensor supply voltage Hall sensor
+801732	Manual closing operation after HKL shutdown
+80175F	HKFM buzzer: short circuit to ground
+801760	HKFM buzzer: short circuit to B+
+801771	Coding: control unit is not coded
+801772	Coding: error occurred during coding
+801773	Coding: signature for data invalid
+801774	Coding: coding does not match the vehicle
+801775	Coding: implausible data during transaction
+E3C40B	K-CAN physical bus error
 E3C414	K-CAN Control Module Bus OFF
-E3CBFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
-E3D401	Fahrzeuggeschwindigkeit ungultig
-E3D402	Temperatur ausserhalb Betriebsbereich
-E3D403	Klemmenstatus ungultig
-E3D404	Innenraumtaster ungultig
-E3D405	CAN-ID - Signal Taster Heckklappenlift aussen und innen (an und in Heckklappe)
-E3D406	CAN-ID - Signal Taster Fernbedienung
-E3D407	CAN-ID - Signal Softcloseautomatik
-E3D408	CAN-ID - Signal Centerlocktaster ungultig
-E3D409	Weiterfahr-Taste klemmt oder defekt
-FFFFFF	unbekannter Fehlerort
+E3CBFF	Dummy fault memory entry in network error area for test purposes only
+E3D401	Vehicle speed invalid
+E3D402	Temperature outside operating range
+E3D403	Terminal status invalid
+E3D404	Interior button invalid
+E3D405	CAN ID - signal button tailgate lift outside and inside (on and in tailgate)
+E3D406	CAN ID - signal remote control button
+E3D407	CAN ID - signal soft close automatic
+E3D408	CAN ID - signal center lock button invalid
+E3D409	Continue button stuck or defective
+FFFFFF	unknown fault location

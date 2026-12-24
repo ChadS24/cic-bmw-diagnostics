@@ -1,18 +1,18 @@
-005D0C	Steuergeraetefehler
-005D0E	Betriebsspannung
-005D0F	Fehler Linsenheizung
-005D10	Kodierdaten fehlerhaft
-005D14	Sensor dejustiert
-005D25	Temperaturabschaltung SCU
-00CD38	LRR von Partnersteuergerat nicht erkannt
-00CD39	LRR temporar nicht verfugbar
-00CD40	Hinweis: Fehler im LDM
-00CD41	Kein LDM erkannt
-00CD42	Hinweis: Bordnetzspannung < 11 Volt
-00CD52	Hinweisfehler: iBrake temporar nicht verfugbar
-00D147	Fehler CAN-Controller
-00D17C	Fehlerwert erhalten
-00D17D	unplausibles Signal empfangen
-00D17E	CAN-Timeout beim Empfang
-00D181	unplausibles Signal gesendet
-00FFFF	unbekannter Fehlerort
+005D0C	Control unit error
+005D0E	Operating voltage
+005D0F	Error lens heating
+005D10	Coding data faulty
+005D14	Sensor misaligned
+005D25	Temperature shutdown SCU
+00CD38	LRR not detected by partner control unit
+00CD39	LRR temporarily not available
+00CD40	Note: error in LDM
+00CD41	No LDM detected
+00CD42	Note: vehicle electrical system voltage < 11 volts
+00CD52	Information error: iBrake temporarily not available
+00D147	Error CAN controller
+00D17C	Error value received
+00D17D	implausible signal received
+00D17E	CAN timeout during reception
+00D181	implausible signal sent
+00FFFF	unknown fault location

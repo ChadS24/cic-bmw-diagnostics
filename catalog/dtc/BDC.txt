@@ -1,964 +1,964 @@
-024000	Energiesparmode aktiv
-024008	Codierung: Steuergerat ist nicht codiert
-024009	Codierung: Fehler bei Codierdatentransaktion aufgetreten
-02400A	Codierung: Signatur der Codierdaten ungultig
-02400B	Codierung: Codierdaten passen nicht zum Fahrzeug
-02400C	Codierung: Unplausible Daten wahrend Codierdatentransaktion
-02FF40	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
-030000	FH FA, Relais Offnen, fehlende Ausgangsspannung: Relaiskleber oder Sicherung defekt oder Kurzschluss nach Masse
-030001	FH FA, Relais Schliessen, keine Ausgangsspannung: Relaiskleber oder Sicherung defekt oder Kurzschluss nach Masse
-030002	FH FA, Relais Offnen: Kurzschluss nach Ubatt oder Relaiskleber
-030003	FH FA, Relais Schliessen: Kurzschluss nach Ubatt oder Relaiskleber
-030005	FH FA, Hallelement A: Hallelement defekt oder Leitungsunterbrechung
-030006	FH FA, Hallelement B: Hallelement defekt oder Leitungsunterbrechung
-030007	FH FA, Hallelemente A und B: Motoreinheit defekt oder Leitungsunterbrechung
-03000A	FH FA: Hallelement A: Kurzschluss nach Masse
-03000B	FH FA, Hallelement B: Kurzschluss nach Masse
-03000C	FH FA, Hallelement A: Kurzschluss nach Ubatt
-03000D	FH FA, Hallelement B: Kurzschluss nach Ubatt
-03000E	FH FA, Hallelement A: Leitungsunterbrechung
-03000F	FH FA, Hallelement B: Leitungsunterbrechung
-030010	FH FA, Hallelemente zeigen falsche Drehrichtung: Verpolung Stecker oder Kabelbaum
-030012	FH FA: Timeout Ansteuerung, keine Blockerkennung
-030014	FH FA: Position fehlerhaft, Normierungsverlust
-030015	FH FA: ungultige Kennlinie, keine Normierung vorhanden
-030016	FH FA: Motortemperatur 90 Prozent Schwelle uberschritten
-030017	FH FA: Motorlauf wegen Ubertemperatur unterbrochen
-030018	FH FA: Kein Motorstart wegen Uberspannung/Unterspannung
-030019	FH FA: Codierung ungultig
-03001C	FH FA: Keine Initialisierung aufgrund ungultiger Randbedingungen
-03001D	FH FA: Abschaltung Hallvorsorgung wegen Uberspannung
-03001E	FH FA: fehlende Eingangsspannung am Relais: Sicherung defekt oder Kurzschluss nach Masse
-030020	FH FA: System ist nicht normiert
-030080	FH BF, Relais Offnen, fehlende Ausgangsspannung: Relaiskleber oder Sicherung defekt oder Kurzschluss nach Masse
-030081	FH BF, Relais Schliessen, fehlende Ausgangsspannung: Relaiskleber oder Sicherung defekt oder Kurzschluss nach Masse
-030082	FH BF, Relais Offnen: Kurzschluss nach Ubatt oder Relaiskleber
-030083	FH BF, Relais Schliessen: Kurzschluss nach Ubatt oder Relaiskleber
-030085	FH BF, Hallelement A: Hallelement defekt oder Leitungsunterbrechung
-030086	FH BF, Hallelement B: Hallelement defekt oder Leitungsunterbrechung
-030087	FH BF, Hallelemente A und B: Motoreinheit defekt oder Leitungsunterbrechung
-03008A	FH BF: Hallelement A: Kurzschluss nach Masse
-03008B	FH BF: Hallelement B: Kurzschluss nach Masse
-03008C	FH BF, Hallelement A: Kurzschluss nach Ubatt
-03008D	FH BF, Hallelement B: Kurzschluss nach Ubatt
-03008E	FH BF, Hallelement A: Leitungsunterbrechung
-03008F	FH BF, Hallelement B: Leitungsunterbrechung
-030090	FH BF, Hallelemente zeigen falsche Drehrichtung: Verpolung Stecker oder Kabelbaum
-030092	FH BF: Timeout Ansteuerung, keine Blockerkennung
-030094	FH BF: Position fehlerhaft, Normierungsverlust
-030095	FH BF: ungultige Kennlinie, keine Normierung vorhanden
-030096	FH BF: Motortemperatur 90 Prozent Schwelle uberschritten
-030097	FH BF: Motorlauf wegen Ubertemperatur unterbrochen
-030098	FH BF: Kein Motorstart wegen Uberspannung/Unterspannung
-030099	FH BF: Codierung ungultig
-03009C	FH BF: Keine Initialisierung aufgrund ungultiger Randbedingungen
-03009D	FH BF: Abschaltung Hallvorsorgung wegen Uberspannung
-03009E	FH BF: fehlende Eingangsspannung am Relais: Sicherung defekt oder Kurzschluss nach Masse
-0300A0	FH BF: System ist nicht normiert
-030100	FH FAH, Relais Offnen, fehlende Ausgangsspannung: Relaiskleber oder Sicherung defekt oder Kurzschluss nach Masse
-030101	FH FAH, Relais Schliessen, keine Ausgangsspannung: Relaiskleber oder Sicherung defekt oder Kurzschluss nach Masse
-030102	FH FAH, Relais Offnen: Kurzschluss nach Ubatt oder Relaiskleber
-030103	FH FAH, Relais Schliessen: Kurzschluss nach Ubatt oder Relaiskleber
-030105	FH FAH, Hallelement A: Hallelement defekt oder Leitungsunterbrechung
-030106	FH FAH, Hallelement B: Hallelement defekt oder Leitungsunterbrechung
-030107	FH FAH, Hallelement A und Hallelement B : Hallelement defekt oder Leitungsunterbrechung
-03010A	FH FAH: Hallelement A: Kurzschluss nach Masse
-03010B	FH FAH, Hallelement B: Kurzschluss nach Masse
-03010C	FH FAH, Hallelement A: Kurzschluss nach Ubatt
-03010D	FH FAH, Hallelement B: Kurzschluss nach Ubatt
-03010E	FH FAH, Hallelement A: Leitungsunterbrechung
-03010F	FH FAH, Hallelement B: Leitungsunterbrechung
-030110	FH FAH, Hallelemente zeigen falsche Drehrichtung: Verpolung Stecker oder Kabelbaum
-030112	FH FAH: Timeout Ansteuerung, keine Blockerkennung
-030114	FH FAH: Position fehlerhaft, Normierungsverlust
-030115	FH FAH: ungultige Kennlinie, keine Normierung vorhanden
-030116	FH FAH: Motortemperatur 90 Prozent Schwelle uberschritten
-030117	FH FAH: Motorlauf wegen Ubertemperatur unterbrochen
-030118	FH FAH: Kein Motorstart wegen Uberspannung/Unterspannung
-030119	FH FAH: ungultige Codierung
-03011C	FH FAH: Keine Initialisierung aufgrund ungultiger Randbedingungen
-03011D	FH FAH: Abschaltung Hallvorsorgung wegen Uberspannung
-03011E	FH FAH: fehlende Eingangsspannung am Relais: Sicherung defekt oder Kurzschluss nach Masse
-030120	FH FAH: System ist nicht normiert
-030180	FH BFH, Relais Offnen, fehlende Ausgangsspannung: Relaiskleber oder Sicherung defekt oder Kurzschluss nach Masse
-030181	FH BFH, Relais Schliessen, keine Ausgangsspannung: Relaiskleber oder Sicherung defekt oder Kurzschluss nach Masse
-030182	FH BFH, Relais Offnen: Kurzschluss nach Ubatt oder Relaiskleber
-030183	FH BFH, Relais Schliessen: Kurzschluss nach Ubatt oder Relaiskleber
-030185	FH BFH, Hallelement A: Hallelement defekt oder Leitungsunterbrechung
-030186	FH BFH, Hallelement B: Hallelement defekt oder Leitungsunterbrechung
-030187	FH BFH, Hallelemente A und B: Motoreinheit defekt oder Leitungsunterbrechung
-03018A	FH BFH: Hallelement A: Kurzschluss nach Masse
-03018B	FH BFH, Hallelement B: Kurzschluss nach Masse
-03018C	FH BFH, Hallelement A: Kurzschluss nach Ubatt
-03018D	FH BFH, Hallelement B: Kurzschluss nach Ubatt
-03018E	FH BFH, Hallelement A: Leitungsunterbrechung
-03018F	FH BFH, Hallelement B: Leitungsunterbrechung
-030190	FH BFH, Hallelemente zeigen falsche Drehrichtung: Verpolung Stecker oder Kabelbaum
-030192	FH BFH: Timeout Ansteuerung, keine Blockerkennung
-030194	FH BFH: Position fehlerhaft, Normierungsverlust
-030195	FH BFH: ungultige Kennlinie, keine Normierung vorhanden
-030196	FH BFH: Motortemperatur 90 Prozent Schwelle uberschritten
-030197	FH BFH: Motorlauf wegen Ubertemperatur unterbrochen
-030198	FH BFH: Kein Motorstart wegen Uberspannung/Unterspannung
-030199	FH BFH: ungultige Codierung
-03019C	FH BFH: Keine Initialisierung aufgrund ungultiger Randbedingungen
-03019D	FH BFH: Abschaltung Hallvorsorgung wegen Uberspannung
-03019E	FH BFH: fehlende Eingangsspannung am Relais: Sicherung defekt oder Kurzschluss nach Masse
-0301A0	FH BFH: System ist nicht normiert
-030340	Schaltzentrum Lenksaeule (SZL) (LIN): Interner Hardware-Fehler
-030341	Schaltzentrum Lenksaeule (SZL) Lenkstock Blinker: Unzulaessiger Code
-030342	Schaltzentrum Lenksaeule (SZL) Lenkstock Blinker: Unplausibles Signal BC/FLA-Taster
-030343	Schaltzentrum Lenksaeule (SZL) Lenkstock Blinker: Taster haengt (FAS/ BC/FLA)
-030344	Schaltzentrum Lenksaeule (SZL) Lenkstock Wischer: Unzulaessiger Code
-030345	Schaltzentrum Lenksaeule (SZL) Lenkstock Wischer: Intervall-Raendel defekt
-030346	Schaltzentrum Lenksaeule (SZL) Lenkstock Wischer: Taster Regensensor unplausibles Signal
-030347	Schaltzentrum Lenksaeule (SZL) Lenkstock Wischer: LED-Taster Regensensor hat Kurzschluss nach Masse
-030348	Schaltzentrum Lenksaeule (SZL), Lenkstock Wischer: Taster haengt (SWS, AIC)
-030349	Schaltzentrum Lenksaeule (SZL) Lenkradheizung: Taster haengt
-03034A	Schaltzentrum Lenksaeule (SZL), Lenkradheizung: Taster nicht verbaut oder LED Leitungsunterbrechung
-03034B	Schaltzentrum Lenksaeule (SZL): Lenkradheizung: LED Kurzschluss nach Masse
-03034C	Schaltzentrum Lenksaeule (SZL), Hupe: Taster haengt
-03034D	Schaltzentrum Lenksaeule (SZL) (LIN): Kommunikationsfehler
-030350	Schaltzentrum Lenksaeule (SZL) (LIN): fehlender LIN-Slave
-030351	Schaltzentrum Lenksaeule (SZL) (LIN): falsche Variante
-030352	Schaltzentrum Lenksaeule (SZL) (LIN): Alive-Zaehler-Fehler
-03035A	Schaltzentrum Lenksaeule (LIN): Leitung zum Taster: Kurzschluss nach Plus oder Leitungsbruch
-03035B	Schaltzentrum Lenksaeule (LIN): Taster hangt
-03035C	Schaltzentrum Lenksaeule (LIN): Leitung zum Taster: Kurzschluss nach Masse
-030360	Hands OFF Detection (HOD) (LIN ) Versorgungsspannung
-030361	Hands OFF Detection (HOD) (LIN ) Steuergerat defekt
-030362	Hands OFF Detection (HOD) (LIN ) Sensormatte defekt
-030364	Hands OFF Detection (HOD) (LIN ) Sensor fehlender LIN-Slave
-030365	Hands OFF Detection (HOD) (LIN ) Sensor unerwarteter LIN-Slave
-030401	Multifunktions-Lenkrad (MFL): interner Fehler
-030402	Multifunktions-Lenkrad (MFL): Schalterblock links defekt
-030403	Multifunktions-Lenkrad (MFL): Schalterblock rechts defekt
-030404	Multifunktions-Lenkrad (MFL): Tippraendel Widerspruch
-030405	Multifunktions-Lenkrad (MFL): Raendel Widerspruch
-030406	Multifunktions-Lenkrad (MFL): Wippe Widerspruch
-030409	Botschaft (ST_STW_LIN): Alive-Zaehler-Fehler
-03040A	Botschaft (ST_STW_LIN): Pruefsummenfehler
-030410	Multifunktions-Lenkrad (MFL): fehlender LIN-Slave
-030411	Multifunktions-Lenkrad (MFL): falsche Variante
-030412	Multifunktions-Lenkrad (MFL): unerwarteter LIN-Slave
-030480	Lenkradelektronik (LRE), Lenkradheizung Last: interner Fehler
-030481	Lenkradelektronik (LRE), Lenkradheizung NTC-Kontakt: interner Fehler
-030482	Lenkradelektronik (LRE), Lenkradheizung: Kurzschluss
-030483	Lenkradelektronik (LRE), Lenkradheizung: interner Fehler
-030484	Lenkradelektronik (LRE), Lenkradvibration: Spannung ausserhalb gueltigem Bereich
-030485	Lenkradelektronik (LRE), Lenkradvibration: Zulaessige Stromaufnahme ueberschritten
-030486	Lenkradelektronik (LRE), Lenkradvibration: Uebertemperatur
-030487	Lenkradelektronik (LRE) Aktuator: Leitungsunterbrechung
-030488	Lenkradelektronik (LRE) Aktuator: Kurzschluss nach Masse
-030490	Lenkradelektronik (LRE) (LIN): fehlender LIN-Slave
-030491	Lenkradelektronik (LRE) (LIN): falsche Variante
-030492	Lenkradelektronik (LRE) (LIN): unerwarteter LIN-Slave
-0304C0	ELSV (LIN): Motor axial Kurzschluss nach GND
-0304C1	ELSV (LIN): Motor axial Kurzschluss nach Ubatt
-0304C2	ELSV (LIN): Motor axial Kurzschluss im Motor oder in Zuleitung
-0304C3	ELSV (LIN): Motor axial Unterbrechung im Motoranschluss
-0304C4	ELSV (LIN): ELSV nicht normiert
-0304C5	ELSV (LIN): interner Steuergerate Fehler
-0304C6	ELSV (LIN): interner Relais Fehler
-0304C7	ELSV (LIN): ELSV maximale Anzahl an Blockfahrteb erreicht
-0304C8	ELSV (LIN): Uberspannung
-0304C9	ELSV (LIN): Unterspannung
-0304CA	ELSV (LIN): Motor vertikal Kurzschluss nach GND
-0304CB	ELSV (LIN): Motor vertikal Kurzschluss nach Ubatt
-0304CC	ELSV (LIN): Motor vertikal Kurzschluss im Motor oder in Zuleitung
-0304CD	ELSV (LIN): Motor vertikal Unterbrechung im Motoranschluss
-0304D1	ELSV (LIN): Fehlender LIN Slave
-0304D2	ELSV (LIN): Nicht erwarteter LIN Slave
-0304D4	ELSV (LIN): Hallsensor axial Kurzschluss nach Ubatt
-0304D5	ELSV (LIN): Hallsensor axial Kurzschluss im Sensor
-0304D6	ELSV (LIN): Thermoschutz axial
-0304D8	ELSV (LIN): Hallsensor vertikal Kurzschluss nach Ubatt
-0304D9	ELSV (LIN): Hallsensor vertikal Kurzschluss im Sensor
-0304DA	ELSV (LIN): Thermoschutz vertikal
-030740	Signalleitung 1 Switchboard Kurzschluss oder Leitungsunterbrechung
-030741	Signalleitung 1 Switchboard Kurzschluss nach Minus
-030743	Signalleitung 2 Switchboard Kurzschluss oder Leitungsunterbrechung
-030744	Signalleitung 2 Switchboard Kurzschluss nach Minus
-030746	Signalleitung 3 Switchboard Kurzschluss oder Leitungsunterbrechung
-030747	Signalleitung 3 Switchboard Kurzschluss nach Minus
-03074A	Switchboard: PDC LED Fehler HW-Leitung
-03074B	Switchboard: HDC LED Fehler HW-Leitung
-03074D	Signalleitung 4 Switchboard Kurzschluss oder Leitungsunterbrechung
-03074E	Signalleitung 4 Switchboard Kurzschluss nach Minus
-030750	FES Wippe Dauerbetatigung vorne
-030751	FES Wippe Dauerbetatigung hinten
-030752	DSC Taster Dauerbetatigung
-804011	Versorgungsunterspannung 8V5
-804012	Versorgungsuberspannung 16V5
-804013	Versorgungsspannung Klemme 30L1 fehlt
-804014	Versorgungsspannung Klemme 30L2 fehlt
-80401A	Ubertemperatur in ECU erkannt
-80402D	Autosar Softwarefehler: Fehlerhafte Speicher-Konfiguration
-80402F	Batterie Tiefentladen
-804033	ZSG Spielschutz: weckfahige Eingange gesperrt
+024000	Energy saving mode active
+024008	Coding: control unit is not coded
+024009	Coding: error occurred during coding data transaction
+02400A	Coding: signature of the coding data invalid
+02400B	Coding: coding data do not match the vehicle
+02400C	Coding: implausible data during coding data transaction
+02FF40	Dummy fault memory entry in component error area for test purposes only
+030000	FH FA, opening relay, missing output voltage: relay stuck or fuse defective or short circuit to ground
+030001	FH FA, closing relay, no output voltage: relay stuck or fuse defective or short circuit to ground
+030002	FH FA, opening relay: short circuit to Ubatt or relay stuck
+030003	FH FA, closing relay: short circuit to Ubatt or relay stuck
+030005	FH FA, Hall element A: Hall element defective or open circuit
+030006	FH FA, Hall element B: Hall element defective or open circuit
+030007	FH FA, Hall elements A and B: motor unit defective or open circuit
+03000A	FH FA: Hall element A: short circuit to ground
+03000B	FH FA, Hall element B: short circuit to ground
+03000C	FH FA, Hall element A: short circuit to Ubatt
+03000D	FH FA, Hall element B: short circuit to Ubatt
+03000E	FH FA, Hall element A: open circuit
+03000F	FH FA, Hall element B: open circuit
+030010	FH FA, Hall elements show wrong direction of rotation: polarity reversal of plug or wiring harness
+030012	FH FA: activation timeout, no block detection
+030014	FH FA: position faulty, loss of normalization
+030015	FH FA: invalid characteristic curve, no normalization present
+030016	FH FA: motor temperature 90 percent threshold exceeded
+030017	FH FA: motor run interrupted due to overtemperature
+030018	FH FA: no motor start due to overvoltage/undervoltage
+030019	FH FA: coding invalid
+03001C	FH FA: no initialization due to invalid boundary conditions
+03001D	FH FA: Hall supply shutdown due to overvoltage
+03001E	FH FA: missing input voltage at relay: fuse defective or short circuit to ground
+030020	FH FA: system not normalized
+030080	FH BF, opening relay, missing output voltage: relay stuck or fuse defective or short circuit to ground
+030081	FH BF, closing relay, missing output voltage: relay stuck or fuse defective or short circuit to ground
+030082	FH BF, opening relay: short circuit to Ubatt or relay stuck
+030083	FH BF, closing relay: short circuit to Ubatt or relay stuck
+030085	FH BF, Hall element A: Hall element defective or open circuit
+030086	FH BF, Hall element B: Hall element defective or open circuit
+030087	FH BF, Hall elements A and B: motor unit defective or open circuit
+03008A	FH BF: Hall element A: short circuit to ground
+03008B	FH BF: Hall element B: short circuit to ground
+03008C	FH BF, Hall element A: short circuit to Ubatt
+03008D	FH BF, Hall element B: short circuit to Ubatt
+03008E	FH BF, Hall element A: open circuit
+03008F	FH BF, Hall element B: open circuit
+030090	FH BF, Hall elements show wrong direction of rotation: polarity reversal of plug or wiring harness
+030092	FH BF: activation timeout, no block detection
+030094	FH BF: position faulty, loss of normalization
+030095	FH BF: invalid characteristic curve, no normalization present
+030096	FH BF: motor temperature 90 percent threshold exceeded
+030097	FH BF: motor run interrupted due to overtemperature
+030098	FH BF: no motor start due to overvoltage/undervoltage
+030099	FH BF: coding invalid
+03009C	FH BF: no initialization due to invalid boundary conditions
+03009D	FH BF: Hall supply shutdown due to overvoltage
+03009E	FH BF: missing input voltage at relay: fuse defective or short circuit to ground
+0300A0	FH BF: system not normalized
+030100	FH FAH, opening relay, missing output voltage: relay stuck or fuse defective or short circuit to ground
+030101	FH FAH, closing relay, no output voltage: relay stuck or fuse defective or short circuit to ground
+030102	FH FAH, opening relay: short circuit to Ubatt or relay stuck
+030103	FH FAH, closing relay: short circuit to Ubatt or relay stuck
+030105	FH FAH, Hall element A: Hall element defective or open circuit
+030106	FH FAH, Hall element B: Hall element defective or open circuit
+030107	FH FAH, Hall element A and Hall element B : Hall element defective or open circuit
+03010A	FH FAH: Hall element A: short circuit to ground
+03010B	FH FAH, Hall element B: short circuit to ground
+03010C	FH FAH, Hall element A: short circuit to Ubatt
+03010D	FH FAH, Hall element B: short circuit to Ubatt
+03010E	FH FAH, Hall element A: open circuit
+03010F	FH FAH, Hall element B: open circuit
+030110	FH FAH, Hall elements show wrong direction of rotation: polarity reversal of plug or wiring harness
+030112	FH FAH: activation timeout, no block detection
+030114	FH FAH: position faulty, loss of normalization
+030115	FH FAH: invalid characteristic curve, no normalization present
+030116	FH FAH: motor temperature 90 percent threshold exceeded
+030117	FH FAH: motor run interrupted due to overtemperature
+030118	FH FAH: no motor start due to overvoltage/undervoltage
+030119	FH FAH: invalid coding
+03011C	FH FAH: no initialization due to invalid boundary conditions
+03011D	FH FAH: Hall supply shutdown due to overvoltage
+03011E	FH FAH: missing input voltage at relay: fuse defective or short circuit to ground
+030120	FH FAH: system not normalized
+030180	FH BFH, opening relay, missing output voltage: relay stuck or fuse defective or short circuit to ground
+030181	FH BFH, closing relay, no output voltage: relay stuck or fuse defective or short circuit to ground
+030182	FH BFH, opening relay: short circuit to Ubatt or relay stuck
+030183	FH BFH, closing relay: short circuit to Ubatt or relay stuck
+030185	FH BFH, Hall element A: Hall element defective or open circuit
+030186	FH BFH, Hall element B: Hall element defective or open circuit
+030187	FH BFH, Hall elements A and B: motor unit defective or open circuit
+03018A	FH BFH: Hall element A: short circuit to ground
+03018B	FH BFH, Hall element B: short circuit to ground
+03018C	FH BFH, Hall element A: short circuit to Ubatt
+03018D	FH BFH, Hall element B: short circuit to Ubatt
+03018E	FH BFH, Hall element A: open circuit
+03018F	FH BFH, Hall element B: open circuit
+030190	FH BFH, Hall elements show wrong direction of rotation: polarity reversal of plug or wiring harness
+030192	FH BFH: activation timeout, no block detection
+030194	FH BFH: position faulty, loss of normalization
+030195	FH BFH: invalid characteristic curve, no normalization present
+030196	FH BFH: motor temperature 90 percent threshold exceeded
+030197	FH BFH: motor run interrupted due to overtemperature
+030198	FH BFH: no motor start due to overvoltage/undervoltage
+030199	FH BFH: invalid coding
+03019C	FH BFH: no initialization due to invalid boundary conditions
+03019D	FH BFH: Hall supply shutdown due to overvoltage
+03019E	FH BFH: missing input voltage at relay: fuse defective or short circuit to ground
+0301A0	FH BFH: system not normalized
+030340	Steering column switch cluster (SZL) (LIN): internal hardware error
+030341	Steering column switch cluster (SZL) turn signal stalk: impermissible code
+030342	Steering column switch cluster (SZL) turn signal stalk: implausible signal BC/FLA button
+030343	Steering column switch cluster (SZL) turn signal stalk: button stuck (FAS/ BC/FLA)
+030344	Steering column switch cluster (SZL) wiper stalk: impermissible code
+030345	Steering column switch cluster (SZL) wiper stalk: interval knurled wheel defective
+030346	Steering column switch cluster (SZL) wiper stalk: button rain sensor implausible signal
+030347	Steering column switch cluster (SZL) wiper stalk: LED button rain sensor has short circuit to ground
+030348	Steering column switch cluster (SZL), wiper stalk: button stuck (SWS, AIC)
+030349	Steering column switch cluster (SZL) steering wheel heating: button stuck
+03034A	Steering column switch cluster (SZL), steering wheel heating: button not installed or LED open circuit
+03034B	Steering column switch cluster (SZL): steering wheel heating: LED short circuit to ground
+03034C	Steering column switch cluster (SZL), horn: button stuck
+03034D	Steering column switch cluster (SZL) (LIN): communication error
+030350	Steering column switch cluster (SZL) (LIN): missing LIN slave
+030351	Steering column switch cluster (SZL) (LIN): wrong variant
+030352	Steering column switch cluster (SZL) (LIN): alive counter error
+03035A	Steering column switch cluster (LIN): line to button: short circuit to B+ or open circuit
+03035B	Steering column switch cluster (LIN): button stuck
+03035C	Steering column switch cluster (LIN): line to button: short circuit to ground
+030360	Hands OFF Detection (HOD) (LIN ) supply voltage
+030361	Hands OFF Detection (HOD) (LIN ) control unit defective
+030362	Hands OFF Detection (HOD) (LIN ) sensor mat defective
+030364	Hands OFF Detection (HOD) (LIN ) sensor missing LIN slave
+030365	Hands OFF Detection (HOD) (LIN ) sensor unexpected LIN slave
+030401	Multifunction steering wheel (MFL): internal error
+030402	Multifunction steering wheel (MFL): switch block left defective
+030403	Multifunction steering wheel (MFL): switch block right defective
+030404	Multifunction steering wheel (MFL): tip thumbwheel contradiction
+030405	Multifunction steering wheel (MFL): thumbwheel contradiction
+030406	Multifunction steering wheel (MFL): rocker contradiction
+030409	Message (ST_STW_LIN): alive counter error
+03040A	Message (ST_STW_LIN): checksum error
+030410	Multifunction steering wheel (MFL): missing LIN slave
+030411	Multifunction steering wheel (MFL): wrong variant
+030412	Multifunction steering wheel (MFL): unexpected LIN slave
+030480	Steering wheel electronics (LRE), steering wheel heating load: internal error
+030481	Steering wheel electronics (LRE), steering wheel heating NTC contact: internal error
+030482	Steering wheel electronics (LRE), steering wheel heating: short circuit
+030483	Steering wheel electronics (LRE), steering wheel heating: internal error
+030484	Steering wheel electronics (LRE), steering wheel vibration: voltage outside valid range
+030485	Steering wheel electronics (LRE), steering wheel vibration: permissible current consumption exceeded
+030486	Steering wheel electronics (LRE), steering wheel vibration: overtemperature
+030487	Steering wheel electronics (LRE) actuator: open circuit
+030488	Steering wheel electronics (LRE) actuator: short circuit to ground
+030490	Steering wheel electronics (LRE) (LIN): missing LIN slave
+030491	Steering wheel electronics (LRE) (LIN): wrong variant
+030492	Steering wheel electronics (LRE) (LIN): unexpected LIN slave
+0304C0	ELSV (LIN): motor axial short circuit to GND
+0304C1	ELSV (LIN): motor axial short circuit to B+
+0304C2	ELSV (LIN): motor axial short circuit in motor or in supply line
+0304C3	ELSV (LIN): motor axial open circuit in motor connection
+0304C4	ELSV (LIN): ELSV not normalized
+0304C5	ELSV (LIN): internal control unit error
+0304C6	ELSV (LIN): internal relay error
+0304C7	ELSV (LIN): ELSV maximum number of block runs reached
+0304C8	ELSV (LIN): overvoltage
+0304C9	ELSV (LIN): undervoltage
+0304CA	ELSV (LIN): motor vertical short circuit to GND
+0304CB	ELSV (LIN): motor vertical short circuit to B+
+0304CC	ELSV (LIN): motor vertical short circuit in motor or in supply line
+0304CD	ELSV (LIN): motor vertical open circuit in motor connection
+0304D1	ELSV (LIN): missing LIN slave
+0304D2	ELSV (LIN): unexpected LIN slave
+0304D4	ELSV (LIN): Hall sensor axial short circuit to B+
+0304D5	ELSV (LIN): Hall sensor axial short circuit in sensor
+0304D6	ELSV (LIN): thermal protection axial
+0304D8	ELSV (LIN): Hall sensor vertical short circuit to B+
+0304D9	ELSV (LIN): Hall sensor vertical short circuit in sensor
+0304DA	ELSV (LIN): thermal protection vertical
+030740	Signal line 1 switchboard short circuit or open circuit
+030741	Signal line 1 switchboard short circuit to ground
+030743	Signal line 2 switchboard short circuit or open circuit
+030744	Signal line 2 switchboard short circuit to ground
+030746	Signal line 3 switchboard short circuit or open circuit
+030747	Signal line 3 switchboard short circuit to ground
+03074A	Switchboard: PDC LED error HW line
+03074B	Switchboard: HDC LED error HW line
+03074D	Signal line 4 switchboard short circuit or open circuit
+03074E	Signal line 4 switchboard short circuit to ground
+030750	FES rocker switch continuous actuation front
+030751	FES rocker switch continuous actuation rear
+030752	DSC button continuously pressed
+804011	Supply undervoltage 8V5
+804012	Supply overvoltage 16V5
+804013	Supply voltage terminal 30L1 missing
+804014	Supply voltage terminal 30L2 missing
+80401A	Overtemperature in ECU detected
+80402D	Autosar software error: faulty memory configuration
+80402F	Battery deeply discharged
+804033	ZSG play protection: wake-up capable inputs blocked
 804034	The Jtag of the BDC-Body is not Set
-804080	Zundung ein: Startfahigkeit gefahrdet
-804083	Kupplungssignal PN_KUPPL: Kurzschluss Batteriespannung
-804084	Kupplungssignal PN_KUPPL: Plausibilisierungsfehler gegenuber CAN-Signal
-804086	Treiber KL15WUP: Kurzschluss Batteriespannung
-804087	Start-Stopp-Taster Sensor SSTB: Leitungsunterbrechung oder Kurzschluss nach Batteriespannung
-804088	Start-Stopp-Taster Sensor SSTA: Leitungsunterbrechung oder Kurzschluss nach Batteriespannung
-804089	Start-Stopp-Taster Sensor SSTA: Kurzschluss Masse
-80408A	Start-Stopp-Taster Sensor SSTB: Kurzschluss Masse
-80408B	Treiber KL15WUP: Kurzschluss Masse
-80408C	KL30F-Relais-Vorne: Interne Sicherung 1 defekt
-80408D	Treiber KL30B1: Kurzschluss Masse
-80408E	Treiber KL30B2: Kurzschluss Masse
-80408F	Treiber KL30B-ACSM: Kurzschluss Masse
-804090	Treiber KL15: Kurzschluss Masse
-804091	Treiber KL15: Kurzschluss Batteriespannung
-804092	Treiber KL15N1: Kurzschluss Masse
-804093	Treiber KL15N2: Kurzschluss Masse
-804094	KL30F-Relais-Vorne: Interne Sicherung 2 defekt
-804095	Fehler Motorstart bei Anlasserbetrieb: Stromuberlast Treiber KL50L
-804096	Treiber KL30B1: Leitungsunterbrechung oder Kurzschluss nach Batteriespannung
-804097	Treiber KL30B2: Leitungsunterbrechung oder Kurzschluss nach Batteriespannung
-804098	Start-Stopp-Taster Sensor SSTA: Dauerbetatigung
-804099	Start-Stopp-Taster Sensor SSTB: Dauerbetatigung
-80409A	Treiber KL15N1: Leitungsunterbrechung oder Kurzschluss nach Batteriespannung
-80409B	Treiber KL15N2: Leitungsunterbrechung oder Kurzschluss nach Batteriespannung
-80409C	Bremslichtschalter BLS: Leitungsunterbrechung oder Kurzschluss nach Batteriespannung
-80409D	Bremslichtschalter BLS: Kurzschluss nach Masse
-80409E	Bremslichtschalter BLS: Dauerbetatigung
-80409F	Bremslichtschalter BLS: Unplausibler Zustand
-8040A0	KL30F-Vorne: KL30F nicht aktivierbar (Kurzschluss Masse)
-8040A2	KL30F-Vorne: KL30F nicht abschaltbar (Kurzschluss Batteriespannung, Relaiskleber)
-8040A4	Start-Stopp-Taster Sensor SSTA: Unplausibler Zustand
-8040A5	Start-Stopp-Taster Sensor SSTB: Unplausibler Zustand
-8040A6	Ansteuerung Einschalten KL30F-Hinten: Kurzschluss Masse
-8040A7	Ansteuerung Einschalten KL30F-Hinten: Kurzschluss Batteriespannung
-8040A8	Ansteuerung Ausschalten KL30F-Hinten: Kurzschluss Masse
-8040A9	Start-Stopp-Taster SST: Fehlbetatigung (Schragdruck)
-8040AA	KL30F-Relais-Vorne: Interne Sicherung 3 defekt
-8040AB	KL30F-Relais-Vorne: Interne Sicherung 4 defekt
-8040AC	Ansteuerung Ausschalten KL30F-Hinten: Kurzschluss Batteriespannung
-8040AD	LED Suchbeleuchtung Start-Stop-Taster: Kurzschluss Masse
-8040AE	LED Suchbeleuchtung Start-Stop-Taster: Kurzschluss Batteriespannung
-8040B0	IBS Wakeup: Kurzschluss nach Masse
-8040B1	IBS Wakeup: Leitungsunterbrechung oder Kurzschluss nach Batteriespannung
-8040B2	LED Funktionsbeleuchtung MSA/EV: Kurzschluss Masse
-8040B3	LED Funktionsbeleuchtung MSA/EV: Kurzschluss Batteriespannung
-8040B4	Fehler Motorstart bei Anlasserbetrieb: Anlasserrelais defekt
-8040B5	Fehler Motorstart bei Anlasserbetrieb: Keine Drehzahl bei Ansteuerung
-8040B6	Fehler Motorstart bei Anlasserbetrieb: Relaiskleber undoder Kurzschluss gegen Batteriespannung
-8040B7	Deaktiverung Klemme 15: OSFG erreicht
-8040B8	Treiber KL30BKL15N: Dauerhafte Deaktiverung aufgrund maximaler Anzahl Kurzschlusse gegen Masse
-8040B9	Deaktiverung Klemme 30B: OSFG erreicht
-8040BB	Kl30B aktiv: Startfahigkeitsgrenze erreicht oder Kl. 30B lange Zeit aktiv
-8040BD	Klemme 30F Reset oder Abschaltung
-8040CD	Klemme 15 aktiv: fehlerhaftes Abstellen
-8040CF	Klemme 15 Abschaltung uber Timeout nach el. Fahrbereitschaft
-8040E0	EWS: DME oder DDE Secret Key nicht geschrieben bzw. nicht verriegelt
-8040E1	EWS: ELV nicht angelernt
-8040F0	Transponderspule: Fehler Basestation
-8040F1	Kryptodaten in einem Schlussel
-8040F2	Transponderspule: Fehler Ersatzschlusselanlernen
-8040F3	Transponderspule: Gesperrter Schlussel gefunden
-8040F4	Transponderspule: Fremdschlussel nicht dem Fahrzeug zugehorig
-8040F5	Transponderspule: Fehler Antenne
-804100	Antenne Stossfanger (SF): interner Defekt
-804101	Antenne Stossfanger hinten (SFH) oder Antenne Frontklappe (FK): Kurzschluss nach Masse
-804102	Antenne Stossfanger hinten (SFH) oder Antenne Frontklappe (FK): Kurzschluss nach Ubatt
-804103	Antenne Stossfanger hinten (SFH): Leitungsunterbrechung
-804104	Antenne Innenraum vorn (IRV): interner Defekt
-804105	Antenne Innenraum vorn (IRV): Kurzschluss nach Masse
-804106	Antenne Innenraum vorn (IRV): Kurzschluss nach Ubatt
-804107	Antenne Innenraum vorn (IRV): Leitungsunterbrechung
-804108	Antenne Fahrertur oder -seite (FT): interner Defekt
-804109	Antenne Fahrertur oder -seite (FT): Kurzschluss nach Masse
-80410A	Antenne Fahrertur oder -seite (FT): Kurzschluss nach Ubatt
-80410B	Antenne Fahrertur oder -seite (FT): Leitungsunterbrechung
-80410C	Antenne Beifahrertur oder -seite (BFT): interner Defekt
-80410D	Antenne Beifahrertur oder -seite (BFT): Kurzschluss nach Masse
-80410E	Antenne Beifahrertur oder -seite (BFT): Kurzschluss nach Ubatt
-80410F	Antenne Beifahrertur oder -seite (BFT): Leitungsunterbrechung
-804110	Antenne Innenraum hinten (IRH): interner Defekt
-804111	Antenne Innenraum hinten (IRH): Kurzschluss nach Masse
-804112	Antenne Innenraum hinten (IRH): Kurzschluss nach Ubatt
-804113	Antenne Innenraum hinten (IRH): Leitungsunterbrechung
-804114	Antenne Hut-Ablage (HA): interner Defekt
-804117	Antenne Frontklappe (FK): Leitungsunterbrechung
-804118	Antenne Kofferraum links (KRLI): interner Defekt
-804119	Antenne Kofferraum links (KRLI) oder Antenne Kofferraum rechts (KRRE): Kurzschluss nach Masse
-80411A	Antenne Kofferraum links (KRLI) oder Antenne Kofferraum rechts (KRRE): Kurzschluss nach Ubatt
-80411B	Antenne Kofferraum links (KRLI): Leitungsunterbrechung
-80411C	Antenne Kofferraum rechts (KRRE): interner Defekt
-80411F	Antenne Kofferraum rechts (KRRE): Leitungsunterbrechung
-804120	TAGE Fahrertur/-seite (FT): Kurzschluss DATA-Leitung nach Masse
-804121	CA-Taster oder TAGE Fahrertur/-seite (FT): Unzulassiger Stromwert
-804122	TAGE Fahrertur/-seite (FT): Plausibilisierung Entriegeln-Leitung gegen DATA-Leitung
-804123	CA-Taster oder TAGE Fahrertur/-seite (FT): Dauerbetatigung
-804124	TAGE Beifahrertur/-seite (BFT): Kurzschluss DATA-Leitung nach Masse
-804125	CA-Taster oder TAGE Beifahrertur/-seite (BFT): Unzulassiger Stromwert
-804126	TAGE Beifahrertur/-seite (BFT): Plausibilisierung Entriegeln-Leitung gegen DATA-Leitung
-804127	CA-Taster oder TAGE Beifahrertur/-seite (BFT): Dauerbetatigung
-804128	TAGE Fahrertur/-seite hinten (FTH): Kurzschluss DATA-Leitung nach Masse
-804129	CA-Taster oder TAGE Fahrertur/-seite hinten (FTH): Unzulassiger Stromwert auf Entriegeln-Leitung
-80412A	TAGE Fahrertur/-seite hinten (FTH): Plausibilisierung Entriegeln-Leitung gegen DATA-Leitung
-80412B	CA-Taster oder TAGE Fahrertur/-seite hinten (FTH): Dauerbetatigung
-80412C	TAGE Beifahrertur/-seite hinten (BFTH): Kurzschluss DATA-Leitung nach Masse
-80412D	CA-Taster oder TAGE Beifahrertur/-seite hinten (BFTH): Unzulassiger Stromwert
-80412E	TAGE Beifahrertur/-seite hinten (BFTH): Plausibilisierung Entriegeln-Leitung gegen DATA-Leitung
-80412F	CA-Taster oder TAGE Beifahrertur/-seite hinten (BFTH): Dauerbetatigung
-804130	TAGE: Eine oder mehrere gesperrt, da Spielschutz aktiv
-804131	Taster Zentralsichern Heckklappe (TZSHK): Dauerbetatigung
-804135	Centerlock-Wippe Beifahrertur: Leitungsunterbrechung/Kurzschluss nach Batteriespannung
-804136	Centerlock-Wippe Beifahrertur: Kurzschluss nach Masse
-804137	Centerlock-Wippe Beifahrertur: Unplausibler Zustand
-804138	Centerlock-Wippe Beifahrertur: Dauerbetatigung
-804139	ZV-Antrieb Heckklappe oder Splitdoor rechts: Leitungsunterbrechung oder Kurzschluss nach Batteriespannung
-80413A	ZV-Antrieb Heckklappe, Heckscheibe, Splitdoors oder Frontklappe: Dauerhafte Deaktiverung aufgrund maximaler Anzahl Kurzschlusse gegen Masse
-80413B	ZV-Antrieb Heckscheibe, Splitdoor links oder Frontklappe: Klappenkontakt defekt oder Klappe klemmt
-80413C	ZV-Antrieb Heckscheibe, Splitdoor links oder Frontklappe: Kurzschluss nach Masse
-80413D	ZV-Antrieb Heckscheibe, Splitdoor links oder Frontklappe: Leitungsunterbrechung oder Kurzschluss nach Batteriespannung
-80413E	ZV-Antrieb Heckklappe oder Splitdoor rechts: Klappenkontakt defekt oder Klappe klemmt
-80413F	ZV-Antrieb Heckklappe oder Splitdoor rechts: Kurzschluss nach Masse
-804140	Taster Center Lock (CLT): Dauerbetatigung
-804143	Funkfernbedienung (FBD): Dauerbetatigung
-804146	Taster Entriegeln Heckklappe Innen (TOEHKI): Dauerbetatigung
-804153	Centerlock-Wippe Fahrertur: Leitungsunterbrechung/Kurzschluss nach Batteriespannung
-804154	Centerlock-Wippe Fahrertur: Kurzschluss nach Masse
-804155	Centerlock-Wippe Fahrertur: Unplausibler Zustand
-804156	Centerlock-Wippe Fahrertur: Dauerbetatigung
-804157	Turkontakt Fahrertur: Kurzschluss nach Masse
-804158	Turkontakt Beifahrertur: Kurzschluss nach Masse
-804159	Turkontakt Fahrertur hinten/unten: Kurzschluss nach Masse
-80415A	Turkontakt Beifahrertur hinten/unten: Kurzschluss nach Masse
-80415B	Motorhaubenkontakt (MHK): Kurzschluss nach Batteriespannung
-80415C	ZV-Relais Entriegeln (ZV_MER): Kurzschluss nach Batteriespannung oder Relaiskleber
-80415D	ZV-Relais Entriegeln (ZV_MER): Relais oder Sicherung (F3) defekt
-80415E	ZV-Relais Selektives Verriegeln Fahrer (ZV_MVR_FA): Kurzschluss nach Batteriespannung oder Relaiskleber
-80415F	ZV-Relais Selektives Verriegeln Fahrer (ZV_MVR_FA): Relais oder Sicherung (F7) defekt
-804160	ZV-Relais Sichern (ZV_MVS): Kurzschluss nach Batteriespannung oder Relaiskleber
-804161	ZV-Relais Sichern (ZV_MVS): Relais oder Sicherung (F7) defekt
-804162	ZV-Relais Verriegeln (ZV_MVR): Kurzschluss nach Batteriespannung oder Relaiskleber
-804163	ZV-Relais Verriegeln (ZV_MVR): Relais oder Sicherung (F3) defekt
-804164	Turkontakt Beifahrertur: Leitungsunterbrechung oder Kurzschluss nach Batteriespannung
-804165	Turkontakt Beifahrertur: Unplausibler Zustand
-804166	Turkontakt Beifahrertur hinten/unten: Leitungsunterbrechung oder Kurzschluss nach Batteriespannung
-804167	Turkontakt Beifahrertur hinten/unten: Unplausibler Zustand
-804168	Turkontakt Fahrertur: Leitungsunterbrechung oder Kurzschluss nach Batteriespannung
-804169	Turkontakt Fahrertur: Unplausibler Zustand
-80416A	Turkontakt Fahrertur hinten/unten: Leitungsunterbrechung oder Kurzschluss nach Batteriespannung
-80416B	Turkontakt Fahrertur hinten/unten: Unplausibler Zustand
-80416D	Motorhaubenkontakt (MHK): Offen bei Fahrt
-80416E	Motorhaubenkontakt (MHK): Kurzschluss nach Masse
-80416F	Motorhaubenkontakt (MHK): Unplausibler Zustand
-804176	SMO Interner Fehler
-804177	SMO Energiebordnetzfehler
-804178	SMO: Parametrierung fehlerhaft
-804179	SMO Spielschutz bis zum naechsten Motorstart war aktiv
-80417A	SMO Spielschutz temporar aktiv
-80417B	SMO Fehler Sensorelektrode oben
-80417C	SMO Fehler Sensorelektrode unten
-804180	Ausgang POL_L defekt
-804181	Ausgang POL_R defekt
-804182	Ausgang AL_L defekt oder Wiederzundung fur Bi-Xenon fehlgeschlagen
-804183	Ausgang AL_R defekt oder Wiederzundung fur Bi-Xenon fehlgeschlagen
-804184	Ausgang TFL_L defekt
-804185	Ausgang TFL_R defekt
-804186	Ausgang FL_L defekt
-804187	Ausgang FL_R defekt
-80418A	Ausgang FRA_V_L defekt
-80418B	Ausgang FRA_V_R defekt
-80418C	Ausgang FRA_Z_L defekt
-80418D	Ausgang FRA_Z_R defekt
-80418E	Ausgang SML_L defekt
-80418F	Ausgang SML_R defekt
-804190	Ausgang NSW_L defekt
-804191	Ausgang NSW_R defekt
-804192	Ausgang POL_L hat Kurzschluss
-804193	Ausgang POL_R hat Kurzschluss
-804194	Ausgang AL_L hat Kurzschluss
-804195	Ausgang AL_R hat Kurzschluss
-804196	Ausgang TFL_L hat Kurzschluss
-804197	Ausgang TFL_R hat Kurzschluss
-804199	Ausgang BiXenonklappe L defekt
-80419A	Ausgang FL_L hat Kurzschluss
-80419B	Ausgang FL_R hat Kurzschluss
-80419C	Ausgang FRA_V_L hat Kurzschluss
-80419D	Ausgang FRA_V_R hat Kurzschluss
-80419E	Ausgang FRA_Z_L hat Kurzschluss
-80419F	Ausgang FRA_Z_R hat Kurzschluss
-8041A0	Ausgang SML_L hat Kurzschluss
-8041A1	Ausgang SML_R hat Kurzschluss
-8041A2	Ausgang NSW_L hat Kurzschluss
-8041A3	Ausgang NSW_R hat Kurzschluss
-8041A4	Ausgang BiXenonklappe L hat Kurzschluss
-8041A5	Ein oder mehrere Ausgange haben Anzahl zulassiger Kurzschlusszyklen (Codierbar) uberschritten
-8041A7	Follow Me Home Wiederholsperre aktiv
-8041A9	Tagfahrlicht Sperre Aktiv
-8041AA	Tiefentladungsschutz der Batterie: Abschaltung Parklicht
-8041AB	Tiefentladungsschutz der Batterie: Abschaltung Standlicht
-8041AD	Lichtnotlauf aktiv durch Abfall Klemme 15 bei fehlerhaftem Geschwindigkeitssignal
-8041AE	Ausgang BiXenonklappe R defekt
-8041AF	Ausgang BiXenonklappe R hat Kurzschluss
-8041B2	Licht aktiv: Startfaehigkeitsgrenze erreicht
-8041B4	Leuchtweitenregulierung (LWR): Anhangererkennung ausgefallen
-8041B5	Leuchtweitenregulierung (LWR): Gurtschlosserkennung ausgefallen
-8041B6	Leuchtweitenregulierung (LWR): System ausgefallen
-8041B7	Leuchtweitenregulierung (LWR): Spulenabriss an einem oder beiden Schrittmotoren
-8041B8	Leuchtweitenregulierung (LWR): Kurzschluss innerhalb eines oder beider LWR-Motoren
-8041B9	Leuchtweitenregulierung (LWR): Treiberfehler
-8041BA	Adaptive Headlight (AHL): System defekt
-8041BF	Signal vom Regenlichtsensor unplausibel
-8041C2	Kodierung: Lampenmapping unplausibel
-8041C3	Kodierung: Lampenmapping fehlgeschlagen
-8041C4	Kodierung: Parameter Lampenausgange unplausibel
-8041C6	Kodierung: Parameter Uberspannungsschutz unplausibel
-8041C9	Bedieneinheit Fahrerassistenzsysteme (LIN): Schalter hangt
-8041CB	Bedieneinheit Fahrerassistenzsysteme (LIN): Funktionsbeleuchtung SARAH defekt
-8041D4	Hoehenstandssensor: Hinten links Signal Leitungsunterbrechung oder Kurzschluss
-8041D5	Hoehenstandssensor: Vorne links Signal Leitungsunterbrechung oder Kurzschluss
-8041D8	Hohenstandssensoren - Abgleich, Werte unplausibel
-8041D9	Ruckwartsgang-Information unplausibel, Ruckfahrlicht deaktiviert
-8041DF	Lichtschaltereinheit, Taster Nebelscheinwerfer oder Taster Nebelschlusslicht: Taster hangt
-8041E0	Taster Warnblinken: Taster hangt
-8041E2	LWR-Randelrad: Werte unplausibel oder ungultig
-8041E3	Leuchten Spannungsschutz Aktiv
-8041E4	LED Special_Function_1 Fehler HW-Leitung
-8041F0	Treiber-Modul Scheinwerfer (TMS) rechts: Codierfehler
-8041F1	Treiber-Modul Scheinwerfer (TMS) links: Design- oder Seitenmarkierungsleuchte links hat Kurzschluss
-8041F2	Treiber-Modul Scheinwerfer (TMS) rechts: Design- oder Seitenmarkierungsleuchte rechts defekt
-8041F3	Treiber-Modul Scheinwerfer (TMS) links: Umgebungsfehler (Uber- oder Unterspannung, Ubertemperatur)
-8041F4	Treiber-Modul Scheinwerfer (TMS) links: Tagfahrlicht- oder Positionslichtleuchte links hat Kurzschluss
-8041F5	Treiber-Modul Scheinwerfer (TMS) links: Leuchtweitenregulierung (LWR) Fehler
-8041F6	Treiber-Modul Scheinwerfer (TMS) links: Interner Fehler
-8041F7	Treiber-Modul Scheinwerfer (TMS) links: Tagfahrlicht- oder Positionslichtleuchte links defekt
-8041F8	Treiber-Modul Scheinwerfer (TMS) rechts: AHL-Fehler
-8041F9	Treiber-Modul Scheinwerfer (TMS) rechts: Leuchtweitenregulierung (LWR) Fehler
-8041FA	Treiber-Modul Scheinwerfer (TMS) rechts: Tagfahrlicht- oder Positionslichtleuchte rechts defekt
-8041FB	Treiber-Modul Scheinwerfer (TMS) links: AHL-Fehler
-8041FC	Treiber-Modul Scheinwerfer (TMS) links: Design- oder Seitenmarkierungsleuchte links defekt
-8041FD	Treiber-Modul Scheinwerfer (TMS) rechts: Interner Fehler
-8041FE	Treiber-Modul Scheinwerfer (TMS) rechts: Umgebungsfehler (Uber- oder Unterspannung, Ubertemperatur)
-8041FF	Treiber-Modul Scheinwerfer (TMS) links: Codierfehler
-804200	Treiber-Modul Scheinwerfer (TMS) rechts: Design- oder Seitenmarkierungsleuchte rechts hat Kurzschluss
-804201	Treiber-Modul Scheinwerfer (TMS) rechts: Tagfahrlicht- oder Positionslichtleuchte rechts hat Kurzschluss
-804243	Aussenspiegel links (LIN): Antrieb: defekt
-804244	Aussenspiegel links (LIN): Antrieb Beiklappen: defekt
-804245	Aussenspiegel links (LIN): Poti: defekt
-804246	Aussenspiegel links (LIN): Heizung oder Elektro-Chrome: defekt
-804247	Aussenspiegel links (LIN): Antrieb: Endanschlag nicht erreicht
-804248	Aussenspiegel links (LIN): Fahrspurwechselwarnung meldet Defekt im Spiegel
-804253	Aussenspiegel rechts (LIN): Antrieb: defekt
-804254	Aussenspiegel rechts (LIN): Antrieb Beiklappen: defekt
-804255	Aussenspiegel rechts (LIN): Poti: defekt
-804256	Aussenspiegel rechts (LIN): Heizung oder Elektro-Chrome: defekt
-804257	Aussenspiegel rechts (LIN): Antrieb: Endanschlag nicht erreicht
-804258	Aussenspiegel rechts (LIN): Fahrspurwechselwarnung meldet Defekt im Spiegel
-804260	Aussenspiegel Uberspannung
-804261	Aussenspiegel Unterspannung
-804262	Aussenspiegel (LIN): Beiklappen Wiederholsperre aktiv
-804265	Aussenspiegel links, rechts Ubertemperatur
-804280	Frontwischer, Leitung Wischer langsam: Kurzschluss nach Masse
-804281	Frontwischer, Leitung Wischer langsam
-804282	Frontwischer, Leitung Wischer schnell: Kurzschluss nach Masse
-804283	Frontwischer, Leitung Wischer schnell
-804285	Scheinwerferreinigungsanlage (SRA): Leitung von Relais zu SRA unterbrochen
-804286	Scheinwerferreinigungsanlage (SRA): Relais defekt oder Leitung zum Relais unterbrochen oder Kurzschluss nach plus
-804287	Waschwasser-Pumpe hinten: Kurzschluss nach Masse
-804288	Waschwasser-Pumpe hinten: Leitungsunterbrechung oder Kurzschluss nach Plus
-804289	Waschwasser-Pumpe vorne: Kurzschluss nach Masse
-80428A	Waschwasser-Pumpe vorne: Leitungsunterbrechung oder Kurzschluss nach Plus
-80428B	Scheinwerferreinigungsanlage (SRA): Kurzschluss nach Masse
-80428E	Frontwischer: Fehler Motorstromuberwachung oder Wischer schwergangig
-80428F	Frontwischer, Leitung Ruckstellkontakt: Kurzschluss nach Masse
-804290	Frontwischer, Leitung Ruckstellkontakt: Kurzschluss nach Plus oder Leitungsunterbrechung
-804292	Frontwischer Leitung 1,2, KS nach Plus
-804293	Frontwischer: Blockiert
-8042A0	Frontwischer (LIN): Codierung ungultig
-8042A1	Frontwischer (LIN): Hardwarefehler Beifahrerseite
-8042A2	Frontwischer (LIN): Uberlast Wischermotor Beifahrerseite
-8042A3	Frontwischer (LIN): Nicht codiert
-8042A4	Frontwischer (LIN): Hardwarefehler Fahrerseite
-8042A5	Frontwischer (LIN): Alive-Zaehler-Fehler
-8042A6	Frontwischer (LIN): Blockierung Fahrerseite
-8042A7	Frontwischer (LIN): Unterspannung
-8042A8	Frontwischer (LIN): Uberlast Wischermotor Fahrerseite
-8042A9	Frontwischer (LIN): Blockierung Beifahrerseite
-8042AA	Frontwischer (LIN): Uberspannung
-8042AB	Frontwischer (LIN): Noch nicht initialisiert oder Initialisierung fehlgeschlagen
-8042AC	Frontwischer (LIN): Kommunikationsfehler zwischen den Motoren Fahrerseite und Beifahrerseite
-8042C0	Ausgang Innenbeleuchtung 1 hat Kurzschluss
-8042C1	Ausgang Innenbeleuchtung 2 hat Kurzschluss
-8042C2	Ausgang Innenbeleuchtung 3 hat Kurzschluss
-8042C3	Ausgang Innenbeleuchtung 4 hat Kurzschluss
-8042C4	Ausgang Innenbeleuchtung 5 hat Kurzschluss
-8042C5	Ausgang Innenbeleuchtung 0 hat Kurzschluss
-8042C6	Ausgang Innenbeleuchtung 6 hat Kurzschluss
-8042C7	Ausgang Innenbeleuchtung 7 hat Kurzschluss
-8042C8	Ausgang Innenbeleuchtung 1 defekt
-8042C9	Ausgang Innenbeleuchtung 2 defekt
-8042CA	Ausgang Innenbeleuchtung 3 defekt
-8042CB	Ausgang Innenbeleuchtung 4 defekt
-8042CC	Ausgang Innenbeleuchtung 5 defekt
-8042CE	Taster Innenlicht hinten: Taster hangt oder Kurzschluss nach Masse
-8042CF	Taster Innenlicht vorne: Taster hangt oder Kurzschluss nach Masse
-8042D2	Ausgang Innenbeleuchtung 8 hat Kurzschluss
-8042D3	Taster Leselicht hinten links: Kurzschluss
-8042D4	Taster Leselicht hinten rechts: Kurzschluss
-8042D5	Taster Leselicht hinten links: Taster hangt
-8042D6	Taster Leselicht hinten rechts: Taster hangt
-8042D7	Taster Leselicht vorne links: Taster hangt
-8042D8	Taster Leselicht vorne rechts: Taster hangt
-8042DA	Leselicht hinten links: Leitungsbruch oder Leuchtmittel defekt
-8042DB	Leselicht hinten rechts: Leitungsbruch oder Leuchtmittel defekt
-8042DC	Innenlichteinheit (ILE): Interner Fehler
-8042DD	Leseleuchten vorne: Ein Leuchtmittel defekt oder Leitungsunterbrechung
-8042DE	Innenlichteinheit (ILE): Innenlicht vorne Leuchtmittel defekt oder Leitungsbruch
-8042DF	Innenlichteinheit (ILE): Innenlicht hinten Leuchtmittel defekt oder Leitungsbruch
-8042E0	Innenlichteinheit (ILE): Ubertemperatur
-8042E1	Ausgang Innenbeleuchtung 0 defekt
-8042E2	Ausgang Innenbeleuchtung 6 defekt
-8042E3	Ausgang Innenbeleuchtung 7 defekt
-8042E4	Ausgang Innenbeleuchtung 8 defekt
-8042E8	Innenlichteinheit 3 (ILE3): Interner Fehler oder Leuchtmittel defekt
-8042E9	Innenlichteinheit 3 (ILE3): Taster Leselicht links hangt
-8042EA	Innenlichteinheit 3 (ILE3): Taster Leselicht rechts hangt
-804340	Aussenspiegel links oder rechts, Heizung: Kurzschluss nach Masse
-804341	Aussenspiegel links oder rechts, Heizung: Leitungsunterbrechung oder Kurzschluss nach Plus
-804342	Waschdusenheizung: Kurzschluss nach Masse
-804343	Waschdusenheizung: Leitungsunterbrechung oder Kurzschluss nach Plus
-804349	Heckscheibenheizung, Relais: Kurzschluss nach Masse oder Sicherung defekt
-80434A	Heckscheibenheizung, Relais: Leitung zum Relais unterbrochen oder Kurzschluss nach Plus
-804360	Wasserventil Fahrer: Kurzschluss nach Masse
-804361	Wasserventil Fahrer: Kurzschluss nach Plus oder Leitungsunterbrechung
-804363	Drucksensor: Kurzschluss nach Masse
-804364	Drucksensor: Leitungsbruch oder Kurzschluss nach Plus
-804365	Fondsschichtungspotentiometer: Kurzschluss nach Masse
-804366	Fondsschichtungspotentiometer: Leitungsbruch oder Kurzschluss nach Plus
-80436A	Zusatzwasserpumpe: Kurzschluss nach Plus oder Leitungsunterbrechung
-80436B	Zusatzwasserpumpe: Kurzschluss nach Masse
-80436E	Kompressorkupplung: Leitungsunterbrechung oder Kurzschluss nach Plus
-80436F	Kompressorkupplung: Kurzschluss nach Masse
-804370	Kompressorventil: Kurzschluss nach Plus oder Leitungsunterbrechung
-804371	Kompressorventil: Kurzschluss nach Masse
-804372	Wasserventil Beifahrer: Kurzschluss nach Masse
-804373	Wasserventil Beifahrer: Kurzschluss nach Plus oder Leitungsunterbrechung
-804374	Umschaltventil: Kurzschluss nach Masse
-804375	Umschaltventil: Leitungsunterbrechung oder Kurzschluss nach Plus
-804397	AUC-Sensor: Kurzschluss nach Masse
-804398	AUC-Sensor: Kurzschluss nach Plus oder Leitungsunterbrechung
-804399	AUC-Sensor: Ungultiges PWM-Signal
-8043A0	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - Schwerer HW-Fehler Mikrocontroller
-8043A1	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - Kurzschluss KL31_ELV_VR gegen Masse
-8043A2	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - Sensorstatus nicht vertrauenswurdig
-8043A3	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - Fehler H-Brucke
-8043A4	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - HW-Fehler Sensor
-8043A5	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - ELV Spannungsversorgung
-8043A6	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - Fehler EEPROM
-8043A7	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - Authentisierungsfehler
-8043A8	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - Keine Motoraktivierung
-8043A9	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - ELV-Master-Request abgelehnt (Timeout oder doppelte Anfrage)
-8043AA	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - Timeout bei Motorverriegelung
-8043AB	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - Timeout bei Motorentriegelung (Verspannte Lenksaule)
-8043AC	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - Fehlerhafte Request-Botschaft vom ELV-Master
-8043AD	Elektrische Lenksaulenverriegelung (ELV): ELV-SG - Uberlast Motorbrucke
-8043B0	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - Kurzschluss KL31_ELV_VR gegen Batteriespannung
-8043B1	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - Kurzschluss KL31_ELV_VR gegen Masse
-8043B2	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - Kurzschluss KL30_ELV gegen Batteriespannung
-8043B3	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - Kurzschluss KL30_ELV gegen Masse
-8043B4	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - Timeout bei Warten auf ELV-Statusbotschaft nach PowerOn des ELV-SG
-8043B5	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - ungultige CRC in der Status-Nachricht vom ELV-SG
-8043B6	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - Timeout bei Warten auf ELV-Statusbotschaft nach Request (Entriegeln) vom ELV-Master
-8043B7	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - Timeout bei Warten auf ELV-Statusbotschaft nach Request (Verriegeln) vom ELV-Master
-8043B8	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - Timeout bei Warten auf ELV-Statusbotschaft nach Anfrage-Abschaltung vom ELV-Master
-8043B9	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - Fehlerhafter Zykluszahler in der Status-Botschaft vom ELV-SG
-8043BA	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - ungultiger oder unerwarteter ELV-Status vom ELV-SG
-8043BB	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - Leitungsunterbrechung KL30_ELV
-8043BC	Elektrische Lenksaulenverriegelung (ELV): ELV-Master - Leitungsunterbrechung KL31_ELV_VR
-804413	Telestarthandsender (THS): Unterspannung Batterie
-804414	Fond-Fernbedienung (FFB):Unterspannung Batterie
-804415	ID-Geber (IDG): Unterspannung Batterie
-804416	Telestarthandsender (THS): Spielschutz fur Timeranforderungen/Direktstart
-80442A	Bedieneinheit Licht (BEL), (LIN): Drehschalter defekt
-804443	Innenspiegel: Fehler in Blendsensor
-804444	Innenspiegel: Fehler in Umlichtsensor
-804445	Innenspiegel, Kompass, Fehler in Kompass-Anzeige
-804446	Innenspiegel: Fehler in Sensor Magnetfeld
-804447	Innenspiegel: interner Fehler
-804448	Innenspiegel, Elektrochrom: Kurzschluss nach Plus
-804449	Innenspiegel, Elektrochrom: Kurzschluss nach Masse
-80444A	Innenspiegel, Elektrochrom: interner Fehler
-80444B	Innenspiegel, ETC: Kurzschluss nach Plus
-80444C	Innenspiegel, ETC: Kurzschluss nach Masse
-80444D	Innenspiegel: Unterspannung erkannt
-80444E	Innenspiegel: Uberspannung erkannt
-80444F	Innenspiegel: Kodierungsfehler
-804464	UGDO: Kodierdaten fehlerhaft, UGDO Checksum
-804465	UGDO: Kodierdaten fehlerhaft, FEM Checksum
-804466	UGDO: Kodierung, Zeitueberschreitung
-804467	UGDO: Kodierung nicht durchfuhrbar
-804468	UGDO: Kodierung, ungueltige Adresse
-804470	Bedieneinheit Schaltzentrum Tur (SZT), (LIN): Interner Elektronikfehler
-804471	Bedieneinheit Schaltzentrum Tur (SZT), (LIN): Spiegel-Taster hangt
-804472	Bedieneinheit Schaltzentrum Tur (SZT), (LIN): Signal Fenster-Taster ungultig
-804473	Bedieneinheit Schaltzentrum Tur (SZT), (LIN): Signal Spiegel-Taster ungultig
-804474	Bedieneinheit Schaltzentrum Tur (SZT), (LIN): Fenster-Taster hangt
-804475	Bedieneinheit Schaltzentrum Tur (SZT), (LIN): HK-Wippe hangt
-804477	Fensterheber Beifahrer vorne, Taster: Taster hangt
-804478	Fensterheber Beifahrer vorne, Taster: Kurzschluss nach Masse
-804479	Fensterheber Beifahrer hinten, Taster: Kurzschluss nach Masse
-80447A	Fensterheber Beifahrer hinten, Taster: Taster hangt
-80447B	Fensterheber Fahrer hinten, Taster: Kurzschluss nach Masse
-80447C	Fensterheber Fahrer hinten, Taster: Taster hangt
-804483	RLS (LIN-Slave): Fehler Beschlagsensor
-804484	RLS (LIN-Slave): Hardwarefehler Regensensor
-804485	RLS (LIN-Slave): Hardwarefehler der Solarsensorik
-804486	RLS (LIN-Slave): Hardwarefehler Lichtsensor
-804487	RLS (LIN-Slave): Regensensor nicht auf Scheibe eingemessen
-804488	RLS (LIN-Slave): Scheibentyp fur Lichtsensor nicht festgelegt
-804489	RLS (LIN-Slave): Uberspannung
-80448A	RLS (LIN-Slave): Ubertemperatur
-8044A0	DC-DC-Wandler: Leitungsunterbrechung oder Kurzschluss nach Batteriespannung oder interner Defekt
-8044A1	DC-DC-Wandler: Ubertemperatur
-8044A3	Leitung Hupe (C_HORN): Kurzschluss nach Masse oder Sicherung offen
-8044A4	Leitung Hupe (C_HORN): Kurzschluss nach Plus oder Relaiskleber oder Leitungsunterbrechung
-8044A5	Leitung Hupe (C_HORN): Hupe Relais defekt mit NC (normally closed) Kontakt
-8044B0	Schaltpaddles: Kurzschluss nach Plus oder Leitungsunterbrechung
-8044B1	Schaltpaddles: Uberlast oder Kurzschluss nach Masse
-8044B3	Schaltpaddles: Dauerbetatigung
-8044B5	Schaltpaddles: Mehrfachbetatigung
-8044B8	Treibermodul Scheinwerfer (TMS3) links: Unplausibles Verhalten Blinkfunktion
-8044B9	Treibermodul Scheinwerfer (TMS3) rechts: Unplausibles Verhalten Blinkfunktion
-8044BA	LED-Hauptlicht-Modul (LHM2) links: Unplausibler Zustand Abblendlichtfunktion
-8044BB	LED-Hauptlicht-Modul (LHM2) rechts: Unplausibler Zustand Abblendlichtfunktion
-8044BC	Layering LIN-Slave 1 hat Fehler erkannt
-8044BD	Layering LIN-Slave 2 hat Fehler erkannt
-8044BE	Layering LIN-Slave 3 hat Fehler erkannt
-8044BF	Layering LIN-Slave 4 hat Fehler erkannt
-8044C0	Layering LIN-Slave 5 hat Fehler erkannt
-8044C1	Layering LIN-Slave 6 hat Fehler erkannt
-8044C2	Layering LIN-Slave 7 hat Fehler erkannt
-8044C3	Layering LIN-Slave 8 hat Fehler erkannt
-8044C4	Layering LIN-Slave 9 hat Fehler erkannt
-8044C5	Layering LIN-Slave 10 hat Fehler erkannt
-8044C6	Layering LIN-Slave 11 hat Fehler erkannt
-8044C7	Layering LIN-Slave 12 hat Fehler erkannt
-8044C8	Layering LIN-Slave 13 hat Fehler erkannt
-8044C9	Layering LIN-Slave 14 hat Fehler erkannt
-8044CA	Layering LIN-Slave 15 hat Fehler erkannt
-8044CB	Layering LIN-Slave 16 hat Fehler erkannt
-8044CC	Layering LIN-Slave 17 hat Fehler erkannt
-8044CD	Layering LIN-Slave 18 hat Fehler erkannt
-8044CE	Layering LIN-Slave 19 hat Fehler erkannt
-8044CF	Layering LIN-Slave 20 hat Fehler erkannt
-8044D0	Layering LIN-Slave 21 hat Fehler erkannt
-8044D1	Layering LIN-Slave 22 hat Fehler erkannt
-8044D2	Layering LIN-Slave 23 hat Fehler erkannt
-8044D3	Layering LIN-Slave 24 hat Fehler erkannt
-8044D4	Layering LIN-Slave 25 hat Fehler erkannt
-8044D5	Layering LIN-Slave 26 hat Fehler erkannt
-8044D6	Innenlicht Layering LIN: Fehler bei Autoadressierung aufgetreten
-8044D7	Innenlicht Layering LIN: Anzahl Layering Slaves nicht korrekt
-804842	Vorrastkontakt (VRK) der Soft-Close-Automatik(SCA): Kurzschluss Batteriespannung oder Leitungsunterbrechung oder Soft-Close-Automatik klemmt oder Heckklappenkontakt defekt
-804843	Heckklappensensor defekt
-804844	Turkontakt Fahrertur Hinten Oben: Leitungsunterbrechung/Kurzschluss nach Batteriespannung
-804845	Turkontakt Fahrertur Hinten Oben: Unplausibler Zustand
-804846	Turkontakt Fahrertur Hinten Oben: Kurzschluss nach Masse
-804847	Turkontakt Beifahrertur Hinten Oben: Kurzschluss nach Masse
-804848	Turkontakt Beifahrertur Hinten Oben: Unplausibler Zustand
-804849	Turkontakt Beifahrertur Hinten Oben: Leitungsunterbrechung/Kurzschluss nach Batteriespannung
-80484A	Taster Heckklappe Aussen (T_HKL_S): Dauerbetatigung
-80484B	Taster Heckscheibe (TOEHS)/ Frontklappe (TOEFKI): Dauerbetatigung
-80484C	Vorrastkontakt (VRK) der Soft-Close-Automatik(SCA): Kurzschluss Masse oder Soft-Close-Automatik klemmt oder Heckklappenkontakt defekt
-80484D	Offnen Heckklappe blockiert, wegen fehlendem Status des Anhanger-Anschluss-Gerats (AAG)
-804860	Ausgang BFD_L hat Kurzschluss
-804861	Ausgang BFD_R hat Kurzschluss
-804862	Ausgang BL_L hat Kurzschluss
-804863	Ausgang BL_M hat Kurzschluss
-804864	Ausgang BL_R hat Kurzschluss
-804865	Ausgang FRA_H_L hat Kurzschluss
-804866	Ausgang FRA_H_R hat Kurzschluss
-804867	Ausgang KZL hat Kurzschluss
-804868	Ausgang NSL_L hat Kurzschluss
-804869	Ausgang NSL_R hat Kurzschluss
-80486A	Ausgang RFS_L hat Kurzschluss
-80486B	Ausgang RFS_R hat Kurzschluss
-80486C	Ausgang SL_L hat Kurzschluss
-80486D	Ausgang SL_2_L hat Kurzschluss
-80486E	Ausgang SL_R hat Kurzschluss
-80486F	Ausgang SL_2_R hat Kurzschluss
-804870	Ausgang BFD_L defekt
-804871	Ausgang BFD_R defekt
-804872	Ausgang BL_L defekt
-804873	Ausgang BL_M defekt
-804874	Ausgang BL_R defekt
-804876	Ausgang FRA_H_L defekt
-804877	Ausgang FRA_H_R defekt
-804878	Ausgang KZL defekt
-80487F	Ausgang NSL_L defekt
-804880	Ausgang NSL_R defekt
-804881	Ausgang RFS_L defekt
-804882	Ausgang RFS_R defekt
-804883	Ausgang SL_L defekt
-804884	Ausgang SL_2_L defekt
-804885	Ausgang SL_R defekt
-804886	Ausgang SL_2_R defekt
-8048A0	Heckwischer: Kurzschluss nach Masse
-8048A1	Heckwischer, Kurzschluss nach Plus oder Leitungsunterbrechung
-8048A3	Heckwischer defekt oder Wischer Rucksetzkontakt schaltet nicht ein (Heckwischer Blockiert)
-8048A4	Heckwischer_2: Relais defekt
-8048A5	Heckwischer_2: Kurzschluss nach Plus oder Relaiskleber
-8048A6	Heckwischer_2: Kurzschluss nach Masse oder Sicherung defekt
-8048D2	Sitzheizung Schalter Mittelkonsole hinten links (LIN): EEPROM Fehler
-8048D4	Sitzheizung Schalter Mittelkonsole hinten links (LIN): Uberlastung PWM
-8048D5	Sitzheizung Schalter Mittelkonsole hinten links (LIN): Taster hangt
-8048DA	Sitzheizung Schalter Mittelkonsole hinten rechts (LIN): EEPROM Fehler
-8048DC	Sitzheizung Schalter Mittelkonsole hinten rechts (LIN): Uberlastung PWM
-8048DD	Sitzheizung Schalter Mittelkonsole hinten rechts (LIN): Taster hangt
-8048E0	Sitzheizung BF hinten (LIN), Heizmatte Kissen: Kurzschluss nach Masse
-8048E1	Sitzheizung BF hinten (LIN), Heizmatte Kissen: Leitungsbruch oder Kurzschluss nach Plus
-8048E2	Sitzheizung BF hinten (LIN), Heizmatte Lehne: Kurzschluss nach Masse
-8048E3	Sitzheizung BF hinten (LIN), Heizmatte Lehne: Leitungsbruch oder Kurzschluss nach Plus
-8048E4	Sitzheizung BF hinten (LIN), Leiterplatte Temperatur: Temperatur zu hoch
-8048E5	Sitzheizung BF hinten (LIN), Temperatursensor Kissen Kurzschluss
-8048E6	Sitzheizung BF hinten (LIN), Temperatursensor Kissen Leitungsbruch
-8048E7	Sitzheizung BF hinten (LIN), Temperatursensor Kissen unplausibles Signal
-8048E8	Sitzheizung BF hinten (LIN), Temperatursensor Lehne Kurzschluss
-8048E9	Sitzheizung BF hinten (LIN), Temperatursensor Lehne Leitungsbruch
-8048EA	Sitzheizung BF hinten (LIN), Temperatursensor Lehne unplausibles Signal
-8048EB	Sitzheizung BF hinten (LIN): Uberspannung erkannt
-8048EC	Sitzheizung BF hinten (LIN): Unterspannung erkannt
-8048ED	Sitzheizung BF hinten (LIN): Interner Steuergeratefehler
-8048EE	Sitzheizung BF hinten (LIN): Kurzschluss nach Plus oder Relais klebt
-8048EF	Sitzheizung BF hinten (LIN): Leiterplatte Temperatur: Messung defekt
-8048F0	Sitzheizung FA hinten (LIN), Heizmatte Kissen: Kurzschluss nach Masse
-8048F1	Sitzheizung FA hinten (LIN), Heizmatte Kissen: Leitungsbruch oder Kurzschluss nach Plus
-8048F2	Sitzheizung FA hinten (LIN), Heizmatte Lehne: Kurzschluss nach Masse
-8048F3	Sitzheizung FA hinten (LIN), Heizmatte Lehne: Leitungsbruch oder Kurzschluss nach Plus
-8048F4	Sitzheizung FA hinten (LIN), Leiterplatte Temperatur: Temperatur zu hoch
-8048F5	Sitzheizung FA hinten (LIN), Temperatursensor Kissen Kurzschluss
-8048F6	Sitzheizung FA hinten (LIN), Temperatursensor Kissen Leitungsbruch
-8048F7	Sitzheizung FA hinten (LIN), Temperatursensor Kissen unplausibles Signal
-8048F8	Sitzheizung FA hinten (LIN), Temperatursensor Lehne Kurzschluss
-8048F9	Sitzheizung FA hinten (LIN), Temperatursensor Lehne Leitungsbruch
-8048FA	Sitzheizung FA hinten (LIN), Temperatursensor Lehne unplausibles Signal
-8048FB	Sitzheizung FA hinten (LIN): Uberspannung erkannt
-8048FC	Sitzheizung FA hinten (LIN): Unterspannung erkannt
-8048FD	Sitzheizung FA hinten (LIN): Interner Steuergeratefehler
-8048FE	Sitzheizung FA hinten (LIN): Kurzschluss nach Plus oder Relais klebt
-8048FF	Sitzheizung FA hinten (LIN): Leiterplatte Temperatur: Messung defekt
-804900	Sitzheizung BF (LIN), Heizmatte Kissen: Kurzschluss nach Masse
-804901	Sitzheizung BF (LIN), Heizmatte Kissen: Leitungsbruch oder Kurzschluss nach Plus
-804902	Sitzheizung BF (LIN), Heizmatte Lehne: Kurzschluss nach Masse
-804903	Sitzheizung BF (LIN), Heizmatte Lehne: Leitungsbruch oder Kurzschluss nach Plus
-804904	Sitzheizung BF (LIN), Leiterplatte Temperatur: Temperatur zu hoch
-804905	Sitzheizung BF (LIN), Temperatursensor Kissen Kurzschluss
-804906	Sitzheizung BF (LIN), Temperatursensor Kissen Leitungsbruch
-804907	Sitzheizung BF (LIN), Temperatursensor Kissen unplausibles Signal
-804908	Sitzheizung BF (LIN), Temperatursensor Lehne Kurzschluss
-804909	Sitzheizung BF (LIN), Temperatursensor Lehne Leitungsbruch
-80490A	Sitzheizung BF (LIN), Temperatursensor Lehne unplausibles Signal
-80490B	Sitzheizung BF (LIN): Uberspannung erkannt
-80490C	Sitzheizung BF (LIN): Unterspannung erkannt
-80490D	Sitzheizung BF (LIN): Interner Steuergeratefehler
-80490E	Sitzheizung BF (LIN): Kurzschluss nach Plus oder Relais klebt
-80490F	Sitzheizung BF (LIN): Leiterplatte Temperatur: Messung defekt
-804910	Sitzheizung FA (LIN), Heizmatte Kissen: Kurzschluss nach Masse
-804911	Sitzheizung FA (LIN), Heizmatte Kissen: Leitungsbruch oder Kurzschluss nach Plus
-804912	Sitzheizung FA (LIN), Heizmatte Lehne: Kurzschluss nach Masse
-804913	Sitzheizung FA (LIN), Heizmatte Lehne: Leitungsbruch oder Kurzschluss nach Plus
-804914	Sitzheizung FA (LIN), Leiterplatte Temperatur: Temperatur zu hoch
-804915	Sitzheizung FA (LIN), Temperatursensor Kissen Kurzschluss
-804916	Sitzheizung FA (LIN), Temperatursensor Kissen Leitungsbruch
-804917	Sitzheizung FA (LIN), Temperatursensor Kissen unplausibles Signal
-804918	Sitzheizung FA (LIN), Temperatursensor Lehne Kurzschluss
-804919	Sitzheizung FA (LIN), Temperatursensor Lehne Leitungsbruch
-80491A	Sitzheizung FA (LIN), Temperatursensor Lehne unplausibles Signal
-80491B	Sitzheizung FA (LIN): Uberspannung erkannt
-80491C	Sitzheizung FA (LIN): Unterspannung erkannt
-80491D	Sitzheizung FA (LIN): Interner Steuergeratefehler
-80491E	Sitzheizung FA (LIN): Kurzschluss nach Plus oder Relais klebt
-80491F	Sitzheizung FA (LIN): Leiterplatte Temperatur: Messung defekt
-804943	Sonnenrollo, Heck: Leitungsunterbrechung
-804945	Sonnenrollo Heck Relais: Relais angeklebt
-804947	Sonnenrollo, Heck Leitung auf: Kurzschluss nach Masse oder Sicherung defekt
-804948	Sonnenrollo, Heck Leitung zu: Kurzschluss nach Masse oder Sicherung defekt
-804949	Sonnenrollo, Heck Leitung auf: Uberlast
-80494A	Sonnenrollo, Heck Leitung zu: Uberlast
-804950	Tanksensor links: Kurzschluss nach Masse
-804951	Tanksensor links: Kurzschluss nach Plus oder Leitungsunterbrechung
-804952	Tanksensor links: Signal ungultig
-804953	Tanksensor rechts: Kurzschluss nach Masse
-804954	Tanksensor rechts: Kurzschluss nach Plus oder Leitungsunterbrechung
-804955	Tanksensor rechts: Signal ungultig
-804970	Gurtzubringer (LIN), FA: Unterspannung erkannt
-804971	Gurtzubringer (LIN), FA: Uberspannung erkannt
-804972	Gurtzubringer (LIN), FA: Motor defekt
-804973	Gurtzubringer (LIN), FA: Kraftbegrenzung deaktiviert
-804974	Gurtzubringer (LIN), FA: EEPROM Fehler
-804980	Gurtzubringer (LIN), BF: Unterspannung erkannt
-804981	Gurtzubringer (LIN), BF: Uberspannung erkannt
-804982	Gurtzubringer (LIN), BF: Motor defekt
-804983	Gurtzubringer (LIN), BF: Kraftbegrenzung deaktiviert
-804984	Gurtzubringer (LIN), BF: EEPROM Fehler
-804988	Gurtzubringer (LIN), BF: Hallsensor defekt
-804989	Gurtzubringer (LIN), FA: Hallsensor defekt
-80498A	Gurtzubringer (LIN), BF: Endlagenschalter defekt
-80498B	Gurtzubringer (LIN), FA: Endlagenschalter defekt
-8049A0	Schalterblock Sitz Extensions Fahrer: interner Fehler
-8049A1	Schalterblock Sitz Extensions Fahrer: Taster hangt
-8049A4	Schalterblock Sitz Extensions Beifahrer: interner Fehler
-8049A5	Schalterblock Sitz Extensions Beifahrer: Taster hangt
+804080	Ignition on: starting capability at risk
+804083	Clutch signal PN_KUPPL: short circuit to battery voltage
+804084	Clutch signal PN_KUPPL: plausibility error relative to CAN signal
+804086	Driver KL15WUP: short circuit to battery voltage
+804087	Start-stop button sensor SSTB: open circuit or short circuit to battery voltage
+804088	Start-stop button sensor SSTA: open circuit or short circuit to battery voltage
+804089	Start-stop button sensor SSTA: short circuit to ground
+80408A	Start-stop button sensor SSTB: short circuit to ground
+80408B	Driver KL15WUP: short circuit to ground
+80408C	KL30F relay front: internal fuse 1 defective
+80408D	Driver KL30B1: short circuit to ground
+80408E	Driver KL30B2: short circuit to ground
+80408F	Driver KL30B-ACSM: short circuit to ground
+804090	Driver KL15: short circuit to ground
+804091	Driver KL15: short circuit to battery voltage
+804092	Driver KL15N1: short circuit to ground
+804093	Driver KL15N2: short circuit to ground
+804094	KL30F relay front: internal fuse 2 defective
+804095	Error engine start in starter mode: current overload driver KL50L
+804096	Driver KL30B1: open circuit or short circuit to battery voltage
+804097	Driver KL30B2: open circuit or short circuit to battery voltage
+804098	Start-stop button sensor SSTA: permanent actuation
+804099	Start-stop button sensor SSTB: permanent actuation
+80409A	Driver KL15N1: open circuit or short circuit to battery voltage
+80409B	Driver KL15N2: open circuit or short circuit to battery voltage
+80409C	Brake light switch BLS: open circuit or short circuit to battery voltage
+80409D	Brake light switch BLS: short circuit to ground
+80409E	Brake light switch BLS: continuous actuation
+80409F	Brake light switch BLS: implausible state
+8040A0	KL30F front: KL30F cannot be activated (short circuit to ground)
+8040A2	KL30F front: KL30F cannot be switched off (short circuit to battery voltage, relay welded)
+8040A4	Start-stop button sensor SSTA: implausible state
+8040A5	Start-stop button sensor SSTB: implausible state
+8040A6	Activation switch-on KL30F rear: short circuit to ground
+8040A7	Activation switch-on KL30F rear: short circuit to battery voltage
+8040A8	Activation switch-off KL30F rear: short circuit to ground
+8040A9	Start-stop button SST: incorrect operation (pressed at an angle)
+8040AA	KL30F relay front: internal fuse 3 defective
+8040AB	KL30F relay front: internal fuse 4 defective
+8040AC	Activation switch-off KL30F rear: short circuit to battery voltage
+8040AD	LED search lighting start-stop button: short circuit to ground
+8040AE	LED search lighting start-stop button: short circuit to battery voltage
+8040B0	IBS wakeup: short circuit to ground
+8040B1	IBS wakeup: open circuit or short circuit to battery voltage
+8040B2	LED function lighting MSA/EV: short circuit to ground
+8040B3	LED function lighting MSA/EV: short circuit to battery voltage
+8040B4	Error engine start in starter mode: starter relay defective
+8040B5	Error engine start in starter mode: no engine speed during activation
+8040B6	Error engine start in starter mode: relay stuck and/or short circuit to battery voltage
+8040B7	Deactivation terminal 15: OSFG reached
+8040B8	Driver KL30BKL15N: permanent deactivation due to maximum number of short circuits to ground
+8040B9	Deactivation terminal 30B: OSFG reached
+8040BB	Kl30B active: starting capability limit reached or terminal 30B active for a long time
+8040BD	Terminal 30F reset or shutdown
+8040CD	Terminal 15 active: faulty switch-off
+8040CF	Terminal 15 shutdown via timeout after el. ready-to-drive state
+8040E0	EWS: DME or DDE secret key not written or not locked
+8040E1	EWS: ELV not taught in
+8040F0	Transponder coil: base station error
+8040F1	Crypto data in a key
+8040F2	Transponder coil: error teaching in replacement key
+8040F3	Transponder coil: locked key found
+8040F4	Transponder coil: foreign key not belonging to the vehicle
+8040F5	Transponder coil: antenna error
+804100	Antenna bumper (SF): internal defect
+804101	Antenna rear bumper (SFH) or antenna hood (FK): short circuit to ground
+804102	Antenna rear bumper (SFH) or antenna hood (FK): short circuit to B+
+804103	Antenna rear bumper (SFH): open circuit
+804104	Antenna interior front (IRV): internal defect
+804105	Antenna interior front (IRV): short circuit to ground
+804106	Antenna interior front (IRV): short circuit to B+
+804107	Antenna interior front (IRV): open circuit
+804108	Antenna driver door or side (FT): internal defect
+804109	Antenna driver door or side (FT): short circuit to ground
+80410A	Antenna driver door or side (FT): short circuit to B+
+80410B	Antenna driver door or side (FT): open circuit
+80410C	Antenna passenger door or side (BFT): internal defect
+80410D	Antenna passenger door or side (BFT): short circuit to ground
+80410E	Antenna passenger door or side (BFT): short circuit to B+
+80410F	Antenna passenger door or side (BFT): open circuit
+804110	Antenna interior rear (IRH): internal defect
+804111	Antenna interior rear (IRH): short circuit to ground
+804112	Antenna interior rear (IRH): short circuit to B+
+804113	Antenna interior rear (IRH): open circuit
+804114	Antenna rear parcel shelf (HA): internal defect
+804117	Antenna hood (FK): open circuit
+804118	Antenna luggage compartment left (KRLI): internal defect
+804119	Antenna luggage compartment left (KRLI) or antenna luggage compartment right (KRRE): short circuit to ground
+80411A	Antenna luggage compartment left (KRLI) or antenna luggage compartment right (KRRE): short circuit to B+
+80411B	Antenna luggage compartment left (KRLI): open circuit
+80411C	Antenna luggage compartment right (KRRE): internal defect
+80411F	Antenna luggage compartment right (KRRE): open circuit
+804120	TAGE driver's door/side (FT): short circuit DATA line to ground
+804121	CA button or TAGE driver door/side (FT): impermissible current value
+804122	TAGE driver's door/side (FT): plausibility check unlock line against DATA line
+804123	CA button or TAGE driver door/side (FT): continuous actuation
+804124	TAGE passenger door/side (BFT): short circuit DATA line to ground
+804125	CA button or TAGE passenger door/side (BFT): impermissible current value
+804126	TAGE passenger door/side (BFT): plausibility check unlock line against DATA line
+804127	CA button or TAGE passenger door/side (BFT): continuous actuation
+804128	TAGE driver's door/side rear (FTH): short circuit DATA line to ground
+804129	CA button or TAGE driver door/side rear (FTH): impermissible current value on unlock line
+80412A	TAGE driver's door/side rear (FTH): plausibility check unlock line against DATA line
+80412B	CA button or TAGE driver door/side rear (FTH): continuous actuation
+80412C	TAGE passenger door/side rear (BFTH): short circuit DATA line to ground
+80412D	CA button or TAGE passenger door/side rear (BFTH): impermissible current value
+80412E	TAGE passenger door/side rear (BFTH): plausibility check unlock line against DATA line
+80412F	CA button or TAGE passenger door/side rear (BFTH): continuous actuation
+804130	TAGE: one or more locked, as play protection active
+804131	Button central locking tailgate (TZSHK): continuous actuation
+804135	Centerlock rocker switch passenger door: open circuit/short circuit to B+
+804136	Centerlock rocker switch passenger door: short circuit to ground
+804137	Centerlock rocker switch passenger door: implausible state
+804138	Centerlock rocker switch passenger door: continuous actuation
+804139	CL drive tailgate or split door right: open circuit or short circuit to battery voltage
+80413A	CL drive tailgate, rear window, split doors or front lid: permanent deactivation due to maximum number of short circuits to ground
+80413B	CL drive rear window, split door left or front lid: flap contact defective or flap jammed
+80413C	CL drive rear window, split door left or front lid: short circuit to ground
+80413D	CL drive rear window, split door left or front lid: open circuit or short circuit to battery voltage
+80413E	CL drive tailgate or split door right: flap contact defective or flap jammed
+80413F	CL drive tailgate or split door right: short circuit to ground
+804140	Button Center Lock (CLT): continuous actuation
+804143	Radio remote control (FBD): continuous actuation
+804146	Button unlock tailgate inside (TOEHKI): continuous actuation
+804153	Centerlock rocker switch driver door: open circuit/short circuit to B+
+804154	Centerlock rocker switch driver door: short circuit to ground
+804155	Centerlock rocker switch driver door: implausible state
+804156	Centerlock rocker switch driver door: continuous actuation
+804157	Door contact driver's door: short circuit to ground
+804158	Door contact passenger door: short circuit to ground
+804159	Door contact driver's door rear/bottom: short circuit to ground
+80415A	Door contact passenger door rear/bottom: short circuit to ground
+80415B	Bonnet contact (MHK): short circuit to battery voltage
+80415C	CL relay unlock (ZV_MER): short circuit to battery voltage or relay contacts welded
+80415D	CL relay unlock (ZV_MER): relay or fuse (F3) defective
+80415E	CL relay selective locking driver (ZV_MVR_FA): short circuit to battery voltage or relay contacts welded
+80415F	CL relay selective locking driver (ZV_MVR_FA): relay or fuse (F7) defective
+804160	CL relay deadlock (ZV_MVS): short circuit to battery voltage or relay contacts welded
+804161	CL relay deadlock (ZV_MVS): relay or fuse (F7) defective
+804162	CL relay lock (ZV_MVR): short circuit to battery voltage or relay contacts welded
+804163	CL relay lock (ZV_MVR): relay or fuse (F3) defective
+804164	Door contact passenger door: open circuit or short circuit to battery voltage
+804165	Door contact passenger door: implausible state
+804166	Door contact passenger door rear/bottom: open circuit or short circuit to battery voltage
+804167	Door contact passenger door rear/bottom: implausible state
+804168	Door contact driver's door: open circuit or short circuit to battery voltage
+804169	Door contact driver's door: implausible state
+80416A	Door contact driver's door rear/bottom: open circuit or short circuit to battery voltage
+80416B	Door contact driver's door rear/bottom: implausible state
+80416D	Bonnet contact (MHK): open while driving
+80416E	Bonnet contact (MHK): short circuit to ground
+80416F	Bonnet contact (MHK): implausible state
+804176	SMO internal error
+804177	SMO energy vehicle electrical system error
+804178	SMO: parameterization faulty
+804179	SMO play protection was active until next engine start
+80417A	SMO play protection temporarily active
+80417B	SMO error sensor electrode top
+80417C	SMO error sensor electrode bottom
+804180	Output POL_L defective
+804181	Output POL_R defective
+804182	Output AL_L defective or re-ignition for Bi-Xenon failed
+804183	Output AL_R defective or re-ignition for Bi-Xenon failed
+804184	Output TFL_L defective
+804185	Output TFL_R defective
+804186	Output FL_L defective
+804187	Output FL_R defective
+80418A	Output FRA_V_L defective
+80418B	Output FRA_V_R defective
+80418C	Output FRA_Z_L defective
+80418D	Output FRA_Z_R defective
+80418E	Output SML_L defective
+80418F	Output SML_R defective
+804190	Output NSW_L defective
+804191	Output NSW_R defective
+804192	Output POL_L has short circuit
+804193	Output POL_R has short circuit
+804194	Output AL_L has short circuit
+804195	Output AL_R has short circuit
+804196	Output TFL_L has short circuit
+804197	Output TFL_R has short circuit
+804199	Output Bi-Xenon shutter L defective
+80419A	Output FL_L has short circuit
+80419B	Output FL_R has short circuit
+80419C	Output FRA_V_L has short circuit
+80419D	Output FRA_V_R has short circuit
+80419E	Output FRA_Z_L has short circuit
+80419F	Output FRA_Z_R has short circuit
+8041A0	Output SML_L has short circuit
+8041A1	Output SML_R has short circuit
+8041A2	Output NSW_L has short circuit
+8041A3	Output NSW_R has short circuit
+8041A4	Output Bi-Xenon shutter L has short circuit
+8041A5	One or more outputs have exceeded the number of permissible short circuit cycles (codable)
+8041A7	Follow Me Home repeat lock active
+8041A9	Daytime running light lock active
+8041AA	Battery deep discharge protection: parking light shutdown
+8041AB	Battery deep discharge protection: side light shutdown
+8041AD	Light emergency mode active due to terminal 15 off with faulty speed signal
+8041AE	Output Bi-Xenon shutter R defective
+8041AF	Output Bi-Xenon shutter R has short circuit
+8041B2	Light active: starting capability limit reached
+8041B4	Headlight range control (LWR): trailer detection failed
+8041B5	Headlight range control (LWR): seat belt buckle detection failed
+8041B6	Headlight range control (LWR): system failed
+8041B7	Headlight range control (LWR): coil break at one or both stepper motors
+8041B8	Headlight range control (LWR): short circuit within one or both LWR motors
+8041B9	Headlight range control (LWR): driver error
+8041BA	Adaptive Headlight (AHL): system defective
+8041BF	Signal from rain-light sensor implausible
+8041C2	Coding: lamp mapping implausible
+8041C3	Coding: lamp mapping failed
+8041C4	Coding: parameter lamp outputs implausible
+8041C6	Coding: parameter overvoltage protection implausible
+8041C9	Driver assistance systems control panel (LIN): switch stuck
+8041CB	Driver assistance systems control panel (LIN): function lighting SARAH defective
+8041D4	Ride height sensor: rear left signal open circuit or short circuit
+8041D5	Ride height sensor: front left signal open circuit or short circuit
+8041D8	Ride height sensors - calibration, values implausible
+8041D9	Reverse gear information implausible, reversing light deactivated
+8041DF	Light switch unit, front fog light button or rear fog light button: button stuck
+8041E0	Button hazard warning flashers: button stuck
+8041E2	LWR thumbwheel: values implausible or invalid
+8041E3	Lights voltage protection active
+8041E4	LED Special_Function_1 error HW line
+8041F0	Headlight driver module (TMS) right: coding error
+8041F1	Headlight driver module (TMS) left: design or side marker light left has short circuit
+8041F2	Headlight driver module (TMS) right: design or side marker light right defective
+8041F3	Headlight driver module (TMS) left: ambient error (over- or undervoltage, overtemperature)
+8041F4	Headlight driver module (TMS) left: daytime running light or position light left has short circuit
+8041F5	Headlight driver module (TMS) left: headlight beam throw adjustment (LWR) error
+8041F6	Headlight driver module (TMS) left: internal error
+8041F7	Headlight driver module (TMS) left: daytime running light or position light left defective
+8041F8	Headlight driver module (TMS) right: AHL error
+8041F9	Headlight driver module (TMS) right: headlight beam throw adjustment (LWR) error
+8041FA	Headlight driver module (TMS) right: daytime running light or position light right defective
+8041FB	Headlight driver module (TMS) left: AHL error
+8041FC	Headlight driver module (TMS) left: design or side marker light left defective
+8041FD	Headlight driver module (TMS) right: internal error
+8041FE	Headlight driver module (TMS) right: ambient error (over- or undervoltage, overtemperature)
+8041FF	Headlight driver module (TMS) left: coding error
+804200	Headlight driver module (TMS) right: design or side marker light right has short circuit
+804201	Headlight driver module (TMS) right: daytime running light or position light right has short circuit
+804243	Outside mirror left (LIN): drive: defective
+804244	Outside mirror left (LIN): fold-in drive: defective
+804245	Outside mirror left (LIN): potentiometer: defective
+804246	Outside mirror left (LIN): heating or electrochromic: defective
+804247	Outside mirror left (LIN): drive: end stop not reached
+804248	Outside mirror left (LIN): lane change warning reports defect in mirror
+804253	Outside mirror right (LIN): drive: defective
+804254	Outside mirror right (LIN): fold-in drive: defective
+804255	Outside mirror right (LIN): potentiometer: defective
+804256	Outside mirror right (LIN): heating or electrochromic: defective
+804257	Outside mirror right (LIN): drive: end stop not reached
+804258	Outside mirror right (LIN): lane change warning reports defect in mirror
+804260	Outside mirror overvoltage
+804261	Outside mirror undervoltage
+804262	Outside mirror (LIN): fold-in repeat lock active
+804265	Outside mirror left, right overtemperature
+804280	Front wiper, line wiper slow: short circuit to ground
+804281	Front wiper, line wiper slow
+804282	Front wiper, line wiper fast: short circuit to ground
+804283	Front wiper, line wiper fast
+804285	Headlight cleaning system (SRA): line from relay to SRA interrupted
+804286	Headlight cleaning system (SRA): relay defective or line to relay interrupted or short circuit to B+
+804287	Washer pump rear: short circuit to ground
+804288	Washer pump rear: open circuit or short circuit to B+
+804289	Washer pump front: short circuit to ground
+80428A	Washer pump front: open circuit or short circuit to B+
+80428B	Headlight cleaning system (SRA): short circuit to ground
+80428E	Front wiper: error motor current monitoring or wiper sluggish
+80428F	Front wiper, park position contact line: short circuit to ground
+804290	Front wiper, park position contact line: short circuit to B+ or open circuit
+804292	Front wiper line 1,2, SC to B+
+804293	Front wiper: blocked
+8042A0	Front wiper (LIN): coding invalid
+8042A1	Front wiper (LIN): hardware error passenger's side
+8042A2	Front wiper (LIN): overload wiper motor passenger's side
+8042A3	Front wiper (LIN): not coded
+8042A4	Front wiper (LIN): hardware error driver's side
+8042A5	Front wiper (LIN): alive counter error
+8042A6	Front wiper (LIN): blockage driver's side
+8042A7	Front wiper (LIN): undervoltage
+8042A8	Front wiper (LIN): overload wiper motor driver's side
+8042A9	Front wiper (LIN): blockage passenger's side
+8042AA	Front wiper (LIN): overvoltage
+8042AB	Front wiper (LIN): not yet initialized or initialization failed
+8042AC	Front wiper (LIN): communication error between driver's side and passenger's side motors
+8042C0	Output interior lighting 1 has short circuit
+8042C1	Output interior lighting 2 has short circuit
+8042C2	Output interior lighting 3 has short circuit
+8042C3	Output interior lighting 4 has short circuit
+8042C4	Output interior lighting 5 has short circuit
+8042C5	Output interior lighting 0 has short circuit
+8042C6	Output interior lighting 6 has short circuit
+8042C7	Output interior lighting 7 has short circuit
+8042C8	Output interior lighting 1 defective
+8042C9	Output interior lighting 2 defective
+8042CA	Output interior lighting 3 defective
+8042CB	Output interior lighting 4 defective
+8042CC	Output interior lighting 5 defective
+8042CE	Button interior light rear: button stuck or short circuit to ground
+8042CF	Button interior light front: button stuck or short circuit to ground
+8042D2	Output interior lighting 8 has short circuit
+8042D3	Button reading light rear left: short circuit
+8042D4	Button reading light rear right: short circuit
+8042D5	Button reading light rear left: button stuck
+8042D6	Button reading light rear right: button stuck
+8042D7	Button reading light front left: button stuck
+8042D8	Button reading light front right: button stuck
+8042DA	Reading light rear left: line break or bulb defective
+8042DB	Reading light rear right: line break or bulb defective
+8042DC	Interior light unit (ILE): internal error
+8042DD	Reading lights front: one bulb defective or open circuit
+8042DE	Interior light unit (ILE): front interior light bulb defective or open circuit
+8042DF	Interior light unit (ILE): rear interior light bulb defective or open circuit
+8042E0	Interior light unit (ILE): overtemperature
+8042E1	Output interior lighting 0 defective
+8042E2	Output interior lighting 6 defective
+8042E3	Output interior lighting 7 defective
+8042E4	Output interior lighting 8 defective
+8042E8	Interior light unit 3 (ILE3): internal error or bulb defective
+8042E9	Interior light unit 3 (ILE3): left reading light button stuck
+8042EA	Interior light unit 3 (ILE3): right reading light button stuck
+804340	Outside mirror left or right, heating: short circuit to ground
+804341	Outside mirror left or right, heating: open circuit or short circuit to B+
+804342	Washer jet heating: short circuit to ground
+804343	Washer jet heating: open circuit or short circuit to B+
+804349	Rear window heating, relay: short circuit to ground or fuse defective
+80434A	Rear window heating, relay: line to relay interrupted or short circuit to B+
+804360	Water valve driver: short circuit to ground
+804361	Water valve driver: short circuit to B+ or open circuit
+804363	Pressure sensor: short circuit to ground
+804364	Pressure sensor: wire break or short circuit to B+
+804365	Rear stratification potentiometer: short circuit to ground
+804366	Rear stratification potentiometer: open circuit or short circuit to B+
+80436A	Auxiliary water pump: short circuit to B+ or open circuit
+80436B	Auxiliary water pump: short circuit to ground
+80436E	Compressor clutch: open circuit or short circuit to B+
+80436F	Compressor clutch: short circuit to ground
+804370	Compressor valve: short circuit to B+ or open circuit
+804371	Compressor valve: short circuit to ground
+804372	Water valve passenger: short circuit to ground
+804373	Water valve passenger: short circuit to B+ or open circuit
+804374	Changeover valve: short circuit to ground
+804375	Changeover valve: open circuit or short circuit to B+
+804397	AUC sensor: short circuit to ground
+804398	AUC sensor: short circuit to B+ or open circuit
+804399	AUC sensor: invalid PWM signal
+8043A0	Electric steering column lock (ELV): ELV control unit - severe HW error microcontroller
+8043A1	Electric steering column lock (ELV): ELV control unit - short circuit KL31_ELV_VR to ground
+8043A2	Electric steering column lock (ELV): ELV control unit - sensor status not trustworthy
+8043A3	Electric steering column lock (ELV): ELV control unit - H-bridge error
+8043A4	Electric steering column lock (ELV): ELV control unit - HW error sensor
+8043A5	Electric steering column lock (ELV): ELV control unit - ELV power supply
+8043A6	Electric steering column lock (ELV): ELV control unit - EEPROM error
+8043A7	Electric steering column lock (ELV): ELV control unit - authentication error
+8043A8	Electric steering column lock (ELV): ELV control unit - no motor activation
+8043A9	Electric steering column lock (ELV): ELV control unit - ELV master request rejected (timeout or duplicate request)
+8043AA	Electric steering column lock (ELV): ELV control unit - timeout during motor locking
+8043AB	Electric steering column lock (ELV): ELV control unit - timeout during motor unlocking (steering column under tension)
+8043AC	Electric steering column lock (ELV): ELV control unit - faulty request message from ELV master
+8043AD	Electric steering column lock (ELV): ELV control unit - overload motor bridge
+8043B0	Electric steering column lock (ELV): ELV master - short circuit KL31_ELV_VR to battery voltage
+8043B1	Electric steering column lock (ELV): ELV master - short circuit KL31_ELV_VR to ground
+8043B2	Electric steering column lock (ELV): ELV master - short circuit KL30_ELV to battery voltage
+8043B3	Electric steering column lock (ELV): ELV master - short circuit KL30_ELV to ground
+8043B4	Electric steering column lock (ELV): ELV master - timeout waiting for ELV status message after power-on of ELV control unit
+8043B5	Electric steering column lock (ELV): ELV master - invalid CRC in status message from ELV control unit
+8043B6	Electric steering column lock (ELV): ELV master - timeout waiting for ELV status message after request (unlock) from ELV master
+8043B7	Electric steering column lock (ELV): ELV master - timeout waiting for ELV status message after request (lock) from ELV master
+8043B8	Electric steering column lock (ELV): ELV master - timeout waiting for ELV status message after request shutdown from ELV master
+8043B9	Electric steering column lock (ELV): ELV master - faulty cycle counter in status message from ELV control unit
+8043BA	Electric steering column lock (ELV): ELV master - invalid or unexpected ELV status from ELV control unit
+8043BB	Electric steering column lock (ELV): ELV master - open circuit KL30_ELV
+8043BC	Electric steering column lock (ELV): ELV master - open circuit KL31_ELV_VR
+804413	Remote start hand-held transmitter (THS): battery undervoltage
+804414	Rear remote control (FFB):battery undervoltage
+804415	ID transmitter (IDG): battery undervoltage
+804416	Remote start hand-held transmitter (THS): play protection for timer requests/direct start
+80442A	Light control panel (BEL), (LIN): rotary switch defective
+804443	Interior mirror: error in glare sensor
+804444	Interior mirror: error in ambient light sensor
+804445	Interior mirror, compass, error in compass display
+804446	Interior mirror: error in magnetic field sensor
+804447	Interior mirror: internal error
+804448	Interior mirror, electrochromic: short circuit to B+
+804449	Interior mirror, electrochromic: short circuit to ground
+80444A	Interior mirror, electrochromic: internal error
+80444B	Interior mirror, ETC: short circuit to B+
+80444C	Interior mirror, ETC: short circuit to ground
+80444D	Interior mirror: undervoltage detected
+80444E	Interior mirror: overvoltage detected
+80444F	Interior mirror: coding error
+804464	UGDO: coding data faulty, UGDO checksum
+804465	UGDO: coding data faulty, FEM checksum
+804466	UGDO: coding, timeout
+804467	UGDO: coding cannot be performed
+804468	UGDO: coding, invalid address
+804470	Door switch cluster control panel (SZT), (LIN): internal electronics error
+804471	Door switch cluster control panel (SZT), (LIN): mirror button stuck
+804472	Door switch cluster control panel (SZT), (LIN): window button signal invalid
+804473	Door switch cluster control panel (SZT), (LIN): mirror button signal invalid
+804474	Door switch cluster control panel (SZT), (LIN): window button stuck
+804475	Door switch cluster control panel (SZT), (LIN): HK rocker switch stuck
+804477	Window lifter passenger front, button: button stuck
+804478	Window lifter passenger front, button: short circuit to ground
+804479	Window lifter passenger rear, button: short circuit to ground
+80447A	Window lifter passenger rear, button: button stuck
+80447B	Window lifter driver rear, button: short circuit to ground
+80447C	Window lifter driver rear, button: button stuck
+804483	RLS (LIN slave): condensation sensor error
+804484	RLS (LIN slave): rain sensor hardware error
+804485	RLS (LIN slave): solar sensor hardware error
+804486	RLS (LIN slave): light sensor hardware error
+804487	RLS (LIN slave): rain sensor not calibrated to windscreen
+804488	RLS (LIN slave): windscreen type for light sensor not specified
+804489	RLS (LIN slave): overvoltage
+80448A	RLS (LIN slave): overtemperature
+8044A0	DC-DC converter: open circuit or short circuit to B+ or internal defect
+8044A1	DC-DC converter: overtemperature
+8044A3	Line horn (C_HORN): short circuit to ground or fuse open
+8044A4	Line horn (C_HORN): short circuit to B+ or relay contacts welded or open circuit
+8044A5	Line horn (C_HORN): horn relay defective with NC (normally closed) contact
+8044B0	Shift paddles: short circuit to B+ or open circuit
+8044B1	Shift paddles: overload or short circuit to ground
+8044B3	Shift paddles: continuous actuation
+8044B5	Shift paddles: multiple actuation
+8044B8	Headlight driver module (TMS3) left: implausible behavior of turn signal function
+8044B9	Headlight driver module (TMS3) right: implausible behavior of turn signal function
+8044BA	LED main light module (LHM2) left: implausible state of low beam function
+8044BB	LED main light module (LHM2) right: implausible state of low beam function
+8044BC	Layering LIN slave 1 has detected error
+8044BD	Layering LIN slave 2 has detected error
+8044BE	Layering LIN slave 3 has detected error
+8044BF	Layering LIN slave 4 has detected error
+8044C0	Layering LIN slave 5 has detected error
+8044C1	Layering LIN slave 6 has detected error
+8044C2	Layering LIN slave 7 has detected error
+8044C3	Layering LIN slave 8 has detected error
+8044C4	Layering LIN slave 9 has detected error
+8044C5	Layering LIN slave 10 has detected error
+8044C6	Layering LIN slave 11 has detected error
+8044C7	Layering LIN slave 12 has detected error
+8044C8	Layering LIN slave 13 has detected error
+8044C9	Layering LIN slave 14 has detected error
+8044CA	Layering LIN slave 15 has detected error
+8044CB	Layering LIN slave 16 has detected error
+8044CC	Layering LIN slave 17 has detected error
+8044CD	Layering LIN slave 18 has detected error
+8044CE	Layering LIN slave 19 has detected error
+8044CF	Layering LIN slave 20 has detected error
+8044D0	Layering LIN slave 21 has detected error
+8044D1	Layering LIN slave 22 has detected error
+8044D2	Layering LIN slave 23 has detected error
+8044D3	Layering LIN slave 24 has detected error
+8044D4	Layering LIN slave 25 has detected error
+8044D5	Layering LIN slave 26 has detected error
+8044D6	Interior light layering LIN: error occurred during auto-addressing
+8044D7	Interior light layering LIN: number of layering slaves not correct
+804842	Pre-latch contact (VRK) of the soft-close automatic(SCA): short circuit to battery voltage or open circuit or soft-close automatic jammed or tailgate contact defective
+804843	Tailgate sensor defective
+804844	Door contact driver's door rear top: open circuit/short circuit to battery voltage
+804845	Door contact driver's door rear top: implausible state
+804846	Door contact driver's door rear top: short circuit to ground
+804847	Door contact passenger door rear top: short circuit to ground
+804848	Door contact passenger door rear top: implausible state
+804849	Door contact passenger door rear top: open circuit/short circuit to battery voltage
+80484A	Button tailgate outside (T_HKL_S): continuous actuation
+80484B	Button rear window (TOEHS)/ front lid (TOEFKI): continuous actuation
+80484C	Pre-latch contact (VRK) of the soft-close automatic(SCA): short circuit to ground or soft-close automatic jammed or tailgate contact defective
+80484D	Opening tailgate blocked, due to missing status of trailer hitch module (AAG)
+804860	Output BFD_L has short circuit
+804861	Output BFD_R has short circuit
+804862	Output BL_L has short circuit
+804863	Output BL_M has short circuit
+804864	Output BL_R has short circuit
+804865	Output FRA_H_L has short circuit
+804866	Output FRA_H_R has short circuit
+804867	Output KZL has short circuit
+804868	Output NSL_L has short circuit
+804869	Output NSL_R has short circuit
+80486A	Output RFS_L has short circuit
+80486B	Output RFS_R has short circuit
+80486C	Output SL_L has short circuit
+80486D	Output SL_2_L has short circuit
+80486E	Output SL_R has short circuit
+80486F	Output SL_2_R has short circuit
+804870	Output BFD_L defective
+804871	Output BFD_R defective
+804872	Output BL_L defective
+804873	Output BL_M defective
+804874	Output BL_R defective
+804876	Output FRA_H_L defective
+804877	Output FRA_H_R defective
+804878	Output KZL defective
+80487F	Output NSL_L defective
+804880	Output NSL_R defective
+804881	Output RFS_L defective
+804882	Output RFS_R defective
+804883	Output SL_L defective
+804884	Output SL_2_L defective
+804885	Output SL_R defective
+804886	Output SL_2_R defective
+8048A0	Rear wiper: short circuit to ground
+8048A1	Rear wiper, short circuit to B+ or open circuit
+8048A3	Rear wiper defective or wiper reset contact does not switch on (rear wiper blocked)
+8048A4	Heckwischer_2: relay defective
+8048A5	Heckwischer_2: short circuit to B+ or relay contact welded
+8048A6	Heckwischer_2: short circuit to ground or fuse defective
+8048D2	Seat heating switch center console rear left (LIN): EEPROM error
+8048D4	Seat heating switch center console rear left (LIN): PWM overload
+8048D5	Seat heating switch center console rear left (LIN): button stuck
+8048DA	Seat heating switch center console rear right (LIN): EEPROM error
+8048DC	Seat heating switch center console rear right (LIN): PWM overload
+8048DD	Seat heating switch center console rear right (LIN): button stuck
+8048E0	Seat heating BF rear (LIN), heating mat cushion: short circuit to ground
+8048E1	Seat heating BF rear (LIN), heating mat cushion: open circuit or short circuit to B+
+8048E2	Seat heating BF rear (LIN), heating mat backrest: short circuit to ground
+8048E3	Seat heating BF rear (LIN), heating mat backrest: open circuit or short circuit to B+
+8048E4	Seat heating BF rear (LIN), circuit board temperature: temperature too high
+8048E5	Seat heating BF rear (LIN), temperature sensor cushion short circuit
+8048E6	Seat heating BF rear (LIN), temperature sensor cushion open circuit
+8048E7	Seat heating BF rear (LIN), temperature sensor cushion implausible signal
+8048E8	Seat heating BF rear (LIN), temperature sensor backrest short circuit
+8048E9	Seat heating BF rear (LIN), temperature sensor backrest open circuit
+8048EA	Seat heating BF rear (LIN), temperature sensor backrest implausible signal
+8048EB	Seat heating BF rear (LIN): overvoltage detected
+8048EC	Seat heating BF rear (LIN): undervoltage detected
+8048ED	Seat heating BF rear (LIN): internal control unit error
+8048EE	Seat heating BF rear (LIN): short circuit to B+ or relay sticking
+8048EF	Seat heating BF rear (LIN): circuit board temperature: measurement defective
+8048F0	Seat heating FA rear (LIN), heating mat cushion: short circuit to ground
+8048F1	Seat heating FA rear (LIN), heating mat cushion: open circuit or short circuit to B+
+8048F2	Seat heating FA rear (LIN), heating mat backrest: short circuit to ground
+8048F3	Seat heating FA rear (LIN), heating mat backrest: open circuit or short circuit to B+
+8048F4	Seat heating FA rear (LIN), circuit board temperature: temperature too high
+8048F5	Seat heating FA rear (LIN), temperature sensor cushion short circuit
+8048F6	Seat heating FA rear (LIN), temperature sensor cushion open circuit
+8048F7	Seat heating FA rear (LIN), temperature sensor cushion implausible signal
+8048F8	Seat heating FA rear (LIN), temperature sensor backrest short circuit
+8048F9	Seat heating FA rear (LIN), temperature sensor backrest open circuit
+8048FA	Seat heating FA rear (LIN), temperature sensor backrest implausible signal
+8048FB	Seat heating FA rear (LIN): overvoltage detected
+8048FC	Seat heating FA rear (LIN): undervoltage detected
+8048FD	Seat heating FA rear (LIN): internal control unit error
+8048FE	Seat heating FA rear (LIN): short circuit to B+ or relay sticking
+8048FF	Seat heating FA rear (LIN): circuit board temperature: measurement defective
+804900	Seat heating BF (LIN), heating mat cushion: short circuit to ground
+804901	Seat heating BF (LIN), heating mat cushion: open circuit or short circuit to B+
+804902	Seat heating BF (LIN), heating mat backrest: short circuit to ground
+804903	Seat heating BF (LIN), heating mat backrest: open circuit or short circuit to B+
+804904	Seat heating BF (LIN), circuit board temperature: temperature too high
+804905	Seat heating BF (LIN), temperature sensor cushion short circuit
+804906	Seat heating BF (LIN), temperature sensor cushion open circuit
+804907	Seat heating BF (LIN), temperature sensor cushion implausible signal
+804908	Seat heating BF (LIN), temperature sensor backrest short circuit
+804909	Seat heating BF (LIN), temperature sensor backrest open circuit
+80490A	Seat heating BF (LIN), temperature sensor backrest implausible signal
+80490B	Seat heating BF (LIN): overvoltage detected
+80490C	Seat heating BF (LIN): undervoltage detected
+80490D	Seat heating BF (LIN): internal control unit error
+80490E	Seat heating BF (LIN): short circuit to B+ or relay sticking
+80490F	Seat heating BF (LIN): circuit board temperature: measurement defective
+804910	Seat heating FA (LIN), heating mat cushion: short circuit to ground
+804911	Seat heating FA (LIN), heating mat cushion: open circuit or short circuit to B+
+804912	Seat heating FA (LIN), heating mat backrest: short circuit to ground
+804913	Seat heating FA (LIN), heating mat backrest: open circuit or short circuit to B+
+804914	Seat heating FA (LIN), circuit board temperature: temperature too high
+804915	Seat heating FA (LIN), temperature sensor cushion short circuit
+804916	Seat heating FA (LIN), temperature sensor cushion open circuit
+804917	Seat heating FA (LIN), temperature sensor cushion implausible signal
+804918	Seat heating FA (LIN), temperature sensor backrest short circuit
+804919	Seat heating FA (LIN), temperature sensor backrest open circuit
+80491A	Seat heating FA (LIN), temperature sensor backrest implausible signal
+80491B	Seat heating FA (LIN): overvoltage detected
+80491C	Seat heating FA (LIN): undervoltage detected
+80491D	Seat heating FA (LIN): internal control unit error
+80491E	Seat heating FA (LIN): short circuit to B+ or relay sticking
+80491F	Seat heating FA (LIN): circuit board temperature: measurement defective
+804943	Rear sun blind: open circuit
+804945	Rear sun blind relay: relay stuck
+804947	Rear sun blind, opening line: short circuit to ground or fuse defective
+804948	Rear sun blind, closing line: short circuit to ground or fuse defective
+804949	Rear sun blind, opening line: overload
+80494A	Rear sun blind, closing line: overload
+804950	Tank sensor left: short circuit to ground
+804951	Tank sensor left: short circuit to B+ or open circuit
+804952	Tank sensor left: signal invalid
+804953	Tank sensor right: short circuit to ground
+804954	Tank sensor right: short circuit to B+ or open circuit
+804955	Tank sensor right: signal invalid
+804970	Belt feeder (LIN), driver: undervoltage detected
+804971	Belt feeder (LIN), driver: overvoltage detected
+804972	Belt feeder (LIN), driver: motor defective
+804973	Belt feeder (LIN), driver: force limitation deactivated
+804974	Belt feeder (LIN), driver: EEPROM error
+804980	Belt feeder (LIN), passenger: undervoltage detected
+804981	Belt feeder (LIN), passenger: overvoltage detected
+804982	Belt feeder (LIN), passenger: motor defective
+804983	Belt feeder (LIN), passenger: force limitation deactivated
+804984	Belt feeder (LIN), passenger: EEPROM error
+804988	Belt feeder (LIN), passenger: Hall sensor defective
+804989	Belt feeder (LIN), driver: Hall sensor defective
+80498A	Belt feeder (LIN), passenger: end position switch defective
+80498B	Belt feeder (LIN), driver: end position switch defective
+8049A0	Switch block seat extensions driver: internal error
+8049A1	Switch block seat extensions driver: button stuck
+8049A4	Switch block seat extensions passenger: internal error
+8049A5	Switch block seat extensions passenger: button stuck
 D9040A	FA-CAN Control Module Bus OFF
 D9050A	ZSG-CAN Control Module Bus OFF
-D90BFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
-D90C00	LIN Master A: Kurzschluss
-D90C02	LIN Master A: Kommunikation gestort
-D90C03	LIN Master B: Kurzschluss
-D90C05	LIN Master B: Kommunikation gestort
-D90C06	LIN Master C: Kurzschluss
-D90C08	LIN Master C: Kommunikation gestort
-D90C09	LIN Master D: Kurzschluss
-D90C0B	LIN Master D: Kommunikation gestort
-D90C0C	LIN Master E: Kurzschluss
-D90C0E	LIN Master E: Kommunikation gestort
-D90C0F	LIN Master F: Kurzschluss
-D90C11	LIN Master F: Kommunikation gestort
-D90C12	LIN Master G: Kurzschluss
-D90C14	LIN Master G: Kommunikation gestort
-D90C15	LIN Master H: Kurzschluss
+D90BFF	Dummy fault memory entry in network error area for test purposes only
+D90C00	LIN master A: short circuit
+D90C02	LIN master A: communication faulty
+D90C03	LIN master B: short circuit
+D90C05	LIN master B: communication faulty
+D90C06	LIN master C: short circuit
+D90C08	LIN master C: communication faulty
+D90C09	LIN master D: short circuit
+D90C0B	LIN master D: communication faulty
+D90C0C	LIN master E: short circuit
+D90C0E	LIN master E: communication faulty
+D90C0F	LIN master F: short circuit
+D90C11	LIN master F: communication faulty
+D90C12	LIN master G: short circuit
+D90C14	LIN master G: communication faulty
+D90C15	LIN master H: short circuit
 D90C17	LIN Master H: Frame Error
-D90C18	LIN Master I: Kurzschluss
-D90C1A	LIN Master I: Kommunikation gestort
-D90C1B	LIN Master J: Kurzschluss
-D90C1D	LIN Master J: Kommunikation gestort
-D90D00	Sender-Empfanger Funk (1. FBD II) (LIN): Falsche Variante verbaut
-D90D01	Sender-Empfanger Funk (1. FBD II) (LIN): Fehlender LIN-Slave
-D90D06	Bedieneinheit Schaltzentrum Tur (SZT), (LIN): falsche Variante verbaut
-D90D07	Bedieneinheit Schaltzentrum Tur (SZT), (LIN): Fehlender LIN-Slave
-D90D0A	Aussenspiegel links (LIN): Fehlender LIN-Slave
-D90D0B	Aussenspiegel links (LIN): nicht erwarteter LIN-Slave
-D90D0D	Aussenspiegel rechts (LIN): Fehlender LIN-Slave
-D90D0F	Aussenspiegel rechts (LIN): nicht erwarteter LIN-Slave
-D90D11	SMO: Fehlender LIN-Slave
-D90D12	SMO: nicht erwarteter LIN-Slave
-D90D16	Bedieneinheit Licht (BEL), (LIN): falsche Variante verbaut
-D90D17	Bedieneinheit Licht (BEL), (LIN): Fehlender LIN-Slave
-D90D19	Bedieneinheit Fahrerassistenzsysteme (LIN): Falsche Variante verbaut
-D90D1A	Bedieneinheit Fahrerassistenzsysteme (LIN): Fehlender LIN-Slave
-D90D1B	Bedieneinheit Fahrerassistenzsysteme (LIN): Nicht erwarteter LIN-Slave
-D90D20	Frontwischer (LIN): Fehlender LIN-Slave
-D90D21	Frontwischer (LIN): Nicht erwarteter LIN-Slave
-D90D25	Innenspiegel: Falsche Variante verbaut
-D90D26	Innenspiegel: Fehlender LIN-Slave
-D90D27	Innenspiegel: Nicht erwarteter LIN-Slave
-D90D28	RLS (LIN-Slave): falsche Variante verbaut
-D90D29	RLS (LIN-Slave): Fehlender LIN-Slave
-D90D2A	RLS (LIN-Slave): Nicht erwarteter LIN-Slave
-D90D2B	UGDO: Falsche Variante verbaut
-D90D2C	UGDO: Fehlender LIN-Slave
-D90D2D	UGDO: Nicht erwarteter LIN-Slave
-D90D2E	Treiber-Modul Scheinwerfer (TMS) links: Falsche Variante verbaut
-D90D2F	Treiber-Modul Scheinwerfer (TMS) links: Fehlender LIN-Slave
-D90D30	Treiber-Modul Scheinwerfer (TMS) links: nicht erwarteter LIN-Slave
-D90D31	Treiber-Modul Scheinwerfer (TMS) rechts: Falsche Variante verbaut
-D90D32	Treiber-Modul Scheinwerfer (TMS) rechts: Fehlender LIN-Slave
-D90D33	Treiber-Modul Scheinwerfer (TMS) rechts: nicht erwarteter LIN-Slave
-D90D37	Innenlichteinheit (ILE): Falsche Variante verbaut
-D90D38	Innenlichteinheit (ILE): Fehlender LIN-Slave
-D90D39	Innenlichteinheit (ILE): Nicht erwarteter LIN-Slave
-D90D3B	Sitzheizung FA (LIN): Fehlender LIN-Slave
-D90D3C	Sitzheizung FA (LIN): Nicht erwarteter LIN-Slave
-D90D3E	Sitzheizung BF (LIN): Fehlender LIN-Slave
-D90D3F	Sitzheizung BF (LIN): Nicht erwarteter LIN-Slave
-D90D41	Sitzheizung FA hinten (LIN): Fehlender LIN-Slave
-D90D42	Sitzheizung FA hinten (LIN): Nicht erwarteter LIN-Slave
-D90D44	Sitzheizung BF hinten (LIN): Fehlender LIN-Slave
-D90D45	Sitzheizung BF hinten (LIN): Nicht erwarteter LIN-Slave
-D90D47	Sitzheizung Schalter Mittelkonsole hinten links (LIN): Fehlender LIN-Slave
-D90D48	Sitzheizung Schalter Mittelkonsole hinten links (LIN): Nicht erwarteter LIN-Slave
-D90D4A	Sitzheizung Schalter Mittelkonsole hinten rechts (LIN): Fehlender LIN-Slave
-D90D4B	Sitzheizung Schalter Mittelkonsole hinten rechts (LIN): Nicht erwarteter LIN-Slave
-D90D4D	Gurtzubringer (LIN), FA: Fehlender LIN-Slave
-D90D4E	Gurtzubringer (LIN), FA: Nicht erwarteter LIN-Slave
-D90D50	Gurtzubringer (LIN), BF: Fehlender LIN-Slave
-D90D51	Gurtzubringer (LIN), BF: Nicht erwarteter LIN-Slave
-D90D63	Innenlichteinheit 3 (ILE3): Falsche Variante verbaut
-D90D64	Innenlichteinheit 3 (ILE3): Fehlender LIN-Slave
-D90D65	Innenlichteinheit 3 (ILE3): Nicht erwarteter LIN-Slave
-D90D71	Schalterblock Sitz Extensions Fahrer: Fehlender LIN-Slave
-D90D72	Schalterblock Sitz Extensions Fahrer: Nicht erwarteter LIN-Slave
-D90D77	Schalterblock Sitz Extensions Beifahrer: Fehlender LIN-Slave
-D90D78	Schalterblock Sitz Extensions Beifahrer: Nicht erwarteter LIN-Slave
-D91495	CAN-Botschaft, Objektdaten stufenloser Fernlicht-Assistent (OBJDT_GMAB_ASST): Timeout
-D91497	CAN-Botschaft, Status Precrash Master (ST_PCSH_MST): Timeout
-D914A5	CAN-Botschaft, Drehmoment Kurbelwelle 1 (TORQ_CRSH_1): Timeout
-D91573	CAN-Botschaft, Status Stabilisierung DSC (ST_STAB_DSC): Timeout
-D91599	CAN-Botschaft, Langsbeschleunigung Schwerpunkt (ACLNX_MASSCNTR): Timeout
-D9159B	CAN-Botschaft, Steuerung Crash (CTR_CR): Timeout
-D9159F	CAN-Botschaft, Giergeschwindigkeit Fahrzeug (VYAW_VEH): Timeout
-D915A1	CAN-Botschaft, Geschwindigkeit Fahrzeug (V_VEH): Timeout
-D915B9	CAN-Botschaft, Warmemanagement Motorsteuerung (HT_MGT_ENG_CTR): Timeout
-D915D0	CAN-Botschaft, Absicherung Antriebsstrang (SAFG_PT): Timeout
-D9161E	CAN-Botschaft, Status Night-Vision (STAT_NIVI): Timeout
-D91654	CAN-Botschaft, Ist Drehzahl Rad ungesichert (AVL_RPM_WHL_UPRT): Timeout
-D91681	CAN-Botschaft, Bordnetz Spannungswert (BN_UVL): Timeout
-D91692	CAN-Botschaft, Steuerung Fernlicht-Assistent (CTR_MAB_ASST): Timeout
-D91697	CAN-Botschaft, Status Gurt Kontakt Sitzbelegung (ST_BLT_CT_SOCCU): Timeout
-D916C3	CAN-Botschaft, Status Notruf (ST_ECAL): Timeout
-D916CA	CAN-Botschaft, Aussentemperatur (A_TEMP): Timeout
-D916E4	CAN-Botschaft, Status Anhanger (STAT_ANHAENGER): Timeout
-D916ED	CAN-Botschaft, Status Fahrzeugstillstand (ST_VHSS): Timeout
-D916F8	CAN-Botschaft, Uhrzeit-Datum (UHRZEIT_DATUM): Timeout
-D91701	CAN-Botschaft, Ist Lenkwinkel Fahrer (AVL_STEA_DV): Timeout
-D91702	CAN-Botschaft, Lenkwinkel Vorderachse Effektiv (STEA_FTAX_EFFV): Timeout
-D9170B	CAN-Botschaft, Status Motor Start Auto (STAT_ENG_STA_AUTO): Timeout
-D9171C	CAN-Botschaft, Anzeige Fahrerassistenzsystem (DISP_DRASY): Timeout
-D91727	CAN-Botschaft, Status Spurverlassenswarnsystem (ST_TLC): Timeout
-D91728	CAN-Botschaft, Relativzeit (RELATIVZEIT): Timeout
-D91730	CAN-Botschaft, Kilometerstand-Reichweite (KILOMETERSTAND): Timeout
-D9173B	CAN-Botschaft, Anzeige LDM 2 (DISP_LDM_2): Timeout
-D91742	CAN-Botschaft, Status Cabrio Dach (ST_CABRF): Timeout oder CRC-Fehler
-D9174A	CAN-Botschaft, Navigation GPS 1 (NAV_GPS1): Timeout
-D9174C	CAN-Botschaft, Navigation GPS 2 (NAV_GPS2): Timeout
-D9174E	CAN-Botschaft, Navigation System Information (NAV_SYS_INF): Timeout
-D91793	CAN-Botschaft, LCD Helligkeit Regelung (LCD_BRIG_CLCTR): Timeout
-D917A0	CAN-Botschaft, Fahrzeugzustand (FZZSTD): Timeout
-D917A7	CAN-Botschaft, Konfiguration Schalter Fahrdynamik (SU_SW_DRDY): Timeout
-D917B3	CAN-Botschaft, Powermanagement Verbrauchersteuerung (POWERMGMT_CTR_COS): Timeout
-D917F9	CAN-Botschaft, Daten Antriebsstrang 2 (DT_PT_2): Timeout
-D91837	CAN-Botschaft, Status Kamera Kalibrierung (ST_CAM_CAL): Timeout
-D91C86	CAN-Botschaft, Status Funktionssicherheit (ST_FSFY): Timeout
-D91C89	CAN-Botschaft, Status Uberwachung Funktionssicherheit (ST_MONI_FSFY ): Timeout
-D91C93	CAN-Botschaft, IPC Gateway (IPC_GW): Timeout
-D91CE4	CAN-Botschaft, Hohenstand Fahrzeug gefiltert (HGLV_VEH_FILT): Timeout
-D91D8A	CAN-Botschaft, Steuerung Vibration Lenkrad (CTR_VIB_STW): Timeout
-D91DE0	CAN-Botschaft, Status Licht Aussen Frontelektronik_1 Links (ST_LP_EX_FE_1_LH): Timeout
-D91DE6	CAN-Botschaft, Status Licht Aussen Frontelektronik_1 Rechts (ST_LP_EX_FE_1_RH): Timeout
-D91DFB	CAN-Botschaft, Status Licht Aussen Frontelektronik_2 Links (ST_LP_EX_FE_2_LH): Timeout
-D91DFD	CAN-Botschaft, Status Licht Aussen Frontelektronik_2 Rechts (ST_LP_EX_FE_2_RH): Timeout
-D91E2A	CAN-Botschaft, Status BFS (STAT_BFS): Timeout
-D91E31	CAN-Botschaft, Status Gentleman FAS (STAT_GENT_FAS): Timeout
-D91E32	CAN-Botschaft, Status FAS (STAT_FAS): Timeout
-D91E42	CAN-Botschaft, Status Klima Front (STAT_KLIMA_FRONT): Timeout
-D91E46	CAN-Botschaft, Status Klima Front Bedienteil (STAT_KLIMA_BEDIENTEIL): Timeout
-D91EA3	CAN-Botschaft, Steuerung CAS Sicherheitsfahrzeug (CTR_CAS_SFYC): Timeout
-D91EBF	CAN-Botschaft, Steuerung Wasserventile (CTR_HVEH): Timeout
-D91EDA	CAN-Botschaft, Status Heckklappenlift (STAT_HKL): Timeout
-D91EF0	CAN-Botschaft, Status Klima Standfunktionen (STAT_KLIMA_STAND): Timeout
-D91F0B	Flexray-Botschaft, Status Motor Start Auto (STAT_ENG_STA_AUTO): Timeout
-D91F44	CAN-Botschaft, Steuerung Cabrio Dach (CTR_CABRF): Timeout
-D91F69	CAN-Botschaft, Status Reifen (ST_TYR): Timeout
-D91F85	CAN-Botschaft, Steuerung Anzeige Warnung Fahrspurwechsel (CTR_DISP_WARN_LNCH): Timeout
-D91FF9	Flexray-Botschaft, Daten Antriebsstrang 2 (DT_PT_2): Timeout
-D9201E	CAN-Botschaft, Status Powermanagement Gateway (ST_PWMG_GW): Timeout
-D94001	CAN-Botschaft, Daten Antriebsstrang 2 (DT_PT_2): CRC-Fehler oder Alive
-D94002	CAN-Botschaft, Drehmoment Kurbelwelle 1 (TORQ_CRSH_1): CRC-Fehler oder Alive
-D94005	CAN-Botschaft, Status Funktionssicherheit (ST_FSFY): CRC-Fehler oder Alive
-D94006	CAN-Botschaft, Status Motor Start Auto (STAT_ENG_STA_AUTO): CRC-Fehler oder Alive
-D94007	CAN-Botschaft, Status Stabilisierung DSC (ST_STAB_DSC): CRC-Fehler oder Alive
-D94010	CAN-Botschaft, Absicherung Antriebsstrang (SAFG_PT): CRC-Fehler oder Alive
-D94013	CAN-Botschaft, Steuerung CAS Sicherheitsfahrzeug (CTR_CAS_SFYC): CRC-Fehler oder Alive
-D94014	CAN-Botschaft, Steuerung Vibration Lenkrad (CTR_VIB_STW): CRC-Fehler oder Alive
-D94015	CAN-Botschaft, Geschwindigkeit Fahrzeug (V_VEH): CRC-Fehler oder Alive
-D94016	CAN-Botschaft, Hohenstand Fahrzeug gefiltert (HGLV_VEH_FILT): CRC-Fehler oder Alive
-D94025	CAN-Botschaft, Status Precrash Master (ST_PCSH_MST): CRC-Fehler
-FFFFFF	unbekannter Fehlerort
+D90C18	LIN master I: short circuit
+D90C1A	LIN master I: communication faulty
+D90C1B	LIN master J: short circuit
+D90C1D	LIN master J: communication faulty
+D90D00	Radio transmitter-receiver (1. FBD II) (LIN): wrong variant installed
+D90D01	Radio transmitter-receiver (1. FBD II) (LIN): missing LIN slave
+D90D06	Door switch cluster control panel (SZT), (LIN): wrong variant installed
+D90D07	Door switch cluster control panel (SZT), (LIN): missing LIN slave
+D90D0A	Outside mirror left (LIN): missing LIN slave
+D90D0B	Outside mirror left (LIN): unexpected LIN slave
+D90D0D	Outside mirror right (LIN): missing LIN slave
+D90D0F	Outside mirror right (LIN): unexpected LIN slave
+D90D11	SMO: missing LIN slave
+D90D12	SMO: unexpected LIN slave
+D90D16	Light control panel (BEL), (LIN): wrong variant installed
+D90D17	Light control panel (BEL), (LIN): missing LIN slave
+D90D19	Driver assistance systems control panel (LIN): wrong variant installed
+D90D1A	Driver assistance systems control panel (LIN): missing LIN slave
+D90D1B	Driver assistance systems control panel (LIN): unexpected LIN slave
+D90D20	Front wiper (LIN): missing LIN slave
+D90D21	Front wiper (LIN): unexpected LIN slave
+D90D25	Interior mirror: wrong variant installed
+D90D26	Interior mirror: missing LIN slave
+D90D27	Interior mirror: unexpected LIN slave
+D90D28	RLS (LIN slave): wrong variant installed
+D90D29	RLS (LIN slave): missing LIN slave
+D90D2A	RLS (LIN slave): unexpected LIN slave
+D90D2B	UGDO: wrong variant installed
+D90D2C	UGDO: missing LIN slave
+D90D2D	UGDO: unexpected LIN slave
+D90D2E	Headlight driver module (TMS) left: wrong variant installed
+D90D2F	Headlight driver module (TMS) left: missing LIN slave
+D90D30	Headlight driver module (TMS) left: unexpected LIN slave
+D90D31	Headlight driver module (TMS) right: wrong variant installed
+D90D32	Headlight driver module (TMS) right: missing LIN slave
+D90D33	Headlight driver module (TMS) right: unexpected LIN slave
+D90D37	Interior light unit (ILE): wrong variant installed
+D90D38	Interior light unit (ILE): missing LIN slave
+D90D39	Interior light unit (ILE): unexpected LIN slave
+D90D3B	Seat heating FA (LIN): missing LIN slave
+D90D3C	Seat heating FA (LIN): unexpected LIN slave
+D90D3E	Seat heating BF (LIN): missing LIN slave
+D90D3F	Seat heating BF (LIN): unexpected LIN slave
+D90D41	Seat heating FA rear (LIN): missing LIN slave
+D90D42	Seat heating FA rear (LIN): unexpected LIN slave
+D90D44	Seat heating BF rear (LIN): missing LIN slave
+D90D45	Seat heating BF rear (LIN): unexpected LIN slave
+D90D47	Seat heating switch center console rear left (LIN): missing LIN slave
+D90D48	Seat heating switch center console rear left (LIN): unexpected LIN slave
+D90D4A	Seat heating switch center console rear right (LIN): missing LIN slave
+D90D4B	Seat heating switch center console rear right (LIN): unexpected LIN slave
+D90D4D	Belt feeder (LIN), driver: missing LIN slave
+D90D4E	Belt feeder (LIN), driver: unexpected LIN slave
+D90D50	Belt feeder (LIN), passenger: missing LIN slave
+D90D51	Belt feeder (LIN), passenger: unexpected LIN slave
+D90D63	Interior light unit 3 (ILE3): wrong variant installed
+D90D64	Interior light unit 3 (ILE3): missing LIN slave
+D90D65	Interior light unit 3 (ILE3): unexpected LIN slave
+D90D71	Switch block seat extensions driver: missing LIN slave
+D90D72	Switch block seat extensions driver: unexpected LIN slave
+D90D77	Switch block seat extensions passenger: missing LIN slave
+D90D78	Switch block seat extensions passenger: unexpected LIN slave
+D91495	CAN message, object data variable high beam assistant (OBJDT_GMAB_ASST): timeout
+D91497	CAN message, status Precrash master (ST_PCSH_MST): timeout
+D914A5	CAN message, torque crankshaft 1 (TORQ_CRSH_1): timeout
+D91573	CAN message, status stabilization DSC (ST_STAB_DSC): timeout
+D91599	CAN message, longitudinal acceleration center of gravity (ACLNX_MASSCNTR): timeout
+D9159B	CAN message, crash control (CTR_CR): timeout
+D9159F	CAN message, vehicle yaw rate (VYAW_VEH): timeout
+D915A1	CAN message, vehicle speed (V_VEH): timeout
+D915B9	CAN message, heat management engine control (HT_MGT_ENG_CTR): timeout
+D915D0	CAN message, drivetrain safeguarding (SAFG_PT): timeout
+D9161E	CAN message, status Night Vision (STAT_NIVI): timeout
+D91654	CAN message, actual wheel speed unprotected (AVL_RPM_WHL_UPRT): timeout
+D91681	CAN message, vehicle electrical system voltage value (BN_UVL): timeout
+D91692	CAN message, control high beam assistant (CTR_MAB_ASST): timeout
+D91697	CAN message, status belt contact seat occupancy (ST_BLT_CT_SOCCU): timeout
+D916C3	CAN message, status emergency call (ST_ECAL): timeout
+D916CA	CAN message, outside temperature (A_TEMP): timeout
+D916E4	CAN message, status trailer (STAT_ANHAENGER): timeout
+D916ED	CAN message, status vehicle standstill (ST_VHSS): timeout
+D916F8	CAN message, time-date (UHRZEIT_DATUM): timeout
+D91701	CAN message, actual steering angle driver (AVL_STEA_DV): timeout
+D91702	CAN message, steering angle front axle effective (STEA_FTAX_EFFV): timeout
+D9170B	CAN message, status engine start auto (STAT_ENG_STA_AUTO): timeout
+D9171C	CAN message, display driver assistance system (DISP_DRASY): timeout
+D91727	CAN message, status lane departure warning system (ST_TLC): timeout
+D91728	CAN message, relative time (RELATIVZEIT): timeout
+D91730	CAN message, mileage-range (KILOMETERSTAND): timeout
+D9173B	CAN message, display LDM 2 (DISP_LDM_2): timeout
+D91742	CAN message, status convertible roof (ST_CABRF): timeout or CRC error
+D9174A	CAN message, navigation GPS 1 (NAV_GPS1): timeout
+D9174C	CAN message, navigation GPS 2 (NAV_GPS2): timeout
+D9174E	CAN message, navigation system information (NAV_SYS_INF): timeout
+D91793	CAN message, LCD brightness control (LCD_BRIG_CLCTR): timeout
+D917A0	CAN message, vehicle condition (FZZSTD): timeout
+D917A7	CAN message, configuration driving dynamics switch (SU_SW_DRDY): timeout
+D917B3	CAN message, power management consumer control (POWERMGMT_CTR_COS): timeout
+D917F9	CAN message, data drivetrain 2 (DT_PT_2): timeout
+D91837	CAN message, status camera calibration (ST_CAM_CAL): timeout
+D91C86	CAN message, status functional safety (ST_FSFY): timeout
+D91C89	CAN message, status monitoring functional safety (ST_MONI_FSFY ): timeout
+D91C93	CAN message, IPC gateway (IPC_GW): timeout
+D91CE4	CAN message, vehicle ride height filtered (HGLV_VEH_FILT): timeout
+D91D8A	CAN message, control steering wheel vibration (CTR_VIB_STW): timeout
+D91DE0	CAN message, status exterior light Frontelektronik_1 left (ST_LP_EX_FE_1_LH): timeout
+D91DE6	CAN message, status exterior light Frontelektronik_1 right (ST_LP_EX_FE_1_RH): timeout
+D91DFB	CAN message, status exterior light Frontelektronik_2 left (ST_LP_EX_FE_2_LH): timeout
+D91DFD	CAN message, status exterior light Frontelektronik_2 right (ST_LP_EX_FE_2_RH): timeout
+D91E2A	CAN message, status BFS (STAT_BFS): timeout
+D91E31	CAN message, status Gentleman FAS (STAT_GENT_FAS): timeout
+D91E32	CAN message, status FAS (STAT_FAS): timeout
+D91E42	CAN message, status air conditioning front (STAT_KLIMA_FRONT): timeout
+D91E46	CAN message, status air conditioning front control panel (STAT_KLIMA_BEDIENTEIL): timeout
+D91EA3	CAN message, control CAS security vehicle (CTR_CAS_SFYC): timeout
+D91EBF	CAN message, control water valves (CTR_HVEH): timeout
+D91EDA	CAN message, status tailgate lift (STAT_HKL): timeout
+D91EF0	CAN message, status air conditioning stationary functions (STAT_KLIMA_STAND): timeout
+D91F0B	FlexRay message, status engine start auto (STAT_ENG_STA_AUTO): timeout
+D91F44	CAN message, control convertible roof (CTR_CABRF): timeout
+D91F69	CAN message, status tires (ST_TYR): timeout
+D91F85	CAN message, control display lane change warning (CTR_DISP_WARN_LNCH): timeout
+D91FF9	FlexRay message, drivetrain data 2 (DT_PT_2): timeout
+D9201E	CAN message, status power management gateway (ST_PWMG_GW): timeout
+D94001	CAN message, data drivetrain 2 (DT_PT_2): CRC error or alive
+D94002	CAN message, torque crankshaft 1 (TORQ_CRSH_1): CRC error or alive
+D94005	CAN message, status functional safety (ST_FSFY): CRC error or alive
+D94006	CAN message, status engine start auto (STAT_ENG_STA_AUTO): CRC error or alive
+D94007	CAN message, status stabilization DSC (ST_STAB_DSC): CRC error or alive
+D94010	CAN message, drivetrain safeguarding (SAFG_PT): CRC error or alive
+D94013	CAN message, control CAS security vehicle (CTR_CAS_SFYC): CRC error or alive
+D94014	CAN message, control steering wheel vibration (CTR_VIB_STW): CRC error or alive
+D94015	CAN message, vehicle speed (V_VEH): CRC error or alive
+D94016	CAN message, vehicle ride height filtered (HGLV_VEH_FILT): CRC error or alive
+D94025	CAN message, status Precrash master (ST_PCSH_MST): CRC error
+FFFFFF	unknown fault location

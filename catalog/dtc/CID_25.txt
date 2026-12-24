@@ -1,40 +1,40 @@
-027300	Energiesparmode aktiv
-02FF73	Test-DTC Appl fur Diagnosemaster
-800300	Hardwarefehler: TCON Ausfall
-800301	Hardwarefehler: TFT Ausfall
-800302	Hardwarefehler: Interne Spannungsversorgung defekt
-800303	Hardware Fehler: LED-Kette Defekt
-800304	Hardware Fehler: Spannungsversorgung der Hintergrundbeleuchtung defekt
-800305	Hardware Fehler: Spannungsversorgung von 3,3V defekt
-800306	Hardwarefehler: Temperatursensor TCON defekt
-800307	Hardwarefehler: Temperatursensor fur Hintergrundbeleuchtung defekt
-800308	Hardwarefehler: Temperatursensor fur PCB defekt
-800309	Abschaltung Hintergrundbeleuchtung wegen Ubertemperatur
-80030B	Hardware Fehler: Bordnetzspannungsmesspfad ist defekt.
-800331	Ubertemperatur an PCB erkannt
-800332	Ubertemperatur TCON erkannt
-800333	Ubertemperatur an der Hintergrundbeleuchtung erkannt
-800334	PWM Reduktion auf Grund Ubertemperatur
-80034A	Codierung: Steuergerat nicht codiert
-80034B	Codierung: Fehler bei Codierung aufgetreten
-80034C	Codierung: Signatur fur Daten ungultig
-80034D	Codierung: Codierung passt nicht zum Fahrzeug
-800351	Videoverbindung: V-SYNC fehlt
-800352	Videoverbindung: LVDS-Lock fehlt
-800355	Videoverbindung: Anzahl der Zeilen nicht in Ordnung
-800370	Unterspannung erkannt
-800371	Uberspannung erkannt
+027300	Energy saving mode active
+02FF73	Test DTC Appl for diagnosis master
+800300	Hardware error: TCON failure
+800301	Hardware error: TFT failure
+800302	Hardware error: internal power supply defective
+800303	Hardware error: LED chain defective
+800304	Hardware error: power supply of backlighting defective
+800305	Hardware error: power supply of 3,3V defective
+800306	Hardware error: temperature sensor TCON defective
+800307	Hardware error: temperature sensor for backlighting defective
+800308	Hardware error: temperature sensor for PCB defective
+800309	Backlighting shutdown due to overtemperature
+80030B	Hardware error: vehicle electrical system voltage measurement path is defective.
+800331	Overtemperature at PCB detected
+800332	Overtemperature TCON detected
+800333	Overtemperature at backlighting detected
+800334	PWM reduction due to overtemperature
+80034A	Coding: control unit not coded
+80034B	Coding: error occurred during coding
+80034C	Coding: signature for data invalid
+80034D	Coding: coding does not match the vehicle
+800351	Video connection: V-SYNC missing
+800352	Video connection: LVDS lock missing
+800355	Video connection: number of lines not OK
+800370	Undervoltage detected
+800371	Overvoltage detected
 E5C40B	K-CAN Bus
 E5C414	K-CAN Control Module Bus OFF
-E5CBFF	Test-DTC Com fur Diagnosemaster
-E5D402	Botschaft (0x328, Relativzeit): Ausfall
-E5D415	Botschaft (0x2CE, CTR_Monitor): Ausfall
-E5D416	Botschaft (0x3A0, Fahrzeugzustand): Ausfall
-E5D417	Botschaft (0x202,DIMMUNG): Ausfall
-E5D418	Botschaft (0x12F, KLEMME): Ausfall
-E5D420	Botschaft (0x393, LCD_BRIG_CLCTR): Ausfall
-E5EC02	Signal (0x202) ungultig empfangen: CTR_ILUM_SW
-E5EC03	Signal (0x393) ungultig empfangen: DSTN_LCD_LUM
-E5EC04	Signal (0x393) ungultig empfangen: DMPNG_LCD_LUM
-E5EC05	Signal (0x12F) ungultig empfangen: ST_KL
-FFFFFF	unbekannter Fehlerort
+E5CBFF	Test DTC Com for diagnosis master
+E5D402	Message (0x328, relative time): failure
+E5D415	Message (0x2CE, CTR_Monitor): failure
+E5D416	Message (0x3A0, vehicle status): failure
+E5D417	Message (0x202,DIMMUNG): failure
+E5D418	Message (0x12F, KLEMME): failure
+E5D420	Message (0x393, LCD_BRIG_CLCTR): failure
+E5EC02	Signal (0x202) received invalid: CTR_ILUM_SW
+E5EC03	Signal (0x393) received invalid: DSTN_LCD_LUM
+E5EC04	Signal (0x393) received invalid: DMPNG_LCD_LUM
+E5EC05	Signal (0x12F) received invalid: ST_KL
+FFFFFF	unknown fault location

@@ -2,7 +2,7 @@
 0052D0	incremental encoder DIR - wire
 0052D1	incremental encoder supply
 0052D2	incremental encoder IMP - wire
-0052D4	incremental encoder not plausibel
+0052D4	incremental encoder not plausible
 005398	checksum error programming code
 005399	checksum error EEPROM
 00539A	Watchdog failed function
@@ -17,18 +17,18 @@
 0053FF	Kl15 Plausibility
 005460	engine current measurement Plausibility
 005461	Error actuator control
-005462	Error actuator or increased power requirements fpr clutch
+005462	Error actuator or increased power requirement for clutch
 005463	Break mechanics
 0054C4	calibration defective
 0054C5	engine current measurement Offset current measurement
 0054C6	Oil abrasion
-0054C7	Model - incremental encoder not plausibel
+0054C7	Model - incremental encoder not plausible
 0054C8	Class resistance at actuator
 0054C9	Temperature sensor at actuator
 0055C0	all-wheel deactivation. Abort VGSG-all-wheel-dry-running-operation-control because of wrong CAN-Signals.
 0055C1	ALLRADVERLUST
 0055C2	all-wheel deactivation. No DXC index moment requirement.
-0055C3	VGSG-all-wheel-Notlaufregelung activated. No DXC index moment requirement.
+0055C3	VGSG all-wheel emergency control activated. No DXC torque setpoint specification.
 0055C4	CAN_MESSAGE_SOLL_MOM_ANF, BB
 0055C5	CAN_MESSAGE_TORQUE_3, AA
 0055C6	CAN_MESSAGE_GESCHWINDIGKEIT_RAD, CE

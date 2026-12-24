@@ -1,59 +1,59 @@
-009C48	Motor Frischluft/Umluft links
-009C49	Motor Frischluft/Umluft rechts
-009C4A	Motor Entfrostung
-009C4B	Motor Beluftung links
-009C4C	Motor Beluftung rechts
-009C4D	Motor Kaltluft
-009C4E	Motor Fussraum links
-009C4F	Motor Fussraum rechts
-009C50	Motor Beluftung Fond
-009C53	PTC-Zuheizer
+009C48	Motor fresh air/recirculated air left
+009C49	Motor fresh air/recirculated air right
+009C4A	Motor defrosting
+009C4B	Motor ventilation left
+009C4C	Motor ventilation right
+009C4D	Motor cold air
+009C4E	Motor footwell left
+009C4F	Motor footwell right
+009C50	Motor ventilation rear
+009C53	PTC auxiliary heater
 009C54	AUC-Sensor
-009C55	Beschlagsensor
-009C56	Standheiz-LED
-009C57	Geblaese-Endstufe
-009C58	Poti links
-009C59	Poti rechts
-009C5A	Poti mitte
-009C5B	Innentemperaturfuhler
-009C5C	Verdampfertemperaturfuhler
-009C5D	Monitor Drucksensor-Versorgung
-009C5E	Drucksensor
-009C60	Fuhler Warmetauscher rechts
-009C65	Stromsense Treiberversorgung
-009C66	Stromsense f. OL-Versorgung
-009C67	Fuhler Warmetauscher links
-009C68	Beluftungstemperaturfuhler
-009C69	Schichtung Fondpoti
-009C6A	Solarsensor links
-009C6B	Solarsensor rechts
-009C6C	Monitor AUC-Versorgung
-009C6D	Monitor Sonnensensor-Versorgung
-009C6E	Monitor Fondpotiversorgung
-009C6F	Monitor Beschlagsensor Versorgung
-009C77	Zusatzwasserpumpe
-009C78	Spritzdusenheizung
-009C79	Wasserventil links
-009C7A	Wasserventil rechts
-009C7B	Innenfuehlergeblaese
-009C7C	KMV-Sperrventil
-009C7E	Heckscheibenheizung
-009C7F	Checksumme EEPROM
-009CA7	Energiesparmode aktiv
-00E704	K-Can physikalischer Busfehler
-00E705	K-CAN Bus High Leitungsfehler
-00E706	LIN-Busfehler
+009C55	Condensation sensor
+009C56	Auxiliary heating LED
+009C57	Blower output stage
+009C58	Potentiometer left
+009C59	Potentiometer right
+009C5A	Potentiometer center
+009C5B	Interior temperature sensor
+009C5C	Evaporator temperature sensor
+009C5D	Monitor pressure sensor supply
+009C5E	Pressure sensor
+009C60	Heat exchanger sensor right
+009C65	Current sense driver supply
+009C66	Current sense for OL supply
+009C67	Heat exchanger sensor left
+009C68	Ventilation temperature sensor
+009C69	Stratification rear potentiometer
+009C6A	Solar sensor left
+009C6B	Solar sensor right
+009C6C	Monitor AUC supply
+009C6D	Monitor sun sensor supply
+009C6E	Monitor rear potentiometer supply
+009C6F	Monitor misting sensor supply
+009C77	Auxiliary water pump
+009C78	Washer jet heating
+009C79	Water valve left
+009C7A	Water valve right
+009C7B	Interior sensor blower
+009C7C	KMV shut-off valve
+009C7E	Rear window heating
+009C7F	Checksum EEPROM
+009CA7	Energy saving mode active
+00E704	K-Can physical bus error
+00E705	K-CAN bus high line error
+00E706	LIN bus error
 00E707	CAN-Controller, Bus Off
-00E714	Botschaft(KCAN: Powermanagement Batteriespannung, 3BE)
-00E715	Botschaft(KCAN: Kilometerstand/Reichweite, 330)
-00E716	Botschaft(KCAN: Powermanagement Verbrauchersteuerung, 3B3)
-00E717	Botschaft(KCAN: Relativzeit, 328)
-00E718	Botschaft(KCAN: Warmestrom Motor, 1B6)
-00E719	Botschaft(KCAN: Motordaten, 1D0)
-00E71A	Botschaft(KCAN: Klemmenstatus, 130)
-00E71B	Botschaft(KCAN: Aussentemperatur, 2CA)
-00E71C	Botschaft(KCAN: Geschwindigkeit, 1A0)
-00E71D	Botschaft(KCAN: Status Klima SH/ZH Zusatzwasserpumpe, 2EC)
-00E71E	Botschaft(KCAN: Drehmoment 3, AA)
-00E71F	Botschaft(KCAN: Dimmung, 202)
-00FFFF	unbekannter Fehlerort
+00E714	Message(KCAN: power management battery voltage, 3BE)
+00E715	Message(KCAN: mileage/range, 330)
+00E716	Message(KCAN: power management consumer control, 3B3)
+00E717	Message(KCAN: relative time, 328)
+00E718	Message(KCAN: engine heat flow, 1B6)
+00E719	Message(KCAN: engine data, 1D0)
+00E71A	Message(KCAN: terminal status, 130)
+00E71B	Message(KCAN: outside temperature, 2CA)
+00E71C	Message(KCAN: speed, 1A0)
+00E71D	Message(KCAN: status air conditioning SH/ZH auxiliary water pump, 2EC)
+00E71E	Message(KCAN: torque 3, AA)
+00E71F	Message(KCAN: dimming, 202)
+00FFFF	unknown fault location

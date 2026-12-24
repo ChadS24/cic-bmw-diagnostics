@@ -1,56 +1,56 @@
-020F00	Energiesparmode aktiv
-02FF0F	Dummy-Fehlerspeichereintrag im Komponentenbereich nur fur Testzwecke
-440401	Steuergerat: Interner Fehler Stellermodule uC1/2
-440402	Versorgungsspannung zu niedrig
-440403	Versorgungsspannung zu hoch
-440404	Digitale Klemme 15 und Flexray Klemme 15 nicht plausibel
-440405	Oltemperatursensor links: Kurzschluss nach Masse
-440406	Oltemperatursensor links: Kurzschluss Plus / Leitungsunterbrechung
-440408	Oltemperatursensor rechts: Kurzschluss nach Masse
-440409	Oltemperatursensor rechts: Kurzschluss Plus / Leitungsunterbrechung
-44040B	Versorgung des Lagesensor Stellmotor links: Kurzschluss Masse / Unterspannung
-44040C	Versorgung des Lagesensor Stellmotor links: Kurzschluss Plus
-44040D	Versorgung des Lagesensor Stellmotor rechts: Kurzschluss Masse / Unterspannung
-44040E	Versorgung des Lagesensor Stellmotor rechts: Kurzschluss Plus
-440410	Lagesensor Stellmotor links: Signalverlust
-440411	Lagesensor Stellmotor links: Signalfehler
-440414	Lagesensor Stellmotor rechts: Signalverlust
-440415	Lagesensor Stellmotor rechts: Signalfehler
-440417	Temperatursensor Stellmotor links: Kurzschluss Masse
-440418	Temperatursensor Stellmotor links: Kurzschluss Plus / Leitungsunterbrechung
-44041A	Temperatursensor Stellmotor rechts: Kurzschluss Masse
-44041B	Temperatursensor Stellmotor rechts: Kurzschluss Plus / Leitungsunterbrechung
-44041D	Stellmotor links, Phase U / V / W: Kurzschluss Plus
-44041E	Stellmotor links, Phase U / V / W: Kurzschluss Masse
-44041F	Stellmotor links, Phase U / V / W: Leitungsunterbrechung
-440420	Stellmotor links: Elektrischer Fehler
-440426	Stellmotor rechts, Phase U / V / W: Kurzschluss Plus
-440427	Stellmotor rechts, Phase U / V / W: Kurzschluss Masse
-440428	Stellmotor rechts, Phase U / V / W: Leitungsunterbrechung
-440429	Stellmotor rechts: Elektrischer Fehler
-440433	Olalterung
-440452	Lagesensor Stellmotor links: Daten ungueltig
-440454	Lagesensor Stellmotor rechts: Daten ungueltig
-440456	Programmierbedingungen nicht erfuellt
-440457	Getriebe: Verschleisende erreicht links
-440458	Getriebe: Verschleisende erreicht rechts
-440459	Getriebe: Mechanischer Fehler links
-44045A	Getriebe: Mechanischer Fehler rechts
-440495	Steuergerat: Interner Fehler; Gatewaymodul uC3
-CCC41F	Flexray: Bus Off; Physikalischer Bus Fehler
-CCC420	Flexray: Bus Off; Controller Fehler
-CCC487	Flexray: Bus Off; Startup fehlgeschlagen
-CCCBFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
-CCD404	Botschaft (Soll Quermomentenverteilung Hinterachse, 67.0.2) fehlt, Sender ICM_QL
-CCD405	Botschaft (Soll Quermomentenverteilung Hinterachse, 67.0.2) nicht aktuell, Sender ICM_QL
-CCD406	Botschaft (Soll Quermomentenverteilung Hinterachse, 67.0.2) Prufsumme falsch, Sender ICM_QL
-CCD409	Botschaft (Ist Drehzahl Rad, 46.0.1) fehlt, Sender DSC_Modul
-CCD40B	Botschaft (Klemmen, 116.0.2) fehlt, Sender BDC
-CCD40E	Botschaft (Klemmen, 116.0.2) nicht aktuell, Sender BDC
-CCD40F	Botschaft (Klemmen, 116.0.2) Prufsumme falsch, Sender BDC
-CCD412	Botschaft (Ist Drehzahl Rad, 46.0.1) nicht aktuell, Sender DSC_Modul
-CCD413	Botschaft (Ist Drehzahl Rad, 46.0.1) Prufsumme falsch, Sender DSC_Modul
-CCEC00	Signal (Ist Drehzahl Rad, 46.0.1) ungultig AVL_RPM_WHL_RRH, AVL_RPM_WHL_RLH,QU_AVL_RPM_WHL_RRH,QU_AVL_RPM_WHL_RLH,Sender DSC_Modul
-CCEC01	Signal (Soll Quermomentenverteilung Hinterachse, 67.0.2)ungultig TAR_LTRQD_BAX, QU_TAR_LTRQD_BAX, Sender ICM_QL
-CCEC02	Signal (Klemmen, 46.0.1) ungultig ST_VEH_CON, Sender BDC
-FFFFFF	unbekannter Fehlerort
+020F00	Energy saving mode active
+02FF0F	Dummy fault memory entry in component area for test purposes only
+440401	Control unit: internal error actuator modules uC1/2
+440402	Supply voltage too low
+440403	Supply voltage too high
+440404	Digital terminal 15 and Flexray terminal 15 implausible
+440405	Oil temperature sensor left: short circuit to ground
+440406	Oil temperature sensor left: short circuit to B+ / open circuit
+440408	Oil temperature sensor right: short circuit to ground
+440409	Oil temperature sensor right: short circuit to B+ / open circuit
+44040B	Supply of position sensor servomotor left: short circuit ground / undervoltage
+44040C	Supply of position sensor servomotor left: short circuit B+
+44040D	Supply of position sensor servomotor right: short circuit ground / undervoltage
+44040E	Supply of position sensor servomotor right: short circuit B+
+440410	Position sensor servomotor left: signal loss
+440411	Position sensor servomotor left: signal error
+440414	Position sensor servomotor right: signal loss
+440415	Position sensor servomotor right: signal error
+440417	Temperature sensor servomotor left: short circuit to ground
+440418	Temperature sensor servomotor left: short circuit to B+ / open circuit
+44041A	Temperature sensor servomotor right: short circuit to ground
+44041B	Temperature sensor servomotor right: short circuit to B+ / open circuit
+44041D	Servomotor left, phase U / V / W: short circuit to B+
+44041E	Servomotor left, phase U / V / W: short circuit to ground
+44041F	Servomotor left, phase U / V / W: open circuit
+440420	Servomotor left: electrical error
+440426	Servomotor right, phase U / V / W: short circuit to B+
+440427	Servomotor right, phase U / V / W: short circuit to ground
+440428	Servomotor right, phase U / V / W: open circuit
+440429	Servomotor right: electrical error
+440433	Oil ageing
+440452	Position sensor servomotor left: data invalid
+440454	Position sensor servomotor right: data invalid
+440456	Programming conditions not met
+440457	Transmission: wear limit reached left
+440458	Transmission: wear limit reached right
+440459	Transmission: mechanical fault left
+44045A	Transmission: mechanical fault right
+440495	Control unit: internal error; gateway module uC3
+CCC41F	FlexRay: bus off; physical bus error
+CCC420	FlexRay: bus off; controller error
+CCC487	FlexRay: bus off; startup failed
+CCCBFF	Dummy fault memory entry in network error area for test purposes only
+CCD404	Message (setpoint lateral torque distribution rear axle, 67.0.2) missing, transmitter ICM_QL
+CCD405	Message (setpoint lateral torque distribution rear axle, 67.0.2) not current, transmitter ICM_QL
+CCD406	Message (setpoint lateral torque distribution rear axle, 67.0.2) checksum incorrect, transmitter ICM_QL
+CCD409	Message (actual wheel speed, 46.0.1) missing, transmitter DSC_Modul
+CCD40B	Message (terminals, 116.0.2) missing, transmitter BDC
+CCD40E	Message (terminals, 116.0.2) not current, transmitter BDC
+CCD40F	Message (terminals, 116.0.2) checksum incorrect, transmitter BDC
+CCD412	Message (actual wheel speed, 46.0.1) not current, transmitter DSC_Modul
+CCD413	Message (actual wheel speed, 46.0.1) checksum incorrect, transmitter DSC_Modul
+CCEC00	Signal (actual wheel speed, 46.0.1) invalid AVL_RPM_WHL_RRH, AVL_RPM_WHL_RLH,QU_AVL_RPM_WHL_RRH,QU_AVL_RPM_WHL_RLH,transmitter DSC_Modul
+CCEC01	Signal (setpoint lateral torque distribution rear axle, 67.0.2)invalid TAR_LTRQD_BAX, QU_TAR_LTRQD_BAX, transmitter ICM_QL
+CCEC02	Signal (terminals, 46.0.1) invalid ST_VEH_CON, transmitter BDC
+FFFFFF	unknown fault location

@@ -1,40 +1,40 @@
 P	3	4	5	7
-U	2B	1	0	21.6545	1	0	mV	Wassertemperatur Spannungsrohwert
-U	2C	1	0	1.00392	1	-50.2686	deg C	Kuhlmitteltemperatur
-U	2D	1	0	27.5824	1	0	rpm	mittlere Motordrehzahl
-U	2F	1	0	162.926	1	0	mV	Batteriespannung
-U	32	1	0	0.986972	1	0	km/h	Fahrzeuggeschwindigkeit
-U	36	1	0	1.00392	1	-50.2686	deg C	Ladelufttemperatur nach Ladeluftkuhler
-U	37	1	0	21.6545	1	0	mV	Lufttemperatur Spannungsrohwert
-U	38	1	0	1.00392	1	-50.2686	deg C	Ansauglufttemperatur
-U	39	1	0	21.6545	1	0	mV	Spannungsrohwert des Ladedrucksensors
-U	3A	1	0	9.8461	1	0	hPa	Ladedruckwert
-U	48	1	0	0.787398	1	0	%	linearisierter APP1
-U	49	1	0	0.787398	1	0	%	Linearisierter APP2
-U	50	1	0	6.30159	1	0	mg/Hub	angesaugte Luftmasse pro Zylinder
-U	59	1	0	0.39384	1	0	mg/cyc	Einspritzmenge Sollwert ohne Mengenausgleichs
-U	5B	1	0	1.00392	1	-50.2686	deg C	Kraftstofftemperatur
-U	62	1	0	1	1	0	-	source of activation for electrical power stage of EBAFCD output
-U	6E	1	0	9.8461	1	0	hPa	Atmospharendruck
-U	6F	1	0	21.6545	1	0	mV	Rohspannung ADC-Signal Atmospharendruck
-U	73	1	0	1	1	0	-	Herkunft des letzten Reset ( >0 = Recovery )
-U	7A	1	0	0.787712	1	0	%	Tastverhaltnis zur Endstufenansteuerung
-U	7B	1	0	0.787712	1	0	%	Tastverhaltnis zur Endstufenansteuerung
-U	7C	1	0	1	1	0	-	Gluhanforderung
+U	2B	1	0	21.6545	1	0	mV	Water temperature raw voltage value
+U	2C	1	0	1.00392	1	-50.2686	deg C	Coolant temperature
+U	2D	1	0	27.5824	1	0	rpm	average engine speed
+U	2F	1	0	162.926	1	0	mV	Battery voltage
+U	32	1	0	0.986972	1	0	km/h	Vehicle speed
+U	36	1	0	1.00392	1	-50.2686	deg C	Charge air temperature after intercooler
+U	37	1	0	21.6545	1	0	mV	Air temperature raw voltage value
+U	38	1	0	1.00392	1	-50.2686	deg C	Intake air temperature
+U	39	1	0	21.6545	1	0	mV	Raw voltage of boost pressure sensor
+U	3A	1	0	9.8461	1	0	hPa	Boost pressure value
+U	48	1	0	0.787398	1	0	%	linearized APP1
+U	49	1	0	0.787398	1	0	%	Linearized APP2
+U	50	1	0	6.30159	1	0	mg/Hub	intake air mass per cylinder
+U	59	1	0	0.39384	1	0	mg/cyc	Injection qty setpoint w/o quantity balance
+U	5B	1	0	1.00392	1	-50.2686	deg C	Fuel temperature
+U	62	1	0	1	1	0	-	activation source, power stage of EBAFCD output
+U	6E	1	0	9.8461	1	0	hPa	Atmospheric pressure
+U	6F	1	0	21.6545	1	0	mV	Raw voltage ADC signal atmospheric pressure
+U	73	1	0	1	1	0	-	Origin of last reset ( >0 = recovery )
+U	7A	1	0	0.787712	1	0	%	Duty cycle for output stage activation
+U	7B	1	0	0.787712	1	0	%	Duty cycle for output stage activation
+U	7C	1	0	1	1	0	-	Glow request
 U	81	1	0	0.999001	1	0	l/h	Output fuel consumption quantity from PSPCD
-U	96	1	0	29.2569	1	-2486.83	Nm	aktuelles ruckgerechnetes inneres Motormoment
-U	97	1	0	29.2569	1	-2486.83	Nm	Leerlaufreglermoment
-U	AF	1	0	1	1	0	-	Ausgangssignal Oldruckschalter
-U	B0	1	0	1	1	0	-	Meta-Status der KW- und NW-Ereignisverwaltung
-U	C2	1	0	7.87712	1	0	bar	maximaler Raildruck der letzten 10ms
-U	C3	1	0	7.87712	1	0	bar	Raildruck-sollwert
-U	D3	1	0	21.6545	1	0	mV	Rohwert des Raildrucks
-U	D4	1	0	21.6545	1	0	mV	Spannungsrohwert der Kraftstoffstemperatur
-U	E9	1	0	0.787712	1	0	%	Messpunkt fuer korrigiertes Tastverhaeltnis de
-U	EA	1	0	0.787712	1	0	%	Tastverhaltnis zur Endstufenansteuerung
-U	EB	1	0	0.787712	1	0	%	Tastverhaltnis zur Endstufenansteuerung
-U	EC	1	0	0.787712	1	0	%	Ausgangstastverhaltnis
-U	ED	1	0	0.787712	1	0	%	Ausgangstastverhaltnis
+U	96	1	0	29.2569	1	-2486.83	Nm	current back-calculated inner engine torque
+U	97	1	0	29.2569	1	-2486.83	Nm	Idle controller torque
+U	AF	1	0	1	1	0	-	Output signal oil pressure switch
+U	B0	1	0	1	1	0	-	Meta status of crankshaft/camshaft event mgmt
+U	C2	1	0	7.87712	1	0	bar	maximum rail pressure of last 10ms
+U	C3	1	0	7.87712	1	0	bar	Rail pressure setpoint
+U	D3	1	0	21.6545	1	0	mV	Raw value of rail pressure
+U	D4	1	0	21.6545	1	0	mV	Raw voltage of fuel temperature
+U	E9	1	0	0.787712	1	0	%	Measuring point for corrected duty cycle de
+U	EA	1	0	0.787712	1	0	%	Duty cycle for output stage activation
+U	EB	1	0	0.787712	1	0	%	Duty cycle for output stage activation
+U	EC	1	0	0.787712	1	0	%	Output duty cycle
+U	ED	1	0	0.787712	1	0	%	Output duty cycle
 U	FE	1	0	1	1	0	-	LowAdresse recovery location
 U	FF	1	0	1	1	0	-	HighAdresse recovery location
 M	003E90	2D,2C,C2,59,50,3A,48,2F,32,B0

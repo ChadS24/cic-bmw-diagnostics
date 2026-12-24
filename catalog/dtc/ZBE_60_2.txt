@@ -1,12 +1,12 @@
-00A2C9	Kipphebel ungueltige Position
-00A2CB	Kodierparameter ungueltig
-00A2CD	Unterspannung
-00A2CE	Ueberspannung
-00A2CF	Energiesparmode aktiv
-00E2C4	Bus Leitungsfehler CAN
-00E2C7	Bus Kommunikationsfehler CAN
-00E2D4	Botschaft 0x130 Klemmenstatus fehlerhaft
-00E2D5	Botschaft 0x202 Dimmung fehlerhaft
-00E2D6	Botschaft 0x330 Kilometerstand fehlerhaft
-00E2D7	Botschaft 0x273 Profil Drehgeber fehlerhaft
-00FFFF	unbekannter Fehlerort
+00A2C9	Rocker lever invalid position
+00A2CB	Coding parameter invalid
+00A2CD	Undervoltage
+00A2CE	Overvoltage
+00A2CF	Energy saving mode active
+00E2C4	Bus line fault CAN
+00E2C7	Bus communication error CAN
+00E2D4	Message 0x130 terminal status faulty
+00E2D5	Message 0x202 dimming faulty
+00E2D6	Message 0x330 mileage faulty
+00E2D7	Message 0x273 profile rotary encoder faulty
+00FFFF	unknown fault location

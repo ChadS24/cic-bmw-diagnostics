@@ -12,8 +12,8 @@
 00271B	VANOS control outlet bank 1
 00271C	VANOS control inlet bank 2
 00271D	VANOS control outlet bank 2
-00271E	Camshaft synchronisation bank 1
-00271F	Camshaft synchronisation bank 2
+00271E	Camshaft synchronization bank 1
+00271F	Camshaft synchronization bank 2
 002720	SG internal error INJ process control
 002721	INDEX_17_INJ
 002722	error fuel pressure sensor
@@ -22,8 +22,8 @@
 002725	Lambda sensor electric diagnostic VKAT bank 2
 002726	Lambda sensor plausibility VKAT bank 1
 002727	Lambda sensor plausibility VKAT bank 2
-002728	Lambda sensor thrust diagnostic VKAT bank 1
-002729	Lambda sensor thrust diagnostic VKAT bank 2
+002728	Lambda sensor overrun diagnostic VKAT bank 1
+002729	Lambda sensor overrun diagnostic VKAT bank 2
 00272A	Lambda sensor electric diagnostic NKAT bank 1
 00272B	Lambda sensor electric diagnostic NKAT bank 2
 00272C	Lambda sensor driver diagnostic heating NKAT bank 1
@@ -35,8 +35,8 @@
 00273B	Lambda sensor vibration test NKAT bank 2
 00273C	Lambda sensor part/full diagnostic VKAT bank 1
 00273D	Lambda sensor part/full diagnostic VKAT bank 2
-00273E	Lambda sensor terminal stage heating VKAT bank 1
-00273F	Lambda sensor terminal stage heating VKAT bank 2
+00273E	Lambda sensor output stage heating VKAT bank 1
+00273F	Lambda sensor output stage heating VKAT bank 2
 002740	Lambda sensor heating control diagnostic VKAT bank 1
 002741	Lambda sensor heating control diagnostic VKAT bank 2
 002742	Lambda sensor heater resistance diagnostic VKAT bank 1
@@ -55,7 +55,7 @@
 00274F	Lambda sensor error Nernst cable VKAT bank 2
 002750	Lambda sensor error pump current cable VKAT bank 1
 002751	Lambda sensor error pump current cable VKAT bank 2
-002752	SG internal error Inj working page
+002752	Control unit internal error Inj working page
 002753	Ignition cyl 1 actuation electric diagnostic
 002754	Ignition cyl 2 actuation electric diagnostic
 002755	Ignition cyl 3 actuation electric diagnostic
@@ -116,7 +116,7 @@
 002791	IBS general
 002792	Power management vehicle electrical system
 002793	Power management battery
-002794	Unterdrucksensor Mastervac
+002794	Vacuum sensor Mastervac
 002796	safety concept manager action
 002797	Intake jet pump system check
 002798	EWS interface
@@ -139,8 +139,8 @@
 0027A9	Crankshaft sensor
 0027AA	Lambda adaption at VKAT stop bank 1
 0027AB	Lambda adaption at VKAT stop bank 2
-0027AC	Crank housing ventilation diagnostic bank 1
-0027AD	Crank housing ventilation diagnostic bank 2
+0027AC	Crankcase ventilation diagnostic bank 1
+0027AD	Crankcase ventilation diagnostic bank 2
 0027AE	Tank fuel level implausible
 0027AF	Secondary air pump
 0027B0	Secondary air system throughput bank 1
@@ -150,7 +150,7 @@
 0027B4	Gear switch manual gearbox
 0027B5	Clutch switch manual gearbox
 0027B6	VANOS oil pressure
-0027B7	elektrische Unterdruckpumpe fuer Mastervac
+0027B7	electric vacuum pump for Mastervac
 0027B8	E blower actuation electric diagnostic
 0027BA	Fuel system diagnostic bank 1
 0027BB	Fuel system diagnostic bank 2
@@ -158,8 +158,8 @@
 0027BD	Catalyst protection Bank 2
 0027BE	INDEX_174_INJ
 0027BF	INDEX_175_INJ
-0027C0	Tankgeber elektrischer Fehler
-0027C1	Info Tank leer bei Fehlereintrag
+0027C0	Tank sender electrical error
+0027C1	Info tank empty at fault entry
 0027C2	INDEX_178_INJ
 0027C3	INDEX_179_INJ
 0027C4	INDEX_180_INJ
@@ -198,7 +198,7 @@
 002B11	SMG engine speed monitor
 002B12	Ambient temperature sensor plausibility
 002B13	Speed registration
-002B14	initialisation throttle positioner
+002B14	initialization throttle positioner
 002B15	Throttle valve actuator control monitor bank 1
 002B16	Throttle valve actuator control monitor bank 2
 002B17	Throttle valve adaption bank 1
@@ -220,12 +220,12 @@
 002B27	Throttle valve test reset springs bank 1
 002B28	Throttle valve test reset springs bank 2
 002B29	Torque manager monitor
-002B2A	Idling speed control valve initialisation
+002B2A	Idling speed control valve initialization
 002B2B	DSC requirement plausibility
-002B2C	Throttle valve initialisation bank 1
-002B2D	Throttle valve initialisation bank 2
-002B2E	Idling speed control valve initialisation bank 1
-002B2F	Idling speed control valve initialisation bank 2
+002B2C	Throttle valve initialization bank 1
+002B2D	Throttle valve initialization bank 2
+002B2E	Idling speed control valve initialization bank 1
+002B2F	Idling speed control valve initialization bank 2
 002B35	Combustion misfire with cut-out cyl 1
 002B36	Combustion misfire with cut-out cyl 2
 002B37	Combustion misfire with cut-out cyl 3

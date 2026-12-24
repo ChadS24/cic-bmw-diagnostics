@@ -17,8 +17,8 @@
 00A398	Internal device error
 00A399	ECU was set in passive mode (MOST active, no application)
 00A39A	protection 3.3V defective (MOST active, no application)
-00DBCE	although shutdown (execute) was send, the light doesn't shut off. (Error_Light_Not_Off).
+00DBCE	although shutdown (execute) was sent, the light doesn't shut off. (Error_Light_Not_Off).
 00DBD0	timeout during ring diagnosis check (Error_Ring_Diagnose).
-00DBD1	to long or/and to much unlocks (error_unlock_long)
+00DBD1	too long or/and too many unlocks (error_unlock_long)
 00DBD2	One device has been shut down by over temp (Error_Temp_Shutdown).
 00FFFF	Unknown error location

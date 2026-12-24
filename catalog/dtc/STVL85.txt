@@ -24,54 +24,54 @@
 00963F	Time out ID 71H (SIM)
 009640	Coding data Checksum error
 009641	Stack Overflow
-009642	Pre-Drive-Check_3 : to few telegrams
+009642	Pre-Drive-Check_3 : too few telegrams
 009643	Pre-Drive-Check_3 : Data error in telegrams
 009644	Pre-Drive-Check_3 : Transfer error
-009645	unplausible crash severity
-009646	Short cut or Interruption H/L-Side-Switch detonation circuit1 (E85: not used)
-009647	Short cut detonation circuit1 (E85: not used) to Ground
-009648	Short cut detonation circuit1 (E85: not used) to Plus
-009649	Resistor detonation pill detonation circuit1 (E85: not used) to few
-00964A	Resistor detonation pill detonation circuit1 (E85: not used) to big
+009645	implausible crash severity
+009646	Short circuit or Interruption H/L-Side-Switch detonation circuit1 (E85: not used)
+009647	Short circuit detonation circuit1 (E85: not used) to Ground
+009648	Short circuit detonation circuit1 (E85: not used) to Plus
+009649	Resistor detonation pill detonation circuit1 (E85: not used) too low
+00964A	Resistor detonation pill detonation circuit1 (E85: not used) too large
 00964B	Resistor detonation pill detonation circuit1 (E85: not used) not measured
-00964C	Interruption detonation circuit1 (E85: not used)
-00964D	Voltage detonation circuit1 (E85: not used) n.i.O.
-00964E	Detonation capacity detonation circuit1 (E85: not used) n.i.O.
-00964F	Coding/Configuration detonation circuit1 (E85: not used) dissonant
-009650	Interruption Discharge circuit detonation circuit1 (E85: not used)
-009651	Short cut or Interruption H/L-Side-Switch detonation circuit2 (E85: not used)
-009652	Short cut detonation circuit2 (E85: not used) to Ground
-009653	Short cut detonation circuit2 (E85: not used) to Plus
-009654	Resistor detonation pill detonation circuit2 (E85: not used) to few
-009655	Resistor detonation pill detonation circuit2 (E85: not used) to big
+00964C	Interruption firing circuit1 (E85: not used)
+00964D	Voltage detonation circuit1 (E85: not used) not OK
+00964E	Detonation capacity detonation circuit1 (E85: not used) not OK
+00964F	Coding/Configuration firing circuit1 (E85: not used) inconsistent
+009650	Interruption Discharge circuit firing circuit1 (E85: not used)
+009651	Short circuit or Interruption H/L-Side-Switch detonation circuit2 (E85: not used)
+009652	Short circuit detonation circuit2 (E85: not used) to Ground
+009653	Short circuit detonation circuit2 (E85: not used) to Plus
+009654	Resistor detonation pill detonation circuit2 (E85: not used) too low
+009655	Resistor detonation pill detonation circuit2 (E85: not used) too large
 009656	Resistor detonation pill detonation circuit2 (E85: not used) not measured
-009657	Interruption detonation circuit2 (E85: not used)
-009658	Voltage detonation circuit2 (E85: not used) n.i.O.
-009659	Detonation capacity detonation circuit2 (E85: not used) n.i.O.
-00965A	Coding/Configuration detonation circuit2 (E85: not used) dissonant
-00965B	Interruption Discharge circuit detonation circuit2 (E85: not used)
+009657	Interruption firing circuit2 (E85: not used)
+009658	Voltage detonation circuit2 (E85: not used) not OK
+009659	Detonation capacity detonation circuit2 (E85: not used) not OK
+00965A	Coding/Configuration firing circuit2 (E85: not used) inconsistent
+00965B	Interruption Discharge circuit firing circuit2 (E85: not used)
 00965D	Error in alarm path
 00965E	Algorithm-parameter inconsistent
 00965F	EAM-parameter inconsistent
 009660	Detonation activated
 009661	pressure sensor parity error
 009662	pressure sensor SRDY-clock error
-009663	pressure sensor Data area Inital oscillating error
+009663	pressure sensor data area initial oscillation error
 009664	pressure sensor EEPROM inconsistent
 009665	pressure sensor self check Time out
 009666	pressure sensor filter error
 009667	COP-Watchdog faulty
-009672	pressure sensor Data area unplausibel
-009673	pressure sensor pressure delta unplausibel
+009672	pressure sensor Data area implausible
+009673	pressure sensor pressure delta implausible
 009674	pressure sensor Error at check 1
 009675	pressure sensor Error at array-check
 009676	pressure sensor Error SIORX overrun
 009677	Energy saving mode active
 009678	Communcation with Detonation-Ic failed
-009679	Short cut or Interruption Low-Side-Switch ZK1
-00967A	Short cut or Interruption High-Side-Switch ZK1
-00967B	Short cut or Interruption Low-Side-Switch ZK2
-00967C	Short cut or Interruption High-Side-Switch ZK2
+009679	Short circuit or Interruption Low-Side-Switch ZK1
+00967A	Short circuit or Interruption High-Side-Switch ZK1
+00967B	Short circuit or Interruption Low-Side-Switch ZK2
+00967C	Short circuit or Interruption High-Side-Switch ZK2
 00967D	Voltage control ASE below lower limiting value
 00967E	Voltage control ASE upper limiting value exceeded
 00967F	Coding not complete

@@ -1,33 +1,33 @@
-00A3E8	GPS Antenne ist nicht verbunden.
-00A3E9	GPS Antenne Kurzschluss verbunden.
-00A3EA	GPS Empfanger ist kaputt.
-00A3EB	GYRO ist kaputt.
-00A3EC	Kein Speed Pulse Signal verfugbar.
-00A3ED	SDRAM ist kaputt.
-00A3F2	CF Karte funktioneiert nicht
-00A3F4	HDD Laufwerk kaputt
-00A3F5	EEPROM der MOST CPU ist kaputt.
-00A3F6	EEPROM der CNS CPU ist kaputt.
-00A3F7	Flash memory ist kaputt.
-00A3F8	VICS FM Verbindungs Check fehlgeschlagen
-00A4F0	Navigation Database ist nicht vorhanden
-00A4F1	Navigation Database vorhanden aber fehlerhaft
-00A4F2	FSC-Root Certificate nicht vorhanden
-00A4F3	FSCS-Certificate nicht korrekt
-00A4F4	FSC-Enabler nicht vorhanden
-00A4F5	FSC-Enabler vorhanden, aber Signatur Check schlug fehl
-00A4F6	FSC-Enabler vorhanden, aber die Ueberpruefung der Gultigkeitsbedingungen schlug fehl
-00A4F7	FSC-Enabler vorhanden, aber VIN Check schlug fehl
-00A4F8	FSC-Enabler vorhanden, aber falsche SWID
-00A4F9	FSC-Short nicht vorhanden
-00A4FA	FSC-Short vorhanden aber Signatur Check schlug fehl
-00A4FB	FSC-Short vorhanden aber die Ueberpruefung der Gultigkeitsbedingungen schlug fehl
-00A4FC	FSC-Short vorhanden aber VIN Check schlug fehl
-00A4FD	FSC-Short vorhanden aber falsche SWID
-00A4FE	fehlende VIN
-00A4FF	gespeicherte VIN ist fehlerhaft
-00D7CE	Shutdown(Execute) wurde gesendet, aber das Licht ging nicht aus (Error_Light_Not_Off).
-00D7D0	Ringbruch Diagnose durchgefuehrt (Error_Ring_Diagnose).
-00D7D1	Lange und/oder haeufige Unlocks (Error_Unlock_Long).
-00D7D2	Device schaltete sich auf Grund von Ubertemperatur ab (Error_Temp_Shutdown).
-00FFFF	Unbekannter Fehlerort
+00A3E8	GPS antenna is not connected.
+00A3E9	GPS antenna short circuit connected.
+00A3EA	GPS receiver is broken.
+00A3EB	GYRO is broken.
+00A3EC	No speed pulse signal available.
+00A3ED	SDRAM is broken.
+00A3F2	CF card not working
+00A3F4	HDD drive broken
+00A3F5	EEPROM of the MOST CPU is broken.
+00A3F6	EEPROM of the CNS CPU is broken.
+00A3F7	Flash memory is broken.
+00A3F8	VICS FM connection check failed
+00A4F0	Navigation database is not present
+00A4F1	Navigation database present but faulty
+00A4F2	FSC root certificate not present
+00A4F3	FSCS certificate not correct
+00A4F4	FSC enabler not present
+00A4F5	FSC enabler present, but signature check failed
+00A4F6	FSC enabler present, but check of validity conditions failed
+00A4F7	FSC enabler present, but VIN check failed
+00A4F8	FSC enabler present, but wrong SWID
+00A4F9	FSC short not present
+00A4FA	FSC short present but signature check failed
+00A4FB	FSC short present but check of validity conditions failed
+00A4FC	FSC short present but VIN check failed
+00A4FD	FSC short present but wrong SWID
+00A4FE	missing VIN
+00A4FF	stored VIN is faulty
+00D7CE	Shutdown(Execute) was sent, but the light did not go off (Error_Light_Not_Off).
+00D7D0	Ring break diagnosis performed (Error_Ring_Diagnose).
+00D7D1	Long and/or frequent unlocks (Error_Unlock_Long).
+00D7D2	Device switched off due to overtemperature (Error_Temp_Shutdown).
+00FFFF	Unknown fault location

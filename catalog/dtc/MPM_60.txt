@@ -1,18 +1,18 @@
-00A6A4	Interner Fehler Steuergerat
-00A6A5	Codierdaten (Checksumme)
-00A6A6	Codierdaten (Steuergerat nicht codiert)
-00A6A7	Relais 1 defekt
-00A6A8	Relais 2 defekt
-00A6A9	Sicherung Stromzweig 1
-00A6AA	Sicherung Stromzweig 2
-00A6AB	Klemme 30 Spannungslos
-00A6AC	Energiesparmode aktiv
+00A6A4	Internal error control unit
+00A6A5	Coding data (checksum)
+00A6A6	Coding data (control unit not coded)
+00A6A7	Relay 1 defective
+00A6A8	Relay 2 defective
+00A6A9	Fuse current branch 1
+00A6AA	Fuse current branch 2
+00A6AB	Terminal 30 de-energized
+00A6AC	Energy saving mode active
 00D9C4	K-CAN Bus Low
 00D9C5	K-CAN Bus High
-00D9C6	K-CAN Kommunikationsfehler
-00D9C7	K-CAN Kommunikationsfehler
-00D9D4	Powermanagement Verbrauchersteuerung, 3B3h
-00D9D5	Nachlaufzeit Stromversorgung, 3BEh
-00D9D6	Klemmenstatus, 130h
-00D9D7	ZV und Klappenzustand, 2FCh
-00FFFF	ungueltiger Fehlerort
+00D9C6	K-CAN communication error
+00D9C7	K-CAN communication error
+00D9D4	Power management consumer control, 3B3h
+00D9D5	Power supply after-run time, 3BEh
+00D9D6	Terminal status, 130h
+00D9D7	CL and flap status, 2FCh
+00FFFF	invalid fault location

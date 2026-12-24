@@ -1,63 +1,63 @@
 005D8C	return pump: - Error on acknowledgement off UM: RFP ON but exp. OFF - line interruption ?
 005D8D	return pump: - stop. Error on acknowledgement off UM: RFP OFF but exp. ON - Fuse def., Motor Relay def. ?
 005D8E	return pump: - slow down time too short.
-005D8F	return pump: - Release of Pump Drive Cycle, No Fault: Proof good Test.
+005D8F	return pump: - Release of Pump Drive Cycle, No Fault: check OK.
 005D90	valve Relay: FR off. Error due to too many valve faults (Valve monitor) - Fuse defective ?
 005D91	valve Relay: FR off, Relay does not turn on during FSA test.
 005D92	valve Relay: VRA information via SPI has no effect during FSA Test.
 005D93	valve Relay: medium or high ohmic short circuit of UVR or valve after Ground via FSA test recognized.
 005D94	valve Relay: FR stuck on. Relay does not turn off during FSA test.
 005D95	valve Relay: FR off, UVR during FSA test too low (compared to UZ); Defect Fuse!
-005D96	valve Relay: short too UZ in cyclish valve and relais test (cvrt) detected.
-005D97	valve Relay: medium or high ohmic short of UVR or of valve on Ground during cyclish valve and relais test (cvrt) detected.
-005D98	inlet valve (IV) front left - cyclic valve- and relais test.
+005D96	valve relay: short circuit to UZ detected in cyclic valve and relay test (cvrt).
+005D97	valve Relay: medium or high ohmic short of UVR or of valve on Ground during cyclic valve and relay test (cvrt) detected.
+005D98	inlet valve (IV) front left - cyclic valve- and relay test.
 005D99	inlet valve (IV) front left - general Error.
 005D9B	inlet valve (IV) front left - valve voltage defective (drift error) - wire bonding or Output defective ?
-005D9D	outlet valve (OV) front left - Error on (CVRT) cyclish valve and relais test.
+005D9D	outlet valve (OV) front left - Error on (CVRT) cyclic valve and relay test.
 005D9E	outlet valve (OV) front left - general Error.
-005DA1	inlet valve (IV) front right - Error on (CVRT) cyclish valve and relais test.
+005DA1	inlet valve (IV) front right - Error on (CVRT) cyclic valve and relay test.
 005DA2	inlet valve (IV) front right - general Error.
-005DA6	outlet valve (OV) front right - Error on (CVRT) cyclish valve and relais test.
+005DA6	outlet valve (OV) front right - Error on (CVRT) cyclic valve and relay test.
 005DA7	outlet valve (OV) front right - general Error.
-005DAA	inlet valve (IV) rear left - Error on (CVRT) cyclish valve and relais test.
+005DAA	inlet valve (IV) rear left - Error on (CVRT) cyclic valve and relay test.
 005DAB	inlet valve (IV) rear left - general Error.
 005DAD	inlet valve (IV) rear left - valve voltage defective (drift error) - wire bonding or Output defective ?
-005DAF	outlet valve (OV) rear left - Error on (CVRT) cyclish valve and relais test.
+005DAF	outlet valve (OV) rear left - Error on (CVRT) cyclic valve and relay test.
 005DB0	outlet valve (OV) rear left - general Error.
-005DB3	inlet valve (IV) rear right - Error on (CVRT) cyclish valve and relais test.
+005DB3	inlet valve (IV) rear right - Error on (CVRT) cyclic valve and relay test.
 005DB4	inlet valve (IV) rear right - general Error.
-005DB8	outlet valve (OV) rear right - Error on (CVRT) cyclish valve and relais test.
+005DB8	outlet valve (OV) rear right - Error on (CVRT) cyclic valve and relay test.
 005DB9	outlet valve (OV) rear right - general Error.
-005DBC	valve (USV1): Error on (CVRT) cyclish valve and relais test.
+005DBC	valve (USV1): Error on (CVRT) cyclic valve and relay test.
 005DBD	valve (USV1): general Error.
 005DBF	valve (USV1): - valve voltage defective (drift error) - wire bonding or Output defective ?
-005DC1	valve (USV2): Error on (CVRT) cyclish valve and relais test.
+005DC1	valve (USV2): Error on (CVRT) cyclic valve and relay test.
 005DC2	valve (USV2): general Error.
-005DC6	valve (HSV1): Error on (CVRT) cyclish valve and relais test.
+005DC6	valve (HSV1): Error on (CVRT) cyclic valve and relay test.
 005DC7	valve (HSV1): general Error.
-005DCA	valve (HSV2): Error on (CVRT) cyclish valve and relais test.
+005DCA	valve (HSV2): Error on (CVRT) cyclic valve and relay test.
 005DCB	valve (HSV2): general Error.
 005DCE	UZ-Error: soft Undervoltage (Voltage too low).
-005DCF	UZ-Error: sard Undervoltage (Voltage much too low).
-005DD0	UZ-Error: Ueberspannung (Voltage too high).
+005DCF	UZ-Error: hard undervoltage (voltage much too low).
+005DD0	UZ-Error: overvoltage (Voltage too high).
 005DD1	UZ-Error: Any WSS Power Supply line short to UBatt (current flows into ASPxx Pin of WSS Input Amplifier).
 005DD2	UZ-Error: spike on UZ.
 005DD3	DSC-ECU : measured UZ too low (Voltage Divider Failure).
 005DD4	DSC-ECU : ECU-internal: Wss Driver Chip Supply/GND failure, reset response test failed.
 005DD5	DSC-ECU : ECU-internal: Enable-line could not be turned on (FSA test Enable High).
 005DD6	DSC-ECU : ECU-internal: Enable-line could not be turned off (FSA test Enable low).
-005DD8	DSC-ECU : ECU-internal: system startup synchronization timeout occured.
+005DD8	DSC-ECU : ECU-internal: system startup synchronization timeout occurred.
 005DD9	DSC-ECU : ECU-internal: SP-Interface: Hardware Fault detection.
 005DDC	DSC-ECU : ECU-internal: Het-SP-Interface sends Fault; message not transmitted correct.
 005DDD	DSC-ECU : ECU-internal: entry in transmission table of Het-SP-Interface not possible.
-005DDE	DSC-ECU : ECU-internal: Watchdog-monitor reports: data fault occured.
+005DDE	DSC-ECU : ECU-internal: Watchdog-monitor reports: data fault occurred.
 005DDF	DSC-ECU : ECU-internal: Watchdog-monitor reports: status not correct.
 005DE0	DSC-ECU : ECU-internal: plausibility of VASP-U_Bit versus UZ.
 005DE1	DSC-ECU : ECU-internal: Clockstatus of SP-Interface indicates missing clock.
 005DE2	DSC-ECU : ECU-internal: DePwm status : Software-/ Hardware configuration doesnt fit together (DF11i/s).
 005DE3	DSC-ECU : ECU-internal: status_wheel speed sensor of SP-Interface does not match configuration.
 005DE4	DSC-ECU : ECU-internal: Boot Block checksum Error
-005DEE	DSC-ECU : ECU-internal: FPS Fault Transfer SysServ->AlgoSrv: Fifo Overflow occurred or Failure Processing System-Error and Statustransfer: Transfer in Algorithm Server not started in AS or SPI Error in AS
+005DEE	DSC-ECU: ECU-internal: FPS fault transfer SysServ->AlgoSrv: FIFO overflow or failure processing system error and status transfer: algorithm server transfer not started in AS or SPI error in AS
 005DEF	DSC-ECU : ECU-internal: ROM checksum test-Error.
 005DF0	DSC-ECU : ECU-internal: RAM adressing test-Error.
 005DF1	DSC-ECU : ECU-internal: RAM checkpattern test-Error.
@@ -77,7 +77,7 @@
 005E00	DSC-ECU : ECU-internal: RAM checkpattern test-Error.
 005E01	DSC-ECU : ECU-internal: HET RAM adressing test-Error.
 005E02	DSC-ECU : ECU-internal: HET RAM checkpattern test-Error.
-005E03	DSC-ECU : ECU-internal: general Error of valve driver-status or -actuation from cyclish valve relais test cvrt detected.
+005E03	DSC-ECU : ECU-internal: general Error of valve driver-status or -actuation from cyclic valve relay test cvrt detected.
 005E04	DSC-ECU : ECU-internal: Error of continous Enable-line monitoring (enable is low after FSA test).
 005E05	DSC-ECU : ECU-internal: not possible to schedule SPI transfer.
 005E06	DSC-ECU : ECU-internal: systematic data transmission not served.
@@ -98,7 +98,7 @@
 005E15	DSC-ECU : ECU-internal: Failure Processing System Status Transfer: SP-Interface timeout in System-Server.
 005E16	DSC-ECU : ECU-internal: Failure Processing System Transfer Error: SP-Interface timeout in System-Server.
 005E17	DSC-ECU : ECU-internal: Failure Processing System Status Transfer: SP-Interface Error in System-Server.
-005E18	DSC-ECU : ECU-internal: number of data of peripherie SP-Interface exceeds buffer length.
+005E18	DSC-ECU : ECU-internal: number of data of peripheral SP interface exceeds buffer length.
 005E19	DSC-ECU : ECU-internal: Serial-Peripherial-Interface (SPI): ID request not accepted.
 005E1A	DSC-ECU : ECU-internal: Serial-Peripherial-Interface (SPI): transmission failure multi IC.
 005E1B	DSC-ECU : ECU-internal: Serial-Peripherial-Interface (SPI): transmission failure in EEPROM.
@@ -149,21 +149,21 @@
 005E5E	wheel speed sensor general: lambda (Lambda) general.
 005E60	brake light switch BLS-Error: plausibility BLS versus BS
 005E62	brake light switch BLS-Error: monitor BLS permanent high
-005E6A	CAN-Error: message TORQUE-START UP-DSC (ID 0x0B6) not send !
-005E6B	CAN-Error: message STEERING ANGLE (ID 0x0C4) not send !
-005E72	CAN-Error: message SPEED_wheel (ID 0x0CE) not send !
-005E74	CAN-Error: message STAT_DSC (ID 0x19E) not send !
-005E75	CAN-Error: message SPEED (ID 0x1A0) not send !
+005E6A	CAN-Error: message TORQUE-START UP-DSC (ID 0x0B6) not sent !
+005E6B	CAN-Error: message STEERING ANGLE (ID 0x0C4) not sent !
+005E72	CAN-Error: message SPEED_wheel (ID 0x0CE) not sent !
+005E74	CAN-Error: message STAT_DSC (ID 0x19E) not sent !
+005E75	CAN-Error: message SPEED (ID 0x1A0) not sent !
 005E76	CAN-Error: message STRECH OF WAY (ID 0x1A6) missed !
-005E77	CAN-Error: message STAT_RPA (ID 0x31D) not send !
-005E7A	CAN-Error: message BRAKE PRESSURE_wheel (ID 0x2B2) not send !
-005E7E	CAN-Error: message wheel_TOLERANCE (ID 0x374) not send !
-005E83	CAN-Error: message NM_PT_CAN_DSC (ID 0x4A9) not send !
-005E84	CAN-Error: message BOS_MESSAGE_DSC (ID 0x5A9) not send !
-005E85	CAN-Error: message YAW_REQUEST (ID 0x0C5) not send !
-005E89	CAN-Error: message YAW_REQUEST_2 (ID 0x0CA) not send !
-005E8A	CAN-Error: message CONTROL INTERVENTION_DSC_AFS (ID 0x11E) not send !
-005E8B	CAN-Error: message SPEED_wheel (ID 0x0CE) not send !
+005E77	CAN-Error: message STAT_RPA (ID 0x31D) not sent !
+005E7A	CAN-Error: message BRAKE PRESSURE_wheel (ID 0x2B2) not sent !
+005E7E	CAN-Error: message wheel_TOLERANCE (ID 0x374) not sent !
+005E83	CAN-Error: message NM_PT_CAN_DSC (ID 0x4A9) not sent !
+005E84	CAN-Error: message BOS_MESSAGE_DSC (ID 0x5A9) not sent !
+005E85	CAN-Error: message YAW_REQUEST (ID 0x0C5) not sent !
+005E89	CAN-Error: message YAW_REQUEST_2 (ID 0x0CA) not sent !
+005E8A	CAN-Error: message CONTROL INTERVENTION_DSC_AFS (ID 0x11E) not sent !
+005E8B	CAN-Error: message SPEED_wheel (ID 0x0CE) not sent !
 005E8C	CAN-Error: message STATUS_TRAILER (ID 0x2E4) missed !
 005E8E	Lateral acceleration sensor: - range Lateral acceleration sensor.
 005E90	Lateral acceleration sensor: - longterm-Offset exceeds limit.
@@ -171,7 +171,7 @@
 005E92	Lateral acceleration sensor: - plausibility fault, during model validity.
 005E93	Lateral acceleration sensor: - plausibility fault during observability (model validity no more available).
 005E95	Lateral acceleration sensor: - Controller Release System (CRS) - suspected failure gradient.
-005E96	Lateral acceleration sensor: - Plattform-Software (PSW) - suspected failure.
+005E96	Lateral acceleration sensor: - platform software (PSW) - suspected failure.
 005E97	Lateral acceleration sensor: - Controller Release System (CRS)- suspected failure on range.
 005E98	Lateral acceleration sensor: - DrsERRN02 - AYS internal value out of range
 005E99	Lateral acceleration sensor: - DrsERRN04 - AYS internal selftest failed
@@ -193,7 +193,7 @@
 005EA9	yaw rate sensor: - Controller Release System (CRS) - suspected failure DRS Static BITE.
 005EAA	yaw rate sensor: - Controller Release System (CRS) - suspected failure DRS on gradient.
 005EAB	yaw rate sensor: - Controller Release System (CRS) - suspected failure YDRS Dynamic BITE.
-005EAC	yaw rate sensor: - Plattform-Software (PSW) - suspected failure DRS.
+005EAC	yaw rate sensor: - platform software (PSW) - suspected failure DRS.
 005EAD	yaw rate sensor: - Drs ID does not match to request
 005EAE	yaw rate sensor: checksum of received sensor message is not correct
 005EAF	yaw rate sensor: ERR or TERR Bit. no additional information (ERRNO = 0)
@@ -202,7 +202,7 @@
 005EB2	yaw rate sensor: NO5: Timeout for received message
 005EB3	yaw rate sensor: NO6: supply voltage too low
 005EB4	yaw rate sensor: NO7: supply voltage too high
-005EB5	yaw rate sensor: NO8: Sensor in initialisation
+005EB5	yaw rate sensor: NO8: Sensor in initialization
 005EBA	steering angle sensor: - Status Error
 005EBB	steering angle sensor: - Sign fault with SilaMemory.
 005EBC	steering angle sensor: - Sign Error (no SilaMemory)
@@ -217,12 +217,12 @@
 005ED6	LZA-Error: SIC-longterm-compensation switch off.
 005EDA	variant code: coding value in EEPROM not valid.
 005EDB	variant code: coding value out of range.
-005EDC	variant code: coding value not released in this projekt.
+005EDC	variant code: coding value not released in this project.
 005EE2	pressure sensor: plausibility pressure signal lines- DS5 :DSLine+DSLine2 = 5Volt.
 005EE4	pressure sensor: Error pressure sensor_power supply.
 005EE5	pressure sensor: - Line Fault.
 005EE6	pressure sensor: - Line Fault: Signal inverted.
-005EE7	pressure sensor: - Error onPower Up selftest (POS).
+005EE7	pressure sensor: - error in power-up self-test (POS).
 005EED	pressure sensor: - pressure sensor-Offset invalid.
 005EEE	brake light switch BLS: - plausibility 1 - plausibility pressure sensor versus Brake light switch.
 005EEF	brake light switch BLS: - plausibility 2 - plausibility pressure sensor versus Brake light switch.
@@ -235,7 +235,7 @@
 005EF7	DS Sensor_ACC_rear: - DS2Add2-e.g. Ti-pressure sensor Line Fault
 005EF8	DS Sensor_ACC_front: - DS2Add-e.g. Ti-pressure sensor Error supply voltage
 005EF9	DSC-Software: ECU-internal : Timeout in Software-Startup-Phase.
-005EFA	DSC-Software: ECU-internal : asynchron task (Task)-Counter in Software.
+005EFA	DSC-Software: ECU-internal : asynchronous task (Task)-Counter in Software.
 005EFB	variant switch not read off EEPROM
 005EFC	no vehicle type Data received
 005EFD	new variant code - value set
@@ -286,7 +286,7 @@
 005F35	DME-Error: checksum or alive of message TORQUE_2 invalid
 005F36	DME-Error: checksum or alive of message TORQUE_3 invalid
 005F37	brake light switch BLS-Error: DME reports BLS-Error in contact brake pedal.
-005F40	AccEcd-Error: Status deceleration brake pressure invalid or Status ACC swotch off system , invalid Signal in message (ID 0x0AD,(ST_ACC_SWO_SYS_DSC)(ST_DCRN_BRP_TAR_ACC))
+005F40	AccEcd-Error: Status deceleration brake pressure invalid or Status ACC switch off system, invalid signal in message (ID 0x0AD,(ST_ACC_SWO_SYS_DSC)(ST_DCRN_BRP_TAR_ACC))
 005F45	level brake fluid too low
 005F47	instrument cluster-Error: instrument cluster alive-Error
 005F48	instrument cluster-Error: time invalid or temperature invalid (ID 0x310,(TEMP_EX,T_SEC_COU_REL)
@@ -294,8 +294,8 @@
 005F4A	instrument cluster-Error: brake pad wear front or rear: Data invalid
 005F4B	instrument cluster-Error: Statusindicator light hand brake invalid(ID 0x1B4,(ST_IDLI_HABR))
 005F4C	instrument cluster-Error: CANSys - time out of all instrument cluster messages (0x1B4,0x310,0x330,0x5E0)
-005F50	Ventil-Error: ValveGen overheat Error
-005F52	CCC/MASK-Error: operation tyre pressure control invalid
+005F50	Valve error: ValveGen overheat Error
+005F52	CCC/MASK-Error: operation tire pressure control invalid
 005F54	CAS-Error: Vehicle chassis number invalid (ID 0x380,(NO_VECH_1)
 005F55	CAS-Error: Type engine invalid (ID 0x388,(TYP_VEH,TYP_ENG,TYP_GRP,TYP_CAPA)
 005F56	CAS-Error: KL-15 Signal invalid or KL-R Signal invalid or KL-15 compared to Wauln plausibility test failed (ID 0x130,(ST_KL_R,ST_KL_15)
@@ -314,7 +314,7 @@
 005F6B	yaw rate sensor: DRS2: NO5 Timeout for received message
 005F6C	yaw rate sensor: DRS2: NO6 supply voltage too low
 005F6D	yaw rate sensor: DRS2: NO7 supply voltage too high
-005F6E	yaw rate sensor: DRS2: NO8 Sensor in initialisation
+005F6E	yaw rate sensor: DRS2: NO8 Sensor in initialization
 005F6F	DME-Error: torque actual value invalid (ID 0x0A8,(TORQ_AVL))
 005F70	DME-Error: Status clutch switch invalid (ID 0x0A8,(ST_SW_CLT))
 005F71	DME-Error: torque actual minimum invalid (ID 0x0A9,(TORQ_AVL_MIN))
@@ -325,12 +325,12 @@
 005F76	DME-Error: revolution value invalid (ID 0x0AA,(RPM_ENG))
 005F77	DME-Error: Status torque actual value invalid (ID 0x0A8,(ST_RCPT_ENG_DSC))
 005F78	DME-Error: Status receipt engine invalid (ID 0x0A8,(ST_RCPT_ENG_DSC))
-005F79	trailor Error; trailor Signal invalid
+005F79	trailer error; trailer signal invalid
 005F7A	yaw rate-Error assigned to the first Lateral acceleration sensor.
 005F7B	yaw rate-Error assigned to the second Lateral acceleration sensor.
-0060AC	RPA-Error: detection deflation system: coding data inplausible
-0060AD	RPA-Error: detection deflation system: standardized data inplausible
-0060AE	RPA-Error: detection deflation system: RPA-FASTA Data inplausible
+0060AC	RPA error: deflation detection system: coding data implausible
+0060AD	RPA error: deflation detection system: standardization data implausible
+0060AE	RPA error: deflation detection system: RPA FASTA data implausible
 00D347	CAN-Error: BusOff Error CAN1 = PT_CAN or CANSys - Init or generic Error
 00D34B	CAN-Error: BusOff Error CAN2 = F_CAN
 00D354	CAN-Error: message TORQUE_1 (ID 0x0A8) missed !

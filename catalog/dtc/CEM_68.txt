@@ -1,138 +1,138 @@
-00648C	H2-Alarm Tankkupplung
-00648D	H2-Alarm Nebensystemkapsel
-00648E	Steuergerat, interner Fehler
-00648F	Batterie 2
-006490	Batterie 1
-006491	Tankdruck zu hoch
-006492	Versorgungsleitung
-006493	Boil-Off Arbeitspunkt
+00648C	H2 alarm tank coupling
+00648D	H2 alarm auxiliary system capsule
+00648E	Control unit, internal error
+00648F	Battery 2
+006490	Battery 1
+006491	Tank pressure too high
+006492	Supply line
+006493	Boil-off operating point
 006494	Crash
-006495	Tankklappe
-006496	DME Kommunikation
-006497	Warmetauscher
-006498	Warmetauscher, Kuhlwassersensoren
-00649A	Temperatursensor Austritt Kuhlmittel
-00649B	Temperatursensor Eintritt Kuhlmittel
-00649C	Temperatursensor Oxidator
-00649D	Temperatursensor Motorabsperrventil
-00649E	Temperatursensor Austritt Warmetauscher
-00649F	Drucksensor Austritt Teilstromregelventil
-0064A0	Drucksensor Austritt Motorabsperrventil
-0064A1	Drucksensor Austritt Boil-Off Ventil
-0064A2	Drucksensor Stichleitung
-0064A3	Drucksensor Eintritt Boil-Off Ventil
-0064A4	Hallsensor 1, zu am Tankdeckel
-0064A5	Hallsensor 2, zu am Tankdeckelgetriebe
-0064A6	Hallsensor 3, offen am Tankdeckelgetriebe
-0064A7	Uberfullsicherung 1
-0064A8	Uberfullsicherung 2
-0064A9	Eingang 1 Starter Interlock
-0064AA	Eingang 2 Starter Interlock
-0064AB	Tankwahlschalter
-0064AD	H2-Sensor Passagierraum
-0064AE	H2-Sensor Motorraum
-0064AF	H2-Sensor Tankkupplung
-0064B0	H2-Sensor Nebensystemkapsel
-0064B1	H2-Sensor Kofferraum
-0064B2	Luftdrucksensor 1
-0064B3	H2-Alarm Passagierraum
-0064B4	Energiemanagement Batterie 1
-0064B5	Energiemanagement Batterie 2
-0064B6	Teilstromregelventil
-0064B7	Motorabsperrventil
-0064B8	Tankklappe
-0064B9	Ausgangskreis Zusatzwasserpumpe
-0064BA	Tankdruck zu niedrig
-0064BB	Ausgangskreis Starter Interlock
-0064BC	Bordnetzspannung
-0064BD	CE-SG, Kanal 1, Ausfall Stromversorgung
-0064BE	CE-SG, Kanal 2, Ausfall Stromversorgung
+006495	Fuel filler flap
+006496	DME communication
+006497	Heat exchanger
+006498	Heat exchanger, coolant sensors
+00649A	Temperature sensor coolant outlet
+00649B	Temperature sensor coolant inlet
+00649C	Temperature sensor oxidiser
+00649D	Temperature sensor engine shut-off valve
+00649E	Temperature sensor heat exchanger outlet
+00649F	Pressure sensor outlet partial flow control valve
+0064A0	Pressure sensor outlet engine shut-off valve
+0064A1	Pressure sensor outlet boil-off valve
+0064A2	Pressure sensor branch line
+0064A3	Pressure sensor inlet boil-off valve
+0064A4	Hall sensor 1, closed at fuel filler flap
+0064A5	Hall sensor 2, closed at fuel filler flap gear
+0064A6	Hall sensor 3, open at fuel filler flap gear
+0064A7	Overfill protection 1
+0064A8	Overfill protection 2
+0064A9	Input 1 starter interlock
+0064AA	Input 2 starter interlock
+0064AB	Tank selector switch
+0064AD	H2 sensor passenger compartment
+0064AE	H2 sensor engine compartment
+0064AF	H2 sensor tank coupling
+0064B0	H2 sensor auxiliary system capsule
+0064B1	H2 sensor luggage compartment
+0064B2	Air pressure sensor 1
+0064B3	H2 alarm passenger compartment
+0064B4	Energy management battery 1
+0064B5	Energy management battery 2
+0064B6	Partial flow control valve
+0064B7	Engine shut-off valve
+0064B8	Fuel filler flap
+0064B9	Output circuit auxiliary water pump
+0064BA	Tank pressure too low
+0064BB	Output circuit starter interlock
+0064BC	Vehicle electrical system voltage
+0064BD	CE-SG, channel 1, power supply failure
+0064BE	CE-SG, channel 2, power supply failure
 0064BF	Crash Sensor
-0064C0	Dichtigkeitstest der Ventile
-0064C1	Batterie 1 und 2
-0064C2	Batterie 1
-0064C3	Tank-Isolationsvakuum
-0064C4	Dichtigkeitstest der Ventile ist fallig
-0064C5	Temperatursensor Warmetauscher Eingang
-0064C6	Temperatursensor Kompressor
-0064C7	Temperatursensor Eingang Venturiduse
-0064C8	Drucksensor in Steuerleitung fur gasformigen H2
-0064C9	Drucksensor in Steuerleitung fur flussigen H2
-0064CA	Drucksensor Eingang PRS Druckspeicher
-0064CB	Boil-Off Ventil
-0064CC	TSE-CAN-Nachricht Druck
-0064CD	Zusatzentluftungsventil
-0064CE	Druckspeicher PRS-Ventil
-0064CF	NSK-Spulung PRS-Ventil
-0064D0	Regenerierung PRS-Ventil
-0064D1	Steuerventil fur Entnahme von flussigem H2
-0064D2	Steuerventil fur Entnahme von gasformigem H2
-0064D3	Pneumatik, Druckauf- oder Abbau
-0064D4	Druckfehler Druckspeicher
-0064D5	Druckaufbaufehler im Druckspeicher
-0064D6	Entfeuchtung nicht erfolgreich
-0064D7	PRS Spulung nicht erfolgreich
-0064D8	Temperatursensor Tankkupplung
-0064D9	IBS-Kommunikation Batterie 1
-0064DA	Regelthermostat
-0064DB	Druckentlastungsventil leckt
-0064DC	Druckentlastungsventil blockiert
-0064DD	TSE nicht kalibriert/defekt
-0064DE	TSE Massenberechnung
-0064DF	TSE Fullstandssensor Kanal 1
-0064E0	TSE Fullstandssensor Kanal 2
-0064E2	TSE Temperatursensor Kanal 1
-0064E3	TSE Temperatursensor Kanal 2
-0064E4	IBS-Kommunikation Batterie 2
-0064E5	Batterie 2
-0064E6	Sicherheitsventil
-0064E7	Befull- und Entnahmeventil fur flussigen H2
-0064E8	Defektes Vakuum am Tankfullstutzen oder offen blockiertes Befull- und Entnahmeventil wahrend Betankung
-0064E9	Defektes Vakuum am Tankfullstutzen oder offen blockiertes Befull- und Entnahmeventil wahrend H2-Betrieb
-0064EA	Defektes Vakuum am Tankfullstutzen oder offen blockiertes Befull- und Entnahmeventil wahrend keine Betankung und kein H2-Betrieb
-0064EB	H2-Alarm Motorraum
-0064EC	Luftdrucksensor, Motorsteuerung
-0064ED	Batterie 1
-0064EE	Batterie 2
-0064F0	H2-Sensor Kofferraum schwerer Fehler
-0064F1	H2-High-Alarm Kofferraum
-0064F2	H2-Sensor Motorraum schwerer Fehler
-0064F3	H2-High-Alarm Motorraum
-0064F4	H2-Sensor Tankkupplung schwerer Fehler
-0064F5	H2-High-Alarm Tankkupplung
-0064F6	H2-Sensor Passagierraum schwerer Fehler
-0064F7	H2-High-Alarm Passagierraum
-0064F8	H2-Sensor Nebensystemkapsel schwerer Fehler
-0064F9	H2-High-Alarm Nebensystemkapsel
-006500	Befull- und Entnahmeventil fur flussigen H2
-006501	H2-Alarm Kofferraum
-006502	Steuerventil fur flussigen H2
-006503	Steuerventil fur gasformigen H2
-006504	Teilstromregelventil
-006505	Motorabsperrventil
-006506	IBS an Batterie 1
-006507	IBS an Batterie 2
-006508	Befull- und Entnahmeventil fur gasformigen H2
-006509	Warmetauscher
-00CE07	PT-CAN Kommunikationsfehler
-00CE0B	Fullstands-CAN Kommunikationsfehler
-00CE0F	H2-CAN 1 Kommunikationsfehler
-00CE13	H2-CAN 2 Kommunikationsfehler
-00CE14	Botschaft (ENGINE_HVEH, 1D3)
-00CE15	Botschaft (TORQUE_3, AA)
-00CE16	Botschaft (KLEMMENSTATUS, 130)
-00CE18	Botschaft (GESCHWINDIGKEIT, 1A0)
-00CE19	Botschaft (STAT_ZV_KLAPPEN, 2FC)
-00CE1A	Botschaft (VERZOEGERUNG_ANF_EMF, AE)
-00CE1B	Botschaft (ENGINE_1, 1D0)
-00CE1C	Botschaft (GETRIEBEDATEN, BA)
-00CE1D	Botschaft (KILOMETERSTAND, 330)
-00CE1E	Botschaft (HS_PSCMP, H2-CAN 1, 648)
-00CE1F	Botschaft (HS_ENG, H2-CAN 1, 658)
-00CE20	Botschaft (HS_FUTA_CLT, H2-CAN 1, 660)
-00CE21	Botschaft (HS_SCAP, H2-CAN 2, 640)
-00CE22	Botschaft (HS_BOOT, H2-CAN 2, 650)
-00CE24	Botschaft (MM_M, Fuel-CAN, 258)
-00CE25	Botschaft (MM_T, Fuel-CAN, 258)
-00CE26	Botschaft (BEDIENUNG_AUDIO_TEL, 1D6)
-00FFFF	unbekannter Fehlerort
+0064C0	Leak test of valves
+0064C1	Battery 1 and 2
+0064C2	Battery 1
+0064C3	Tank insulation vacuum
+0064C4	Leak test of valves is due
+0064C5	Temperature sensor heat exchanger inlet
+0064C6	Temperature sensor compressor
+0064C7	Temperature sensor venturi nozzle inlet
+0064C8	Pressure sensor in control line for gaseous H2
+0064C9	Pressure sensor in control line for liquid H2
+0064CA	Pressure sensor inlet PRS pressure accumulator
+0064CB	Boil-off valve
+0064CC	TSE CAN message pressure
+0064CD	Additional vent valve
+0064CE	Pressure accumulator PRS valve
+0064CF	NSK purge PRS valve
+0064D0	Regeneration PRS valve
+0064D1	Control valve for extraction of liquid H2
+0064D2	Control valve for extraction of gaseous H2
+0064D3	Pneumatics, pressure build-up or reduction
+0064D4	Pressure error pressure accumulator
+0064D5	Pressure build-up error in pressure accumulator
+0064D6	Dehumidification not successful
+0064D7	PRS flushing not successful
+0064D8	Temperature sensor tank coupling
+0064D9	IBS communication battery 1
+0064DA	Control thermostat
+0064DB	Pressure relief valve leaking
+0064DC	Pressure relief valve blocked
+0064DD	TSE not calibrated/defective
+0064DE	TSE mass calculation
+0064DF	TSE level sensor channel 1
+0064E0	TSE level sensor channel 2
+0064E2	TSE temperature sensor channel 1
+0064E3	TSE temperature sensor channel 2
+0064E4	IBS communication battery 2
+0064E5	Battery 2
+0064E6	Safety valve
+0064E7	Filling and extraction valve for liquid H2
+0064E8	Defective vacuum at tank filler neck or filling and extraction valve blocked open during refuelling
+0064E9	Defective vacuum at tank filler neck or filling and extraction valve blocked open during H2 operation
+0064EA	Defective vacuum at tank filler neck or filling and extraction valve blocked open while not refuelling and not in H2 operation
+0064EB	H2 alarm engine compartment
+0064EC	Air pressure sensor, engine control
+0064ED	Battery 1
+0064EE	Battery 2
+0064F0	H2 sensor luggage compartment severe error
+0064F1	H2 high alarm luggage compartment
+0064F2	H2 sensor engine compartment severe error
+0064F3	H2 high alarm engine compartment
+0064F4	H2 sensor tank coupling severe error
+0064F5	H2 high alarm tank coupling
+0064F6	H2 sensor passenger compartment severe error
+0064F7	H2 high alarm passenger compartment
+0064F8	H2 sensor auxiliary system capsule severe error
+0064F9	H2 high alarm auxiliary system capsule
+006500	Filling and extraction valve for liquid H2
+006501	H2 alarm luggage compartment
+006502	Control valve for liquid H2
+006503	Control valve for gaseous H2
+006504	Partial flow control valve
+006505	Engine shut-off valve
+006506	IBS at battery 1
+006507	IBS at battery 2
+006508	Filling and extraction valve for gaseous H2
+006509	Heat exchanger
+00CE07	PT-CAN communication error
+00CE0B	Fill level CAN communication error
+00CE0F	H2-CAN 1 communication error
+00CE13	H2-CAN 2 communication error
+00CE14	Message (ENGINE_HVEH, 1D3)
+00CE15	Message (TORQUE_3, AA)
+00CE16	Message (KLEMMENSTATUS, 130)
+00CE18	Message (GESCHWINDIGKEIT, 1A0)
+00CE19	Message (STAT_ZV_KLAPPEN, 2FC)
+00CE1A	Message (VERZOEGERUNG_ANF_EMF, AE)
+00CE1B	Message (ENGINE_1, 1D0)
+00CE1C	Message (GETRIEBEDATEN, BA)
+00CE1D	Message (KILOMETERSTAND, 330)
+00CE1E	Message (HS_PSCMP, H2-CAN 1, 648)
+00CE1F	Message (HS_ENG, H2-CAN 1, 658)
+00CE20	Message (HS_FUTA_CLT, H2-CAN 1, 660)
+00CE21	Message (HS_SCAP, H2-CAN 2, 640)
+00CE22	Message (HS_BOOT, H2-CAN 2, 650)
+00CE24	Message (MM_M, Fuel-CAN, 258)
+00CE25	Message (MM_T, Fuel-CAN, 258)
+00CE26	Message (BEDIENUNG_AUDIO_TEL, 1D6)
+00FFFF	unknown fault location

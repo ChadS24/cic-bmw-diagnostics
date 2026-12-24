@@ -1,7 +1,7 @@
-000000	not bedatet 0000 fault
+000000	not assigned 0000 fault
 0029CC	0x29CC misfire, several cylinders
 0029CD	0x29CD misfire, Cylinder 1
-0029CE	0x29CE misfire, barrel 2
+0029CE	0x29CE misfire, cylinder 2
 0029CF	0x29CF misfire, cylinder 3
 0029D0	0x29D0 misfire, cylinder 4
 0029D9	0x29D9 misfire at low tank level
@@ -10,7 +10,7 @@
 0029DC	0x29DC cylinder injection cut
 0029E0	0x29E0 mixture control
 0029E1	0x29E1 mixture control 2
-0029E2	0x29E2 fuel injection bar pressure sensor signal
+0029E2	0x29E2 fuel rail pressure sensor signal
 0029F1	0x29F1 fuel pressure plausibility
 0029F2	0x29F2 high-pressure fuel system, fuel pressure
 0029F3	0x29F3 fuel pressure sensor, electric
@@ -19,13 +19,13 @@
 0029F6	0x29F6 catalyst conversion, overall system: below limit
 0029F7	0x29F7 conversion catalyst 2, Total System: below limit
 002A0D	0x2A0D exhaust gas recirculation valve control
-002A0E	0x2A0E exhaust gas recirculation valve control deviation Position control
+002A0E	0x2A0E Exhaust gas recirculation valve, control deviation, position control
 002A0F	0x2A0F exhaust gas recirculation valve, adaptation
 002A10	0x2A10 exhaust gas recirculation sensor signal
 002A19	0x2A19 tank ventilation valve actuation
 002A1A	0x2A1A tank ventilation system function
-002A26	0x2A26 catalyst conversion in the shift operation
-002A27	0x2A27 catalyst 2, conversion in the shift operation
+002A26	0x2A26 catalyst conversion in stratified operation
+002A27	0x2A27 catalyst 2, conversion in stratified operation
 002A29	0x2A29 fuel low pressure sensor
 002A2B	0x2A2B mixture control
 002A2C	0x2A2C mixture control 2
@@ -42,12 +42,12 @@
 002A99	0x2A99 Crankshaft - exhaust, reference
 002A9A	0x2A9A crankshaft - intake camshaft, synchronization
 002A9B	0x2A9B Crankshaft - exhaust camshaft synchronization
-002A9E	0x2A9E intake camshaft sensor, synchonisation
-002A9F	0x2A9F camshaft sensor outlet synchronization
-002AA0	0x2AA0 inlet camshaft sensor, signal
-002AA1	0x2AA1 camshaft sensor outlet signal
+002A9E	0x2A9E Intake camshaft sensor, synchronization
+002A9F	0x2A9F Exhaust camshaft sensor, synchronization
+002AA0	0x2AA0 Intake camshaft sensor, signal
+002AA1	0x2AA1 Exhaust camshaft sensor, signal
 002AA2	0x2AA2 intake camshaft sensor, gap loss
-002AA3	0x2AA3 camshaft sensor outlet gap loss
+002AA3	0x2AA3 Exhaust camshaft sensor, gap loss
 002AA4	0x2AA4 intake camshaft position monitoring
 002AA5	0x2AA5 exhaust camshaft position monitoring
 002AA8	0x2AA8 variable intake system servomotor: Control
@@ -69,12 +69,12 @@
 002AF2	0x2AF2 nitrogen oxide sensor, lambda linear
 002AF4	0x2AF4 nitrogen oxide sensor, electrically
 002AF6	0x2AF6 nitrogen oxide sensor, binary lambda
-002AF8	0x2AF8 nitrogen oxide sensor, oxygen sensor signal linearly: Shear test
-002AF9	0x2AF9 nitrogen oxide sensor, Nox signal: push test
+002AF8	0x2AF8 nitrogen oxide sensor, oxygen sensor signal linearly: overrun test
+002AF9	0x2AF9 nitrogen oxide sensor, Nox signal: overrun test
 002AFA	0x2AFA nitrogen oxide sensor, power supply
-002AFD	0x2AFD nitrogen oxide sensor, lambda probe signal binary: Shear test
+002AFD	0x2AFD nitrogen oxide sensor, lambda probe signal binary: overrun test
 002AFE	0x2AFE nitrogen oxide sensor adaptation
-002B00	0x2B00 overspeed, lean region
+002B00	0x2B00 Overspeed, lean range
 002B0C	0x2B0C crankshaft sensor, pulse width
 002B0D	0x2B0D crankshaft sensor, synchronization on startup
 002B0E	0x2B0E crankshaft sensor tooth Failed to Start
@@ -84,14 +84,14 @@
 002C28	0x2C28 lambda probe upstream of the catalyst 2, System Check
 002C2B	0x2C2B lambda probe upstream of the catalyst, System Check
 002C2C	0x2C2C lambda probe upstream of the catalyst 2, System Check
-002C2D	0x2C2D lambda probe upstream of the catalyst, shear test
-002C2E	0x2C2E lambda probe upstream of the catalyst 2, shear test
+002C2D	0x2C2D lambda probe upstream of the catalyst, overrun test
+002C2E	0x2C2E lambda probe upstream of the catalyst 2, overrun test
 002C31	0x2C31 lambda probe upstream of the catalyst, trimming control
 002C32	0x2C32 lambda probe upstream of the catalyst 2, trimming control
 002C39	0x2C39 lambda probe upstream of the catalyst, dynamics
 002C3A	0x2C3A lambda probe upstream of the catalyst 2, dynamics
-002C3B	0x2C3B lambda probe before catalytic converter, not infected
-002C3C	0x2C3C lambda probe upstream of the catalyst 2 is not infected
+002C3B	0x2C3B lambda probe before catalytic converter, not connected
+002C3C	0x2C3C lambda probe upstream of the catalyst 2 is not connected
 002C3D	0x2C3D lambda probe upstream of the catalyst, line fault
 002C3E	0x2C3E lambda probe upstream of the catalyst 2, line fault
 002C3F	0x2C3F DME, internal error: lambda probe, evaluation module
@@ -111,13 +111,13 @@
 002C87	0x2C87 exhaust temperature sensor signal
 002C9C	0x2C9C lambda probe heating before catalyst activation
 002C9D	0x2C9D heating lambda probe upstream of the catalyst 2, control
-002C9E	0x2C9E heating lambda probe on the catalyst, driving
+002C9E	0x2C9E heating lambda probe on the catalyst, activation
 002CA6	0x2CA6 heating lambda probe upstream of the catalyst, function
 002CA7	0x2CA7 heating lambda probe upstream of the catalyst 2, function
 002CA8	0x2CA8 heating lambda probe on the catalyst, function
 002CAA	0x2CAA lambda probe upstream of the catalyst, temperature
 002CAB	0x2CAB lambda probe 2 before catalyst, temperature
-002CEC	0x2CEC throttle actuator, clamps
+002CEC	0x2CEC throttle actuator, sticking
 002CED	0x2CED Throttle, stuck permanently
 002CEE	0x2CEE Throttle, stiff
 002CEF	0x2CEF throttle actuator, control
@@ -138,7 +138,7 @@
 002D1E	0x2D1E accelerator pedal module, pedal sensor 2, power supply
 002D1F	0x2D1F accelerator pedal module, pedal sensor potentiometer signal
 002D20	0x2D20 accelerator pedal module, pedal sensor, plausibility between signal 1 and signal 2
-002D28	0x2D28 differential pressure sensor, suction tube: Signal
+002D28	0x2D28 differential pressure sensor, intake manifold: Signal
 002D29	0x2D29 differential pressure sensor, intake manifold: Plausibility
 002D2A	0x2D2A differential pressure sensor, intake manifold: Adaptation
 002D50	0x2D50 DME, internal error: monitoring cruise control
@@ -152,7 +152,7 @@
 002D5A	0x2D5A monitoring motor torque limiting
 002D5C	0x2D5C DME, internal error: Monitoring Hardware
 002D5F	0x2D5F DME, internal error: Reset
-002D60	0x2D60 amount of fuel monitoring
+002D60	0x2D60 fuel quantity monitoring
 002D61	0x2D61 throttle control
 002D64	0x2D64 monitoring stoichiometric mixture
 002D67	0x2D67 DME, internal error: Monitoring processors
@@ -160,7 +160,7 @@
 002DC3	0x2DC3 monitoring terminal 15
 002DC5	0x2DC5 torque request on CAN, plausibility
 002DDA	0x2DDA CAN, CAS: signal failure
-002DEB	0x2DEB power management, network monitoring board
+002DEB	0x2DEB power management, vehicle electrical system monitoring
 002DEC	0x2DEC power management, battery monitoring
 002DED	0x2DED power management, closed-circuit protection
 002E18	0x2E18 ignition cylinder 1
@@ -169,7 +169,7 @@
 002E1B	0x2E1B ignition, cylinder 4
 002E30	0x2E30 injector cylinder 1, control
 002E31	0x2E31 cylinder injection valve 2, control
-002E32	0x2E32 injector cylinders 3, control
+002E32	0x2E32 injector cylinder 3, control
 002E33	0x2E33 injection valve cylinder 4, control
 002E68	0x2E68 knock sensor signal 1
 002E69	0x2E69 knock sensor signal 2
@@ -196,7 +196,7 @@
 002ECE	0x2ECE generator plausibility: electrically
 002ED0	0x2ED0 generator plausibility: Temperature
 002ED1	0x2ED1 generator mechanically
-002ED2	0x2ED2 generator controller wrongly
+002ED2	0x2ED2 generator controller incorrect
 002ED3	0x2ED3 generator type incorrect
 002EE0	0x2EE0 coolant temperature sensor, signal
 002EF5	0x2EF5 map-controlled thermostat, control
@@ -221,7 +221,7 @@
 002F68	0x2F68 clutch switch, plausibility
 002F71	0x2F71 E-box fan control
 002F76	0x2F76 atmospheric pressure sensor signal
-002F80	0x2F80 Motorabstellzeit, plausibility
+002F80	0x2F80 Engine off time, plausibility
 002F85	0x2F85 DME, internal fault: internal temperature sensor signal
 002F8F	0x2F8F accelerator and brake pedal module, plausibility
 002F91	0x2F91 speed limitation when the vehicle
@@ -230,33 +230,33 @@
 002FA3	0x2FA3 coding missing
 002FA4	0x2FA4 Wrong Record
 002FAB	0x2FAB Active engine mounting, electrically
-002FBE	0x2FBE fuel pressure after motor stop
+002FBE	0x2FBE fuel pressure after engine stop
 002FC0	0x2FC0 fuel pressure measuring range
 002FC1	0x2FC1 quantity control valve
 002FC6	0x2FC6 Power save mode active
 002FC7	0x2FC7 power saving mode 2 active
 002FCC	0x2FCC MSA, enable line
 002FCE	0x2FCE zero passage sensor, signal
-002FCF	0x2FCF zero gear sensor, plausibility
-002FD0	0x2FD0 zero gear sensor, adaptation process
-002FD3	0x2FD3 brake negative pressure sensor signal
+002FCF	0x2FCF neutral gear sensor, plausibility
+002FD0	0x2FD0 neutral gear sensor, adaptation process
+002FD3	0x2FD3 brake vacuum sensor signal
 002FD4	0x2FD4 brake vacuum sensor, plausibility
 002FD8	0x2FD8 quick start, cancel
-003070	0x3070 cylinder equalization over uneven running cylinder 1
-003071	0x3071 cylinder equalization over uneven running cylinder 2
-003072	0x3072 cylinder equalization over uneven running cylinder 3
-003073	0x3073 cylinder equalization over uneven running cylinder 4
-00307C	0x307C cylinder equalization over Lambda cylinder 1
-00307D	0x307D cylinder equalization over Lambda cylinder 2
-00307E	0x307E cylinder equalization over Lambda cylinder 3
-00307F	0x307F cylinder equalization over Lambda cylinder 4
+003070	0x3070 cylinder equalization via uneven running cylinder 1
+003071	0x3071 cylinder equalization via uneven running cylinder 2
+003072	0x3072 cylinder equalization via uneven running cylinder 3
+003073	0x3073 cylinder equalization via uneven running cylinder 4
+00307C	0x307C cylinder equalization via Lambda cylinder 1
+00307D	0x307D cylinder equalization via Lambda cylinder 2
+00307E	0x307E cylinder equalization via Lambda cylinder 3
+00307F	0x307F cylinder equalization via Lambda cylinder 4
 0030A0	0x30A0 ignition coil cylinder 1, control
 0030A1	0x30A1 ignition coil cylinder 2, drive
-0030A2	0x30A2 ignition coil cylinders 3, control
+0030A2	0x30A2 ignition coil cylinder 3, control
 0030A3	0x30A3 ignition coil cylinder 4, control
 0030AC	0x30AC injector cylinder 1, control
 0030AD	0x30AD cylinder injection valve 2, control
-0030AE	0x30AE injector cylinders 3, control
+0030AE	0x30AE injector cylinder 3, control
 0030AF	0x30AF injection valve cylinder 4, control
 0030BA	0x30BA injectors x, y (, z) or DME, internal fault
 0030BB	0x30BB injectors x, y (, z) or DME, internal fault
@@ -273,13 +273,13 @@
 0030D6	0x30D6 nitrogen oxide sensor, plausibility
 0030D8	0x30D8 nitrogen oxide sensor, sensor poisoning
 0030DA	0x30DA nitrogen oxide sensor, signal
-0030DC	0x30DC nitrogen oxide Senor, heating
-0030DE	0x30DE nitrogen oxide sensor - Lambda probe before Kat, correlation
+0030DC	0x30DC nitrogen oxide sensor, heating
+0030DE	0x30DE nitrogen oxide sensor - Lambda probe before catalytic converter, correlation
 0030E0	0x30E0 nitrogen oxide sensor, offset
 0030E4	0x30E4 nitrogen oxide sensor, aging
 0030E6	0x30E6 nitrogen oxide sensor, dynamics
 0030E9	0x30E9 nitrogen oxide catalyst aging
-0030EA	0x30EA DeNox catalyst verschwefelt,
+0030EA	0x30EA DeNox catalyst sulphated,
 003104	0x3104 rough running, stratified charge operation
 003105	0x3105 rough running, stratified charge operation: warm-up phase
 003701	0x3701 engine mechanics, system testing
@@ -314,8 +314,8 @@
 00CDAE	0xCDAE message (time / date, 2F8)
 00CDAF	0xCDAF message (Status trailers, 2E4)
 00CDB0	0xCDB0 message (display transmission data 1D2)
-00CDB1	0xCDB1 message (status Zentralveriegelung, 2FC)
-00CDB2	0xCDB2 message (status seat occupancy Gurtkontakte, 2FA)
+00CDB1	0xCDB1 message (status central locking, 2FC)
+00CDB2	0xCDB2 message (status seat occupancy belt contacts, 2FA)
 00CDB3	0xCDB3 message (torque demand steering, B9)
 00CDB4	0xCDB4 message (transmission data 3, 3B1) is missing
 00CDB6	0xCDB6 message (operation button MSA, 195)

@@ -3,54 +3,54 @@
 002713	Coding Event: signature error
 002714	Coding Event: wrong vehicle
 002715	Coding Event: invalid data
-024000	Energiesparmode aktiv
+024000	Energy saving mode active
 02FF40	DM test appl
 240000	VSM Event Opmode
-4003A0	Ausfall CAN-ID 3A0
+4003A0	Failure CAN ID 3A0
 400401	DM queue full
 400402	DM queue deleted
-401001	DM Event Zeitbotschaft Timeout
+401001	DM event time message timeout
 402847	PIA E Io Error
-93080C	Unterspannung
-93080D	Uberspannung KL30L/KL30E
-930820	CAS4-Versorgung KL30L / KL30E: Unterspannung
-930821	Bremssignale BLSH: Kurzschluss Masse
-930822	P-Signal PN_KUPPL: Kurzschluss Masse
-930823	Kupplungssignal PN_KUPPL
-930824	Bedientaster MSA
-930825	Komfortstartleitung A_S_START: Kurzschluss Masse
-930826	Fehler Motorstart bei Anlasserbetrieb: Kurzschluss Masse
-930827	Geschwindigkeitssignal DFA_EMF
-930828	Hallsensor SSTA
-930829	Hallsensor SSTB
-93082A	Treiber 15WUP
+93080C	Undervoltage
+93080D	Overvoltage KL30L/KL30E
+930820	CAS4 supply KL30L / KL30E: undervoltage
+930821	Brake signals BLSH: short circuit ground
+930822	P signal PN_KUPPL: short circuit to ground
+930823	Clutch signal PN_KUPPL
+930824	MSA control button
+930825	Comfort start line A_S_START: short circuit to ground
+930826	Error engine start in starter mode: short circuit to ground
+930827	Speed signal DFA_EMF
+930828	Hall sensor SSTA
+930829	Hall sensor SSTB
+93082A	Driver 15WUP
 93082B	KL15WUP_RS
-93082C	Treiber KL30B1: Kurzschluss Masse
-93082D	Treiber KL30B2
-93082E	Treiber KL30B3
-93082F	Treiber KL15-1: Kurzschluss Masse
-930830	Treiber KL15-2
-930831	Treiber KL15-3
-930832	Treiber KL15N: Kurzschluss Masse
-930833	Treiber KL50L
-930834	Treiber KL5MSA / KL50L_RS
-930835	Treiber LED_SST
-930836	Treiber LED_MSA
-930837	Treiber VCC_HALL1
-930838	Treiber VC_HALL2
-930839	Fehler Freigabe CoProzessor
-93083A	Ungleiche CRC-Summe CoProzessor
-930841	Bremssignale BLSH: Kurzschluss Batteriespannung
-930842	Bremssgnale BLSL: Kurzschluss Batteriespannung
-930843	Bremssignale BLSL: Kurzschluss Masse
-930846	P-Signal PN_KUPPL: Kurzschluss Batteriespannung
-93084A	Komfortstartleitung A_S_START: Kurzschluss Masse
-930851	Fehler Motorstart bei Anlasserbetrieb: Relaiskleber
-930852	Fehler Motorstart bei Anlasserbetrieb: Motor dreht nicht
-930856	Treiber KL30B1: Kurzschluss Batteriespannung
-930861	Treiber KL15-1: Kurzschluss Batteriespannung
-930871	Treiber KL15N: Kurzschluss Batteriespannung
+93082C	Driver KL30B1: short circuit to ground
+93082D	Driver KL30B2
+93082E	Driver KL30B3
+93082F	Driver KL15-1: short circuit to ground
+930830	Driver KL15-2
+930831	Driver KL15-3
+930832	Driver KL15N: short circuit to ground
+930833	Driver KL50L
+930834	Driver KL5MSA / KL50L_RS
+930835	Driver LED_SST
+930836	Driver LED_MSA
+930837	Driver VCC_HALL1
+930838	Driver VC_HALL2
+930839	Error enable coprocessor
+93083A	Unequal CRC sum coprocessor
+930841	Brake signals BLSH: short circuit battery voltage
+930842	Brake signals BLSL: short circuit battery voltage
+930843	Brake signals BLSL: short circuit ground
+930846	P signal PN_KUPPL: short circuit to battery voltage
+93084A	Comfort start line A_S_START: short circuit to ground
+930851	Error engine start in starter mode: relay stuck
+930852	Error engine start in starter mode: engine does not turn
+930856	Driver KL30B1: short circuit to battery voltage
+930861	Driver KL15-1: short circuit to battery voltage
+930871	Driver KL15N: short circuit to battery voltage
 D9045F	Body-CAN Bus
 D90468	Body-CAN Control Module Bus OFF
-D90BFF	DM_TEST_COM Standardcore Diagnosemodul Testfehlerspeichereintrag
-FFFFFF	unbekannter Fehlerort
+D90BFF	DM_TEST_COM standard core diagnostic module test fault memory entry
+FFFFFF	unknown fault location

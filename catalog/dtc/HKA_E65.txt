@@ -1,33 +1,33 @@
-00A1E8	Belueftungsmotor links
-00A1E9	Belueftungsmotor rechts
-00A1EA	Schichtungsmotor links
-00A1EB	Schichtungsmotor rechts
-00A1EC	Geblaese-Endstufe
-00A1ED	Poti Temperatur links
-00A1EE	Poti Temperatur rechts
-00A1EF	Poti Geblaese links
-00A1F0	Poti Geblaese rechts
-00A1F1	Verdampfertemperaturfuehler
-00A1F2	Schichtungstemperatur links
-00A1F3	Schichtungstemperatur rechts
-00A1F4	Monitor Tastenerfassung
-00A1F5	Kaeltemittelventil Front
-00A1F6	Kaeltemittelventil Fond
-00A1F7	Symbolbeleuchtung linkes BDT
-00A1F8	Symbolbeleuchtung Kuehlfach
-00A1F9	Funktionsbeleuchtung OFF
-00A1FA	Funktionsbeleuchtung MAX-AC
-00A1FB	Funktionsbeleuchtung KUEHLFACH
-00A1FC	Monitor VCC linker Satellit
-00A201	KCAN: Aussentemperatur ( Kombi )
-00A202	KCAN: Dimmung ( LSZ )
-00A203	KCAN: Klemmenstatus ( CAS )
-00A204	KCAN: Motordrehzahl ( DME1 )
-00A205	KCAN: Powermanagement Batteriespannung ( PM )
-00A206	KCAN: Kuehlmitteltemperatur ( DME1 )
-00A207	Energiesparmode aktiv
-00E744	KCAN, Physikalischer Busfehler
-00E745	Netzwerkmanagementfehler
-00E746	MUX4-Busfehler
+00A1E8	Ventilation motor left
+00A1E9	Ventilation motor right
+00A1EA	Stratification motor left
+00A1EB	Stratification motor right
+00A1EC	Blower output stage
+00A1ED	Potentiometer temperature left
+00A1EE	Potentiometer temperature right
+00A1EF	Potentiometer blower left
+00A1F0	Potentiometer blower right
+00A1F1	Evaporator temperature sensor
+00A1F2	Stratification temperature left
+00A1F3	Stratification temperature right
+00A1F4	Monitor button detection
+00A1F5	Refrigerant valve front
+00A1F6	Refrigerant valve rear
+00A1F7	Symbol lighting left BDT
+00A1F8	Symbol lighting cool box
+00A1F9	Function lighting OFF
+00A1FA	Function lighting MAX-AC
+00A1FB	Function lighting KUEHLFACH
+00A1FC	Monitor VCC left satellite
+00A201	KCAN: outside temperature ( instrument cluster )
+00A202	KCAN: dimming ( LSZ )
+00A203	KCAN: terminal status ( CAS )
+00A204	KCAN: engine speed ( DME1 )
+00A205	KCAN: power management battery voltage ( PM )
+00A206	KCAN: coolant temperature ( DME1 )
+00A207	Energy saving mode active
+00E744	KCAN, physical bus error
+00E745	Network management error
+00E746	MUX4 bus error
 00E747	CAN-Controller, Bus Off
-00FFFF	unbekannter Fehlerort
+00FFFF	unknown fault location

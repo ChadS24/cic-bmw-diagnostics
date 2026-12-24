@@ -18,74 +18,74 @@
 009ABF	Timeout ID 71H (SGM_SIM)
 009AC0	Coding data Checksum error
 009AC1	Coding not complete
-009AC2	Pre-Drive-Check_3 : to few telegrams
+009AC2	Pre-Drive-Check_3 : too few telegrams
 009AC3	Pre-Drive-Check_3 : Data error in telegrams
 009AC4	Pre-Drive-Check_3 : Transfer error
-009AC5	unplausible crash severity
-009AC6	Error Acceleration sensor:Offset to big (x-direction)
-009AC7	Error Acceleration sensor:Self check value to big (x-direction
-009AC8	Error Acceleration sensor:Self check value to few (x-direction
-009AC9	Error Acceleration sensor:Offset to big (y-direction)
-009ACA	Error Acceleration sensor:Self check value to big (y-direction
-009ACB	Error Acceleration sensor:Self check value to few (y-direction
+009AC5	implausible crash severity
+009AC6	Error Acceleration sensor:Offset too big (x-direction)
+009AC7	Error Acceleration sensor:Self check value too big (x-direction
+009AC8	Error Acceleration sensor:Self check value too low (x-direction
+009AC9	Error Acceleration sensor:Offset too big (y-direction)
+009ACA	Error Acceleration sensor:Self check value too big (y-direction
+009ACB	Error Acceleration sensor:Self check value too low (y-direction
 009ACC	Algorithm-parameter inconsistent
 009ACD	COP-Watchdog faulty
-009AF0	short or (wiring) break H/L-Side-Switch detonation circuit1
-009AF1	short detonation circuit1 after Ground
-009AF2	short detonation circuit1 after Plus
-009AF3	resistor detonation pill detonation circuit1 to few
-009AF4	resistor detonation pill detonation circuit1 to big
-009AF5	resistor detonation pill detonation circuit1 not measured
+009AF0	short or (wiring) break H/L-Side-Switch firing circuit1
+009AF1	short firing circuit1 to Ground
+009AF2	short firing circuit1 to B+
+009AF3	resistance squib firing circuit1 too low
+009AF4	resistance squib firing circuit1 too big
+009AF5	resistance squib firing circuit1 not measured
 009AF6	(wiring) break detonation circuit1
-009AF7	Voltage detonation circuit1 n.i.O.
-009AF8	detonation capacitor detonation circuit1 n.i.O.
-009AF9	Coding/Configuration detonation circuit1 dissonant
+009AF7	Voltage detonation circuit1 not OK
+009AF8	detonation capacitor detonation circuit1 not OK
+009AF9	Coding/Configuration firing circuit1 inconsistent
 009AFA	(wiring) break Discharge circuit detonation circuit1
-009AFB	short or (wiring) break H/L-Side-Switch detonation circuit2
-009AFC	short detonation circuit2 after Ground
-009AFD	short detonation circuit2 after Plus
-009AFE	resistor detonation pill detonation circuit2 to few
-009AFF	resistor detonation pill detonation circuit2 to big
-009B00	resistor detonation pill detonation circuit2 not measured
+009AFB	short or (wiring) break H/L-Side-Switch firing circuit2
+009AFC	short firing circuit2 to Ground
+009AFD	short firing circuit2 to B+
+009AFE	resistance squib firing circuit2 too low
+009AFF	resistance squib firing circuit2 too big
+009B00	resistance squib firing circuit2 not measured
 009B01	(wiring) break detonation circuit2
-009B02	Voltage detonation circuit2 n.i.O.
-009B03	detonation capacitor detonation circuit2 n.i.O.
-009B04	Coding/Configuration detonation circuit2 dissonant
+009B02	Voltage detonation circuit2 not OK
+009B03	detonation capacitor detonation circuit2 not OK
+009B04	Coding/Configuration firing circuit2 inconsistent
 009B05	(wiring) break Discharge circuit detonation circuit2
 009B06	Detonation activated
 009B07	Error at alarm path
 009B09	U-ASE-Control lower value under run
 009B10	U-ASE-Control upper value exceeded
-009B11	rollover modul ingterface error invalid error code
-009B12	rollover modul faulty calibration data
-009B13	rollover modul Coprocessor not available
-009B14	rollover modul ingterface error invalid call
-009B15	rollover modul ingterface error invalid order of calls
-009B16	rollover modul ingterface error illegal Reentrance
-009B17	rollover modul Arming-Path Error from Low-g-Sensor test
-009B18	rollover modul Arming-Path short cut against ground
-009B19	rollover modul Arming-Path short cut to plus
-009B1A	rollover modul Winkelbeschl.-Sensor Self diagnostic circuit error
-009B1B	rollover modul Winkelbeschl.-Sensor Error while starting self diagnostic
-009B1C	rollover modul Winkelbeschl.-Sensor Error while ending self diagnostic
-009B1D	rollover modul Winkelbeschl.-Sensor Zero posiion by initialization faulty
-009B1E	rollover modul Winkelbeschl.-Sensor Error of self-diagnostics
-009B1F	rollover modul Winkelbeschl.-Sensor short cut to plus
-009B20	rollover modul Winkelbeschl.-Sensor short cut against ground
-009B21	rollover modul Vertical acceleration sensor Low-g Self diagnostic error by excitation of deflcetion
-009B22	rollover modul Vertical acceleration sensor Low-g zero bias faulty
-009B23	rollover modul Vertical acceleration sensor Low-g short cut to plus
-009B24	rollover modul Vertical acceleration sensor Low-g short cut against ground
-009B25	rollover modul ingterface error Invalid data from rollover modul
-009B26	rollover modul Coding ot activate rollover faulty
-009B27	rollover modul Arming-Path Error from High-G-Sensor test
+009B11	rollover module interface error invalid error code
+009B12	rollover module faulty calibration data
+009B13	rollover module coprocessor not available
+009B14	rollover module interface error invalid call
+009B15	rollover module interface error invalid order of calls
+009B16	rollover module interface error illegal reentrance
+009B17	rollover module arming path error from low-g sensor test
+009B18	rollover module arming path short circuit to ground
+009B19	rollover module arming path short circuit to B+
+009B1A	rollover module angular accel. sensor self-diagnosis circuit error
+009B1B	rollover module angular accel. sensor error while starting self-diagnosis
+009B1C	rollover module angular accel. sensor error while ending self-diagnosis
+009B1D	rollover module angular accel. sensor zero position at initialization faulty
+009B1E	rollover module angular accel. sensor self-diagnosis error
+009B1F	rollover module angular accel. sensor short circuit to B+
+009B20	rollover module angular accel. sensor short circuit to ground
+009B21	rollover module vertical acceleration sensor low-g self-diagnosis error by excitation of deflection
+009B22	rollover module vertical acceleration sensor low-g zero bias faulty
+009B23	rollover module vertical acceleration sensor low-g short circuit to B+
+009B24	rollover module vertical acceleration sensor low-g short circuit to ground
+009B25	rollover module interface error invalid data from rollover module
+009B26	rollover module coding to activate rollover faulty
+009B27	rollover module arming path error from high-g sensor test
 009B29	FeTraWe active
-009B2A	Communication with detonation-IC disturbed
-009B2B	short or (wiring) break Low-Side-Schalter detonation circuit1
-009B2C	short or (wiring) break High-Side-Schalter detonation circuit1
-009B2D	short or (wiring) break Low-Side-Schalter detonation circuit2
-009B2E	short or (wiring) break High-Side-Schalter detonation circuit2
-009B30	rollover modul ingterface error Data logging
-009B32	rollover modul Arming-Path Error Suspicion of short cut to plus
+009B2A	Communication with ignition-IC disturbed
+009B2B	short or (wiring) break low-side switch detonation circuit1
+009B2C	short or (wiring) break high-side switch detonation circuit1
+009B2D	short or (wiring) break low-side switch detonation circuit2
+009B2E	short or (wiring) break high-side switch detonation circuit2
+009B30	rollover module interface error data logging
+009B32	rollover module arming path error, suspected short circuit to B+
 009B33	EAM-Parameter inconsistent
-009B42	rollover modul Signal on Arming-Line faulty
+009B42	rollover module signal on arming line faulty

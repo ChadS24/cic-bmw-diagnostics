@@ -1,133 +1,133 @@
-004F00	Ebene 2 Getriebe
-004F01	Ebene 2 RAM
-004F02	Ebene 2 Input
-004F03	Ebene 2 Kupplung
-004F04	Ebene 3
-004F20	NVRAM Laden unplausibel
-004F21	Auswertung ESTATE
-004F22	Adaptionswerte Getriebe
-004F40	Druckbandunterschreitung HE/Hydraulikeinheit
-004F41	Druckbandueberschreitung HE/Hydraulikeinheit
-004F42	Baugruppe HE/Hydraulikeinheit
-004F43	Einschaltdauer HE/Hydraulikeinheit
-004F44	Missbrauch HE/Hydraulikeinheit
-004F45	Getriebetemperatur ueberschritten
-004F60	Getriebeadaption
-004F61	Offsetadaption des Laengsbeschleunigungssensors
-004F62	Kupplungsadaption
-004F63	Entlueftungen
-004F64	Aktionsmodi
-004F65	Energiesparmodi
-004F66	Adaptionsprogramme Getriebe nicht vollstaendig durchgefuehrt
-004F67	Adaptionsprogramme Kupplung nicht vollstaendig durchgefuehrt
-004F80	Getriebeproblem
-004F81	Uebersetzungspruefung unplausibel
-004F82	Einlegehaenger 1/R
-004F83	Einlegehaenger 3/5
-004F84	Einlegehaenger 7/6
-004F85	Einlegehaenger 4/2
-004F86	Kupplung trennt nicht
-004FA0	Ansteuerung Kupplung
-004FA1	Kupplungsueberlastung
-005000	Auswertung Motorhaubenkontakt
-005001	Auswertung Motorhaubenkontakt im Fahrbetrieb
-005002	Auswertung Waehlhebel
-005003	Auswertung Wake up
-005004	Auswertung Programmwahlschalter Plus
-005005	Auswertung Programmwahlschalter Minus
-005006	Auswertung Lenkradschalter +
-005007	Auswertung Lenkradschalter -
-005008	Auswertung Handbremse
-005100	Auswertung Hydrauliktemperatur-Sensor
-005101	Auswertung Hydraulikdrucksensor
-005102	Auswertung Laengsbeschleunigung
-005103	Spannungsversorgung Ubatt
-005104	Spannungsversorgung A
-005105	Spannungsversorgung B
-005106	Auswertung Getriebepositionssensor Schaltstange R/1 Hauptsensor
-005107	Auswertung Getriebepositionssensor Schaltstange R/1 redundanter Sensor
-005108	Auswertung Getriebepositionssensor Schaltstange 5/3
-005109	Auswertung Getriebepositionssensor Schaltstange 2/4
-00510A	Auswertung Getriebepositionssensor Schaltstange 6/7
-00510B	Auswertung Getriebeeingangsdrehzahl
-00510C	Auswertung Motordrehzahl (Sensor)
-00510D	Auswertung Kupplungspositionssensor Hauptsensor
-00510E	Auswertung Kupplungspositionssensor redundanter Sensor
-005200	Auswertung Motordrehzahl (CAN)
-005201	Auswertung Radgeschwindigkeit hinten links
-005202	Auswertung Radgeschwindigkeit hinten rechts
-005203	Auswertung Radgeschwindigkeit vorne links
-005204	Auswertung Radgeschwindigkeit vorne rechts
-005206	Auswertung Betriebsbremssignal
-005208	Auswertung Drehmoment
-005209	Auswertung Fahrpedal
-00520A	Auswertung Lenkwinkel
-00520B	Auswertung Querbeschleunigung
-00520C	Auswertung Laengsbeschleunigung
-00520D	Auswertung Leerlaufdrehzahl
-00520E	Auswertung Status Geschwindigkeitsregelung
-00520F	Auswertung Status Fahrertuer
-005210	Auswertung Status Klemme R, 15 und 50
-005211	Auswertung Schluesselnummer
-005212	Auswertung Status Anhaenger
-005213	Auswertung Status Regelung
-005214	Auswertung Status DSC
-005215	Auswertung Status Verzoegerung
-005216	Auswertung Status Quittierung DSC ASC
-005217	Auswertung Bremsdruck
-005218	Auswertung Drehzahl Temperaturbereich 1
-005219	Auswertung Drehzahl Temperaturbereich 2
-00521A	Auswertung Begrenzerdrehzahl
-00521B	Auswertung Status OBD Steuerfunktionen
-00521C	Auswertung Status Schalter Warmlauf
-005400	Auswertung Shift Lock
-005401	Auswertung Anlasserfreigabe
-005402	Auswertung Hydraulikpumpenrelais
-005403	Ansteuerung Waehlhebel LED R
-005404	Ansteuerung Waehlhebel LED N
-005405	Ansteuerung Waehlhebel LED S/D
-005406	Ansteuerung Relais Getriebeoelpumpe
-005500	Ansteuerung Getriebeventil DRV1
-005501	Ansteuerung Getriebeventil DRV2
-005502	Ansteuerung Getriebeventil PWV1
-005503	Ansteuerung Getriebeventil PWV2
-005504	Ansteuerung Getriebeventil PWV3
-005505	Ansteuerung Getriebeventil PWV4
-005506	Ansteuerung Kupplungsventil
-005507	Spannungsversorgung Magnetventile PWV1, PWV3 und PWV4
-005508	Spannungsversorgung Magnetventile DRV1, DRV2
-005509	Spannungsversorgung Magnetventile PWV2 und Kupplungsventil
-00CF07	Botschaft Bus Off PT CAN
+004F00	Level 2 transmission
+004F01	Level 2 RAM
+004F02	Level 2 input
+004F03	Level 2 clutch
+004F04	Level 3
+004F20	NVRAM loading implausible
+004F21	Evaluation ESTATE
+004F22	Transmission adaptation values
+004F40	Pressure band undershot HE/hydraulic unit
+004F41	Pressure band exceeded HE/hydraulic unit
+004F42	Assembly HE/hydraulic unit
+004F43	Duty cycle HE/hydraulic unit
+004F44	Misuse HE/hydraulic unit
+004F45	Transmission temperature exceeded
+004F60	Transmission adaptation
+004F61	Offset adaptation of longitudinal acceleration sensor
+004F62	Clutch adaptation
+004F63	Vents
+004F64	Action modes
+004F65	Energy saving modes
+004F66	Transmission adaptation programs not completed
+004F67	Clutch adaptation programs not completed
+004F80	Transmission problem
+004F81	Ratio check implausible
+004F82	Shift fork 1/R
+004F83	Shift fork 3/5
+004F84	Shift fork 7/6
+004F85	Shift fork 4/2
+004F86	Clutch does not disengage
+004FA0	Activation clutch
+004FA1	Clutch overload
+005000	Evaluation hood contact
+005001	Evaluation hood contact while driving
+005002	Evaluation selector lever
+005003	Evaluation wake-up
+005004	Evaluation program selector switch plus
+005005	Evaluation program selector switch minus
+005006	Evaluation steering wheel switch +
+005007	Evaluation steering wheel switch -
+005008	Evaluation handbrake
+005100	Evaluation hydraulic temperature sensor
+005101	Evaluation hydraulic pressure sensor
+005102	Evaluation longitudinal acceleration
+005103	Power supply Ubatt
+005104	Power supply A
+005105	Power supply B
+005106	Evaluation transmission position sensor shift rod R/1 main sensor
+005107	Evaluation transmission position sensor shift rod R/1 redundant sensor
+005108	Evaluation transmission position sensor shift rod 5/3
+005109	Evaluation transmission position sensor shift rod 2/4
+00510A	Evaluation transmission position sensor shift rod 6/7
+00510B	Evaluation transmission input speed
+00510C	Evaluation engine speed (sensor)
+00510D	Evaluation clutch position sensor main sensor
+00510E	Evaluation clutch position sensor redundant sensor
+005200	Evaluation engine speed (CAN)
+005201	Evaluation wheel speed rear left
+005202	Evaluation wheel speed rear right
+005203	Evaluation wheel speed front left
+005204	Evaluation wheel speed front right
+005206	Evaluation service brake signal
+005208	Evaluation torque
+005209	Evaluation accelerator pedal
+00520A	Evaluation steering angle
+00520B	Evaluation lateral acceleration
+00520C	Evaluation longitudinal acceleration
+00520D	Evaluation idle speed
+00520E	Evaluation cruise control status
+00520F	Evaluation driver's door status
+005210	Evaluation status terminal R, 15 and 50
+005211	Evaluation key number
+005212	Evaluation trailer status
+005213	Evaluation control status
+005214	Evaluation DSC status
+005215	Evaluation deceleration status
+005216	Evaluation status acknowledgement DSC ASC
+005217	Evaluation brake pressure
+005218	Evaluation engine speed temperature range 1
+005219	Evaluation engine speed temperature range 2
+00521A	Evaluation limiter speed
+00521B	Evaluation status OBD control functions
+00521C	Evaluation status warm-up switch
+005400	Evaluation Shift Lock
+005401	Evaluation starter enable
+005402	Evaluation hydraulic pump relay
+005403	Activation selector lever LED R
+005404	Activation selector lever LED N
+005405	Activation selector lever LED S/D
+005406	Activation transmission oil pump relay
+005500	Activation transmission valve DRV1
+005501	Activation transmission valve DRV2
+005502	Activation transmission valve PWV1
+005503	Activation transmission valve PWV2
+005504	Activation transmission valve PWV3
+005505	Activation transmission valve PWV4
+005506	Activation clutch valve
+005507	Power supply solenoid valves PWV1, PWV3 and PWV4
+005508	Power supply solenoid valves DRV1, DRV2
+005509	Power supply solenoid valves PWV2 and clutch valve
+00CF07	Message bus off PT CAN
 00CF0B	Bus Off Local CAN
-00CF12	Botschaft Fahrlicht
-00CF13	Botschaft Raddruecke
-00CF14	Botschaft Aussentemperatur Relativzeit
-00CF15	Botschaft Bedienung Getriebewahlschalter
-00CF16	Botschaft Geschwindigkeit
-00CF17	Botschaft Kilometerstand Istwert/Reichweite
-00CF18	Botschaft Klemmenstatus
-00CF19	Botschaft Lenkradwinkel
-00CF1A	Botschaft Radgeschwindigkeit
-00CF1B	Botschaft Radtoleranzabgleich
-00CF1C	Botschaft Status Anhaenger
-00CF1D	Botschaft Status DSC
-00CF1E	Botschaft Status Kombi
-00CF1F	Botschaft ZV Klappenzustand
-00CF20	Botschaft Netzwerk Management
-00CF25	Botschaft DME 1
-00CF26	Botschaft DME 2
-00CF27	Botschaft DME 3
-00CF28	Botschaft Drehmoment 1
-00CF29	Botschaft Drehmoment 3
-00CF2A	Botschaft Motordaten
-00CF2B	Botschaft M-Drive
-00CF30	Botschaft Checkcontrol-Meldung
-00CF31	Botschaft Anzeige Getriebedaten
-00CF32	Botschaft Drehmomentanforderung EGS
-00CF33	Botschaft Verzoegerungsanforderung ACC
-00CF34	Botschaft Getriebedaten
-00CF35	Botschaft SMG 1
-00CF36	Botschaft SMG 2
-00CF37	Botschaft SMG 3
-00CF38	Botschaft Rohdaten Laengsbeschleunigung
-00FFFF	unbekannter Fehlerort
+00CF12	Message driving lights
+00CF13	Message wheel pressures
+00CF14	Message outside temperature relative time
+00CF15	Message operation gear selector switch
+00CF16	Message speed
+00CF17	Message mileage actual value/range
+00CF18	Message terminal status
+00CF19	Message steering wheel angle
+00CF1A	Message wheel speed
+00CF1B	Message wheel tolerance calibration
+00CF1C	Message status trailer
+00CF1D	Message status DSC
+00CF1E	Message status instrument cluster
+00CF1F	Message central locking flap status
+00CF20	Message network management
+00CF25	Message DME 1
+00CF26	Message DME 2
+00CF27	Message DME 3
+00CF28	Message torque 1
+00CF29	Message torque 3
+00CF2A	Message engine data
+00CF2B	Message M-Drive
+00CF30	Message Check Control message
+00CF31	Message display transmission data
+00CF32	Message torque request EGS
+00CF33	Message deceleration request ACC
+00CF34	Message transmission data
+00CF35	Message SMG 1
+00CF36	Message SMG 2
+00CF37	Message SMG 3
+00CF38	Message raw data longitudinal acceleration
+00FFFF	unknown fault location

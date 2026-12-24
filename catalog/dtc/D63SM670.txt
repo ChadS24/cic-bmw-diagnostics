@@ -1,1076 +1,1076 @@
-003E90	Kurbelwellengeber, Signal
-003E91	Kurbelwellengeber, Signal
-003E95	Ansauglufttemperatursensor 2
-003E96	Ansauglufttemperatursensor 2
-003E97	Ansauglufttemperatursensor 2
-003E9A	Partikelfiltersystem Bank 2
-003E9B	Partikelfiltersystem Bank 2
-003E9C	Partikelfiltersystem Bank 2
-003EA5	Ansauglufttemperatursensor 2, Signal
-003EA6	Ansauglufttemperatursensor 2, Signal
-003EAA	Raildruck-Plausibilitaet CPC (gekoppelte Druck/Mengen-Regelung)
-003EB0	Drehzahlberechnung
-003EB5	Luftmassenmesser 2
-003EB6	Luftmassenmesser 2
-003EBA	Raildruck-Plausibilitaet CPC (gekoppelte Druck/Mengen-Regelung)
-003EC0	Nockenwellengeber, Signal
-003EC1	Nockenwellengeber, Signal
-003EC7	Ueberwachung Master/Slave
-003ECA	Raildruck-Plausibilitaet CPC (gekoppelte Druck/Mengen-Regelung)
-003ED5	Luftmassenmesser 2
-003ED6	Luftmassenmesser 2
-003ED7	Luftmassenmesser 2
-003EDC	Variantencodierung
-003EDD	Variantencodierung
-003EE0	Kuehlmitteltemperatursensor, Signal
-003EE1	Kuehlmitteltemperatursensor, Signal
-003EE2	Kuehlmitteltemperatursensor, Signal
-003EE3	Kuehlmitteltemperatursensor, Signal
-003EE5	Luftmassenmesser 2
-003EE6	Luftmassenmesser 2
-003EE7	Luftmassenmesser 2
-003EEA	Powermanagement Ruhestrom (Layer_PMRUHVERL)
-003EEB	Powermanagement Ruhestrom (Layer_PMRUHVERL)
-003EEC	Powermanagement Ruhestrom (Layer_PMRUHVERL)
-003EED	Powermanagement Ruhestrom (Layer_PMRUHVERL)
-003EF3	Kuehlmitteltemperatursensor, Plausibilitaet
-003EF5	Ansauglufttemperatursensor 2 (Referenzsignal fuer Luftmassenmesser)
-003EF6	Ansauglufttemperatursensor 2 (Referenzsignal fuer Luftmassenmesser)
-003EF7	Ansauglufttemperatursensor 2 (Referenzsignal fuer Luftmassenmesser)
-003EFA	Thermischer Oelniveausensor (Layer_TOENS)
-003EFB	Thermischer Oelniveausensor (Layer_TOENS)
-003EFC	Thermischer Oelniveausensor (Layer_TOENS)
-003EFD	Thermischer Oelniveausensor (Layer_TOENS)
-003F00	Ladedruckfuehler, Signal
-003F01	Ladedruckfuehler, Signal
-003F02	Ladedruckfuehler, Signal
-003F03	Ladedruckfuehler, Signal
+003E90	Crankshaft sensor, signal
+003E91	Crankshaft sensor, signal
+003E95	Intake air temperature sensor 2
+003E96	Intake air temperature sensor 2
+003E97	Intake air temperature sensor 2
+003E9A	Particulate filter system bank 2
+003E9B	Particulate filter system bank 2
+003E9C	Particulate filter system bank 2
+003EA5	Intake air temperature sensor 2, signal
+003EA6	Intake air temperature sensor 2, signal
+003EAA	Rail pressure plausibility CPC (coupled pressure/quantity control)
+003EB0	Speed calculation
+003EB5	Air mass meter 2
+003EB6	Air mass meter 2
+003EBA	Rail pressure plausibility CPC (coupled pressure/quantity control)
+003EC0	Camshaft sensor, signal
+003EC1	Camshaft sensor, signal
+003EC7	Monitoring master/slave
+003ECA	Rail pressure plausibility CPC (coupled pressure/quantity control)
+003ED5	Air mass meter 2
+003ED6	Air mass meter 2
+003ED7	Air mass meter 2
+003EDC	Variant coding
+003EDD	Variant coding
+003EE0	Coolant temperature sensor, signal
+003EE1	Coolant temperature sensor, signal
+003EE2	Coolant temperature sensor, signal
+003EE3	Coolant temperature sensor, signal
+003EE5	Air mass meter 2
+003EE6	Air mass meter 2
+003EE7	Air mass meter 2
+003EEA	Power management closed-circuit current (Layer_PMRUHVERL)
+003EEB	Power management closed-circuit current (Layer_PMRUHVERL)
+003EEC	Power management closed-circuit current (Layer_PMRUHVERL)
+003EED	Power management closed-circuit current (Layer_PMRUHVERL)
+003EF3	Coolant temperature sensor, plausibility
+003EF5	Intake air temperature sensor 2 (reference signal for air mass meter)
+003EF6	Intake air temperature sensor 2 (reference signal for air mass meter)
+003EF7	Intake air temperature sensor 2 (reference signal for air mass meter)
+003EFA	Thermal oil level sensor (Layer_TOENS)
+003EFB	Thermal oil level sensor (Layer_TOENS)
+003EFC	Thermal oil level sensor (Layer_TOENS)
+003EFD	Thermal oil level sensor (Layer_TOENS)
+003F00	Boost pressure sensor, signal
+003F01	Boost pressure sensor, signal
+003F02	Boost pressure sensor, signal
+003F03	Boost pressure sensor, signal
 003F05	MIL OFF
 003F0A	CAN Bus C
 003F0B	CAN Bus C
 003F0C	CAN Bus C
 003F0D	CAN Bus C
-003F10	Fahrpedalmodul Potentiometer 1, Signal
-003F11	Fahrpedalmodul Potentiometer 1, Signal
-003F13	Fahrpedalmodul Potentiometer 1, Signal
+003F10	Accelerator pedal module potentiometer 1, signal
+003F11	Accelerator pedal module potentiometer 1, signal
+003F13	Accelerator pedal module potentiometer 1, signal
 003F15	MIL On
 003F1A	Layer_MANHYDR
 003F1B	Layer_MANHYDR
 003F1C	Layer_MANHYDR
 003F1D	Layer_MANHYDR
-003F20	Fahrpedalmodul Potentiometer 2, Signal
-003F21	Fahrpedalmodul Potentiometer 2, Signal
-003F23	Fahrpedalmodul Potentiometer 2, Signal
-003F25	Ladeluftschlauch-Ueberwachung
+003F20	Accelerator pedal module potentiometer 2, signal
+003F21	Accelerator pedal module potentiometer 2, signal
+003F23	Accelerator pedal module potentiometer 2, signal
+003F25	Charge air hose monitoring
 003F2A	Layer_MANLUFT
 003F2B	Layer_MANLUFT
 003F2C	Layer_MANLUFT
 003F2D	Layer_MANLUFT
-003F30	Raildrucksensor, Signal
-003F31	Raildrucksensor, Signal
-003F35	Ladeluftschlauch-Ueberwachung im Leerlauf
-003F40	Raildrucksensor Offset-Test
-003F41	Raildrucksensor Offset-Test
-003F50	Fahrgeschwindigkeitssignal
-003F51	Fahrgeschwindigkeitssignal
-003F52	Fahrgeschwindigkeitssignal
-003F53	Fahrgeschwindigkeitssignal
-003F57	Ladedrucksteller
-003F62	Fahrgeschwindigkeitssignal ueber CAN
-003F67	Ladedrucksteller 2
-003F70	Ansauglufttemperatursensor, Signal
-003F71	Ansauglufttemperatursensor, Signal
-003F72	Ansauglufttemperatursensor, Signal
-003F77	Ladedrucksteller, Ansteuerung
-003F80	Umgebungstemperatursensor, Signal
-003F81	Umgebungstemperatursensor, Signal
-003F82	Umgebungstemperatursensor, Signal
-003F87	Ladedrucksteller 2, Ansteuerung
-003F90	Oeldrucksensor, Signal
-003F91	Oeldrucksensor, Signal
-003F97	Ladedrucksteller, Versorgungsspannung
-003FA0	Oeltemperatursensor
-003FA1	Oeltemperatursensor
-003FA2	Oeltemperatursensor
-003FA3	Oeltemperatursensor
-003FA7	Ladedrucksteller 2, Versorgungsspannung
-003FB5	Ueberwachung Master/Slave
-003FB6	Ueberwachung Master/Slave
-003FB7	Ueberwachung Master/Slave
-003FC0	(1261) Luftmassenmesser
-003FD0	(1262) Luftmassenmesser
-003FE0	Luftmassenmesser
-003FE1	Luftmassenmesser
-003FF0	Luftmassenmesser
-003FF1	Luftmassenmesser
-004000	Kraftstofftemperaturfuehler, Signal
-004001	Kraftstofftemperaturfuehler, Signal
-004005	Ueberwachung Master/Slave faultpath for shut off Vehicle (BIT4 is set in status byte 2)
-00400B	Abgasrueckfuehrsteller, Versorgungsspannung
-004010	Abgasgegendrucksensor vor Partikelfilter Bank 1, Signal
-004011	Abgasgegendrucksensor vor Partikelfilter Bank 1, Signal
-004012	Abgasgegendrucksensor vor Partikelfilter Bank 1, Signal
-004015	Ueberwachung Master/Slave faultpath for reversible faults (BIT5 is set in status byte 2)
-00401B	Abgasrueckfuehrsteller, Versorgungsspannung
-004020	Abgastemperatursensor vor Partikelfilter Bank 1, Signal
-004021	Abgastemperatursensor vor Partikelfilter Bank 1, Signal
-004025	Ueberwachung Master/Slave faultpath for reversible faults (BIT6 is set in status byte 2)
-00402B	Abgasrueckfuehrsteller 2, Versorgungsspannung
-004030	Abgastemperatursensor vor Katalysator Bank 1, Signal
-004031	Abgastemperatursensor vor Katalysator Bank 1, Signal
-004035	Ueberwachung Master/Slave faultpath for reversible faults (BIT1 is set in status byte 2)
-00403B	Abgasrueckfuehrsteller 2, Versorgungsspannung
-00404B	Abgasrueckfuehrsteller 2
-00405B	Abgasrueckfuehrsteller 2
-004060	Umgebungsdrucksensor (im Steuergeraet verbaut), Signal
-004061	Umgebungsdrucksensor (im Steuergeraet verbaut), Signal
-004062	Umgebungsdrucksensor (im Steuergeraet verbaut), Signal
-004063	Umgebungsdrucksensor (im Steuergeraet verbaut), Signal
-004065	Ueberwachung Master/Slave faultpath for private CAN (BIT7 is set in status byte 2)
-00406B	Abgasrueckfuehrsteller
-004072	Kupplungsschalter, Signal
-004073	Kupplungsschalter, Signal
-004075	Ueberwachung Master/Slave faultpath for Mil Lamp activation
-00407B	Abgasrueckfuehrsteller
-004082	Bremslicht-/Bremstestschalter, Signale
-004083	Bremslicht-/Bremstestschalter, Signale
-004085	Ueberwachung Master/Slave faultpath for SysLamp activation
-00408A	Abgasrueckfuehrsteller
-00408B	Abgasrueckfuehrsteller
-004093	Info - Sicherheitsfall
-004095	Ueberwachung Master/Slave faultpath for fuel quantity limitation (BIT7 is set in status byte)
-00409A	Abgasrueckfuehrsteller 2
-00409B	Abgasrueckfuehrsteller 2
-0040A5	Ueberwachung Master/Slave faultpath for coordination drive train (BIT5 is set in status byte)
-0040AA	Ueberwachung Master/Slave faultpath for AirCtl (BIT4 is set in status byte)
-0040B5	Ueberwachung Master/Slave faultpath for coordination vehicle (BIT6 is set in status byte)
-0040BA	Ueberwachung Master/Slave faultpath for CoVehtrqLimErr (BIT6 is set in status byte)
-0040C5	Ueberwachung Master/Slave faultpath for external desired torque (BIT4 is set in status byte)
-0040CA	Ueberwachung Master/Slave faultpath for external desired torque (BIT3 is set in status byte)
-0040D5	Ueberwachung Master/Slave faultpath for torque limitation (BIT0 is set in status byte)
-0040DA	Drosselklappensteller
-0040DB	Drosselklappensteller
+003F30	Rail pressure sensor, signal
+003F31	Rail pressure sensor, signal
+003F35	Charge air hose monitoring at idle
+003F40	Rail pressure sensor offset test
+003F41	Rail pressure sensor offset test
+003F50	Road speed signal
+003F51	Road speed signal
+003F52	Road speed signal
+003F53	Road speed signal
+003F57	Boost pressure actuator
+003F62	Road speed signal via CAN
+003F67	Boost pressure actuator 2
+003F70	Intake air temperature sensor, signal
+003F71	Intake air temperature sensor, signal
+003F72	Intake air temperature sensor, signal
+003F77	Boost pressure actuator, activation
+003F80	Ambient temperature sensor, signal
+003F81	Ambient temperature sensor, signal
+003F82	Ambient temperature sensor, signal
+003F87	Boost pressure actuator 2, activation
+003F90	Oil pressure sensor, signal
+003F91	Oil pressure sensor, signal
+003F97	Boost pressure actuator, supply voltage
+003FA0	Oil temperature sensor
+003FA1	Oil temperature sensor
+003FA2	Oil temperature sensor
+003FA3	Oil temperature sensor
+003FA7	Boost pressure actuator 2, supply voltage
+003FB5	Monitoring master/slave
+003FB6	Monitoring master/slave
+003FB7	Monitoring master/slave
+003FC0	(1261) Air mass meter
+003FD0	(1262) Air mass meter
+003FE0	Air mass meter
+003FE1	Air mass meter
+003FF0	Air mass meter
+003FF1	Air mass meter
+004000	Fuel temperature sensor, signal
+004001	Fuel temperature sensor, signal
+004005	Monitoring Master/Slave faultpath for shut off Vehicle (BIT4 is set in status byte 2)
+00400B	Exhaust gas recirculation actuator, supply voltage
+004010	Exhaust back pressure sensor before particulate filter bank 1, signal
+004011	Exhaust back pressure sensor before particulate filter bank 1, signal
+004012	Exhaust back pressure sensor before particulate filter bank 1, signal
+004015	Monitoring Master/Slave faultpath for reversible faults (BIT5 is set in status byte 2)
+00401B	Exhaust gas recirculation actuator, supply voltage
+004020	Exhaust temperature sensor before particulate filter bank 1, signal
+004021	Exhaust temperature sensor before particulate filter bank 1, signal
+004025	Monitoring Master/Slave faultpath for reversible faults (BIT6 is set in status byte 2)
+00402B	Exhaust gas recirculation actuator 2, supply voltage
+004030	Exhaust temperature sensor before catalytic converter bank 1, signal
+004031	Exhaust temperature sensor before catalytic converter bank 1, signal
+004035	Monitoring Master/Slave faultpath for reversible faults (BIT1 is set in status byte 2)
+00403B	Exhaust gas recirculation actuator 2, supply voltage
+00404B	Exhaust gas recirculation actuator 2
+00405B	Exhaust gas recirculation actuator 2
+004060	Ambient pressure sensor (installed in control unit), signal
+004061	Ambient pressure sensor (installed in control unit), signal
+004062	Ambient pressure sensor (installed in control unit), signal
+004063	Ambient pressure sensor (installed in control unit), signal
+004065	Monitoring Master/Slave faultpath for private CAN (BIT7 is set in status byte 2)
+00406B	Exhaust gas recirculation actuator
+004072	Clutch switch, signal
+004073	Clutch switch, signal
+004075	Monitoring Master/Slave faultpath for Mil Lamp activation
+00407B	Exhaust gas recirculation actuator
+004082	Brake light/brake test switch, signals
+004083	Brake light/brake test switch, signals
+004085	Monitoring Master/Slave faultpath for SysLamp activation
+00408A	Exhaust gas recirculation actuator
+00408B	Exhaust gas recirculation actuator
+004093	Info - safety case
+004095	Monitoring Master/Slave faultpath for fuel quantity limitation (BIT7 is set in status byte)
+00409A	Exhaust gas recirculation actuator 2
+00409B	Exhaust gas recirculation actuator 2
+0040A5	Monitoring Master/Slave faultpath for coordination drive train (BIT5 is set in status byte)
+0040AA	Monitoring Master/Slave faultpath for AirCtl (BIT4 is set in status byte)
+0040B5	Monitoring Master/Slave faultpath for coordination vehicle (BIT6 is set in status byte)
+0040BA	Monitoring Master/Slave faultpath for CoVehtrqLimErr (BIT6 is set in status byte)
+0040C5	Monitoring Master/Slave faultpath for external desired torque (BIT4 is set in status byte)
+0040CA	Monitoring Master/Slave faultpath for external desired torque (BIT3 is set in status byte)
+0040D5	Monitoring Master/Slave faultpath for torque limitation (BIT0 is set in status byte)
+0040DA	Throttle actuator
+0040DB	Throttle actuator
 0040E0	Generator
-0040E5	Ueberwachung Master/Slave faultpath for torque limitation (BIT1 is set in status byte)
-0040EA	Drosselklappensteller 2
-0040EB	Drosselklappensteller 2
-0040F5	Ueberwachung Master/Slave faultpath for torque limitation (BIT2 is set in status byte)
-0040FC	Drosselklappensteller 2
-004107	Ueberwachung Master/Slave
-004108	Ueberwachung Master/Slave
-00410C	Drallklappensteller
+0040E5	Monitoring Master/Slave faultpath for torque limitation (BIT1 is set in status byte)
+0040EA	Throttle actuator 2
+0040EB	Throttle actuator 2
+0040F5	Monitoring Master/Slave faultpath for torque limitation (BIT2 is set in status byte)
+0040FC	Throttle actuator 2
+004107	Monitoring master/slave
+004108	Monitoring master/slave
+00410C	Swirl flap actuator
 004112	Fault path of air condition power stage (nv)
 004113	Fault path of air condition power stage (nv)
-004117	Ueberwachung Master/Slave
-004118	Ueberwachung Master/Slave
-00411A	Injektor Zylinder 1, Adaption Ansteuerspannung
-00411B	Injektor Zylinder 1, Adaption Ansteuerspannung
-004120	DDE-Hauptrelais
-004121	DDE-Hauptrelais
-004125	Speisespannung 4
-004126	Speisespannung 4
-00412A	Injektor Zylinder 2, Adaption Ansteuerspannung
-00412B	Injektor Zylinder 2, Adaption Ansteuerspannung
-004130	Drallklappensteller, Ansteuerung
-004135	Speisespannung 5
-004136	Speisespannung 5
-00413A	Injektor Zylinder 3, Adaption Ansteuerspannung
-00413B	Injektor Zylinder 3, Adaption Ansteuerspannung
-004141	Drallklappensteller, Ansteuerung
-004145	Speisespannung 6
-004146	Speisespannung 6
-00414A	Injektor Zylinder 4, Adaption Ansteuerspannung
-00414B	Injektor Zylinder 4, Adaption Ansteuerspannung
-004152	Drallklappensteller, Ansteuerung
-004153	Drallklappensteller, Ansteuerung
-004155	Abgasklappensteller, Ansteuerung
-004156	Abgasklappensteller, Ansteuerung
-004157	Abgasklappensteller, Ansteuerung
-004158	Abgasklappensteller, Ansteuerung
-00415A	Injektor Zylinder 5, Adaption Ansteuerspannung
-00415B	Injektor Zylinder 5, Adaption Ansteuerspannung
-004165	Partikelfiltersystem Bank 1
-004166	Partikelfiltersystem Bank 1
-00416A	Injektor Zylinder 6, Adaption Ansteuerspannung
-00416B	Injektor Zylinder 6, Adaption Ansteuerspannung
-004175	Abgastemperatursensor vor Partikelfilter Bank 1, Signal
-004176	Abgastemperatursensor vor Partikelfilter Bank 1, Signal
-004178	Abgastemperatursensor vor Partikelfilter Bank 1, Signal
-00417A	Injektor Zylinder 7, Adaption Ansteuerspannung
-00417B	Injektor Zylinder 7, Adaption Ansteuerspannung
-004180	Ladedrucksteller, Ansteuerung
-004185	Abgastemperatursensor vor Kat Bank 1, Signal
-004186	Abgastemperatursensor vor Kat Bank 1, Signal
-004188	Abgastemperatursensor vor Kat Bank 1, Signal
-00418A	Injektor Zylinder 8, Adaption Ansteuerspannung
-00418B	Injektor Zylinder 8, Adaption Ansteuerspannung
-004191	Ladedrucksteller, Ansteuerung
-004195	Drehmomentanforderung Klimaanlage
-00419A	Umgebungsdrucksensor (im Steuergeraet verbaut)
-00419B	Umgebungsdrucksensor (im Steuergeraet verbaut)
-0041A2	Ladedrucksteller, Ansteuerung
-0041A3	Ladedrucksteller, Ansteuerung
-0041A6	Botschaft (CBS_RESET, 0x580)
-0041A7	Botschaft (CBS_RESET, 0x580)
-0041A8	Botschaft (CBS_RESET, 0x580)
-0041AA	Ladedruckfuehler
-0041AB	Ladedruckfuehler
-0041B0	Abgasrueckfuehrsteller, Ansteuerung
+004117	Monitoring master/slave
+004118	Monitoring master/slave
+00411A	Injector cylinder 1, adaptation activation voltage
+00411B	Injector cylinder 1, adaptation activation voltage
+004120	DDE main relay
+004121	DDE main relay
+004125	Supply voltage 4
+004126	Supply voltage 4
+00412A	Injector cylinder 2, adaptation activation voltage
+00412B	Injector cylinder 2, adaptation activation voltage
+004130	Swirl flap actuator, activation
+004135	Supply voltage 5
+004136	Supply voltage 5
+00413A	Injector cylinder 3, adaptation activation voltage
+00413B	Injector cylinder 3, adaptation activation voltage
+004141	Swirl flap actuator, activation
+004145	Supply voltage 6
+004146	Supply voltage 6
+00414A	Injector cylinder 4, adaptation activation voltage
+00414B	Injector cylinder 4, adaptation activation voltage
+004152	Swirl flap actuator, activation
+004153	Swirl flap actuator, activation
+004155	Exhaust flap actuator, activation
+004156	Exhaust flap actuator, activation
+004157	Exhaust flap actuator, activation
+004158	Exhaust flap actuator, activation
+00415A	Injector cylinder 5, adaptation activation voltage
+00415B	Injector cylinder 5, adaptation activation voltage
+004165	Particulate filter system bank 1
+004166	Particulate filter system bank 1
+00416A	Injector cylinder 6, adaptation activation voltage
+00416B	Injector cylinder 6, adaptation activation voltage
+004175	Exhaust temperature sensor before particulate filter bank 1, signal
+004176	Exhaust temperature sensor before particulate filter bank 1, signal
+004178	Exhaust temperature sensor before particulate filter bank 1, signal
+00417A	Injector cylinder 7, adaptation activation voltage
+00417B	Injector cylinder 7, adaptation activation voltage
+004180	Boost pressure actuator, activation
+004185	Exhaust temperature sensor before catalytic converter bank 1, signal
+004186	Exhaust temperature sensor before catalytic converter bank 1, signal
+004188	Exhaust temperature sensor before catalytic converter bank 1, signal
+00418A	Injector cylinder 8, adaptation activation voltage
+00418B	Injector cylinder 8, adaptation activation voltage
+004191	Boost pressure actuator, activation
+004195	Torque request air conditioning
+00419A	Ambient pressure sensor (installed in control unit)
+00419B	Ambient pressure sensor (installed in control unit)
+0041A2	Boost pressure actuator, activation
+0041A3	Boost pressure actuator, activation
+0041A6	Message (CBS_RESET, 0x580)
+0041A7	Message (CBS_RESET, 0x580)
+0041A8	Message (CBS_RESET, 0x580)
+0041AA	Boost pressure sensor
+0041AB	Boost pressure sensor
+0041B0	Exhaust gas recirculation actuator, activation
 0041B5	Fault path for Gearbox Temperature
-0041BA	Abgasgegendrucksensor Bank 1
-0041BB	Abgasgegendrucksensor Bank 1
-0041C0	Abluftklappensteller, Ansteuerung
-0041C1	Abluftklappensteller, Ansteuerung
-0041C2	Abluftklappensteller, Ansteuerung
-0041C3	Abluftklappensteller, Ansteuerung
-0041C5	Ueberwachung Master/Slave faultpath for air system 7
-0041CD	Plausibilitaet Drucksensoren
-0041D1	Abgasrueckfuehrsteller, Ansteuerung
-0041D5	Lambdasonde Bank 1, Signal Nernstspannung
-0041D6	Lambdasonde Bank 1, Signal Nernstspannung
-0041D7	Lambdasonde Bank 1, Signal Nernstspannung
-0041D8	Lambdasonde Bank 1, Signal Nernstspannung
-0041E2	Abgasrueckfuehrsteller, Ansteuerung
-0041E3	Abgasrueckfuehrsteller, Ansteuerung
-0041E5	Lambdasonde Bank 1, Signal Pumpstrom
-0041E6	Lambdasonde Bank 1, Signal Pumpstrom
-0041E7	Lambdasonde Bank 1, Signal Pumpstrom
-0041E8	Lambdasonde Bank 1, Signal Pumpstrom
-0041ED	Zyklische Authentisierung
-0041F0	Elektroluefter, Ansteuerung
-0041F1	Elektroluefter, Ansteuerung
-0041F2	Elektroluefter, Ansteuerung
-0041F3	Elektroluefter, Ansteuerung
-0041F5	Lambdasonde Bank 1, Signal virtuelle Masse
-0041F6	Lambdasonde Bank 1, Signal virtuelle Masse
-0041F7	Lambdasonde Bank 1, Signal virtuelle Masse
-0041F8	Lambdasonde Bank 1, Signal virtuelle Masse
-0041FD	Zyklische Authentisierung
-004203	Gluehsteuergeraet
-004205	Lambdasonde Bank 1, Ansteuerung Heizung
-004206	Lambdasonde Bank 1, Ansteuerung Heizung
-004207	Lambdasonde Bank 1, Ansteuerung Heizung
-004208	Lambdasonde Bank 1, Ansteuerung Heizung
-00420B	Abgasrueckfuehr-Regelung im Regenerationsbetrieb
-004211	Gluehkerze Zylinder 1, Ansteuerung
-004212	Gluehkerze Zylinder 1, Ansteuerung
-004213	Gluehkerze Zylinder 1, Ansteuerung
-004217	Lambdasonde Bank 1
-00421B	Abgasrueckfuehr-Regelung 2 im Regenerationsbetrieb
-004221	Gluehkerze Zylinder 2, Ansteuerung
-004222	Gluehkerze Zylinder 2, Ansteuerung
-004223	Gluehkerze Zylinder 2, Ansteuerung
-004225	Lambdasonde Bank 1
-004226	Lambdasonde Bank 1
-00422A	Abgasrueckfuehr-Regelung im Regenerationsbetrieb
-004231	Gluehkerze Zylinder 3, Ansteuerung
-004232	Gluehkerze Zylinder 3, Ansteuerung
-004233	Gluehkerze Zylinder 3, Ansteuerung
-004235	Steuergeraet intern 21
-004236	Steuergeraet intern 21
-00423A	Abgasrueckfuehr-Regelung 2 im Regenerationsbetrieb
-004241	Gluehkerze Zylinder 4, Ansteuerung
-004242	Gluehkerze Zylinder 4, Ansteuerung
-004243	Gluehkerze Zylinder 4, Ansteuerung
-004245	Steuergeraet intern 22
-004246	Steuergeraet intern 22
-00424D	transtion mode RgnNrm
-004251	Gluehkerze Zylinder 5, Ansteuerung
-004252	Gluehkerze Zylinder 5, Ansteuerung
-004253	Gluehkerze Zylinder 5, Ansteuerung
-004258	Steuergeraet intern 23
-00425D	Fahrpedalmodul Potentiometer, Plausibilitaet
-004261	Gluehkerze Zylinder 6, Ansteuerung
-004262	Gluehkerze Zylinder 6, Ansteuerung
-004263	Gluehkerze Zylinder 6, Ansteuerung
-004267	Lambdasonde Bank 1, Nebenschlusserkennung
-004271	Gluehkerze Zylinder 7, Ansteuerung
-004272	Gluehkerze Zylinder 7, Ansteuerung
-004273	Gluehkerze Zylinder 7, Ansteuerung
-004275	Lambdasonde Bank 1, Heizung
-004276	Lambdasonde Bank 1, Heizung
-004281	Gluehkerze Zylinder 8, Ansteuerung
-004282	Gluehkerze Zylinder 8, Ansteuerung
-004283	Gluehkerze Zylinder 8, Ansteuerung
-004287	Lambdasonde Bank 1
-004288	Lambdasonde Bank 1
-00428B	Ladedruckregelung Niederdruckstufe, Regelabweichung
-004293	Steuergeraet intern 16
-004296	Lambdasonde Bank 1
-004298	Lambdasonde Bank 1
-00429A	Ladedruckregelung Niederdruckstufe, Regelabweichung
-0042AA	Ueberwachung Master/Slave faultpath for torque limitation (BIT3 is set in status byte)
-0042B1	Gluehrelais
-0042B2	Gluehrelais
-0042B5	Drehzahlueberwachung
-0042BA	Ueberwachung Master/Slave faultpath for torque limitation (BIT4 is set in status byte)
-0042C0	Oeldruck-Kontrollleuchte, Ansteuerung
-0042C1	Oeldruck-Kontrollleuchte, Ansteuerung
-0042C2	Oeldruck-Kontrollleuchte, Ansteuerung
-0042C3	Oeldruck-Kontrollleuchte, Ansteuerung
-0042CA	Injektoren Bank 1, Ansteuerung
-0042CB	Injektoren Bank 1, Ansteuerung
-0042CC	Injektoren Bank 1, Ansteuerung
-0042CD	Injektoren Bank 1, Ansteuerung
+0041BA	Exhaust back pressure sensor bank 1
+0041BB	Exhaust back pressure sensor bank 1
+0041C0	Exhaust air flap actuator, activation
+0041C1	Exhaust air flap actuator, activation
+0041C2	Exhaust air flap actuator, activation
+0041C3	Exhaust air flap actuator, activation
+0041C5	Monitoring Master/Slave faultpath for air system 7
+0041CD	Plausibility pressure sensors
+0041D1	Exhaust gas recirculation actuator, activation
+0041D5	Oxygen sensor bank 1, signal Nernst voltage
+0041D6	Oxygen sensor bank 1, signal Nernst voltage
+0041D7	Oxygen sensor bank 1, signal Nernst voltage
+0041D8	Oxygen sensor bank 1, signal Nernst voltage
+0041E2	Exhaust gas recirculation actuator, activation
+0041E3	Exhaust gas recirculation actuator, activation
+0041E5	Oxygen sensor bank 1, signal pump current
+0041E6	Oxygen sensor bank 1, signal pump current
+0041E7	Oxygen sensor bank 1, signal pump current
+0041E8	Oxygen sensor bank 1, signal pump current
+0041ED	Cyclic authentication
+0041F0	Electric fan, activation
+0041F1	Electric fan, activation
+0041F2	Electric fan, activation
+0041F3	Electric fan, activation
+0041F5	Oxygen sensor bank 1, signal virtual ground
+0041F6	Oxygen sensor bank 1, signal virtual ground
+0041F7	Oxygen sensor bank 1, signal virtual ground
+0041F8	Oxygen sensor bank 1, signal virtual ground
+0041FD	Cyclic authentication
+004203	Glow control unit
+004205	Oxygen sensor bank 1, heating activation
+004206	Oxygen sensor bank 1, heating activation
+004207	Oxygen sensor bank 1, heating activation
+004208	Oxygen sensor bank 1, heating activation
+00420B	Exhaust gas recirculation control in regeneration mode
+004211	Glow plug cylinder 1, activation
+004212	Glow plug cylinder 1, activation
+004213	Glow plug cylinder 1, activation
+004217	Oxygen sensor bank 1
+00421B	Exhaust gas recirculation control 2 in regeneration mode
+004221	Glow plug cylinder 2, activation
+004222	Glow plug cylinder 2, activation
+004223	Glow plug cylinder 2, activation
+004225	Oxygen sensor bank 1
+004226	Oxygen sensor bank 1
+00422A	Exhaust gas recirculation control in regeneration mode
+004231	Glow plug cylinder 3, activation
+004232	Glow plug cylinder 3, activation
+004233	Glow plug cylinder 3, activation
+004235	Control unit internal 21
+004236	Control unit internal 21
+00423A	Exhaust gas recirculation control 2 in regeneration mode
+004241	Glow plug cylinder 4, activation
+004242	Glow plug cylinder 4, activation
+004243	Glow plug cylinder 4, activation
+004245	Control unit internal 22
+004246	Control unit internal 22
+00424D	transition mode RgnNrm
+004251	Glow plug cylinder 5, activation
+004252	Glow plug cylinder 5, activation
+004253	Glow plug cylinder 5, activation
+004258	Control unit internal 23
+00425D	Accelerator pedal module potentiometer, plausibility
+004261	Glow plug cylinder 6, activation
+004262	Glow plug cylinder 6, activation
+004263	Glow plug cylinder 6, activation
+004267	Oxygen sensor bank 1, shunt detection
+004271	Glow plug cylinder 7, activation
+004272	Glow plug cylinder 7, activation
+004273	Glow plug cylinder 7, activation
+004275	Oxygen sensor bank 1, heating
+004276	Oxygen sensor bank 1, heating
+004281	Glow plug cylinder 8, activation
+004282	Glow plug cylinder 8, activation
+004283	Glow plug cylinder 8, activation
+004287	Oxygen sensor bank 1
+004288	Oxygen sensor bank 1
+00428B	Boost pressure control low-pressure stage, control deviation
+004293	Control unit internal 16
+004296	Oxygen sensor bank 1
+004298	Oxygen sensor bank 1
+00429A	Boost pressure control low-pressure stage, control deviation
+0042AA	Monitoring Master/Slave faultpath for torque limitation (BIT3 is set in status byte)
+0042B1	Glow relay
+0042B2	Glow relay
+0042B5	Engine speed monitoring
+0042BA	Monitoring Master/Slave faultpath for torque limitation (BIT4 is set in status byte)
+0042C0	Oil pressure warning light, activation
+0042C1	Oil pressure warning light, activation
+0042C2	Oil pressure warning light, activation
+0042C3	Oil pressure warning light, activation
+0042CA	Injectors bank 1, activation
+0042CB	Injectors bank 1, activation
+0042CC	Injectors bank 1, activation
+0042CD	Injectors bank 1, activation
 0042D0	Power Stage fault status for MIL (nv)
 0042D1	Power Stage fault status for MIL (nv)
 0042D2	Power Stage fault status for MIL (nv)
 0042D3	Power Stage fault status for MIL (nv)
-0042D5	Injektor Zylinder 7, Ansteuerung
-0042D6	Injektor Zylinder 7, Ansteuerung
-0042D7	Injektor Zylinder 7, Ansteuerung
-0042D8	Injektor Zylinder 7, Ansteuerung
-0042DA	Injektoren Bank 1, Ansteuerung
-0042DB	Injektoren Bank 1, Ansteuerung
-0042E2	Umschaltung Raildruckregelung PCV
-0042E5	Injektor Zylinder 7, Ansteuerung
-0042E6	Injektor Zylinder 7, Ansteuerung
-0042E7	Injektor Zylinder 7, Ansteuerung
-0042E8	Injektor Zylinder 7, Ansteuerung
-0042EA	Injektoren Bank 2, Ansteuerung
-0042EB	Injektoren Bank 2, Ansteuerung
-0042EC	Injektoren Bank 2, Ansteuerung
-0042ED	Injektoren Bank 2, Ansteuerung
-0042F2	Umschaltung Raildruckregelung MeUn
-0042F5	Injektor Zylinder 8, Ansteuerung
-0042F6	Injektor Zylinder 8, Ansteuerung
-0042F7	Injektor Zylinder 8, Ansteuerung
-0042F8	Injektor Zylinder 8, Ansteuerung
-0042FA	Injektoren Bank 2, Ansteuerung
-0042FB	Injektoren Bank 2, Ansteuerung
-004302	Mengenregelventil, Ansteuerung
-004303	Mengenregelventil, Ansteuerung
-004305	Injektor Zylinder 8, Ansteuerung
-004306	Injektor Zylinder 8, Ansteuerung
-004307	Injektor Zylinder 8, Ansteuerung
-004308	Injektor Zylinder 8, Ansteuerung
-00430A	Injektoren, ChipA (Steuergeraet intern)
-00430B	Injektoren, ChipA (Steuergeraet intern)
-00430C	Injektoren, ChipA (Steuergeraet intern)
-00430D	Injektoren, ChipA (Steuergeraet intern)
-004310	Mengenregelventil, Ansteuerung
-004315	Ueberwachung Master/Slave faultpath for CAN Error
-004316	Ueberwachung Master/Slave faultpath for CAN Error
-004317	Ueberwachung Master/Slave faultpath for CAN Error
-004318	Ueberwachung Master/Slave faultpath for CAN Error
-00431A	Injektoren, ChipB (Steuergeraet intern)
-00431B	Injektoren, ChipB (Steuergeraet intern)
-00431C	Injektoren, ChipB (Steuergeraet intern)
-004321	Mengenregelventil, Ansteuerung
-004325	Botschaft (DREHMOMENT_ANF_SSG, 0xBD)
-004326	Botschaft (DREHMOMENT_ANF_SSG, 0xBD)
-004327	Botschaft (DREHMOMENT_ANF_SSG, 0xBD)
-004328	Botschaft (DREHMOMENT_ANF_SSG, 0xBD)
-004332	Raildruckregelventil, Ansteuerung
-004333	Raildruckregelventil, Ansteuerung
-004340	Raildruckregelventil, Ansteuerung
-004351	Raildruckregelventil, Ansteuerung
-004355	Ueberwachung Master/Slave faultpath for ARS error
-004360	Stromregelung fuer Raildruckregelventil
-004361	Stromregelung fuer Raildruckregelventil
-004362	Stromregelung fuer Raildruckregelventil
-004365	Ueberwachung Master/Slave faultpath for air system 0
-004373	Plausibilitaet Luftmassen
-004382	Raildruckregelventil Stellertest
-004385	Ueberwachung Master/Slave faultpath for air system 1
-00438A	Botschaft (ANF_RADMOM_PT, 0xBF)
-00438B	Botschaft (ANF_RADMOM_PT, 0xBF)
-00438C	Botschaft (ANF_RADMOM_PT, 0xBF)
-00438D	Botschaft (ANF_RADMOM_PT, 0xBF)
-004390	Ladelufttemperatursensor, Signal
-004391	Ladelufttemperatursensor, Signal
-004392	Ladelufttemperatursensor, Signal
-004397	Mengenregelventil Stellertest
-00439C	Ladedrucksteller, Fenster 4
-0043A0	Anlasssperr-Relais, Ansteuerung
-0043A1	Anlasssperr-Relais, Ansteuerung
-0043A2	Anlasssperr-Relais, Ansteuerung
-0043A3	Anlasssperr-Relais, Ansteuerung
-0043A5	Ueberwachung Master/Slave faultpath for air system 2
+0042D5	Injector cylinder 7, activation
+0042D6	Injector cylinder 7, activation
+0042D7	Injector cylinder 7, activation
+0042D8	Injector cylinder 7, activation
+0042DA	Injectors bank 1, activation
+0042DB	Injectors bank 1, activation
+0042E2	Switchover rail pressure control PCV
+0042E5	Injector cylinder 7, activation
+0042E6	Injector cylinder 7, activation
+0042E7	Injector cylinder 7, activation
+0042E8	Injector cylinder 7, activation
+0042EA	Injectors bank 2, activation
+0042EB	Injectors bank 2, activation
+0042EC	Injectors bank 2, activation
+0042ED	Injectors bank 2, activation
+0042F2	Switchover rail pressure control MeUn
+0042F5	Injector cylinder 8, activation
+0042F6	Injector cylinder 8, activation
+0042F7	Injector cylinder 8, activation
+0042F8	Injector cylinder 8, activation
+0042FA	Injectors bank 2, activation
+0042FB	Injectors bank 2, activation
+004302	Quantity control valve, activation
+004303	Quantity control valve, activation
+004305	Injector cylinder 8, activation
+004306	Injector cylinder 8, activation
+004307	Injector cylinder 8, activation
+004308	Injector cylinder 8, activation
+00430A	Injectors, ChipA (control unit internal)
+00430B	Injectors, ChipA (control unit internal)
+00430C	Injectors, ChipA (control unit internal)
+00430D	Injectors, ChipA (control unit internal)
+004310	Quantity control valve, activation
+004315	Monitoring Master/Slave faultpath for CAN Error
+004316	Monitoring Master/Slave faultpath for CAN Error
+004317	Monitoring Master/Slave faultpath for CAN Error
+004318	Monitoring Master/Slave faultpath for CAN Error
+00431A	Injectors, ChipB (control unit internal)
+00431B	Injectors, ChipB (control unit internal)
+00431C	Injectors, ChipB (control unit internal)
+004321	Quantity control valve, activation
+004325	Message (DREHMOMENT_ANF_SSG, 0xBD)
+004326	Message (DREHMOMENT_ANF_SSG, 0xBD)
+004327	Message (DREHMOMENT_ANF_SSG, 0xBD)
+004328	Message (DREHMOMENT_ANF_SSG, 0xBD)
+004332	Rail pressure control valve, activation
+004333	Rail pressure control valve, activation
+004340	Rail pressure control valve, activation
+004351	Rail pressure control valve, activation
+004355	Monitoring Master/Slave faultpath for ARS error
+004360	Current control for rail pressure control valve
+004361	Current control for rail pressure control valve
+004362	Current control for rail pressure control valve
+004365	Monitoring Master/Slave faultpath for air system 0
+004373	Plausibility air masses
+004382	Rail pressure control valve actuator test
+004385	Monitoring Master/Slave faultpath for air system 1
+00438A	Message (ANF_RADMOM_PT, 0xBF)
+00438B	Message (ANF_RADMOM_PT, 0xBF)
+00438C	Message (ANF_RADMOM_PT, 0xBF)
+00438D	Message (ANF_RADMOM_PT, 0xBF)
+004390	Charge air temperature sensor, signal
+004391	Charge air temperature sensor, signal
+004392	Charge air temperature sensor, signal
+004397	Quantity control valve actuator test
+00439C	Boost pressure actuator, window 4
+0043A0	Starter inhibit relay, activation
+0043A1	Starter inhibit relay, activation
+0043A2	Starter inhibit relay, activation
+0043A3	Starter inhibit relay, activation
+0043A5	Monitoring Master/Slave faultpath for air system 2
 0043B0	Power Stage fault status for System lamp (nv)
 0043B1	Power Stage fault status for System lamp (nv)
 0043B2	Power Stage fault status for System lamp (nv)
 0043B3	Power Stage fault status for System lamp (nv)
-0043B5	Ueberwachung Master/Slave faultpath for air system 3
-0043C0	Drosselklappensteller, Ansteuerung
-0043C5	Ueberwachung Master/Slave faultpath for air system 4
-0043D1	Drosselklappensteller, Ansteuerung
-0043E2	Drosselklappensteller, Ansteuerung
-0043E3	Drosselklappensteller, Ansteuerung
-0043E5	Ueberwachung Master/Slave faultpath for DSC error (torque switch off)
-0043EA	Mengenmittelwertadaption
-0043EB	Mengenmittelwertadaption
-0043ED	Mengenmittelwertadaption
-0043F0	Elektrischer Zuheizer, Ansteuerung
-0043F1	Elektrischer Zuheizer, Ansteuerung
-0043F2	Elektrischer Zuheizer, Ansteuerung
-0043F3	Elektrischer Zuheizer, Ansteuerung
-0043FD	Lambdasonde Bank 1
-004403	Steuergeraet intern 17
-004405	Ueberwachung Master/Slave faultpath for EGS error (torque switch off)
-00440A	Lambdasonde Bank 1
-00440B	Lambdasonde Bank 1
-004410	Injektor Zylinder 1, Ansteuerung
-004411	Injektor Zylinder 1, Ansteuerung
-004412	Injektor Zylinder 1, Ansteuerung
-004413	Injektor Zylinder 1, Ansteuerung
-004417	Ueberwachung Master/Slave
-00441A	Injektor Zylinder 1, Ansteuerung
-00441B	Injektor Zylinder 1, Ansteuerung
-00441C	Injektor Zylinder 1, Ansteuerung
-00441D	Injektor Zylinder 1, Ansteuerung
-004420	Injektor Zylinder 2, Ansteuerung
-004421	Injektor Zylinder 2, Ansteuerung
-004422	Injektor Zylinder 2, Ansteuerung
-004423	Injektor Zylinder 2, Ansteuerung
-004427	Ueberwachung Master/Slave
-004428	Ueberwachung Master/Slave
-00442A	Injektor Zylinder 2, Ansteuerung
-00442B	Injektor Zylinder 2, Ansteuerung
-00442C	Injektor Zylinder 2, Ansteuerung
-00442D	Injektor Zylinder 2, Ansteuerung
-004430	Injektor Zylinder 3, Ansteuerung
-004431	Injektor Zylinder 3, Ansteuerung
-004432	Injektor Zylinder 3, Ansteuerung
-004433	Injektor Zylinder 3, Ansteuerung
-004437	Ueberwachung Master/Slave
-004438	Ueberwachung Master/Slave
-00443A	Injektor Zylinder 3, Ansteuerung
-00443B	Injektor Zylinder 3, Ansteuerung
-00443C	Injektor Zylinder 3, Ansteuerung
-00443D	Injektor Zylinder 3, Ansteuerung
-004440	Injektor Zylinder 4, Ansteuerung
-004441	Injektor Zylinder 4, Ansteuerung
-004442	Injektor Zylinder 4, Ansteuerung
-004443	Injektor Zylinder 4, Ansteuerung
-004445	Botschaft (DREHMOMENT_ANF_AFS, 0xB9)
-004446	Botschaft (DREHMOMENT_ANF_AFS, 0xB9)
-004447	Botschaft (DREHMOMENT_ANF_AFS, 0xB9)
-004448	Botschaft (DREHMOMENT_ANF_AFS, 0xB9)
-00444A	Injektor Zylinder 4, Ansteuerung
-00444B	Injektor Zylinder 4, Ansteuerung
-00444C	Injektor Zylinder 4, Ansteuerung
-00444D	Injektor Zylinder 4, Ansteuerung
-004450	Injektor Zylinder 5, Ansteuerung
-004451	Injektor Zylinder 5, Ansteuerung
-004452	Injektor Zylinder 5, Ansteuerung
-004453	Injektor Zylinder 5, Ansteuerung
-004457	Botschaft (LENKRADWINKEL, 0xC4)
-004458	Botschaft (LENKRADWINKEL, 0xC4)
-00445A	Injektor Zylinder 5, Ansteuerung
-00445B	Injektor Zylinder 5, Ansteuerung
-00445C	Injektor Zylinder 5, Ansteuerung
-00445D	Injektor Zylinder 5, Ansteuerung
-004460	Injektor Zylinder 6, Ansteuerung
-004461	Injektor Zylinder 6, Ansteuerung
-004462	Injektor Zylinder 6, Ansteuerung
-004463	Injektor Zylinder 6, Ansteuerung
-00446A	Injektor Zylinder 6, Ansteuerung
-00446B	Injektor Zylinder 6, Ansteuerung
-00446C	Injektor Zylinder 6, Ansteuerung
-00446D	Injektor Zylinder 6, Ansteuerung
-004473	Steuergeraet intern 18
-00447A	Lambdasonde Bank 1
-00447B	Lambdasonde Bank 1
-004480	Steuergeraet intern 19
-00448A	Lambdasonde Bank 1
-00448B	Lambdasonde Bank 1
-004491	Steuergeraet intern 20
-0044A5	Nullmengenadaption Injektor Zylinder 1
-0044A6	Nullmengenadaption Injektor Zylinder 1
-0044A7	Nullmengenadaption Injektor Zylinder 1
-0044A8	Nullmengenadaption Injektor Zylinder 1
-0044B5	Nullmengenadaption Injektor Zylinder 2
-0044B6	Nullmengenadaption Injektor Zylinder 2
-0044B7	Nullmengenadaption Injektor Zylinder 2
-0044B8	Nullmengenadaption Injektor Zylinder 2
-0044C0	Anzahl gewuenschter Einspritzungen begrenzt
-0044C1	Anzahl gewuenschter Einspritzungen begrenzt
-0044C2	Anzahl gewuenschter Einspritzungen begrenzt
-0044C5	Nullmengenadaption Injektor Zylinder 3
-0044C6	Nullmengenadaption Injektor Zylinder 3
-0044C7	Nullmengenadaption Injektor Zylinder 3
-0044C8	Nullmengenadaption Injektor Zylinder 3
-0044D5	Nullmengenadaption Injektor Zylinder 4
-0044D6	Nullmengenadaption Injektor Zylinder 4
-0044D7	Nullmengenadaption Injektor Zylinder 4
-0044D8	Nullmengenadaption Injektor Zylinder 4
-0044E5	Nullmengenadaption Injektor Zylinder 5
-0044E6	Nullmengenadaption Injektor Zylinder 5
-0044E7	Nullmengenadaption Injektor Zylinder 5
-0044E8	Nullmengenadaption Injektor Zylinder 5
-0044F5	Nullmengenadaption Injektor Zylinder 6
-0044F6	Nullmengenadaption Injektor Zylinder 6
-0044F7	Nullmengenadaption Injektor Zylinder 6
-0044F8	Nullmengenadaption Injektor Zylinder 6
-004501	Abgasrueckfuehr-Regelung, Regelabweichung
-004507	Abgasrueckfuehr-Regelung, Regelabweichung
-00450A	Abgastemperatur-Regelung vor Kat Bank 1, Regelabweichung
-00450B	Abgastemperatur-Regelung vor Kat Bank 1, Regelabweichung
-00451A	Abgastemperatur-Regelung vor Partikelfilter Bank 1, Regelabweichung
-00451B	Abgastemperatur-Regelung vor Partikelfilter Bank 1, Regelabweichung
-004521	Ladedruckregelung, Regelabweichung
-00452A	Partikelfiltersystem
-004530	Ladedruckregelung, Regelabweichung
+0043B5	Monitoring Master/Slave faultpath for air system 3
+0043C0	Throttle actuator, activation
+0043C5	Monitoring Master/Slave faultpath for air system 4
+0043D1	Throttle actuator, activation
+0043E2	Throttle actuator, activation
+0043E3	Throttle actuator, activation
+0043E5	Monitoring Master/Slave faultpath for DSC error (torque switch off)
+0043EA	Mean quantity adaptation
+0043EB	Mean quantity adaptation
+0043ED	Mean quantity adaptation
+0043F0	Electric auxiliary heater, activation
+0043F1	Electric auxiliary heater, activation
+0043F2	Electric auxiliary heater, activation
+0043F3	Electric auxiliary heater, activation
+0043FD	Oxygen sensor bank 1
+004403	Control unit internal 17
+004405	Monitoring Master/Slave faultpath for EGS error (torque switch off)
+00440A	Oxygen sensor bank 1
+00440B	Oxygen sensor bank 1
+004410	Injector cylinder 1, activation
+004411	Injector cylinder 1, activation
+004412	Injector cylinder 1, activation
+004413	Injector cylinder 1, activation
+004417	Monitoring master/slave
+00441A	Injector cylinder 1, activation
+00441B	Injector cylinder 1, activation
+00441C	Injector cylinder 1, activation
+00441D	Injector cylinder 1, activation
+004420	Injector cylinder 2, activation
+004421	Injector cylinder 2, activation
+004422	Injector cylinder 2, activation
+004423	Injector cylinder 2, activation
+004427	Monitoring master/slave
+004428	Monitoring master/slave
+00442A	Injector cylinder 2, activation
+00442B	Injector cylinder 2, activation
+00442C	Injector cylinder 2, activation
+00442D	Injector cylinder 2, activation
+004430	Injector cylinder 3, activation
+004431	Injector cylinder 3, activation
+004432	Injector cylinder 3, activation
+004433	Injector cylinder 3, activation
+004437	Monitoring master/slave
+004438	Monitoring master/slave
+00443A	Injector cylinder 3, activation
+00443B	Injector cylinder 3, activation
+00443C	Injector cylinder 3, activation
+00443D	Injector cylinder 3, activation
+004440	Injector cylinder 4, activation
+004441	Injector cylinder 4, activation
+004442	Injector cylinder 4, activation
+004443	Injector cylinder 4, activation
+004445	Message (DREHMOMENT_ANF_AFS, 0xB9)
+004446	Message (DREHMOMENT_ANF_AFS, 0xB9)
+004447	Message (DREHMOMENT_ANF_AFS, 0xB9)
+004448	Message (DREHMOMENT_ANF_AFS, 0xB9)
+00444A	Injector cylinder 4, activation
+00444B	Injector cylinder 4, activation
+00444C	Injector cylinder 4, activation
+00444D	Injector cylinder 4, activation
+004450	Injector cylinder 5, activation
+004451	Injector cylinder 5, activation
+004452	Injector cylinder 5, activation
+004453	Injector cylinder 5, activation
+004457	Message (LENKRADWINKEL, 0xC4)
+004458	Message (LENKRADWINKEL, 0xC4)
+00445A	Injector cylinder 5, activation
+00445B	Injector cylinder 5, activation
+00445C	Injector cylinder 5, activation
+00445D	Injector cylinder 5, activation
+004460	Injector cylinder 6, activation
+004461	Injector cylinder 6, activation
+004462	Injector cylinder 6, activation
+004463	Injector cylinder 6, activation
+00446A	Injector cylinder 6, activation
+00446B	Injector cylinder 6, activation
+00446C	Injector cylinder 6, activation
+00446D	Injector cylinder 6, activation
+004473	Control unit internal 18
+00447A	Oxygen sensor bank 1
+00447B	Oxygen sensor bank 1
+004480	Control unit internal 19
+00448A	Oxygen sensor bank 1
+00448B	Oxygen sensor bank 1
+004491	Control unit internal 20
+0044A5	Zero quantity adaptation injector cylinder 1
+0044A6	Zero quantity adaptation injector cylinder 1
+0044A7	Zero quantity adaptation injector cylinder 1
+0044A8	Zero quantity adaptation injector cylinder 1
+0044B5	Zero quantity adaptation injector cylinder 2
+0044B6	Zero quantity adaptation injector cylinder 2
+0044B7	Zero quantity adaptation injector cylinder 2
+0044B8	Zero quantity adaptation injector cylinder 2
+0044C0	Number of requested injections limited
+0044C1	Number of requested injections limited
+0044C2	Number of requested injections limited
+0044C5	Zero quantity adaptation injector cylinder 3
+0044C6	Zero quantity adaptation injector cylinder 3
+0044C7	Zero quantity adaptation injector cylinder 3
+0044C8	Zero quantity adaptation injector cylinder 3
+0044D5	Zero quantity adaptation injector cylinder 4
+0044D6	Zero quantity adaptation injector cylinder 4
+0044D7	Zero quantity adaptation injector cylinder 4
+0044D8	Zero quantity adaptation injector cylinder 4
+0044E5	Zero quantity adaptation injector cylinder 5
+0044E6	Zero quantity adaptation injector cylinder 5
+0044E7	Zero quantity adaptation injector cylinder 5
+0044E8	Zero quantity adaptation injector cylinder 5
+0044F5	Zero quantity adaptation injector cylinder 6
+0044F6	Zero quantity adaptation injector cylinder 6
+0044F7	Zero quantity adaptation injector cylinder 6
+0044F8	Zero quantity adaptation injector cylinder 6
+004501	Exhaust gas recirculation control, control deviation
+004507	Exhaust gas recirculation control, control deviation
+00450A	Exhaust temperature control before catalytic converter bank 1, control deviation
+00450B	Exhaust temperature control before catalytic converter bank 1, control deviation
+00451A	Exhaust temperature control before particulate filter bank 1, control deviation
+00451B	Exhaust temperature control before particulate filter bank 1, control deviation
+004521	Boost pressure control, control deviation
+00452A	Particulate filter system
+004530	Boost pressure control, control deviation
 00453B	Power Train CAN Bus
 00453C	Power Train CAN Bus
 00453D	Power Train CAN Bus
 00454B	Private CAN Bus (Master)
 00454C	Private CAN Bus (Master)
 00454D	Private CAN Bus (Master)
-004550	Ladedrucksteller 2, Ansteuerung
-004560	Raildruck-Plausibilitaet mengengeregelt
-004567	Botschaft (CODIERUNG_PM, 0x395)
-004568	Botschaft (CODIERUNG_PM, 0x395)
-004570	Raildruck-Plausibilitaet mengengeregelt
-004577	Botschaft (CTR_CRASH_SWO_EKP, 0x135)
-004578	Botschaft (CTR_CRASH_SWO_EKP, 0x135)
-00457A	Abgastemperatur vor Kat Bank 1, Plausibilitaet
-00457D	Abgastemperatur vor Kat Bank 1, Plausibilitaet
-004580	Raildruck-Plausibilitaet mengengeregelt
-004587	Kraftstofffilter
-00458A	Abgastemperatur vor Kat waehrend Regeneration Bank 1, Plausibilitaet
-004590	Raildruck-Plausibilitaet mengengeregelt
-004597	Botschaft (PRGG_CCTR, 0x331)
-004598	Botschaft (PRGG_CCTR, 0x331)
-00459A	Abgastemperatur vor Partikelfilter Bank 1, Plausibilitaet
-00459D	Abgastemperatur vor Partikelfilter Bank 1, Plausibilitaet
-0045A0	Raildruck-Plausibilitaet mengengeregelt
-0045A5	Ladelufttemperatursensor 2, Signal
-0045A6	Ladelufttemperatursensor 2, Signal
-0045A7	Ladelufttemperatursensor 2, Signal
-0045AA	Abgastemperatur vor Partikelfilter waehrend Regeneration Bank 1, Plausibilitaet
-0045B5	Ueberwachung Master/Slave faultpath for FrmMng_CoEng error (torque switch off)
-0045C5	Ueberwachung Master/Slave faultpath for FrmMngPT2 error (torque switch off)
-0045E3	Ueberwachung Master/Slave
-0045F2	Ueberwachung Master/Slave
-0045F3	Ueberwachung Master/Slave
-0045F5	Botschaft (DREHMOMENT_ANF_ACC, 0xB7)
-0045F6	Botschaft (DREHMOMENT_ANF_ACC, 0xB7)
-0045F7	Botschaft (DREHMOMENT_ANF_ACC, 0xB7)
-0045F8	Botschaft (DREHMOMENT_ANF_ACC, 0xB7)
-004600	Raildruck-Plausibilitaet druckgeregelt
-004605	Partikelfiltersystem
-004610	Raildruck-Plausibilitaet druckgeregelt
-004618	Umgebungsdrucksensor Bank 1 (im Steuergeraet verbaut)
-004620	Raildruck-Plausibilitaet druckgeregelt
-004628	Partikelfiltersystem
-004630	Raildruck-Plausibilitaet druckgeregelt
-004637	Botschaft (ParkConsumer, 0x?)
-004638	Botschaft (ParkConsumer, 0x?)
-004640	Raildruck-Plausibilitaet druckgeregelt
-004645	Abgasrueckfuehrsteller
-004650	Raildruck-Plausibilitaet druckgeregelt (nv)
-004656	Steuergeraet intern 24
-004660	Versorgungsspannung
-004661	Versorgungsspannung
-004665	Partikelfiltersystem Bank 1
-004666	Partikelfiltersystem Bank 1
-004667	Partikelfiltersystem Bank 1
-004670	Speisespannung 1
-004671	Speisespannung 1
-004677	Drosselklappensteller
-004680	Speisespannung 2
-004681	Speisespannung 2
-004687	Drosselklappensteller
-004690	Speisespannung 3
-004691	Speisespannung 3
-004697	Drosselklappensteller
-0046A7	Drallklappensteller
-0046B7	Drallklappensteller
-0046C0	Steuergeraet intern 3
-0046C1	Steuergeraet intern 3
-0046C7	Drallklappensteller
-0046D0	Steuergeraet intern 4
-0046D1	Steuergeraet intern 4
-0046D2	Steuergeraet intern 4
-0046D3	Steuergeraet intern 4
-0046D5	Verdichter-Bypassklappe, Ansteuerung
-0046D6	Verdichter-Bypassklappe, Ansteuerung
-0046D7	Verdichter-Bypassklappe, Ansteuerung
-0046D8	Verdichter-Bypassklappe, Ansteuerung
-0046E5	Wastegate-Ventil, Ansteuerung
-0046F6	Wastegate-Ventil, Ansteuerung
-004703	Steuergeraet intern 7
-004707	Wastegate-Ventil, Ansteuerung
-004708	Wastegate-Ventil, Ansteuerung
-004711	Steuergeraet intern 8
-004712	Steuergeraet intern 8
-004713	Steuergeraet intern 8
+004550	Boost pressure actuator 2, activation
+004560	Rail pressure plausibility quantity-controlled
+004567	Message (CODIERUNG_PM, 0x395)
+004568	Message (CODIERUNG_PM, 0x395)
+004570	Rail pressure plausibility quantity-controlled
+004577	Message (CTR_CRASH_SWO_EKP, 0x135)
+004578	Message (CTR_CRASH_SWO_EKP, 0x135)
+00457A	Exhaust temperature before catalytic converter bank 1, plausibility
+00457D	Exhaust temperature before catalytic converter bank 1, plausibility
+004580	Rail pressure plausibility quantity-controlled
+004587	Fuel filter
+00458A	Exhaust temperature before catalytic converter during regeneration bank 1, plausibility
+004590	Rail pressure plausibility quantity-controlled
+004597	Message (PRGG_CCTR, 0x331)
+004598	Message (PRGG_CCTR, 0x331)
+00459A	Exhaust temperature before particulate filter bank 1, plausibility
+00459D	Exhaust temperature before particulate filter bank 1, plausibility
+0045A0	Rail pressure plausibility quantity-controlled
+0045A5	Charge air temperature sensor 2, signal
+0045A6	Charge air temperature sensor 2, signal
+0045A7	Charge air temperature sensor 2, signal
+0045AA	Exhaust temperature before particulate filter during regeneration bank 1, plausibility
+0045B5	Monitoring Master/Slave faultpath for FrmMng_CoEng error (torque switch off)
+0045C5	Monitoring Master/Slave faultpath for FrmMngPT2 error (torque switch off)
+0045E3	Monitoring master/slave
+0045F2	Monitoring master/slave
+0045F3	Monitoring master/slave
+0045F5	Message (DREHMOMENT_ANF_ACC, 0xB7)
+0045F6	Message (DREHMOMENT_ANF_ACC, 0xB7)
+0045F7	Message (DREHMOMENT_ANF_ACC, 0xB7)
+0045F8	Message (DREHMOMENT_ANF_ACC, 0xB7)
+004600	Rail pressure plausibility pressure-controlled
+004605	Particulate filter system
+004610	Rail pressure plausibility pressure-controlled
+004618	Ambient pressure sensor bank 1 (installed in control unit)
+004620	Rail pressure plausibility pressure-controlled
+004628	Particulate filter system
+004630	Rail pressure plausibility pressure-controlled
+004637	Message (ParkConsumer, 0x?)
+004638	Message (ParkConsumer, 0x?)
+004640	Rail pressure plausibility pressure-controlled
+004645	Exhaust gas recirculation actuator
+004650	Rail pressure plausibility pressure-controlled (nv)
+004656	Control unit internal 24
+004660	Supply voltage
+004661	Supply voltage
+004665	Particulate filter system bank 1
+004666	Particulate filter system bank 1
+004667	Particulate filter system bank 1
+004670	Supply voltage 1
+004671	Supply voltage 1
+004677	Throttle actuator
+004680	Supply voltage 2
+004681	Supply voltage 2
+004687	Throttle actuator
+004690	Supply voltage 3
+004691	Supply voltage 3
+004697	Throttle actuator
+0046A7	Swirl flap actuator
+0046B7	Swirl flap actuator
+0046C0	Control unit internal 3
+0046C1	Control unit internal 3
+0046C7	Swirl flap actuator
+0046D0	Control unit internal 4
+0046D1	Control unit internal 4
+0046D2	Control unit internal 4
+0046D3	Control unit internal 4
+0046D5	Compressor bypass flap, activation
+0046D6	Compressor bypass flap, activation
+0046D7	Compressor bypass flap, activation
+0046D8	Compressor bypass flap, activation
+0046E5	Wastegate valve, activation
+0046F6	Wastegate valve, activation
+004703	Control unit internal 7
+004707	Wastegate valve, activation
+004708	Wastegate valve, activation
+004711	Control unit internal 8
+004712	Control unit internal 8
+004713	Control unit internal 8
 00471A	check for critical engine oil mass
 00471B	check for critical engine oil mass
-004723	Steuergeraet intern 9
+004723	Control unit internal 9
 00472B	check for critical engine oil viscosity
-004730	Mengenregelventil Stromregelung
-004731	Mengenregelventil Stromregelung
-004732	Mengenregelventil Stromregelung
-004735	Injektoren Bank 1, Bufferspannungsmessung (Steuergeraet intern)
-004736	Injektoren Bank 1, Bufferspannungsmessung (Steuergeraet intern)
-00473A	Abgastemperatur-Regelung vor Kat Bank 2, Regelabweichung
-00473B	Abgastemperatur-Regelung vor Kat Bank 2, Regelabweichung
-004740	Steuergeraet intern 11
-004747	Injektoren, Verstaerkerabgleich (Steuergeraet intern)
-00474A	Abgastemperatur-Regelung vor Partikelfilter Bank 2, Regelabweichung
-00474B	Abgastemperatur-Regelung vor Partikelfilter Bank 2, Regelabweichung
-00475A	Abgasgegendrucksensor Bank 2
-00475B	Abgasgegendrucksensor Bank 2
-004763	Steuergeraet intern 13 (nv)
-004765	Injektor Zylinder 1, Ansteuerung
-004766	Injektor Zylinder 1, Ansteuerung
-004767	Injektor Zylinder 1, Ansteuerung
-004768	Injektor Zylinder 1, Ansteuerung
-00476A	Injektoren Bank 2, Bufferspannungsmessung (Steuergeraet intern)
-00476B	Injektoren Bank 2, Bufferspannungsmessung (Steuergeraet intern)
-004772	Steuergeraet intern 14
-004773	Steuergeraet intern 14
-00477C	Injektoren, Ansteuerdauer (Steuergeraet intern)
-004780	Steuergeraet intern 15
-004781	Steuergeraet intern 15
-004782	Steuergeraet intern 15
-004783	Steuergeraet intern 15
-004785	Injektor Zylinder 2, Ansteuerung
-004786	Injektor Zylinder 2, Ansteuerung
-004787	Injektor Zylinder 2, Ansteuerung
-004788	Injektor Zylinder 2, Ansteuerung
-00478C	Injektoren, Ansteuerdauer (Steuergeraet intern)
-004792	Ueberwachung Master/Slave
-004793	Ueberwachung Master/Slave
-004795	Injektor Zylinder 3, Ansteuerung
-004796	Injektor Zylinder 3, Ansteuerung
-004797	Injektor Zylinder 3, Ansteuerung
-004798	Injektor Zylinder 3, Ansteuerung
-00479C	Ladedrucksteller 2, Fenster 4
-0047A5	Injektor Zylinder 4, Ansteuerung
-0047A6	Injektor Zylinder 4, Ansteuerung
-0047A7	Injektor Zylinder 4, Ansteuerung
-0047A8	Injektor Zylinder 4, Ansteuerung
+004730	Quantity control valve current control
+004731	Quantity control valve current control
+004732	Quantity control valve current control
+004735	Injectors bank 1, buffer voltage measurement (control unit internal)
+004736	Injectors bank 1, buffer voltage measurement (control unit internal)
+00473A	Exhaust temperature control before catalytic converter bank 2, control deviation
+00473B	Exhaust temperature control before catalytic converter bank 2, control deviation
+004740	Control unit internal 11
+004747	Injectors, amplifier calibration (control unit internal)
+00474A	Exhaust temperature control before particulate filter bank 2, control deviation
+00474B	Exhaust temperature control before particulate filter bank 2, control deviation
+00475A	Exhaust back pressure sensor bank 2
+00475B	Exhaust back pressure sensor bank 2
+004763	Control unit internal 13 (nv)
+004765	Injector cylinder 1, activation
+004766	Injector cylinder 1, activation
+004767	Injector cylinder 1, activation
+004768	Injector cylinder 1, activation
+00476A	Injectors bank 2, buffer voltage measurement (control unit internal)
+00476B	Injectors bank 2, buffer voltage measurement (control unit internal)
+004772	Control unit internal 14
+004773	Control unit internal 14
+00477C	Injectors, activation duration (control unit internal)
+004780	Control unit internal 15
+004781	Control unit internal 15
+004782	Control unit internal 15
+004783	Control unit internal 15
+004785	Injector cylinder 2, activation
+004786	Injector cylinder 2, activation
+004787	Injector cylinder 2, activation
+004788	Injector cylinder 2, activation
+00478C	Injectors, activation duration (control unit internal)
+004792	Monitoring master/slave
+004793	Monitoring master/slave
+004795	Injector cylinder 3, activation
+004796	Injector cylinder 3, activation
+004797	Injector cylinder 3, activation
+004798	Injector cylinder 3, activation
+00479C	Boost pressure actuator 2, window 4
+0047A5	Injector cylinder 4, activation
+0047A6	Injector cylinder 4, activation
+0047A7	Injector cylinder 4, activation
+0047A8	Injector cylinder 4, activation
 0047AB	Private CAN Bus (Slave)
 0047AC	Private CAN Bus (Slave)
 0047AD	Private CAN Bus (Slave)
-0047B5	Injektor Zylinder 5, Ansteuerung
-0047B6	Injektor Zylinder 5, Ansteuerung
-0047B7	Injektor Zylinder 5, Ansteuerung
-0047B8	Injektor Zylinder 5, Ansteuerung
+0047B5	Injector cylinder 5, activation
+0047B6	Injector cylinder 5, activation
+0047B7	Injector cylinder 5, activation
+0047B8	Injector cylinder 5, activation
 0047BB	Power Train CAN Bus (Slave)
 0047BC	Power Train CAN Bus (Slave)
 0047BD	Power Train CAN Bus (Slave)
-0047C5	Injektor Zylinder 6, Ansteuerung
-0047C6	Injektor Zylinder 6, Ansteuerung
-0047C7	Injektor Zylinder 6, Ansteuerung
-0047C8	Injektor Zylinder 6, Ansteuerung
-0047D5	Injektor Zylinder 7, Ansteuerung
-0047D6	Injektor Zylinder 7, Ansteuerung
-0047D7	Injektor Zylinder 7, Ansteuerung
-0047D8	Injektor Zylinder 7, Ansteuerung
-0047E5	Injektor Zylinder 8, Ansteuerung
-0047E6	Injektor Zylinder 8, Ansteuerung
-0047E7	Injektor Zylinder 8, Ansteuerung
-0047E8	Injektor Zylinder 8, Ansteuerung
-0047F7	Botschaft (STAT_SITZBELEGUNG_GURT, 0x2FA)
-0047F8	Botschaft (STAT_SITZBELEGUNG_GURT, 0x2FA)
-004803	Drehmomentueberwachung ACC
-00480A	Partikelfiltersystem Bank 1
-004810	Drehmomenteingriff ACC
-00481A	Partikelfiltersystem Bank 1
-00482A	Energiesparmode aktiv
-00482B	Energiesparmode aktiv
-00482C	Energiesparmode aktiv
-004830	Ansauglufttemperatursensor
-004831	Ansauglufttemperatursensor
-004832	Ansauglufttemperatursensor
-00483D	Drosselklappensteller
-004841	Abgasrueckfuehr-Regelung 2, Regelabweichung
-00484A	Fahrpedalmodul Potentiometer, Signal
-004850	Abgasrueckfuehr-Regelung 2, Regelabweichung
-004857	Drallklappensteller
-004863	Fahrgeschwindigkeitsregelung
-004867	Drallklappensteller
-00486D	Steuergeraet
-004870	Aussetzerkennung in mehreren Zylindern
-004877	Drallklappensteller
-00487A	Lambdasonde Bank 2, Signal Nernstspannung
-00487B	Lambdasonde Bank 2, Signal Nernstspannung
-00487C	Lambdasonde Bank 2, Signal Nernstspannung
-00487D	Lambdasonde Bank 2, Signal Nernstspannung
-004880	Aussetzerkennung Zylinder 1
-004887	Drallklappensteller
-00488A	Lambdasonde Bank 2, Signal Pumpstrom
-00488B	Lambdasonde Bank 2, Signal Pumpstrom
-00488C	Lambdasonde Bank 2, Signal Pumpstrom
-00488D	Lambdasonde Bank 2, Signal Pumpstrom
-004890	Aussetzerkennung Zylinder 2
-004896	Drallklappensteller
-00489A	Lambdasonde Bank 2, Signal virtuelle Masse
-00489B	Lambdasonde Bank 2, Signal virtuelle Masse
-00489C	Lambdasonde Bank 2, Signal virtuelle Masse
-00489D	Lambdasonde Bank 2, Signal virtuelle Masse
-0048A2	Botschaft (ASC1)
-0048A3	Botschaft (ASC1)
-0048A5	Botschaft (VEH_MOD, 0x315)
-0048A6	Botschaft (VEH_MOD, 0x315)
-0048A7	Botschaft (VEH_MOD, 0x315)
-0048A8	Botschaft (VEH_MOD, 0x315)
-0048AA	Lambdasonde Bank 2, Ansteuerung Heizung
-0048AB	Lambdasonde Bank 2, Ansteuerung Heizung
-0048AC	Lambdasonde Bank 2, Ansteuerung Heizung
-0048AD	Lambdasonde Bank 2, Ansteuerung Heizung
-0048B2	Botschaft (ASC2)
-0048B3	Botschaft (ASC2)
-0048B5	Injektoren, Ladungsmessung (Steuergeraet intern)
-0048B6	Injektoren, Ladungsmessung (Steuergeraet intern)
-0048B7	Injektoren, Ladungsmessung (Steuergeraet intern)
-0048BC	Lambdasonde Bank 2
-0048C2	Botschaft (EGS1)
-0048C3	Botschaft (EGS1)
-0048C5	Injektoren, Spannungsmessung (Steuergeraet intern)
-0048C6	Injektoren, Spannungsmessung (Steuergeraet intern)
-0048C7	Injektoren, Spannungsmessung (Steuergeraet intern)
-0048CA	Lambdasonde Bank 2
-0048CB	Lambdasonde Bank 2
-0048D2	Botschaft (INSTR2)
-0048D3	Botschaft (INSTR2)
+0047C5	Injector cylinder 6, activation
+0047C6	Injector cylinder 6, activation
+0047C7	Injector cylinder 6, activation
+0047C8	Injector cylinder 6, activation
+0047D5	Injector cylinder 7, activation
+0047D6	Injector cylinder 7, activation
+0047D7	Injector cylinder 7, activation
+0047D8	Injector cylinder 7, activation
+0047E5	Injector cylinder 8, activation
+0047E6	Injector cylinder 8, activation
+0047E7	Injector cylinder 8, activation
+0047E8	Injector cylinder 8, activation
+0047F7	Message (STAT_SITZBELEGUNG_GURT, 0x2FA)
+0047F8	Message (STAT_SITZBELEGUNG_GURT, 0x2FA)
+004803	Torque monitoring ACC
+00480A	Particulate filter system bank 1
+004810	Torque intervention ACC
+00481A	Particulate filter system bank 1
+00482A	Energy saving mode active
+00482B	Energy saving mode active
+00482C	Energy saving mode active
+004830	Intake air temperature sensor
+004831	Intake air temperature sensor
+004832	Intake air temperature sensor
+00483D	Throttle actuator
+004841	Exhaust gas recirculation control 2, control deviation
+00484A	Accelerator pedal module potentiometer, signal
+004850	Exhaust gas recirculation control 2, control deviation
+004857	Swirl flap actuator
+004863	Cruise control
+004867	Swirl flap actuator
+00486D	Control unit
+004870	Misfire detection in several cylinders
+004877	Swirl flap actuator
+00487A	Oxygen sensor bank 2, signal Nernst voltage
+00487B	Oxygen sensor bank 2, signal Nernst voltage
+00487C	Oxygen sensor bank 2, signal Nernst voltage
+00487D	Oxygen sensor bank 2, signal Nernst voltage
+004880	Misfire detection cylinder 1
+004887	Swirl flap actuator
+00488A	Oxygen sensor bank 2, signal pump current
+00488B	Oxygen sensor bank 2, signal pump current
+00488C	Oxygen sensor bank 2, signal pump current
+00488D	Oxygen sensor bank 2, signal pump current
+004890	Misfire detection cylinder 2
+004896	Swirl flap actuator
+00489A	Oxygen sensor bank 2, signal virtual ground
+00489B	Oxygen sensor bank 2, signal virtual ground
+00489C	Oxygen sensor bank 2, signal virtual ground
+00489D	Oxygen sensor bank 2, signal virtual ground
+0048A2	Message (ASC1)
+0048A3	Message (ASC1)
+0048A5	Message (VEH_MOD, 0x315)
+0048A6	Message (VEH_MOD, 0x315)
+0048A7	Message (VEH_MOD, 0x315)
+0048A8	Message (VEH_MOD, 0x315)
+0048AA	Oxygen sensor bank 2, heating activation
+0048AB	Oxygen sensor bank 2, heating activation
+0048AC	Oxygen sensor bank 2, heating activation
+0048AD	Oxygen sensor bank 2, heating activation
+0048B2	Message (ASC2)
+0048B3	Message (ASC2)
+0048B5	Injectors, charge measurement (control unit internal)
+0048B6	Injectors, charge measurement (control unit internal)
+0048B7	Injectors, charge measurement (control unit internal)
+0048BC	Oxygen sensor bank 2
+0048C2	Message (EGS1)
+0048C3	Message (EGS1)
+0048C5	Injectors, voltage measurement (control unit internal)
+0048C6	Injectors, voltage measurement (control unit internal)
+0048C7	Injectors, voltage measurement (control unit internal)
+0048CA	Oxygen sensor bank 2
+0048CB	Oxygen sensor bank 2
+0048D2	Message (INSTR2)
+0048D3	Message (INSTR2)
 0048D5	error path of actuator classification Bank1
 0048D6	error path of actuator classification Bank1
 0048D7	error path of actuator classification Bank1
-0048DA	Steuergeraet intern 25
-0048DB	Steuergeraet intern 25
-0048E2	Botschaft (INSTR3)
-0048E3	Botschaft (INSTR3)
+0048DA	Control unit internal 25
+0048DB	Control unit internal 25
+0048E2	Message (INSTR3)
+0048E3	Message (INSTR3)
 0048E5	error path of actuator classification Bank2
 0048E6	error path of actuator classification Bank2
 0048E7	error path of actuator classification Bank2
-0048EA	Steuergeraet intern 26
-0048EB	Steuergeraet intern 26
+0048EA	Control unit internal 26
+0048EB	Control unit internal 26
 0048F0	CAN Bus A
 0048F1	CAN Bus A
 0048F2	CAN Bus A
 0048F3	CAN Bus A
-0048F7	Injektoren, Kabelbaum
-0048FD	Steuergeraet intern 27
-004900	Momenteneingriff DSC (nv)
-004907	Injektoren, Auswahlschalter (Steuergeraet intern)
-00490B	Steuergeraet intern 28
+0048F7	Injectors, wiring harness
+0048FD	Control unit internal 27
+004900	Torque intervention DSC (nv)
+004907	Injectors, selector switch (control unit internal)
+00490B	Control unit internal 28
 004910	CAN Bus B
 004911	CAN Bus B
 004912	CAN Bus B
 004913	CAN Bus B
-004917	Injektoren, Ladeschalter (Steuergeraet intern)
-00491C	Lambdasonde Bank 2, Nebenschlusserkennung
-004920	Momenteneingriff Getriebe (nv)
-004925	Drosselklappensteller 2, Ansteuerung
-00492A	Lambdasonde Bank 2, Heizung
-00492B	Lambdasonde Bank 2, Heizung
-004930	Aussetzerkennung Zylinder 3
-004936	Drosselklappensteller 2, Ansteuerung
-00493C	Lambdasonde Bank 2
-00493D	Lambdasonde Bank 2
-004940	Aussetzerkennung Zylinder 4
-004947	Drosselklappensteller 2, Ansteuerung
-004948	Drosselklappensteller 2, Ansteuerung
-00494B	Lambdasonde Bank 2
-00494D	Lambdasonde Bank 2
-004950	Aussetzerkennung Zylinder 5
-004957	Drosselklappensteller 2
-00495A	Abgastemperatursensor vor Partikelfilter Bank 2, Signal
-00495B	Abgastemperatursensor vor Partikelfilter Bank 2, Signal
-004960	Aussetzerkennung Zylinder 6
-004967	Drosselklappensteller 2
-00496A	Partikelfiltersystem Bank 2
-004975	Aussetzerkennung Zylinder 7
-00497A	Partikelfiltersystem Bank 2
-004985	Aussetzerkennung Zylinder 8
-00498A	Abgastemperatur vor Kat Bank 2, Plausibilitaet
-00498D	Abgastemperatur vor Kat Bank 2, Plausibilitaet
-004991	Botschaft (STAT_KOMBI, 0x1B4)
-004992	Botschaft (STAT_KOMBI, 0x1B4)
-004993	Botschaft (STAT_KOMBI, 0x1B4)
-004997	Drosselklappensteller 2
-00499A	Abgastemperatur vor Kat waehrend Regeneration Bank 2, Plausibilitaet
-0049A2	Botschaft (A_TEMP_RELATIVZEIT, 0x310)
-0049A3	Botschaft (A_TEMP_RELATIVZEIT, 0x310)
-0049A7	Botschaft (RQ_STG_EFAN, 0x?)
-0049A8	Botschaft (RQ_STG_EFAN, 0x?)
-0049AA	Abgastemperatur vor Partikelfilter Bank 2, Plausibilitaet
-0049AD	Abgastemperatur vor Partikelfilter Bank 2, Plausibilitaet
-0049B7	Botschaft (STAT_EKP, 0x335)
-0049B8	Botschaft (STAT_EKP, 0x335)
-0049BA	Abgastemperatur vor Partikelfilter waehrend Regeneration Bank 2, Plausibilitaet
-0049CA	Ueberwachung Master/Slave faultpath for RailCDPMon faults (BIT6 is set in status byte 2)
-0049D7	Botschaft (ASC4)
-0049D8	Botschaft (ASC4)
-0049DA	Botschaft (MS_PHI_SYNC, Private-CAN 0x401)
-0049E7	Drosselklappensteller
-0049EA	Botschaft (MST4, Private-CAN 0x560)
-0049F2	Botschaft (WHEEL_SPEED, 0xCE)
-0049F3	Botschaft (WHEEL_SPEED, 0xCE)
-0049F7	Drallklappensteller
-0049FA	Botschaft (MST5, Private-CAN 0x561)
-004A02	Klemme 15
-004A03	Klemme 15
+004917	Injectors, charging switch (control unit internal)
+00491C	Oxygen sensor bank 2, shunt detection
+004920	Torque intervention transmission (nv)
+004925	Throttle actuator 2, activation
+00492A	Oxygen sensor bank 2, heating
+00492B	Oxygen sensor bank 2, heating
+004930	Misfire detection cylinder 3
+004936	Throttle actuator 2, activation
+00493C	Oxygen sensor bank 2
+00493D	Oxygen sensor bank 2
+004940	Misfire detection cylinder 4
+004947	Throttle actuator 2, activation
+004948	Throttle actuator 2, activation
+00494B	Oxygen sensor bank 2
+00494D	Oxygen sensor bank 2
+004950	Misfire detection cylinder 5
+004957	Throttle actuator 2
+00495A	Exhaust temperature sensor before particulate filter bank 2, signal
+00495B	Exhaust temperature sensor before particulate filter bank 2, signal
+004960	Misfire detection cylinder 6
+004967	Throttle actuator 2
+00496A	Particulate filter system bank 2
+004975	Misfire detection cylinder 7
+00497A	Particulate filter system bank 2
+004985	Misfire detection cylinder 8
+00498A	Exhaust temperature before catalytic converter bank 2, plausibility
+00498D	Exhaust temperature before catalytic converter bank 2, plausibility
+004991	Message (STAT_KOMBI, 0x1B4)
+004992	Message (STAT_KOMBI, 0x1B4)
+004993	Message (STAT_KOMBI, 0x1B4)
+004997	Throttle actuator 2
+00499A	Exhaust temperature before catalytic converter during regeneration bank 2, plausibility
+0049A2	Message (A_TEMP_RELATIVZEIT, 0x310)
+0049A3	Message (A_TEMP_RELATIVZEIT, 0x310)
+0049A7	Message (RQ_STG_EFAN, 0x?)
+0049A8	Message (RQ_STG_EFAN, 0x?)
+0049AA	Exhaust temperature before particulate filter bank 2, plausibility
+0049AD	Exhaust temperature before particulate filter bank 2, plausibility
+0049B7	Message (STAT_EKP, 0x335)
+0049B8	Message (STAT_EKP, 0x335)
+0049BA	Exhaust temperature before particulate filter during regeneration bank 2, plausibility
+0049CA	Monitoring Master/Slave faultpath for RailCDPMon faults (BIT6 is set in status byte 2)
+0049D7	Message (ASC4)
+0049D8	Message (ASC4)
+0049DA	Message (MS_PHI_SYNC, Private-CAN 0x401)
+0049E7	Throttle actuator
+0049EA	Message (MST4, Private-CAN 0x560)
+0049F2	Message (WHEEL_SPEED, 0xCE)
+0049F3	Message (WHEEL_SPEED, 0xCE)
+0049F7	Swirl flap actuator
+0049FA	Message (MST5, Private-CAN 0x561)
+004A02	Terminal 15
+004A03	Terminal 15
 004A05	Generator (Layer_BSD)
 004A06	Generator (Layer_BSD)
 004A07	Generator (Layer_BSD)
 004A08	Generator (Layer_BSD)
-004A0A	Botschaft (SLV4, Private-CAN 0x568)
-004A10	Bitserielle Datenschnittstelle BSD
-004A13	Bitserielle Datenschnittstelle BSD
+004A0A	Message (SLV4, Private-CAN 0x568)
+004A10	Bit-serial data interface BSD
+004A13	Bit-serial data interface BSD
 004A15	Generator (Layer_GEN)
 004A16	Generator (Layer_GEN)
 004A17	Generator (Layer_GEN)
 004A18	Generator (Layer_GEN)
-004A1A	Botschaft (SLV5, Private-CAN 0x569)
-004A22	Ladedrucksteller 2, Ansteuerung
-004A23	Ladedrucksteller 2, Ansteuerung
-004A25	Intelligenter Batterie Sensor (Layer_DIBS1)
-004A26	Intelligenter Batterie Sensor (Layer_DIBS1)
-004A27	Intelligenter Batterie Sensor (Layer_DIBS1)
-004A28	Intelligenter Batterie Sensor (Layer_DIBS1)
-004A2C	Injektoren, TPU (Steuergeraet intern)
-004A30	Multifunktionslenkrad, Signal
-004A31	Multifunktionslenkrad, Signal
-004A32	Multifunktionslenkrad, Signal
-004A33	Multifunktionslenkrad, Signal
-004A35	Intelligenter Batterie Sensor (Layer_DIBS2)
-004A36	Intelligenter Batterie Sensor (Layer_DIBS2)
-004A37	Intelligenter Batterie Sensor (Layer_DIBS2)
-004A38	Intelligenter Batterie Sensor (Layer_DIBS2)
-004A3A	Ueberwachung Master/Slave faultpath for ZFCClbActv faults (BIT6 is set in status byte 2)
-004A40	EWS Schnittstellenfehler
-004A41	EWS Schnittstellenfehler
-004A42	EWS Schnittstellenfehler
-004A43	EWS Schnittstellenfehler
-004A45	Intelligenter Batterie Sensor (Layer_DIBS3)
-004A46	Intelligenter Batterie Sensor (Layer_DIBS3)
-004A47	Intelligenter Batterie Sensor (Layer_DIBS3)
-004A48	Intelligenter Batterie Sensor (Layer_DIBS3)
-004A4A	Momentenreduktion Partikelfilter
-004A50	EWS EEPROM Wechselcodeablage fehlerhaft
-004A51	EWS EEPROM Wechselcodeablage fehlerhaft
-004A55	Powermanagement Batterie (Layer_PMBATT)
-004A56	Powermanagement Batterie (Layer_PMBATT)
-004A57	Powermanagement Batterie (Layer_PMBATT)
-004A58	Powermanagement Batterie (Layer_PMBATT)
-004A5A	Ueberwachung Master/Slave faultpath for NetMng Powertrain fault
+004A1A	Message (SLV5, Private-CAN 0x569)
+004A22	Boost pressure actuator 2, activation
+004A23	Boost pressure actuator 2, activation
+004A25	Intelligent battery sensor (Layer_DIBS1)
+004A26	Intelligent battery sensor (Layer_DIBS1)
+004A27	Intelligent battery sensor (Layer_DIBS1)
+004A28	Intelligent battery sensor (Layer_DIBS1)
+004A2C	Injectors, TPU (control unit internal)
+004A30	Multifunction steering wheel, signal
+004A31	Multifunction steering wheel, signal
+004A32	Multifunction steering wheel, signal
+004A33	Multifunction steering wheel, signal
+004A35	Intelligent battery sensor (Layer_DIBS2)
+004A36	Intelligent battery sensor (Layer_DIBS2)
+004A37	Intelligent battery sensor (Layer_DIBS2)
+004A38	Intelligent battery sensor (Layer_DIBS2)
+004A3A	Monitoring Master/Slave faultpath for ZFCClbActv faults (BIT6 is set in status byte 2)
+004A40	EWS interface error
+004A41	EWS interface error
+004A42	EWS interface error
+004A43	EWS interface error
+004A45	Intelligent battery sensor (Layer_DIBS3)
+004A46	Intelligent battery sensor (Layer_DIBS3)
+004A47	Intelligent battery sensor (Layer_DIBS3)
+004A48	Intelligent battery sensor (Layer_DIBS3)
+004A4A	Torque reduction particulate filter
+004A50	EWS EEPROM rolling code storage faulty
+004A51	EWS EEPROM rolling code storage faulty
+004A55	Power management battery (Layer_PMBATT)
+004A56	Power management battery (Layer_PMBATT)
+004A57	Power management battery (Layer_PMBATT)
+004A58	Power management battery (Layer_PMBATT)
+004A5A	Monitoring Master/Slave faultpath for NetMng Powertrain fault
 004A60	EWS Manipulation
 004A61	EWS Manipulation
 004A62	EWS Manipulation
 004A63	EWS Manipulation
-004A65	Powermanagement Bordnetz (Layer_PMBN)
-004A66	Powermanagement Bordnetz (Layer_PMBN)
-004A67	Powermanagement Bordnetz (Layer_PMBN)
-004A68	Powermanagement Bordnetz (Layer_PMBN)
-004A6A	Ueberwachung Master/Slave faultpath for EGS error
-004A70	Kennfeld FMTC_trq2qBas_MAP falsch
+004A65	Power management vehicle electrical system (Layer_PMBN)
+004A66	Power management vehicle electrical system (Layer_PMBN)
+004A67	Power management vehicle electrical system (Layer_PMBN)
+004A68	Power management vehicle electrical system (Layer_PMBN)
+004A6A	Monitoring Master/Slave faultpath for EGS error
+004A70	Characteristic map FMTC_trq2qBas_MAP wrong
 004A75	Layer_TANS
 004A76	Layer_TANS
 004A77	Layer_TANS
 004A78	Layer_TANS
-004A80	Ladeluftschlauch-Ueberwachung
+004A80	Charge air hose monitoring
 004A85	Layer_TUMG
 004A86	Layer_TUMG
 004A87	Layer_TUMG
 004A88	Layer_TUMG
-004A8A	Dummyfehler (Layer_FltMngTst)
-004A8B	Dummyfehler (Layer_FltMngTst)
-004A8C	Dummyfehler (Layer_FltMngTst)
-004A8D	Dummyfehler (Layer_FltMngTst)
-004A92	Botschaft (ASC3)
-004A93	Botschaft (ASC3)
-004A97	Botschaft (CBS_RESET_2, 0x580)
-004A98	Botschaft (CBS_RESET_2, 0x580)
+004A8A	Dummy error (Layer_FltMngTst)
+004A8B	Dummy error (Layer_FltMngTst)
+004A8C	Dummy error (Layer_FltMngTst)
+004A8D	Dummy error (Layer_FltMngTst)
+004A92	Message (ASC3)
+004A93	Message (ASC3)
+004A97	Message (CBS_RESET_2, 0x580)
+004A98	Message (CBS_RESET_2, 0x580)
 004A9C	Generator
-004AA2	Botschaft (EGS2)
-004AA3	Botschaft (EGS2)
-004AA7	Botschaft (STAT_ANHAENGER, 0x2E4)
-004AA8	Botschaft (STAT_ANHAENGER, 0x2E4)
-004AAC	Gluehsteuergeraet
-004AB0	Elektrischer Zuheizer
-004AB2	Elektrischer Zuheizer
-004AB7	Botschaft (UHRZEIT_DATUM, 0x2F8)
-004AB8	Botschaft (UHRZEIT_DATUM, 0x2F8)
-004ABC	Oelqualitaetssensor
-004AC0	Elektrischer Zuheizer 2 (nv)
-004AC2	Elektrischer Zuheizer 2 (nv)
-004AC5	Oelqualitaetssensor QLTCD
-004AC6	Oelqualitaetssensor QLTCD
-004AC7	Oelqualitaetssensor QLTCD
-004AC8	Oelqualitaetssensor QLTCD
-004AD0	Elektrischer Zuheizer 3 (nv)
-004AD2	Elektrischer Zuheizer 3 (nv)
-004AD5	Nullmengenadaption Injektor Zylinder 1
-004AD6	Nullmengenadaption Injektor Zylinder 1
-004AE0	E-Boxluefter, Ansteuerung
-004AE1	E-Boxluefter, Ansteuerung
-004AE2	E-Boxluefter, Ansteuerung
-004AE3	E-Boxluefter, Ansteuerung
-004AE5	Nullmengenadaption Injektor Zylinder 2
-004AE6	Nullmengenadaption Injektor Zylinder 2
-004AF0	Steuergeraetetemperatursensor, Signal
-004AF1	Steuergeraetetemperatursensor, Signal
-004AF5	Nullmengenadaption Injektor Zylinder 3
-004AF6	Nullmengenadaption Injektor Zylinder 3
-004B00	Steuergeraetetemperatur
-004B05	Nullmengenadaption Injektor Zylinder 4
-004B06	Nullmengenadaption Injektor Zylinder 4
-004B10	Laufruheregler
-004B11	Laufruheregler
-004B15	Nullmengenadaption Injektor Zylinder 5
-004B16	Nullmengenadaption Injektor Zylinder 5
-004B20	Elektroluefter
-004B22	Elektroluefter
-004B25	Nullmengenadaption Injektor Zylinder 6
-004B26	Nullmengenadaption Injektor Zylinder 6
-004B30	Elektroluefter 2 (nv)
-004B32	Elektroluefter 2 (nv)
-004B35	Oelqualitaetssensor (Layer_QLT)
-004B36	Oelqualitaetssensor (Layer_QLT)
-004B37	Oelqualitaetssensor (Layer_QLT)
-004B38	Oelqualitaetssensor (Layer_QLT)
-004B40	Elektroluefter 3 (nv)
-004B42	Elektroluefter 3 (nv)
-004B45	Injektor Zylinder 1, Energieverbrauchsmessung
-004B46	Injektor Zylinder 1, Energieverbrauchsmessung
-004B48	Injektor Zylinder 1, Energieverbrauchsmessung
-004B50	Mengenabgleich
-004B55	Injektor Zylinder 2, Energieverbrauchsmessung
-004B56	Injektor Zylinder 2, Energieverbrauchsmessung
-004B58	Injektor Zylinder 2, Energieverbrauchsmessung
-004B60	Mengendriftkompensation
-004B65	Injektor Zylinder 3, Energieverbrauchsmessung
-004B66	Injektor Zylinder 3, Energieverbrauchsmessung
-004B68	Injektor Zylinder 3, Energieverbrauchsmessung
-004B6D	Lambdasonde Bank 2
-004B75	Injektor Zylinder 4, Energieverbrauchsmessung
-004B76	Injektor Zylinder 4, Energieverbrauchsmessung
-004B78	Injektor Zylinder 4, Energieverbrauchsmessung
-004B7A	Lambdasonde Bank 2
-004B7B	Lambdasonde Bank 2
-004B85	Injektor Zylinder 5, Energieverbrauchsmessung
-004B86	Injektor Zylinder 5, Energieverbrauchsmessung
-004B88	Injektor Zylinder 5, Energieverbrauchsmessung
-004B8A	Lambdasonde Bank 2
-004B8B	Lambdasonde Bank 2
-004B90	Raildruckueberwachung bei Motorstart
-004B95	Injektor Zylinder 6, Energieverbrauchsmessung
-004B96	Injektor Zylinder 6, Energieverbrauchsmessung
-004B98	Injektor Zylinder 6, Energieverbrauchsmessung
-004B9A	Lambdasonde Bank 2
-004B9B	Lambdasonde Bank 2
-004BA0	Ansauglufttemperatursensor, Signal
-004BA1	Ansauglufttemperatursensor, Signal
-004BAA	Drallklappensteller
-004BB0	Versorgungsspannung Luftmassenmesser
-004BB1	Versorgungsspannung Luftmassenmesser
-004BB5	Luftmassenmesser
-004BB6	Luftmassenmesser
-004BB7	Luftmassenmesser
-004BC0	Luftmassenmesser
-004BC1	Luftmassenmesser
-004BC2	Luftmassenmesser
-004BC5	Ansauglufttemperatursensor (Referenzsignal fuer Luftmassenmesser)
-004BC6	Ansauglufttemperatursensor (Referenzsignal fuer Luftmassenmesser)
-004BC7	Ansauglufttemperatursensor (Referenzsignal fuer Luftmassenmesser)
-004BD2	Drehmomentanforderung ARS
-004BD5	Motorlager, Ansteuerung
-004BD6	Motorlager, Ansteuerung
-004BD7	Motorlager, Ansteuerung
-004BD8	Motorlager, Ansteuerung
-004BE2	Botschaft (GEARBX_DATA, 0xBA)
-004BE3	Botschaft (GEARBX_DATA, 0xBA)
-004BE7	Botschaft (GEARBX_DATA2, 0x1A2)
-004BE8	Botschaft (GEARBX_DATA2, 0x1A2)
-004BF2	Botschaft (HEAT_AC, 0x1B5)
-004BF3	Botschaft (HEAT_AC, 0x1B5)
-004BF7	Botschaft (MILEAGE_RANGE, 0x330)
-004BF8	Botschaft (MILEAGE_RANGE, 0x330)
-004C00	Botschaft (OP_CRCTLACC, 0x194)
-004C01	Botschaft (OP_CRCTLACC, 0x194)
-004C02	Botschaft (OP_CRCTLACC, 0x194)
-004C03	Botschaft (OP_CRCTLACC, 0x194)
-004C06	Botschaft (STAT_ARS, 0x1AC)
-004C07	Botschaft (STAT_ARS, 0x1AC)
-004C08	Botschaft (STAT_ARS, 0x1AC)
-004C12	Botschaft (STAT_DSC, 0x19E)
-004C13	Botschaft (STAT_DSC, 0x19E)
-004C15	Botschaft (TERMINAL, 0x130)
-004C16	Botschaft (TERMINAL, 0x130)
-004C17	Botschaft (TERMINAL, 0x130)
-004C18	Botschaft (TERMINAL, 0x130)
-004C20	Botschaft (TORQUE_DSC, 0xB6)
-004C21	Botschaft (TORQUE_DSC, 0xB6)
-004C22	Botschaft (TORQUE_DSC, 0xB6)
-004C23	Botschaft (TORQUE_DSC, 0xB6)
-004C27	Botschaft (VELOCITY, 0x1A0)
-004C28	Botschaft (VELOCITY, 0x1A0)
-004C45	Injektor Zylinder 7, Energieverbrauchsmessung
-004C46	Injektor Zylinder 7, Energieverbrauchsmessung
-004C48	Injektor Zylinder 7, Energieverbrauchsmessung
-004C55	Injektor Zylinder 8, Energieverbrauchsmessung
-004C56	Injektor Zylinder 8, Energieverbrauchsmessung
-004C58	Injektor Zylinder 8, Energieverbrauchsmessung
-004C65	Nullmengenadaption Injektor Zylinder 7
-004C66	Nullmengenadaption Injektor Zylinder 7
-004C75	Versorgungsspannung Luftmassenmesser 2
-004C76	Versorgungsspannung Luftmassenmesser 2
-004C95	Nullmengenadaption Injektor Zylinder 8
-004C96	Nullmengenadaption Injektor Zylinder 8
-004CB2	Botschaft (PWRMNG_LOADV, 0x334)
-004CB3	Botschaft (PWRMNG_LOADV, 0x334)
-004CB5	Nullmengenadaption Injektor Zylinder 7
-004CB6	Nullmengenadaption Injektor Zylinder 7
-004CD5	Nullmengenadaption Injektor Zylinder 8
-004CD6	Nullmengenadaption Injektor Zylinder 8
-004CE0	Partikelfiltersystem Bank 1
-004CE5	Ueberwachung Master/Slave faultpath for PFlt1 error
-004CF3	Abgasgegendrucksensor Bank 1, Signal
-004CF5	Ueberwachung Master/Slave faultpath for PFlt2 error
-004D00	Abgasgegendrucksensor Bank 1
-004D01	Abgasgegendrucksensor Bank 1
-004D03	Abgasgegendrucksensor Bank 1
-004D05	Ueberwachung Master/Slave faultpath for PFlt3 error
-004D13	Partikelfiltersystem Bank 1
-004D15	Ueberwachung Master/Slave faultpath for PFlt4 error
-004D23	Partikelfiltersystem Bank 1
-004D25	Abgastemperatursensor vor Katalysator Bank 2, Signal
-004D26	Abgastemperatursensor vor Katalysator Bank 2, Signal
-004D38	Umgebungsdrucksensor Bank 2 (im Steuergeraet verbaut)
-004D40	Partikelfiltersystem
-004D45	Abgasgegendrucksensor vor Partikelfilter Bank 2, Signal
-004D46	Abgasgegendrucksensor vor Partikelfilter Bank 2, Signal
-004D47	Abgasgegendrucksensor vor Partikelfilter Bank 2, Signal
-004D55	Partikelfiltersystem Bank 2
-004D56	Partikelfiltersystem Bank 2
-004D65	Partikelfiltersystem
-004D73	Partikelfiltersystem Bank 1
-004D75	Partikelfiltersystem
-004D81	Ladedrucksteller 2, Ansteuerung
-004D85	Partikelfiltersystem Bank 2
-004D98	Abgasgegendrucksensor Bank 2, Signal
-004DA3	Ladedruckregelung
-004DA5	Abgasgegendrucksensor Bank 2
-004DA6	Abgasgegendrucksensor Bank 2
-004DA8	Abgasgegendrucksensor Bank 2
-004DB0	Abgasrueckfuehrsteller 2, Ansteuerung
-004DB8	Partikelfiltersystem Bank 2
-004DC1	Abgasrueckfuehrsteller 2, Ansteuerung
-004DC8	Partikelfiltersystem Bank 2
-004DD2	Abgasrueckfuehrsteller 2, Ansteuerung
-004DD3	Abgasrueckfuehrsteller 2, Ansteuerung
-004DD5	Abgastemperatursensor vor Partikelfilter Bank 2, Signal
-004DD6	Abgastemperatursensor vor Partikelfilter Bank 2, Signal
-004DD8	Abgastemperatursensor vor Partikelfilter Bank 2, Signal
-004DE0	Ueberwachung Master/Slave privater CAN
-004DE1	Ueberwachung Master/Slave privater CAN
-004DE2	Ueberwachung Master/Slave privater CAN
-004DE3	Ueberwachung Master/Slave privater CAN
-004DE8	Partikelfiltersystem Bank 2
-004DF0	Botschaft (TORQUE_GEARBX, 0xB5)
-004DF1	Botschaft (TORQUE_GEARBX, 0xB5)
-004DF2	Botschaft (TORQUE_GEARBX, 0xB5)
-004DF3	Botschaft (TORQUE_GEARBX, 0xB5)
-004DF5	Abgastemperatursensor vor Kat Bank 2, Signal
-004DF6	Abgastemperatursensor vor Kat Bank 2, Signal
-004DF8	Abgastemperatursensor vor Kat Bank 2, Signal
+004AA2	Message (EGS2)
+004AA3	Message (EGS2)
+004AA7	Message (STAT_ANHAENGER, 0x2E4)
+004AA8	Message (STAT_ANHAENGER, 0x2E4)
+004AAC	Glow control unit
+004AB0	Electric auxiliary heater
+004AB2	Electric auxiliary heater
+004AB7	Message (UHRZEIT_DATUM, 0x2F8)
+004AB8	Message (UHRZEIT_DATUM, 0x2F8)
+004ABC	Oil quality sensor
+004AC0	Electric auxiliary heater 2 (nv)
+004AC2	Electric auxiliary heater 2 (nv)
+004AC5	Oil quality sensor QLTCD
+004AC6	Oil quality sensor QLTCD
+004AC7	Oil quality sensor QLTCD
+004AC8	Oil quality sensor QLTCD
+004AD0	Electric auxiliary heater 3 (nv)
+004AD2	Electric auxiliary heater 3 (nv)
+004AD5	Zero quantity adaptation injector cylinder 1
+004AD6	Zero quantity adaptation injector cylinder 1
+004AE0	E-box fan, activation
+004AE1	E-box fan, activation
+004AE2	E-box fan, activation
+004AE3	E-box fan, activation
+004AE5	Zero quantity adaptation injector cylinder 2
+004AE6	Zero quantity adaptation injector cylinder 2
+004AF0	Control unit temperature sensor, signal
+004AF1	Control unit temperature sensor, signal
+004AF5	Zero quantity adaptation injector cylinder 3
+004AF6	Zero quantity adaptation injector cylinder 3
+004B00	Control unit temperature
+004B05	Zero quantity adaptation injector cylinder 4
+004B06	Zero quantity adaptation injector cylinder 4
+004B10	Smooth running controller
+004B11	Smooth running controller
+004B15	Zero quantity adaptation injector cylinder 5
+004B16	Zero quantity adaptation injector cylinder 5
+004B20	Electric fan
+004B22	Electric fan
+004B25	Zero quantity adaptation injector cylinder 6
+004B26	Zero quantity adaptation injector cylinder 6
+004B30	Electric fan 2 (nv)
+004B32	Electric fan 2 (nv)
+004B35	Oil quality sensor (Layer_QLT)
+004B36	Oil quality sensor (Layer_QLT)
+004B37	Oil quality sensor (Layer_QLT)
+004B38	Oil quality sensor (Layer_QLT)
+004B40	Electric fan 3 (nv)
+004B42	Electric fan 3 (nv)
+004B45	Injector cylinder 1, energy consumption measurement
+004B46	Injector cylinder 1, energy consumption measurement
+004B48	Injector cylinder 1, energy consumption measurement
+004B50	Quantity calibration
+004B55	Injector cylinder 2, energy consumption measurement
+004B56	Injector cylinder 2, energy consumption measurement
+004B58	Injector cylinder 2, energy consumption measurement
+004B60	Quantity drift compensation
+004B65	Injector cylinder 3, energy consumption measurement
+004B66	Injector cylinder 3, energy consumption measurement
+004B68	Injector cylinder 3, energy consumption measurement
+004B6D	Oxygen sensor bank 2
+004B75	Injector cylinder 4, energy consumption measurement
+004B76	Injector cylinder 4, energy consumption measurement
+004B78	Injector cylinder 4, energy consumption measurement
+004B7A	Oxygen sensor bank 2
+004B7B	Oxygen sensor bank 2
+004B85	Injector cylinder 5, energy consumption measurement
+004B86	Injector cylinder 5, energy consumption measurement
+004B88	Injector cylinder 5, energy consumption measurement
+004B8A	Oxygen sensor bank 2
+004B8B	Oxygen sensor bank 2
+004B90	Rail pressure monitoring at engine start
+004B95	Injector cylinder 6, energy consumption measurement
+004B96	Injector cylinder 6, energy consumption measurement
+004B98	Injector cylinder 6, energy consumption measurement
+004B9A	Oxygen sensor bank 2
+004B9B	Oxygen sensor bank 2
+004BA0	Intake air temperature sensor, signal
+004BA1	Intake air temperature sensor, signal
+004BAA	Swirl flap actuator
+004BB0	Supply voltage air mass meter
+004BB1	Supply voltage air mass meter
+004BB5	Air mass meter
+004BB6	Air mass meter
+004BB7	Air mass meter
+004BC0	Air mass meter
+004BC1	Air mass meter
+004BC2	Air mass meter
+004BC5	Intake air temperature sensor (reference signal for air mass meter)
+004BC6	Intake air temperature sensor (reference signal for air mass meter)
+004BC7	Intake air temperature sensor (reference signal for air mass meter)
+004BD2	Torque request ARS
+004BD5	Engine mount, activation
+004BD6	Engine mount, activation
+004BD7	Engine mount, activation
+004BD8	Engine mount, activation
+004BE2	Message (GEARBX_DATA, 0xBA)
+004BE3	Message (GEARBX_DATA, 0xBA)
+004BE7	Message (GEARBX_DATA2, 0x1A2)
+004BE8	Message (GEARBX_DATA2, 0x1A2)
+004BF2	Message (HEAT_AC, 0x1B5)
+004BF3	Message (HEAT_AC, 0x1B5)
+004BF7	Message (MILEAGE_RANGE, 0x330)
+004BF8	Message (MILEAGE_RANGE, 0x330)
+004C00	Message (OP_CRCTLACC, 0x194)
+004C01	Message (OP_CRCTLACC, 0x194)
+004C02	Message (OP_CRCTLACC, 0x194)
+004C03	Message (OP_CRCTLACC, 0x194)
+004C06	Message (STAT_ARS, 0x1AC)
+004C07	Message (STAT_ARS, 0x1AC)
+004C08	Message (STAT_ARS, 0x1AC)
+004C12	Message (STAT_DSC, 0x19E)
+004C13	Message (STAT_DSC, 0x19E)
+004C15	Message (TERMINAL, 0x130)
+004C16	Message (TERMINAL, 0x130)
+004C17	Message (TERMINAL, 0x130)
+004C18	Message (TERMINAL, 0x130)
+004C20	Message (TORQUE_DSC, 0xB6)
+004C21	Message (TORQUE_DSC, 0xB6)
+004C22	Message (TORQUE_DSC, 0xB6)
+004C23	Message (TORQUE_DSC, 0xB6)
+004C27	Message (VELOCITY, 0x1A0)
+004C28	Message (VELOCITY, 0x1A0)
+004C45	Injector cylinder 7, energy consumption measurement
+004C46	Injector cylinder 7, energy consumption measurement
+004C48	Injector cylinder 7, energy consumption measurement
+004C55	Injector cylinder 8, energy consumption measurement
+004C56	Injector cylinder 8, energy consumption measurement
+004C58	Injector cylinder 8, energy consumption measurement
+004C65	Zero quantity adaptation injector cylinder 7
+004C66	Zero quantity adaptation injector cylinder 7
+004C75	Supply voltage air mass meter 2
+004C76	Supply voltage air mass meter 2
+004C95	Zero quantity adaptation injector cylinder 8
+004C96	Zero quantity adaptation injector cylinder 8
+004CB2	Message (PWRMNG_LOADV, 0x334)
+004CB3	Message (PWRMNG_LOADV, 0x334)
+004CB5	Zero quantity adaptation injector cylinder 7
+004CB6	Zero quantity adaptation injector cylinder 7
+004CD5	Zero quantity adaptation injector cylinder 8
+004CD6	Zero quantity adaptation injector cylinder 8
+004CE0	Particulate filter system bank 1
+004CE5	Monitoring Master/Slave faultpath for PFlt1 error
+004CF3	Exhaust back pressure sensor bank 1, signal
+004CF5	Monitoring Master/Slave faultpath for PFlt2 error
+004D00	Exhaust back pressure sensor bank 1
+004D01	Exhaust back pressure sensor bank 1
+004D03	Exhaust back pressure sensor bank 1
+004D05	Monitoring Master/Slave faultpath for PFlt3 error
+004D13	Particulate filter system bank 1
+004D15	Monitoring Master/Slave faultpath for PFlt4 error
+004D23	Particulate filter system bank 1
+004D25	Exhaust temperature sensor before catalytic converter bank 2, signal
+004D26	Exhaust temperature sensor before catalytic converter bank 2, signal
+004D38	Ambient pressure sensor bank 2 (installed in control unit)
+004D40	Particulate filter system
+004D45	Exhaust back pressure sensor before particulate filter bank 2, signal
+004D46	Exhaust back pressure sensor before particulate filter bank 2, signal
+004D47	Exhaust back pressure sensor before particulate filter bank 2, signal
+004D55	Particulate filter system bank 2
+004D56	Particulate filter system bank 2
+004D65	Particulate filter system
+004D73	Particulate filter system bank 1
+004D75	Particulate filter system
+004D81	Boost pressure actuator 2, activation
+004D85	Particulate filter system bank 2
+004D98	Exhaust back pressure sensor bank 2, signal
+004DA3	Boost pressure control
+004DA5	Exhaust back pressure sensor bank 2
+004DA6	Exhaust back pressure sensor bank 2
+004DA8	Exhaust back pressure sensor bank 2
+004DB0	Exhaust gas recirculation actuator 2, activation
+004DB8	Particulate filter system bank 2
+004DC1	Exhaust gas recirculation actuator 2, activation
+004DC8	Particulate filter system bank 2
+004DD2	Exhaust gas recirculation actuator 2, activation
+004DD3	Exhaust gas recirculation actuator 2, activation
+004DD5	Exhaust temperature sensor before particulate filter bank 2, signal
+004DD6	Exhaust temperature sensor before particulate filter bank 2, signal
+004DD8	Exhaust temperature sensor before particulate filter bank 2, signal
+004DE0	Monitoring master/slave private CAN
+004DE1	Monitoring master/slave private CAN
+004DE2	Monitoring master/slave private CAN
+004DE3	Monitoring master/slave private CAN
+004DE8	Particulate filter system bank 2
+004DF0	Message (TORQUE_GEARBX, 0xB5)
+004DF1	Message (TORQUE_GEARBX, 0xB5)
+004DF2	Message (TORQUE_GEARBX, 0xB5)
+004DF3	Message (TORQUE_GEARBX, 0xB5)
+004DF5	Exhaust temperature sensor before catalytic converter bank 2, signal
+004DF6	Exhaust temperature sensor before catalytic converter bank 2, signal
+004DF8	Exhaust temperature sensor before catalytic converter bank 2, signal
 00CD87	Power Train CAN Bus
 00CD8B	Private CAN Bus (Master)
 00CDC7	Power Train CAN Bus (Slave)

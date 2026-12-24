@@ -1,9 +1,9 @@
 P	0	-1	1	3
-U	1	1	0	1	1	0	-	Erkannte Lasten
-U	2	1	0	1	1	0	-	Zustand Lastuberwachung
-U	3	1	0	139	1989	0	V	Versorgungsspannung KL30f_a
-U	4	1	0	139	1989	0	V	Versorgungsspannung KL30f_b
-U	5	2	0	1	1	0	-	initialer widerstandsproportionaler Wert
+U	1	1	0	1	1	0	-	Detected loads
+U	2	1	0	1	1	0	-	State load monitoring
+U	3	1	0	139	1989	0	V	Supply voltage KL30f_a
+U	4	1	0	139	1989	0	V	Supply voltage KL30f_b
+U	5	2	0	1	1	0	-	initial resistance-proportional value
 M	009DFF	1,2,3,5
 M	009E00	1,2,4,5
 M	009E01	1,2,3,5

@@ -6,9 +6,9 @@
 006296	EKP-motor: Lacks speed
 006297	EKP-motor: Speed too high
 006298	EKP-motor: Speed too low
-006299	Power amplifier (high side): bertemperatur level 3
-00629A	Power amplifier (high side): bertemperatur level 2
-00629B	Encoding data: not running data set
+006299	Power amplifier (high side): overtemperature level 3
+00629A	Power amplifier (high side): overtemperature level 2
+00629B	Encoding data: non-executable data set
 00629C	EEPROM: CRC error
 00629D	Encoding data: Not encoded
 00629E	External error: CRASH / + battery shut-off
@@ -24,5 +24,5 @@
 006518	Coding data DC/EC does not equal HW
 00651B	Suction Jet pump faulty
 00CEC7	External error: CAN bus off
-00CED4	External error: CAN-ID 0xAA (TORQUE_3) fehlt(e)
+00CED4	External error: CAN-ID 0xAA (TORQUE_3) missing
 00FFFF	unknown fault location

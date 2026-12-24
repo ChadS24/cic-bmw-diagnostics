@@ -16,17 +16,17 @@
 009E57	Fault Motor STV
 009E58	Fault Motor LBV
 009E59	Fault Motor AFR
-009E5A	Error Schnellheizfeld NTC pillow
-009E5B	Error Schnellheizfeld NTC rest
-009E5C	Error Restheizfeld NTC pillow
-009E5D	Error Restheizfeld NTC rest
-009E5E	Error Schnellheizfeld pillow
-009E5F	Error Schnellheizfeld back
-009E60	Error Restheizfeld pillow
-009E61	Error Restheizfeld back
+009E5A	Error rapid heating field NTC pillow
+009E5B	Error rapid heating field NTC rest
+009E5C	Error residual heating field NTC pillow
+009E5D	Error residual heating field NTC rest
+009E5E	Error rapid heating field pillow
+009E5F	Error rapid heating field back
+009E60	Error residual heating field pillow
+009E61	Error residual heating field back
 009E62	shorted errors heater driver or NTC defective
 009E63	Error air supply cushion and backrest
-009E64	Error climate control pillow
+009E64	Error climate control cushion
 009E65	Error climate control seat
 009E66	Error Active seat motor
 009E67	Error Active seat Magnet
@@ -41,10 +41,10 @@
 009E70	Error switch FEH
 009E71	Error switch LDC
 009E72	Error switch MFS switch
-009E73	Error EFL adaptation range overstepping ago
-009E74	Error EFL adaptation range overstepping back
+009E73	Error EFL adaptation range exceeded forward
+009E74	Error EFL adaptation range exceeded backward
 009E75	defective Error EFL renewable energy sector
-009E76	FehlerUEKB current detection error
+009E76	Error UEKB current detection error
 009E77	Error normalization SLV
 009EA8	no Hall pulses SLV
 009EA9	no Hall pulses SHV
@@ -64,17 +64,17 @@
 009EB7	Fault Motor STV
 009EB8	Fault Motor LBV
 009EB9	Fault Motor AFR
-009EBA	Error Schnellheizfeld NTC pillow
-009EBB	Error Schnellheizfeld NTC rest
-009EBC	Error Restheizfeld NTC pillow
-009EBD	Error Restheizfeld NTC rest
-009EBE	Error Schnellheizfeld pillow
-009EBF	Error Schnellheizfeld back
-009EC0	Error Restheizfeld pillow
-009EC1	Error Restheizfeld back
+009EBA	Error rapid heating field NTC pillow
+009EBB	Error rapid heating field NTC rest
+009EBC	Error residual heating field NTC pillow
+009EBD	Error residual heating field NTC rest
+009EBE	Error rapid heating field pillow
+009EBF	Error rapid heating field back
+009EC0	Error residual heating field pillow
+009EC1	Error residual heating field back
 009EC2	shorted errors heater driver or NTC defective
 009EC3	Error air supply cushion and backrest
-009EC4	Error climate control pillow
+009EC4	Error climate control cushion
 009EC5	Error climate control seat
 009EC6	Error Active seat motor
 009EC7	Error Active seat Magnet
@@ -89,10 +89,10 @@
 009ED0	Error switch FEH
 009ED1	Error switch LDC
 009ED2	Error switch MFS switch
-009ED3	Error EFL adaptation range overstepping ago
-009ED4	Error EFL adaptation range overstepping back
+009ED3	Error EFL adaptation range exceeded forward
+009ED4	Error EFL adaptation range exceeded backward
 009ED5	defective Error EFL renewable energy sector
-009ED6	FehlerUEKB current detection error
+009ED6	Error UEKB current detection error
 009ED7	Error normalization SLV
 009F08	no Hall pulses SLV
 009F09	no Hall pulses SHV
@@ -112,17 +112,17 @@
 009F17	Fault Motor STV
 009F18	Fault Motor LBV
 009F19	Fault Motor AFR
-009F1A	Error Schnellheizfeld NTC pillow
-009F1B	Error Schnellheizfeld NTC rest
-009F1C	Error Restheizfeld NTC pillow
-009F1D	Error Restheizfeld NTC rest
-009F1E	Error Schnellheizfeld pillow
-009F1F	Error Schnellheizfeld back
-009F20	Error Restheizfeld pillow
-009F21	Error Restheizfeld back
+009F1A	Error rapid heating field NTC pillow
+009F1B	Error rapid heating field NTC rest
+009F1C	Error residual heating field NTC pillow
+009F1D	Error residual heating field NTC rest
+009F1E	Error rapid heating field pillow
+009F1F	Error rapid heating field back
+009F20	Error residual heating field pillow
+009F21	Error residual heating field back
 009F22	shorted errors heater driver or NTC defective
 009F23	Error air supply cushion and backrest
-009F24	Error climate control pillow
+009F24	Error climate control cushion
 009F25	Error climate control seat
 009F26	Error Active seat motor
 009F27	Error Active seat Magnet
@@ -137,10 +137,10 @@
 009F30	Error switch FEH
 009F31	Error switch LDC
 009F32	Error switch MFS switch
-009F33	Error EFL adaptation range overstepping ago
-009F34	Error EFL adaptation range overstepping back
+009F33	Error EFL adaptation range exceeded forward
+009F34	Error EFL adaptation range exceeded backward
 009F35	defective Error EFL renewable energy sector
-009F36	FehlerUEKB current detection error
+009F36	Error UEKB current detection error
 009F37	Error normalization SLV
 009F68	no Hall pulses SLV
 009F69	no Hall pulses SHV
@@ -160,17 +160,17 @@
 009F77	Fault Motor STV
 009F78	Fault Motor LBV
 009F79	Fault Motor AFR
-009F7A	Error Schnellheizfeld NTC pillow
-009F7B	Error Schnellheizfeld NTC rest
-009F7C	Error Restheizfeld NTC pillow
-009F7D	Error Restheizfeld NTC rest
-009F7E	Error Schnellheizfeld pillow
-009F7F	Error Schnellheizfeld back
-009F80	Error Restheizfeld pillow
-009F81	Error Restheizfeld back
+009F7A	Error rapid heating field NTC pillow
+009F7B	Error rapid heating field NTC rest
+009F7C	Error residual heating field NTC pillow
+009F7D	Error residual heating field NTC rest
+009F7E	Error rapid heating field pillow
+009F7F	Error rapid heating field back
+009F80	Error residual heating field pillow
+009F81	Error residual heating field back
 009F82	shorted errors heater driver or NTC defective
 009F83	Error air supply cushion and backrest
-009F84	Error climate control pillow
+009F84	Error climate control cushion
 009F85	Error climate control seat
 009F86	Error Active seat motor
 009F87	Error Active seat Magnet
@@ -185,10 +185,10 @@
 009F90	Error switch FEH
 009F91	Error switch LDC
 009F92	Error switch MFS switch
-009F93	Error EFL adaptation range overstepping ago
-009F94	Error EFL adaptation range overstepping back
+009F93	Error EFL adaptation range exceeded forward
+009F94	Error EFL adaptation range exceeded backward
 009F95	defective Error EFL renewable energy sector
-009F96	FehlerUEKB current detection error
+009F96	Error UEKB current detection error
 009F97	Error normalization SLV
 00E344	K-CAN: bus line fault
 00E347	off controller, bus

@@ -1,31 +1,31 @@
-00A148	Fehler ECU intern
-00A149	Fehler Input Kl.15
-00A14A	Fehler Batterieschalter
-00A14B	Fehler Exzenterkontakt
-00A14C	Fehler Batterietemperatursensor
-00A14D	Fehler Treiber Kl.30
-00A14E	Fehler Treiber HHS
-00A14F	Fehler Treiber IB
-00A150	Fehler Treiber Kl.15
-00A151	Fehler Treiber Kl.R
-00A152	Fehler Treiber VA-Karosserie
-00A153	Fehler Treiber VA-Dach
-00A154	Fehler Tankklappenmotor
-00A155	Fehler Heckklappenmotor
-00A156	Fehler Heckklappenkontakt
-00A157	Fehler SCA-Motor
-00A158	Ruhestromfehler
-00A159	Fehler Batterietrennung (Imax)
-00A15A	Fehler Batterietrennung (Kurzschluss)
-00A15B	Fehler Treiber LM
-00A15C	Energiesparmode aktiv
-00A15D	Fehler Batterie-Tiefentladung
-00A15E	Fehler Lichtmodul
-00A15F	Messemode
-00A160	Fehler Multifuses
-00A161	Fehler Batterietrennung (Ruhestrom)
-00A162	Fehler Heckklappentaste klemmt
-00A163	Fehler Keine Busruhe der LM-Lasten
-00D9C4	CAN-Low, Physikalischer Busfehler
+00A148	Error ECU internal
+00A149	Error input terminal 15
+00A14A	Error battery switch
+00A14B	Error eccentric contact
+00A14C	Error battery temperature sensor
+00A14D	Error driver terminal 30
+00A14E	Error driver HHS
+00A14F	Error driver IB
+00A150	Error driver terminal 15
+00A151	Error driver terminal R
+00A152	Error driver VA body
+00A153	Error driver VA roof
+00A154	Error fuel filler flap motor
+00A155	Error tailgate motor
+00A156	Error tailgate contact
+00A157	Error SCA motor
+00A158	Closed-circuit current error
+00A159	Error battery disconnection (Imax)
+00A15A	Error battery disconnection (short circuit)
+00A15B	Error driver LM
+00A15C	Energy saving mode active
+00A15D	Error battery deep discharge
+00A15E	Error light module
+00A15F	Trade fair mode
+00A160	Error multifuses
+00A161	Error battery disconnection (closed-circuit current)
+00A162	Error tailgate button stuck
+00A163	Error no bus idle of LM loads
+00D9C4	CAN low, physical bus error
 00D9C7	Controller, Bus off
-00FFFF	unbekannter Fehlerort
+00FFFF	unknown fault location

@@ -22,88 +22,88 @@
 009A3D	Timeout ID 21H (SSBF)
 009A3E	Timeout ID 22H (SSH)
 009A3F	Timeout ID 71H (SIM)
-009A40	Coding data Checksummen error
+009A40	Coding data checksum error
 009A41	Stack overflow
-009A42	Pre-Drive-Check_3 : to few telegrams
+009A42	Pre-Drive-Check_3 : too few telegrams
 009A43	Pre-Drive-Check_3 : Data error in telegrams
 009A44	Pre-Drive-Check_3 : Transfer error
-009A45	unplausible crash severity
-009A46	Short cut or Interruption H/L-Side-Switch detonation circuit1
-009A47	Short cut detonation circuit1 to Ground
-009A48	Short cut detonation circuit1 to Plus
-009A49	Resistor detonation pill detonation circuit1 to few
-009A4A	Resistor detonation pill detonation circuit1 to big
+009A45	implausible crash severity
+009A46	Short circuit or Interruption H/L-Side-Switch detonation circuit1
+009A47	Short circuit detonation circuit1 to Ground
+009A48	Short circuit detonation circuit1 to Plus
+009A49	Resistor detonation pill detonation circuit1 too low
+009A4A	Resistor detonation pill detonation circuit1 too large
 009A4B	Resistor detonation pill detonation circuit1 not measured
-009A4C	Interruption detonation circuit1
-009A4D	Voltage detonation circuit1 n.i.O.
-009A4E	Detonation capacity detonation circuit1 n.i.O.
-009A4F	Coding/Configuration detonation circuit1 dissonant
-009A50	Interruption Discharge circuit detonation circuit1
-009A51	Short cut or Interruption H/L-Side-Switch detonation circuit2
-009A52	Short cut detonation circuit2 to Ground
-009A53	Short cut detonation circuit2 to Plus
-009A54	Resistor detonation pill detonation circuit2 to few
-009A55	Resistor detonation pill detonation circuit2 to big
+009A4C	Interruption firing circuit1
+009A4D	Voltage detonation circuit1 not OK
+009A4E	Detonation capacity detonation circuit1 not OK
+009A4F	Coding/Configuration firing circuit1 inconsistent
+009A50	Interruption Discharge circuit firing circuit1
+009A51	Short circuit or Interruption H/L-Side-Switch detonation circuit2
+009A52	Short circuit detonation circuit2 to Ground
+009A53	Short circuit detonation circuit2 to Plus
+009A54	Resistor detonation pill detonation circuit2 too low
+009A55	Resistor detonation pill detonation circuit2 too large
 009A56	Resistor detonation pill detonation circuit2 not measured
-009A57	Interruption detonation circuit2
-009A58	Voltage detonation circuit2 n.i.O.
-009A59	Detonation capacity detonation circuit2 n.i.O.
-009A5A	Coding/Configuration detonation circuit2 dissonant
-009A5B	Interruption Discharge circuit detonation circuit2
-009A5C	Short cut or Interruption H/L-Side-Switch detonation circuit3
-009A5D	Short cut detonation circuit3 to Ground
-009A5E	Short cut detonation circuit3 to Plus
-009A5F	Resistor detonation pill detonation circuit3 to few
-009A60	Resistor detonation pill detonation circuit3 to big
+009A57	Interruption firing circuit2
+009A58	Voltage detonation circuit2 not OK
+009A59	Detonation capacity detonation circuit2 not OK
+009A5A	Coding/Configuration firing circuit2 inconsistent
+009A5B	Interruption Discharge circuit firing circuit2
+009A5C	Short circuit or Interruption H/L-Side-Switch detonation circuit3
+009A5D	Short circuit detonation circuit3 to Ground
+009A5E	Short circuit detonation circuit3 to Plus
+009A5F	Resistor detonation pill detonation circuit3 too low
+009A60	Resistor detonation pill detonation circuit3 too large
 009A61	Resistor detonation pill detonation circuit3 not measured
-009A62	Interruption detonation circuit3
-009A63	Voltage detonation circuit3 n.i.O.
-009A64	Detonation capacity detonation circuit3 n.i.O.
-009A65	Coding/Configuration detonation circuit3 dissonant
-009A66	Interruption Discharge circuit detonation circuit3
-009A67	Short cut or Interruption H/L-Side-Switch detonation circuit4
-009A68	Short cut detonation circuit4 to Ground
-009A69	Short cut detonation circuit4 to Plus
-009A6A	Resistor detonation pill detonation circuit4 to few
-009A6B	Resistor detonation pill detonation circuit4 to big
+009A62	Interruption firing circuit3
+009A63	Voltage detonation circuit3 not OK
+009A64	Detonation capacity detonation circuit3 not OK
+009A65	Coding/Configuration firing circuit3 inconsistent
+009A66	Interruption Discharge circuit firing circuit3
+009A67	Short circuit or Interruption H/L-Side-Switch detonation circuit4
+009A68	Short circuit detonation circuit4 to Ground
+009A69	Short circuit detonation circuit4 to Plus
+009A6A	Resistor detonation pill detonation circuit4 too low
+009A6B	Resistor detonation pill detonation circuit4 too large
 009A6C	Resistor detonation pill detonation circuit4 not measured
-009A6D	Interruption detonation circuit4
-009A6E	Voltage detonation circuit4 n.i.O.
-009A6F	Detonation capacity detonation circuit4 n.i.O.
-009A70	Coding/Configuration detonation circuit4 dissonant
-009A71	Interruption Discharge circuit detonation circuit4
+009A6D	Interruption firing circuit4
+009A6E	Voltage detonation circuit4 not OK
+009A6F	Detonation capacity detonation circuit4 not OK
+009A70	Coding/Configuration firing circuit4 inconsistent
+009A71	Interruption Discharge circuit firing circuit4
 009A72	Error in alarm path
-009A73	Overload Head rest adjustement left
-009A74	Overload Head rest adjustement right
+009A73	Overload head rest adjustment left
+009A74	Overload head rest adjustment right
 009A75	Interruption Head rest adjustement left
 009A76	Interruption Head rest adjustement right
-009A77	belt lock:Short cut left
-009A78	belt lock:unplausible value left
+009A77	belt lock:Short circuit left
+009A78	belt lock: implausible value left
 009A79	belt lock:Interruption left
-009A7A	belt lock:Short cut right
-009A7B	belt lock:unplausible value right
+009A7A	belt lock:Short circuit right
+009A7B	belt lock: implausible value right
 009A7C	belt lock:Interruption right
 009A7D	Protocol error SBE1 left
 009A7E	Protocol error SBE1 right
 009A7F	Interruption SBE1 left
-009A80	Short cut SBE1 left
+009A80	Short circuit SBE1 left
 009A81	Communication error SBE1 left
 009A82	Interruption SBE1 right
-009A83	Short cut SBE1 right
+009A83	Short circuit SBE1 right
 009A84	Communication error SBE1 right
 009A85	Algorithm-parameter inconsistent
 009A86	EAM-parameter inconsistent
 009A87	Detonation activated
 009A88	COP-Watchdog faulty
-009A9B	Short cut or Interruption Low side switch detonation circuit1
-009A9C	Short cut or Interruption High side switch detonation circuit1
-009A9D	Short cut or Interruption Low side switch detonation circuit2
-009A9E	Short cut or Interruption High side switch detonation circuit2
-009A9F	Short cut or Interruption Low side switch detonation circuit3
-009AA0	Short cut or Interruption High side switch detonation circuit3
-009AA1	Short cut or Interruption Low side switch detonation circuit4
-009AA2	Short cut or Interruption High side switch detonation circuit4
-009AA3	Communication with detonation-IC disturbed
+009A9B	Short circuit or Interruption Low side switch detonation circuit1
+009A9C	Short circuit or Interruption High side switch detonation circuit1
+009A9D	Short circuit or Interruption Low side switch detonation circuit2
+009A9E	Short circuit or Interruption High side switch detonation circuit2
+009A9F	Short circuit or Interruption Low side switch detonation circuit3
+009AA0	Short circuit or Interruption High side switch detonation circuit3
+009AA1	Short circuit or Interruption Low side switch detonation circuit4
+009AA2	Short circuit or Interruption High side switch detonation circuit4
+009AA3	Communication with ignition-IC disturbed
 009AA4	Energy saving mode active
 009AA5	Voltage control ASE lower limiting value below target
 009AA6	Voltage control ASE upper limiting value exceeded

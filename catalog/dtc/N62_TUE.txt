@@ -9,7 +9,7 @@
 0029D3	CDKMD06 - misfire, cylinder 7
 0029D4	CDKMD03 - misfire, cylinder 8
 0029D9	CDKCPFLL - misfire with low fuel
-0029DD	CDKSWE - Bad way detection
+0029DD	CDKSWE - Rough road detection
 0029E5	CDKFRAO - mixture adaption, upper speed range
 0029E6	CDKFRAO2 - mixture adaption 2, upper speed range
 0029E7	CDKRKAT - mixture adaption at idle speed per time
@@ -28,7 +28,7 @@
 002A01	CDKSLV - Secondary air valve, mechanics
 002A02	CDKSLVE - secundary air valve, control
 002A03	CDKSLPE - Secondary air pump relay, actuation
-002A05	CDKSLV2 - Sekundary luftventil 2, Mechanics
+002A05	CDKSLV2 - Secondary air valve 2, mechanics
 002A08	CDKSLS2 - secondary air system 2
 002A09	CDKSLPPL - secondary airpump plausibility
 002A12	CDKDMMVE - DMTL-magnetic valve, control
@@ -49,7 +49,7 @@
 002A58	CDKVVTE - Valvetronic, power supply
 002A59	CDKDVFFS - Valvetronic, eccentric shaft sensor: track
 002A5A	CDKDVFFS2 - Valvetronic, eccentric shaft sensor 2: guide
-002A5B	CDKDVFRS - Valvetronic, eccentric shaft sensor: referenz
+002A5B	CDKDVFRS - Valvetronic, eccentric shaft sensor: reference
 002A5C	CDKDVFRS2 - Valvetronic, eccentric shaft sensor 2: reference
 002A5D	CDKDVPLA - Valvetronic, eccentric shaft sensor: plausibility
 002A5E	CDKDVPLA2 - Valvetronic, eccentric shaft sensor 2: plausibility
@@ -78,7 +78,7 @@
 002A86	CDKANWSE2 - Outlet-VANOS, Control 2
 002A88	CDKANWS - outlet-VANOS
 002A89	CDKANWS2 - Outlet-VANOS 2
-002A8A	CDKENWSAD - intake-VANOS, Adaption limit stop
+002A8A	CDKENWSAD - intake-VANOS, adaptation limit stop
 002A8B	CDKENWSAD2 - intake-VANOS, Adaption limit stop 2
 002A8C	CDKANWSAD - outlet-VANOS, Adaption limit stop
 002A8D	CDKANWSAD2 - outlet-VANOS, Adaption limit stop 2
@@ -125,13 +125,13 @@
 002C4B	CDKICLSU - ecu, internal error: lambda probe divice
 002C4C	CDKICLSU2 - ecu, internal error: lambda probe divice 2
 002C4D	CDKLSUIP - lambda probe front catalyst, pumping electricity line
-002C4E	CDKLSUIP2 - lambda probe front catalyst 2, pumping electricity line
+002C4E	CDKLSUIP2 - lambda probe front catalyst 2, pump current line
 002C4F	CDKLSUIA - lambda probe front catalyst, alignment line
 002C50	CDKLSUIA2 - lambda probe front catalyst 2, alignment line
 002C51	CDKLSUUN - lambda probe front catalyst, Nernst line
 002C52	CDKLSUUN2 - lambda probe front catalyst 2, Nernst line
-002C53	CDKLSUVM - lambda probe front catalyst, virtuell mass
-002C54	CDKLSUVM2 - lambda probe front catalyst 2, virtuell mass
+002C53	CDKLSUVM - lambda probe front catalyst, virtual ground
+002C54	CDKLSUVM2 - lambda probe front catalyst 2, virtual ground
 002C61	CDKLSVE - Lamda probe in front of catalyst, electrical error
 002C62	CDKLSVE2 - Lamda probe in front of catalyst 2, electrical error
 002C6D	CDKLASH - lambda probe rear catalyst, ageing
@@ -145,7 +145,7 @@
 002CA0	CDKHSV - lambda probe heater front catalyst
 002CA1	CDKHSV2 - lambda probe heater front catalyst 2
 002CA2	CDKHSVSA - Lambda probe heating in front of catalyst, shearing stress
-002CA3	CDKHSVSA2 - Lambda probe heating in front of catalyst 2, shearing stress
+002CA3	CDKHSVSA2 - Lambda probe heating in front of catalyst 2, overrun
 002CA8	CDKHSH - heater lambda probe rear catalyst, function
 002CA9	CDKHSH2 - heater lambda probe rear catalyst 2, function
 002CEF	CDKDVEE - throttle valve actuator, control
@@ -164,13 +164,13 @@
 002D08	CDKDVET - throttle valve actuator, change detection without alignment
 002D0F	CDKHFME - airmass sensor, signal
 002D10	CDKHFMPL - Lair mass gauger, plausibility
-002D11	CDKHFM - Lair mass current, plausibility
+002D11	CDKHFM - Air mass flow, plausibility
 002D13	CDKHFMR - air mass gauger, rationality
 002D14	CDKKHFME - air mass gauger, correction rsignal
 002D19	CDKBWF - gas pedal device, gas pedal sensor
 002D1A	CDKFPP - gas pedal device, gas pedal sensor
-002D1B	CDKFP1P - gas pedal modul, pedal sensor signal 1
-002D1C	CDKFP2P - gas pedal modul, pedal sensor signal 2
+002D1B	CDKFP1P - gas pedal module, pedal sensor signal 1
+002D1C	CDKFP2P - gas pedal module, pedal sensor signal 2
 002D28	CDKDDSS - differential pressure, intake tube: signal
 002D29	CDKPDDSS - differential pressure, intake tube: plausibility
 002D32	CDKDPSRPL - differential pressure, intake tube: plausibility
@@ -179,7 +179,7 @@
 002D71	CDKUFSGB - DME, internal error: monitoring input variable
 002D72	CDKUFSGC - DME, internal error: hardware monitoring
 002D75	CDKUFNC - DME, internal error: engine speed control
-002D76	CDKUFSPSC - DME, internal error: control gas pedal modul
+002D76	CDKUFSPSC - DME, internal error: control gas pedal module
 002D78	CDKUFMSAC - air mass current alignment
 002DB4	CDKMFL - multifunction steering wheel, communication
 002DBF	CDKCACC - CAN, ACC: signal error
@@ -196,7 +196,7 @@
 002DDE	CDKDVCAN - Local-CAN communication
 002DDF	CDKDVCAN2 - Local-CAN communication 2
 002DEB	CDKPMBN - Powermanagement, vehicle electrical system monitoring
-002DEC	CDKPMBAT - Powermanagement, battery control
+002DEC	CDKPMBAT - Power management, battery control
 002DED	CDKPMRUHV - Powermanagement, quiescent current control
 002E24	CDKDZKU0 - Ignition coil cyl. 1
 002E25	CDKDZKU7 - Ignition coil cyl. 2
@@ -226,7 +226,7 @@
 002E8C	CDKIBSA - Intelligent batterysensor, function
 002E8D	CDKIBSP - Intelligent batterysensor, signal transmission
 002E97	CDKGEN - Generator
-002EA0	CDKQLT - Olzustandssensor
+002EA0	CDKQLT - Oil condition sensor
 002EB8	CDKBSDD0 - BSD message from intelligent battery sensor missing
 002EB9	CDKBSDD1 - BSD message from glow ecu missing
 002EBA	CDKBSDD2 - BSD message from electric coolant pump missing, electronic missing
@@ -246,11 +246,11 @@
 002EFE	CDKMLE - e-fan, control
 002F08	CDKTAE - intake air temperature sensor, signal
 002F09	CDKTAR - intake air temperature sensor, plausibility
-002F0D	CDKGLFE - cooler jalousie, control, (GLF)
+002F0D	CDKGLFE - cooler shutter, control, (GLF)
 002F0F	CDKALKS - cooler jalousie, above
 002F12	CDKKOSE - aircon compressor, control
-002F17	CDKMTOEL - engine oil temperature, temporary to high, EGS-Zwangsschaltung
-002F26	CDKWMKD - Koordinator thermal managment
+002F17	CDKMTOEL - engine oil temperature, temporary to high, EGS forced shift
+002F26	CDKWMKD - Coordinator thermal managment
 002F44	CDKWFS - EWS manipulation protection
 002F45	CDKDWA - interface EWS-DME
 002F46	CDKWCA - EWS code-saving
@@ -265,7 +265,7 @@
 002F71	CDKELS - E-box-fan, control
 002F76	CDKDSU - ambient pressure sensor, signal
 002F77	CDKPUR - ambient pressure sensor, plausibility
-002F78	CDKPUE - DME, internal error: environment pressure sensor
+002F78	CDKPUE - DME, internal error: ambient pressure sensor
 002F7B	CDKPOELS - oil pressure switch, plausibility
 002F80	CDKCUHR - engine turn off time, plausibility
 002F8A	CDKUB - Battery Voltage

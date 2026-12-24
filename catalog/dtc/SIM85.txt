@@ -16,18 +16,18 @@
 0093B7	Timeout ID 0BH (SBSL x)
 0093B8	Timeout ID 0CH (SBSR x)
 0093B9	Timeout ID 0DH (SIM x)
-0093BA	Timeout ID 11H (SBSR Batterieleitung)
-0093BB	Timeout ID 12H (SBSL Batterieleitung)
-0093BC	Timeout ID 20H (SBSL Sitzbelegungserkennung)
-0093BD	Timeout ID 21H (SBSR Sitzbelegungserkennung)
+0093BA	Timeout ID 11H (SBSR battery cable)
+0093BB	Timeout ID 12H (SBSL battery cable)
+0093BC	Timeout ID 20H (SBSL seat occupancy detection)
+0093BD	Timeout ID 21H (SBSR seat occupancy detection)
 0093BE	Timeout ID 22H (Reserved)
 0093BF	Timeout ID 43H (Reserved)
 0093C0	Coding data checksumm faulty
 0093C1	Coding data faulty
-0093C2	Pre-Drive-Check_3 : to few telegrams
+0093C2	Pre-Drive-Check_3 : too few telegrams
 0093C3	Pre-Drive-Check_3 : Data error in telegrams
 0093C4	Pre-Drive-Check_3 : Transfer error
-0093C5	unplausible crash severity
+0093C5	implausible crash severity
 0093C6	Error in alarm path
 0093C7	Module deactivated: 1 (SBSL)
 0093C8	Module deactivated: 2 (SBSR)
@@ -52,25 +52,25 @@
 0093DC	Algorithm-Parameter inconsistent
 0093DD	EAM-Parameter inconsistent
 0093DE	Detonation activated
-0093DF	Error Acceleration sensor x: Offset to big
-0093E0	Error Acceleration sensor x: Self check value to few
-0093E1	Error Acceleration sensor x: Self check value to big
+0093DF	Error Acceleration sensor x: Offset too big
+0093E0	Error Acceleration sensor x: Self check value too low
+0093E1	Error Acceleration sensor x: Self check value too big
 0093E2	Hall switch Short circuit
-0093E3	Hall switch unplausible value
+0093E3	Hall switch implausible value
 0093E4	Hall switch Interruption
 0093E5	HWL Short circuit to ground
 0093E6	HWL Interruption
 0093E7	Under voltage detected
 0093E8	COP-Watchdog faulty
 0093E9	Cl30 over voltage
-0093EA	HWL Short circuit to Ubatt
+0093EA	HWL short circuit to B+
 0093EB	UpFront-Parameter inconsistent
-0093EC	Acceleration sensor y Offset to big
-0093ED	Acceleration sensor y Self check value to few
-0093EE	Acceleration sensor y Self check value to big
-0093EF	Status Passenger airbag Communication unplausible
+0093EC	Acceleration sensor y Offset too big
+0093ED	Acceleration sensor y Self check value too small
+0093EE	Acceleration sensor y Self check value too big
+0093EF	Status passenger airbag: communication implausible
 0093F0	Error while switch off passenger airbag
-0093F1	Status Passenger airbag Response driver side (no consistence RL/LL)
+0093F1	Status passenger airbag: response driver side (no consistency RL/LL)
 0093F2	Key switch change of status during driving cycle
 0093F3	coding data key wrong
 0093F4	Stack Overflow

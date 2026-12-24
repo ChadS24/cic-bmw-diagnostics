@@ -6,8 +6,8 @@
 0093AD	ZK5 / Seat airbag front right
 0093AE	ZK6 / Side airbag rear left
 0093AF	ZK7 / Side airbag rear right
-0093B0	ZK8 / Curtainairbag left
-0093B1	ZK9 / Curtainairbag right
+0093B0	ZK8 / Curtain airbag left
+0093B1	ZK9 / Curtain airbag right
 0093B2	ZK10 / Security battery clampe
 0093B3	ZK11 / Airbag Passenger 2.Stage
 0093B4	ZK12 / Airbag Driver 2.Stage
@@ -22,7 +22,7 @@
 0093BD	Belt contact rear right
 0093BE	Passenger Airbag Off Switch (POS)
 0093BF	Pass. Airbag Off Switch (POS) inverse
-0093C0	Pass. Airbag Off Switch (POS) POS-Output Positiv and Inverse not komplementaer
+0093C0	Passenger airbag off switch (POS): POS output positive and inverse not complementary
 0093C1	SBE
 0093C2	SBE Seat mat
 0093C3	OC3
@@ -32,18 +32,18 @@
 0093C7	SLV Passenger
 0093C8	UPFRONT left
 0093C9	UPFRONT right
-0093CA	MRSA B- Column X left
-0093CB	MRSA B- Column X right
-0093CC	MRSA B- Column Y left
-0093CD	MRSA B- Column Y right
+0093CA	MRSA B-pillar X left
+0093CB	MRSA B-pillar X right
+0093CC	MRSA B-pillar Y left
+0093CD	MRSA B-pillar Y right
 0093CE	MRSA Door left
 0093CF	MRSA Door right
 0093D0	Supply voltage - Voltage too low
 0093D1	Supply voltage - Over voltage
 0093D2	Passenger Airbag Off lamp (POL)
 0093D3	CBD -Block - CRC Error through writing coding data
-0093D4	Crashtelegramm memory - Minimum one crashtelegramm is stored
-0093D5	Crashtelegramm memory - Three crashtelegramms are stored
+0093D4	Crash telegram memory - at least one crash telegram is stored
+0093D5	Crash telegram memory - three crash telegrams are stored
 0093D6	Central ECU - ECU is not locked
 0093D7	Central ECU - Internal Error
 0093D8	OC3 - System could not be enabled
@@ -51,14 +51,14 @@
 0093DA	UPFRONT left - Sensor Data Implausible
 0093DB	UPFRONT right - wrong measurement range
 0093DC	UPFRONT right - Sensor Data Implausible
-0093DD	MRSA B- Column X left - wrong measurement range
-0093DE	MRSA B- Column X left - Sensor Data Implausible
-0093DF	MRSA B- Column X right - wrong measurement range
-0093E0	MRSA B- Column X right - Sensor Data Implausible
-0093E1	MRSA B- Column Y left - wrong measurement range
-0093E2	MRSA B- Column Y left - Sensor Data Implausible
-0093E3	MRSA B- Column Y right - wrong measurement range
-0093E4	MRSA B- Column Y right - Sensor Data Implausible
+0093DD	MRSA B-pillar X left - wrong measurement range
+0093DE	MRSA B-pillar X left - Sensor Data Implausible
+0093DF	MRSA B-pillar X right - wrong measurement range
+0093E0	MRSA B-pillar X right - Sensor Data Implausible
+0093E1	MRSA B-pillar Y left - wrong measurement range
+0093E2	MRSA B-pillar Y left - Sensor Data Implausible
+0093E3	MRSA B-pillar Y right - wrong measurement range
+0093E4	MRSA B-pillar Y right - Sensor Data Implausible
 0093E5	MRSA Door left - wrong measurement range
 0093E6	MRSA Door left - Sensor Data Implausible
 0093E7	MRSA Door right - wrong measurement range
@@ -68,17 +68,17 @@
 0093EC	EEPROM Layout do not match SW-Version
 0093ED	Central ECU/Satellites - Unknown Error
 0093EE	MRSA Door left - Pressure sensor out of measurement range
-0093EF	MRSA Door left - Absolut pressure out of measurement range
-0093F0	MRSA Door left - Difference of absolut pressure out of measurement range
+0093EF	MRSA Door left - Absolute pressure out of measurement range
+0093F0	MRSA Door left - Difference of absolute pressure out of measurement range
 0093F1	MRSA Door right - Pressure sensor out of measurement range
-0093F2	MRSA Door right - Absolut pressure out of measurement range
-0093F3	MRSA Door right - Difference of absolut pressure out of measurement range
-0093F4	MRSA Door left - Absolut pressure-Transmitting failure
-0093F5	MRSA Door right - Absolut pressure-Transmitting failure
+0093F2	MRSA Door right - Absolute pressure out of measurement range
+0093F3	MRSA Door right - Difference of absolute pressure out of measurement range
+0093F4	MRSA Door left - Absolute pressure-Transmitting failure
+0093F5	MRSA Door right - Absolute pressure-Transmitting failure
 0093F6	Alert-Barrier - Check of activate barrier
 0093FB	SBR - function - Velocity signal missing
 009408	Supply voltage - low voltage in PDC
 00940A	Supply voltage - over voltage in PDC
-00C944	Bus Wiring error - Allg.
+00C944	Bus wiring error - general
 00C947	Bus Communication error
 00FFFF	Unknown error location

@@ -22,47 +22,47 @@
 0098BD	Timeout ID 21H (SSBF)
 0098BE	Timeout ID 22H (SSH)
 0098BF	Timeout ID 71H (SIM)
-0098C0	Coding data Checksummen error
+0098C0	Coding data checksum error
 0098C1	Stack overflow
-0098C2	Pre-Drive-Check_3 : to few telegrams
+0098C2	Pre-Drive-Check_3 : too few telegrams
 0098C3	Pre-Drive-Check_3 : Data error in telegrams
 0098C4	Pre-Drive-Check_3 : Transfer error
-0098C5	unplausible crash severity
-0098C6	Short cut or Interruption H/L-Side-Switch detonation circuit1
-0098C7	Short cut detonation circuit1 to Ground
-0098C8	Short cut detonation circuit1 to Plus
-0098C9	Resistor detonation pill detonation circuit1 to few
-0098CA	Resistor detonation pill detonation circuit1 to big
+0098C5	implausible crash severity
+0098C6	Short circuit or Interruption H/L-Side-Switch detonation circuit1
+0098C7	Short circuit detonation circuit1 to Ground
+0098C8	Short circuit detonation circuit1 to Plus
+0098C9	Resistor detonation pill detonation circuit1 too low
+0098CA	Resistor detonation pill detonation circuit1 too large
 0098CB	Resistor detonation pill detonation circuit1 not measured
-0098CC	Interruption detonation circuit1
-0098CD	Voltage detonation circuit1 n.i.O.
-0098CE	Detonation capacity detonation circuit1 n.i.O.
-0098CF	Coding/Configuration detonation circuit1 dissonant
-0098D0	Interruption Discharge circuit detonation circuit1
-0098D1	Short cut or Interruption H/L-Side-Switch detonation circuit2
-0098D2	Short cut detonation circuit2 to Ground
-0098D3	Short cut detonation circuit2 to Plus
-0098D4	Resistor detonation pill detonation circuit2 to few
-0098D5	Resistor detonation pill detonation circuit2 to big
+0098CC	Interruption firing circuit1
+0098CD	Voltage detonation circuit1 not OK
+0098CE	Detonation capacity detonation circuit1 not OK
+0098CF	Coding/Configuration firing circuit1 inconsistent
+0098D0	Interruption Discharge circuit firing circuit1
+0098D1	Short circuit or Interruption H/L-Side-Switch detonation circuit2
+0098D2	Short circuit detonation circuit2 to Ground
+0098D3	Short circuit detonation circuit2 to Plus
+0098D4	Resistor detonation pill detonation circuit2 too low
+0098D5	Resistor detonation pill detonation circuit2 too large
 0098D6	Resistor detonation pill detonation circuit2 not measured
-0098D7	Interruption detonation circuit2
-0098D8	Voltage detonation circuit2 n.i.O.
-0098D9	Detonation capacity detonation circuit2 n.i.O.
-0098DA	Coding/Configuration detonation circuit2 dissonant
-0098DB	Interruption Discharge circuit detonation circuit2
-0098DC	Error Acceleration sensor:Offset to big
-0098DD	Error Acceleration sensor:Self check value to big
-0098DE	Error Acceleration sensor:Self check value to few
+0098D7	Interruption firing circuit2
+0098D8	Voltage detonation circuit2 not OK
+0098D9	Detonation capacity detonation circuit2 not OK
+0098DA	Coding/Configuration firing circuit2 inconsistent
+0098DB	Interruption Discharge circuit firing circuit2
+0098DC	Error Acceleration sensor:Offset too big
+0098DD	Error Acceleration sensor:Self check value too big
+0098DE	Error Acceleration sensor:Self check value too low
 0098DF	Status error Acceleration sensor
-0098E0	Clamp 30 missing
-0098E1	Clamp 15 unplausible
+0098E0	Terminal 30 missing
+0098E1	Terminal 15 implausible
 0098E2	Error in alarm path
 0098E3	Interruption Electric fuel pump
 0098E4	Electric fuel pump free motion
 0098E5	Electric fuel pump retardet motion
 0098E6	Electric fuel pump switched off (crash)
 0098E7	asic faulty
-0098E8	Asic in einem ungueltigen Zustand
+0098E8	ASIC in an invalid state
 0098E9	Electric fuel pump emergency mode (no engine datas)
 0098EA	asic Temperature protection Low-Side-Transistor
 0098EB	asic Temperature protection High-Side-Transistor
@@ -70,11 +70,11 @@
 0098ED	EAM-parameter inconsistent
 0098EE	Detonation activated
 0098EF	COP-Watchdog faulty
-0098F9	Short cut or Interruption Low side switch detonation circuit1
-0098FA	Short cut or Interruption High side switch detonation circuit1
-0098FB	Short cut or Interruption Low side switch detonation circuit2
-0098FC	Short cut or Interruption High side switch detonation circuit2
-0098FD	Communication with detonation-IC disturbed
+0098F9	Short circuit or Interruption Low side switch detonation circuit1
+0098FA	Short circuit or Interruption High side switch detonation circuit1
+0098FB	Short circuit or Interruption Low side switch detonation circuit2
+0098FC	Short circuit or Interruption High side switch detonation circuit2
+0098FD	Communication with ignition-IC disturbed
 0098FE	Voltage control ASE lower limiting value below target
 0098FF	Voltage control ASE upper limiting value exceeded
 009A00	Energy saving mode active

@@ -1,38 +1,38 @@
-021000	Energiesparmode aktiv
-02FF10	Primaerer Anwendungs-Dummy DTC
-801C00	VcmErrorWriteVcmData - Schreibfehler: Schreibzugriff auf VCM-Daten
-801C01	VcmErrorReadVcmData - Lesefehler: Lesezugriff auf VCM Daten
-801C02	VcmErrorNoTasResponse - Testerassistent ist beschaftigt oder antwortet nicht
-801C03	VcmErrorSignatureCheck - Signaturprufung: Fehlerhafte Signatur beim Schreiben eines Datums
-801C04	VcmErrorSignatureCreation - Signaturerzeugung: Es konnte keine Signatur fur ein zu lesendes Datum erzeugt werden
-801C05	VcmResultSvtCheck - Identitatskontrolle: Es sind Unterschiede zwischen der SVT-Ist und SVT-Soll erkannt worden.
-801C06	VcmErrorSvtGeneration - SVT-Ist Generierung: SVT-ist konnte nicht erzeugt werden
-801C07	VcmErrorGeneratingEcuList - Steuergeratetauscherkennung: Liste getauschter Steuergerate konnte nicht erstellt werden
-801C10	Anforderung Reset Klemme 30F Wecker
-801C11	Anforderung Abschaltung Klemme 30F Wecker
-801C12	Versenden Powerdown
-801C13	Anforderung Reset Klemme 30F Einschlafen
-801C14	Anforderung Abschaltung Klemme 30F Einschlafen
-801C15	Fehlerhaftes Einschlafen bei 30B
-801C16	Fehlerhaftes Einschlafen im Zustand Standfunktionen_Kunden_nicht_im_Fzg
-801C17	Fehlerhaftes Einschlafen im Zustand Parken_BN_iO
-801C18	Anforderung Zustand Parken_BN_niO Einschlafverhinderer
-801C19	Fehlerhaftes Einschlafen im Zustand Parken_BN_niO
-801C20	Zentraler Fehlerspeicher voll
-801C21	Softwarefehler im Modul Diagnosemaster
-801C22	Verlust der persistenten abgelegten Daten des Zentralen Fehlerspeicher(CRC Fehler)
-801C31	TAS-Softwarefehler
-801C60	Flexray Autolern nicht in Ordnung
-801C71	GW Tabelle nicht in Ordnung
-801C73	Steuergerat internes Kommunikationsprotokoll zwischen Haupt- und Sekundarkontroller gestort
-801C74	Bidirektionaler Messagetunnel Aktiv
-801C75	Lifecycle Modus CODING ist aktiv
-801C76	Uneindeutiges Routing
-801C77	Debug CAN ist auf den Diagnose-CAN geschaltet
-801C78	Quarz Fehler: HW Fehler - Quarz schwingt nicht
-801C79	Sniffing auf HU Port aktiv
-801C7A	Ausgabe von BDC-interner Kommunikation auf OBD
-801C7B	Mirror Mode im Ethernet Switch aktiv
+021000	Energy saving mode active
+02FF10	Primary application dummy DTC
+801C00	VcmErrorWriteVcmData - write error: write access to VCM data
+801C01	VcmErrorReadVcmData - read error: read access to VCM data
+801C02	VcmErrorNoTasResponse - tester assistant is busy or not responding
+801C03	VcmErrorSignatureCheck - signature check: faulty signature when writing a data item
+801C04	VcmErrorSignatureCreation - signature generation: no signature could be generated for a data item to be read
+801C05	VcmResultSvtCheck - identity check: differences between SVT actual and SVT setpoint have been detected.
+801C06	VcmErrorSvtGeneration - SVT actual generation: SVT actual could not be generated
+801C07	VcmErrorGeneratingEcuList - control unit replacement detection: list of replaced control units could not be created
+801C10	Request reset terminal 30F wake-up
+801C11	Request shutdown terminal 30F wake-up
+801C12	Sending powerdown
+801C13	Request reset terminal 30F sleep
+801C14	Request shutdown terminal 30F sleep
+801C15	Faulty sleep at 30B
+801C16	Faulty sleep in state Standfunktionen_Kunden_nicht_im_Fzg
+801C17	Faulty sleep in state Parken_BN_iO
+801C18	Request state Parken_BN_niO sleep inhibitor
+801C19	Faulty sleep in state Parken_BN_niO
+801C20	Central fault memory full
+801C21	Software error in diagnosis master module
+801C22	Loss of persistently stored data of the central fault memory(CRC error)
+801C31	TAS software error
+801C60	FlexRay autolearn not OK
+801C71	GW table not OK
+801C73	Control unit internal communication protocol between main and secondary controller faulty
+801C74	Bidirectional message tunnel active
+801C75	Lifecycle mode CODING is active
+801C76	Ambiguous routing
+801C77	Debug CAN is switched to diagnostic CAN
+801C78	Quartz error: HW error - quartz not oscillating
+801C79	Sniffing active on HU port
+801C7A	Output of BDC-internal communication on OBD
+801C7B	Mirror mode in Ethernet switch active
 801C7C	Serial Logging Active
 801C7D	Short Circuit on Ethernet WUP line
 801C7E	EEPROM_SPI_Error_DTC
@@ -40,39 +40,39 @@ CD040A	FaCanBusOff
 CD040B	KCanPhyError
 CD0414	KCanBusOff
 CD041E	IuKCanBusOff
-CD041F	Physikalischer Fehler auf Flexraybus Branch 0
-CD0420	Fehler des Flexraykontroller auf Flexraybus
-CD0421	Physikalischer Fehler auf Flexraybus Branch 1
-CD0423	Physikalischer Fehler auf Flexraybus Branch 2
-CD0425	Physikalischer Fehler auf Flexraybus Branch 3
-CD0427	Physikalischer Fehler auf Flexraybus Branch 4
-CD0429	Physikalischer Fehler auf Flexraybus Branch 5
-CD042B	Physikalischer Fehler auf Flexraybus Branch 6
-CD042D	Physikalischer Fehler auf Flexraybus Branch 7
-CD042F	Physikalischer Fehler auf Flexraybus Branch 0
-CD0431	Physikalischer Fehler auf Flexraybus Branch 1
-CD0433	Physikalischer Fehler auf Flexraybus Branch 2
-CD0435	Physikalischer Fehler auf Flexraybus Branch 3
-CD0437	Physikalischer Fehler auf Flexraybus Branch 4
-CD0439	Physikalischer Fehler auf Flexraybus Branch 5
-CD043B	Physikalischer Fehler auf Flexraybus Branch 6
-CD043D	Physikalischer Fehler auf Flexraybus Branch 7
-CD043F	NAK-Empfangerknoten:hat Nachricht nicht abgenommen;Puffer voll
-CD0440	Uberwachungsschaltung hat Reset ausgelost
-CD0441	MOST:Ringbruch
-CD0442	TempShutdown-Sender/Empfangerbaustein(FOT):Temperatur ubersteigt kritische Schwelle
-CD0443	TempShutdownExtern-Sender/Empfangerbaustein(FOT):Temperatur ubersteigt kritische Schwelle in anderem SG
-CD0445	INIC Reset-Host hat bei fatalem Fehler vom INIC einen Reset ausgelost
+CD041F	Physical error on FlexRay bus branch 0
+CD0420	Error of FlexRay controller on FlexRay bus
+CD0421	Physical error on FlexRay bus branch 1
+CD0423	Physical error on FlexRay bus branch 2
+CD0425	Physical error on FlexRay bus branch 3
+CD0427	Physical error on FlexRay bus branch 4
+CD0429	Physical error on FlexRay bus branch 5
+CD042B	Physical error on FlexRay bus branch 6
+CD042D	Physical error on FlexRay bus branch 7
+CD042F	Physical error on FlexRay bus branch 0
+CD0431	Physical error on FlexRay bus branch 1
+CD0433	Physical error on FlexRay bus branch 2
+CD0435	Physical error on FlexRay bus branch 3
+CD0437	Physical error on FlexRay bus branch 4
+CD0439	Physical error on FlexRay bus branch 5
+CD043B	Physical error on FlexRay bus branch 6
+CD043D	Physical error on FlexRay bus branch 7
+CD043F	NAK receiver node:did not accept message;buffer full
+CD0440	Monitoring circuit has triggered reset
+CD0441	MOST:ring break
+CD0442	TempShutdown transmitter/receiver module(FOT):temperature exceeds critical threshold
+CD0443	TempShutdownExtern transmitter/receiver module(FOT):temperature exceeds critical threshold in other control unit
+CD0445	INIC reset - host triggered a reset on fatal error from INIC
 CD0468	BCanBusOff
-CD0487	Synchronisationsvorgang fehlgeschlagen, CC war zum Zeitpunkt der Aufhebung der Fehlerspeichersperre noch nicht synchron
+CD0487	Synchronization process failed, CC was not yet synchronous when the fault memory lock was lifted
 CD0514	B2CanBusOff
 CD0600	Ethernet Unexpected Link Down
 CD0602	Ethernet Signal Quality Low
 CD0603	Ethernet Link Reset
 CD0604	Ethernet Unexpected Link Up
-CD0BFF	Primaerer Netzwerk-Dummy DTC
-CD1400	Empfang keine Fehlerspeichersperre
-CD1410	Empfang keine Systemzeit
-CD1411	Signal Status_Antrieb_Fahrzeug aus 0x3F9: Ausfall oder ungultig
-CD1412	Signal Nachlaufzeit_Stromversogung aus 0x3BE: Ausfall oder ungultig
-FFFFFF	unbekannter Fehlerort
+CD0BFF	Primary network dummy DTC
+CD1400	No fault memory lock received
+CD1410	No system time received
+CD1411	Signal Status_Antrieb_Fahrzeug from 0x3F9: failure or invalid
+CD1412	Signal Nachlaufzeit_Stromversogung from 0x3BE: failure or invalid
+FFFFFF	unknown fault location

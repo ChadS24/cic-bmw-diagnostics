@@ -1,11 +1,11 @@
 P	1	2	3	5
-U	1	2	0	942	10000	0	Volt	Batteriespannung (Ub)
-U	2	2	1	1	1	0	1/min	Drehzahl (N)
-U	3	2	1	1	10	0	Grad C	Temp. Ansaugluft (Tans)
-U	4	2	1	1	100	0	Grad C	Temp. Kuhlerausgang (Tka)
-U	5	2	1	1	100	0	Grad C	Temp. Motor (Tmot)
-U	7	2	0	1	10000	0	--	Relative Luftfuellung (Rf)
-U	10	2	1	1	10	0	Grad C	Umgebungstemperatur (Tumg)
+U	1	2	0	942	10000	0	Volt	Battery voltage (Ub)
+U	2	2	1	1	1	0	1/min	Engine speed (N)
+U	3	2	1	1	10	0	Grad C	Temp. intake air (Tans)
+U	4	2	1	1	100	0	Grad C	Temp. radiator outlet (Tka)
+U	5	2	1	1	100	0	Grad C	Temp. engine (Tmot)
+U	7	2	0	1	10000	0	--	Relative air charge (Rf)
+U	10	2	1	1	10	0	Grad C	Ambient temperature (Tumg)
 M	000001	1,2,4,5
 M	00278C	1,2,4,5
 M	00278D	1,2,3,5

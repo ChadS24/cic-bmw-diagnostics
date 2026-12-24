@@ -1,17 +1,17 @@
 004E20	Proportional valve gear selection EV1
 004E21	Proportional valve gear selection EV2
-004E26	Proportional valve coupling
+004E26	Proportional valve clutch
 004E8E	error Shiftlock
-004E90	Solenoid valve Waehlwinkelbremse
+004E90	Solenoid valve selector angle brake
 004E91	Relay hydraulic pump
 004E92	Control reversing light
 004EF4	sensor selection path
-004EF5	sensor Waehlwinkel
+004EF5	sensor selector angle
 004EF6	sensor clutch travel
 004EF7	Hydraulic pressure sensor
 004EF8	Engine speed hardwired
-004EF9	Sensor coupling speed
-004EFA	Sensor Waehlwinkel: Wear limit reached
+004EF9	Sensor clutch speed
+004EFA	Sensor selector angle: wear limit reached
 004F6C	Error gear / clutch
 004F6D	Overtemperature coupling
 004F6E	Hydraulic pressure too low
@@ -23,21 +23,21 @@
 004F76	Error clutch, speed too high
 004FB0	Internal error ROM
 004FB1	Internal error EEPROM
-004FB2	error Ueberwachungsprozessor
+004FB2	error monitoring processor
 004FB3	Internal error RAM
-004FB4	Error Main processor: Sicherheitsueberwachung
+004FB4	Error main processor: safety monitoring
 004FB5	Error main processor: AD converter
 004FB6	Fault current supply terminal 30
 005014	battery voltage
 005016	Power supply sensors
 005017	Power supply selector lever
-005018	mass selector lever
-005019	mass Steuergeraet
+005018	selector lever ground
+005019	control unit ground
 00507E	Analog lines No. 0 selector lever.
 00507F	Analog lines No. 1 selector lever.
 005080	Analog lines No. 2 gear selector.
 005081	Analog lines no. 3 selector lever
-005082	Lenkradschaltung
+005082	Steering wheel shift
 005083	Digital line selector lever
 005084	Hall sensors select lever error
 005085	Hall sensors selector lever multiple errors
@@ -45,11 +45,11 @@
 0050DE	Double fault engine speed signal
 005140	DME CAN Timeout
 005141	ASC / DSC CAN Timeout
-005142	Combi CAN Timeout
+005142	Instrument cluster CAN timeout
 0051A5	CAN engine torque
 0051A7	CAN engine speed
 0051A8	CAN accelerator pedal
-0051A9	CAN Kuehlwassertemperatur engine
+0051A9	CAN coolant temperature engine
 0051AD	wheel speeds
 0051AE	CAN brake light switch
 0051B0	Front wheel speeds
@@ -69,14 +69,14 @@
 00CF14	CAN message of DME: Torque 1
 00CF15	CAN message of DME: Torque 2
 00CF16	CAN message of DME: Torque 3
-00CF17	CAN message of DME: Motor Data
+00CF17	CAN message of DME: Engine Data
 00CF19	CAN message of DSC: wheel speed PT-CAN
 00CF1A	CAN message of DSC: Status DSC PT-CAN
 00CF1C	CAN message of DSC: torque requirement
 00CF20	CAN message from the CAS: ZV and door status
-00CF21	CAN message of the combination: outside temperature relative time
+00CF21	CAN message of the instrument cluster: outside temperature relative time
 00CF26	CAN message from Active Cruise Control (ACC): torque requirement
 00CF27	CAN message from the steering column switch cluster (SZL): Operation gear selector
-00CF29	CAN message from the trailer module: Status followers
+00CF29	CAN message from the trailer module: status trailer
 00CF2A	CAN message of the center console switch (tractor): vehicle mode
 00FFFF	unknown fault

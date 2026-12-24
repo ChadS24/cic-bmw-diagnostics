@@ -1,42 +1,42 @@
-025E00	Energiesparmode aktiv
-02FF5E	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
-802680	Funktionsanzeige fehlerhaft
-802688	Sperrsystem: Sperre Manuelle Gasse defekt
-802689	Sperrsystem: Sperre Manuelle Gasse deaktiviert (thermische Uberlast)
-80268A	Ruckstellsystem: Hebel konnte nicht zuruckgestellt werden
-80268C	Suchbeleuchtung fehlerhaft
-80268E	Parktaster klemmt
-80268F	Parktaster defekt
-802690	Entriegelungstaster klemmt
-802691	Entriegelungstaster defekt
-802692	Hall-Sensoren Einfachfehler
-802694	Hall-Sensoren Zweifachfehler
-802695	Hebel ungultige Position
-802696	Unterspannung erkannt
-802698	Uberspannung erkannt
-80269A	ROM Check CRC32 fehlt
+025E00	Energy saving mode active
+02FF5E	Dummy fault memory entry in component error area for test purposes only
+802680	Function display faulty
+802688	Lock system: lock manual gate defective
+802689	Lock system: lock manual gate deactivated (thermal overload)
+80268A	Reset system: lever could not be reset
+80268C	Search lighting faulty
+80268E	Park button jammed
+80268F	Park button defective
+802690	Release button stuck
+802691	Release button defective
+802692	Hall sensors single error
+802694	Hall sensors double error
+802695	Lever invalid position
+802696	Undervoltage detected
+802698	Overvoltage detected
+80269A	ROM check CRC32 missing
 E0840A	FA-CAN Control Module Bus OFF
 E08486	A-CAN Control Module Bus OFF
-E08BFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
-E09400	Botschaft (Daten Anzeige Getriebestrang, 0x3FD) fehlt, Empfanger GWS (FA-CAN), Sender EGS (FA-CAN)
-E09402	Botschaft (Daten Anzeige Getriebestrang, 0x3FD) nicht aktuell, Empfanger GWS (FA-CAN), Sender EGS (FA-CAN)
-E09404	Botschaft (Daten Anzeige Getriebestrang, 0x3FD) Prufsumme falsch, Empfanger GWS (FA-CAN), Sender EGS (FA-CAN)
-E09408	Botschaft (Klemmen, 0x12F) fehlt, Empfanger GWS (FA-CAN), Sender CAS (FA-CAN)
-E0940A	Botschaft (Dimmung, 0x202) fehlt, Empfanger GWS (FA-CAN), Sender FRM (FA-CAN)
-E0940C	Botschaft (LCD Helligkeit Regelung, 0x393) fehlt, Empfanger GWS (FA-CAN), Sender KOMBI (FA-CAN)
-E0940E	Botschaft (Geschwindigkeit Fahrzeug, 0x1A1) fehlt, Empfanger GWS (FA-CAN), Sender ICM (FA-CAN)
-E09410	Botschaft (Daten Anzeige Getriebestrang, 0x3FD) fehlt, Empfanger GWS (A-CAN), Sender EGS (A-CAN)
-E09412	Botschaft (Daten Anzeige Getriebestrang, 0x3FD) nicht aktuell, Empfanger GWS (A-CAN), Sender EGS (A-CAN)
-E09414	Botschaft (Daten Anzeige Getriebestrang, 0x3FD) Prufsumme falsch, Empfanger GWS (A-CAN), Sender EGS (A-CAN)
-E09418	Botschaft (Klemmen, 0x12F) fehlt, Empfanger GWS (A-CAN), Sender CAS (A-CAN)
-E09420	Botschaft (Relativzeit, 0x328) fehlt, Empfanger GWS (FA-CAN), Sender Kombi (FA-CAN)
-E09422	Botschaft (Fahrzeugzustand, 0x3A0) fehlt, Empfanger GWS (FA-CAN), Sender JBE (FA-CAN)
-E09424	Botschaft (Daten Antriebsstrang 2, 0x3F9) fehlt, Empfanger GWS (FA-CAN), Sender (DME)
-E0AC00	Schnittstelle EGS (Daten Anzeige Getriebestrang, FA-CAN): Signal ungultig
-E0AC04	Schnittstelle CAS (Klemmen, FA-CAN): Signal ungultig
-E0AC06	Schnittstelle FRM (Dimmung): Signal ungultig
-E0AC08	Schnittstelle KOMBI (LCD Helligkeit Regelung): Signal ungultig
-E0AC0A	Schnittstelle ICM (Geschwindigkeit Fahrzeug): Signal ungultig
-E0AC20	Schnittstelle EGS (Daten Anzeige Getriebestrang, A-CAN): Signal ungultig
-E0AC24	Schnittstelle CAS (Klemmen, A-CAN): Signal ungultig
-FFFFFF	unbekannter Fehlerort
+E08BFF	Dummy fault memory entry in network error area for test purposes only
+E09400	Message (data display gear train, 0x3FD) missing, receiver GWS (FA-CAN), transmitter EGS (FA-CAN)
+E09402	Message (data display gear train, 0x3FD) not current, receiver GWS (FA-CAN), transmitter EGS (FA-CAN)
+E09404	Message (data display gear train, 0x3FD) checksum incorrect, receiver GWS (FA-CAN), transmitter EGS (FA-CAN)
+E09408	Message (terminals, 0x12F) missing, receiver GWS (FA-CAN), transmitter CAS (FA-CAN)
+E0940A	Message (dimming, 0x202) missing, receiver GWS (FA-CAN), transmitter FRM (FA-CAN)
+E0940C	Message (LCD brightness control, 0x393) missing, receiver GWS (FA-CAN), transmitter KOMBI (FA-CAN)
+E0940E	Message (vehicle speed, 0x1A1) missing, receiver GWS (FA-CAN), transmitter ICM (FA-CAN)
+E09410	Message (data display gear train, 0x3FD) missing, receiver GWS (A-CAN), transmitter EGS (A-CAN)
+E09412	Message (data display gear train, 0x3FD) not current, receiver GWS (A-CAN), transmitter EGS (A-CAN)
+E09414	Message (data display gear train, 0x3FD) checksum incorrect, receiver GWS (A-CAN), transmitter EGS (A-CAN)
+E09418	Message (terminals, 0x12F) missing, receiver GWS (A-CAN), transmitter CAS (A-CAN)
+E09420	Message (relative time, 0x328) missing, receiver GWS (FA-CAN), transmitter instrument cluster (FA-CAN)
+E09422	Message (vehicle condition, 0x3A0) missing, receiver GWS (FA-CAN), transmitter JBE (FA-CAN)
+E09424	Message (data drivetrain 2, 0x3F9) missing, receiver GWS (FA-CAN), transmitter (DME)
+E0AC00	Interface EGS (data display transmission train, FA-CAN): signal invalid
+E0AC04	Interface CAS (terminals, FA-CAN): signal invalid
+E0AC06	Interface FRM (dimming): signal invalid
+E0AC08	Interface KOMBI (LCD brightness control): signal invalid
+E0AC0A	Interface ICM (vehicle speed): signal invalid
+E0AC20	Interface EGS (data display transmission train, A-CAN): signal invalid
+E0AC24	Interface CAS (terminals, A-CAN): signal invalid
+FFFFFF	unknown fault location

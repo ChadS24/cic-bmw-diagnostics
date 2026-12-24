@@ -1,13 +1,13 @@
 P	0	-1	1	3
-U	1	1	0	18	255	0	Volt	Batteriespannung an Kl.30
-U	2	1	0	1	1	0	1	Zahler Kommunikationsfehler
-U	3	1	0	1	1	0	1	unbekannte Umweltbedingung
-U	5	1	0	18	255	0	Volt	Spannung Ausgang MER
-U	6	1	0	18	255	0	Volt	Spannung Ausgang MVRFT
-U	7	1	0	18	255	0	Volt	Spannung Ausgang MVR
-U	8	1	0	18	255	0	Volt	Spannung Ausgang MZS
-U	A	1	0	18	255	0	Volt	Batteriespannung an Kl.30A
-U	B	1	0	18	255	0	Volt	Batteriespannung an Kl.30B
+U	1	1	0	18	255	0	Volt	Battery voltage at terminal 30
+U	2	1	0	1	1	0	1	Counter communication errors
+U	3	1	0	1	1	0	1	unknown environmental condition
+U	5	1	0	18	255	0	Volt	Voltage output MER
+U	6	1	0	18	255	0	Volt	Voltage output MVRFT
+U	7	1	0	18	255	0	Volt	Voltage output MVR
+U	8	1	0	18	255	0	Volt	Voltage output MZS
+U	A	1	0	18	255	0	Volt	Battery voltage at terminal 30A
+U	B	1	0	18	255	0	Volt	Battery voltage at terminal 30B
 M	00C904	A,2
 M	00C905	3,3
 M	00C906	3,3

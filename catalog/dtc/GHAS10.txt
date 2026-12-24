@@ -1,105 +1,105 @@
-020F00	Energiesparmode aktiv
-02FF0F	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
-482B80	GHAS Klemme 30: Unterspannung
-482B81	GHAS Klemme 30: Uberspannung
-482B82	GHAS Klemme 30b: Unterspannung
-482B83	GHAS Klemme 30b: Uberspannung
-482B84	GHAS Stellmotor Hallsensoren, Versorgungsspannung: ausserhalb gultigem Bereich
-482B85	GHAS Stellmotor Temperatursensor, Signal: Temperatur nicht plausibel
-482B86	GHAS Stellmotor Hallsensor 1, Signal: Spannung ausserhalb gultigem Bereich
-482B87	GHAS Stellmotor Hallsensor 2, Signal: Spannung ausserhalb gultigem Bereich
-482B88	GHAS Stellmotor Hallsensoren, Signale: Hallsensor Signalleitungen vertauscht
-482B89	GHAS Stellmotor Temperatursensor, Signal: Temperatur ausserhalb gultigem Bereich
-482B8A	GHAS Oeltemperatursensor, Signal: Temperatur ausserhalb gutligem Bereich
-482B8B	GHAS Stellmotor, Ansteuerung: Strommessung nicht plausibel
-482B8C	GHAS Stellmotor, Ansteuerung: Motor+ oder Motor- offene Leitung
-482B8D	GHAS Stellmotor, Ansteuerung: Motor+ oder Motor- Kurzschluss nach Masse
-482B8E	GHAS Stellmotor Ansteuerung: Motor+ oder Motor- Kurzschluss nach Plus
-482B8F	GHAS Oeltemperatursensor, Signal: Temperatur nicht plausibel
-482B92	GHAS Stellmotor, Ansteuerung: Motorendstufentreiber uberlastet und temporar nicht verfugbar (Ubertemperaturschutz aktiv)
-482B93	GHAS Stellmotor, Ansteuerung: Motorendstufentreiber uberlastet und permanent nicht verfugbar
-482B94	GHAS interner Steuergeratefehler: Motorendstufe defekt
-482B96	GHAS Steuergerat : Motorendstufentreiber Initialisierungsfehler
-482B9C	GHAS interner Steuergeratefehler: unerwarteter Reset
-482B9E	GHAS interner Steuergeratefehler: Steuergerat defekt
-482B9F	GHAS interner Steuergeratefehler: Software Funktionsuberwachung hat ausgelost
-482BA0	GHAS interner Steuergeratefehler: ROM Fehler detektiert
-482BA1	GHAS interner Steuergeratefehler: Software Fehlfunktion
-482BA5	GHAS interner Steuergeratefehler: Hardware Funktionsuberwachung hat ausgelost
-482BA6	GHAS Stellmotor, Ansteuerung: Motor+ und Motor- Leitungen vertauscht
-482BA7	GHAS Sperre: Sperre nicht an SG angelernt (Kalibrierung Sperre fehlt)
-482BA8	GHAS Sperre: Sperre uberlastet und temporar nicht verfugbar (Ubertemperaturschutz aktiv)
-482BA9	GHAS Stellmotor Hallsensoren, Signale: nicht plausibel (Motorposition nicht plausibel)
-482BAB	GHAS Sperre: Stellmotor dreht frei
-482BAC	GHAS, DSC Funktion: nicht verfugbar
-482BAD	GHAS Sperre: mechanisches Spiel in der Sperre zu gross
-482BAE	GHAS Sperre: Initialisierung konnte nicht im erlaubten Zeitfenster abgeschlossen werden
-482BD0	Codierung: Unplausible Daten wahrend Transaktion
-482BD1	Codierung: Steuergerat ist nicht codiert
-482BD2	Codierung: Fehler bei Codierung aufgetreten
-482BD3	Codierung: Codierung passt nicht zum Fahrzeug
-482BD4	Codierung: Signatur fur Daten ungultig
-CCC41F	GHAS FlexRay: Physikalischer Fehler
-CCC420	GHAS FlexRay: Controller Fehler
-CCCBFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
-CCD401	Botschaft (56.1.2 , Neigung Fahrbahn - Lenkwinkel Vorderachse Effektiv) fehlt, Empfanger GHAS, Sender ICM_QL
-CCD402	Botschaft (40.1.4 , Drehmoment Kurbelwelle 1 - Winkel Fahrpedal) fehlt, Empfanger GHAS, Sender DME1
-CCD403	Botschaft (46.0.1 , Ist Drehzahl Rad) fehlt, Empfanger GHAS, Sender DSC_Modul
-CCD404	Botschaft (55.3.4 , Geschwindigkeit Fahrzeug) fehlt, Empfanger GHAS, Sender ICM_QL
-CCD405	Botschaft (56.0.2 , Vertikalbeschleunigung Schwerpunkt - Giergeschwindigkeit Fahrzeug) fehlt, Empfanger GHAS, Sender ICM_QL
-CCD406	Botschaft (55.0.2 , Langsbeschleunigung Schwerpunkt - Querbeschleunigung Schwerpunkt) fehlt, Empfanger GHAS, Sender ICM_QL
-CCD407	Botschaft (47.1.2 , Status Stabilisierung DSC) fehlt, Empfanger GHAS, Sender DSC_Modul
-CCD408	Botschaft (230.0.2 , Daten Antriebsstrang 2) fehlt, Empfanger GHAS, Sender DME1
-CCD409	Botschaft (252.1.4 , Aussentemperatur) fehlt, Empfanger GHAS, Sender Kombi
-CCD40A	Botschaft (276.2.8 , Relativzeit) fehlt, Empfanger GHAS, Sender Kombi
-CCD40B	Botschaft (276.4.8 , Kilometerstand - Reichweite) fehlt, Empfanger GHAS, Sender Kombi
-CCD40C	Botschaft (67.0.2 , Soll Quermomentenverteilung Hinterachse) fehlt, Empfanger GHAS, Sender DSC_Modul
-CCD40E	Botschaft (271.4.8 , Toleranzabgleich Rad) fehlt, Empfanger GHAS, Sender ICM_QL
-CCD40F	Botschaft (275.7.8 , Fahrgestellnummer) fehlt, Empfanger GHAS, Sender CAS
-CCD410	Botschaft (116.0.2 , Klemmen) fehlt, Empfanger GHAS, Sender CAS
-CCD412	Botschaft (41.3.4 , Radmoment Antrieb 1 - Radmoment Antrieb 2) fehlt, Empfanger GHAS, Sender DME1
-CCD414	Botschaft (56.1.2 , Neigung Fahrbahn - Lenkwinkel Vorderachse Effektiv) Alive-Zahler-Fehler, Empfanger GHAS, Sender ICM_QL
-CCD415	Botschaft (40.1.4 , Drehmoment Kurbelwelle 1 - Winkel Fahrpedal) Alive-Zahler-Fehler, Empfanger GHAS, Sender DME1
-CCD416	Botschaft (46.0.1 , Ist Drehzahl Rad) Alive-Zahler-Fehler, Empfanger GHAS, Sender DSC_Modul
-CCD417	Botschaft (55.3.4 , Geschwindigkeit Fahrzeug) Alive-Zahler-Fehler, Empfanger GHAS, Sender ICM_QL
-CCD418	Botschaft (56.0.2 , Vertikalbeschleunigung Schwerpunkt - Giergeschwindigkeit Fahrzeug) Alive-Zahler-Fehler, Empfanger GHAS, Sender ICM_QL
-CCD419	Botschaft (55.0.2 , Langsbeschleunigung Schwerpunkt - Querbeschleunigung Schwerpunkt) Alive-Zahler-Fehler, Empfanger GHAS, Sender ICM_QL
-CCD41A	Botschaft (47.1.2 , Status Stabilisierung DSC) Alive-Zahler-Fehler, Empfanger GHAS, Sender DSC_Modul
-CCD41B	Botschaft (230.0.2 , Daten Antriebsstrang 2) Alive-Zahler-Fehler, Empfanger GHAS, Sender DME1
-CCD41D	Botschaft (67.0.2 , Soll Quermomentenverteilung Hinterachse) Alive-Zahler-Fehler, Empfanger GHAS, Sender DSC_Modul
-CCD41E	Botschaft (55.3.4 , Geschwindigkeit Fahrzeug) Prufsummenfehler, Empfanger GHAS, Sender ICM_QL
-CCD41F	Botschaft (116.0.2 , Klemmen) Alive-Zahler-Fehler, Empfanger GHAS, Sender CAS
-CCD420	Botschaft (41.3.4 , Radmoment Antrieb 1 - Radmoment Antrieb 2)Alive-Zahler-Fehler, Empfanger GHAS, Sender DME1
-CCD422	Botschaft (56.1.2 , Neigung Fahrbahn - Lenkwinkel Vorderachse Effektiv) Prufsummenfehler, Empfanger GHAS, Sender ICM_QL
-CCD423	Botschaft (40.1.4 , Drehmoment Kurbelwelle 1 - Winkel Fahrpedal) Prufsummenfehler, Empfanger GHAS, Sender DME1
-CCD424	Botschaft (46.0.1 , Ist Drehzahl Rad) Prufsummenfehler, Empfanger GHAS, Sender DSC_Modul
-CCD425	Botschaft (56.0.2 , Vertikalbeschleunigung Schwerpunkt - Giergeschwindigkeit Fahrzeug) Prufsummenfehler, Empfanger GHAS, Sender ICM_QL
-CCD426	Botschaft (55.0.2 , Langsbeschleunigung Schwerpunkt - Querbeschleunigung Schwerpunkt) Prufsummenfehler, Empfanger GHAS, Sender ICM_QL
-CCD427	Botschaft (47.1.2 , Status Stabilisierung DSC) Prufsummenfehler, Empfanger GHAS, Sender DSC_Modul
-CCD428	Botschaft (230.0.2 , Daten Antriebsstrang 2) Prufsummenfehler, Empfanger GHAS, Sender DME1
-CCD42A	Botschaft (67.0.2 , Soll Quermomentenverteilung Hinterachse) Prufsummenfehler, Empfanger GHAS, Sender DSC_Modul
-CCD42B	Botschaft (116.0.2 , Klemmen) Prufsummenfehler, Empfanger GHAS, Sender CAS
-CCD42C	Botschaft (41.3.4 , Radmoment Antrieb 1 - Radmoment Antrieb 2) Prufsummenfehler, Empfanger GHAS, Sender DME1
-CCEC01	Botschaft (40.1.4 , Winkel Fahrpedal) Signal undefiniert, Empfanger GHAS, Sender DME1
-CCEC02	Botschaft (46.0.1 , Ist Drehzahl Rad) Signal undefiniert, Empfanger GHAS, Sender DSC_Modul
-CCEC03	Botschaft (55.3.4 , Geschwindigkeit Fahrzeug) Signal undefiniert, Empfanger GHAS, Sender ICM_QL
-CCEC05	Botschaft (55.0.2 , Langsbeschleunigung Schwerpunkt - Querbeschleunigung Schwerpunkt) Signal undefiniert, Empfanger GHAS, Sender ICM_QL
-CCEC06	Botschaft (271.4.8 , Toleranzabgleich Rad) Signal undefiniert, Empfanger GHAS, Sender ICM_QL
-CCEC07	Botschaft (41.3.4 , Radmoment Antrieb 1 - Radmoment Antrieb 2) Signal undefiniert, Empfanger GHAS, Sender DME1
-CCEC09	Botschaft (56.1.2 , Neigung Fahrbahn - Lenkwinkel Vorderachse Effektiv) Signal ungultig, Empfanger GHAS, Sender ICM_QL
-CCEC0A	Botschaft (40.1.4 , Drehmoment Kurbelwelle 1 - Winkel Fahrpedal) Signal ungultig, Empfanger GHAS, Sender DME1
-CCEC0B	Botschaft (55.3.4 , Geschwindigkeit Fahrzeug) Signal ungultig, Empfanger GHAS, Sender ICM_QL
-CCEC0C	Botschaft (56.0.2 , Vertikalbeschleunigung Schwerpunkt - Giergeschwindigkeit Fahrzeug) Signal ungultig, Empfanger GHAS, Sender ICM_QL
-CCEC0D	Botschaft (55.0.2, Langsbeschleunigung Schwerpunkt - Querbeschleunigung Schwerpunkt) Signal ungultig, Empfanger GHAS, Sender ICM_QL
-CCEC0E	Botschaft (47.1.2 , Status Stabilisierung DSC) Signal ungultig, Empfanger GHAS, Sender DSC_Modul
-CCEC0F	Botschaft (230.0.2 , Daten Antriebsstrang 2) Signal ungultig, Empfanger GHAS, Sender DME1
-CCEC10	Botschaft (252.1.4, Aussentemperatur) Signal undefiniert, Empfanger GHAS, Sender Kombi
-CCEC13	Botschaft (67.0.2 , Soll Quermomentenverteilung Hinterachse) Signal ungultig, Empfanger GHAS, Sender DSC_Modul
-CCEC14	Botschaft (271.4.8 , Toleranzabgleich Rad) Signal ungultig, Empfanger GHAS, Sender ICM_QL
-CCEC15	Botschaft (275.7.8 , Fahrgestellnummer) Signal ungultig, Empfanger GHAS, Sender CAS
-CCEC16	Botschaft (275.1.8 , Fahrzeugzustand) Signal ungultig, Empfanger GHAS, Sender JBBF
-CCEC17	Botschaft (116.0.2 , Klemmen) Signal ungultig, Empfanger GHAS, Sender CAS
-CCEC18	Botschaft (41.3.4 , Radmoment Antrieb 1 - Radmoment Antrieb 2) Signal ungultig, Empfanger GHAS, Sender DME1
-CCEC19	Botschaft (46.0.1 , Ist Drehzahl Rad) Signal ungultig, Empfanger GHAS, Sender DSC_Modul
-CCEC20	Botschaft (252.1.4 , Aussentemperatur) Signal ungultig, Empfanger GHAS, Sender Kombi
-FFFFFF	unbekannter Fehlerort
+020F00	Energy saving mode active
+02FF0F	Dummy fault memory entry in component error area for test purposes only
+482B80	GHAS terminal 30: undervoltage
+482B81	GHAS terminal 30: overvoltage
+482B82	GHAS terminal 30b: undervoltage
+482B83	GHAS terminal 30b: overvoltage
+482B84	GHAS servomotor Hall sensors, supply voltage: outside valid range
+482B85	GHAS servomotor temperature sensor, signal: temperature implausible
+482B86	GHAS servomotor Hall sensor 1, signal: voltage outside valid range
+482B87	GHAS servomotor Hall sensor 2, signal: voltage outside valid range
+482B88	GHAS servomotor Hall sensors, signals: Hall sensor signal lines swapped
+482B89	GHAS servomotor temperature sensor, signal: temperature outside valid range
+482B8A	GHAS oil temperature sensor, signal: temperature outside valid range
+482B8B	GHAS servomotor, activation: current measurement implausible
+482B8C	GHAS servomotor, activation: motor+ or motor- open line
+482B8D	GHAS servomotor, activation: motor+ or motor- short circuit to ground
+482B8E	GHAS servomotor activation: motor+ or motor- short circuit to B+
+482B8F	GHAS oil temperature sensor, signal: temperature implausible
+482B92	GHAS servomotor, activation: motor output stage driver overloaded and temporarily not available (overtemperature protection active)
+482B93	GHAS servomotor, activation: motor output stage driver overloaded and permanently not available
+482B94	GHAS internal control unit error: motor output stage defective
+482B96	GHAS control unit : motor output stage driver initialization error
+482B9C	GHAS internal control unit error: unexpected reset
+482B9E	GHAS internal control unit error: control unit defective
+482B9F	GHAS internal control unit error: software function monitoring triggered
+482BA0	GHAS internal control unit error: ROM error detected
+482BA1	GHAS internal control unit error: software malfunction
+482BA5	GHAS internal control unit error: hardware function monitoring triggered
+482BA6	GHAS servomotor, activation: motor+ and motor- lines swapped
+482BA7	GHAS lock: lock not taught in to control unit (lock calibration missing)
+482BA8	GHAS lock: lock overloaded and temporarily not available (overtemperature protection active)
+482BA9	GHAS servomotor Hall sensors, signals: implausible (motor position implausible)
+482BAB	GHAS lock: servomotor turns freely
+482BAC	GHAS, DSC function: not available
+482BAD	GHAS lock: mechanical play in lock too large
+482BAE	GHAS lock: initialization could not be completed within permitted time window
+482BD0	Coding: implausible data during transaction
+482BD1	Coding: control unit is not coded
+482BD2	Coding: error occurred during coding
+482BD3	Coding: coding does not match the vehicle
+482BD4	Coding: signature for data invalid
+CCC41F	GHAS FlexRay: physical error
+CCC420	GHAS FlexRay: controller error
+CCCBFF	Dummy fault memory entry in network error area for test purposes only
+CCD401	Message (56.1.2 , road inclination - effective front axle steering angle) missing, receiver GHAS, transmitter ICM_QL
+CCD402	Message (40.1.4 , crankshaft torque 1 - accelerator pedal angle) missing, receiver GHAS, transmitter DME1
+CCD403	Message (46.0.1 , actual wheel speed) missing, receiver GHAS, transmitter DSC_Modul
+CCD404	Message (55.3.4 , vehicle speed) missing, receiver GHAS, transmitter ICM_QL
+CCD405	Message (56.0.2 , vertical acceleration center of gravity - vehicle yaw rate) missing, receiver GHAS, transmitter ICM_QL
+CCD406	Message (55.0.2 , longitudinal acceleration center of gravity - lateral acceleration center of gravity) missing, receiver GHAS, transmitter ICM_QL
+CCD407	Message (47.1.2 , status stabilization DSC) missing, receiver GHAS, transmitter DSC_Modul
+CCD408	Message (230.0.2 , data drivetrain 2) missing, receiver GHAS, transmitter DME1
+CCD409	Message (252.1.4 , outside temperature) missing, receiver GHAS, transmitter instrument cluster
+CCD40A	Message (276.2.8 , relative time) missing, receiver GHAS, transmitter instrument cluster
+CCD40B	Message (276.4.8 , mileage - range) missing, receiver GHAS, transmitter instrument cluster
+CCD40C	Message (67.0.2 , setpoint lateral torque distribution rear axle) missing, receiver GHAS, transmitter DSC_Modul
+CCD40E	Message (271.4.8 , wheel tolerance calibration) missing, receiver GHAS, transmitter ICM_QL
+CCD40F	Message (275.7.8 , vehicle identification number) missing, receiver GHAS, transmitter CAS
+CCD410	Message (116.0.2 , terminals) missing, receiver GHAS, transmitter CAS
+CCD412	Message (41.3.4 , wheel torque drive 1 - wheel torque drive 2) missing, receiver GHAS, transmitter DME1
+CCD414	Message (56.1.2 , road inclination - effective front axle steering angle) alive counter error, receiver GHAS, transmitter ICM_QL
+CCD415	Message (40.1.4 , crankshaft torque 1 - accelerator pedal angle) alive counter error, receiver GHAS, transmitter DME1
+CCD416	Message (46.0.1 , actual wheel speed) alive counter error, receiver GHAS, transmitter DSC_Modul
+CCD417	Message (55.3.4 , vehicle speed) alive counter error, receiver GHAS, transmitter ICM_QL
+CCD418	Message (56.0.2 , vertical acceleration center of gravity - vehicle yaw rate) alive counter error, receiver GHAS, transmitter ICM_QL
+CCD419	Message (55.0.2 , longitudinal acceleration center of gravity - lateral acceleration center of gravity) alive counter error, receiver GHAS, transmitter ICM_QL
+CCD41A	Message (47.1.2 , status stabilization DSC) alive counter error, receiver GHAS, transmitter DSC_Modul
+CCD41B	Message (230.0.2 , data drivetrain 2) alive counter error, receiver GHAS, transmitter DME1
+CCD41D	Message (67.0.2 , setpoint lateral torque distribution rear axle) alive counter error, receiver GHAS, transmitter DSC_Modul
+CCD41E	Message (55.3.4 , vehicle speed) checksum error, receiver GHAS, transmitter ICM_QL
+CCD41F	Message (116.0.2 , terminals) alive counter error, receiver GHAS, transmitter CAS
+CCD420	Message (41.3.4 , wheel torque drive 1 - wheel torque drive 2)alive counter error, receiver GHAS, transmitter DME1
+CCD422	Message (56.1.2 , road inclination - effective front axle steering angle) checksum error, receiver GHAS, transmitter ICM_QL
+CCD423	Message (40.1.4 , crankshaft torque 1 - accelerator pedal angle) checksum error, receiver GHAS, transmitter DME1
+CCD424	Message (46.0.1 , actual wheel speed) checksum error, receiver GHAS, transmitter DSC_Modul
+CCD425	Message (56.0.2 , vertical acceleration center of gravity - vehicle yaw rate) checksum error, receiver GHAS, transmitter ICM_QL
+CCD426	Message (55.0.2 , longitudinal acceleration center of gravity - lateral acceleration center of gravity) checksum error, receiver GHAS, transmitter ICM_QL
+CCD427	Message (47.1.2 , status stabilization DSC) checksum error, receiver GHAS, transmitter DSC_Modul
+CCD428	Message (230.0.2 , data drivetrain 2) checksum error, receiver GHAS, transmitter DME1
+CCD42A	Message (67.0.2 , setpoint lateral torque distribution rear axle) checksum error, receiver GHAS, transmitter DSC_Modul
+CCD42B	Message (116.0.2 , terminals) checksum error, receiver GHAS, transmitter CAS
+CCD42C	Message (41.3.4 , wheel torque drive 1 - wheel torque drive 2) checksum error, receiver GHAS, transmitter DME1
+CCEC01	Message (40.1.4 , accelerator pedal angle) signal undefined, receiver GHAS, transmitter DME1
+CCEC02	Message (46.0.1 , actual wheel speed) signal undefined, receiver GHAS, transmitter DSC_Modul
+CCEC03	Message (55.3.4 , vehicle speed) signal undefined, receiver GHAS, transmitter ICM_QL
+CCEC05	Message (55.0.2 , longitudinal acceleration center of gravity - lateral acceleration center of gravity) signal undefined, receiver GHAS, transmitter ICM_QL
+CCEC06	Message (271.4.8 , wheel tolerance calibration) signal undefined, receiver GHAS, transmitter ICM_QL
+CCEC07	Message (41.3.4 , wheel torque drive 1 - wheel torque drive 2) signal undefined, receiver GHAS, transmitter DME1
+CCEC09	Message (56.1.2 , road inclination - effective front axle steering angle) signal invalid, receiver GHAS, transmitter ICM_QL
+CCEC0A	Message (40.1.4 , crankshaft torque 1 - accelerator pedal angle) signal invalid, receiver GHAS, transmitter DME1
+CCEC0B	Message (55.3.4 , vehicle speed) signal invalid, receiver GHAS, transmitter ICM_QL
+CCEC0C	Message (56.0.2 , vertical acceleration center of gravity - vehicle yaw rate) signal invalid, receiver GHAS, transmitter ICM_QL
+CCEC0D	Message (55.0.2, longitudinal acceleration center of gravity - lateral acceleration center of gravity) signal invalid, receiver GHAS, transmitter ICM_QL
+CCEC0E	Message (47.1.2 , status stabilization DSC) signal invalid, receiver GHAS, transmitter DSC_Modul
+CCEC0F	Message (230.0.2 , data drivetrain 2) signal invalid, receiver GHAS, transmitter DME1
+CCEC10	Message (252.1.4, outside temperature) signal undefined, receiver GHAS, transmitter instrument cluster
+CCEC13	Message (67.0.2 , setpoint lateral torque distribution rear axle) signal invalid, receiver GHAS, transmitter DSC_Modul
+CCEC14	Message (271.4.8 , wheel tolerance calibration) signal invalid, receiver GHAS, transmitter ICM_QL
+CCEC15	Message (275.7.8 , vehicle identification number) signal invalid, receiver GHAS, transmitter CAS
+CCEC16	Message (275.1.8 , vehicle condition) signal invalid, receiver GHAS, transmitter JBBF
+CCEC17	Message (116.0.2 , terminals) signal invalid, receiver GHAS, transmitter CAS
+CCEC18	Message (41.3.4 , wheel torque drive 1 - wheel torque drive 2) signal invalid, receiver GHAS, transmitter DME1
+CCEC19	Message (46.0.1 , actual wheel speed) signal invalid, receiver GHAS, transmitter DSC_Modul
+CCEC20	Message (252.1.4 , outside temperature) signal invalid, receiver GHAS, transmitter instrument cluster
+FFFFFF	unknown fault location

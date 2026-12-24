@@ -13,7 +13,7 @@
 004EE8	Turbine speed sensor
 004EE9	Output speed sensor
 004EEB	Output speed - Gradient too high
-004EF2	Getriebeoeltemperatursensor
+004EF2	Transmission oil temperature sensor
 004EF3	Control unit temperature sensor
 004EFB	Transmission overtemperature
 004EFC	Transmission: internal component defective (CG122)
@@ -24,31 +24,31 @@
 004F6B	Oil aging threshold
 004F6F	high torsional vibrations
 004F70	Engine overspeed
-004F71	Embassy of the instrument cluster lacks operated during emergency release parking brake
+004F71	Message of the instrument cluster lacks operated during emergency release parking brake
 004F77	Faulty Positive engine intervention
-004F7A	News of the transfer case flawed
-004F81	A clutch Ubersetzungsueberwachung
-004F82	Ubersetzungsueberwachung clutch B
-004F83	Ubersetzungsueberwachung clutch C
-004F84	Ubersetzungsueberwachung clutch D
-004F85	Ubersetzungsueberwachung clutch E
-004F87	Ubersetzungsueberwachung circuit 1-2
-004F88	Ubersetzungsueberwachung circuit 2-3
-004F89	Ubersetzungsueberwachung circuit 3-4
-004F8A	Ubersetzungsueberwachung circuit 4-5
-004F8B	Ubersetzungsueberwachung circuit 5-6
-004F8C	Ubersetzungsueberwachung circuit 6-5
-004F8D	Ubersetzungsueberwachung circuit 5-4
-004F8E	Ubersetzungsueberwachung circuit 4-3
-004F8F	Ubersetzungsueberwachung circuit 3-2
-004F90	Ubersetzungsueberwachung circuit 2-1
-004F91	Ubersetzungsueberwachung coupling A-D
-004F92	Ubersetzungsueberwachung clutch A-C
-004F93	Ubersetzungsueberwachung coupling A-B
-004F94	Ubersetzungsueberwachung clutch A-E
-004F95	Ubersetzungsueberwachung clutch B-E
-004F96	Ubersetzungsueberwachung clutch C-E
-004F97	Ubersetzungsueberwachung clutch B-D
+004F7A	Message from the transfer case faulty
+004F81	A clutch ratio monitoring
+004F82	Ratio monitoring clutch B
+004F83	Ratio monitoring clutch C
+004F84	Ratio monitoring clutch D
+004F85	Ratio monitoring clutch E
+004F87	Ratio monitoring shift 1-2
+004F88	Ratio monitoring shift 2-3
+004F89	Ratio monitoring shift 3-4
+004F8A	Ratio monitoring shift 4-5
+004F8B	Ratio monitoring shift 5-6
+004F8C	Ratio monitoring shift 6-5
+004F8D	Ratio monitoring shift 5-4
+004F8E	Ratio monitoring shift 4-3
+004F8F	Ratio monitoring shift 3-2
+004F90	Ratio monitoring shift 2-1
+004F91	Ratio monitoring clutches A-D
+004F92	Ratio monitoring clutch A-C
+004F93	Ratio monitoring clutches A-B
+004F94	Ratio monitoring clutch A-E
+004F95	Ratio monitoring clutch B-E
+004F96	Ratio monitoring clutch C-E
+004F97	Ratio monitoring clutch B-D
 004FB0	Transmission control: internal error (EPROM / FLASH)
 004FB1	Transmission control: internal error (EEPROM)
 004FB2	Transmission control: internal error (watchdog)
@@ -65,43 +65,43 @@
 00507B	Parking lock sensors implausible
 00507C	Parking lock inserted incorrectly
 00507D	designed parking lock faulty
-005087	Typing or M-lanes switch
+005087	Tip or M-gate switch
 005088	Gear selector sensors faulty
 005089	P / N line does not fit gear position
 0050DC	Gear position sensor
 0050DD	Activation of two substitute functions the same priority
-0051A5	Signal (torque interface) from the engine controller erroneously
-0051A7	Signal (engine speed) of the engine controller erroneously
-0051A8	Signal (throttle / accelerator pedal) by the engine controller erroneously
+0051A5	Signal (torque interface) from the engine controller faulty
+0051A7	Signal (engine speed) of the engine controller faulty
+0051A8	Signal (throttle / accelerator pedal) by the engine controller faulty
 0051AA	Signal (positional information) from the switching center is missing steering column
-0051AB	Signal (P-button) from the switching center steering column erroneously
+0051AB	Signal (P-button) from the switching center steering column faulty
 0051AC	Signal (identification transmitter connected) from the Car Access System error
-0051AD	Embassy (wheel speeds) from the DSC missing
-0051AE	Embassy (brake light switch) from the engine control implausible
+0051AD	Message (wheel speeds) from the DSC missing
+0051AE	Message (brake light switch) from the engine control implausible
 00CF07	Communication error: PT-CAN
-00CF14	Embassy of the motor control: Torque 1
-00CF15	Embassy of the motor control: Torque 2
-00CF16	Embassy of the motor control: Torque 3
-00CF17	Embassy of the motor controller: Engine Data
-00CF18	Embassy of the motor control: Fahrgeschwindigkeitsreglert
-00CF19	News of the DSC: wheel speed PT-CAN
-00CF1A	News of the DSC: Status DSC PT-CAN
-00CF1B	News of the DSC: speed PT-CAN
-00CF1C	News of the DSC: torque requirement
-00CF1D	News of the DSC: Status HDC
-00CF1E	News of the DSC: Radtoleranzabgleich
-00CF1F	News of the CAS: terminal status
-00CF20	News of the CAS: ZV and door status
-00CF21	Embassy of the instrument cluster: Mileage Range
-00CF22	Embassy of the instrument cluster: Outside temperature relative time
-00CF23	Embassy of the instrument cluster: Status COMBI
-00CF24	News of the parking brake (EMF): delay requirement
-00CF25	Message from the satellite seat driver (SSFA): seat occupancy Gurtkontakte
-00CF26	News of the Actice Cruise Control (ACC): torque requirement
-00CF27	News of the steering column switch cluster (SZL): Operation gear selector
-00CF28	News of the power module: Power Management Battery voltage
-00CF29	News of the trailer module: Status followers
-00CF2A	News of the center console switch (tractor): vehicle mode
-00CF2B	News of the longitudinal dynamics management (LDM): Request wheel torque drive train
-00CF2C	News of the transfer case: DXC1
+00CF14	Message of the engine control: Torque 1
+00CF15	Message of the engine control: Torque 2
+00CF16	Message of the engine control: Torque 3
+00CF17	Message of the motor controller: Engine Data
+00CF18	Message from engine control: cruise control
+00CF19	Message from the DSC: wheel speed PT-CAN
+00CF1A	Message from the DSC: Status DSC PT-CAN
+00CF1B	Message from the DSC: speed PT-CAN
+00CF1C	Message from the DSC: torque requirement
+00CF1D	Message from the DSC: Status HDC
+00CF1E	Message from DSC: wheel tolerance calibration
+00CF1F	Message from the CAS: terminal status
+00CF20	Message from the CAS: ZV and door status
+00CF21	Message of the instrument cluster: Mileage Range
+00CF22	Message of the instrument cluster: Outside temperature relative time
+00CF23	Message of the instrument cluster: Status COMBI
+00CF24	Message from the parking brake (EMF): delay requirement
+00CF25	Message from the satellite seat driver (SSFA): seat occupancy belt contacts
+00CF26	Message from Active Cruise Control (ACC): torque request
+00CF27	Message from the steering column switch cluster (SZL): Operation gear selector
+00CF28	Message from the power module: Power Management Battery voltage
+00CF29	Message from the trailer module: Status trailer
+00CF2A	Message from the center console switch (tractor): vehicle mode
+00CF2B	Message from the longitudinal dynamics management (LDM): Request wheel torque drive train
+00CF2C	Message from the transfer case: DXC1
 00FFFF	unknown fault

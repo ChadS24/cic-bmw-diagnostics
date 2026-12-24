@@ -14,13 +14,13 @@
 002723	CDKHSVE2 - output heater O2-sensor before catalyst bank2
 002724	CDKLSH2 - Oxygen sensor2 after cat.
 002727	CDKLASH2 - Lambda sensor ageing after cat bank2
-002728	CDKFRAO - LR-Adaption multiplicative area2
-002729	CDKFRAO2 - LR-Adaption multiplicative area2 (bank2)
-00272A	CDKFRAU - LR-Adaption multiplicative area1
-00272B	CDKFRAU2 - LR-Adaption multiplicative area1 (bank1)
-00272C	CDKRKAT - LR-Adaption additive per time
+002728	CDKFRAO - LR adaptation multiplicative area2
+002729	CDKFRAO2 - LR-Adaption multiplicative range2 (bank2)
+00272A	CDKFRAU - LR adaptation multiplicative area1
+00272B	CDKFRAU2 - LR-Adaption multiplicative range1 (bank1)
+00272C	CDKRKAT - LR adaptation additive per time
 00272D	CDKRKAT2 - LR-Adaption additive per time (bank2)
-00272E	CDKRKAZ - LR-Adaption add. per ignition
+00272E	CDKRKAZ - LR adaptation add. per ignition
 00272F	CDKRKAZ2 - LR-Adaption add. per ignition bank2
 002731	CDKENWS - camshaft control inlet
 002732	CDKENWS2 - NW-intaken control bank2
@@ -50,7 +50,7 @@
 002761	CDKSLS2 - Secondary air system bank2
 002762	CDKSLV - secondary air injection control valve
 002763	CDKSLV2 - Secondary air valve bank2
-002764	CDKSLPE - Control stagerelais secondary air pumpe
+002764	CDKSLPE - Control stage relay secondary air pump
 002765	CDKSLVE - Control air system valve
 002769	CDKDVEFO - spring-check throttle-valve-actuator opening spring
 00276B	CDKSLVE2 - Control secondary air valve bank2
@@ -68,7 +68,7 @@
 00277D	CDKUB - Battery Voltage
 00277E	CDKMDB - torque restrictor level 1
 00277F	CDKN - Crankshaft sensor
-002780	CDKBM - Ref. marking generator
+002780	CDKBM - Ref. mark sensor
 002781	CDKPH - camshaft sensor inlet
 002782	CDKPH2 - camshaft sensor outlet
 002783	CDKLM - Hot film air mass meter
@@ -76,7 +76,7 @@
 002786	CDKDK1P - Throttle-valve potentiometer 1
 002787	CDKDK2P - Throttle-valve potentiometer 2
 002788	CDKVFZ - Vehicle speed
-002789	CDKSWE - Bad way detection
+002789	CDKSWE - Rough road detection
 00278A	CDKTUM - Ambient temperature
 00278B	CDKTM - Engine temperature
 00278C	CDKTA - Intake air temperature
@@ -175,8 +175,8 @@
 00282E	CDKBWL - PWG-movement
 002832	CDKPLLSU2 - plausibility diagnostics LSU by LSH after catalyst bank2
 002833	CDKICLSU2 - internal diagnostics CJ125 SPI communication bank2
-002834	CDKLSUIP2 - power break at pump-current bank2
-002835	CDKLSUKS2 - short circuit to minus or to plus at sensor-line bank2
+002834	CDKLSUIP2 - interruption at pump-current bank2
+002835	CDKLSUKS2 - short circuit to ground or to B+ at sensor-line bank2
 00283A	CDKOEZS - Failure oil quality sensor
 00283E	CDKVVTE - VVT-enable-wire control
 00283F	CDKPOELS - Plausibility oil pressure switch
@@ -187,7 +187,7 @@
 002849	CDKLSUIP - power break at pump-current
 00284A	CDKLSUKS - short circuit to minus or to plus at sensor-line
 00284C	CDKDYLSU - LSU dynamic too slow
-00284F	CDKVAT - failure at speed-display kombi
+00284F	CDKVAT - failure at speed display instrument cluster
 002850	CDKDVFFS - VVT-leading sensor
 002851	CDKDVFFS2 - VVT-leading sensor bank2
 002852	CDKDVFRS - VVT-ref. sensor
@@ -197,7 +197,7 @@
 002856	CDKDVUSE - VVT-Supply volatge for the sensor
 002857	CDKDVUSE2 - VVT-Supply volatge for the sensor (bank2)
 002858	CDKDVLRN - VVT-Teaching function at stop
-002859	CDKDVLRN2 - VVT-Teaching function at stop (bank2)
+002859	CDKDVLRN2 - VVT-Learning function at stop (bank2)
 00285A	CDKDVSTE - VVT-Actuator monitoring
 00285B	CDKDVSTE2 - VVT-Actuator monitoring (Bank2)
 00285C	CDKDVCAN - VVT-CAN-communication
@@ -223,15 +223,15 @@
 0028D8	CDKNVRBUR - network-system switched off, error-memory deleted
 0028DB	CDKMINHUB - multip. min lift adaption stop
 0028DC	CDKDGENB2 - generator 2 communication
-002908	CDKCDSC - CAN Timeout DSC SG
+002908	CDKCDSC - CAN timeout DSC control unit
 002909	CDKCEGS - CAN timeout EGS
 00290A	CDKAFS - active front steering torque
 00292B	CDKLSUIA - LSU adjustment line
 00292C	CDKLSUIA2 - LSU adjustment line bank2
 00292D	CDKLSUUN - LSU Nernst cell break
 00292E	CDKLSUUN2 - LSU Nernst cell break bank2
-002930	CDKLSUVM - LSU virtual mass break
-002931	CDKLSUVM2 - LSU virtual mass break bank2
+002930	CDKLSUVM - LSU virtual ground interruption
+002931	CDKLSUVM2 - LSU virtual ground interruption bank2
 00297D	CDKCSSG - CAN SSG signal failure
 002982	CDKGLFE - oil control light activation
 00299B	CDKDIBS1 - Communication DME - IBS

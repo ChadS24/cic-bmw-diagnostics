@@ -1,91 +1,91 @@
-005D4C	Sicherheitsventil
-005D4D	Richtungsventil
-005D4E	Proportionalventil VA
-005D4F	Proportionalventil HA
-005D50	Versorgung Drucksensor VA
-005D51	Versorgung Drucksensor HA
-005D52	Versorgung Schaltstellungssensor
-005D53	Versorgung Querbeschleunigungssensor
-005D54	Lernen Drucksensor VA
-005D55	Lernen Drucksensor HA
-005D57	Lernen Querbeschleunigungssensor
-005D5A	Konsistenz LWL
-005D5B	Konsistenz Druck VA
-005D5C	Konsistenz Druck HA
-005D5D	Konsistenz Querbeschleunigungssensor
-005D5E	Konsistenz Strommessung Propventile
-005D5F	Konsistenz Strommessung Schaltventile
-005D60	Oelstandsensor
+005D4C	Safety valve
+005D4D	Directional valve
+005D4E	Proportional valve VA
+005D4F	Proportional valve HA
+005D50	Supply pressure sensor FA
+005D51	Supply pressure sensor RA
+005D52	Supply gear position sensor
+005D53	Supply lateral acceleration sensor
+005D54	Learning pressure sensor VA
+005D55	Learning pressure sensor HA
+005D57	Learning lateral acceleration sensor
+005D5A	Consistency LWL
+005D5B	Pressure consistency front axle
+005D5C	Pressure consistency rear axle
+005D5D	Consistency lateral acceleration sensor
+005D5E	Consistency current measurement proportional valves
+005D5F	Consistency current measurement shift valves
+005D60	Oil level sensor
 005D61	KL30 ARS-SG
-005D62	ECU intern
-005D64	Codierdatenfehler
-005D65	Status Richtungsventil
-005D67	Konsistenz Fahrgestellnummer
-005D69	Fehlerspeicher defekt
-005D6C	Inbetriebnahme: RV bestromt
-005D6D	Inbetriebnahme: RV unbestromt
-005D6E	Inbetriebnahme: FS und VA-Ventil unbestr. zu od. Sensor p_VA defekt
-005D6F	Inbetriebnahme: Sensor p_HA defekt
-005D70	Inbetriebnahme: Tankruecklauf zu oder (FS und HA-Ventil unbestromt zu)
-005D71	Inbetriebnahme: FS unbestr. zu u. (Ventilblock dicht od. Tankrueckl. zu od. HA unbestr. zu)
-005D72	Inbetriebnahme: FS unbestr. zu
-005D73	Inbetriebnahme: FS u. VA-Ventil unbestr. zu
-005D74	Inbetriebnahme: Schwenkmotor VA fest
-005D75	Inbetriebnahme: FS-Ventil od. FS-Drossel oder VA-Ventil haengt offen od. beide DS od. Rueckschl.-ventil links defekt
-005D76	Inbetriebnahme: Drucksensoren vertauscht
-005D77	Inbetriebnahme: Druckaufbau_VA zu langsam oder Kennlinie VA pVA(l) (VBL Problem) od. Sensor pVA defekt
-005D78	Inbetriebnahme: VA-Ventil haengt geschlossen
-005D79	Inbetriebnahme: Summen Leck VA oder Sensor pVA defekt
-005D7A	Inbetriebnahme: Kennline VA oder Sensor pVA defekt
-005D7D	Inbetriebnahme: Schwenkmotor HA fest
-005D7E	Inbetriebnahme: Sensor pVA oder Sensor pHA defekt
-005D7F	Inbetriebnahme: HA_Ventil haengt geschlossen
-005D80	Inbetriebnahme: Druckaufbau_HA zu langsam oder Kennlinie HA pHA(l) (VBL Problem)
-005D81	Inbetriebnahme: HA-Ventil haengt offen od. Rueckschl.-ventil links defekt
-005D82	Inbetriebnahme: HA-Ventil haengt offen od. Rueckschl.-ventil rechts defekt
-005D83	Inbetriebnahme: Dynamikfehler HA/VA
-005D84	Inbetriebnahme: Druckaufbau (VA und HA) zu langsam
-005D85	Inbetriebnahme: Kennline HA
-005D8A	Inbetriebnahme: Kennlinienfehler VA
-005D8B	Inbetriebnahme: Kennlinienfehler HA
-00626C	Konsistenz Querbeschleunigung Can Signal
-00626D	Konsistenz Querbeschleunigung ARS Sensor
-006271	Predrive Check: FS und VA-Ventil unbestromt zu oder Sensor P_VA defekt
-006272	Predrive Check: FS und HA-Ventil unbestromt zu
-006273	Predrive Check: FS Okay, VA- und HA-Ventil bestromt offen
-006274	Predrive Check: FS unbestromt zu und VA Okay
-006275	Predrive Check: FS unbestromt zu und VA-Ventil offen, HA-Ventil Okay
-006276	Predrive Check: VA-Ventil bestromt offen
-006277	Predrive Check: FS oder HA oder VA-Ventilstrom zu hoch
-006278	Predrive Check: Umlaufdruck temporaer zu hoch (evtl. Oel zu kalt)
-006279	Predrive Check: Umlaufdruck dauerhaft zu hoch
-00627A	Predrive Check: Motor in Fahrt gestoppt
-00627B	Predrive Check: Zuschalten nach Reset waehrend der Fahrt
-006288	Inbetriebnahme: aQuer Analogsensor defekt
-006289	Inbetriebnahme: aQuer Analogsensor Vorzeichenfehler
-00628A	Inbetriebnahme: LL Fehler oder Predrive Fehler verhindert Inbetriebnahme starten
-00628B	Inbetriebnahme: Inbetriebnahme abgebrochen
+005D62	ECU internal
+005D64	Coding data error
+005D65	Status directional valve
+005D67	Consistency vehicle identification number
+005D69	Fault memory defective
+005D6C	Commissioning: RV energized
+005D6D	Commissioning: RV de-energized
+005D6E	Commissioning: FS and VA valve de-energized closed or sensor p_VA defective
+005D6F	Commissioning: sensor p_HA defective
+005D70	Commissioning: tank return closed or (FS and HA valve de-energized closed)
+005D71	Commissioning: FS de-energized closed and (valve block sealed or tank return closed or HA de-energized closed)
+005D72	Commissioning: FS de-energized closed
+005D73	Commissioning: FS and VA valve de-energized closed
+005D74	Commissioning: swivel motor VA seized
+005D75	Commissioning: FS valve or FS throttle or VA valve stuck open or both DS or check valve left defective
+005D76	Commissioning: pressure sensors swapped
+005D77	Commissioning: Druckaufbau_VA too slow or characteristic VA pVA(l) (VBL problem) or sensor pVA defective
+005D78	Commissioning: VA valve stuck closed
+005D79	Commissioning: total leak VA or sensor pVA defective
+005D7A	Commissioning: characteristic VA or sensor pVA defective
+005D7D	Commissioning: swivel motor HA seized
+005D7E	Commissioning: sensor pVA or sensor pHA defective
+005D7F	Commissioning: HA_Ventil stuck closed
+005D80	Commissioning: Druckaufbau_HA too slow or characteristic HA pHA(l) (VBL problem)
+005D81	Commissioning: HA valve stuck open or check valve left defective
+005D82	Commissioning: HA valve stuck open or check valve right defective
+005D83	Commissioning: dynamic error HA/VA
+005D84	Commissioning: pressure build-up (VA and HA) too slow
+005D85	Commissioning: characteristic HA
+005D8A	Commissioning: characteristic error VA
+005D8B	Commissioning: characteristic error HA
+00626C	Consistency lateral acceleration Can signal
+00626D	Consistency lateral acceleration ARS sensor
+006271	Predrive Check: FS and VA valve closed when de-energized or sensor P_VA defective
+006272	Predrive Check: FS and HA valve closed when de-energized
+006273	Predrive Check: FS okay, VA and HA valve open when energized
+006274	Predrive Check: FS closed when de-energized and VA okay
+006275	Predrive Check: FS closed when de-energized and VA valve open, HA valve okay
+006276	Predrive Check: VA valve open when energized
+006277	Predrive Check: FS or HA or VA valve current too high
+006278	Predrive Check: circulation pressure temporarily too high (possibly oil too cold)
+006279	Predrive Check: circulation pressure permanently too high
+00627A	Predrive Check: engine stopped while driving
+00627B	Predrive Check: engagement after reset while driving
+006288	Commissioning: aQuer analog sensor defective
+006289	Commissioning: aQuer analog sensor sign error
+00628A	Commissioning: LL error or predrive error prevents commissioning start
+00628B	Commissioning: commissioning aborted
 00D1C7	PT-CAN Bus Off
 00D1C8	F-CAN Bus Off
 00D1DC	CAN Status_Quittier._Motor_ARS
-00D1DD	CAN Beschleunigung Fahrzeug Quer DSC
-00D1DE	CAN Winkelgeschwindigkeit Gier DSC
-00D1DF	CAN Geschwindigkeit Fahrzeug
-00D1E0	CAN Aussentemperatur
-00D1E1	CAN Temperatur Motor Kuehlwasser
-00D1E2	CAN Status Klemme 15
-00D1E3	CAN Status Klemme 50 Zuendschlossstellung Anlasser
-00D1E4	CAN Lenkradwinkel
-00D1E5	CAN Drehzahl Motor
-00D1E6	CAN Geschwindigkeit Rad VL oder Rad HL
-00D1E7	Komfort/ Sport
-00D1E8	CAN Gradient Lenkradwinkel
-00D1E9	Fahrgestell-Nr.
-00D1EA	Bedinung EDCK Programm Komfort/ Sport
-00D1EB	CAN Kilometerstand
+00D1DD	CAN vehicle lateral acceleration DSC
+00D1DE	CAN yaw rate DSC
+00D1DF	CAN vehicle speed
+00D1E0	CAN outside temperature
+00D1E1	CAN engine coolant temperature
+00D1E2	CAN status terminal 15
+00D1E3	CAN status terminal 50 ignition lock position starter
+00D1E4	CAN steering wheel angle
+00D1E5	CAN engine speed
+00D1E6	CAN wheel speed VL or HL
+00D1E7	Comfort/ Sport
+00D1E8	CAN steering wheel angle gradient
+00D1E9	Vehicle identification no.
+00D1EA	Operation EDCK program Comfort/ Sport
+00D1EB	CAN mileage
 00D1ED	CAN Status DSC
-00D1F1	CAN Botschaft Geschwindigkeit
-00D1F2	CAN Botschaft Klemmenstatus
+00D1F1	CAN message speed
+00D1F2	CAN message terminal status
 00D1F5	F-CAN STWA_TOP
 00D1F6	F-CAN RTR_PO_AVL
 00D1F7	F-CAN ROLL_ANG_VDC_EST

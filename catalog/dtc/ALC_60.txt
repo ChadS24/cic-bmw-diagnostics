@@ -1,17 +1,17 @@
-00A588	interner Fehler ALC-SG
-00A589	Kommunikation mit StepperMoterBox 1 gestoert
-00A58A	Kommunikation mit StepperMoterBox 2 gestoert
-00A58B	Sensor Hoehenstand vorne defekt
-00A58C	Sensor Hoehenstand hinten defekt
-00A58D	Bremslichtschalter defekt
-00A58E	Energiesparmode aktiv
-00A58F	Fehler WAKE-Leitung
-00A590	Achtung: Elektronik am linken Scheinwerfer (SMC) meldet Fehler
-00A591	Achtung: Elektronik am rechten Scheinwerfer (SMC) meldet Fehler
-00A592	Vergleich Fahrgestellnummer ALC mit SMC links unterschiedlich
-00A593	Vergleich Fahrgestellnummer ALC mit SMC rechts unterschiedlich
-00A594	neuer Fehler 1
-00A595	neuer Fehler 2
-00A596	neuer Fehler 3
+00A588	internal error ALC control unit
+00A589	Communication with StepperMoterBox 1 faulty
+00A58A	Communication with StepperMoterBox 2 faulty
+00A58B	Ride height sensor front defective
+00A58C	Ride height sensor rear defective
+00A58D	Brake light switch defective
+00A58E	Energy saving mode active
+00A58F	Error WAKE line
+00A590	Caution: electronics on left headlight (SMC) reports error
+00A591	Caution: electronics on right headlight (SMC) reports error
+00A592	Comparison of VIN ALC with SMC left different
+00A593	Comparison of VIN ALC with SMC right different
+00A594	new error 1
+00A595	new error 2
+00A596	new error 3
 00D187	Controller, Bus Off
-00FFFF	unbekannter Fehlerort
+00FFFF	unknown fault location

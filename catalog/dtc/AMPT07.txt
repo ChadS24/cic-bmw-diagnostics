@@ -1,20 +1,20 @@
-023700	Energiesparmode aktiv
-02FF37	Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
-B7F481	Codierung: Steuergerat nicht codiert
-B7F482	Codierung: Fehler bei Codierung aufgetreten
-B7F483	Codierung: Signatur fur Daten ungultig
-B7F484	Codierung: Codierung passt nicht zum Fahrzeug
-B7F485	Codierung: Unplausible Daten wahrend Transaktion
-B7F490	Interner Steuergeratefehler Software
-B7F491	Interner Steuergeratefehler Hardware
-B7F492	Ungultige Codierdaten
-B7F4A0	Gerate-Hardware: Temperatur ubersteigt kritische Schwelle
-B7F4E0	Logikteil: Unterspannung erkannt
-B7F4E1	Lastteil: Unterspannung erkannt
-B7F4E2	Logikteil: Uberspannung erkannt
-B7F4E3	Lastteil: Uberspannung erkannt
-D6C43F	Empfangerknoten: hat Nachricht nicht abgenommen; Puffer voll
-D6C440	Uberwachungsschaltung hat Reset ausgelost
-D6C442	Sender- Empfangerbaustein (FOT): Temperatur ubersteigt kritische Schwelle
-D6CBFF	Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
-FFFFFF	unbekannter Fehlerort
+023700	Energy saving mode active
+02FF37	Fault memory entry in component fault area for test purposes only
+B7F481	Coding: control unit not coded
+B7F482	Coding: error occurred during coding
+B7F483	Coding: signature for data invalid
+B7F484	Coding: coding does not match the vehicle
+B7F485	Coding: implausible data during transaction
+B7F490	Internal control unit error software
+B7F491	Internal control unit error hardware
+B7F492	Invalid coding data
+B7F4A0	Device hardware: temperature exceeds critical threshold
+B7F4E0	Logic section: undervoltage detected
+B7F4E1	Power section: undervoltage detected
+B7F4E2	Logic section: overvoltage detected
+B7F4E3	Power section: overvoltage detected
+D6C43F	Receiver node: did not accept message; buffer full
+D6C440	Monitoring circuit has triggered reset
+D6C442	Transmitter/receiver module (FOT): temperature exceeds critical threshold
+D6CBFF	Fault memory entry in network fault area for test purposes only
+FFFFFF	unknown fault location

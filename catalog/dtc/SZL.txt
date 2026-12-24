@@ -23,53 +23,53 @@
 0094BE	Time out ID 21H (E65,E66,E67,RR01:SSBF; E60,E61,E63,E64:SBSR)
 0094BF	Time out ID 22H (SSH)
 0094C0	Time out ID 71H (E65,E66,E67,RR01:SIM; E60,E61,E63,E64:SGM)
-0094C1	Coding data Checksummen error
+0094C1	Coding data checksum error
 0094C2	Stack overflow
-0094C3	Pre-Drive-Check_3 : to few telegrams
+0094C3	Pre-Drive-Check_3 : too few telegrams
 0094C4	Pre-Drive-Check_3 : Data error in telegrams
 0094C5	Pre-Drive-Check_3 : Transmission error
-0094C6	unplausible crash severity
+0094C6	implausible crash severity
 0094C7	Short circuit or Interruption H/L-Side-Switch detonation circuit1
 0094C8	Short circuit detonation circuit1 to Ground
 0094C9	Short circuit detonation circuit1 to Plus
-0094CA	Resistor detonation pill detonation circuit1 to few
-0094CB	Resistor detonation pill detonation circuit1 to big
+0094CA	Resistor detonation pill detonation circuit1 too low
+0094CB	Resistor detonation pill detonation circuit1 too large
 0094CC	Resistor detonation pill detonation circuit1 not measured
-0094CD	Interruption detonation circuit1
-0094CE	Voltage detonation circuit1 n.i.O.
-0094CF	Detonation capacity detonation circuit1 n.i.O.
-0094D0	Coding/Configuration detonation circuit1 dissonant
-0094D1	Interruption Discharge circuit detonation circuit1
+0094CD	Interruption firing circuit1
+0094CE	Voltage detonation circuit1 not OK
+0094CF	Detonation capacity detonation circuit1 not OK
+0094D0	Coding/Configuration firing circuit1 inconsistent
+0094D1	Interruption Discharge circuit firing circuit1
 0094D2	Short circuit or Interruption H/L-Side-Switch detonation circuit2
 0094D3	Short circuit detonation circuit2 to Ground
 0094D4	Short circuit detonation circuit2 to Plus
-0094D5	Resistor detonation pill detonation circuit2 to few
-0094D6	Resistor detonation pill detonation circuit2 to big
+0094D5	Resistor detonation pill detonation circuit2 too low
+0094D6	Resistor detonation pill detonation circuit2 too large
 0094D7	Resistor detonation pill detonation circuit2 not measured
-0094D8	Interruption detonation circuit2
-0094D9	Voltage detonation circuit2 n.i.O.
-0094DA	Detonation capacity detonation circuit2 n.i.O.
-0094DB	Coding/Configuration detonation circuit2 dissonant
-0094DC	Interruption Discharge circuit detonation circuit2
+0094D8	Interruption firing circuit2
+0094D9	Voltage detonation circuit2 not OK
+0094DA	Detonation capacity detonation circuit2 not OK
+0094DB	Coding/Configuration firing circuit2 inconsistent
+0094DC	Interruption Discharge circuit firing circuit2
 0094DD	Error in alarm path
 0094DE	E65,66,67,RR:Gear Selector Lever: Single error Signal path E60,61,63,64: U_ASE out of range
 0094DF	Gear Selector Lever: Double error Signal path
 0094E0	Gear Selector Lever: Park button Double contact faulty
-0094E1	Clamp 30 missing at SZL
-0094E2	Clamp 15 unplausible
-0094E3	Clamp U_Isis missing
+0094E1	Terminal 30 missing at SZL
+0094E2	Terminal 15 implausible
+0094E3	Terminal U_Isis missing
 0094E4	Steering angle sensor: Maximum Steering wheel angle range exceeded
 0094E5	Steering angle sensor: Wiper 1 out of range
 0094E6	Steering angle sensor: Wiper 2 out of range
 0094E7	Steering angle sensor: Relative wiper angle faulty
-0094E9	Steering wheel angle gradient to high
+0094E9	Steering wheel angle gradient too high
 0094EA	Communication between Steering wheel and steering column faulty
 0094EB	Steering wheel electronic version not compatible
 0094EC	Multifunction steering wheel left : Short circuit/Interruption
 0094ED	Multifunction steering wheel right: Short circuit/Interruption
 0094F0	Steering wheel heating Heating mat Interruption
-0094F1	Steering wheel heating Heating mat Short circuit to clamp 31
-0094F2	Steering wheel heating Heating mat Short circuit to clamp 30
+0094F1	Steering wheel heating Heating mat Short circuit to terminal 31
+0094F2	Steering wheel heating Heating mat Short circuit to terminal 30
 0094F3	Steering wheel heating Time out control
 0094F4	Steering wheel heating Temperature sensor faulty
 0094F5	Steering-column stalk: Short circuit to VSS
@@ -77,7 +77,7 @@
 0094F8	Error Horn Tweeter1
 0094F9	Error Horn Tweeter2
 0094FA	E65,66,67,RR:steering-column stalk analysis faulty E60,61,63,64:Signature check faulty
-0094FB	Steering angle sensor: Supply voltage to few
+0094FB	Steering angle sensor: Supply voltage too low
 0094FC	Steering wheel electronic: Not ready to trigger
 0094FD	Steering wheel electronic: Error in alarm path
 0094FE	Algorithm-parameter inconsistent
@@ -86,13 +86,13 @@
 009501	Steering angle sensor not adapted
 009502	COP-Watchdog faulty
 009503	Steering angle sensor reset time measuring faulty
-009504	Error serial line active front stearing (AFS)
-009505	communicatione error CAN
+009504	Error serial line active front steering (AFS)
+009505	communication error CAN
 009506	Short circuit or Interruption Low side switch detonation circuit1
 009507	Short circuit or Interruption High side switch detonation circuit1
 009508	Short circuit or Interruption Low side switch detonation circuit2
 009509	Short circuit or Interruption High side switch detonation circuit2
-00950A	Communication with detonation-IC disturbed
+00950A	Communication with ignition-IC disturbed
 00950B	Energy saving mode active
 009518	Voltage control ASE lower limiting value exceeded
 009519	Voltage control ASE upper limiting value exceeded

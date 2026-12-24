@@ -1,96 +1,96 @@
-022A00	Energiesparmode - aktiv --- (Transportmodus aktiv)
-02FF2A	Diagnosemaster - Dummy Application DTC --- (Test Diagnosemaster: unbedeutender Fehler )
-480500	Taster - Leitung 1 - Kurzschluss Versorgung (Klemme 30)
-480501	Taster - Leitung 1 - Kurzschluss Masse (Klemme 31)
-480502	Taster - Leitung 1 - Unterbrechung
-480503	Taster - Leitung 2 - Kurzschluss Versorgung (Klemme 30)
-480504	Taster - Leitung 2 - Kurzschluss Masse (Klemme 31)
-480505	Taster - Leitung 2 - Unterbrechung
-480506	Taster - Leitung 3 - Kurzschluss Versorgung (Klemme 30)
-480507	Taster - Leitung 3 - Kurzschluss Masse (Klemme 31)
-480508	Taster - Leitung 3 - Unterbrechung
-480509	Taster - Leitung 4 - Kurzschluss Versorgung (Klemme 30)
-48050A	Taster - Leitung 4 - Kurzschluss Masse (Klemme 31)
-48050B	Taster - Leitung 4 - Unterbrechung
-48050C	Taster - Leitung 5 - Kurzschluss Versorgung (Klemme 30)
-48050D	Taster - Leitung 5 - Kurzschluss Masse (Klemme 31)
-48050E	Taster - Leitung 5 - Unterbrechung
-480510	Taster - Funktion - dauerhaft betatigt (Taster klemmt)
-480511	Weckleitung - unplausibel Klemme15
-480512	Geschwindigkeit - DFA_EMF Frequenz uber Limit
-480513	Geschwindigkeit - DFA_EMF Frequenz unter Limit (kein Signal)
-480514	Spannungsversorgung - Steuergerat - Uberspannung
-480515	Spannungsversorgung - Steuergerat - Unterspannung
-480524	Taster - Funktionsbeleuchtung - Kurzschluss Versorgung (Klemme 30)
-480525	Taster - Funktionsbeleuchtung - Kurzschluss Masse (Klemme 31)
-480526	Taster - Funktionsbeleuchtung - Unterbrechung
-480529	Taster - Funktion - Ziehen defekt
-48052A	Taster - Funktion - Drucken defekt
-48052F	Aktuator - max. Anzahl Nachstellvorgang erreicht
-480531	Taster - Funktion - Taster weckt zu oft
-480532	Schnittstelle DSC - Praventives Nachspannen durchgefuhrt
-480533	Taster - Funktion - Missbrauch durch Fahrer erkannt
-480584	Codierung - Transaktion gescheitert
-480585	Codierung - Signatur fehlerhaft
-480586	Codierung - Falsches Fahrzeug
-480587	Codierung - ungueltige Daten
-480588	Codierung - Steuergeraet nicht codiert
-480589	Steuergerat Intern - TRW - ECU - Storung
-48058A	Spannungsversorgung - Steuergerat - Unerwarteter Shutdown
-48059B	Spannungsversorgung - Steuergerat - Dauerplus Logik fehlt
-48059C	Aktuator - Kombisattel - links - Versorgungsleitung - Kurzschluss nach Plus
-48059D	Aktuator - Kombisattel - rechts - Versorgungsleitung - Kurzschluss nach Plus
-48059E	Spannungsversorgung - Kombisattel - links - Kurzschluss nach Masse
-48059F	Spannungsversorgung - Kombisattel - rechts - Kurzschluss nach Masse
-4805A0	Spannungsversorgung - Steuergerat - Leitungsunterbrechnung Last Links - Plus
-4805A1	Spannungsversorgung - Steuergerat - Leitungsunterbrechung Last Rechts - Plus
-4805A2	Spannungsversorgung - Steuergerat - Funktionseinschrankung Unterspannung
-4805A9	Spannungsversorgung - Kombisattel - links - Signal oder Wert oberhalb Schwelle
-4805AA	Spannungsversorgung - Kombisattel - links - Leitungsunterbrechung
-4805AB	Spannungsversorgung - Kombisattel - links - Kein Signal oder Wert
-4805AC	Spannungsversorgung - Kombisattel - links - unplausibles Signal oder Wert
-4805AE	Spannungsversorgung - Kombisattel - rechts - Signal oder Wert oberhalb Schwelle
-4805AF	Spannungsversorgung - Kombisattel - rechts - Leitungsunterbrechung
-4805B0	Spannungsversorgung - Kombisattel - rechts - Kein Signal oder Wert
-4805B1	Spannungsversorgung - Kombisattel - rechts - unplausibles Signal oder Wert
-4805B2	Spannungsversorgung - Kombisattel - links - FC_MOTOR_SC_SUPPLY_OC
-4805B3	Spannungsversorgung - Kombisattel - links - FC_MOTOR_SUPPLY_OC
-4805B4	Spannungsversorgung - Kombisattel - rechts - FC_MOTOR_SC_SUPPLY_OC_RR
-4805B5	Spannungsversorgung - Kombisattel - rechts - FC_MOTOR_SUPPLY_OC_RR
-4805B7	Aktuator - Kombisattel - links - Temperatursensor Kurzschluss nach Masse oder Leitungsunterbrechung oder Sensorfehler
-4805B9	Aktuator - Kombisattel - rechts - Temperatursensor Kurzschluss nach Masse oder Leitungsunterbrechung oder Sensorfehler
-4805BA	Variantencodierung - ungueltiger Variantenwert
-4805BC	Aktuator - Kombisattel - links - Bremsscheibe hinten nicht erreicht
-4805BD	Aktuator - Kombisattel - links - mechanischer Fehler
-4805BE	Aktuator - Kombisattel - links - Spannkraft nicht erreicht
-4805BF	Aktuator - Kombisattel - links - mechanische Reibung zu gross
-4805C0	Aktuator - Kombisattel - links - schwergangig
-4805C1	Aktuator - Kombisattel - rechts - Bremsscheibe hinten nicht erreicht
-4805C2	Aktuator - Kombisattel - rechts - mechanischer Fehler
-4805C3	Aktuator - Kombisattel - rechts - Spannkraft nicht erreicht
-4805C4	Aktuator - Kombisattel - rechts - mechanische Reibung zu gross
-4805C5	Aktuator - Kombisattel - rechts - schwergangig
-4805C6	Weckleitung - Kurzschluss nach Masse
-4805C8	Taster - Tasterleitungen nicht verbunden
-4805D9	Schnittstelle DSC - Ruckmeldung dyn. Abbremsung unplausibel
-4805DA	Schnittstelle DSC - Reserve 02 DSC
-4805DB	Schnittstelle DSC - Reserve 03 DSC
-4805DC	Schnittstelle DSC - Reserve 04 DSC
-4805E2	Spannungsversorgung - Steuergerat - Funktionseinschrankung Uberspannung
-4805E3	Aktuator - Inkoharenter Bremszustand
-4805E4	Schnittstelle Klemmensteuerung - Klemmenanforderungen nicht erfolgreich
+022A00	Energy saving mode - active --- (transport mode active)
+02FF2A	Diagnostic master - dummy application DTC --- (test diagnostic master: insignificant error )
+480500	Button - Line 1 - Short circuit to supply (terminal 30)
+480501	Button - Line 1 - Short circuit to ground (terminal 31)
+480502	Button - Line 1 - Open circuit
+480503	Button - Line 2 - Short circuit to supply (terminal 30)
+480504	Button - Line 2 - Short circuit to ground (terminal 31)
+480505	Button - Line 2 - Open circuit
+480506	Button - Line 3 - Short circuit to supply (terminal 30)
+480507	Button - Line 3 - Short circuit to ground (terminal 31)
+480508	Button - Line 3 - Open circuit
+480509	Button - Line 4 - Short circuit to supply (terminal 30)
+48050A	Button - Line 4 - Short circuit to ground (terminal 31)
+48050B	Button - Line 4 - Open circuit
+48050C	Button - Line 5 - Short circuit to supply (terminal 30)
+48050D	Button - Line 5 - Short circuit to ground (terminal 31)
+48050E	Button - Line 5 - Open circuit
+480510	Button - Function - Permanently actuated (button stuck)
+480511	Wake-up line - implausible terminal15
+480512	Speed - DFA_EMF frequency above limit
+480513	Speed - DFA_EMF frequency below limit (no signal)
+480514	Power supply - control unit - overvoltage
+480515	Power supply - control unit - undervoltage
+480524	Button - Function lighting - Short circuit to supply (terminal 30)
+480525	Button - Function lighting - Short circuit to ground (terminal 31)
+480526	Button - Function lighting - Open circuit
+480529	Button - Function - Pull defective
+48052A	Button - Function - Press defective
+48052F	Actuator - max. number of adjustment procedures reached
+480531	Button - Function - Button wakes too often
+480532	Interface DSC - preventive re-tensioning performed
+480533	Button - Function - Misuse by driver detected
+480584	Coding - transaction failed
+480585	Coding - signature faulty
+480586	Coding - wrong vehicle
+480587	Coding - invalid data
+480588	Coding - control unit not coded
+480589	Control unit internal - TRW - ECU - fault
+48058A	Power supply - control unit - unexpected shutdown
+48059B	Power supply - control unit - permanent positive logic missing
+48059C	Actuator - combined caliper - left - supply line - short circuit to B+
+48059D	Actuator - combined caliper - right - supply line - short circuit to B+
+48059E	Power supply - combined caliper - left - short circuit to ground
+48059F	Power supply - combined caliper - right - short circuit to ground
+4805A0	Power supply - control unit - open circuit load left - plus
+4805A1	Power supply - control unit - open circuit load right - plus
+4805A2	Power supply - control unit - function restriction undervoltage
+4805A9	Power supply - combined caliper - left - signal or value above threshold
+4805AA	Power supply - combined caliper - left - open circuit
+4805AB	Power supply - combined caliper - left - no signal or value
+4805AC	Power supply - combined caliper - left - implausible signal or value
+4805AE	Power supply - combined caliper - right - signal or value above threshold
+4805AF	Power supply - combined caliper - right - open circuit
+4805B0	Power supply - combined caliper - right - no signal or value
+4805B1	Power supply - combined caliper - right - implausible signal or value
+4805B2	Power supply - combined caliper - left - FC_MOTOR_SC_SUPPLY_OC
+4805B3	Power supply - combined caliper - left - FC_MOTOR_SUPPLY_OC
+4805B4	Power supply - combined caliper - right - FC_MOTOR_SC_SUPPLY_OC_RR
+4805B5	Power supply - combined caliper - right - FC_MOTOR_SUPPLY_OC_RR
+4805B7	Actuator - combined caliper - left - temperature sensor short circuit to ground or open circuit or sensor error
+4805B9	Actuator - combined caliper - right - temperature sensor short circuit to ground or open circuit or sensor error
+4805BA	Variant coding - invalid variant value
+4805BC	Actuator - combined caliper - left - rear brake disc not reached
+4805BD	Actuator - combined caliper - left - mechanical error
+4805BE	Actuator - combined caliper - left - clamping force not reached
+4805BF	Actuator - combined caliper - left - mechanical friction too high
+4805C0	Actuator - combined caliper - left - sluggish
+4805C1	Actuator - combined caliper - right - rear brake disc not reached
+4805C2	Actuator - combined caliper - right - mechanical error
+4805C3	Actuator - combined caliper - right - clamping force not reached
+4805C4	Actuator - combined caliper - right - mechanical friction too high
+4805C5	Actuator - combined caliper - right - sluggish
+4805C6	Wake-up line - short circuit to ground
+4805C8	Button - Button lines not connected
+4805D9	Interface DSC - feedback dyn. deceleration implausible
+4805DA	Interface DSC - reserve 02 DSC
+4805DB	Interface DSC - reserve 03 DSC
+4805DC	Interface DSC - reserve 04 DSC
+4805E2	Power supply - control unit - function restriction overvoltage
+4805E3	Actuator - incoherent brake status
+4805E4	Interface terminal control - terminal requests not successful
 4805E8	Reserve - Reserve
-4805E9	Montagemodus ist aktiv
-4805F2	Steuergerat Intern - TRW - IPC - Storung
-4805F3	Steuergerat Intern - TRW - FSMC - Storung
-4805F4	Steuergerat Intern - TRW - RAM_ROM - Storung
-4805F5	Steuergerat Intern - TRW - Programmablauf - Storung
+4805E9	Assembly mode is active
+4805F2	Control unit internal - TRW - IPC - fault
+4805F3	Control unit internal - TRW - FSMC - fault
+4805F4	Control unit internal - TRW - RAM_ROM - fault
+4805F5	Control unit internal - TRW - program sequence - fault
 4805F6	Reserve - Reserve
-4805F7	Steuergerat Intern - TRW - FSMC - Defekt
-4805F8	Steuergerat Intern - TRW - ECU - EEPROM Defekt
-4805FA	Aktuator - Temperatursensoren - Abweichung zu gross
-4805FB	Aktuator - Fahrzeug rollt trotz Nachspannen
-4805FC	Taster - Unplausibles Signal
+4805F7	Control unit internal - TRW - FSMC - defective
+4805F8	Control unit internal - TRW - ECU - EEPROM defective
+4805FA	Actuator - temperature sensors - deviation too large
+4805FB	Actuator - vehicle rolling despite retensioning
+4805FC	Button - Implausible signal
 4805FD	Reserve - Reserve
 4805FE	Reserve - Reserve
 4805FF	Reserve - Reserve
@@ -111,107 +111,107 @@
 48060E	Reserve - Reserve
 48060F	Reserve - Reserve
 480610	Reserve - Reserve
-D38402	Busfehler (FA-CAN) - Bus Performance
-D3840A	Busfehler (FA-CAN) - Bus OFF
+D38402	Bus error (FA-CAN) - Bus Performance
+D3840A	Bus error (FA-CAN) - Bus OFF
 D3852A	Reserve - Reserve
-D38BFF	Diagnosemaster - Dummy Network DTC --- (Test Diagnosemaster)
-D39418	Botschaftsfehler (Status Tursensoren Abgesichert, ID:STAT_DS_VRFD) Sender: FRMFA - Timeout
-D39419	Botschaftsfehler (Status Tursensoren Abgesichert, ID:STAT_DS_VRFD) Sender: FRMFA - Checksumme
-D3941A	Botschaftsfehler (Status Tursensoren Abgesichert, ID:STAT_DS_VRFD) Sender: FRMFA - Alive
-D39428	Botschaftsfehler (Aussentemperatur, ID: A_TEMP) Sender: Kombi, Kombi_Basis - Timeout
-D3942C	Signalfehler (Aussentemperatur, ID: A_TEMP) Sender: Kombi, Kombi_Basis - Ungultig
-D39445	Botschaftsfehler (Status Gurt Kontakt Sitzbelegung, ID: ST_BLT_CT_SOCCU) Sender: ACSM - Checksumme
-D3944E	Signalfehler (Fahrgestellnummer, ID: FAHRGESTELLNUMMER) Sender: CAS, FEM - Ungultig
-D39482	Botschaftsfehler (Fahrgestellnummer, ID: FAHRGESTELLNUMMER) Sender: CAS, FEM - Timeout
-D394AC	Botschaftsfehler (Fahrzeugzustand, ID: FZZSTD) Sender: FEM, JBBF - Timeout
-D394B2	Signalfehler (Fahrzeugzustand, ID: FZZSTD) Sender: FEM, JBBF - Ungultig
-D394B3	Signalfehler (Fahrzeugzustand, ID: FZZSTD) Sender: FEM, JBBF - Undefiniert
-D394B6	Signalfehler (Status Gurt Kontakt Sitzbelegung, ID: ST_BLT_CT_SOCCU) Sender: ACSM - Ungultig
-D394B8	Botschaftsfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Timeout
-D394B9	Botschaftsfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Checksumme
-D394BA	Botschaftsfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Alive
-D394BE	Signalfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Ungultig
-D394BF	Signalfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Undefiniert
-D394F2	Botschaftsfehler (Kilometerstand/Reichweite, ID: KILOMETERSTAND) Sender: Kombi, Kombi_Basis - Timeout
-D394F6	Signalfehler (Kilometerstand/Reichweite, ID: KILOMETERSTAND) Sender: Kombi, Kombi_Basis - Ungultig
-D394F8	Botschaftsfehler (Klemmen, ID: KLEMMEN) Sender: CAS, FEM - Timeout
-D394F9	Botschaftsfehler (Klemmen, ID: KLEMMEN) Sender: CAS, FEM - Checksumme
-D394FA	Botschaftsfehler (Klemmen, ID: KLEMMEN) Sender: CAS, FEM - Alive
-D394FC	Signalfehler (Klemmen, ID: KLEMMEN) Sender: CAS, FEM - Ungultig
-D394FD	Signalfehler (Klemmen, ID: KLEMMEN) Sender: CAS, FEM - Undefiniert
-D3951A	Signalfehler (LCD Helligkeit Regelung, ID: LCD_BRIG_CLCTR) Sender: Kombi, Kombi_Basis - Ungultig
-D3951C	Signalfehler (Langsbeschleunigung Schwerpunkt, ID:ACLNX_MASSCNTR) Sender: ICM_QL - Ungultig
-D3951D	Signalfehler (Langsbeschleunigung Schwerpunkt, ID:ACLNX_MASSCNTR) Sender: ICM_QL - Undefiniert
+D38BFF	Diagnostic master - dummy network DTC --- (test diagnostic master)
+D39418	Message error (status door sensors verified, ID:STAT_DS_VRFD) transmitter: FRMFA - Timeout
+D39419	Message error (status door sensors verified, ID:STAT_DS_VRFD) transmitter: FRMFA - checksum
+D3941A	Message error (status door sensors verified, ID:STAT_DS_VRFD) transmitter: FRMFA - Alive
+D39428	Message error (outside temperature, ID: A_TEMP) transmitter: Kombi, Kombi_Basis - Timeout
+D3942C	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, Kombi_Basis - Invalid
+D39445	Message error (status belt contact seat occupancy, ID: ST_BLT_CT_SOCCU) transmitter: ACSM - checksum
+D3944E	Signal error (vehicle identification number, ID: FAHRGESTELLNUMMER) Transmitter: CAS, FEM - Invalid
+D39482	Message error (vehicle identification number, ID: FAHRGESTELLNUMMER) transmitter: CAS, FEM - Timeout
+D394AC	Message error (vehicle condition, ID: FZZSTD) transmitter: FEM, JBBF - Timeout
+D394B2	Signal error (vehicle condition, ID: FZZSTD) Transmitter: FEM, JBBF - Invalid
+D394B3	Signal error (vehicle condition, ID: FZZSTD) Transmitter: FEM, JBBF - Undefined
+D394B6	Signal error (status belt contact seat occupancy, ID: ST_BLT_CT_SOCCU) Transmitter: ACSM - Invalid
+D394B8	Message error (vehicle speed, ID: V_VEH) transmitter: ICM_QL - Timeout
+D394B9	Message error (vehicle speed, ID: V_VEH) transmitter: ICM_QL - checksum
+D394BA	Message error (vehicle speed, ID: V_VEH) transmitter: ICM_QL - Alive
+D394BE	Signal error (vehicle speed, ID: V_VEH) Transmitter: ICM_QL - Invalid
+D394BF	Signal error (vehicle speed, ID: V_VEH) Transmitter: ICM_QL - Undefined
+D394F2	Message error (mileage/range, ID: KILOMETERSTAND) transmitter: Kombi, Kombi_Basis - Timeout
+D394F6	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, Kombi_Basis - Invalid
+D394F8	Message error (terminals, ID: KLEMMEN) transmitter: CAS, FEM - Timeout
+D394F9	Message error (terminals, ID: KLEMMEN) transmitter: CAS, FEM - checksum
+D394FA	Message error (terminals, ID: KLEMMEN) transmitter: CAS, FEM - Alive
+D394FC	Signal error (terminals, ID: KLEMMEN) Transmitter: CAS, FEM - Invalid
+D394FD	Signal error (terminals, ID: KLEMMEN) Transmitter: CAS, FEM - Undefined
+D3951A	Signal error (LCD brightness control, ID: LCD_BRIG_CLCTR) Transmitter: Kombi, Kombi_Basis - Invalid
+D3951C	Signal error (longitudinal acceleration center of gravity, ID:ACLNX_MASSCNTR) Transmitter: ICM_QL - Invalid
+D3951D	Signal error (longitudinal acceleration center of gravity, ID:ACLNX_MASSCNTR) Transmitter: ICM_QL - Undefined
 D39528	Reserve - Reserve
 D39529	Reserve - Reserve
 D3952E	Reserve - Reserve
 D3952F	Reserve - Reserve
-D39538	Botschaftsfehler (Neigung Fahrbahn, ID: TLT_RW) Sender: ICM_QL - Timeout
-D39539	Botschaftsfehler (Neigung Fahrbahn, ID: TLT_RW) Sender: ICM_QL - Checksumme
-D3953A	Botschaftsfehler (Neigung Fahrbahn, ID: TLT_RW) Sender: ICM_QL - Alive
-D3953E	Signalfehler (Neigung Fahrbahn, ID: TLT_RW) Sender: ICM_QL - Ungultig
-D3953F	Signalfehler (Neigung Fahrbahn, ID: TLT_RW) Sender: ICM_QL - Undefiniert
-D39552	Signalfehler (Radmoment Antrieb 1, ID: WMOM_DRV_1) Sender: DME1 - Ungultig
-D39553	Signalfehler (Radmoment Antrieb 1, ID: WMOM_DRV_1) Sender: DME1 - Undefiniert
-D39557	Botschaftsfehler (Radmoment Antrieb 1, ID: WMOM_DRV_1) Sender: DME1 - Timeout
-D39570	Botschaftsfehler (Radmoment Antrieb 4, ID: WMOM_DRV_4) Sender: DME1 - Timeout
-D39571	Botschaftsfehler (Radmoment Antrieb 4, ID: WMOM_DRV_4) Sender: DME1 - Checksumme
-D39572	Botschaftsfehler (Radmoment Antrieb 4, ID: WMOM_DRV_4) Sender: DME1 - Alive
-D39577	Signalfehler (Radmoment Antrieb 4, ID: WMOM_DRV_4) Sender: DME1 - Qualifier
-D3957A	Signalfehler (Radmoment Antrieb 4, ID: WMOM_DRV_4) Sender: DME1 - Ungultig
-D3957B	Signalfehler (Radmoment Antrieb 4, ID: WMOM_DRV_4) Sender: DME1 - Undefiniert
-D3958C	Botschaftsfehler (Relativzeit, ID: RELATIVZEIT) Sender: Kombi, Kombi_Basis - Timeout
-D39590	Signalfehler (Relativzeit, ID: RELATIVZEIT) Sender: Kombi, Kombi_Basis - Ungultig
-D39591	Signalfehler (Relativzeit, ID: RELATIVZEIT) Sender: Kombi, Kombi_Basis - Undefiniert
-D395BC	Botschaftsfehler (Status Stabilisierung DSC, ID: ST_STAB_DSC) Sender: DSC_Modul - Timeout
-D395BD	Botschaftsfehler (Status Stabilisierung DSC, ID: ST_STAB_DSC) Sender: DSC_Modul - Checksumme
-D395BE	Botschaftsfehler (Status Stabilisierung DSC, ID: ST_STAB_DSC) Sender: DSC_Modul - Alive
-D395C2	Signalfehler (Status Stabilisierung DSC, ID: ST_STAB_DSC) Sender: DSC_Modul - Ungultig
-D395C3	Signalfehler (Status Stabilisierung DSC, ID: ST_STAB_DSC) Sender: DSC_Modul - Undefiniert
-D39646	Botschaftsfehler (Winkel Fahrpedal, ID: ANG_ACPD) Sender: DME1 - Timeout
-D39647	Botschaftsfehler (Winkel Fahrpedal, ID: ANG_ACPD) Sender: DME1 - Checksumme
-D39648	Botschaftsfehler (Winkel Fahrpedal, ID: ANG_ACPD) Sender: DME1 - Alive
-D3964C	Signalfehler (Winkel Fahrpedal, ID: ANG_ACPD) Sender: DME1 - Ungultig
-D3964D	Signalfehler (Winkel Fahrpedal, ID: ANG_ACPD) Sender: DME1 - Undefiniert
+D39538	Message error (road inclination, ID: TLT_RW) transmitter: ICM_QL - Timeout
+D39539	Message error (road inclination, ID: TLT_RW) transmitter: ICM_QL - checksum
+D3953A	Message error (road inclination, ID: TLT_RW) transmitter: ICM_QL - Alive
+D3953E	Signal error (road gradient, ID: TLT_RW) Transmitter: ICM_QL - Invalid
+D3953F	Signal error (road gradient, ID: TLT_RW) Transmitter: ICM_QL - Undefined
+D39552	Signal error (wheel torque drive 1, ID: WMOM_DRV_1) Transmitter: DME1 - Invalid
+D39553	Signal error (wheel torque drive 1, ID: WMOM_DRV_1) Transmitter: DME1 - Undefined
+D39557	Message error (wheel torque drive 1, ID: WMOM_DRV_1) transmitter: DME1 - Timeout
+D39570	Message error (wheel torque drive 4, ID: WMOM_DRV_4) transmitter: DME1 - Timeout
+D39571	Message error (wheel torque drive 4, ID: WMOM_DRV_4) transmitter: DME1 - checksum
+D39572	Message error (wheel torque drive 4, ID: WMOM_DRV_4) transmitter: DME1 - Alive
+D39577	Signal error (wheel torque drive 4, ID: WMOM_DRV_4) Transmitter: DME1 - Qualifier
+D3957A	Signal error (wheel torque drive 4, ID: WMOM_DRV_4) Transmitter: DME1 - Invalid
+D3957B	Signal error (wheel torque drive 4, ID: WMOM_DRV_4) Transmitter: DME1 - Undefined
+D3958C	Message error (relative time, ID: RELATIVZEIT) transmitter: Kombi, Kombi_Basis - Timeout
+D39590	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, Kombi_Basis - Invalid
+D39591	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, Kombi_Basis - Undefined
+D395BC	Message error (status stabilization DSC, ID: ST_STAB_DSC) transmitter: DSC_Modul - Timeout
+D395BD	Message error (status stabilization DSC, ID: ST_STAB_DSC) transmitter: DSC_Modul - checksum
+D395BE	Message error (status stabilization DSC, ID: ST_STAB_DSC) transmitter: DSC_Modul - Alive
+D395C2	Signal error (status stabilization DSC, ID: ST_STAB_DSC) Transmitter: DSC_Modul - Invalid
+D395C3	Signal error (status stabilization DSC, ID: ST_STAB_DSC) Transmitter: DSC_Modul - Undefined
+D39646	Message error (accelerator pedal angle, ID: ANG_ACPD) transmitter: DME1 - Timeout
+D39647	Message error (accelerator pedal angle, ID: ANG_ACPD) transmitter: DME1 - checksum
+D39648	Message error (accelerator pedal angle, ID: ANG_ACPD) transmitter: DME1 - Alive
+D3964C	Signal error (accelerator pedal angle, ID: ANG_ACPD) Transmitter: DME1 - Invalid
+D3964D	Signal error (accelerator pedal angle, ID: ANG_ACPD) Transmitter: DME1 - Undefined
 D39672	Reserve - Reserve
-D396A6	Botschaftsfehler (Nachlaufzeit Klemme 30 fehlergesteuert, ID: FLLUPT_KLEMME_30G_F) Sender: FEM, JBBF - Timeout
-D396AC	Botschaftsfehler (Nachlaufzeit Stromversorgung, ID: FLLUPT_GPWSUP) Sender: CAS, FEM - Timeout
-D396B0	Signalfehler (Nachlaufzeit Stromversorgung, ID: FLLUPT_GPWSUP) Sender: CAS, FEM - Ungultig
-D396F5	Botschaftsfehler (Status Gurt Kontakt Sitzbelegung, ID: ST_BLT_CT_SOCCU) Sender: ACSM - Timeout
-D396F6	Botschaftsfehler (Status Gurt Kontakt Sitzbelegung, ID: ST_BLT_CT_SOCCU) Sender: ACSM - Alive
-D39744	Botschaftsfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME1 - Timeout
-D39745	Botschaftsfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME1 - Checksumme
-D39746	Botschaftsfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME1 - Alive
-D39751	Botschaftsfehler (Radmoment Antrieb 1, ID: WMOM_DRV_1) Sender: DME1 - Checksumme
-D39752	Botschaftsfehler (Radmoment Antrieb 1, ID: WMOM_DRV_1) Sender: DME1 - Alive
-D397EA	Botschaftsfehler (LCD Helligkeit Regelung, ID: LCD_BRIG_CLCTR) Sender: Kombi, Kombi_Basis - Timeout
-D399AB	Signalfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME1 - Ungultig
-D39A3E	Signalfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Qualifier
-D39A57	Signalfehler (Langsbeschleunigung Schwerpunkt, ID:ACLNX_MASSCNTR) Sender: ICM_QL - Qualifier
-D39A61	Signalfehler (Neigung Fahrbahn, ID: TLT_RW) Sender: ICM_QL - Qualifier
-D39B2C	Botschaftsfehler (Langsbeschleunigung Schwerpunkt, ID:ACLNX_MASSCNTR) Sender: ICM_QL - Timeout
-D39B2E	Botschaftsfehler (Langsbeschleunigung Schwerpunkt, ID:ACLNX_MASSCNTR) Sender: ICM_QL - Checksumme
-D39B2F	Botschaftsfehler (Langsbeschleunigung Schwerpunkt, ID:ACLNX_MASSCNTR) Sender: ICM_QL - Alive
-D39B57	Botschaftsfehler (Status Hydraulikfunktion, ID: ST_HYDFN) Sender: DSC_Modul - Timeout
-D39B58	Botschaftsfehler (Status Hydraulikfunktion, ID: ST_HYDFN) Sender: DSC_Modul - Checksumme
-D39B59	Botschaftsfehler (Status Hydraulikfunktion, ID: ST_HYDFN) Sender: DSC_Modul - Alive
-D39B5B	Signalfehler (Status Hydraulikfunktion, ID: ST_HYDFN) Sender: DSC_Modul - Ungultig
-D39B5C	Signalfehler (Status Hydraulikfunktion, ID: ST_HYDFN) Sender: DSC_Modul - Undefiniert
-D39B68	Botschaftsfehler (Temperatur_Bremse, ID: TEMP_BRK) Sender: DSC_Modul - Timeout
-D39B69	Botschaftsfehler (Temperatur_Bremse, ID: TEMP_BRK) Sender: DSC_Modul - Checksumme
-D39B6A	Botschaftsfehler (Temperatur_Bremse, ID: TEMP_BRK) Sender: DSC_Modul - Alive
-D39B6C	Signalfehler (Temperatur_Bremse, ID: TEMP_BRK) Sender: DSC_Modul - Ungultig
-D39B6D	Signalfehler (Temperatur_Bremse, ID: TEMP_BRK) Sender: DSC_Modul - Undefiniert
-D3AC05	Signalfehler (Aussentemperatur, ID: A_TEMP) Sender: Kombi, Kombi_Basis - Undefiniert
-D3AC0D	Signalfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME1 - Undefiniert
-D3AC1A	Signalfehler (Fahrgestellnummer, ID: FAHRGESTELLNUMMER) Sender: CAS, FEM - Undefiniert
-D3AC2A	Signalfehler (Kilometerstand/Reichweite, ID: KILOMETERSTAND) Sender: Kombi, Kombi_Basis - Undefiniert
-D3AC2C	Signalfehler (LCD Helligkeit Regelung, ID: LCD_BRIG_CLCTR) Sender: Kombi, Kombi_Basis - Undefiniert
-D3AC2E	Signalfehler (Nachlaufzeit Klemme 30 fehlergesteuert, ID: FLLUPT_KLEMME_30G_F) Sender: FEM, JBBF - Ungultig
-D3AC2F	Signalfehler (Nachlaufzeit Klemme 30 fehlergesteuert, ID: FLLUPT_KLEMME_30G_F) Sender: FEM, JBBF - Undefiniert
-D3AC30	Signalfehler (Nachlaufzeit Stromversorgung, ID: FLLUPT_GPWSUP) Sender: CAS, FEM - Undefiniert
-D3AC81	Signalfehler (Status Tursensoren Abgesichert, ID:STAT_DS_VRFD) Sender: FRMFA - Ungultig
-D3AC8D	Signalfehler (Status Hydraulikfunktion, ID: ST_HYDFN) Sender: DSC_Modul - Qualifier
-D3AD01	Signalfehler (Winkel Fahrpedal, ID: ANG_ACPD) Sender: DME1 - Qualifier
-D3AD58	Signalfehler (Radmoment Antrieb 1, ID: WMOM_DRV_1) Sender: DME1 - Qualifier
-FFFFFF	unbekannter Fehlerort
+D396A6	Message error (after-run time terminal 30 fault-controlled, ID: FLLUPT_KLEMME_30G_F) transmitter: FEM, JBBF - Timeout
+D396AC	Message error (after-run time power supply, ID: FLLUPT_GPWSUP) transmitter: CAS, FEM - Timeout
+D396B0	Signal error (after-run time power supply, ID: FLLUPT_GPWSUP) Transmitter: CAS, FEM - Invalid
+D396F5	Message error (status belt contact seat occupancy, ID: ST_BLT_CT_SOCCU) transmitter: ACSM - Timeout
+D396F6	Message error (status belt contact seat occupancy, ID: ST_BLT_CT_SOCCU) transmitter: ACSM - Alive
+D39744	Message error (data drivetrain 2, ID: DT_PT_2) transmitter: DME1 - Timeout
+D39745	Message error (data drivetrain 2, ID: DT_PT_2) transmitter: DME1 - checksum
+D39746	Message error (data drivetrain 2, ID: DT_PT_2) transmitter: DME1 - Alive
+D39751	Message error (wheel torque drive 1, ID: WMOM_DRV_1) transmitter: DME1 - checksum
+D39752	Message error (wheel torque drive 1, ID: WMOM_DRV_1) transmitter: DME1 - Alive
+D397EA	Message error (LCD brightness control, ID: LCD_BRIG_CLCTR) transmitter: Kombi, Kombi_Basis - Timeout
+D399AB	Signal error (data drivetrain 2, ID: DT_PT_2) Transmitter: DME1 - Invalid
+D39A3E	Signal error (vehicle speed, ID: V_VEH) Transmitter: ICM_QL - Qualifier
+D39A57	Signal error (longitudinal acceleration center of gravity, ID:ACLNX_MASSCNTR) Transmitter: ICM_QL - Qualifier
+D39A61	Signal error (road gradient, ID: TLT_RW) Transmitter: ICM_QL - Qualifier
+D39B2C	Message error (longitudinal acceleration center of gravity, ID:ACLNX_MASSCNTR) transmitter: ICM_QL - Timeout
+D39B2E	Message error (longitudinal acceleration center of gravity, ID:ACLNX_MASSCNTR) transmitter: ICM_QL - checksum
+D39B2F	Message error (longitudinal acceleration center of gravity, ID:ACLNX_MASSCNTR) transmitter: ICM_QL - Alive
+D39B57	Message error (status hydraulic function, ID: ST_HYDFN) transmitter: DSC_Modul - Timeout
+D39B58	Message error (status hydraulic function, ID: ST_HYDFN) transmitter: DSC_Modul - checksum
+D39B59	Message error (status hydraulic function, ID: ST_HYDFN) transmitter: DSC_Modul - Alive
+D39B5B	Signal error (status hydraulic function, ID: ST_HYDFN) Transmitter: DSC_Modul - Invalid
+D39B5C	Signal error (status hydraulic function, ID: ST_HYDFN) Transmitter: DSC_Modul - Undefined
+D39B68	Message error (Temperatur_Bremse, ID: TEMP_BRK) transmitter: DSC_Modul - Timeout
+D39B69	Message error (Temperatur_Bremse, ID: TEMP_BRK) transmitter: DSC_Modul - checksum
+D39B6A	Message error (Temperatur_Bremse, ID: TEMP_BRK) transmitter: DSC_Modul - Alive
+D39B6C	Signal error (Temperatur_Bremse, ID: TEMP_BRK) Transmitter: DSC_Modul - Invalid
+D39B6D	Signal error (Temperatur_Bremse, ID: TEMP_BRK) Transmitter: DSC_Modul - Undefined
+D3AC05	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, Kombi_Basis - Undefined
+D3AC0D	Signal error (data drivetrain 2, ID: DT_PT_2) Transmitter: DME1 - Undefined
+D3AC1A	Signal error (vehicle identification number, ID: FAHRGESTELLNUMMER) Transmitter: CAS, FEM - Undefined
+D3AC2A	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, Kombi_Basis - Undefined
+D3AC2C	Signal error (LCD brightness control, ID: LCD_BRIG_CLCTR) Transmitter: Kombi, Kombi_Basis - Undefined
+D3AC2E	Signal error (after-run time terminal 30 fault-controlled, ID: FLLUPT_KLEMME_30G_F) Transmitter: FEM, JBBF - Invalid
+D3AC2F	Signal error (after-run time terminal 30 fault-controlled, ID: FLLUPT_KLEMME_30G_F) Transmitter: FEM, JBBF - Undefined
+D3AC30	Signal error (after-run time power supply, ID: FLLUPT_GPWSUP) Transmitter: CAS, FEM - Undefined
+D3AC81	Signal error (status door sensors verified, ID:STAT_DS_VRFD) Transmitter: FRMFA - Invalid
+D3AC8D	Signal error (status hydraulic function, ID: ST_HYDFN) Transmitter: DSC_Modul - Qualifier
+D3AD01	Signal error (accelerator pedal angle, ID: ANG_ACPD) Transmitter: DME1 - Qualifier
+D3AD58	Signal error (wheel torque drive 1, ID: WMOM_DRV_1) Transmitter: DME1 - Qualifier
+FFFFFF	unknown fault location

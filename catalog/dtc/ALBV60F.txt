@@ -1,31 +1,31 @@
-00A708	Unter oder Ueberspannung
-00A709	Aktuator Fehler Links
-00A70A	SG Fehler
-00A70B	Klemmenstatus Signal
-00A70C	Bediennung Sitz Signal
-00A70D	Bediennung LBV Aktiv Signal
-00A70E	Memoryverstellung Signal
-00A70F	Aussen Temperatur Signal
-00A710	Relative Zeit Signal
-00A711	Winkel Fahrpedal Signal
-00A712	Fahrzeug Geschwindigkeit Signal
-00A713	Laengsbeschleunigung Signal
-00A714	Querbeschleunigung Signal
-00A715	Gierrate Signal
-00A716	Kilometerstand Signal
-00A717	Lenkradwinkel Signal
-00A718	Lenkradwinkelgeschwindigkeit Signal
-00A719	Status Motor Laueft Signal
-00A71A	Gutkontakt FA Signal
-00A71B	Gurtkontakt BF Signal
-00A71C	Gewichtsklasse Signal
-00A71F	Fahrertur Signal
-00A720	Beifahrertur Signal
-00A721	Open Load Motor Links
-00A722	Open Load Motor Rechts
-00A723	Aktuator Fehler Rechts
+00A708	Under or overvoltage
+00A709	Actuator error left
+00A70A	Control unit error
+00A70B	Terminal status signal
+00A70C	Operation seat signal
+00A70D	Operation LBV active signal
+00A70E	Memory adjustment signal
+00A70F	Outside temperature signal
+00A710	Relative time signal
+00A711	Accelerator pedal angle signal
+00A712	Vehicle speed signal
+00A713	Longitudinal acceleration signal
+00A714	Lateral acceleration signal
+00A715	Yaw rate signal
+00A716	Mileage signal
+00A717	Steering wheel angle signal
+00A718	Steering wheel angular velocity signal
+00A719	Status engine running signal
+00A71A	Belt contact driver signal
+00A71B	Seat belt contact passenger signal
+00A71C	Weight class signal
+00A71F	Driver's door signal
+00A720	Passenger door signal
+00A721	Open Load Motor Left
+00A722	Open load motor right
+00A723	Actuator error right
 00A724	LWS-Offset
 00A725	AYS-Offset
-00A727	Energiesparmode aktiv
-00DF47	Bus Kommunikationsfehler Pt-CAN
-00FFFF	unbekannter Fehlerort
+00A727	Energy saving mode active
+00DF47	Bus communication error Pt-CAN
+00FFFF	unknown fault location

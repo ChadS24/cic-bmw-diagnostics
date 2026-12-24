@@ -29,40 +29,40 @@
 004E5B	Solenoid parking brake holding magnet
 004E5C	Solenoid parking brake holding magnet
 004E70	Converter lockup clutch
-004E7F	translation monitoring
-004E81	Translation monitoring clutch A
-004E82	Translation monitoring clutch B
-004E83	Translation monitoring clutch C
-004E84	Translation monitoring clutch D
-004E85	Translation monitoring clutch E
-004E86	Translation monitoring clutches A and B
-004E87	Translation monitoring clutches A and D
-004E88	Translation monitoring clutches B and D
-004E89	Translation monitoring clutches B and E
-004E8A	Translation monitoring clutches C and D
-004E8B	Translation monitoring clutches A and E
-004E8C	Translation monitoring clutches A and C
-004E8D	Translation monitoring clutches B and C
-004E8E	Translation monitoring clutches C and E
-004E8F	Translation monitoring clutches D and E
-004E90	Translation monitoring clutches A, B and C
-004E91	Translation monitoring clutches A, B and E
-004E92	Translation monitoring clutches B, C and E
-004E93	Translation monitoring clutches B, D and E
-004E94	Translation monitoring clutches B, C and D
-004E95	Translation monitoring clutches C, D and E
-004E96	Translation monitoring clutches A, C and D
-004E97	Translation monitoring clutches A, D and E
-004E98	Translation monitoring clutches A, B and D
-004E9A	Translation monitoring circuit 1 -> x
-004E9B	Translation monitoring circuit 2 -> x
-004E9C	Translation monitoring circuit 3 -> x
-004E9D	Translation monitoring circuit 4 -> x
-004E9E	Translation monitoring circuit 5 -> x
-004E9F	Translation monitoring circuit 6 -> x
-004EA0	Translation monitoring circuit 7 -> x
-004EA1	Translation monitoring circuit 8 -> x
-004EA2	Translation monitoring all couplings
+004E7F	ratio monitoring
+004E81	Ratio monitoring clutch A
+004E82	Ratio monitoring clutch B
+004E83	Ratio monitoring clutch C
+004E84	Ratio monitoring clutch D
+004E85	Ratio monitoring clutch E
+004E86	Ratio monitoring clutches A and B
+004E87	Ratio monitoring clutches A and D
+004E88	Ratio monitoring clutches B and D
+004E89	Ratio monitoring clutches B and E
+004E8A	Ratio monitoring clutches C and D
+004E8B	Ratio monitoring clutches A and E
+004E8C	Ratio monitoring clutches A and C
+004E8D	Ratio monitoring clutches B and C
+004E8E	Ratio monitoring clutches C and E
+004E8F	Ratio monitoring clutches D and E
+004E90	Ratio monitoring clutches A, B and C
+004E91	Ratio monitoring clutches A, B and E
+004E92	Ratio monitoring clutches B, C and E
+004E93	Ratio monitoring clutches B, D and E
+004E94	Ratio monitoring clutches B, C and D
+004E95	Ratio monitoring clutches C, D and E
+004E96	Ratio monitoring clutches A, C and D
+004E97	Ratio monitoring clutches A, D and E
+004E98	Ratio monitoring clutches A, B and D
+004E9A	Ratio monitoring shift 1 -> x
+004E9B	Ratio monitoring shift 2 -> x
+004E9C	Ratio monitoring shift 3 -> x
+004E9D	Ratio monitoring shift 4 -> x
+004E9E	Ratio monitoring shift 5 -> x
+004E9F	Ratio monitoring shift 6 -> x
+004EA0	Ratio monitoring shift 7 -> x
+004EA1	Ratio monitoring shift 8 -> x
+004EA2	Ratio monitoring all clutches
 004EB0	EGS power supply
 004EB1	EGS power supply
 004EB2	EGS power supply
@@ -98,8 +98,8 @@
 004EF5	reset
 004EFA	Positive engine intervention
 004EFB	Positive engine intervention
-004EFC	Positionsplausibilisierung
-004EFD	Positionsplausibilisierung
+004EFC	Position plausibility check
+004EFD	Position plausibility check
 004F00	Shift-by-wire
 004F01	Shift-by-wire
 004F13	temperature sensor
@@ -117,12 +117,12 @@
 004FA5	Electric pressure plate logic
 004FAA	position specification
 004FB0	HIS (MSA)
-004FB2	HIS Plausi
+004FB2	HIS plausibility
 004FB5	vehicle speed
 004FCA	interface GWS
 004FCB	interface GWS
 004FD0	position specification
-004FD5	Fehlverbau
+004FD5	Incorrect installation
 004FE5	Torque sensor
 004FF1	Oil temperature sensor
 004FF2	Oil temperature sensor
@@ -139,7 +139,7 @@
 00510B	DSC interface
 00510C	DSC interface
 00510D	Interface DME / DDE
-00510E	Interface DME / DDE (embassy STAT_MSA, 0x308, signal ST_MSA_FN)
+00510E	Interface DME / DDE (message STAT_MSA, 0x308, signal ST_MSA_FN)
 005110	Interface ACSM / SSFA (FA) belt (SW_BLBT_DVRG, 0x2F1) (new) or (SW_BLBT_DR, 0x2FA) (old)
 005115	Interface DME / DDE (speed) (RPM_ENG, 0xAA)
 005116	Interface DME / DDE
@@ -152,30 +152,30 @@
 005137	Interface DME / DDE
 00CF07	CAN
 00CF10	Message (torque 1 PT-CAN, A8h) for (EGS_EL, PT-CAN) of (dmex, PT-CAN)
-00CF17	Embassy (OBD data engine 3EFh) for (EGS_EL, PT-CAN) of (dmex, PT-CAN)
-00CF1A	Embassy Group error 1 (impact when driving = significantly) for (EGS_EL, PT-CAN) of (dmex, PT-CAN)
-00CF1B	Embassy Group Error 2 (impact when driving = possible) for (EGS_EL, PT-CAN) of (dmex, PT-CAN)
-00CF1C	Embassy Group error 3 (impact when driving = no) for (EGS_EL, PT-CAN) of (dmex, PT-CAN)
-00CF20	Embassy (wheel speed PT-CAN, CEh) for (EGS_EL, PT-CAN) of (DSC, PT-CAN)
-00CF2A	Embassy Group error 1 (impact when driving = significantly) for (EGS_EL, PT-CAN) of (DSC_Modul, PT-CAN)
-00CF2B	Embassy Group Error 2 (impact when driving = possible) for (EGS_EL, PT-CAN) of (DSC_Modul, PT-CAN)
-00CF2C	Embassy Group error 3 (impact when driving = no) for (EGS_EL, PT-CAN) of (DSC_Modul, PT-CAN)
-00CF31	Embassy (Operation gear selector 2, 198h) for (EGS_EL, PT-CAN) of (GWS, PT-CAN)
-00CF32	Embassy (Operation gear selector LIN, 2h) for (EGS_EL, PT-CAN) of (GWS, LIN)
+00CF17	Message (OBD data engine 3EFh) for (EGS_EL, PT-CAN) of (dmex, PT-CAN)
+00CF1A	Message group error 1 (impact when driving = significant) for (EGS_EL, PT-CAN) of (dmex, PT-CAN)
+00CF1B	Message group error 2 (impact when driving = possible) for (EGS_EL, PT-CAN) of (dmex, PT-CAN)
+00CF1C	Message group error 3 (impact when driving = no) for (EGS_EL, PT-CAN) of (dmex, PT-CAN)
+00CF20	Message (wheel speed PT-CAN, CEh) for (EGS_EL, PT-CAN) of (DSC, PT-CAN)
+00CF2A	Message Group error 1 (impact when driving = significantly) for (EGS_EL, PT-CAN) of (DSC_Modul, PT-CAN)
+00CF2B	Message Group Error 2 (impact when driving = possible) for (EGS_EL, PT-CAN) of (DSC_Modul, PT-CAN)
+00CF2C	Message Group error 3 (impact when driving = no) for (EGS_EL, PT-CAN) of (DSC_Modul, PT-CAN)
+00CF31	Message (Operation gear selector 2, 198h) for (EGS_EL, PT-CAN) of (GWS, PT-CAN)
+00CF32	Message (Operation gear selector LIN, 2h) for (EGS_EL, PT-CAN) of (GWS, LIN)
 00CF35	interface GWS
-00CF47	Embassy Group error 3 (impact when driving = no) for (EGS_EL, PT-CAN) of (combi, PT-CAN)
-00CF4A	Embassy (Status damper program, 326H) for (EGS_EL, PT-CAN) of (VDM, PT-CAN)
-00CF55	Embassy Group error 1 (impact when driving = significantly) for (EGS_EL, PT-CAN) of (CAS, PT-CAN)
-00CF56	Embassy Group Error 2 (impact when driving = possible) for (EGS_EL, PT-CAN) of (CAS, PT-CAN)
-00CF57	Embassy Group error 3 (impact when driving = no) for (EGS_EL, PT-CAN) of (CAS, PT-CAN)
-00CF5C	Embassy (Status trailers, 2E4h) for (EGS_EL, PT-CAN) of (AHM, PT-CAN)
-00CF5F	Embassy (delay requirement EMF PT-CAN, AEh) for (EGS_EL, PT-CAN) of (EMF, PT-CAN)
+00CF47	Message group error 3 (impact when driving = no) for (EGS_EL, PT-CAN) of (combi, PT-CAN)
+00CF4A	Message (Status damper program, 326H) for (EGS_EL, PT-CAN) of (VDM, PT-CAN)
+00CF55	Message Group error 1 (impact when driving = significantly) for (EGS_EL, PT-CAN) of (CAS, PT-CAN)
+00CF56	Message Group Error 2 (impact when driving = possible) for (EGS_EL, PT-CAN) of (CAS, PT-CAN)
+00CF57	Message Group error 3 (impact when driving = no) for (EGS_EL, PT-CAN) of (CAS, PT-CAN)
+00CF5C	Message (Status trailers, 2E4h) for (EGS_EL, PT-CAN) of (AHM, PT-CAN)
+00CF5F	Message (delay requirement EMF PT-CAN, AEh) for (EGS_EL, PT-CAN) of (EMF, PT-CAN)
 00CF60	Message (status EMF PT-CAN, 201h) for (EGS_EL, PT-CAN) of (EMF, PT-CAN)
-00CF61	Embassy (Stella demand EMF, 1A7h) for (EGS_EL, PT-CAN) of (EMF, PT-CAN)
-00CF64	Embassy (seat occupancy Gurtkontakte, 2FAh) for (EGS_EL, PT-CAN) of (ACSM, PT-CAN)
-00CF65	Embassy (Status door sensors Fused BN2000, 1E1h) for (EGS_EL, PT-CAN) of (FRMFA, PT-CAN)
-00CF66	Embassy (Operation gear selector, 192h) for (EGS_EL, PT-CAN) of (SSL, PT-CAN)
-00CF67	Embassy (SSL on K-Line) for (EGS_EL, PT-CAN) of (SSL, K-Line)
-00CF6E	Embassy (Status driver recognition, 2F1h) for (EGS_EL, PT-CAN) of (ACSM, PT-CAN)
+00CF61	Message (Actuation request EMF, 1A7h) for (EGS_EL, PT-CAN) of (EMF, PT-CAN)
+00CF64	Message (seat occupancy belt contacts, 2FAh) for (EGS_EL, PT-CAN) of (ACSM, PT-CAN)
+00CF65	Message (Status door sensors Fused BN2000, 1E1h) for (EGS_EL, PT-CAN) of (FRMFA, PT-CAN)
+00CF66	Message (Operation gear selector, 192h) for (EGS_EL, PT-CAN) of (SSL, PT-CAN)
+00CF67	Message (SSL on K-Line) for (EGS_EL, PT-CAN) of (SSL, K-Line)
+00CF6E	Message (Status driver recognition, 2F1h) for (EGS_EL, PT-CAN) of (ACSM, PT-CAN)
 00CF70	Message (Bedienung_HDC, 0x31A) is faulty, receiver EGS_EL (PT-CAN), the transmitter IHKA (K CAN)
 00FFFF	unknown fault

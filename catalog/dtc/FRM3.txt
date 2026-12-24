@@ -1,366 +1,366 @@
-027200	Energiesparmode aktiv
+027200	Energy saving mode active
 02FF72	DM_TEST_APPL
-030000	FH FA, Relais Offnen, fehlende Aussgangsspannung: Relaiskleber oder Sicherung defekt oder Kurzschluss nach Masse
-030001	FH FA, Relais Schliessen, keine Aussgangsspannung: Relaiskleber oder Sicherung defekt oder Kurzschluss nach Masse
-030002	FH FA, Relais Offnen: Kurzschluss nach Ubatt oder Relaiskleber
-030003	FH FA, Relais Schliessen: Kurzschluss nach Ubatt oder Relaiskleber
-030005	FH FA, Hallelement A: Hallelement defekt oder Leitungsunterbrechung
-030006	FH FA, Hallelement B: Hallelement defekt oder Leitungsunterbrechung
-030007	FH FA, Hallelemente A und B: Motoreinheit defekt oder Leitungsunterbrechung
-03000A	FH FA: Hallelement A: Kurzschluss nach Masse
-03000B	FH FA, Hallelement B: Kurzschluss nach Masse
-03000E	FH FA, Hallelement A: Leitungsunterbrechung
-03000F	FH FA, Hallelement B: Leitungsunterbrechung
-030010	FH FA, Hallelemente zeigen falsche Drehrichtung: Verpolung Stecker oder Kabelbaum
-030011	FH FA, Bewegung falscher Motor: Verpolung Stecker oder Kabelbaum
-030012	FH FA: Timeout Ansteuerung, keine Blockerkennung
-030014	FH FA: Nullposition uberfahren, Normierungsverlust
-030015	FH FA: ungultige Kennlinie, keine Normierung vorhanden
-030016	FH FA: Kein Motorstart wegen Ubertemperatur
-030017	FH FA: Motorlauf wegen Ubertemperatur unterbrochen
-030018	FH FA: Kein Motorstart wegen Uberspannung
-030019	FH FA: Kodierdaten sind ungultig
-03001C	FH FA: Keine Initialisierung aufgrund ungultiger Randbedingungen
-03001D	FH FA: Abschaltung Hallversorgung wegen Uberspannung
-03001E	FH FA: Fehlende Eingangsspannung am Relais: Sicherung defekt oder Kurzschluss nach Masse
-030080	FH BF, Relais Offnen, fehlende Aussgangsspannung: Relaiskleber oder Sicherung defekt oder Kurzschluss nach Masse
-030081	FH BF, Relais Schliessen, keine Aussgangsspannung: Relaiskleber oder Sicherung defekt oder Kurzschluss nach Masse
-030082	FH BF, Relais Offnen: Kurzschluss nach Ubatt oder Relaiskleber
-030083	FH BF, Relais Schliessen: Kurzschluss nach Ubatt oder Relaiskleber
-030085	FH BF, Hallelement A: Hallelement defekt oder Leitungsunterbrechung
-030086	FH BF, Hallelement B: Hallelement defekt oder Leitungsunterbrechungj
-030087	FH BF, Hallelemente A und B: Motoreinheit defekt oder Leitungsunterbrechung
-03008A	FH BF: Hallelement A: Kurzschluss nach Masse
-03008B	FH BF, Hallelement B: Kurzschluss nach Masse
-03008E	FH BF, Hallelement A: Leitungsunterbrechung
-03008F	FH BF, Hallelement B: Leitungsunterbrechung
-030090	FH BF, Hallelemente zeigen falsche Drehrichtung: Verpolung Stecker oder Kabelbaum
-030091	FH BF, Bewegung falscher Motor: Verpolung Stecker oder Kabelbaum
-030092	FH BF: Timeout Ansteuerung, keine Blockerkennung
-030094	FH BF: Nullposition uberfahren, Normierungsverlust
-030095	FH BF: ungultige Kennlinie, keine Normierung vorhanden
-030096	FH BF: Kein Motorstart wegen Ubertemperatur
-030097	FH BF: Motorlauf wegen Ubertemperatur unterbrochen
-030098	FH BF: Kein Motorstart wegen Uberspannung
-030099	FH BF: Kodierdaten sind ungultig
-03009C	FH BF: Keine Initialisierung aufgrund ungultiger Randbedingungen
-03009D	FH BF: Abschaltung Hallvorsorgung wegen Uberspannung
-03009E	FH BF: fehlende Eingangsspannung am Relais: Sicherung defekt oder Kurzschluss nach Masse
-800E81	Interner Steuergeraetefehler Software
-800E82	Inkonsistenz: Softwareversion und Kodierindex
-800E83	Kodierdaten: Modul nicht kodiert
-800E84	Kodierdaten: Abbruch der Transaktion
-800E85	Kodierdaten: Signaturfehler
-800E86	Kodierdaten: Prufstempel stimmt nicht mit Fahrgestellnummer uberein
-800E87	Kodierdaten: Abbruch aufgrund ungultiger Daten
-800E88	Inkonsistenz: HW-Kodierung und SW-Kodierung unplausibel @@
-800E89	Energiediagnose
-800E8B	Klemme 30A Anschluss fehlerhaft
-800E8C	Klemme 30B Anschluss fehlerhaft
-800E8D	Klemme 30A Fensterheber ausgefallen
-800E8E	Klemme 30B Fensterheber ausgefallen
-800E8F	Versorgung ELSV ausgefallen
-800E90	Gestutzte Versorgung MSA ausgefallen
-800E91	Kommunikation zu CoProzessor gestort
-800E92	Tiefentladungsschutz der Batterie: Abschaltung Standlicht
-800E93	Tiefentladungsschutz der Batterie: Abschaltung Parklicht
-800E96	Powermanagement: Verbraucherabschaltung Aussenspiegelheizung
-800E9A	Steuergraetefehler Hardware, Uebertemperatur SCLS 1
-800E9B	Steuergraetefehler Hardware, Uebertemperatur SCLS 2
-800E9C	Steuergraetefehler Hardware, Uebertemperatur SCLS 3
-800E9D	Steuergraetefehler Hardware, Uebertemperatur SCLS 4
-800E9E	Kommunikation zu SCLS gestort
-800E9F	SCLS Lampendiagnose eingeschrankt
-800EA0	Klemme 15 fehlt
-800EA1	Bremslichtschalter liefert unplausible Signalwerte
-800EA3	Bedieneinheit Schaltzentrum Tur (SZT): Taster hangt oder Taster Signal ist ungultig
-800EA4	Bedieneinheit Schaltzentrum Tur (SZT): Taster hangt
-800EA5	Bedieneinheit Schaltzentrum Tur (SZT): Taster Signal ist ungultig
-800EAB	WBL: Wackelkontakt Warnblinkertaster
-800EAC	Warnblinkschalter hangt
-800EAD	Schalter Ruckwartsgang defekt
-800EB0	Taster Innenlicht Front hangt oder hat Kurzschluss nach Masse
-800EB1	Taster Innenlicht Fond hangt oder hat Kurzschluss nach Masse
-800EB2	Taster Nebelscheinwerfer oder Nebelschlusslicht hangt
-800EB3	Taster Innenlicht Front Wackelkontakt
-800EB6	Bedieneinheit Licht (BEL): Drehschalter defekt
-800EBC	Bedieneinheit Schaltzentrum Tur (SZT): Interner Elektronikfehler
-800EBD	Falsche Variante Schaltzentrum Tur (SZT)
-800EBF	Schlossnuss 1 hat Kurzschluss nach Ub oder Leitungsbruch
-800EC0	Schlossnuss 1 hat Kurzschluss nach Masse
-800EC1	Schlossnuss (Fahrertur): Mehrfaches Wecken
-800EC2	Schlossnuss 1 hangt
-800EC3	Schlossnuss 1 unplausibles Signal
-800EC4	Schlossnuss 2 hat Kurzschluss nach Ub oder Leitungsbruch
-800EC5	Schlossnuss 2 hat Kurzschluss nach Masse
-800EC7	Schlossnuss 2 hangt
-800EC8	Schlossnuss 2 unplausibles Signal
-800ECA	Turkontakt FAT hat Kurzschluss nach Masse
-800ECB	Turkontakt FAT Leitungsbruch Kurzschluss nach Ub
-800ECC	Turkontakt FAT unplausibles Signal
-800ECD	Kontakt Fahrertur: Mehrfaches Wecken
-800ECE	Turkontakt BFT hat Kurzschluss nach Masse
-800ECF	Turkontakt BFT Leitungsbruch Kurzschluss nach Ub
-800ED0	Turkontakt BFT unplausibles Signal
-800ED1	Kontakt Beifahrertur: Mehrfaches Wecken
-800ED2	Turkontakt FAT_H hat Kurzschluss nach Masse
-800ED3	Turkontakt FAT_H Leitungsbruch Kurzschluss nach Ub
-800ED4	Turkontakt FAT_H unplausibles Signal
-800ED5	Kontakt Fahrertur hinten: Mehrfaches Wecken
-800ED6	Turkontakt BFT_H hat Kurzschluss nach Masse
-800ED7	Turkontakt BFT_H Leitungsbruch oder Kurzschluss nach Ub
-800ED8	Turkontakt BFT_H unplausibles Signal
-800ED9	Kontakt Beifahrertur hinten: Mehrfaches Wecken
-800EDB	Signal Redundante FAS-Leitung Open Load
-800EDC	Signal Redundante FAS-Leitung Kurzschluss
-800EE0	Bedieneinheit Fahrerassistenzsysteme (BEFAS) Schalter hangt
-800EE5	Bedieneinheit Fahrerassistenzsysteme (BEFAS) (LIN): Funktionsbeleuchtung iBrake defekt
-800EE6	Bedieneinheit Fahrerassistenzsysteme (BEFAS) (LIN): Funktionsbeleuchtung Fahrspurwechselassistent defekt
-800EE7	Falsche Variante Bedieneinheit Fahrerassitenzsysteme (BEFAS),
-800EF0	Bedieneinheit Sitzmemory Fahrer: Schalter hangt
-800EF4	Bedieneinheit Sitzmemory Beifahrer: Schalter hangt
-800EF8	Bedieneinheit Sitzmemory Fahrer: Interner Elektronikfehler
-800EFA	Bedieneinheit Sitzmemory Beifahrer: Interner Elektronikfehler
-800EFC	Falsche Variante Bedieneinheit Sitzmemoryzusatzfunktionen Fahrer
-800EFD	Falsche Variante Bedieneinheit Sitzmemoryzusatzfunktionen Beifahrer
-800F00	Leuchtweitenregulierung (LWR): Spulenabriss an einem oder beiden Schrittmotoren
-800F01	LWR Uberspannung
-800F02	LWR Unterspannung
-800F03	LWR-Treiberfehler
-800F04	Leuchtweitenregulierung (LWR): Kurzschluss an einem oder beiden Schrittmotoren
-800F05	LWR Umgebungsfehler oder Ubertemperatur
-800F0A	Bremslicht 2 links defekt
-800F0B	Bremslicht 2 rechts defekt
-800F0C	Ausgang Bremslicht 2 links hat Kurzschluss
-800F0D	Ausgang Bremslicht 2 rechts hat Kurzschluss
-800F11	LED-Hauptlicht-Modul (LHM) links: Fehler Steuergerateintern
-800F12	LED-Hauptlicht-Modul (LHM) rechts: Fehler Steuergerateintern
-800F13	LED-Hauptlicht-Modul (LHM) links: Defekt LED Abblendlicht
-800F14	LED-Hauptlicht-Modul (LHM) rechts: Defekt LED Abblendlicht
-800F15	LED-Hauptlicht-Modul (LHM) links: Defekt LED Fernlicht
-800F16	LED-Hauptlicht-Modul (LHM) rechts: Defekt LED Fernlicht
-800F17	LED-Hauptlicht-Modul (LHM) links: Fehler Hardwarekodierung LED-Binnings
-800F18	LED-Hauptlicht-Modul (LHM) rechts: Fehler Hardwarekodierung LED-Binnings
-800F19	LED-Hauptlicht-Modul (LHM) links: Kommunikationsfehler Thermomanagement
-800F1A	LED-Hauptlicht-Modul (LHM) rechts: Kommunikationsfehler Thermomanagement
-800F1B	LED-Hauptlicht-Modul (LHM) links: Ubertemperatur Scheinwerfer links
-800F1C	LED-Hauptlicht-Modul (LHM) rechts: Ubertemperatur Scheinwerfer rechts
-800F1D	LED-Hauptlicht-Modul (LHM) links: Defekt Lufter 1
-800F1E	LED-Hauptlicht-Modul (LHM) rechts: Defekt Lufter 1
-800F1F	LED-Hauptlicht-Modul (LHM) links: Defekt Lufter 2
-800F20	LED-Hauptlicht-Modul (LHM) rechts: Defekt Lufter 2
-800F21	LED-Hauptlicht-Modul (LHM) links: Defekt Temperatursensor
-800F22	LED-Hauptlicht-Modul (LHM) rechts: Defekt Temperatursensor
-800F23	LED-Hauptlicht-Modul (LHM) links: Unterspannung LHM links
-800F24	LED-Hauptlicht-Modul (LHM) rechts: Unterspannung LHM rechts
-800F25	LED-Hauptlicht-Modul (LHM) links: Fehler Kl. 30b am LHM links
-800F26	LED-Hauptlicht-Modul (LHM) rechts: Fehler Kl. 30b am LHM rechts
-800F28	Fernlicht links defekt
-800F29	Fernlicht rechts defekt
-800F2A	Ausgang Fernlicht links hat Kurzschluss
-800F2B	Ausgang Fernlicht rechts hat Kurzschluss
-800F2E	Abblendlicht links defekt oder Wiederzundung fur Bi-Xenon fehlgeschlagen
-800F2F	Abblendlicht rechts defekt oder Wiederzundung fur Bi-Xenon fehlgeschlagen
-800F30	Ausgang Abblendlicht links hat Kurzschluss
-800F31	Ausgang Abblendlicht rechts hat Kurzschluss
-800F32	EIN oder mehrere Ausgange haben Anzahl zulassiger Kurzschlusszyklen ( Kodierbar ) uberschritten
-800F34	Positionslicht links defekt
-800F35	Positionslicht rechts defekt
-800F36	Ausgang Positionslicht links hat Kurzschluss
-800F37	Ausgang Positionslicht rechts hat Kurzschluss
-800F3A	Nebelscheinwerfer links defekt
-800F3B	Nebelscheinwerfer rechts defekt
-800F3C	Ausgang Nebelscheinwerfer links hat Kurzschluss
-800F3D	Ausgang Nebelscheinwerfer rechts hat Kurzschluss
-800F40	Fahrtrichtungsanzeiger vorne links defekt
-800F41	Fahrtrichtungsanzeiger vorne rechts defekt
-800F42	Ausgang Fahrtrichtungsanzeiger vorne links hat Kurzschluss
-800F43	Ausgang Fahrtrichtungsanzeiger vorne rechts hat Kurzschluss
-800F44	Ausgang Fahrtrichtungsanzeiger Zusatz links hat Kurzschluss
-800F45	Ausgang Fahrtrichtungsanzeiger Zusatz rechts hat Kurzschluss
-800F46	Fahrtrichtungsanzeiger hinten links defekt
-800F47	Fahrtrichtungsanzeiger hinten rechts defekt
-800F48	Ausgang Fahrtrichtungsanzeiger hinten/ Zusatz links hat Kurzschluss
-800F49	Ausgang Fahrtrichtungsanzeiger hinten/ Zusatz rechts hat Kurzschluss
-800F4A	Fahrtrichtungsanzeiger 2 vorne links defekt
-800F4B	Fahrtrichtungsanzeiger 2 vorne rechts defekt
-800F4C	Ausgang Fahrtrichtungsanzeiger 2 vorne links hat Kurzschluss
-800F4D	Ausgang Fahrtrichtungsanzeiger 2 vorne rechts hat Kurzschluss
-800F50	Kurzschluss an Bi-Xenon-Klappe
-800F56	Bremslicht links defekt
-800F57	Bremslicht rechts defekt
-800F58	Ausgang Bremslicht links hat Kurzschluss
-800F59	Ausgang Bremslicht rechts hat Kurzschluss
-800F5C	Bremslicht Mitte defekt
-800F5D	Ausgang Bremslicht Mitte hat Kurzschluss
-800F5F	Schlusslicht links innen defekt
-800F60	Schlusslicht rechts innen defekt
-800F61	Ausgang Schlusslicht links innen hat Kurzschluss
-800F62	Ausgang Schlusslicht rechts innen hat Kurzschluss
-800F65	Schlusslicht links aussen defekt
-800F66	Schlusslicht rechts aussen defekt
-800F67	Ausgang Schlusslicht links aussen hat Kurzschluss
-800F68	Ausgang Schlusslicht rechts aussen hat Kurzschluss
-800F6B	Kennzeichenlicht defekt
-800F6C	Ausgang Kennzeichenlicht hat Kurzschluss
-800F6E	Ausgang Innenbeleuchtung Front IB_IL hat Kurzschluss
-800F6F	Ausgang Innenbeleuchtung Fond IB_IL_2 hat Kurzschluss
-800F70	Ausgang Color Switch KL58g Amb1 hat Kurzschluss
-800F71	Ausgang Color Switch KL58g Amb2 hat Kurzschluss
-800F72	Ausgang Klemme VA hat Kurzschluss
-800F74	Nebelschlusslicht links defekt
-800F75	Nebelschlusslicht rechts defekt
-800F76	Ausgang Nebelschlusslicht links hat Kurzschluss
-800F77	Ausgang Nebelschlusslicht rechts hat Kurzschluss
-800F7A	Rueckfahrlicht links defekt
-800F7B	Rueckfahrlicht rechts defekt
-800F7C	Ausgang Ruckfahrlicht links hat Kurzschluss
-800F7D	Ausgang Ruckfahrlicht rechts hat Kurzschluss
-800F80	BFD links defekt
-800F81	BFD rechts defekt
-800F82	Ausgang BFD links hat Kurzschluss
-800F83	Ausgang BFD rechts hat Kurzschluss
-800F86	Tagfahrlicht / Positionslicht links defekt
-800F87	Tagfahrlicht / Positionslicht rechts defekt
-800F88	Ausgang Tagfahrlicht / Positionslicht links hat Kurzschluss
-800F89	Ausgang Tagfahrlicht / Positionslicht rechts hat Kurzschluss
-800F8A	Tagfahrlicht Sperre Aktiv
-800F8C	Abbiegelicht links defekt
-800F8D	Abbiegelicht rechts defekt
-800F8E	Ausgang Abbiegelicht links hat Kurzschluss
-800F8F	Ausgang Abbiegelicht rechts hat Kurzschluss
-800F92	Welcome Light Wiederholsperre aktiv
-800F93	Heimleuchten Wiederholsperre aktiv
-800F94	Ausgang Klemme 58g hat Kurzschluss
-800F96	Ausgang Turwarnleuchten / Einstiegsleuchten Kurzschluss
-800F98	Ausgang Vorfeldbeleuchtung (OVT) hat Kurzschluss
-800F9A	Vorfeldbeleuchtung (OVT) Thermoschutz hat ausgelost
-800F9B	ELSV Plausibilisierung Leitungsbruch Hallsensor Lange
-800F9C	ELSV Hallsensor Vertikalverstellung Kurzschluss nach Masse
-800F9D	ELSV Leitungsunterbrechung Motor Lange
-800F9F	ELSV Plausibilisierung Leitungsbruch Hallsensor Neigung
-800FA0	ELSV Hallsensor Horizontalverstellung Kurzschluss nach Masse
-800FA1	ELSV Leitungsunterbrechung Motor Neigung
-800FA3	ELSV Relaiskleber
-800FA5	ELSV maximale Anzahl Blockfahrten uberschritten
-800FA7	ELSV Uberspannung
-800FA8	ELSV Unterspannung
-800FA9	ELSV Horizontalverstellung Thermoschutz hat ausgelost
-800FAA	ELSV Vertikalverstellung Thermoschutz hat ausgelost
-800FAB	ELSV Geringer Widerstand zwischen den Zuleitungen Motor Lange
-800FAC	ELSV Geringer Widerstand zwischen den Zuleitungen Motor Neigung
-800FAE	Aussenspiegel links, Antrieb: Endanschlag nicht erreicht
-800FAF	Aussenspiegel rechts, Antrieb: Endanschlag nicht erreicht
-800FB0	Antrieb Aussenspiegel links defekt
-800FB1	Antrieb Aussenspiegel rechts defekt
-800FB2	Antrieb Beiklappen Aussenspiegel links defekt
-800FB3	Antrieb Beiklappen Aussenpiegel rechts defekt
-800FB4	Aussenspiegel links Poti defekt
-800FB5	Aussenspiegel rechts Poti defekt
-800FB6	Aussenspiegelheizung oder Elektro.-Crome links defekt
-800FB7	Aussenspiegelheizung oder Elektro.-Crome rechts defekt
-800FB8	Aussenspiegel Uberspannung
-800FB9	Aussenspiegel Unterspannung
-800FBA	Aussenspiegelheizung links/rechts Unterspannung
-800FBB	Aussenspiegel links/rechts Ubertemperatur
-800FBC	Aussenspiegel-Beiklappen Wiederholsperre aktiv
-800FBD	Aussenspiegel rechts: Fahrspurwechselwarnung meldet Defekt im Spiegel
-800FBE	Aussenspiegel links, Spurwechselwarnung (HC2): Funktion nicht verfugbar
-800FBF	Aussenspiegel rechts, Spurwechselwarnung (HC2): Funktion nicht verfugbar
-800FC0	TMS links: LWR Fehler
-800FC1	TMS rechts: LWR Fehler
-800FC2	Treiber-Modul Scheinwerfer (TMS) rechts: Kodierfehler oder timeout
-800FC3	Treiber-Modul Scheinwerfer (TMS) links: Kodierfehler oder timeout
-800FC4	Treiber-Modul Scheinwerfer (TMS) rechts: Umgebungsfehler (Uber-/Unterspannung, Ubertemperatur
-800FC5	Treiber-Modul Scheinwerfer (TMS) links: Umgebungsfehler (Uber-/Unterspannung, Ubertemperatur
-800FC6	Treiber-Modul Scheinwerfer (TMS) rechts: Interner Fehler
-800FC7	Treiber-Modul Scheinwerfer (TMS) links: Interner Fehler
-800FC8	LM_LIN Busfehler TMS links
-800FC9	LM_LIN Busfehler TMS rechts
-800FCA	LWR-Potenziometer: Werte unplausibel
-800FCB	Scheinwerfer (TMS) links defekt
-800FCD	Ausgang Treiber-Modul Scheinwerfer (TMS) links hat Kurzschluss
-800FCE	Scheinwerfer (TMS) rechts defekt
-800FCF	Ausgang Treiber-Modul Scheinwerfer (TMS) rechts hat Kurzschluss
-800FD0	Design-/Seitenmarkierungsleuchte links defekt
-800FD1	Design-/Seitenmarkierungsleuchte links hat Kurzschluss
-800FD2	Design-/Seitenmarkierungsleuchte rechts defekt
-800FD3	Design-/Seitenmarkierungsleuchte rechts hat Kurzschluss
-800FD6	LED-Hauptlicht-Modul (LHM2) links: Unplausibler Zustand Abblendlichtfunktion
-800FD7	LED-Hauptlicht-Modul (LHM2) rechts: Unplausibler Zustand Abblendlichtfunktion
-800FD8	Treibermodul Scheinwerfer (TMS3) links: Unplausibles Verhalten Blinkfunktion
-800FD9	Treibermodul Scheinwerfer (TMS3) rechts: Unplausibles Verhalten Blinkfunktion
-800FDA	Night Vision Personen meldet Fehler
-800FDB	iBrake meldet Fehler
-800FDC	TLC meldet Fehler
-800FE0	Parklichtabschaltung 12h
-800FE1	Standlichtabschaltung 12h
-800FE2	Lichtnotlauf mit Klemme 15 aktiv
-800FE3	Lichtnotlauf mit Geschwindigkeit aktiv
-800FF0	SMO Uberspannung, Unterspannung oder Stromverbrauch zu hoch
-800FF1	SMO Fehler Sensorelektrode oben
-800FF2	SMO Fehler Sensorelektrode unten
-800FF3	SMO Peripheriefehler 3
-800FF4	SMO Interner Fehler
-800FF5	SMO Stoerschutz dauerhaft aktiv
-800FF6	SMO Stoerschutz temporaer aktiv
-800FF7	SMO Spielschutz bis zum naechsten Motorstart war aktiv
-800FF8	SMO Spielschutz temporar aktiv
-800FF9	SMO: Parametrierung fehlerhaft
-E5845F	Body-CAN: Physikalischer Busfehler
-E58468	Body-CAN: Hardwarefehler, Protokollfehler oder Bus-OFF
-E58500	Telegramm Status DSC Timeout ST_STAB_DSC(371/173h)
-E58501	Telegramm Bedienung Lenkstock Timeout BEDIENUNG_LENKSTOCK(494/1EEh)
-E58502	Telegramm Hohenstand Fahrzeug gefiltert Timeout HGLV_VEH_FILT (228/E4h)
-E58503	Telegramm Bedienung Lenksaulenverstellung Timeout BEDIENUNG_LENKSAEULE(490/1EA)
-E58504	Telegramm Steuerung Elektrochrom Abblenden Timeout CTR_EC_ABBLENDEN(646/286h)
-E58505	Telegramm Steuerung Fernlicht-Assistent Timeout CTR_MAB_ASST (658 / 292h)
-E58506	Telegramm Status-AHM Timeout STAT_ANHAENGER(740/2E4h)
-E58507	Ungultiges CAN-Signal Geschwindigkeit_Fahrzeug_Schwerpunkt (V_VEH_COG)
-E58508	Telegramm Status Fahrlicht Timeout STAT_FAHRLICHT(788/314h)
-E58509	Telegramm Geschwindigkeit Timeout V_VEH(417/1A1h)
-E5850A	Telegramm Gierrate Timeout VYAW_VEH(415/19Fh)
-E5850B	Telegramm Klemmenstatus Timeout KLEMMEN(303/12Fh)
-E5850C	Ungultige Telegramm Status Fahrlicht STAT_FAHRLICHT(788/314)
-E5850D	Ungultige Telegram Klemmen KLEMMEN(303/12F)
-E5850E	Telegramm Crash Timeout CRASH (510 / 1FEh)
-E5850F	Ungultige Telegramm Daten Antriebsstrang 2 DT_PT_2(1017/3F9h)
-E58510	Telegramm Daten Antriebsstrang 2 Timeout DT_PT_2(1017/3F9h)
-E58511	Telegramm Powermanagement Verbrauchersteuerung Timeout POWERMGMT_CTR_COS(947 / 3B3h)
-E58512	Telegramm Lenkwinkel Vorderachse Effektiv Timeout STEA_FTAX_EFFV(770/302h)
-E58513	Ungultiges CAN-Signal Lenkwinkel_Vorderachse_effektiv (STEA_FTAX_EFFV)
-E58514	Ungultiges CAN-Signal Giergeschwindigkeit_Fahrzeug (VYAW_VEH)
-E58515	Ungultige CAN-Signale Hohenstand_Fahrzeug_gefiltert vorn / hinten (HGLV_VEH_FILT_RLH, HGLV_VEH_FILT_RRH, HGLV_VEH_FILT_FLH, HGLV_VEH_FILT_FRH)
-E58516	Precrash CRC Fehler
-E58517	Telegramm Precrash Timeout
-E58518	Telegramm Objektdaten stufenloser Fernlicht-Assistent Timeout (149/95h)
-E58520	LED-Hauptlicht-Modul (LHM2) links: Timeout Statusbotschaft ST_LP_EX_FE_2_LH (1FBh)
-E58521	LED-Hauptlicht-Modul (LHM2) rechts: Timeout Statusbotschaft ST_LP_EX_FE_2_RH (1FDh)
-E58522	Treibermodul Scheinwerfer (TMS3) links: Timeout Statusbotschaft ST_LP_EX_FE_1_LH (1E0h)
-E58523	Treibermodul Scheinwerfer (TMS3) rechts: Timeout Statusbotschaft ST_LP_EX_FE_1_RH (1E0h)
-E58524	Telegramm Status NiVI Timeout STA_NIVI(545/21Eh)
-E58526	Telegramm Anzeige_LDM_2 Timeout DISP_LDM_2(827/33Bh)
-E58528	Telegramm Status Spurverlassenswarnsystem Timeout ST_TLC(807/327h)
-E58530	Ungultige Signale LED-Hauptlicht-Modul (LHM2) links: Statusbotschaft ST_LP_EX_FE_2_LH (1FBh)
-E58531	Ungultige Signale LED-Hauptlicht-Modul (LHM2) rechts Statusbotschaft ST_LP_EX_FE_2_RH (1FDh)
-E58532	Ungultige Signale Treibermodul Scheinwerfer (TMS3) links: Statusbotschaft ST_LP_EX_FE_1_LH (1E0h)
-E58533	Ungultige Signale Treibermodul Scheinwerfer (TMS3) rechts: Statusbotschaft ST_LP_EX_FE_1_RH (1E6h)
-E58534	Telegramm Anzeige_Fahrerasistenzsystem Timeout DISP_DRASY(796/31Ch)
+030000	FH FA, opening relay, missing output voltage: relay stuck or fuse defective or short circuit to ground
+030001	FH FA, closing relay, no output voltage: relay stuck or fuse defective or short circuit to ground
+030002	FH FA, opening relay: short circuit to Ubatt or relay stuck
+030003	FH FA, closing relay: short circuit to Ubatt or relay stuck
+030005	FH FA, Hall element A: Hall element defective or open circuit
+030006	FH FA, Hall element B: Hall element defective or open circuit
+030007	FH FA, Hall elements A and B: motor unit defective or open circuit
+03000A	FH FA: Hall element A: short circuit to ground
+03000B	FH FA, Hall element B: short circuit to ground
+03000E	FH FA, Hall element A: open circuit
+03000F	FH FA, Hall element B: open circuit
+030010	FH FA, Hall elements show wrong direction of rotation: polarity reversal of plug or wiring harness
+030011	FH FA, movement of wrong motor: polarity reversal of plug or wiring harness
+030012	FH FA: activation timeout, no block detection
+030014	FH FA: zero position overrun, loss of normalization
+030015	FH FA: invalid characteristic curve, no normalization present
+030016	FH FA: no motor start due to overtemperature
+030017	FH FA: motor run interrupted due to overtemperature
+030018	FH FA: no motor start due to overvoltage
+030019	FH FA: coding data invalid
+03001C	FH FA: no initialization due to invalid boundary conditions
+03001D	FH FA: Hall supply shutdown due to overvoltage
+03001E	FH FA: missing input voltage at relay: fuse defective or short circuit to ground
+030080	FH BF, opening relay, missing output voltage: relay stuck or fuse defective or short circuit to ground
+030081	FH BF, closing relay, no output voltage: relay stuck or fuse defective or short circuit to ground
+030082	FH BF, opening relay: short circuit to Ubatt or relay stuck
+030083	FH BF, closing relay: short circuit to Ubatt or relay stuck
+030085	FH BF, Hall element A: Hall element defective or open circuit
+030086	FH BF, Hall element B: Hall element defective or open circuit
+030087	FH BF, Hall elements A and B: motor unit defective or open circuit
+03008A	FH BF: Hall element A: short circuit to ground
+03008B	FH BF, Hall element B: short circuit to ground
+03008E	FH BF, Hall element A: open circuit
+03008F	FH BF, Hall element B: open circuit
+030090	FH BF, Hall elements show wrong direction of rotation: polarity reversal of plug or wiring harness
+030091	FH BF, movement of wrong motor: polarity reversal of plug or wiring harness
+030092	FH BF: activation timeout, no block detection
+030094	FH BF: zero position overrun, loss of normalization
+030095	FH BF: invalid characteristic curve, no normalization present
+030096	FH BF: no motor start due to overtemperature
+030097	FH BF: motor run interrupted due to overtemperature
+030098	FH BF: no motor start due to overvoltage
+030099	FH BF: coding data invalid
+03009C	FH BF: no initialization due to invalid boundary conditions
+03009D	FH BF: Hall supply shutdown due to overvoltage
+03009E	FH BF: missing input voltage at relay: fuse defective or short circuit to ground
+800E81	Internal control unit error software
+800E82	Inconsistency: software version and coding index
+800E83	Coding data: module not coded
+800E84	Coding data: transaction aborted
+800E85	Coding data: signature error
+800E86	Coding data: check stamp does not match vehicle identification number
+800E87	Coding data: abort due to invalid data
+800E88	Inconsistency: HW coding and SW coding implausible @@
+800E89	Energy diagnosis
+800E8B	Terminal 30A connection faulty
+800E8C	Terminal 30B connection faulty
+800E8D	Terminal 30A window lifter failed
+800E8E	Terminal 30B window lifter failed
+800E8F	Supply ELSV failed
+800E90	Backed-up supply MSA failed
+800E91	Communication to coprocessor faulty
+800E92	Battery deep discharge protection: side light shutdown
+800E93	Battery deep discharge protection: parking light shutdown
+800E96	Power management: consumer shutdown exterior mirror heating
+800E9A	Control unit error hardware, overtemperature SCLS 1
+800E9B	Control unit error hardware, overtemperature SCLS 2
+800E9C	Control unit error hardware, overtemperature SCLS 3
+800E9D	Control unit error hardware, overtemperature SCLS 4
+800E9E	Communication to SCLS faulty
+800E9F	SCLS lamp diagnosis restricted
+800EA0	Terminal 15 missing
+800EA1	Brake light switch delivers implausible signal values
+800EA3	Door switch cluster control panel (SZT): button stuck or button signal is invalid
+800EA4	Door switch cluster control panel (SZT): button stuck
+800EA5	Door switch cluster control panel (SZT): button signal is invalid
+800EAB	WBL: loose contact hazard warning button
+800EAC	Hazard warning switch stuck
+800EAD	Reverse gear switch defective
+800EB0	Button interior light front stuck or has short circuit to ground
+800EB1	Button interior light rear stuck or has short circuit to ground
+800EB2	Button fog light or rear fog light stuck
+800EB3	Button interior light front loose contact
+800EB6	Light control panel (BEL): rotary switch defective
+800EBC	Door switch cluster control panel (SZT): internal electronics error
+800EBD	Wrong variant door switch cluster (SZT)
+800EBF	Rotary latch 1 has short circuit to B+ or open circuit
+800EC0	Rotary latch 1 has short circuit to ground
+800EC1	Rotary latch (driver's door): multiple wake-up
+800EC2	Rotary latch 1 stuck
+800EC3	Rotary latch 1 implausible signal
+800EC4	Rotary latch 2 has short circuit to B+ or open circuit
+800EC5	Rotary latch 2 has short circuit to ground
+800EC7	Rotary latch 2 stuck
+800EC8	Rotary latch 2 implausible signal
+800ECA	Door contact FAT has short circuit to ground
+800ECB	Door contact FAT line break short circuit to Ub
+800ECC	Door contact FAT implausible signal
+800ECD	Contact driver door: multiple wake-up
+800ECE	Door contact BFT has short circuit to ground
+800ECF	Door contact BFT line break short circuit to Ub
+800ED0	Door contact BFT implausible signal
+800ED1	Contact passenger door: multiple wake-up
+800ED2	Door contact FAT_H has short circuit to ground
+800ED3	Door contact FAT_H line break short circuit to Ub
+800ED4	Door contact FAT_H implausible signal
+800ED5	Contact driver door rear: multiple wake-up
+800ED6	Door contact BFT_H has short circuit to ground
+800ED7	Door contact BFT_H line break or short circuit to Ub
+800ED8	Door contact BFT_H implausible signal
+800ED9	Contact passenger door rear: multiple wake-up
+800EDB	Signal redundant FAS line open load
+800EDC	Signal redundant FAS line short circuit
+800EE0	Driver assistance systems control panel (BEFAS) switch stuck
+800EE5	Driver assistance systems control panel (BEFAS) (LIN): function lighting iBrake defective
+800EE6	Driver assistance systems control panel (BEFAS) (LIN): function lighting lane change assistant defective
+800EE7	Wrong variant of driver assistance systems operating unit (BEFAS),
+800EF0	Seat memory control panel driver: switch stuck
+800EF4	Seat memory control panel passenger: switch stuck
+800EF8	Seat memory control panel driver: internal electronics error
+800EFA	Seat memory control panel passenger: internal electronics error
+800EFC	Wrong variant of seat memory additional functions operating unit driver
+800EFD	Wrong variant of seat memory additional functions operating unit passenger
+800F00	Headlight range control (LWR): coil break at one or both stepper motors
+800F01	LWR overvoltage
+800F02	LWR undervoltage
+800F03	LWR driver error
+800F04	Headlight range control (LWR): short circuit at one or both stepper motors
+800F05	LWR ambient error or overtemperature
+800F0A	Brake light 2 left defective
+800F0B	Brake light 2 right defective
+800F0C	Output brake light 2 left has short circuit
+800F0D	Output brake light 2 right has short circuit
+800F11	LED main light module (LHM) left: control unit internal error
+800F12	LED main light module (LHM) right: control unit internal error
+800F13	LED main light module (LHM) left: low beam LED defective
+800F14	LED main light module (LHM) right: low beam LED defective
+800F15	LED main light module (LHM) left: high beam LED defective
+800F16	LED main light module (LHM) right: high beam LED defective
+800F17	LED main light module (LHM) left: error in hardware coding of LED binning
+800F18	LED main light module (LHM) right: error in hardware coding of LED binning
+800F19	LED main light module (LHM) left: thermal management communication error
+800F1A	LED main light module (LHM) right: thermal management communication error
+800F1B	LED main light module (LHM) left: overtemperature headlight left
+800F1C	LED main light module (LHM) right: overtemperature headlight right
+800F1D	LED main light module (LHM) left: fan 1 defective
+800F1E	LED main light module (LHM) right: fan 1 defective
+800F1F	LED main light module (LHM) left: fan 2 defective
+800F20	LED main light module (LHM) right: fan 2 defective
+800F21	LED main light module (LHM) left: temperature sensor defective
+800F22	LED main light module (LHM) right: temperature sensor defective
+800F23	LED main light module (LHM) left: undervoltage LHM left
+800F24	LED main light module (LHM) right: undervoltage LHM right
+800F25	LED main light module (LHM) left: error terminal 30b at LHM left
+800F26	LED main light module (LHM) right: error terminal 30b at LHM right
+800F28	High beam left defective
+800F29	High beam right defective
+800F2A	Output high beam left has short circuit
+800F2B	Output high beam right has short circuit
+800F2E	Low beam left defective or re-ignition for Bi-Xenon failed
+800F2F	Low beam right defective or re-ignition for Bi-Xenon failed
+800F30	Output low beam left has short circuit
+800F31	Output low beam right has short circuit
+800F32	ONE or more outputs have exceeded the number of permissible short circuit cycles ( codable )
+800F34	Side light left defective
+800F35	Side light right defective
+800F36	Output side light left has short circuit
+800F37	Output side light right has short circuit
+800F3A	Front fog light left defective
+800F3B	Front fog light right defective
+800F3C	Output front fog light left has short circuit
+800F3D	Output front fog light right has short circuit
+800F40	Turn signal front left defective
+800F41	Turn signal front right defective
+800F42	Output turn signal front left has short circuit
+800F43	Output turn signal front right has short circuit
+800F44	Output turn signal additional left has short circuit
+800F45	Output turn signal additional right has short circuit
+800F46	Turn signal rear left defective
+800F47	Turn signal rear right defective
+800F48	Output turn signal rear/ additional left has short circuit
+800F49	Output turn signal rear/ additional right has short circuit
+800F4A	Turn signal 2 front left defective
+800F4B	Turn signal 2 front right defective
+800F4C	Output turn signal 2 front left has short circuit
+800F4D	Output turn signal 2 front right has short circuit
+800F50	Short circuit at Bi-Xenon flap
+800F56	Brake light left defective
+800F57	Brake light right defective
+800F58	Output brake light left has short circuit
+800F59	Output brake light right has short circuit
+800F5C	Brake light center defective
+800F5D	Output brake light center has short circuit
+800F5F	Tail light left inner defective
+800F60	Tail light right inner defective
+800F61	Output tail light left inner has short circuit
+800F62	Output tail light right inner has short circuit
+800F65	Tail light left outer defective
+800F66	Tail light right outer defective
+800F67	Output tail light left outer has short circuit
+800F68	Output tail light right outer has short circuit
+800F6B	License plate light defective
+800F6C	Output license plate light has short circuit
+800F6E	Output interior lighting front IB_IL has short circuit
+800F6F	Output interior lighting rear IB_IL_2 has short circuit
+800F70	Output Color Switch KL58g Amb1 has short circuit
+800F71	Output Color Switch KL58g Amb2 has short circuit
+800F72	Output terminal VA has short circuit
+800F74	Rear fog light left defective
+800F75	Rear fog light right defective
+800F76	Output rear fog light left has short circuit
+800F77	Output rear fog light right has short circuit
+800F7A	Reversing light left defective
+800F7B	Reversing light right defective
+800F7C	Output reversing light left has short circuit
+800F7D	Output reversing light right has short circuit
+800F80	BFD left defective
+800F81	BFD right defective
+800F82	Output BFD left has short circuit
+800F83	Output BFD right has short circuit
+800F86	Daytime running light / position light left defective
+800F87	Daytime running light / position light right defective
+800F88	Output daytime running light / side light left has short circuit
+800F89	Output daytime running light / side light right has short circuit
+800F8A	Daytime running light lock active
+800F8C	Cornering light left defective
+800F8D	Cornering light right defective
+800F8E	Output cornering light left has short circuit
+800F8F	Output cornering light right has short circuit
+800F92	Welcome Light repeat lockout active
+800F93	Follow-me-home lights repeat lockout active
+800F94	Output terminal 58g has short circuit
+800F96	Output door warning lights / entry lights short circuit
+800F98	Output apron lighting (OVT) has short circuit
+800F9A	Apron lighting (OVT) thermal protection has tripped
+800F9B	ELSV plausibility check wire break Hall sensor length
+800F9C	ELSV Hall sensor vertical adjustment short circuit to ground
+800F9D	ELSV open circuit length motor
+800F9F	ELSV plausibility check wire break Hall sensor tilt
+800FA0	ELSV Hall sensor horizontal adjustment short circuit to ground
+800FA1	ELSV open circuit tilt motor
+800FA3	ELSV relay contacts welded
+800FA5	ELSV maximum number of block runs exceeded
+800FA7	ELSV overvoltage
+800FA8	ELSV undervoltage
+800FA9	ELSV horizontal adjustment thermal protection has tripped
+800FAA	ELSV vertical adjustment thermal protection has tripped
+800FAB	ELSV low resistance between length motor supply lines
+800FAC	ELSV low resistance between tilt motor supply lines
+800FAE	Outside mirror left, drive: end stop not reached
+800FAF	Outside mirror right, drive: end stop not reached
+800FB0	Drive outside mirror left defective
+800FB1	Drive outside mirror right defective
+800FB2	Drive fold-in outside mirror left defective
+800FB3	Drive fold-in outside mirror right defective
+800FB4	Outside mirror left potentiometer defective
+800FB5	Outside mirror right potentiometer defective
+800FB6	Outside mirror heating or electrochromic left defective
+800FB7	Outside mirror heating or electrochromic right defective
+800FB8	Outside mirror overvoltage
+800FB9	Outside mirror undervoltage
+800FBA	Outside mirror heating left/right undervoltage
+800FBB	Outside mirror left/right overtemperature
+800FBC	Outside mirror fold-in repeat lock active
+800FBD	Outside mirror right: lane change warning reports defect in mirror
+800FBE	Outside mirror left, lane change warning (HC2): function not available
+800FBF	Outside mirror right, lane change warning (HC2): function not available
+800FC0	TMS left: headlight beam throw adjustment (LWR) error
+800FC1	TMS right: headlight beam throw adjustment (LWR) error
+800FC2	Headlight driver module (TMS) right: coding error or timeout
+800FC3	Headlight driver module (TMS) left: coding error or timeout
+800FC4	Headlight driver module (TMS) right: ambient error (over-/undervoltage, overtemperature
+800FC5	Headlight driver module (TMS) left: ambient error (over-/undervoltage, overtemperature
+800FC6	Headlight driver module (TMS) right: internal error
+800FC7	Headlight driver module (TMS) left: internal error
+800FC8	LM_LIN bus error TMS left
+800FC9	LM_LIN bus error TMS right
+800FCA	LWR potentiometer: values implausible
+800FCB	Headlight (TMS) left defective
+800FCD	Output headlight driver module (TMS) left has short circuit
+800FCE	Headlight (TMS) right defective
+800FCF	Output headlight driver module (TMS) right has short circuit
+800FD0	Design/side marker light left defective
+800FD1	Design/side marker light left has short circuit
+800FD2	Design/side marker light right defective
+800FD3	Design/side marker light right has short circuit
+800FD6	LED main light module (LHM2) left: implausible state of low beam function
+800FD7	LED main light module (LHM2) right: implausible state of low beam function
+800FD8	Headlight driver module (TMS3) left: implausible behavior of turn signal function
+800FD9	Headlight driver module (TMS3) right: implausible behavior of turn signal function
+800FDA	Night Vision pedestrian detection reports error
+800FDB	iBrake reports error
+800FDC	TLC reports error
+800FE0	Parking light switch-off 12h
+800FE1	Parking light switch-off 12h
+800FE2	Light emergency mode with terminal 15 active
+800FE3	Light emergency mode with speed active
+800FF0	SMO overvoltage, undervoltage or current consumption too high
+800FF1	SMO error sensor electrode top
+800FF2	SMO error sensor electrode bottom
+800FF3	SMO peripheral error 3
+800FF4	SMO internal error
+800FF5	SMO interference protection permanently active
+800FF6	SMO interference protection temporarily active
+800FF7	SMO play protection was active until next engine start
+800FF8	SMO play protection temporarily active
+800FF9	SMO: parameterization faulty
+E5845F	Body-CAN: physical bus error
+E58468	Body-CAN: hardware error, protocol error or bus OFF
+E58500	Telegram status DSC timeout ST_STAB_DSC(371/173h)
+E58501	Telegram steering column stalk operation timeout BEDIENUNG_LENKSTOCK(494/1EEh)
+E58502	Telegram vehicle ride height filtered timeout HGLV_VEH_FILT (228/E4h)
+E58503	Telegram steering column adjustment operation timeout BEDIENUNG_LENKSAEULE(490/1EA)
+E58504	Telegram control electrochromic dimming timeout CTR_EC_ABBLENDEN(646/286h)
+E58505	Telegram control high beam assistant timeout CTR_MAB_ASST (658 / 292h)
+E58506	Telegram status AHM timeout STAT_ANHAENGER(740/2E4h)
+E58507	Invalid CAN signal Geschwindigkeit_Fahrzeug_Schwerpunkt (V_VEH_COG)
+E58508	Telegram status driving light timeout STAT_FAHRLICHT(788/314h)
+E58509	Telegram speed timeout V_VEH(417/1A1h)
+E5850A	Telegram yaw rate timeout VYAW_VEH(415/19Fh)
+E5850B	Telegram terminal status timeout KLEMMEN(303/12Fh)
+E5850C	Invalid telegram status driving light STAT_FAHRLICHT(788/314)
+E5850D	Invalid telegram terminals KLEMMEN(303/12F)
+E5850E	Telegram crash timeout CRASH (510 / 1FEh)
+E5850F	Invalid telegram data drivetrain 2 DT_PT_2(1017/3F9h)
+E58510	Telegram data drivetrain 2 timeout DT_PT_2(1017/3F9h)
+E58511	Telegram power management consumer control timeout POWERMGMT_CTR_COS(947 / 3B3h)
+E58512	Telegram steering angle front axle effective timeout STEA_FTAX_EFFV(770/302h)
+E58513	Invalid CAN signal Lenkwinkel_Vorderachse_effektiv (STEA_FTAX_EFFV)
+E58514	Invalid CAN signal Giergeschwindigkeit_Fahrzeug (VYAW_VEH)
+E58515	Invalid CAN signals Hohenstand_Fahrzeug_gefiltert front / rear (HGLV_VEH_FILT_RLH, HGLV_VEH_FILT_RRH, HGLV_VEH_FILT_FLH, HGLV_VEH_FILT_FRH)
+E58516	Precrash CRC error
+E58517	Telegram precrash timeout
+E58518	Telegram object data variable high beam assistant timeout (149/95h)
+E58520	LED main light module (LHM2) left: timeout status message ST_LP_EX_FE_2_LH (1FBh)
+E58521	LED main light module (LHM2) right: timeout status message ST_LP_EX_FE_2_RH (1FDh)
+E58522	Headlight driver module (TMS3) left: timeout status message ST_LP_EX_FE_1_LH (1E0h)
+E58523	Headlight driver module (TMS3) right: timeout status message ST_LP_EX_FE_1_RH (1E0h)
+E58524	Telegram status NiVI timeout STA_NIVI(545/21Eh)
+E58526	Telegram Anzeige_LDM_2 timeout DISP_LDM_2(827/33Bh)
+E58528	Telegram status lane departure warning system timeout ST_TLC(807/327h)
+E58530	Invalid signals LED main light module (LHM2) left: status message ST_LP_EX_FE_2_LH (1FBh)
+E58531	Invalid signals LED main light module (LHM2) right status message ST_LP_EX_FE_2_RH (1FDh)
+E58532	Invalid signals headlight driver module (TMS3) left: status message ST_LP_EX_FE_1_LH (1E0h)
+E58533	Invalid signals headlight driver module (TMS3) right: status message ST_LP_EX_FE_1_RH (1E6h)
+E58534	Telegram Anzeige_Fahrerasistenzsystem timeout DISP_DRASY(796/31Ch)
 E58BFF	DM_TEST_COM
-E58C3D	Aussenspiegel ( ASP): Nicht erwarteter LIN Slave
-E58C3E	K_LIN_1 Bus Error Aussenspiegel links
-E58C3F	K_LIN_1 Bus Error Aussenspiegel rechts
-E58C42	K_LIN_1 Bus Error Bedieneinheit Schaltzentrum Tur ( SZT )
-E58C43	K_LIN_1 Bus Error Bedieneinheit Sitzmemory Beifahrer
-E58C44	K_LIN_1 Bus Error Bedieneinheit Sitzmemory Fahrer
-E58C4A	Bedienteil Sitzmemoryzusatzfunktionen Fahrer: Nicht erwarteter LIN Slave
-E58C4B	Bedienteil Sitzmemoryzusatzfunktionen Fahrer: Nicht erwarteter LIN Slave
-E58D5D	Bedieneinheit Fahrerassitenzsysteme (BEFAS): Nicht erwarteter LIN Slave
-E58D5E	K_LIN_8 Bus Error Bedieneinheit Licht (BEL)
-E58D5F	K_LIN_8 Bus Error Bedieneinheit Fahrerasistentsysteme (BE_FAS)
-E58D60	K_LIN_8 Bus Anzahl unberechtigtes Aufstarten uberschritten
+E58C3D	Outside mirror ( ASP): unexpected LIN slave
+E58C3E	K_LIN_1 Bus Error outside mirror left
+E58C3F	K_LIN_1 Bus Error outside mirror right
+E58C42	K_LIN_1 Bus Error operating unit door switch cluster ( SZT )
+E58C43	K_LIN_1 Bus Error operating unit seat memory passenger
+E58C44	K_LIN_1 Bus Error operating unit seat memory driver
+E58C4A	Seat memory additional functions control panel driver: unexpected LIN slave
+E58C4B	Seat memory additional functions control panel driver: unexpected LIN slave
+E58D5D	Driver assistance systems control panel (BEFAS): unexpected LIN slave
+E58D5E	K_LIN_8 Bus Error operating unit light (BEL)
+E58D5F	K_LIN_8 Bus Error operating unit driver assistance systems (BE_FAS)
+E58D60	K_LIN_8 bus number of unauthorized start-ups exceeded
 E58D62	K_LIN_8 Bus Error Smart-Opener(SMO)
-E58D63	Smart-Opener (SMO): Nicht erwarteter LIN Slave
-E58E7E	Timeout LIN-Statusbotschaft LED-Hauptlicht-Modul (LHM) links
-E58E7F	Timeout LIN-Statusbotschaft LED-Hauptlicht-Modul (LHM) rechts
-FFFFFF	unbekannter Fehlerort
+E58D63	Smart opener (SMO): unexpected LIN slave
+E58E7E	Timeout LIN status message LED main light module (LHM) left
+E58E7F	Timeout LIN status message LED main light module (LHM) right
+FFFFFF	unknown fault location

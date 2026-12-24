@@ -1,781 +1,781 @@
-000000	000000 FehlerOrt nicht bedatet
-021200	0x021200 Transportmodus: aktiv
-100001	0x100001 Drosselklappe, Funktion: klemmt kurzzeitig
-100101	0x100101 Drosselklappe, Funktion: klemmt dauerhaft
-100201	0x100201 Drosselklappe, schwergangig: zu langsam
-100304	0x100304 DME, interner Fehler, Ansteuerung Drosselklappe: Fehlfunktion
-100A04	0x100A04 Drosselklappe, Drosselklappenpotenziometer 1 und 2: Doppelfehler
-100C08	0x100C08 Drosselklappe, Drosselklappenpotenziometer 1: Signal unplausibel zur Luftmasse
-100E08	0x100E08 Drosselklappe, Drosselklappenpotenziometer 2: Signal unplausibel zur Luftmasse
-101001	0x101001 Drosselklappe, Drosselklappenpotenziometer 1: Kurzschluss nach Plus oder Leitungsunterbrechung
-101002	0x101002 Drosselklappe: Drosselklappenpotenziometer 1, Kurzschluss nach Masse
-101201	0x101201 Drosselklappe: Drosselklappenpotenziometer 2, Kurzschluss nach Plus
-101202	0x101202 Drosselklappe, Drosselklappenpotenziometer 2: Kurzschluss nach Masse oder Leitungsunterbrechung
-101401	0x101401 Drosselklappe, Adaption: Randbedingungen nicht erfullt
-101402	0x101402 Drosselklappe: Notluftposition nicht adaptiert
-101404	0x101404 Drosselklappe: Federtest und Prufung Notluftposition nicht durchgefuhrt
-101408	0x101408 Drosselklappe: Erstadaption, unterer Anschlag nicht gelernt
-101901	0x101901 Drosselklappe, Startprufung: Federtest
-101902	0x101902 Drosselklappe, Startprufung: Prufung Notluftposition
-101A01	0x101A01 Drosselklappe, kontinuierliche Adaption: unterer Anschlag nicht adaptiert
-101C08	0x101C08 Drosselklappe, Drosselklappenpotenziometer, Plausibilitat: Gleichlauffehler zwischen Potentiometer 1 und 2
-102001	0x102001 Luftmasse, Plausibilitat: Luftmasse zu hoch
-102002	0x102002 Luftmasse, Plausibilitat: Luftmasse zu niedrig
-102201	0x102201 Luftmassenmesser: Sammelfehler
-102204	0x102204 Luftmassenmesser, Signal: elektrischer Fehler
-102801	0x102801 Luftmassenmesser, Messbereich: Signal ausserhalb gultigem Bereich
-102A01	0x102A01 Luftmassenmesser, Signal: elektrischer Fehler
-102A02	0x102A02 Luftmassenmesser, Signal: ausserhalb gultigem Bereich
-103001	0x103001 Fahrpedalmodul, Pedalwertgeber 1: Kurzschluss nach Plus
-103002	0x103002 Fahrpedalmodul, Pedalwertgeber 1: Kurzschluss nach Masse oder Leitungsunterbrechung
-103004	0x103004 Fahrpedalmodul, Pedalwertgeber 1: Arbeitsbereich, Spannung zu hoch
-103008	0x103008 Fahrpedalmodul, Pedalwertgeber 1: Arbeitsbereich, Spannung zu niedrig
-103101	0x103101 Fahrpedalmodul, Pedalwertgeber 2: Kurzschluss nach Plus
-103102	0x103102 Fahrpedalmodul, Pedalwertgeber 2: Kurzschluss nach Masse oder Leitungsunterbrechung
-103104	0x103104 Fahrpedalmodul, Pedalwertgeber 2: Arbeitsbereich, Spannung zu hoch
-103108	0x103108 Fahrpedalmodul, Pedalwertgeber 2: Arbeitsbereich, Spannung zu niedrig
-103208	0x103208 Fahrpedalmodul, Pedalwertgeber: Doppelfehler
-103308	0x103308 Fahrpedalmodul, Pedalwertgeber, Plausibilitat: Gleichlauffehler zwischen Pedalwertgeber 1 und Pedalwertgeber 2
-104101	0x104101 Drosselklappenwinkel - Differenzdruck Saugrohr, Vergleich: Druck zu hoch
-104102	0x104102 Drosselklappenwinkel - Differenzdruck Saugrohr, Vergleich: Druck zu niedrig
-104208	0x104208 Differenzdrucksensor, Saugrohr, Plausibilitat, Nachlauf: Druck unplausibel
-104701	0x104701 Differenzdrucksensor, Saugrohr: Kurzschluss nach Plus oder Leitungsunterbrechung
-104702	0x104702 Differenzdrucksensor, Saugrohr, elektrisch: Kurzschluss nach Masse
-105001	0x105001 Umgebungsdrucksensor: Kurzschluss nach Plus oder Leitungsunterbrechung
-105002	0x105002 Umgebungsdrucksensor: Kurzschluss nach Masse
-105101	0x105101 Umgebungsdrucksensor, Plausibilitat: Maximaldruck unplausibel
-105102	0x105102 Umgebungsdrucksensor, Plausibilitat: Minimaldruck unplausibel
-106001	0x106001 Variable Sauganlage, Stellmotor: Ansteuerung, Kurzschluss nach Plus
-106002	0x106002 Variable Sauganlage, Stellmotor: Ansteuerung, Kurzschluss nach Masse
-106004	0x106004 Variable Sauganlage, Stellmotor: Ansteuerung, Leitungsunterbrechung
-106101	0x106101 Variable Sauganlage, Stellmotor 2: Ansteuerung, Kurzschluss nach Plus
-106102	0x106102 Variable Sauganlage, Stellmotor 2: Ansteuerung, Kurzschluss nach Masse
-106104	0x106104 Variable Sauganlage, Stellmotor 2: Ansteuerung, Leitungsunterbrechung
-106201	0x106201 Variable Sauganlage, Plausibilitat: DISA 2 Schalter defekt
-106202	0x106202 Variable Sauganlage, Plausibilitat: DISA 1 Schalter defekt
-106308	0x106308 Variable Sauganlage, Eigendiagnose: mechanischer Fehler oder Stellmotor defekt
-106408	0x106408 Variable Sauganlage 2, Eigendiagnose: mechanischer Fehler oder Stellmotor defekt
-107101	0x107101 Drosselklappe, Adaptionswerte: fehlen, Neuadaption erforderlich
-107201	0x107201 Drosselklappe, Startprufung: Federtest
-107202	0x107202 Drosselklappe, Startprufung: Prufung Notluftposition
-107B01	0x107B01 DME, interner Fehler: Uberwachung Luftpfad, Signal unplausibel
-107B02	0x107B02 DME, interner Fehler: Uberwachung Luftpfad, Drosselklappenstellung unplausibel
-108001	0x108001 Ansauglufttemperatursensor, elektrisch: Kurzschluss nach Plus
-108002	0x108002 Ansauglufttemperatursensor, elektrisch: Kurzschluss nach Masse
-108201	0x108201 Ansauglufttemperatur: Plausibilitat, Temperatur zu hoch
-108202	0x108202 Ansauglufttemperatur: Plausibilitat, Temperatur zu niedrig
-108208	0x108208 Ansauglufttemperatur: Signal, festliegend
-109001	0x109001 Kuhlmitteltemperatursensor, elektrisch: Kurzschluss nach Plus oder Leitungsunterbrechung
-109002	0x109002 Kuhlmitteltemperatursensor, elektrisch: Kurzschluss nach Masse
-109108	0x109108 Kuhlmitteltemperatursensor, Plausibilitat: unplausibel bezuglich Lambdaregelung
-109208	0x109208 Kuhlmitteltemperatursensor, Plausibilitat: Signal hangt
-109308	0x109308 Kuhlmitteltemperatursensor, Plausibilitat: Signalanderung zu schnell
-109408	0x109408 Kuhlmitteltemperatursensor, Plausibilitat: Signal hangt im oberen Messbereich
-10B008	0x10B008 Aussentemperatursensor, Plausibilitat: Signal unplausibel
-10B101	0x10B101 Aussentemperatursensor, elektrisch: Kurzschluss nach Plus oder Leitungsunterbrechung
-10B102	0x10B102 Aussentemperatursensor, elektrisch: Kurzschluss nach Masse
-10B104	0x10B104 Aussentemperatursensor, elektrisch: Signalfehler
-10E001	0x10E001 Zylinderindividuelle Gemischuberwachung uber Lambda, Zylinder 1: Gemisch zu mager
-10E002	0x10E002 Zylinderindividuelle Gemischuberwachung uber Lambda, Zylinder 1: Gemisch zu fett
-10E101	0x10E101 Zylinderindividuelle Gemischuberwachung uber Lambda, Zylinder 2: Gemisch zu mager
-10E102	0x10E102 Zylinderindividuelle Gemischuberwachung uber Lambda, Zylinder 2: Gemisch zu fett
-10E201	0x10E201 Zylinderindividuelle Gemischuberwachung uber Lambda, Zylinder 3: Gemisch zu mager
-10E202	0x10E202 Zylinderindividuelle Gemischuberwachung uber Lambda, Zylinder 3: Gemisch zu fett
-10E301	0x10E301 Zylinderindividuelle Gemischuberwachung uber Lambda, Zylinder 4: Gemisch zu mager
-10E302	0x10E302 Zylinderindividuelle Gemischuberwachung uber Lambda, Zylinder 4: Gemisch zu fett
-10E401	0x10E401 Zylinderindividuelle Gemischuberwachung uber Lambda, Zylinder 5: Gemisch zu mager
-10E402	0x10E402 Zylinderindividuelle Gemischuberwachung uber Lambda, Zylinder 5: Gemisch zu fett
-10E501	0x10E501 Zylinderindividuelle Gemischuberwachung uber Lambda, Zylinder 6: Gemisch zu mager
-10E502	0x10E502 Zylinderindividuelle Gemischuberwachung uber Lambda, Zylinder 6: Gemisch zu fett
-10F101	0x10F101 Zylindergleichstellung uber Lambda, Zylinder 1: Zylinderselektive Lambdaregelung, untere Grenze erreicht
-10F102	0x10F102 Zylindergleichstellung uber Lambda, Zylinder 1: Zylinderselektive Lambdaregelung, obere Grenze erreicht
-10F201	0x10F201 Zylindergleichstellung uber Lambda, Zylinder 2: Zylinderselektive Lambdaregelung, untere Grenze erreicht
-10F202	0x10F202 Zylindergleichstellung uber Lambda, Zylinder 2: Zylinderselektive Lambdaregelung, obere Grenze erreicht
-10F301	0x10F301 Zylindergleichstellung uber Lambda, Zylinder 3: Zylinderselektive Lambdaregelung, untere Grenze erreicht
-10F302	0x10F302 Zylindergleichstellung uber Lambda, Zylinder 3: Zylinderselektive Lambdaregelung, obere Grenze erreicht
-10F401	0x10F401 Zylindergleichstellung uber Lambda, Zylinder 4: Zylinderselektive Lambdaregelung, untere Grenze erreicht
-10F402	0x10F402 Zylindergleichstellung uber Lambda, Zylinder 4: Zylinderselektive Lambdaregelung, obere Grenze erreicht
-10F501	0x10F501 Zylindergleichstellung uber Lambda, Zylinder 5: Zylinderselektive Lambdaregelung, untere Grenze erreicht
-10F502	0x10F502 Zylindergleichstellung uber Lambda, Zylinder 5: Zylinderselektive Lambdaregelung, obere Grenze erreicht
-10F601	0x10F601 Zylindergleichstellung uber Lambda, Zylinder 6: Zylinderselektive Lambdaregelung, untere Grenze erreicht
-10F602	0x10F602 Zylindergleichstellung uber Lambda, Zylinder 6: Zylinderselektive Lambdaregelung, obere Grenze erreicht
-110008	0x110008 Zylindereinspritzabschaltung: Tankfullstand zu gering
-111201	0x111201 Einspritzventil Zylinder 1, Ansteuerung: Kurzschluss nach Plus
-111202	0x111202 Einspritzventil Zylinder 1, Ansteuerung: Kurzschluss nach Masse
-111204	0x111204 Einspritzventil Zylinder 1, Ansteuerung: Leitungsunterbrechung
-111301	0x111301 Einspritzventil Zylinder 2, Ansteuerung: Kurzschluss nach Plus
-111302	0x111302 Einspritzventil Zylinder 2, Ansteuerung: Kurzschluss nach Masse
-111304	0x111304 Einspritzventil Zylinder 2, Ansteuerung: Leitungsunterbrechung
-111401	0x111401 Einspritzventil Zylinder 3, Ansteuerung: Kurzschluss nach Plus
-111402	0x111402 Einspritzventil Zylinder 3, Ansteuerung: Kurzschluss nach Masse
-111404	0x111404 Einspritzventil Zylinder 3, Ansteuerung: Leitungsunterbrechung
-111501	0x111501 Einspritzventil Zylinder 4, Ansteuerung: Kurzschluss nach Plus
-111502	0x111502 Einspritzventil Zylinder 4, Ansteuerung: Kurzschluss nach Masse
-111504	0x111504 Einspritzventil Zylinder 4, Ansteuerung: Leitungsunterbrechung
-111601	0x111601 Einspritzventil Zylinder 5, Ansteuerung: Kurzschluss nach Plus
-111602	0x111602 Einspritzventil Zylinder 5, Ansteuerung: Kurzschluss nach Masse
-111604	0x111604 Einspritzventil Zylinder 5, Ansteuerung: Leitungsunterbrechung
-111701	0x111701 Einspritzventil Zylinder 6, Ansteuerung: Kurzschluss nach Plus
-111702	0x111702 Einspritzventil Zylinder 6, Ansteuerung: Kurzschluss nach Masse
-111704	0x111704 Einspritzventil Zylinder 6, Ansteuerung: Leitungsunterbrechung
-118001	0x118001 Gemischregelung: Gemisch zu mager
-118002	0x118002 Gemischregelung: Gemisch zu fett
-118101	0x118101 Gemischregelung 2: Gemisch zu mager
-118102	0x118102 Gemischregelung 2: Gemisch zu fett
-118401	0x118401 Gemischregelung: Gemisch zu mager, grosse Abweichung
-118402	0x118402 Gemischregelung: Gemisch zu fett, grosse Abweichung
-118501	0x118501 Gemischregelung 2: Gemisch zu mager, grosse Abweichung
-118502	0x118502 Gemischregelung 2: Gemisch zu fett, grosse Abweichung
-118601	0x118601 Lambdasonde vor Katalysator, Gemischfeinregelung: Abgas nach Katalysator zu fett
-118602	0x118602 Lambdasonde vor Katalysator, Gemischfeinregelung: Abgas nach Katalysator zu mager
-118701	0x118701 Lambdasonde vor Katalysator 2, Gemischfeinregelung: Abgas nach Katalysator zu fett
-118702	0x118702 Lambdasonde vor Katalysator 2, Gemischfeinregelung: Abgas nach Katalysator zu mager
-118801	0x118801 Lambdasonde nach Katalysator, Gemischfeinregelung: Abgas nach Katalysator zu fett
-118802	0x118802 Lambdasonde nach Katalysator, Gemischfeinregelung: Abgas nach Katalysator zu mager
-118901	0x118901 Lambdasonde nach Katalysator 2, Gemischfeinregelung: Abgas nach Katalysator zu fett
-118902	0x118902 Lambdasonde nach Katalysator 2, Gemischfeinregelung: Abgas nach Katalysator zu mager
-11B004	0x11B004 Kraftstoffpumpe, Funktion: Notabschaltung
-11B101	0x11B101 Elektrische Kraftstoffpumpe: Drehzahl zu hoch
-11B102	0x11B102 Elektrische Kraftstoffpumpe: Drehzahl zu niedrig
-11B104	0x11B104 Elektrische Kraftstoffpumpe: Notlauf
-11B108	0x11B108 Kraftstoffpumpe: Ubertemperatur
-128008	0x128008 Lambdasonden vor Katalysator, Montage: vertauscht
-128101	0x128101 Lambdasonde vor Katalysator, Systemprufung: Signal konstant mager
-128201	0x128201 Lambdasonde vor Katalysator 2, Systemprufung: Signal konstant mager
-128301	0x128301 Lambdasonde vor Katalysator, Systemprufung: Signal konstant fett
-128401	0x128401 Lambdasonde vor Katalysator 2, Systemprufung: Signal konstant fett
-128501	0x128501 Lambdasonde vor Katalysator, im Schub: Signal ausserhalb Grenzwert
-128601	0x128601 Lambdasonde vor Katalysator 2, im Schub: Signal ausserhalb Grenzwert
-128901	0x128901 Lambdasonde vor Katalysator, Dynamik: langsame Reaktion
-128902	0x128902 Lambdasonde vor Katalysator, Dynamik: langsame Reaktion
-128A01	0x128A01 Lambdasonde vor Katalysator 2, Dynamik: langsame Reaktion
-128A02	0x128A02 Lambdasonde vor Katalysator 2, Dynamik: langsame Reaktion
-128B01	0x128B01 Lambdasonde vor Katalysator: Falschluft erkannt
-128C01	0x128C01 Lambdasonde vor Katalysator 2: Falschluft erkannt
-128E01	0x128E01 Lambdasonde vor Katalysator, Leitungsfehler: Unterbrechung Nernstleitung
-128E02	0x128E02 Lambdasonde vor Katalysator, elektrisch: Unterbrechung virtuelle Masse oder Pumpstromleitung
-128E04	0x128E04 Lambdasonde vor Katalysator, elektrisch: Unterbrechung virtuelle Masse oder Pumpstromleitung
-128E08	0x128E08 Lambdasonde vor Katalysator, elektrisch: Unterbrechung Abgleichleitung
-128F01	0x128F01 Lambdasonde vor Katalysator 2, Leitungsfehler: Unterbrechung Nernstleitung
-128F02	0x128F02 Lambdasonde vor Katalysator 2, elektrisch: Unterbrechung virtuelle Masse oder Pumpstromleitung
-128F04	0x128F04 Lambdasonde vor Katalysator 2, elektrisch: Unterbrechung virtuelle Masse oder Pumpstromleitung
-128F08	0x128F08 Lambdasonde vor Katalysator 2, elektrisch: Unterbrechung Abgleichleitung
-129001	0x129001 Lambdasonde vor Katalysator, Signalleitungen: Kurzschluss nach Plus
-129002	0x129002 Lambdasonde vor Katalysator, Signalleitungen: Kurzschluss nach Masse
-129101	0x129101 Lambdasonde vor Katalysator 2, Signalleitungen: Kurzschluss nach Plus
-129102	0x129102 Lambdasonde vor Katalysator 2, Signalleitungen: Kurzschluss nach Masse
-129201	0x129201 DME, interner Fehler: Regler fur Lambdasonde vor Katalysator defekt
-129202	0x129202 DME, interner Fehler: Regler fur Lambdasonde vor Katalysator defekt
-129301	0x129301 DME, interner Fehler, Lambdasonde vor Katalysator 2: Initialisierungsfehler
-129302	0x129302 DME, interner Fehler, Lambdasonde vor Katalysator 2: Kommunikationsfehler
-12A008	0x12A008 Lambdasonden nach Katalysator, Montage: vertauscht
-12A101	0x12A101 Lambdasonde nach Katalysator, Systemprufung: Signal konstant fett
-12A102	0x12A102 Lambdasonde nach Katalysator, Systemprufung: Signal konstant Mager
-12A201	0x12A201 Lambdasonde nach Katalysator 2, Systemprufung: Signal konstant Fett
-12A202	0x12A202 Lambdasonde nach Katalysator 2, Systemprufung: Signal konstant Mager
-12A308	0x12A308 Lambdasonde nach Katalysator, Dynamik, von Fett nach Mager: langsame Reaktion
-12A408	0x12A408 Lambdasonde nach Katalysator 2, Dynamik, von Fett nach Mager: langsame Reaktion
-12A701	0x12A701 Lambdasonde nach Katalysator, Signal: Kurzschluss nach Plus
-12A801	0x12A801 Lambdasonde nach Katalysator 2, Signal: Kurzschluss nach Plus
-12A902	0x12A902 Lambdasonde nach Katalysator, Signal: Kurzschluss nach Masse
-12AA02	0x12AA02 Lambdasonde nach Katalysator 2, Signal: Kurzschluss nach Masse
-12AB04	0x12AB04 Lambdasonde nach Katalysator, Signal: Leitungsunterbrechung
-12AC04	0x12AC04 Lambdasonde nach Katalysator 2, Signal: Leitungsunterbrechung
-12AF08	0x12AF08 Lambdasonde nach Katalysator, von Fett nach Mager: verzogerte Reaktion
-12B008	0x12B008 Lambdasonde nach Katalysator 2, von Fett nach Mager: verzogerte Reaktion
-12B101	0x12B101 Lambdasondenbeheizung vor Katalysator, Ansteuerung: Kurzschluss nach Plus
-12B102	0x12B102 Lambdasondenbeheizung vor Katalysator, Ansteuerung: Kurzschluss nach Masse
-12B104	0x12B104 Lambdasondenbeheizung vor Katalysator, Ansteuerung: Leitungsunterbrechung
-12B201	0x12B201 Lambdasondenbeheizung vor Katalysator 2, Ansteuerung: Kurzschluss nach Plus
-12B202	0x12B202 Lambdasondenbeheizung vor Katalysator 2, Ansteuerung: Kurzschluss nach Masse
-12B204	0x12B204 Lambdasondenbeheizung vor Katalysator 2, Ansteuerung: Leitungsunterbrechung
-12B301	0x12B301 Lambdasondenbeheizung nach Katalysator, Ansteuerung: Kurzschluss nach Plus
-12B302	0x12B302 Lambdasondenbeheizung nach Katalysator, Ansteuerung: Kurzschluss nach Masse
-12B304	0x12B304 Lambdasondenbeheizung nach Katalysator, Ansteuerung: Leitungsunterbrechung
-12B401	0x12B401 Lambdasondenbeheizung nach Katalysator 2, Ansteuerung: Kurzschluss nach Plus
-12B402	0x12B402 Lambdasondenbeheizung nach Katalysator 2, Ansteuerung: Kurzschluss nach Masse
-12B404	0x12B404 Lambdasondenbeheizung nach Katalysator 2, Ansteuerung: Leitungsunterbrechung
-12B501	0x12B501 Lambdasondentemperaturmessung vor Katalysator: Betriebstemperatur nicht erreicht
-12B502	0x12B502 Lambdasondentemperaturmessung vor Katalysator: Betriebstemperatur im Warmlauf nicht erreicht
-12B504	0x12B504 Lambdasondentemperaturmessung vor Katalysator: Messung im Steuergerat fehlgeschlagen
-12B601	0x12B601 Lambdasondentemperaturmessung vor Katalysator 2: Betriebstemperatur nicht erreicht
-12B602	0x12B602 Lambdasondentemperaturmessung vor Katalysator 2: Betriebstemperatur im Warmlauf nicht erreicht
-12B604	0x12B604 Lambdasondentemperaturmessung vor Katalysator 2: Messung im Steuergerat fehlgeschlagen
-12B701	0x12B701 Lambdasondenbeheizung nach Katalysator, Funktion: Innenwiderstand zu hoch
-12B801	0x12B801 Lambdasondenbeheizung nach Katalysator 2, Funktion: Innenwiderstand zu hoch
-12BE08	0x12BE08 Lambdasonde nach Katalysator, Dynamik, von Mager nach Fett: langsame Reaktion
-12BF08	0x12BF08 Lambdasonde nach Katalysator 2, Dynamik, von Mager nach Fett: langsame Reaktion
-130001	0x130001 VANOS-Magnetventil Einlass, Ansteuerung: Kurzschluss nach Plus
-130002	0x130002 VANOS-Magnetventil Einlass, Ansteuerung: Kurzschluss nach Masse
-130004	0x130004 VANOS-Magnetventil Einlass, Ansteuerung: Leitungsunterbrechung
-130108	0x130108 VANOS, Einlass: Regelfehler, Position nicht erreicht
-130201	0x130201 VANOS-Magnetventil Auslass, Ansteuerung: Kurzschluss nach Plus
-130202	0x130202 VANOS-Magnetventil Auslass, Ansteuerung: Kurzschluss nach Masse
-130204	0x130204 VANOS-Magnetventil Auslass, Ansteuerung: Leitungsunterbrechung
-130308	0x130308 VANOS, Auslass: Regelfehler, Position nicht erreicht
-130801	0x130801 Einlassnockenwelle, Positionsuberwachung: Zahnsprung
-130901	0x130901 Auslassnockenwelle, Positionsuberwachung: Zahnsprung
-130C01	0x130C01 Kurbelwelle - Einlassnockenwelle, Referenz: Winkelunterschied ausserhalb Grenzwert
-130D01	0x130D01 Kurbelwelle - Auslassnockenwelle, Referenz: Winkelunterschied ausserhalb Grenzwert
-130E01	0x130E01 Kurbelwelle - Einlassnockenwelle, Synchronisation: Nockenwellensignal ausserhalb Grenzwert
-130F01	0x130F01 Kurbelwelle - Auslassnockenwelle, Synchronisation: Nockenwellensignal ausserhalb Grenzwert
-131401	0x131401 VANOS, Auslass, Kaltstart: nicht regelbar
-131408	0x131408 VANOS, Auslass, Kaltstart: nicht regelbar
-131501	0x131501 VANOS, Einlass, Kaltstart: nicht regelbar
-131508	0x131508 VANOS, Einlass, Kaltstart: nicht regelbar
-133108	0x133108 Valvetronic-Relais, Ansteuerung: elektrischer Fehler
-133201	0x133201 Valvetronic-Stellmotor, Ansteuerung: Kurzschluss nach Plus
-133202	0x133202 Valvetronic-Stellmotor, Ansteuerung: Kurzschluss nach Masse
-133204	0x133204 Valvetronic-Stellmotor, Ansteuerung: Kurzschluss der Motorleitungen
-133304	0x133304 DME, interner Fehler, Valvetronic: Bauteileschutz, Abschaltung System
-133401	0x133401 Valvetronic, thermischer Uberlastschutz: Abschaltung System
-133501	0x133501 Valvetronic-Stellmotor: Uberstrom erkannt
-133701	0x133701 Valvetronic, Verstellbereich: gelernter Bereich ausserhalb Toleranzen
-133702	0x133702 Valvetronic, Verstellbereich: unterer Anschlag nicht gelernt
-133704	0x133704 Valvetronic, Verstellbereich: keine Anschlage gelernt
-133801	0x133801 Valvetronic, Abgleichspannung: Minimum (L1) unterschritten
-133802	0x133802 Valvetronic, Abgleichspannung: Maximum (L1) uberschritten
-133804	0x133804 Valvetronic, Abgleichspannung: Minimum (L2) unterschritten
-133808	0x133808 Valvetronic, Abgleichspannung: Maximum (L2) uberschritten
-133901	0x133901 DME, interner Fehler, Valvetronic: Uberstrom erkannt
-133902	0x133902 DME, interner Fehler, Valvetronic: Unterspannung erkannt
-133A08	0x133A08 DME, interner Fehler, Valvetronic: Schreib-/Lesefehler im EEPROM
-133B04	0x133B04 Valvetronic System: keine Verstellung moglich
-133B08	0x133B08 Valvetronic System: keine Verstellung moglich
-133C01	0x133C01 Valvetronic, thermischer Uberlastschutz: Warnschwelle Strom uberschritten
-133C02	0x133C02 Valvetronic, thermischer Uberlastschutz: Warnschwelle Stellmotor uberschritten
-133C04	0x133C04 Valvetronic, thermischer Uberlastschutz: Warnschwelle Endstufe uberschritten
-133F01	0x133F01 Valvetronic, Adaption: oberer Anschlag nicht gelernt
-133F02	0x133F02 Valvetronic, Adaption: unterer Anschlag nicht gelernt
-134002	0x134002 Valvetronic, Exzenterwellensensor, Fuhrung: Fehlfunktion
-134101	0x134101 Valvetronic, Exzenterwellensensor, Fuhrung: Magnetrad fehlt
-134202	0x134202 Valvetronic, Exzenterwellensensor, Referenz: Fehlfunktion
-134301	0x134301 Valvetronic, Exzenterwellensensor, Referenz: Magnetrad fehlt
-134408	0x134408 Valvetronic, Exzenterwellensensoren: Sammelfehler
-134501	0x134501 DME, interner Fehler, Valvetronic: Transistortemperatur H1 unplausibel
-134502	0x134502 DME, interner Fehler, Valvetronic: Transistortemperatur H2 unplausibel
-134504	0x134504 DME, interner Fehler, Valvetronic: Transistortemperatur L1 unplausibel
-134508	0x134508 DME, interner Fehler, Valvetronic: Transistortemperatur L2 unplausibel
-134601	0x134601 Valvetronic, Exzenterwellensensoren, elektrisch: Kurzschluss nach Plus
-134602	0x134602 Valvetronic, Exzenterwellensensoren, elektrisch: Kurzschluss nach Masse
-134702	0x134702 Valvetronic, Leistungsbegrenzung: Valvetronic offnet nicht
-134704	0x134704 Valvetronic, Leistungsbegrenzung: Exzenterwinkel fahrt nicht auf Vollhubposition
-134808	0x134808 Valvetronic System: Mechanik schwergangig
-134908	0x134908 Valvetronic-Stellmotor: Leistungsverlust
-134A02	0x134A02 Valvetronic-Stellmotor: Uberlastung, Uberlast
-134B01	0x134B01 Valvetronic-Stellmotor, Spannungsversorgung: Uberspannung
-134B02	0x134B02 Valvetronic-Stellmotor, Versorgungsspannung: Kurzschluss nach Masse
-134C04	0x134C04 Valvetronic, Exzenterwellensensor, Fuhrung: Prufsumme falsch
-134D04	0x134D04 Valvetronic, Exzenterwellensensor, Referenz: Prufsumme falsch
-134E08	0x134E08 Exzenterwellensensor, Plausibilitat: Sensorsignale zueinander unplausibel
-138101	0x138101 Abgasklappe, Ansteuerung: Kurzschluss nach Plus
-138102	0x138102 Abgasklappe, Ansteuerung: Kurzschluss nach Masse
-138104	0x138104 Abgasklappe, Ansteuerung: Leitungsunterbrechung
-138201	0x138201 Kuhlerjalousie, oben, Versorgungsspannung, Eigendiagnose: Fehlfunktion
-138301	0x138301 Kuhlerjalousie, oben, Eigendiagnose: Ubertemperatur erkannt
-138401	0x138401 Kuhlerjalousie, oben, Eigendiagnose: elektrischer Fehler
-138501	0x138501 Kuhlerjalousie, oben: unterer Anschlag nicht erkannt
-138601	0x138601 Kuhlerjalousie, oben: oberer Anschlag nicht erkannt
-138701	0x138701 Kuhlerjalousie, oben: oberer Anschlag zu fruh erkannt
-138901	0x138901 Kuhlerjalousie, unten, Ansteuerung: Kurzschluss nach Plus
-138902	0x138902 Kuhlerjalousie, unten, Ansteuerung: Kurzschluss nach Masse
-138904	0x138904 Kuhlerjalousie, unten, Ansteuerung: Leitungsunterbrechung
-140001	0x140001 Verbrennungsaussetzer, mehrere Zylinder: Einspritzung wird abgeschaltet
-140002	0x140002 Verbrennungsaussetzer, mehrere Zylinder: abgasschadigend nach Startvorgang
-140004	0x140004 Verbrennungsaussetzer, mehrere Zylinder: abgasschadigend
-140008	0x140008 Verbrennungsaussetzer, mehrere Zylinder: Summenfehler
-140101	0x140101 Verbrennungsaussetzer, Zylinder 1: Einspritzung wird abgeschaltet
-140102	0x140102 Verbrennungsaussetzer, Zylinder 1: abgasschadigend nach Startvorgang
-140104	0x140104 Verbrennungsaussetzer, Zylinder 1: abgasschadigend
-140201	0x140201 Verbrennungsaussetzer, Zylinder 2: Einspritzung wird abgeschaltet
-140202	0x140202 Verbrennungsaussetzer, Zylinder 2: abgasschadigend nach Startvorgang
-140204	0x140204 Verbrennungsaussetzer, Zylinder 2: abgasschadigend
-140301	0x140301 Verbrennungsaussetzer, Zylinder 3: Einspritzung wird abgeschaltet
-140302	0x140302 Verbrennungsaussetzer, Zylinder 3: abgasschadigend nach Startvorgang
-140304	0x140304 Verbrennungsaussetzer, Zylinder 3: abgasschadigend
-140401	0x140401 Verbrennungsaussetzer, Zylinder 4: Einspritzung wird abgeschaltet
-140402	0x140402 Verbrennungsaussetzer, Zylinder 4: abgasschadigend nach Startvorgang
-140404	0x140404 Verbrennungsaussetzer, Zylinder 4: abgasschadigend
-140501	0x140501 Verbrennungsaussetzer, Zylinder 5: Einspritzung wird abgeschaltet
-140502	0x140502 Verbrennungsaussetzer, Zylinder 5: abgasschadigend nach Startvorgang
-140504	0x140504 Verbrennungsaussetzer, Zylinder 5: abgasschadigend
-140601	0x140601 Verbrennungsaussetzer, Zylinder 6: Einspritzung wird abgeschaltet
-140602	0x140602 Verbrennungsaussetzer, Zylinder 6: abgasschadigend nach Startvorgang
-140604	0x140604 Verbrennungsaussetzer, Zylinder 6: abgasschadigend
-142002	0x142002 Verbrennungsaussetzer: Tankfullstand zu gering
-143002	0x143002 Laufunruhemessung: Messfehler Kurbelwellensensor
-150102	0x150102 Zundung, Zylinder 1: Brenndauer zu kurz
-150202	0x150202 Zundung, Zylinder 2: Brenndauer zu kurz
-150302	0x150302 Zundung, Zylinder 3: Brenndauer zu kurz
-150402	0x150402 Zundung, Zylinder 4: Brenndauer zu kurz
-150502	0x150502 Zundung, Zylinder 5: Brenndauer zu kurz
-150602	0x150602 Zundung, Zylinder 6: Brenndauer zu kurz
-151001	0x151001 Zundwinkelverstellung im Leerlauf, Kaltstart: Zundwinkel zu fruh
-151101	0x151101 Zundwinkelverstellung in Teillast, Kaltstart: Zundwinkel zu fruh
-152004	0x152004 Zundkreis, Versorgungsspannung: Bankausfall oder Motorausfall
-152008	0x152008 Zundkreis, Versorgungsspannung: Bankausfall oder Motorausfall
-154001	0x154001 Zundspule Zylinder 1: Zundkreisuberwachung
-154101	0x154101 Zundspule Zylinder 2: Zundkreisuberwachung
-154201	0x154201 Zundspule Zylinder 3: Zundkreisuberwachung
-154301	0x154301 Zundspule Zylinder 4: Zundkreisuberwachung
-154401	0x154401 Zundspule Zylinder 5: Zundkreisuberwachung
-154501	0x154501 Zundspule Zylinder 6: Zundkreisuberwachung
-160001	0x160001 Kurbelwellensensor, Signal: fehlt
-160002	0x160002 Kurbelwellensensor, Signal: unplausibel
-160101	0x160101 Kurbelwellensensor, Synchronisation: Fehlfunktion
-160201	0x160201 Kurbelwellensensorsignal, Zahnfehler: Zahnezahl falsch
-160301	0x160301 Kurbelwellensensorsignal, Luckenfehler: Zahnzeit unplausibel
-160402	0x160402 Kurbelwellensensor, Segmentadaption: Grenzwert uberschritten
-162001	0x162001 Einlassnockenwellensensor, Synchronisation: Fehlfunktion
-162101	0x162101 Einlassnockenwellensensor, elektrisch: Signal fehlt
-162201	0x162201 Einlassnockenwellensensor, Funktion: Segmentzeitfehler
-163101	0x163101 Auslassnockenwellensensor, Synchronisation: Fehlfunktion
-163201	0x163201 Auslassnockenwellensensor, elektrisch: Signal fehlt
-163301	0x163301 Auslassnockenwellensensor, Funktion: Segmentzeitfehler
-168001	0x168001 Klopfsensor 1, Signal: Motorgerausch uber Grenzwert
-168002	0x168002 Klopfsensor 1, Signal: Motorgerausch unter Grenzwert
-168008	0x168008 Klopfsensor 1, Signal: unplausibel
-168101	0x168101 Klopfsensor 2, Signal: Motorgerausch uber Grenzwert
-168102	0x168102 Klopfsensor 2, Signal: Motorgerausch unter Grenzwert
-168108	0x168108 Klopfsensor 2, Signal: unplausibel
-170301	0x170301 Sekundarluftpumpe, Ansteuerung: Kurzschluss nach Plus
-170302	0x170302 Sekundarluftpumpe, Ansteuerung: Kurzschluss nach Masse
-170304	0x170304 Sekundarluftpumpe, Ansteuerung: Leitungsunterbrechung
-180001	0x180001 Katalysator: Wirkungsgrad unterhalb Grenzwert
-180002	0x180002 Katalysator: defekt
-180008	0x180008 Katalysator: Wirkungsgrad unterhalb Grenzwert (nicht validiert)
-180101	0x180101 Katalysator 2: Wirkungsgrad unterhalb Grenzwert
-180102	0x180102 Katalysator 2: defekt
-180108	0x180108 Katalysator 2: Wirkungsgrad unterhalb Grenzwert (nicht validiert)
-190001	0x190001 DMTL-Magnetventil, Ansteuerung: Kurzschluss nach Plus
-190002	0x190002 DMTL-Magnetventil, Ansteuerung: Kurzschluss nach Masse
-190004	0x190004 DMTL-Magnetventil, Ansteuerung: Leitungsunterbrechung
-190201	0x190201 Tankentluftungs- und Spulluftsystem, Feinleck: Leckage grosser 1,0 mm
-190302	0x190302 Tankentluftungs- und Spulluftsystem, Feinstleck: Leckage grosser 0,5 mm
-190401	0x190401 DMTL, Systemfehler: Pumpenstrom zu gross bei Referenzmessung
-190402	0x190402 DMTL, Systemfehler: Pumpenstrom zu klein bei Referenzmessung
-190404	0x190404 DMTL, Systemfehler: Abbruch wegen Stromschwankungen bei Referenzmessung
-190408	0x190408 DMTL, Systemfehler: Pumpenstrom bei Ventilprufung erreicht Grenzwert
-190501	0x190501 DMTL, Heizung, Ansteuerung: Kurzschluss nach Plus
-190502	0x190502 DMTL, Heizung, Ansteuerung: Kurzschluss nach Masse
-190504	0x190504 DMTL, Heizung, Ansteuerung: Leitungsunterbrechung
-190601	0x190601 DMTL-Leckdiagnosepumpe, Ansteuerung: Kurzschluss nach Plus
-190702	0x190702 DMTL-Leckdiagnosepumpe, Ansteuerung: Kurzschluss nach Masse
-190704	0x190704 DMTL-Leckdiagnosepumpe, Ansteuerung: Leitungsunterbrechung
-190802	0x190802 DMTL, Systemfehler: Pumpenstrom zu klein bei Referenzmessung
-190904	0x190904 DMTL, Systemfehler: Abbruch wegen Stromschwankungen bei Referenzmessung
-190A08	0x190A08 DMTL, Systemfehler: Pumpenstrom bei Ventilprufung erreicht Grenzwert
-190F04	0x190F04 Tankentluftungssystem: Fehlfunktion Bandende
-190F08	0x190F08 Tankentluftungssystem: Fehlfunktion
-191001	0x191001 Tankentluftungsventil, Ansteuerung: Kurzschluss nach Plus
-191002	0x191002 Tankentluftungsventil, Ansteuerung: Kurzschluss nach Masse
-191004	0x191004 Tankentluftungsventil, Ansteuerung: Leitungsunterbrechung
-192001	0x192001 Tankdeckel: nicht korrekt geschlossen
-193001	0x193001 Tankfullstandssensor, links, Signal: Kurzschluss nach Plus oder Leitungsunterbrechung
-193002	0x193002 Tankfullstandssensor, links, Signal: Kurzschluss nach Masse
-193008	0x193008 Tankfullstandssensor, links, Signal: CAN Wert unplausibel
-193101	0x193101 Tankfullstandssensor, rechts, Signal: Kurzschluss nach Plus oder Leitungsunterbrechung
-193102	0x193102 Tankfullstandssensor, rechts, Signal: Kurzschluss nach Masse
-193108	0x193108 Tankfullstandssensor, rechts, Signal: CAN Wert unplausibel
-193208	0x193208 Tankfullstand, Plausibilitat: unplausibel zu Verbrauchswert
-1A2001	0x1A2001 Elektrolufter, Ansteuerung: Kurzschluss nach Plus
-1A2002	0x1A2002 Elektrolufter, Ansteuerung: Kurzschluss nach Masse
-1A2004	0x1A2004 Elektrolufter, Ansteuerung: Leitungsunterbrechung
-1A2108	0x1A2108 Elektrolufter, Eigendiagnose Stufe 1: leichter Lufterfehler
-1A2308	0x1A2308 Elektrolufter, Eigendiagnose Stufe 2: Lufterfehler mit potentieller Gefahrdung fur den Lufter
-1A2408	0x1A2408 Elektrolufter, Eigendiagnose Stufe 3: Lufterfehler mit Motorfunktionseinschrankung
-1A2508	0x1A2508 Elektrolufter, Eigendiagnose Stufe 4: schwerer Lufterfehler
-1A2601	0x1A2601 Abschaltrelais Elektrolufter, Ansteuerung: Kurzschluss nach Plus
-1A2602	0x1A2602 Abschaltrelais Elektrolufter, Ansteuerung: Kurzschluss nach Masse
-1A2604	0x1A2604 Abschaltrelais Elektrolufter, Ansteuerung: Leitungsunterbrechung
-1A2708	0x1A2708 Abschaltrelais Elektrolufter, Plausibilitat: Fehler beim Ein- bzw. Ausschalten des Relais
-1B0004	0x1B0004 Fahrzeuggeschwindigkeit, Signal: fehlt
-1B0108	0x1B0108 Fahrzeuggeschwindigkeit, Plausibilitat: Signal unplausibel
-1B0204	0x1B0204 Fahrzeuggeschwindigkeit, Plausibilitat: Geschwindigkeit unplausibel oder CAN-Bus Kommunikation gestort
-1B0301	0x1B0301 Fahrzeuggeschwindigkeit, Plausibilitat: Geschwindigkeit zu niedrig bei niedrigem Lastzustand
-1B0401	0x1B0401 Fahrzeuggeschwindigkeit, Signalanderung: unplausibel
-1B0501	0x1B0501 Fahrzeuggeschwindigkeit, Signal: festliegend auf Null
-1B0601	0x1B0601 Fahrzeuggeschwindigkeit, Signal: festliegend
-1B0701	0x1B0701 Fahrzeuggeschwindigkeit, Plausibilitat: Geschwindigkeit zu hoch
-1B0B01	0x1B0B01 Fahrzeuggeschwindigkeit, Raddrehzahlsensor vorn/links, Signalanderung: unplausibel
-1B0C01	0x1B0C01 Fahrzeuggeschwindigkeit, Raddrehzahlsensor vorn/rechts, Signalanderung: unplausibel
-1B0D01	0x1B0D01 Fahrzeuggeschwindigkeit, Raddrehzahlsensor hinten/links, Signalanderung: unplausibel
-1B0E01	0x1B0E01 Fahrzeuggeschwindigkeit, Raddrehzahlsensor hinten/rechts, Signalanderung: unplausibel
-1B2002	0x1B2002 EWS Manipulationsschutz: kein Startwert programmiert
-1B2008	0x1B2008 EWS Manipulationsschutz: Antwort unplausibel
-1B2101	0x1B2101 Schnittstelle EWS-DME: Hardwarefehler
-1B2102	0x1B2102 Schnittstelle EWS-DME: Framefehler
-1B2104	0x1B2104 Schnittstelle EWS-DME: Zeituberschreitung
-1B2108	0x1B2108 Schnittstelle EWS-DME: Prufsummenfehler
-1B2201	0x1B2201 DME, interner Fehler, EWS-Daten: keine verfugbare Speichermoglichkeit
-1B2202	0x1B2202 DME, interner Fehler, EWS-Daten: Fehlerfreischaltcodeablage
-1B2204	0x1B2204 DME, interner Fehler, EWS-Daten: Startwert zerstort/ 2- aus 3-Auswahl fehlgeschlagen
-1B2208	0x1B2208 DME, interner Fehler, EWS-Daten: Prufsummenfehler
-1B2302	0x1B2302 Botschaft EWS-DME fehlerhaft: Framefehler
-1B2304	0x1B2304 Botschaft EWS-DME fehlerhaft: Zeituberschreitung
-1B2801	0x1B2801 DME-Sperrung: EWS nicht freigeschalten
-1B5001	0x1B5001 Uberwachung Klemme 15: Wake-up-Leitung Kurzschluss nach Plus
-1B5002	0x1B5002 Uberwachung Klemme 15: Wake-up-Leitung Kurzschluss nach Masse
-1B5004	0x1B5004 Uberwachung Klemme 15: Botschaft vom CAS fehlt oder fehlerhaft
-1B5008	0x1B5008 Uberwachung Klemme 15: Signal Wake-up-Leitung unplausibel zur Botschaft CAS Klemmenstatus
-1B5101	0x1B5101 Klemme 15_3, Leitung vom CAS, elektrisch: Kurzschluss nach Plus
-1B5102	0x1B5102 Klemme 15_3, Leitung vom CAS, elektrisch: Kurzschluss nach Masse
-1B5501	0x1B5501 Klemme 15N: keine Spannung
-1B5601	0x1B5601 Klemme 15N_1: keine Spannung
-1B5701	0x1B5701 Klemme 15N_2: keine Spannung
-1B5801	0x1B5801 Klemme 15N_3: keine Spannung
-1B8108	0x1B8108 EAC Sensor, Kodierung: falsch
-1B8201	0x1B8201 EAC Sensor: elektrisch, Kurzschluss nach Plus
-1B8204	0x1B8204 EAC Sensor: elektrisch, Kurzschluss nach Masse
-1B8208	0x1B8208 EAC Sensor: Arbeitsbereich, Temperatur unplausibel
-1B9004	0x1B9004 Motorabstellzeit, Zeitzahler Kombi - Zeitzahler DME, Vergleich: Zeituberschreitung oder Ungultigkeitswert
-1B9008	0x1B9008 Motorabstellzeit, Zeitzahler Kombi - Zeitzahler DME, Vergleich: Wert Zeitzahler Kombi unplausibel im Motorlauf/Nachlauf
-1B9104	0x1B9104 Motorabstellzeit, Zeitzahler Kombi - Zeitzahler DME, Vergleich: Wert Zeitzahler Kombi unplausibel im Motorlauf/Nachlauf
-1B9208	0x1B9208 Motorabstellzeit, Zeitzahler Kombi - Zeitzahler DME, Vergleich: Wert Zeitzahler Kombi unplausibel im Wake-up
-1B9308	0x1B9308 Motorabstellzeit, Zeitzahler Kombi - Zeitzahler DME, Vergleich: Wert Zeitzahler Kombi unplausibel im Motorlauf
-1B9408	0x1B9408 Motorabstellzeit, Zeitzahler Kombi - Zeitzahler DME, Vergleich: Wert Zeitzahler Kombi unplausibel im Nachlauf
-1B9508	0x1B9508 Motorabstellzeit, Plausibilitat: Zeit zu kurz in Korrelation zu Motorkuhlmittel-Abkuhlung
-1B9608	0x1B9608 Motorabstellzeit, Plausibilitat: Zeit zu lang in Korrelation zu Motorkuhlmittel-Abkuhlung
-1BAF08	0x1BAF08 Fahrpedalmodul - Bremspedal, Vergleich: Pedalwerte zueinander unplausibel
-1BD401	0x1BD401 Fahrzeuggeschwindigkeit, Raddrehzahlsensor hinten/links, elektrisch: Kurzschluss nach Plus
-1BD402	0x1BD402 Fahrzeuggeschwindigkeit, Raddrehzahlsensor hinten/links, elektrisch: Kurzschluss nach Masse
-1BD404	0x1BD404 Fahrzeuggeschwindigkeit, Raddrehzahlsensor hinten/links, elektrisch: Leitungsunterbrechung
-1BD408	0x1BD408 Fahrzeuggeschwindigkeit, Raddrehzahlsensor hinten/links, elektrisch: Fehlfunktion
-1BD501	0x1BD501 Fahrzeuggeschwindigkeit, Raddrehzahlsensor vorn/links, elektrisch: Kurzschluss nach Plus
-1BD502	0x1BD502 Fahrzeuggeschwindigkeit, Raddrehzahlsensor vorn/links, elektrisch: Kurzschluss nach Masse
-1BD504	0x1BD504 Fahrzeuggeschwindigkeit, Raddrehzahlsensor vorn/links, elektrisch: Leitungsunterbrechung
-1BD508	0x1BD508 Fahrzeuggeschwindigkeit, Raddrehzahlsensor vorn/links, elektrisch: Fehlfunktion
-1BD601	0x1BD601 Fahrzeuggeschwindigkeit, Raddrehzahlsensor hinten/rechts, elektrisch: Kurzschluss nach Plus
-1BD602	0x1BD602 Fahrzeuggeschwindigkeit, Raddrehzahlsensor hinten/rechts, elektrisch: Kurzschluss nach Masse
-1BD604	0x1BD604 Fahrzeuggeschwindigkeit, Raddrehzahlsensor hinten/rechts, elektrisch: Leitungsunterbrechung
-1BD608	0x1BD608 Fahrzeuggeschwindigkeit, Raddrehzahlsensor hinten/rechts, elektrisch: Fehlfunktion
-1BD701	0x1BD701 Fahrzeuggeschwindigkeit, Raddrehzahlsensor vorn/rechts, elektrisch: Kurzschluss nach Plus
-1BD702	0x1BD702 Fahrzeuggeschwindigkeit, Raddrehzahlsensor vorn/rechts, elektrisch: Kurzschluss nach Masse
-1BD704	0x1BD704 Fahrzeuggeschwindigkeit, Raddrehzahlsensor vorn/rechts, elektrisch: Leitungsunterbrechung
-1BD708	0x1BD708 Fahrzeuggeschwindigkeit, Raddrehzahlsensor vorn/rechts, elektrisch: Fehlfunktion
-1C0001	0x1C0001 Motoroldruckregelung, Plausibilitat: Druckschwankungen
-1C0101	0x1C0101 Motoroldruckregelung, Plausiblitat, statisch: Druck zu hoch
-1C0102	0x1C0102 Motoroldruckregelung, Plausiblitat, statisch: Druck zu niedrig
-1C0201	0x1C0201 Motoroldruckregelventil, Ansteuerung: Kurzschluss nach Plus
-1C0202	0x1C0202 Motoroldruckregelventil, Ansteuerung: Kurzschluss nach Masse
-1C0204	0x1C0204 Motoroldruckregelventil, Ansteuerung: Leitungsunterbrechung
-1C0301	0x1C0301 Motoroldruckregelventil: klemmt in voll bestromter Stellung (minimaler Oldruck)
-1C0302	0x1C0302 Motoroldruckregelventil: klemmt in unbestromter Stellung (maximaler Oldruck)
-1C0401	0x1C0401 Motoroldruckregelung: instabil
-1C2001	0x1C2001 Motorolpumpe: Druck zu hoch
-1C2002	0x1C2002 Motorolpumpe: Druck zu niedrig
-1C3001	0x1C3001 Motoroldrucksensor, elektrisch: Kurzschluss nach Plus
-1C3002	0x1C3002 Motoroldrucksensor, elektrisch: Kurzschluss nach Masse
-1C3101	0x1C3101 Motoroldrucksensor: Plausibilitat, Druck vor Motorstart zu hoch
-1C3102	0x1C3102 Motoroldrucksensor: Plausibilitat, Druck vor Motorstart zu niedrig
-1C3104	0x1C3104 Motoroldrucksensor: Plausibilitat, Leitungsunterbrechung Masse
-1C3108	0x1C3108 Motoroldrucksensor: Signal, festliegend
-1C3204	0x1C3204 Motoroldruckschalter: Leitungsunterbrechung oder Schalter klemmt
-1C3302	0x1C3302 Motorolpumpe, Ansteuerung: Kurzschluss nach Masse
-1C4002	0x1C4002 Motorolniveau: zu niedrig
-1C4102	0x1C4102 Motorolniveau: zu niedrig
-1C5001	0x1C5001 Olzustandssensor: Temperaturmessung
-1C5002	0x1C5002 Olzustandssensor: Niveaumessung
-1C5004	0x1C5004 Olzustandssensor: Kommunikationsfehler
-1C5008	0x1C5008 Olzustandssensor: Permittivitatsfehler
-1C5104	0x1C5104 Olzustandssensor, Kommunikation: keine Kommunikation
-1D2008	0x1D2008 Kennfeldthermostat: klemmt offen
-1D2204	0x1D2204 Kennfeldthermostat, Ansteuerung: Leitungsunterbrechung
-1D2301	0x1D2301 Kennfeldthermostat, Ansteuerung: Kurzschluss nach Plus
-1D2402	0x1D2402 Kennfeldthermostat, Ansteuerung: Kurzschluss nach Masse
-1D3901	0x1D3901 EGS, Signaluberwachung (Turbinendrehzahl): ungultiger Signalinhalt
-1D3A01	0x1D3A01 EGS, Signaluberwachung (Drehzahl Abtrieb): ungultiger Signalinhalt
-1D3B01	0x1D3B01 EGS, Signaluberwachung (Ganginformation): ungultiger Signalinhalt
-1D3C01	0x1D3C01 EGS, Signaluberwachung (Status Schaltvorgang): ungultiger Signalinhalt
-1D3F01	0x1D3F01 Getriebeoltemperatur Wandleraustritt: Ubertemperatur mit moglicher Schadigung Getriebolkuhlerleitungen erkannt
-1D4001	0x1D4001 Getriebeoltemperatur Wandleraustritt: Ubertemperatur mit Schadigung Getriebeol erkannt
-1D4101	0x1D4101 Getriebe: Notlauf aktiv
-1E0001	0x1E0001 Leerlaufregelung: Drehzahl zu hoch
-1E0002	0x1E0002 Leerlaufregelung: Drehzahl zu niedrig
-1E0101	0x1E0101 Leerlaufregelung, Kaltstart: Drehzahl zu hoch
-1E0102	0x1E0102 Leerlaufregelung, Kaltstart: Drehzahl zu niedrig
-1E5008	0x1E5008 Drehmomentuberwachung: Plausibilitat
-1E5108	0x1E5108 Motordrehmoment, Anforderung uber CAN: nicht erfullbar
-1E5201	0x1E5201 Drehzahlbegrenzung bei stehendem Fahrzeug: Leerlaufdrehzahl zu lange zu hoch
-1F0001	0x1F0001 DME, interner Fehler, RAM: RAM-Baustein
-1F0002	0x1F0002 DME, interner Fehler, RAM: Sicherheitsrechner RAM
-1F0101	0x1F0101 DME, interner Fehler, Prufsumme: Bootsoftware
-1F0102	0x1F0102 DME, interner Fehler, Prufsumme: Applikationssoftware
-1F0104	0x1F0104 DME, interner Fehler, Prufsumme: Datenbereich
-1F0201	0x1F0201 DME, interner Fehler, NVMY-Prufsumme: NVMY-Uberprufung
-1F0304	0x1F0304 DME, interner Fehler, Klopfsensorbaustein: SPI-Kommunikation gestort
-1F0404	0x1F0404 DME, interner Fehler, Mehrfachendstufenbaustein: SPI-Kommunikation gestort
-1F0601	0x1F0601 Klemme 15N vom CAS, Schaltverzogerung: schaltet zu spat
-1F0801	0x1F0801 Warm Reset Diagnose: Geplanter Software Reset
-1F0802	0x1F0802 Warm Reset Diagnose: unerwunschter Software Reset
+000000	000000 Fault location not defined
+021200	0x021200 Transport mode: active
+100001	0x100001 Throttle valve, function: sticking briefly
+100101	0x100101 Throttle valve, function: sticking permanently
+100201	0x100201 Throttle valve, sluggish: too slow
+100304	0x100304 DME, internal error, throttle valve activation: malfunction
+100A04	0x100A04 Throttle valve, throttle valve potentiometers 1 and 2: double fault
+100C08	0x100C08 Throttle valve, throttle valve potentiometer 1: signal implausible in relation to air mass
+100E08	0x100E08 Throttle valve, throttle valve potentiometer 2: signal implausible in relation to air mass
+101001	0x101001 Throttle valve, throttle valve potentiometer 1: short circuit to B+ or open circuit
+101002	0x101002 Throttle valve: throttle valve potentiometer 1, short circuit to ground
+101201	0x101201 Throttle valve: throttle valve potentiometer 2, short circuit to B+
+101202	0x101202 Throttle valve, throttle valve potentiometer 2: short circuit to ground or open circuit
+101401	0x101401 Throttle valve, adaptation: boundary conditions not met
+101402	0x101402 Throttle valve: limp-home position not adapted
+101404	0x101404 Throttle valve: spring test and limp-home position check not performed
+101408	0x101408 Throttle valve: initial adaptation, lower stop not learned
+101901	0x101901 Throttle valve, start check: spring test
+101902	0x101902 Throttle valve, start check: limp-home position check
+101A01	0x101A01 Throttle valve, continuous adaptation: lower stop not adapted
+101C08	0x101C08 Throttle valve, throttle valve potentiometer, plausibility: synchronization error between potentiometer 1 and 2
+102001	0x102001 Air mass, plausibility: air mass too high
+102002	0x102002 Air mass, plausibility: air mass too low
+102201	0x102201 Air mass meter: collective fault
+102204	0x102204 Air mass meter, signal: electrical fault
+102801	0x102801 Air mass meter, measuring range: signal outside valid range
+102A01	0x102A01 Air mass meter, signal: electrical fault
+102A02	0x102A02 Air mass meter, signal: outside valid range
+103001	0x103001 Accelerator pedal module, pedal sensor 1: short circuit to B+
+103002	0x103002 Accelerator pedal module, pedal sensor 1: short circuit to ground or open circuit
+103004	0x103004 Accelerator pedal module, pedal sensor 1: operating range, voltage too high
+103008	0x103008 Accelerator pedal module, pedal sensor 1: operating range, voltage too low
+103101	0x103101 Accelerator pedal module, pedal sensor 2: short circuit to B+
+103102	0x103102 Accelerator pedal module, pedal sensor 2: short circuit to ground or open circuit
+103104	0x103104 Accelerator pedal module, pedal sensor 2: operating range, voltage too high
+103108	0x103108 Accelerator pedal module, pedal sensor 2: operating range, voltage too low
+103208	0x103208 Accelerator pedal module, pedal sensor: double fault
+103308	0x103308 Accelerator pedal module, pedal sensor, plausibility: synchronization error between pedal sensor 1 and pedal sensor 2
+104101	0x104101 Throttle valve angle - intake manifold differential pressure, comparison: pressure too high
+104102	0x104102 Throttle valve angle - intake manifold differential pressure, comparison: pressure too low
+104208	0x104208 Differential pressure sensor, intake manifold, plausibility, after-run: pressure implausible
+104701	0x104701 Differential pressure sensor, intake manifold: short circuit to B+ or open circuit
+104702	0x104702 Differential pressure sensor, intake manifold, electrical: short circuit to ground
+105001	0x105001 Ambient pressure sensor: short circuit to B+ or open circuit
+105002	0x105002 Ambient pressure sensor: short circuit to ground
+105101	0x105101 Ambient pressure sensor, plausibility: maximum pressure implausible
+105102	0x105102 Ambient pressure sensor, plausibility: minimum pressure implausible
+106001	0x106001 Variable intake system, servomotor: activation, short circuit to B+
+106002	0x106002 Variable intake system, servomotor: activation, short circuit to ground
+106004	0x106004 Variable intake system, servomotor: activation, open circuit
+106101	0x106101 Variable intake system, servomotor 2: activation, short circuit to B+
+106102	0x106102 Variable intake system, servomotor 2: activation, short circuit to ground
+106104	0x106104 Variable intake system, servomotor 2: activation, open circuit
+106201	0x106201 Variable intake system, plausibility: DISA 2 switch defective
+106202	0x106202 Variable intake system, plausibility: DISA 1 switch defective
+106308	0x106308 Variable intake system, self-diagnosis: mechanical fault or servomotor defective
+106408	0x106408 Variable intake system 2, self-diagnosis: mechanical fault or servomotor defective
+107101	0x107101 Throttle valve, adaptation values: missing, new adaptation required
+107201	0x107201 Throttle valve, start check: spring test
+107202	0x107202 Throttle valve, start check: limp-home position check
+107B01	0x107B01 DME, internal error: air path monitoring, signal implausible
+107B02	0x107B02 DME, internal error: air path monitoring, throttle valve position implausible
+108001	0x108001 Intake air temperature sensor, electrical: short circuit to B+
+108002	0x108002 Intake air temperature sensor, electrical: short circuit to ground
+108201	0x108201 Intake air temperature: plausibility, temperature too high
+108202	0x108202 Intake air temperature: plausibility, temperature too low
+108208	0x108208 Intake air temperature: signal, stuck
+109001	0x109001 Coolant temperature sensor, electrical: short circuit to B+ or open circuit
+109002	0x109002 Coolant temperature sensor, electrical: short circuit to ground
+109108	0x109108 Coolant temperature sensor, plausibility: implausible in relation to lambda control
+109208	0x109208 Coolant temperature sensor, plausibility: signal stuck
+109308	0x109308 Coolant temperature sensor, plausibility: signal change too fast
+109408	0x109408 Coolant temperature sensor, plausibility: signal stuck in upper measuring range
+10B008	0x10B008 Outside temperature sensor, plausibility: signal implausible
+10B101	0x10B101 Outside temperature sensor, electrical: short circuit to B+ or open circuit
+10B102	0x10B102 Outside temperature sensor, electrical: short circuit to ground
+10B104	0x10B104 Outside temperature sensor, electrical: signal error
+10E001	0x10E001 Cylinder-specific mixture monitoring via lambda, cylinder 1: mixture too lean
+10E002	0x10E002 Cylinder-specific mixture monitoring via lambda, cylinder 1: mixture too rich
+10E101	0x10E101 Cylinder-specific mixture monitoring via lambda, cylinder 2: mixture too lean
+10E102	0x10E102 Cylinder-specific mixture monitoring via lambda, cylinder 2: mixture too rich
+10E201	0x10E201 Cylinder-specific mixture monitoring via lambda, cylinder 3: mixture too lean
+10E202	0x10E202 Cylinder-specific mixture monitoring via lambda, cylinder 3: mixture too rich
+10E301	0x10E301 Cylinder-specific mixture monitoring via lambda, cylinder 4: mixture too lean
+10E302	0x10E302 Cylinder-specific mixture monitoring via lambda, cylinder 4: mixture too rich
+10E401	0x10E401 Cylinder-specific mixture monitoring via lambda, cylinder 5: mixture too lean
+10E402	0x10E402 Cylinder-specific mixture monitoring via lambda, cylinder 5: mixture too rich
+10E501	0x10E501 Cylinder-specific mixture monitoring via lambda, cylinder 6: mixture too lean
+10E502	0x10E502 Cylinder-specific mixture monitoring via lambda, cylinder 6: mixture too rich
+10F101	0x10F101 Cylinder balancing via lambda, cylinder 1: cylinder-selective lambda control, lower limit reached
+10F102	0x10F102 Cylinder balancing via lambda, cylinder 1: cylinder-selective lambda control, upper limit reached
+10F201	0x10F201 Cylinder balancing via lambda, cylinder 2: cylinder-selective lambda control, lower limit reached
+10F202	0x10F202 Cylinder balancing via lambda, cylinder 2: cylinder-selective lambda control, upper limit reached
+10F301	0x10F301 Cylinder balancing via lambda, cylinder 3: cylinder-selective lambda control, lower limit reached
+10F302	0x10F302 Cylinder balancing via lambda, cylinder 3: cylinder-selective lambda control, upper limit reached
+10F401	0x10F401 Cylinder balancing via lambda, cylinder 4: cylinder-selective lambda control, lower limit reached
+10F402	0x10F402 Cylinder balancing via lambda, cylinder 4: cylinder-selective lambda control, upper limit reached
+10F501	0x10F501 Cylinder balancing via lambda, cylinder 5: cylinder-selective lambda control, lower limit reached
+10F502	0x10F502 Cylinder balancing via lambda, cylinder 5: cylinder-selective lambda control, upper limit reached
+10F601	0x10F601 Cylinder balancing via lambda, cylinder 6: cylinder-selective lambda control, lower limit reached
+10F602	0x10F602 Cylinder balancing via lambda, cylinder 6: cylinder-selective lambda control, upper limit reached
+110008	0x110008 Cylinder injection cut-off: tank fill level too low
+111201	0x111201 Injection valve cylinder 1, activation: short circuit to B+
+111202	0x111202 Injection valve cylinder 1, activation: short circuit to ground
+111204	0x111204 Injection valve cylinder 1, activation: open circuit
+111301	0x111301 Injection valve cylinder 2, activation: short circuit to B+
+111302	0x111302 Injection valve cylinder 2, activation: short circuit to ground
+111304	0x111304 Injection valve cylinder 2, activation: open circuit
+111401	0x111401 Injection valve cylinder 3, activation: short circuit to B+
+111402	0x111402 Injection valve cylinder 3, activation: short circuit to ground
+111404	0x111404 Injection valve cylinder 3, activation: open circuit
+111501	0x111501 Injection valve cylinder 4, activation: short circuit to B+
+111502	0x111502 Injection valve cylinder 4, activation: short circuit to ground
+111504	0x111504 Injection valve cylinder 4, activation: open circuit
+111601	0x111601 Injection valve cylinder 5, activation: short circuit to B+
+111602	0x111602 Injection valve cylinder 5, activation: short circuit to ground
+111604	0x111604 Injection valve cylinder 5, activation: open circuit
+111701	0x111701 Injection valve cylinder 6, activation: short circuit to B+
+111702	0x111702 Injection valve cylinder 6, activation: short circuit to ground
+111704	0x111704 Injection valve cylinder 6, activation: open circuit
+118001	0x118001 Mixture control: mixture too lean
+118002	0x118002 Mixture control: mixture too rich
+118101	0x118101 Mixture control 2: mixture too lean
+118102	0x118102 Mixture control 2: mixture too rich
+118401	0x118401 Mixture control: mixture too lean, large deviation
+118402	0x118402 Mixture control: mixture too rich, large deviation
+118501	0x118501 Mixture control 2: mixture too lean, large deviation
+118502	0x118502 Mixture control 2: mixture too rich, large deviation
+118601	0x118601 Oxygen sensor before catalytic converter, mixture fine control: exhaust after catalytic converter too rich
+118602	0x118602 Oxygen sensor before catalytic converter, mixture fine control: exhaust after catalytic converter too lean
+118701	0x118701 Oxygen sensor before catalytic converter 2, mixture fine control: exhaust after catalytic converter too rich
+118702	0x118702 Oxygen sensor before catalytic converter 2, mixture fine control: exhaust after catalytic converter too lean
+118801	0x118801 Oxygen sensor after catalytic converter, mixture fine control: exhaust after catalytic converter too rich
+118802	0x118802 Oxygen sensor after catalytic converter, mixture fine control: exhaust after catalytic converter too lean
+118901	0x118901 Oxygen sensor after catalytic converter 2, mixture fine control: exhaust after catalytic converter too rich
+118902	0x118902 Oxygen sensor after catalytic converter 2, mixture fine control: exhaust after catalytic converter too lean
+11B004	0x11B004 Fuel pump, function: emergency shutdown
+11B101	0x11B101 Electric fuel pump: speed too high
+11B102	0x11B102 Electric fuel pump: speed too low
+11B104	0x11B104 Electric fuel pump: emergency mode
+11B108	0x11B108 Fuel pump: overtemperature
+128008	0x128008 Oxygen sensors before catalytic converter, installation: swapped
+128101	0x128101 Oxygen sensor before catalytic converter, system check: signal constantly lean
+128201	0x128201 Oxygen sensor before catalytic converter 2, system check: signal constantly lean
+128301	0x128301 Oxygen sensor before catalytic converter, system check: signal constantly rich
+128401	0x128401 Oxygen sensor before catalytic converter 2, system check: signal constantly rich
+128501	0x128501 Oxygen sensor before catalytic converter, in overrun: signal outside limit
+128601	0x128601 Oxygen sensor before catalytic converter 2, in overrun: signal outside limit
+128901	0x128901 Oxygen sensor before catalytic converter, dynamics: slow response
+128902	0x128902 Oxygen sensor before catalytic converter, dynamics: slow response
+128A01	0x128A01 Oxygen sensor before catalytic converter 2, dynamics: slow response
+128A02	0x128A02 Oxygen sensor before catalytic converter 2, dynamics: slow response
+128B01	0x128B01 Oxygen sensor before catalytic converter: unmetered air detected
+128C01	0x128C01 Oxygen sensor before catalytic converter 2: unmetered air detected
+128E01	0x128E01 Oxygen sensor before catalytic converter, line fault: open circuit Nernst line
+128E02	0x128E02 Oxygen sensor before catalytic converter, electrical: open circuit virtual ground or pump current line
+128E04	0x128E04 Oxygen sensor before catalytic converter, electrical: open circuit virtual ground or pump current line
+128E08	0x128E08 Oxygen sensor before catalytic converter, electrical: open circuit trim line
+128F01	0x128F01 Oxygen sensor before catalytic converter 2, line fault: open circuit Nernst line
+128F02	0x128F02 Oxygen sensor before catalytic converter 2, electrical: open circuit virtual ground or pump current line
+128F04	0x128F04 Oxygen sensor before catalytic converter 2, electrical: open circuit virtual ground or pump current line
+128F08	0x128F08 Oxygen sensor before catalytic converter 2, electrical: open circuit trim line
+129001	0x129001 Oxygen sensor before catalytic converter, signal lines: short circuit to B+
+129002	0x129002 Oxygen sensor before catalytic converter, signal lines: short circuit to ground
+129101	0x129101 Oxygen sensor before catalytic converter 2, signal lines: short circuit to B+
+129102	0x129102 Oxygen sensor before catalytic converter 2, signal lines: short circuit to ground
+129201	0x129201 DME, internal error: controller for oxygen sensor before catalytic converter defective
+129202	0x129202 DME, internal error: controller for oxygen sensor before catalytic converter defective
+129301	0x129301 DME, internal error, oxygen sensor before catalytic converter 2: initialization error
+129302	0x129302 DME, internal error, oxygen sensor before catalytic converter 2: communication error
+12A008	0x12A008 Oxygen sensors after catalytic converter, installation: swapped
+12A101	0x12A101 Oxygen sensor after catalytic converter, system check: signal constantly rich
+12A102	0x12A102 Oxygen sensor after catalytic converter, system check: signal constantly lean
+12A201	0x12A201 Oxygen sensor after catalytic converter 2, system check: signal constantly rich
+12A202	0x12A202 Oxygen sensor after catalytic converter 2, system check: signal constantly lean
+12A308	0x12A308 Oxygen sensor after catalytic converter, dynamics, from rich to lean: slow response
+12A408	0x12A408 Oxygen sensor after catalytic converter 2, dynamics, from rich to lean: slow response
+12A701	0x12A701 Oxygen sensor after catalytic converter, signal: short circuit to B+
+12A801	0x12A801 Oxygen sensor after catalytic converter 2, signal: short circuit to B+
+12A902	0x12A902 Oxygen sensor after catalytic converter, signal: short circuit to ground
+12AA02	0x12AA02 Oxygen sensor after catalytic converter 2, signal: short circuit to ground
+12AB04	0x12AB04 Oxygen sensor after catalytic converter, signal: open circuit
+12AC04	0x12AC04 Oxygen sensor after catalytic converter 2, signal: open circuit
+12AF08	0x12AF08 Oxygen sensor after catalytic converter, from rich to lean: delayed response
+12B008	0x12B008 Oxygen sensor after catalytic converter 2, from rich to lean: delayed response
+12B101	0x12B101 Oxygen sensor heating before catalytic converter, activation: short circuit to B+
+12B102	0x12B102 Oxygen sensor heating before catalytic converter, activation: short circuit to ground
+12B104	0x12B104 Oxygen sensor heating before catalytic converter, activation: open circuit
+12B201	0x12B201 Oxygen sensor heating before catalytic converter 2, activation: short circuit to B+
+12B202	0x12B202 Oxygen sensor heating before catalytic converter 2, activation: short circuit to ground
+12B204	0x12B204 Oxygen sensor heating before catalytic converter 2, activation: open circuit
+12B301	0x12B301 Oxygen sensor heating after catalytic converter, activation: short circuit to B+
+12B302	0x12B302 Oxygen sensor heating after catalytic converter, activation: short circuit to ground
+12B304	0x12B304 Oxygen sensor heating after catalytic converter, activation: open circuit
+12B401	0x12B401 Oxygen sensor heating after catalytic converter 2, activation: short circuit to B+
+12B402	0x12B402 Oxygen sensor heating after catalytic converter 2, activation: short circuit to ground
+12B404	0x12B404 Oxygen sensor heating after catalytic converter 2, activation: open circuit
+12B501	0x12B501 Oxygen sensor temperature measurement before catalytic converter: operating temperature not reached
+12B502	0x12B502 Oxygen sensor temperature measurement before catalytic converter: operating temperature not reached during warm-up
+12B504	0x12B504 Oxygen sensor temperature measurement before catalytic converter: measurement in control unit failed
+12B601	0x12B601 Oxygen sensor temperature measurement before catalytic converter 2: operating temperature not reached
+12B602	0x12B602 Oxygen sensor temperature measurement before catalytic converter 2: operating temperature not reached during warm-up
+12B604	0x12B604 Oxygen sensor temperature measurement before catalytic converter 2: measurement in control unit failed
+12B701	0x12B701 Oxygen sensor heating after catalytic converter, function: internal resistance too high
+12B801	0x12B801 Oxygen sensor heating after catalytic converter 2, function: internal resistance too high
+12BE08	0x12BE08 Oxygen sensor after catalytic converter, dynamics, from lean to rich: slow response
+12BF08	0x12BF08 Oxygen sensor after catalytic converter 2, dynamics, from lean to rich: slow response
+130001	0x130001 VANOS solenoid valve intake, activation: short circuit to B+
+130002	0x130002 VANOS solenoid valve intake, activation: short circuit to ground
+130004	0x130004 VANOS solenoid valve intake, activation: open circuit
+130108	0x130108 VANOS, intake: control error, position not reached
+130201	0x130201 VANOS solenoid valve exhaust, activation: short circuit to B+
+130202	0x130202 VANOS solenoid valve exhaust, activation: short circuit to ground
+130204	0x130204 VANOS solenoid valve exhaust, activation: open circuit
+130308	0x130308 VANOS, exhaust: control error, position not reached
+130801	0x130801 Intake camshaft, position monitoring: tooth skip
+130901	0x130901 Exhaust camshaft, position monitoring: tooth skip
+130C01	0x130C01 Crankshaft - intake camshaft, reference: angle difference outside limit
+130D01	0x130D01 Crankshaft - exhaust camshaft, reference: angle difference outside limit
+130E01	0x130E01 Crankshaft - intake camshaft, synchronization: camshaft signal outside limit
+130F01	0x130F01 Crankshaft - exhaust camshaft, synchronization: camshaft signal outside limit
+131401	0x131401 VANOS, exhaust, cold start: not controllable
+131408	0x131408 VANOS, exhaust, cold start: not controllable
+131501	0x131501 VANOS, intake, cold start: not controllable
+131508	0x131508 VANOS, intake, cold start: not controllable
+133108	0x133108 Valvetronic relay, activation: electrical fault
+133201	0x133201 Valvetronic servomotor, activation: short circuit to B+
+133202	0x133202 Valvetronic servomotor, activation: short circuit to ground
+133204	0x133204 Valvetronic servomotor, activation: short circuit of motor lines
+133304	0x133304 DME, internal error, Valvetronic: component protection, system shutdown
+133401	0x133401 Valvetronic, thermal overload protection: system shutdown
+133501	0x133501 Valvetronic servomotor: overcurrent detected
+133701	0x133701 Valvetronic, adjustment range: learned range outside tolerances
+133702	0x133702 Valvetronic, adjustment range: lower stop not learned
+133704	0x133704 Valvetronic, adjustment range: no stops learned
+133801	0x133801 Valvetronic, calibration voltage: below minimum (L1)
+133802	0x133802 Valvetronic, calibration voltage: maximum (L1) exceeded
+133804	0x133804 Valvetronic, calibration voltage: below minimum (L2)
+133808	0x133808 Valvetronic, calibration voltage: maximum (L2) exceeded
+133901	0x133901 DME, internal error, Valvetronic: overcurrent detected
+133902	0x133902 DME, internal error, Valvetronic: undervoltage detected
+133A08	0x133A08 DME, internal error, Valvetronic: read/write error in EEPROM
+133B04	0x133B04 Valvetronic system: no adjustment possible
+133B08	0x133B08 Valvetronic system: no adjustment possible
+133C01	0x133C01 Valvetronic, thermal overload protection: current warning threshold exceeded
+133C02	0x133C02 Valvetronic, thermal overload protection: servomotor warning threshold exceeded
+133C04	0x133C04 Valvetronic, thermal overload protection: output stage warning threshold exceeded
+133F01	0x133F01 Valvetronic, adaptation: upper stop not learned
+133F02	0x133F02 Valvetronic, adaptation: lower stop not learned
+134002	0x134002 Valvetronic, eccentric shaft sensor, master: malfunction
+134101	0x134101 Valvetronic, eccentric shaft sensor, master: magnetic wheel missing
+134202	0x134202 Valvetronic, eccentric shaft sensor, reference: malfunction
+134301	0x134301 Valvetronic, eccentric shaft sensor, reference: magnetic wheel missing
+134408	0x134408 Valvetronic, eccentric shaft sensors: collective fault
+134501	0x134501 DME, internal error, Valvetronic: transistor temperature H1 implausible
+134502	0x134502 DME, internal error, Valvetronic: transistor temperature H2 implausible
+134504	0x134504 DME, internal error, Valvetronic: transistor temperature L1 implausible
+134508	0x134508 DME, internal error, Valvetronic: transistor temperature L2 implausible
+134601	0x134601 Valvetronic, eccentric shaft sensors, electrical: short circuit to B+
+134602	0x134602 Valvetronic, eccentric shaft sensors, electrical: short circuit to ground
+134702	0x134702 Valvetronic, power limitation: Valvetronic does not open
+134704	0x134704 Valvetronic, power limitation: eccentric angle does not move to full-lift position
+134808	0x134808 Valvetronic system: mechanism sluggish
+134908	0x134908 Valvetronic servomotor: power loss
+134A02	0x134A02 Valvetronic servomotor: overload, overload
+134B01	0x134B01 Valvetronic servomotor, power supply: overvoltage
+134B02	0x134B02 Valvetronic servomotor, supply voltage: short circuit to ground
+134C04	0x134C04 Valvetronic, eccentric shaft sensor, master: checksum incorrect
+134D04	0x134D04 Valvetronic, eccentric shaft sensor, reference: checksum incorrect
+134E08	0x134E08 Eccentric shaft sensor, plausibility: sensor signals implausible relative to each other
+138101	0x138101 Exhaust flap, activation: short circuit to B+
+138102	0x138102 Exhaust flap, activation: short circuit to ground
+138104	0x138104 Exhaust flap, activation: open circuit
+138201	0x138201 Radiator shutter, upper, supply voltage, self-diagnosis: malfunction
+138301	0x138301 Radiator shutter, upper, self-diagnosis: overtemperature detected
+138401	0x138401 Radiator shutter, upper, self-diagnosis: electrical fault
+138501	0x138501 Radiator shutter, upper: lower stop not detected
+138601	0x138601 Radiator shutter, upper: upper stop not detected
+138701	0x138701 Radiator shutter, upper: upper stop detected too early
+138901	0x138901 Radiator shutter, lower, activation: short circuit to B+
+138902	0x138902 Radiator shutter, lower, activation: short circuit to ground
+138904	0x138904 Radiator shutter, lower, activation: open circuit
+140001	0x140001 Misfire, several cylinders: injection being cut off
+140002	0x140002 Misfire, several cylinders: emissions-damaging after starting
+140004	0x140004 Misfire, several cylinders: emissions-damaging
+140008	0x140008 Misfire, several cylinders: cumulative error
+140101	0x140101 Misfire, cylinder 1: injection being cut off
+140102	0x140102 Misfire, cylinder 1: emissions-damaging after starting
+140104	0x140104 Misfire, cylinder 1: emissions-damaging
+140201	0x140201 Misfire, cylinder 2: injection being cut off
+140202	0x140202 Misfire, cylinder 2: emissions-damaging after starting
+140204	0x140204 Misfire, cylinder 2: emissions-damaging
+140301	0x140301 Misfire, cylinder 3: injection being cut off
+140302	0x140302 Misfire, cylinder 3: emissions-damaging after starting
+140304	0x140304 Misfire, cylinder 3: emissions-damaging
+140401	0x140401 Misfire, cylinder 4: injection being cut off
+140402	0x140402 Misfire, cylinder 4: emissions-damaging after starting
+140404	0x140404 Misfire, cylinder 4: emissions-damaging
+140501	0x140501 Misfire, cylinder 5: injection being cut off
+140502	0x140502 Misfire, cylinder 5: emissions-damaging after starting
+140504	0x140504 Misfire, cylinder 5: emissions-damaging
+140601	0x140601 Misfire, cylinder 6: injection being cut off
+140602	0x140602 Misfire, cylinder 6: emissions-damaging after starting
+140604	0x140604 Misfire, cylinder 6: emissions-damaging
+142002	0x142002 Misfire: fuel tank level too low
+143002	0x143002 Uneven running measurement: crankshaft sensor measuring error
+150102	0x150102 Ignition, cylinder 1: burn time too short
+150202	0x150202 Ignition, cylinder 2: burn time too short
+150302	0x150302 Ignition, cylinder 3: burn time too short
+150402	0x150402 Ignition, cylinder 4: burn time too short
+150502	0x150502 Ignition, cylinder 5: burn time too short
+150602	0x150602 Ignition, cylinder 6: burn time too short
+151001	0x151001 Ignition timing adjustment at idle, cold start: ignition timing too advanced
+151101	0x151101 Ignition timing adjustment at part load, cold start: ignition timing too advanced
+152004	0x152004 Ignition circuit, supply voltage: bank failure or engine failure
+152008	0x152008 Ignition circuit, supply voltage: bank failure or engine failure
+154001	0x154001 Ignition coil cylinder 1: ignition circuit monitoring
+154101	0x154101 Ignition coil cylinder 2: ignition circuit monitoring
+154201	0x154201 Ignition coil cylinder 3: ignition circuit monitoring
+154301	0x154301 Ignition coil cylinder 4: ignition circuit monitoring
+154401	0x154401 Ignition coil cylinder 5: ignition circuit monitoring
+154501	0x154501 Ignition coil cylinder 6: ignition circuit monitoring
+160001	0x160001 Crankshaft sensor, signal: missing
+160002	0x160002 Crankshaft sensor, signal: implausible
+160101	0x160101 Crankshaft sensor, synchronization: malfunction
+160201	0x160201 Crankshaft sensor signal, tooth error: number of teeth incorrect
+160301	0x160301 Crankshaft sensor signal, gap error: tooth time implausible
+160402	0x160402 Crankshaft sensor, segment adaptation: limit exceeded
+162001	0x162001 Intake camshaft sensor, synchronization: malfunction
+162101	0x162101 Intake camshaft sensor, electrical: signal missing
+162201	0x162201 Intake camshaft sensor, function: segment time error
+163101	0x163101 Exhaust camshaft sensor, synchronization: malfunction
+163201	0x163201 Exhaust camshaft sensor, electrical: signal missing
+163301	0x163301 Exhaust camshaft sensor, function: segment time error
+168001	0x168001 Knock sensor 1, signal: engine noise above limit
+168002	0x168002 Knock sensor 1, signal: engine noise below limit
+168008	0x168008 Knock sensor 1, signal: implausible
+168101	0x168101 Knock sensor 2, signal: engine noise above limit
+168102	0x168102 Knock sensor 2, signal: engine noise below limit
+168108	0x168108 Knock sensor 2, signal: implausible
+170301	0x170301 Secondary air pump, activation: short circuit to B+
+170302	0x170302 Secondary air pump, activation: short circuit to ground
+170304	0x170304 Secondary air pump, activation: open circuit
+180001	0x180001 Catalytic converter: efficiency below limit
+180002	0x180002 Catalytic converter: defective
+180008	0x180008 Catalytic converter: efficiency below limit (not validated)
+180101	0x180101 Catalytic converter 2: efficiency below limit
+180102	0x180102 Catalytic converter 2: defective
+180108	0x180108 Catalytic converter 2: efficiency below limit (not validated)
+190001	0x190001 DMTL solenoid valve, activation: short circuit to B+
+190002	0x190002 DMTL solenoid valve, activation: short circuit to ground
+190004	0x190004 DMTL solenoid valve, activation: open circuit
+190201	0x190201 Tank ventilation and purge air system, small leak: leak larger than 1,0 mm
+190302	0x190302 Tank ventilation and purge air system, very small leak: leak larger than 0,5 mm
+190401	0x190401 DMTL, system error: pump current too high during reference measurement
+190402	0x190402 DMTL, system error: pump current too low during reference measurement
+190404	0x190404 DMTL, system error: abort due to current fluctuations during reference measurement
+190408	0x190408 DMTL, system error: pump current during valve check reaches limit
+190501	0x190501 DMTL, heating, activation: short circuit to B+
+190502	0x190502 DMTL, heating, activation: short circuit to ground
+190504	0x190504 DMTL, heating, activation: open circuit
+190601	0x190601 DMTL leak diagnosis pump, activation: short circuit to B+
+190702	0x190702 DMTL leak diagnosis pump, activation: short circuit to ground
+190704	0x190704 DMTL leak diagnosis pump, activation: open circuit
+190802	0x190802 DMTL, system error: pump current too low during reference measurement
+190904	0x190904 DMTL, system error: abort due to current fluctuations during reference measurement
+190A08	0x190A08 DMTL, system error: pump current during valve check reaches limit
+190F04	0x190F04 Tank ventilation system: malfunction at end of line
+190F08	0x190F08 Tank ventilation system: malfunction
+191001	0x191001 Tank ventilation valve, activation: short circuit to B+
+191002	0x191002 Tank ventilation valve, activation: short circuit to ground
+191004	0x191004 Tank ventilation valve, activation: open circuit
+192001	0x192001 Fuel filler cap: not closed correctly
+193001	0x193001 Fuel tank level sensor, left, signal: short circuit to B+ or open circuit
+193002	0x193002 Fuel tank level sensor, left, signal: short circuit to ground
+193008	0x193008 Fuel tank level sensor, left, signal: CAN value implausible
+193101	0x193101 Fuel tank level sensor, right, signal: short circuit to B+ or open circuit
+193102	0x193102 Fuel tank level sensor, right, signal: short circuit to ground
+193108	0x193108 Fuel tank level sensor, right, signal: CAN value implausible
+193208	0x193208 Fuel tank level, plausibility: implausible compared with consumption value
+1A2001	0x1A2001 Electric fan, activation: short circuit to B+
+1A2002	0x1A2002 Electric fan, activation: short circuit to ground
+1A2004	0x1A2004 Electric fan, activation: open circuit
+1A2108	0x1A2108 Electric fan, self-diagnosis level 1: minor fan fault
+1A2308	0x1A2308 Electric fan, self-diagnosis level 2: fan fault with potential risk to the fan
+1A2408	0x1A2408 Electric fan, self-diagnosis level 3: fan fault with engine function restriction
+1A2508	0x1A2508 Electric fan, self-diagnosis level 4: serious fan fault
+1A2601	0x1A2601 Electric fan cut-off relay, activation: short circuit to B+
+1A2602	0x1A2602 Electric fan cut-off relay, activation: short circuit to ground
+1A2604	0x1A2604 Electric fan cut-off relay, activation: open circuit
+1A2708	0x1A2708 Electric fan cut-off relay, plausibility: error when switching relay on or off
+1B0004	0x1B0004 Vehicle speed, signal: missing
+1B0108	0x1B0108 Vehicle speed, plausibility: signal implausible
+1B0204	0x1B0204 Vehicle speed, plausibility: speed implausible or CAN bus communication faulty
+1B0301	0x1B0301 Vehicle speed, plausibility: speed too low at low load
+1B0401	0x1B0401 Vehicle speed, signal change: implausible
+1B0501	0x1B0501 Vehicle speed, signal: stuck at zero
+1B0601	0x1B0601 Vehicle speed, signal: stuck
+1B0701	0x1B0701 Vehicle speed, plausibility: speed too high
+1B0B01	0x1B0B01 Vehicle speed, wheel speed sensor front/left, signal change: implausible
+1B0C01	0x1B0C01 Vehicle speed, wheel speed sensor front/right, signal change: implausible
+1B0D01	0x1B0D01 Vehicle speed, wheel speed sensor rear/left, signal change: implausible
+1B0E01	0x1B0E01 Vehicle speed, wheel speed sensor rear/right, signal change: implausible
+1B2002	0x1B2002 EWS tamper protection: no start value programmed
+1B2008	0x1B2008 EWS tamper protection: response implausible
+1B2101	0x1B2101 EWS-DME interface: hardware error
+1B2102	0x1B2102 EWS-DME interface: frame error
+1B2104	0x1B2104 EWS-DME interface: timeout
+1B2108	0x1B2108 EWS-DME interface: checksum error
+1B2201	0x1B2201 DME, internal error, EWS data: no storage available
+1B2202	0x1B2202 DME, internal error, EWS data: enable code storage error
+1B2204	0x1B2204 DME, internal error, EWS data: start value destroyed/ 2-out-of-3 selection failed
+1B2208	0x1B2208 DME, internal error, EWS data: checksum error
+1B2302	0x1B2302 EWS-DME message faulty: frame error
+1B2304	0x1B2304 EWS-DME message faulty: timeout
+1B2801	0x1B2801 DME disable: EWS not enabled
+1B5001	0x1B5001 Terminal 15 monitoring: wake-up line short circuit to B+
+1B5002	0x1B5002 Terminal 15 monitoring: wake-up line short circuit to ground
+1B5004	0x1B5004 Terminal 15 monitoring: message from CAS missing or faulty
+1B5008	0x1B5008 Terminal 15 monitoring: wake-up line signal implausible compared with CAS terminal status message
+1B5101	0x1B5101 Terminal 15_3, line from CAS, electrical: short circuit to B+
+1B5102	0x1B5102 Terminal 15_3, line from CAS, electrical: short circuit to ground
+1B5501	0x1B5501 Terminal 15N: no voltage
+1B5601	0x1B5601 Terminal 15N_1: no voltage
+1B5701	0x1B5701 Terminal 15N_2: no voltage
+1B5801	0x1B5801 Terminal 15N_3: no voltage
+1B8108	0x1B8108 EAC sensor, coding: incorrect
+1B8201	0x1B8201 EAC sensor: electrical, short circuit to B+
+1B8204	0x1B8204 EAC sensor: electrical, short circuit to ground
+1B8208	0x1B8208 EAC sensor: operating range, temperature implausible
+1B9004	0x1B9004 Engine off time, timer KOMBI - timer DME, comparison: timeout or invalid value
+1B9008	0x1B9008 Engine off time, timer KOMBI - timer DME, comparison: KOMBI timer value implausible with engine running/after-run
+1B9104	0x1B9104 Engine off time, timer KOMBI - timer DME, comparison: KOMBI timer value implausible with engine running/after-run
+1B9208	0x1B9208 Engine off time, timer KOMBI - timer DME, comparison: KOMBI timer value implausible during wake-up
+1B9308	0x1B9308 Engine off time, timer KOMBI - timer DME, comparison: KOMBI timer value implausible with engine running
+1B9408	0x1B9408 Engine off time, timer KOMBI - timer DME, comparison: KOMBI timer value implausible during after-run
+1B9508	0x1B9508 Engine off time, plausibility: time too short in correlation with engine coolant cooling
+1B9608	0x1B9608 Engine off time, plausibility: time too long in correlation with engine coolant cooling
+1BAF08	0x1BAF08 Accelerator pedal module - brake pedal, comparison: pedal values implausible relative to each other
+1BD401	0x1BD401 Vehicle speed, wheel speed sensor rear/left, electrical: short circuit to B+
+1BD402	0x1BD402 Vehicle speed, wheel speed sensor rear/left, electrical: short circuit to ground
+1BD404	0x1BD404 Vehicle speed, wheel speed sensor rear/left, electrical: open circuit
+1BD408	0x1BD408 Vehicle speed, wheel speed sensor rear/left, electrical: malfunction
+1BD501	0x1BD501 Vehicle speed, wheel speed sensor front/left, electrical: short circuit to B+
+1BD502	0x1BD502 Vehicle speed, wheel speed sensor front/left, electrical: short circuit to ground
+1BD504	0x1BD504 Vehicle speed, wheel speed sensor front/left, electrical: open circuit
+1BD508	0x1BD508 Vehicle speed, wheel speed sensor front/left, electrical: malfunction
+1BD601	0x1BD601 Vehicle speed, wheel speed sensor rear/right, electrical: short circuit to B+
+1BD602	0x1BD602 Vehicle speed, wheel speed sensor rear/right, electrical: short circuit to ground
+1BD604	0x1BD604 Vehicle speed, wheel speed sensor rear/right, electrical: open circuit
+1BD608	0x1BD608 Vehicle speed, wheel speed sensor rear/right, electrical: malfunction
+1BD701	0x1BD701 Vehicle speed, wheel speed sensor front/right, electrical: short circuit to B+
+1BD702	0x1BD702 Vehicle speed, wheel speed sensor front/right, electrical: short circuit to ground
+1BD704	0x1BD704 Vehicle speed, wheel speed sensor front/right, electrical: open circuit
+1BD708	0x1BD708 Vehicle speed, wheel speed sensor front/right, electrical: malfunction
+1C0001	0x1C0001 Engine oil pressure control, plausibility: pressure fluctuations
+1C0101	0x1C0101 Engine oil pressure control, plausibility, static: pressure too high
+1C0102	0x1C0102 Engine oil pressure control, plausibility, static: pressure too low
+1C0201	0x1C0201 Engine oil pressure control valve, activation: short circuit to B+
+1C0202	0x1C0202 Engine oil pressure control valve, activation: short circuit to ground
+1C0204	0x1C0204 Engine oil pressure control valve, activation: open circuit
+1C0301	0x1C0301 Engine oil pressure control valve: stuck in fully energized position (minimum oil pressure)
+1C0302	0x1C0302 Engine oil pressure control valve: stuck in de-energized position (maximum oil pressure)
+1C0401	0x1C0401 Engine oil pressure control: unstable
+1C2001	0x1C2001 Engine oil pump: pressure too high
+1C2002	0x1C2002 Engine oil pump: pressure too low
+1C3001	0x1C3001 Engine oil pressure sensor, electrical: short circuit to B+
+1C3002	0x1C3002 Engine oil pressure sensor, electrical: short circuit to ground
+1C3101	0x1C3101 Engine oil pressure sensor: plausibility, pressure too high before engine start
+1C3102	0x1C3102 Engine oil pressure sensor: plausibility, pressure too low before engine start
+1C3104	0x1C3104 Engine oil pressure sensor: plausibility, open circuit ground
+1C3108	0x1C3108 Engine oil pressure sensor: signal, stuck
+1C3204	0x1C3204 Engine oil pressure switch: open circuit or switch stuck
+1C3302	0x1C3302 Engine oil pump, activation: short circuit to ground
+1C4002	0x1C4002 Engine oil level: too low
+1C4102	0x1C4102 Engine oil level: too low
+1C5001	0x1C5001 Oil condition sensor: temperature measurement
+1C5002	0x1C5002 Oil condition sensor: level measurement
+1C5004	0x1C5004 Oil condition sensor: communication error
+1C5008	0x1C5008 Oil condition sensor: permittivity error
+1C5104	0x1C5104 Oil condition sensor, communication: no communication
+1D2008	0x1D2008 Map thermostat: stuck open
+1D2204	0x1D2204 Map thermostat, activation: open circuit
+1D2301	0x1D2301 Map thermostat, activation: short circuit to B+
+1D2402	0x1D2402 Map thermostat, activation: short circuit to ground
+1D3901	0x1D3901 EGS, signal monitoring (turbine speed): invalid signal content
+1D3A01	0x1D3A01 EGS, signal monitoring (output speed): invalid signal content
+1D3B01	0x1D3B01 EGS, signal monitoring (gear information): invalid signal content
+1D3C01	0x1D3C01 EGS, signal monitoring (shift status): invalid signal content
+1D3F01	0x1D3F01 Transmission oil temperature at converter outlet: overtemperature with possible damage to transmission oil cooler lines detected
+1D4001	0x1D4001 Transmission oil temperature at converter outlet: overtemperature with damage to transmission oil detected
+1D4101	0x1D4101 Transmission: emergency mode active
+1E0001	0x1E0001 Idle control: engine speed too high
+1E0002	0x1E0002 Idle control: engine speed too low
+1E0101	0x1E0101 Idle control, cold start: engine speed too high
+1E0102	0x1E0102 Idle control, cold start: engine speed too low
+1E5008	0x1E5008 Torque monitoring: plausibility
+1E5108	0x1E5108 Engine torque, request via CAN: cannot be met
+1E5201	0x1E5201 Engine speed limitation with vehicle stationary: idle speed too high for too long
+1F0001	0x1F0001 DME, internal error, RAM: RAM chip
+1F0002	0x1F0002 DME, internal error, RAM: safety computer RAM
+1F0101	0x1F0101 DME, internal error, checksum: boot software
+1F0102	0x1F0102 DME, internal error, checksum: application software
+1F0104	0x1F0104 DME, internal error, checksum: data area
+1F0201	0x1F0201 DME, internal error, NVMY checksum: NVMY check
+1F0304	0x1F0304 DME, internal error, knock sensor chip: SPI communication faulty
+1F0404	0x1F0404 DME, internal error, multiple output stage chip: SPI communication faulty
+1F0601	0x1F0601 Terminal 15N from CAS, switching delay: switches too late
+1F0801	0x1F0801 Warm reset diagnosis: planned software reset
+1F0802	0x1F0802 Warm reset diagnosis: unwanted software reset
 1F0804	0x1F0804 Warm Reset Diagnose: Power On Reset
 1F0808	0x1F0808 Warm Reset Diagnose: Hardware Reset
-1F1601	0x1F1601 DME, Nachlauf: unvollstandiges Herunterfahren erkannt
-1F2004	0x1F2004 Kodierung fehlt: Kodierdaten im EEPROM fehlerhaft
-1F2008	0x1F2008 Kodierung fehlt: keine Kodierung nach Programmierung
-1F2104	0x1F2104 Falscher Datensatz: CAN Timeout
-1F2108	0x1F2108 Falscher Datensatz: Variantenuberwachung
-1F2601	0x1F2601 Kodierung: falsche Variante kodiert
-1F2602	0x1F2602 Kodierung: Variante fehlt
-1F2701	0x1F2701 Kodierung: Fehler beim Schreiben der Variante
-1F2702	0x1F2702 Kodierung: Variantenprufung fehlerhaft
-1F2704	0x1F2704 Kodierung: Unplausible Variante
-1F2801	0x1F2801 DME, Software: Programm ungultig
-1F2802	0x1F2802 DME, Software: Daten ungultig
-1F2804	0x1F2804 DME, Software: Programm und Daten ungultig
-1F3008	0x1F3008 DME, interner Fehler, Fahrpedalmodul: Spannungsversorgung Pedalwertgeber 1
-1F3108	0x1F3108 DME, interner Fehler, Fahrpedalmodul: Spannungsversorgung Pedalwertgeber 2
-1F4001	0x1F4001 Startautomatik, Ansteuerung: Kurzschluss nach Plus
-1F4002	0x1F4002 Startautomatik, Ansteuerung: Kurzschluss nach Masse
-1F4004	0x1F4004 Startautomatik, Ansteuerung: Leitungsunterbrechung
-1F4801	0x1F4801 Entlastungsrelais fur Zundung und Einspritzung: Spannungsversorgung Einspritzung fehlt
-1F4901	0x1F4901 Entlastungsrelais fur Zundung und Einspritzung: Spannungsversorgung Zundung fehlt
-1F4A04	0x1F4A04 Entlastungsrelais fur Zundung und Einspritzung: nicht abgefallen
-1F4A08	0x1F4A08 Entlastungsrelais fur Zundung und Einspritzung: nicht angezogen
-1F4B08	0x1F4B08 Entlastungsrelais fur Zundung und Einspritzung, Schaltverzogerung: schaltet zu spat
-1F5001	0x1F5001 DME, interner Fehler, Innentemperatursensor, elektrisch: Kurzschluss nach Plus
-1F5002	0x1F5002 DME, interner Fehler, Innentemperatursensor, elektrisch: Kurzschluss nach Masse
-200001	0x200001 DME, interner Fehler, Uberwachung Fahrgeschwindigkeitsregelung: FGR Uberwachung
-200002	0x200002 DME, interner Fehler, Uberwachung Fahrgeschwindigkeitsregelung: ACC Uberwachung
-200004	0x200004 DME, interner Fehler, Uberwachung Fahrgeschwindigkeitsregelung: LDM Uberwachung
-200108	0x200108 DME, interner Fehler, Uberwachung Motordrehzahl: Fehlfunktion
-200208	0x200208 DME, interner Fehler, Uberwachung Drehzahlbegrenzung: Fehlfunktion
-200308	0x200308 DME, interner Fehler, Uberwachung Fahrpedalmodul: Fehlfunktion
-200404	0x200404 DME, interner Fehler, Uberwachung Leerlaufregelung: Anforderung I-Anteil unplausibel
-200408	0x200408 DME, interner Fehler, Uberwachung Leerlaufregelung: Anforderung PD-Anteil unplausibel
-200501	0x200501 DME, interner Fehler, Uberwachung externe Momentenanforderung: Anforderung MSR unplausibel
-200502	0x200502 DME, interner Fehler, Uberwachung externe Momentenanforderung: Anforderung ICM unplausibel
-200504	0x200504 DME, interner Fehler, Uberwachung externe Momentenanforderung: Sendesignale unplausibel
-200508	0x200508 DME, interner Fehler, Uberwachung externe Momentenanforderung: Anforderung EGS unplausibel
-200601	0x200601 DME, interner Fehler, Uberwachung Sollmoment: maximales Kupplungsmoment unplausibel
-200602	0x200602 DME, interner Fehler, Uberwachung Sollmoment: minimales Kupplungsmoment unplausibel
-200604	0x200604 DME, interner Fehler, Uberwachung Sollmoment: Verlustmoment unplausibel
-200708	0x200708 DME, interner Fehler, Uberwachung Istmoment: Signal unplausibel
-200808	0x200808 DME, interner Fehler, Uberwachung Hardware: Fehlfunktion
-200C01	0x200C01 DME, interner Fehler: ROM-Fehler
-200C02	0x200C02 DME, interner Fehler: RAM-Fehler
-200C04	0x200C04 DME, interner Fehler: Prozessor-Fehler
-200C08	0x200C08 DME, interner Fehler: Hauptprozessor-Fehler
-200D01	0x200D01 DME, interner Fehler, Uberwachung Sendesignale: Radmomente unplausibel
-200D02	0x200D02 DME, interner Fehler, Uberwachung Sendesignale: Fahrerwunsch unplausibel
-200D04	0x200D04 DME, interner Fehler, Uberwachung Sendesignale: Fahrpedal unplausibel
-200D08	0x200D08 DME, interner Fehler, Uberwachung Sendesignale: CAN-Fehler
-20A701	0x20A701 Motor-Kuhlsystem: Drehzahl Kuhlmittelpumpe ausserhalb der Toleranz
-20A801	0x20A801 Motor-Kuhlsystem: Abschaltung Kuhlmittelpumpe wegen Ubertemperatur
-20A802	0x20A802 Motor-Kuhlsystem: Abschaltung Kuhlmittelpumpe wegen Uberspannung
-20A804	0x20A804 Motor-Kuhlsystem: Abschaltung Kuhlmittelpumpe wegen Blockierung
-20A901	0x20A901 Motor-Kuhlsystem, leistungsreduzierter Betrieb: Kuhlmittelverlust durch Kuhlmittelpumpe erkannt
-20A902	0x20A902 Motor-Kuhlsystem, leistungsreduzierter Betrieb: Versorgungsspannung Kuhlmittelpumpe zu niedrig
-20A904	0x20A904 Motor-Kuhlsystem, leistungsreduzierter Betrieb: Kuhlmittelpumpe Temperaturschwelle 1 uberschritten
-20A908	0x20A908 Motor-Kuhlsystem, leistungsreduzierter Betrieb: Kuhlmittelpumpe Temperaturschwelle 2 uberschritten
-20AA04	0x20AA04 Motor-Kuhlsystem: Kommunikation mit Kuhlmittelpumpe fehlerhaft
-20AB08	0x20AB08 Motor-Kuhlsystem: kein Notlaufsignal an Kuhlmittelpumpe
-20B001	0x20B001 Kupplungsschalter, elektrisch: Kurzschluss nach Plus
-20B002	0x20B002 Kupplungsschalter, elektrisch: Kurzschluss nach Masse
-210201	0x210201 Generator, elektrisch: Fehlfunktion
-210301	0x210301 Generator, Plausibilitat, elektrisch: berechnet
-210401	0x210401 Generator, Temperatur: Ubertemperatur
-210501	0x210501 Generator, Plausibilitat, Temperatur: Ubertemperatur berechnet
-210601	0x210601 Generator, mechanisch: Fehlfunktion
-210701	0x210701 Generator, Regler: Typ falsch
-210801	0x210801 Generator: Typ falsch
-210901	0x210901 Generator, Kommunikation: keine Kommunikation
-213301	0x213301 Powermanagement, Uberspannung: Uberspannung erkannt
-213401	0x213401 Powermanagement, Unterspannung: Unterspannung erkannt
-213501	0x213501 Powermanagement, Batterieuberwachung: Tiefentladung
-213601	0x213601 Powermanagement, Ruhestromuberwachung: Ruhestromverletzung
-213701	0x213701 Powermanagement: Batterieloser Betrieb
-213801	0x213801 Batterie, Transport: Batterie auf Transport geschadigt
-213901	0x213901 Verbraucherreduzierung: aktiv
-213A01	0x213A01 Batterie, Transport, Uberwachung: Batterie auf Transport entladen
-213B01	0x213B01 Powermanagement, Batteriezustandserkennung: Batteriedefekt
-213B08	0x213B08 Powermanagement, Batteriezustandserkennung: Batteriedefekt
-213C01	0x213C01 Powermanagement, Batteriezustandserkennung: Tiefentladung
-213C08	0x213C08 Powermanagement, Batteriezustandserkennung: Tiefentladung
-215401	0x215401 Intelligenter Batteriesensor, Plausibilitat: Spannung unplausibel
-215501	0x215501 Intelligenter Batteriesensor, Plausibilitat: Strom unplausibel
-215601	0x215601 Intelligenter Batteriesensor, Plausibilitat: Temperatur unplausibel
-215701	0x215701 Intelligenter Batteriesensor: Eigendiagnose, Systemfehler
-215801	0x215801 Intelligenter Batteriesensor: Wake-up-Leitung, elektrisch, Kurzschluss nach Plus oder Masse
-215901	0x215901 Intelligenter Batteriesensor: Kompabilitat, Version nicht plausibel
-215A01	0x215A01 Intelligenter Batteriesensor: Wake-up-Leitung, elektrisch, Leitungsunterbrechung
-215B01	0x215B01 Intelligenter Batteriesensor, Kommunikation: keine Kommunikation
-218001	0x218001 Batterieladeeinheit: Interner Fehler
-218101	0x218101 Batterieladeeinheit: Leitungsuberwachung fehlerhaft
-218201	0x218201 Batterieladeeinheit: Zusatzbatterie defekt
-218301	0x218301 Batterieladeeinheit: Fehler im Trennrelais oder Kabelbaum oder Zusatzbatterie tiefentladen
-219001	0x219001 Aktives Motorlager, elektrisch: Kurzschluss nach Plus
-219002	0x219002 Aktives Motorlager, elektrisch: Kurzschluss nach Masse
-219004	0x219004 Aktives Motorlager, elektrisch: Leitungsunterbrechung
-230004	0x230004 Kommunikation Einschlafkoordinator: Zeituberschreitung
-230008	0x230008 Kommunikation Einschlafkoordinator: Nachricht unplausibel
-231101	0x231101 Fehlerspeichereintrag: nur zum Test
-231301	0x231301 Netzwerkfehler: nur zum Test
-231501	0x231501 Fehlerspeichereintrag: Sendepuffer voll
-231502	0x231502 Fehlerspeichereintrag: Senden fehlgeschlagen
-231701	0x231701 CAN-Kommunikation bei Unterspannung: Kommunikationsfehler zur EGS
-231801	0x231801 CAN, Botschaft (Status Getriebesteuergerat, 0x39A) bei Unterspannung: Kommunikationsfehler an FA-CAN
-231802	0x231802 CAN, Botschaft (Status Getriebesteuergerat, 0x39A) bei Unterspannung: Kommunikationsfehler an A-CAN
-231804	0x231804 CAN, Botschaft (Status Getriebesteuergerat, 0x39A) bei Unterspannung: Kommunikationsfehler an FA-CAN und A-CAN
-231901	0x231901 CAN, Botschaft (Daten Getriebestrang, 0x1AF) bei Unterspannung: Kommunikationsfehler an FA-CAN
-231902	0x231902 CAN, Botschaft (Daten Getriebestrang, 0x1AF) bei Unterspannung: Kommunikationsfehler an A-CAN
-231904	0x231904 CAN, Botschaft (Daten Getriebestrang, 0x1AF) bei Unterspannung: Kommunikationsfehler an FA-CAN und A-CAN
-231F04	0x231F04 A- und FA-CAN, Botschaften (Getriebe): fehlen
-233004	0x233004 Dienst (0x5E0, OBD Sensor Diagnosestatus): fehlt
-CD8408	0xCD8408 FlexRay Bus: Controller-Reset durchgefuhrt
-CD840A	0xCD840A FA-CAN Bus: Kommunikationsfehler
-CD8420	0xCD8420 FlexRay Bus: Kommunikationsfehler
-CD8486	0xCD8486 A-CAN Bus: Kommunikationsfehler
-CD8487	0xCD8487 FlexRay Controller, Startup: Fehlfunktion
-CD8508	0xCD8508 FlexRay Bus: Hardware defekt
-CD850A	0xCD850A LIN-Bus, Kommunikation: Bit-Fehler
-CD850B	0xCD850B LIN-Bus, Kommunikation: Unvollstandiges Frame
-CD850C	0xCD850C LIN-Bus, Kommunikation: Prufsumme
-CD8601	0xCD8601 FlexRay Controller, Startup: Synchronisationsfehler
-CD8801	0xCD8801 FlexRay Controller, Startup: maximale Startupzeit uberschritten
-CD8E01	0xCD8E01 LIN Bus, Kommunikationsfehler: Kurzschluss
-CD8E02	0xCD8E02 LIN Bus, Kommunikationsfehler: Leitungsunterbrechung
-CD8F01	0xCD8F01 LIN, Kommunikation (intelligenter Batteriesensor): fehlt
-CD9001	0xCD9001 LIN, Kommunikation (Ladeluft-Kuhlmittelpumpe): fehlt
-CD9002	0xCD9002 LIN, Kommunikation (Ladeluft-Kuhlmittelpumpe): fehlerhaft
-CD9101	0xCD9101 Batterieladeeinheit, LIN Kommunikation: Zeituberschreitung
-CD9102	0xCD9102 Batterieladeeinheit, LIN Kommunikation: ungultige Botschaft
-CD9201	0xCD9201 LIN, Kommunikation (Kuhlerjalousie): fehlt
-CD9202	0xCD9202 LIN, Kommunikation (Kuhlerjalousie): ungultiger Botschaftsinhalt
-CD9304	0xCD9304 Bitserielle Datenschnittstelle, Signal: Kommunikationsfehler
-CD9402	0xCD9402 FlexRay, Botschaft (Anforderung Drehmoment Kurbelwelle Fahrdynamik, 58.1.4): Aliveprufung
-CD9404	0xCD9404 FlexRay, Botschaft (Anforderung Drehmoment Kurbelwelle Fahrdynamik, 58.1.4): fehlt
-CD9408	0xCD9408 FlexRay, Botschaft (Anforderung Drehmoment Kurbelwelle Fahrdynamik, 58.1.4): Prufsumme falsch
-CD9430	0xCD9430 CAN-Kommunikation bei Unterspannung: Kommunikationsfehler zur EGS
-CD9431	0xCD9431 CAN, Botschaft (Status Getriebesteuergerat, 0x39A) bei Unterspannung: Kommunikationsfehler an FA-CAN
-CD9432	0xCD9432 CAN, Botschaft (Status Getriebesteuergerat, 0x39A) bei Unterspannung: Kommunikationsfehler an A-CAN
-CD9433	0xCD9433 CAN, Botschaft (Status Getriebesteuergerat, 0x39A) bei Unterspannung: Kommunikationsfehler an FA-CAN und A-CAN
-CD9434	0xCD9434 CAN, Botschaft (Daten Getriebestrang, 0x1AF) bei Unterspannung: Kommunikationsfehler an FA-CAN
-CD9435	0xCD9435 CAN, Botschaft (Daten Getriebestrang, 0x1AF) bei Unterspannung: Kommunikationsfehler an A-CAN
-CD9436	0xCD9436 CAN, Botschaft (Daten Getriebestrang, 0x1AF) bei Unterspannung: Kommunikationsfehler an FA-CAN und A-CAN
-CD9502	0xCD9502 FlexRay, Botschaft (Anforderung Radmoment Antriebstrang Summe Stabilisierung, 43.1.4): Aliveprufung
-CD9504	0xCD9504 FlexRay, Botschaft (Anforderung Radmoment Antriebstrang Summe Stabilisierung, 43.1.4): fehlt
-CD9508	0xCD9508 FlexRay, Botschaft (Anforderung Radmoment Antriebstrang Summe Stabilisierung, 43.1.4): Prufsumme falsch
-CD9602	0xCD9602 FlexRay, Botschaft (Anforderung Radmoment Antriebsstrang Summe Rekuperation, 47.0.2): Aliveprufung
-CD9604	0xCD9604 FlexRay, Botschaft (Anforderung Radmoment Antriebsstrang Summe Rekuperation, 47.0.2): fehlt
-CD9608	0xCD9608 FlexRay, Botschaft (Anforderung Radmoment Antriebsstrang Summe Rekuperation, 47.0.2): Prufsumme falsch
-CD9702	0xCD9702 FlexRay, Botschaft (Konfiguration Schalter Fahrdynamik, 272.4.8): Aliveprufung
-CD9704	0xCD9704 FlexRay, Botschaft (Konfiguration Schalter Fahrdynamik, 272.4.8): fehlt
-CD9708	0xCD9708 FlexRay, Botschaft (Konfiguration Schalter Fahrdynamik, 272.4.8): Prufsumme falsch
-CD9804	0xCD9804 FlexRay, Botschaft (Einheiten BN2020, 252.0.4 ): fehlt
-CD9902	0xCD9902 FlexRay, Botschaft (Geschwindigkeit Fahrzeug, 55.3.4): Aliveprufung
-CD9904	0xCD9904 FlexRay, Botschaft (Geschwindigkeit Fahrzeug, 55.3.4): fehlt
-CD9908	0xCD9908 FlexRay, Botschaft (Geschwindigkeit Fahrzeug, 55.3.4): Prufsumme falsch
-CD9A02	0xCD9A02 FlexRay, Botschaft (Ist Bremsmoment Summe, 43.3.4): Aliveprufung
-CD9A04	0xCD9A04 FlexRay, Botschaft (Ist Bremsmoment Summe, 43.3.4): fehlt
-CD9A08	0xCD9A08 FlexRay, Botschaft (Ist Bremsmoment Summe, 43.3.4): Prufsumme falsch
-CD9B02	0xCD9B02 FlexRay, Botschaft (Ist Drehzahl Rad, 46.1.2): Aliveprufung
-CD9B04	0xCD9B04 FlexRay, Botschaft (Ist Drehzahl Rad, 46.1.2): fehlt
-CD9B08	0xCD9B08 FlexRay, Botschaft (Ist Drehzahl Rad, 46.1.2): Prufsumme falsch
-CD9C02	0xCD9C02 FlexRay, Botschaft (Ist Lenkwinkel Fahrer, 59.0.2): Aliveprufung
-CD9C04	0xCD9C04 FlexRay, Botschaft (Ist Lenkwinkel Fahrer, 59.0.2): fehlt
-CD9C08	0xCD9C08 FlexRay, Botschaft (Ist Lenkwinkel Fahrer, 59.0.2): Prufsumme falsch
-CD9D02	0xCD9D02 FlexRay, Botschaft (Langsbeschleunigung Schwerpunkt, 55.0.2): Aliveprufung
-CD9D04	0xCD9D04 FlexRay, Botschaft (Langsbeschleunigung Schwerpunkt, 55.0.2): fehlt
-CD9D08	0xCD9D08 FlexRay, Botschaft (Langsbeschleunigung Schwerpunkt, 55.0.2): Prufsumme falsch
-CD9E02	0xCD9E02 FlexRay, Botschaft (Querbeschleunigung Schwerpunkt, 55.0.2): Aliveprufung
-CD9E04	0xCD9E04 FlexRay, Botschaft (Querbeschleunigung Schwerpunkt, 55.0.2): fehlt
-CD9E08	0xCD9E08 FlexRay, Botschaft (Querbeschleunigung Schwerpunkt, 55.0.2): Prufsumme falsch
-CD9F02	0xCD9F02 FlexRay, Botschaft (Status Stabilisierung DSC, 47.1.2): Aliveprufung
-CD9F04	0xCD9F04 FlexRay, Botschaft (Status Stabilisierung DSC, 47.1.2): fehlt
-CD9F08	0xCD9F08 FlexRay, Botschaft (Status Stabilisierung DSC, 47.1.2): Prufsumme falsch
-CDA002	0xCDA002 FlexRay, Botschaft (Anforderung Radmoment Antriebstrang Summe FAS, 33.1.4): Aliveprufung
-CDA004	0xCDA004 FlexRay, Botschaft (Anforderung Radmoment Antriebstrang Summe FAS, 33.1.4): fehlt
-CDA008	0xCDA008 FlexRay, Botschaft (Anforderung Radmoment Antriebstrang Summe FAS, 33.1.4): Prufsumme falsch
-CDA102	0xCDA102 FlexRay, Botschaft (Neigung Fahrbahn, 56.1.2): Aliveprufung
-CDA104	0xCDA104 FlexRay, Botschaft (Neigung Fahrbahn, 56.1.2): fehlt
-CDA108	0xCDA108 FlexRay, Botschaft (Neigung Fahrbahn, 56.1.2): Prufsumme falsch
-CDA202	0xCDA202 FlexRay, Botschaft (Anforderung Leistung Elektrisch EPS, 234.0.2): Aliveprufung
-CDA204	0xCDA204 FlexRay, Botschaft (Anforderung Leistung Elektrisch EPS, 234.0.2): fehlt
-CDA208	0xCDA208 FlexRay, Botschaft (Anforderung Leistung Elektrisch EPS, 234.0.2): Prufsumme falsch
-CDA302	0xCDA302 FlexRay, Botschaft (Status Fahrzeugstillstand, 263.1.4): Aliveprufung
-CDA304	0xCDA304 FlexRay, Botschaft (Status Fahrzeugstillstand, 263.1.4): fehlt
-CDA308	0xCDA308 FlexRay, Botschaft (Status Fahrzeugstillstand, 263.1.4): Prufsumme falsch
-CDA426	0xCDA426 FlexRay, Botschaft (Status Verteilung Langsmoment Vorderachse Hinterachse, 19.3.4): fehlt
-CDA428	0xCDA428 FlexRay, Botschaft (Status Verteilung Langsmoment Vorderachse Hinterachse, 19.3.4): Aliveprufung
-CDA429	0xCDA429 FlexRay, Botschaft (Status Verteilung Langsmoment Vorderachse Hinterachse, 19.3.4): Prufsumme falsch
-CDA491	0xCDA491 FlexRay, Botschaft (Soll Verteilung Langsmoment Vorderachse Hinterachse, 43.1.4): Aliveprufung
-CDA492	0xCDA492 FlexRay, Botschaft (Soll Verteilung Langsmoment Vorderachse Hinterachse, 43.1.4): Prufsumme falsch
-CDA493	0xCDA493 FlexRay, Botschaft (Soll Verteilung Langsmoment Vorderachse Hinterachse, 43.1.4): fehlt
-CDA524	0xCDA524 FA-CAN, Botschaft (Status Elektrische Kraftstoffpumpe, 0x335): fehlt
-CDA602	0xCDA602 FA-CAN, Botschaft (Anforderung Drehmoment Kurbelwelle Getriebe 2, 0xA0): Aliveprufung
-CDA604	0xCDA604 FA-CAN, Botschaft (Anforderung Drehmoment Kurbelwelle Getriebe 2, 0xA0): fehlt
-CDA608	0xCDA608 FA-CAN, Botschaft (Anforderung Drehmoment Kurbelwelle Getriebe 2, 0xA0): Prufsumme falsch
-CDA702	0xCDA702 FA-CAN, Botschaft (Status Fahrzeugstillstand Parkbremse, 0x2DC): Aliveprufung
-CDA704	0xCDA704 FA-CAN, Botschaft (Status Fahrzeugstillstand Parkbremse, 0x2DC): fehlt
-CDA708	0xCDA708 FA-CAN, Botschaft (Status Fahrzeugstillstand Parkbremse, 0x2DC): Prufsumme falsch
-CDA802	0xCDA802 FA-CAN, Botschaft (Relativzeit, 0x328): Aliveprufung
-CDA804	0xCDA804 FA-CAN, Botschaft (Relativzeit, 0x328): fehlt
-CDA808	0xCDA808 FA-CAN, Botschaft (Relativzeit, 0x328): Prufsumme falsch
-CDA902	0xCDA902 FA-CAN, Botschaft (Status Anhanger, 0x2E4): Aliveprufung
-CDA904	0xCDA904 FA-CAN, Botschaft (Status Anhanger, 0x2E4): fehlt
-CDA908	0xCDA908 FA-CAN, Botschaft (Status Anhanger, 0x2E4): Prufsumme falsch
-CDAB02	0xCDAB02 FA-CAN, Botschaft (Status Gang Ruckwarts, 0x3B0): Aliveprufung
-CDAB04	0xCDAB04 FA-CAN, Botschaft (Status Gang Ruckwarts, 0x3B0): fehlt
-CDAB08	0xCDAB08 FA-CAN, Botschaft (Status Gang Ruckwarts, 0x3B0): Prufsumme falsch
-CDAC04	0xCDAC04 FA-CAN, Botschaft (Status Getriebesteuergerat, 0x39A): fehlt
-CDAD02	0xCDAD02 FA-CAN, Botschaft (Steuerung Crashabschaltung elektrische Kraftstoffpumpe, 0x135): Aliveprufung
-CDAD04	0xCDAD04 FA-CAN, Botschaft (Steuerung Crashabschaltung elektrische Kraftstoffpumpe, 0x135): fehlt
-CDAD08	0xCDAD08 FA-CAN, Botschaft (Steuerung Crashabschaltung elektrische Kraftstoffpumpe, 0x135): Prufsumme falsch
-CDAE02	0xCDAE02 FA-CAN, Botschaft (Uhrzeit/Datum, 0x2F8): Aliveprufung
-CDAE04	0xCDAE04 FA-CAN, Botschaft (Uhrzeit/Datum, 0x2F8): fehlt
-CDAE08	0xCDAE08 FA-CAN, Botschaft (Uhrzeit/Datum, 0x2F8): Prufsumme falsch
-CDAF02	0xCDAF02 FA-CAN, Botschaft (ZV und Klappenzustand, 0x2FC): Aliveprufung
-CDAF04	0xCDAF04 FA-CAN, Botschaft (ZV und Klappenzustand, 0x2FC): fehlt
-CDAF08	0xCDAF08 FA-CAN, Botschaft (ZV und Klappenzustand, 0x2FC): Prufsumme falsch
-CDB002	0xCDB002 FA-CAN, Botschaft (Daten Getriebestrang, 0x1AF): Aliveprufung
-CDB004	0xCDB004 FA-CAN, Botschaft (Daten Getriebestrang, 0x1AF): fehlt
-CDB008	0xCDB008 FA-CAN, Botschaft (Daten Getriebestrang, 0x1AF): Prufsumme falsch
-CDB102	0xCDB102 FA-CAN, Botschaft (Anforderung Drehmoment Kurbelwelle Getriebe, 0xB0): Aliveprufung
-CDB104	0xCDB104 FA-CAN, Botschaft (Anforderung Drehmoment Kurbelwelle Getriebe, 0xB0): fehlt
-CDB108	0xCDB108 FA-CAN, Botschaft (Anforderung Drehmoment Kurbelwelle Getriebe, 0xB0): Prufsumme falsch
-CDB204	0xCDB204 FA-CAN, Botschaft (Aussentemperatur, 0x2CA): fehlt
-CDB302	0xCDB302 FA-CAN, Botschaft (Daten Anzeige Getriebestrang, 0x3FD): Aliveprufung
-CDB304	0xCDB304 FA-CAN, Botschaft (Daten Anzeige Getriebestrang, 0x3FD): fehlt
-CDB308	0xCDB308 FA-CAN, Botschaft (Daten Anzeige Getriebestrang, 0x3FD): Prufsumme falsch
-CDB402	0xCDB402 FA-CAN, Botschaft (Fahrzeugzustand, 0x3A0): Aliveprufung
-CDB404	0xCDB404 FA-CAN, Botschaft (Fahrzeugzustand, 0x3A0): fehlt
-CDB408	0xCDB408 FA-CAN, Botschaft (Fahrzeugzustand, 0x3A0): Prufsumme falsch
-CDB502	0xCDB502 FA-CAN, Botschaft (Kilometerstand/Reichweite, 0x330): Aliveprufung
-CDB504	0xCDB504 FA-CAN, Botschaft (Kilometerstand/Reichweite, 0x330): fehlt
-CDB508	0xCDB508 FA-CAN, Botschaft (Kilometerstand/Reichweite, 0x330): Prufsumme falsch
-CDB602	0xCDB602 FA-CAN, Botschaft (Klemmen, 0x12F): Aliveprufung
-CDB604	0xCDB604 FA-CAN, Botschaft (Klemmen, 0x12F): fehlt
-CDB608	0xCDB608 FA-CAN, Botschaft (Klemmen, 0x12F): Prufsumme falsch
-CDB702	0xCDB702 FA-CAN, Botschaft (Nachlaufzeit Stromversorgung, 0x3BE): Aliveprufung
-CDB704	0xCDB704 FA-CAN, Botschaft (Nachlaufzeit Stromversorgung, 0x3BE): fehlt
-CDB708	0xCDB708 FA-CAN, Botschaft (Nachlaufzeit Stromversorgung, 0x3BE): Prufsumme falsch
-CDB802	0xCDB802 FA-CAN, Botschaft (Anforderung Klimaanlage, 0x2F9): Aliveprufung
-CDB804	0xCDB804 FA-CAN, Botschaft (Anforderung Klimaanlage, 0x2F9): fehlt
-CDB808	0xCDB808 FA-CAN, Botschaft (Anforderung Klimaanlage, 0x2F9): Prufsumme falsch
-CDB904	0xCDB904 FA-CAN, Botschaft (Diagnose OBD Getriebe, 0x396): fehlt
-CDBB02	0xCDBB02 A-CAN, Botschaft (Anforderung Drehmoment Kurbelwelle Getriebe 2, 0xA0): Aliveprufung
-CDBB04	0xCDBB04 A-CAN, Botschaft (Anforderung Drehmoment Kurbelwelle Getriebe 2, 0xA0): fehlt
-CDBB08	0xCDBB08 A-CAN, Botschaft (Anforderung Drehmoment Kurbelwelle Getriebe 2, 0xA0): Prufsumme falsch
-CDBC02	0xCDBC02 A-CAN, Botschaft (Anforderung Leistung Elektrisch PCU, 0x33F): Aliveprufung
-CDBC04	0xCDBC04 A-CAN, Botschaft (Anforderung Leistung Elektrisch PCU, 0x33F): fehlt
-CDBC08	0xCDBC08 A-CAN, Botschaft (Anforderung Leistung Elektrisch PCU, 0x33F): Prufsumme falsch
-CDBD02	0xCDBD02 A-CAN, Botschaft (Status Energieerzeugung BN2, 0x2AF): Aliveprufung
-CDBD04	0xCDBD04 A-CAN, Botschaft (Status Energieerzeugung BN2, 0x2AF): fehlt
-CDBD08	0xCDBD08 A-CAN, Botschaft (Status Energieerzeugung BN2, 0x2AF): Prufsumme falsch
-CDBE02	0xCDBE02 A-CAN, Botschaft (Anzeige Drehzahl Motor Dynamisierung, 0xF8): Aliveprufung
-CDBE04	0xCDBE04 A-CAN, Botschaft (Anzeige Drehzahl Motor Dynamisierung, 0xF8): fehlt
-CDBE08	0xCDBE08 A-CAN, Botschaft (Anzeige Drehzahl Motor Dynamisierung, 0xF8): Prufsumme falsch
-CDBF04	0xCDBF04 A-CAN, Botschaft (Status Getriebesteuergerat, 0x39A): fehlt
-CDC004	0xCDC004 A-CAN, Botschaft (Diagnose OBD Getriebe, 0x396): fehlt
-CDC102	0xCDC102 A-CAN, Botschaft (Daten Getriebestrang, 0x1AF): Aliveprufung
-CDC104	0xCDC104 A-CAN, Botschaft (Daten Getriebestrang, 0x1AF): fehlt
-CDC108	0xCDC108 A-CAN, Botschaft (Daten Getriebestrang, 0x1AF): Prufsumme falsch
-CDC202	0xCDC202 A-CAN, Botschaft (Anforderung Drehmoment Kurbelwelle Getriebe, 0xB0): Aliveprufung
-CDC204	0xCDC204 A-CAN, Botschaft (Anforderung Drehmoment Kurbelwelle Getriebe, 0xB0): fehlt
-CDC208	0xCDC208 A-CAN, Botschaft (Anforderung Drehmoment Kurbelwelle Getriebe, 0xB0): Prufsumme falsch
-CDC302	0xCDC302 A-CAN, Botschaft (Status Elektrische Kraftstoffpumpe, 0x335): Aliveprufung
-CDC304	0xCDC304 A-CAN, Botschaft (Status Elektrische Kraftstoffpumpe, 0x335): fehlt
-CDC308	0xCDC308 A-CAN, Botschaft (Status Elektrische Kraftstoffpumpe, 0x335): Prufsumme falsch
-CDCA08	0xCDCA08 Getriebesteuerung: Fehlerverwaltung Getriebe
-FFFFFF	unbekannter Fehlerort
+1F1601	0x1F1601 DME, after-run: incomplete shutdown detected
+1F2004	0x1F2004 Coding missing: coding data in EEPROM faulty
+1F2008	0x1F2008 Coding missing: no coding after programming
+1F2104	0x1F2104 Incorrect data record: CAN timeout
+1F2108	0x1F2108 Incorrect data record: variant monitoring
+1F2601	0x1F2601 Coding: wrong variant coded
+1F2602	0x1F2602 Coding: variant missing
+1F2701	0x1F2701 Coding: error writing variant
+1F2702	0x1F2702 Coding: variant check faulty
+1F2704	0x1F2704 Coding: implausible variant
+1F2801	0x1F2801 DME, software: program invalid
+1F2802	0x1F2802 DME, software: data invalid
+1F2804	0x1F2804 DME, software: program and data invalid
+1F3008	0x1F3008 DME, internal error, accelerator pedal module: power supply pedal position sensor 1
+1F3108	0x1F3108 DME, internal error, accelerator pedal module: power supply pedal position sensor 2
+1F4001	0x1F4001 Automatic start, activation: short circuit to B+
+1F4002	0x1F4002 Automatic start, activation: short circuit to ground
+1F4004	0x1F4004 Automatic start, activation: open circuit
+1F4801	0x1F4801 Relief relay for ignition and injection: injection power supply missing
+1F4901	0x1F4901 Relief relay for ignition and injection: ignition power supply missing
+1F4A04	0x1F4A04 Relief relay for ignition and injection: not released
+1F4A08	0x1F4A08 Relief relay for ignition and injection: not picked up
+1F4B08	0x1F4B08 Relief relay for ignition and injection, switching delay: switches too late
+1F5001	0x1F5001 DME, internal error, internal temperature sensor, electrical: short circuit to B+
+1F5002	0x1F5002 DME, internal error, internal temperature sensor, electrical: short circuit to ground
+200001	0x200001 DME, internal error, cruise control monitoring: FGR monitoring
+200002	0x200002 DME, internal error, cruise control monitoring: ACC monitoring
+200004	0x200004 DME, internal error, cruise control monitoring: LDM monitoring
+200108	0x200108 DME, internal error, engine speed monitoring: malfunction
+200208	0x200208 DME, internal error, engine speed limitation monitoring: malfunction
+200308	0x200308 DME, internal error, accelerator pedal module monitoring: malfunction
+200404	0x200404 DME, internal error, idle control monitoring: I-component request implausible
+200408	0x200408 DME, internal error, idle control monitoring: PD-component request implausible
+200501	0x200501 DME, internal error, external torque request monitoring: MSR request implausible
+200502	0x200502 DME, internal error, external torque request monitoring: ICM request implausible
+200504	0x200504 DME, internal error, external torque request monitoring: transmitted signals implausible
+200508	0x200508 DME, internal error, external torque request monitoring: EGS request implausible
+200601	0x200601 DME, internal error, setpoint torque monitoring: maximum clutch torque implausible
+200602	0x200602 DME, internal error, setpoint torque monitoring: minimum clutch torque implausible
+200604	0x200604 DME, internal error, setpoint torque monitoring: loss torque implausible
+200708	0x200708 DME, internal error, actual torque monitoring: signal implausible
+200808	0x200808 DME, internal error, hardware monitoring: malfunction
+200C01	0x200C01 DME, internal error: ROM error
+200C02	0x200C02 DME, internal error: RAM error
+200C04	0x200C04 DME, internal error: processor error
+200C08	0x200C08 DME, internal error: main processor error
+200D01	0x200D01 DME, internal error, transmitted signals monitoring: wheel torques implausible
+200D02	0x200D02 DME, internal error, transmitted signals monitoring: driver request implausible
+200D04	0x200D04 DME, internal error, transmitted signals monitoring: accelerator pedal implausible
+200D08	0x200D08 DME, internal error, transmitted signals monitoring: CAN error
+20A701	0x20A701 Engine cooling system: coolant pump speed outside tolerance
+20A801	0x20A801 Engine cooling system: coolant pump shutdown due to overtemperature
+20A802	0x20A802 Engine cooling system: coolant pump shutdown due to overvoltage
+20A804	0x20A804 Engine cooling system: coolant pump shutdown due to blockage
+20A901	0x20A901 Engine cooling system, reduced-power operation: coolant loss detected by coolant pump
+20A902	0x20A902 Engine cooling system, reduced-power operation: coolant pump supply voltage too low
+20A904	0x20A904 Engine cooling system, reduced-power operation: coolant pump temperature threshold 1 exceeded
+20A908	0x20A908 Engine cooling system, reduced-power operation: coolant pump temperature threshold 2 exceeded
+20AA04	0x20AA04 Engine cooling system: communication with coolant pump faulty
+20AB08	0x20AB08 Engine cooling system: no emergency mode signal at coolant pump
+20B001	0x20B001 Clutch switch, electrical: short circuit to B+
+20B002	0x20B002 Clutch switch, electrical: short circuit to ground
+210201	0x210201 Alternator, electrical: malfunction
+210301	0x210301 Alternator, plausibility, electrical: calculated
+210401	0x210401 Alternator, temperature: overtemperature
+210501	0x210501 Alternator, plausibility, temperature: overtemperature calculated
+210601	0x210601 Alternator, mechanical: malfunction
+210701	0x210701 Alternator, regulator: wrong type
+210801	0x210801 Alternator: wrong type
+210901	0x210901 Alternator, communication: no communication
+213301	0x213301 Power management, overvoltage: overvoltage detected
+213401	0x213401 Power management, undervoltage: undervoltage detected
+213501	0x213501 Power management, battery monitoring: deep discharge
+213601	0x213601 Power management, closed-circuit current monitoring: closed-circuit current violation
+213701	0x213701 Power management: battery-less operation
+213801	0x213801 Battery, transport: battery damaged during transport
+213901	0x213901 Consumer reduction: active
+213A01	0x213A01 Battery, transport, monitoring: battery discharged during transport
+213B01	0x213B01 Power management, battery condition detection: battery defect
+213B08	0x213B08 Power management, battery condition detection: battery defect
+213C01	0x213C01 Power management, battery condition detection: deep discharge
+213C08	0x213C08 Power management, battery condition detection: deep discharge
+215401	0x215401 Intelligent battery sensor, plausibility: voltage implausible
+215501	0x215501 Intelligent battery sensor, plausibility: current implausible
+215601	0x215601 Intelligent battery sensor, plausibility: temperature implausible
+215701	0x215701 Intelligent battery sensor: self-diagnosis, system error
+215801	0x215801 Intelligent battery sensor: wake-up line, electrical, short circuit to B+ or ground
+215901	0x215901 Intelligent battery sensor: compatibility, version not plausible
+215A01	0x215A01 Intelligent battery sensor: wake-up line, electrical, open circuit
+215B01	0x215B01 Intelligent battery sensor, communication: no communication
+218001	0x218001 Battery charging unit: internal error
+218101	0x218101 Battery charging unit: line monitoring faulty
+218201	0x218201 Battery charging unit: auxiliary battery defective
+218301	0x218301 Battery charging unit: fault in isolating relay or wiring harness or auxiliary battery deeply discharged
+219001	0x219001 Active engine mount, electrical: short circuit to B+
+219002	0x219002 Active engine mount, electrical: short circuit to ground
+219004	0x219004 Active engine mount, electrical: open circuit
+230004	0x230004 Sleep coordinator communication: timeout
+230008	0x230008 Sleep coordinator communication: message implausible
+231101	0x231101 Fault memory entry: for test only
+231301	0x231301 Network error: for test only
+231501	0x231501 Fault memory entry: transmit buffer full
+231502	0x231502 Fault memory entry: sending failed
+231701	0x231701 CAN communication during undervoltage: communication error to EGS
+231801	0x231801 CAN, message (transmission control unit status, 0x39A) during undervoltage: communication error on FA-CAN
+231802	0x231802 CAN, message (transmission control unit status, 0x39A) during undervoltage: communication error on A-CAN
+231804	0x231804 CAN, message (transmission control unit status, 0x39A) during undervoltage: communication error on FA-CAN and A-CAN
+231901	0x231901 CAN, message (transmission data, 0x1AF) during undervoltage: communication error on FA-CAN
+231902	0x231902 CAN, message (transmission data, 0x1AF) during undervoltage: communication error on A-CAN
+231904	0x231904 CAN, message (transmission data, 0x1AF) during undervoltage: communication error on FA-CAN and A-CAN
+231F04	0x231F04 A- and FA-CAN, messages (transmission): missing
+233004	0x233004 Service (0x5E0, OBD sensor diagnosis status): missing
+CD8408	0xCD8408 FlexRay bus: controller reset performed
+CD840A	0xCD840A FA-CAN bus: communication error
+CD8420	0xCD8420 FlexRay bus: communication error
+CD8486	0xCD8486 A-CAN bus: communication error
+CD8487	0xCD8487 FlexRay controller, startup: malfunction
+CD8508	0xCD8508 FlexRay bus: hardware defective
+CD850A	0xCD850A LIN bus, communication: bit error
+CD850B	0xCD850B LIN bus, communication: incomplete frame
+CD850C	0xCD850C LIN bus, communication: checksum
+CD8601	0xCD8601 FlexRay controller, startup: synchronization error
+CD8801	0xCD8801 FlexRay controller, startup: maximum startup time exceeded
+CD8E01	0xCD8E01 LIN bus, communication error: short circuit
+CD8E02	0xCD8E02 LIN bus, communication error: open circuit
+CD8F01	0xCD8F01 LIN, communication (intelligent battery sensor): missing
+CD9001	0xCD9001 LIN, communication (charge air coolant pump): missing
+CD9002	0xCD9002 LIN, communication (charge air coolant pump): faulty
+CD9101	0xCD9101 Battery charging unit, LIN communication: timeout
+CD9102	0xCD9102 Battery charging unit, LIN communication: invalid message
+CD9201	0xCD9201 LIN, communication (radiator shutter): missing
+CD9202	0xCD9202 LIN, communication (radiator shutter): invalid message content
+CD9304	0xCD9304 Bit-serial data interface, signal: communication error
+CD9402	0xCD9402 FlexRay, message (request torque crankshaft driving dynamics, 58.1.4): alive check
+CD9404	0xCD9404 FlexRay, message (request torque crankshaft driving dynamics, 58.1.4): missing
+CD9408	0xCD9408 FlexRay, message (request torque crankshaft driving dynamics, 58.1.4): checksum wrong
+CD9430	0xCD9430 CAN communication at undervoltage: communication error to EGS
+CD9431	0xCD9431 CAN, message (status transmission control unit, 0x39A) at undervoltage: communication error on FA-CAN
+CD9432	0xCD9432 CAN, message (status transmission control unit, 0x39A) at undervoltage: communication error on A-CAN
+CD9433	0xCD9433 CAN, message (status transmission control unit, 0x39A) at undervoltage: communication error on FA-CAN and A-CAN
+CD9434	0xCD9434 CAN, message (drivetrain data, 0x1AF) at undervoltage: communication error on FA-CAN
+CD9435	0xCD9435 CAN, message (drivetrain data, 0x1AF) at undervoltage: communication error on A-CAN
+CD9436	0xCD9436 CAN, message (drivetrain data, 0x1AF) at undervoltage: communication error on FA-CAN and A-CAN
+CD9502	0xCD9502 FlexRay, message (request wheel torque drivetrain sum stabilization, 43.1.4): alive check
+CD9504	0xCD9504 FlexRay, message (request wheel torque drivetrain sum stabilization, 43.1.4): missing
+CD9508	0xCD9508 FlexRay, message (request wheel torque drivetrain sum stabilization, 43.1.4): checksum wrong
+CD9602	0xCD9602 FlexRay, message (request wheel torque drivetrain sum recuperation, 47.0.2): alive check
+CD9604	0xCD9604 FlexRay, message (request wheel torque drivetrain sum recuperation, 47.0.2): missing
+CD9608	0xCD9608 FlexRay, message (request wheel torque drivetrain sum recuperation, 47.0.2): checksum wrong
+CD9702	0xCD9702 FlexRay, message (configuration switch driving dynamics, 272.4.8): alive check
+CD9704	0xCD9704 FlexRay, message (configuration switch driving dynamics, 272.4.8): missing
+CD9708	0xCD9708 FlexRay, message (configuration switch driving dynamics, 272.4.8): checksum wrong
+CD9804	0xCD9804 FlexRay, message (units BN2020, 252.0.4 ): missing
+CD9902	0xCD9902 FlexRay, message (vehicle speed, 55.3.4): alive check
+CD9904	0xCD9904 FlexRay, message (vehicle speed, 55.3.4): missing
+CD9908	0xCD9908 FlexRay, message (vehicle speed, 55.3.4): checksum wrong
+CD9A02	0xCD9A02 FlexRay, message (actual brake torque sum, 43.3.4): alive check
+CD9A04	0xCD9A04 FlexRay, message (actual brake torque sum, 43.3.4): missing
+CD9A08	0xCD9A08 FlexRay, message (actual brake torque sum, 43.3.4): checksum wrong
+CD9B02	0xCD9B02 FlexRay, message (actual wheel speed, 46.1.2): alive check
+CD9B04	0xCD9B04 FlexRay, message (actual wheel speed, 46.1.2): missing
+CD9B08	0xCD9B08 FlexRay, message (actual wheel speed, 46.1.2): checksum wrong
+CD9C02	0xCD9C02 FlexRay, message (actual steering angle driver, 59.0.2): alive check
+CD9C04	0xCD9C04 FlexRay, message (actual steering angle driver, 59.0.2): missing
+CD9C08	0xCD9C08 FlexRay, message (actual steering angle driver, 59.0.2): checksum wrong
+CD9D02	0xCD9D02 FlexRay, message (longitudinal acceleration center of gravity, 55.0.2): alive check
+CD9D04	0xCD9D04 FlexRay, message (longitudinal acceleration center of gravity, 55.0.2): missing
+CD9D08	0xCD9D08 FlexRay, message (longitudinal acceleration center of gravity, 55.0.2): checksum wrong
+CD9E02	0xCD9E02 FlexRay, message (lateral acceleration center of gravity, 55.0.2): alive check
+CD9E04	0xCD9E04 FlexRay, message (lateral acceleration center of gravity, 55.0.2): missing
+CD9E08	0xCD9E08 FlexRay, message (lateral acceleration center of gravity, 55.0.2): checksum wrong
+CD9F02	0xCD9F02 FlexRay, message (status stabilization DSC, 47.1.2): alive check
+CD9F04	0xCD9F04 FlexRay, message (status stabilization DSC, 47.1.2): missing
+CD9F08	0xCD9F08 FlexRay, message (status stabilization DSC, 47.1.2): checksum wrong
+CDA002	0xCDA002 FlexRay, message (request wheel torque drivetrain sum FAS, 33.1.4): alive check
+CDA004	0xCDA004 FlexRay, message (request wheel torque drivetrain sum FAS, 33.1.4): missing
+CDA008	0xCDA008 FlexRay, message (request wheel torque drivetrain sum FAS, 33.1.4): checksum wrong
+CDA102	0xCDA102 FlexRay, message (road inclination, 56.1.2): alive check
+CDA104	0xCDA104 FlexRay, message (road inclination, 56.1.2): missing
+CDA108	0xCDA108 FlexRay, message (road inclination, 56.1.2): checksum wrong
+CDA202	0xCDA202 FlexRay, message (request electrical power EPS, 234.0.2): alive check
+CDA204	0xCDA204 FlexRay, message (request electrical power EPS, 234.0.2): missing
+CDA208	0xCDA208 FlexRay, message (request electrical power EPS, 234.0.2): checksum wrong
+CDA302	0xCDA302 FlexRay, message (status vehicle standstill, 263.1.4): alive check
+CDA304	0xCDA304 FlexRay, message (status vehicle standstill, 263.1.4): missing
+CDA308	0xCDA308 FlexRay, message (status vehicle standstill, 263.1.4): checksum wrong
+CDA426	0xCDA426 FlexRay, message (status distribution longitudinal torque front axle rear axle, 19.3.4): missing
+CDA428	0xCDA428 FlexRay, message (status distribution longitudinal torque front axle rear axle, 19.3.4): alive check
+CDA429	0xCDA429 FlexRay, message (status distribution longitudinal torque front axle rear axle, 19.3.4): checksum wrong
+CDA491	0xCDA491 FlexRay, message (setpoint distribution longitudinal torque front axle rear axle, 43.1.4): alive check
+CDA492	0xCDA492 FlexRay, message (setpoint distribution longitudinal torque front axle rear axle, 43.1.4): checksum wrong
+CDA493	0xCDA493 FlexRay, message (setpoint distribution longitudinal torque front axle rear axle, 43.1.4): missing
+CDA524	0xCDA524 FA-CAN, message (status electric fuel pump, 0x335): missing
+CDA602	0xCDA602 FA-CAN, message (request torque crankshaft transmission 2, 0xA0): alive check
+CDA604	0xCDA604 FA-CAN, message (request torque crankshaft transmission 2, 0xA0): missing
+CDA608	0xCDA608 FA-CAN, message (request torque crankshaft transmission 2, 0xA0): checksum wrong
+CDA702	0xCDA702 FA-CAN, message (status vehicle standstill parking brake, 0x2DC): alive check
+CDA704	0xCDA704 FA-CAN, message (status vehicle standstill parking brake, 0x2DC): missing
+CDA708	0xCDA708 FA-CAN, message (status vehicle standstill parking brake, 0x2DC): checksum wrong
+CDA802	0xCDA802 FA-CAN, message (relative time, 0x328): alive check
+CDA804	0xCDA804 FA-CAN, message (relative time, 0x328): missing
+CDA808	0xCDA808 FA-CAN, message (relative time, 0x328): checksum wrong
+CDA902	0xCDA902 FA-CAN, message (status trailer, 0x2E4): alive check
+CDA904	0xCDA904 FA-CAN, message (status trailer, 0x2E4): missing
+CDA908	0xCDA908 FA-CAN, message (status trailer, 0x2E4): checksum wrong
+CDAB02	0xCDAB02 FA-CAN, message (status gear reverse, 0x3B0): alive check
+CDAB04	0xCDAB04 FA-CAN, message (status gear reverse, 0x3B0): missing
+CDAB08	0xCDAB08 FA-CAN, message (status gear reverse, 0x3B0): checksum wrong
+CDAC04	0xCDAC04 FA-CAN, message (status transmission control unit, 0x39A): missing
+CDAD02	0xCDAD02 FA-CAN, message (control crash shutdown electric fuel pump, 0x135): alive check
+CDAD04	0xCDAD04 FA-CAN, message (control crash shutdown electric fuel pump, 0x135): missing
+CDAD08	0xCDAD08 FA-CAN, message (control crash shutdown electric fuel pump, 0x135): checksum wrong
+CDAE02	0xCDAE02 FA-CAN, message (time/date, 0x2F8): alive check
+CDAE04	0xCDAE04 FA-CAN, message (time/date, 0x2F8): missing
+CDAE08	0xCDAE08 FA-CAN, message (time/date, 0x2F8): checksum wrong
+CDAF02	0xCDAF02 FA-CAN, message (central locking and flap status, 0x2FC): alive check
+CDAF04	0xCDAF04 FA-CAN, message (central locking and flap status, 0x2FC): missing
+CDAF08	0xCDAF08 FA-CAN, message (central locking and flap status, 0x2FC): checksum wrong
+CDB002	0xCDB002 FA-CAN, message (drivetrain data, 0x1AF): alive check
+CDB004	0xCDB004 FA-CAN, message (drivetrain data, 0x1AF): missing
+CDB008	0xCDB008 FA-CAN, message (drivetrain data, 0x1AF): checksum wrong
+CDB102	0xCDB102 FA-CAN, message (request torque crankshaft transmission, 0xB0): alive check
+CDB104	0xCDB104 FA-CAN, message (request torque crankshaft transmission, 0xB0): missing
+CDB108	0xCDB108 FA-CAN, message (request torque crankshaft transmission, 0xB0): checksum wrong
+CDB204	0xCDB204 FA-CAN, message (outside temperature, 0x2CA): missing
+CDB302	0xCDB302 FA-CAN, message (data display drivetrain, 0x3FD): alive check
+CDB304	0xCDB304 FA-CAN, message (data display drivetrain, 0x3FD): missing
+CDB308	0xCDB308 FA-CAN, message (data display drivetrain, 0x3FD): checksum wrong
+CDB402	0xCDB402 FA-CAN, message (vehicle condition, 0x3A0): alive check
+CDB404	0xCDB404 FA-CAN, message (vehicle condition, 0x3A0): missing
+CDB408	0xCDB408 FA-CAN, message (vehicle condition, 0x3A0): checksum wrong
+CDB502	0xCDB502 FA-CAN, message (mileage/range, 0x330): alive check
+CDB504	0xCDB504 FA-CAN, message (mileage/range, 0x330): missing
+CDB508	0xCDB508 FA-CAN, message (mileage/range, 0x330): checksum wrong
+CDB602	0xCDB602 FA-CAN, message (terminals, 0x12F): alive check
+CDB604	0xCDB604 FA-CAN, message (terminals, 0x12F): missing
+CDB608	0xCDB608 FA-CAN, message (terminals, 0x12F): checksum wrong
+CDB702	0xCDB702 FA-CAN, message (after-run time power supply, 0x3BE): alive check
+CDB704	0xCDB704 FA-CAN, message (after-run time power supply, 0x3BE): missing
+CDB708	0xCDB708 FA-CAN, message (after-run time power supply, 0x3BE): checksum wrong
+CDB802	0xCDB802 FA-CAN, message (request air conditioning, 0x2F9): alive check
+CDB804	0xCDB804 FA-CAN, message (request air conditioning, 0x2F9): missing
+CDB808	0xCDB808 FA-CAN, message (request air conditioning, 0x2F9): checksum wrong
+CDB904	0xCDB904 FA-CAN, message (diagnosis OBD transmission, 0x396): missing
+CDBB02	0xCDBB02 A-CAN, message (request torque crankshaft transmission 2, 0xA0): alive check
+CDBB04	0xCDBB04 A-CAN, message (request torque crankshaft transmission 2, 0xA0): missing
+CDBB08	0xCDBB08 A-CAN, message (request torque crankshaft transmission 2, 0xA0): checksum wrong
+CDBC02	0xCDBC02 A-CAN, message (request electrical power PCU, 0x33F): alive check
+CDBC04	0xCDBC04 A-CAN, message (request electrical power PCU, 0x33F): missing
+CDBC08	0xCDBC08 A-CAN, message (request electrical power PCU, 0x33F): checksum wrong
+CDBD02	0xCDBD02 A-CAN, message (status energy generation BN2, 0x2AF): alive check
+CDBD04	0xCDBD04 A-CAN, message (status energy generation BN2, 0x2AF): missing
+CDBD08	0xCDBD08 A-CAN, message (status energy generation BN2, 0x2AF): checksum wrong
+CDBE02	0xCDBE02 A-CAN, message (display engine speed dynamization, 0xF8): alive check
+CDBE04	0xCDBE04 A-CAN, message (display engine speed dynamization, 0xF8): missing
+CDBE08	0xCDBE08 A-CAN, message (display engine speed dynamization, 0xF8): checksum wrong
+CDBF04	0xCDBF04 A-CAN, message (status transmission control unit, 0x39A): missing
+CDC004	0xCDC004 A-CAN, message (diagnosis OBD transmission, 0x396): missing
+CDC102	0xCDC102 A-CAN, message (drivetrain data, 0x1AF): alive check
+CDC104	0xCDC104 A-CAN, message (drivetrain data, 0x1AF): missing
+CDC108	0xCDC108 A-CAN, message (drivetrain data, 0x1AF): checksum wrong
+CDC202	0xCDC202 A-CAN, message (request torque crankshaft transmission, 0xB0): alive check
+CDC204	0xCDC204 A-CAN, message (request torque crankshaft transmission, 0xB0): missing
+CDC208	0xCDC208 A-CAN, message (request torque crankshaft transmission, 0xB0): checksum wrong
+CDC302	0xCDC302 A-CAN, message (status electric fuel pump, 0x335): alive check
+CDC304	0xCDC304 A-CAN, message (status electric fuel pump, 0x335): missing
+CDC308	0xCDC308 A-CAN, message (status electric fuel pump, 0x335): checksum wrong
+CDCA08	0xCDCA08 Transmission control: transmission error management
+FFFFFF	unknown fault location

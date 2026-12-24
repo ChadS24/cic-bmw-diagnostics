@@ -1,65 +1,65 @@
-0094C1	Codierdaten CRC Fehler
-0094EC	Multifunktionslenkrad (MFL) Analogport Links Kurzschluss
-0094ED	Multifunktionslenkrad (MFL) Analogport Rechts Kurzschluss
-0094EE	Multifunktionslenkrad (MFL) Schalter Links unplausibel
-0094EF	Multifunktionslenkrad (MFL) Schalter Rechts unplausibel
-0094F0	Lenkradheizung (LHZ) Heizmatte unterbrochen
-0094F1	Lenkradheizung (LHZ) Heizmatte Kurzschluss nach Masse
-0094F3	Lenkradheizung (LHZ) Fehler Regelung
-0094F4	Lenkradheizung (LHZ) Temperatur-Fuhler unterbrochen
-0094F5	Lenksaulenverstellung (LSV) Analogport Kurzschluss nach Masse
-0094F6	Lenksaulenverstellung (LSV) Analogport Kurzschluss nach Plus
-0094F7	Lenksaulenverstellung (LSV) Unplausibel
-0094F8	Hupe Fehler Hochtoner
-0094F9	Hupe Fehler Tieftoner
-009501	Lenkwinkelsensor: Sensor nicht abgeglichen
-00950B	Energiesparmode aktiv
-00951A	System Unterspannung
-00951B	System Ueberspannung
-00951D	Fahrtrichtungsabblendlichtschalter (FAS) Schalter unplausibel
-00951E	Fahrtrichtungsabblendlichtschalter (FAS) Schalter Hangt
-00951F	Multifunktionslenkrad (MFL) Schalter Links Hangt
-009520	Multifunktionslenkrad (MFL) Schalter Rechts Hangt
-009521	Schaltwippen (SMG) Schalter Hangt
-00A848	Tempomatschalter (FGR/ACC) Hangt
-00A849	Tempomatschalter (FGR/ACC) Horizontal unplausibel
-00A84A	Tempomatschalter (FGR/ACC) Vertikal Unplausibel
-00A84B	Tempomatschalter (ACC) ACC-Randel / Axial Tippen unplausibel
-00A84C	Tempomatschalter (FGR/ACC) Analogport Kurzschluss Masse
-00A84D	Tempomatschalter (FGR/ACC) Analogport Kurzschluss Plus
-00A84E	FGR redundanter Analogport Kurzschluss nach Masse
-00A84F	Tempomatschalter (FGR/ACC) redundanter Analogport Kurzschluss nach Plus
-00A850	Scheibenwischerschalter (SWS) Hangt
-00A851	Scheibenwischerschalter (SWS) unplausibel
-00A852	Scheibenwischerschalter (SWS) Analogport Kurzschluss nach Masse
-00A853	Scheibenwischerschalter (SWS) Analogport Kurzschluss nach Plus
-00A854	Scheibenwischerschalter (SWS) Intervall-Randel unplausibel
-00A855	Lenkradheizung (LHZ) Schalter hangt
-00A856	Lenksaulenverstellung (LSV) Schalter hangt
-00A857	Hupe Schalter Hangt
-00A858	Codierdatenblock des Synthetischen Lenkwinkel ist inkompatibel zur Variante
-00A859	Softwareindex des Sub ist inkompatibel
-00A85A	Softwareindex des Eprom ist inkompatibel
-00A85B	Softwareindex des Main ist inkompatibel
-00A85C	PT-Wecken Kurzschluss
-00A85D	Lenkwinkelsensor defekt
-00A85E	Fahrgestellnummer unplausibel
-00A85F	PowerOn nach Kl30F-Abschaltung
-00C987	PT-CAN SZL keine Botschaften Bus-Off
-00C98B	F-CAN SZL keine Botschaften Bus-Off
-00C994	F-CAN SZL Radgeschwindigkeit, Kommunikation mit DSC, Timeout
-00C995	F-CAN SZL Radgeschwindigkeit Plausibilitaet, Kommunikation mit DSC, Radgeschwindigkeit > 320 km/h
-00C996	F-CAN SZL Radgeschwindigkeit Plausibilitaet, Kommunikation mit DSC, Radgeschwindigkeit < -320 km/h
-00C998	F-CAN SZL Radtoleranzabgleich Plausibilitaet, Kommunikation mit DSC, Radtoleranzabgleich < -5%
-00C99A	F-CAN SZL Radtoleranzabgleich Plausibilitaet, Kommunikation mit DSC, Radtoleranzabgleich > 5%
-00C99B	F-CAN SZL Sync, keine Kommunikation mit DSC, Timeout...
-00C99C	FCAN Botschaft: Exchange AFS DSC-Timeout
-00C9A4	PTCAN Botschaft: Aussentemperatur/Relativzeit-Timeout
-00C9A5	PTCAN Botschaft: Bedienung Sonderfunktion-Timeout
-00C9A6	PTCAN Botschaft: Kilometerstand Timeout
-00C9A7	PTCAN Botschaft: Dimmung-Timeout
-00C9A8	PTCAN Botschaft: Powermanagement Verbrauchersteuerung-Timeout
-00C9A9	PT-CAN SZL, Klemmenstatus, keine Kommunikation mit CAS, Timeout
-00C9AA	PT-CAN Botschaft: Radtoleranzabgleich-Timeout
-00C9AB	PT-CAN Botschaft: Nachlaufzeit Klemme 30 fehlergesteuert-Timeout
-00FFFF	unbekannter Fehlerort
+0094C1	Coding data CRC error
+0094EC	Multifunction steering wheel (MFL) analog port left short circuit
+0094ED	Multifunction steering wheel (MFL) analog port right short circuit
+0094EE	Multifunction steering wheel (MFL) switch left implausible
+0094EF	Multifunction steering wheel (MFL) switch right implausible
+0094F0	Steering wheel heating (LHZ) heating mat open circuit
+0094F1	Steering wheel heating (LHZ) heating mat short circuit to ground
+0094F3	Steering wheel heating (LHZ) control error
+0094F4	Steering wheel heating (LHZ) temperature sensor open circuit
+0094F5	Steering column adjustment (LSV) analog port short circuit to ground
+0094F6	Steering column adjustment (LSV) analog port short circuit to B+
+0094F7	Steering column adjustment (LSV) implausible
+0094F8	Horn error high-tone horn
+0094F9	Horn error low-tone horn
+009501	Steering angle sensor: sensor not calibrated
+00950B	Energy saving mode active
+00951A	System undervoltage
+00951B	System overvoltage
+00951D	Turn signal/low beam switch (FAS) switch implausible
+00951E	Turn signal/low beam switch (FAS) switch stuck
+00951F	Multifunction steering wheel (MFL) switch left stuck
+009520	Multifunction steering wheel (MFL) switch right stuck
+009521	Shift paddles (SMG) switch stuck
+00A848	Cruise control switch (FGR/ACC) stuck
+00A849	Cruise control switch (FGR/ACC) horizontal implausible
+00A84A	Cruise control switch (FGR/ACC) vertical implausible
+00A84B	Cruise control switch (ACC) ACC thumbwheel / axial tap implausible
+00A84C	Cruise control switch (FGR/ACC) analog port short circuit to ground
+00A84D	Cruise control switch (FGR/ACC) analog port short circuit to B+
+00A84E	FGR redundant analog port short circuit to ground
+00A84F	Cruise control switch (FGR/ACC) redundant analog port short circuit to B+
+00A850	Windscreen wiper switch (SWS) stuck
+00A851	Windscreen wiper switch (SWS) implausible
+00A852	Windscreen wiper switch (SWS) analog port short circuit to ground
+00A853	Windscreen wiper switch (SWS) analog port short circuit to B+
+00A854	Windscreen wiper switch (SWS) interval knurled wheel implausible
+00A855	Steering wheel heating (LHZ) switch stuck
+00A856	Steering column adjustment (LSV) switch stuck
+00A857	Horn switch stuck
+00A858	Coding data block of the synthetic steering angle is incompatible with the variant
+00A859	Software index of Sub is incompatible
+00A85A	Software index of Eprom is incompatible
+00A85B	Software index of Main is incompatible
+00A85C	PT wake-up short circuit
+00A85D	Steering angle sensor defective
+00A85E	Vehicle identification number implausible
+00A85F	Power-on after Kl30F shutdown
+00C987	PT-CAN SZL no messages bus-off
+00C98B	F-CAN SZL no messages bus off
+00C994	F-CAN SZL wheel speed, communication with DSC, timeout
+00C995	F-CAN SZL wheel speed plausibility, communication with DSC, wheel speed > 320 km/h
+00C996	F-CAN SZL wheel speed plausibility, communication with DSC, wheel speed < -320 km/h
+00C998	F-CAN SZL wheel tolerance calibration plausibility, communication with DSC, wheel tolerance calibration < -5%
+00C99A	F-CAN SZL wheel tolerance calibration plausibility, communication with DSC, wheel tolerance calibration > 5%
+00C99B	F-CAN SZL sync, no communication with DSC, timeout...
+00C99C	FCAN message: Exchange AFS DSC-Timeout
+00C9A4	PTCAN message: outside temperature/relative time timeout
+00C9A5	PTCAN message: special function operation timeout
+00C9A6	PTCAN message: mileage timeout
+00C9A7	PTCAN message: dimming timeout
+00C9A8	PTCAN message: power management consumer control timeout
+00C9A9	PT-CAN SZL, terminal status, no communication with CAS, timeout
+00C9AA	PT-CAN message: wheel tolerance calibration timeout
+00C9AB	PT-CAN message: after-run time terminal 30 fault-controlled timeout
+00FFFF	unknown fault location

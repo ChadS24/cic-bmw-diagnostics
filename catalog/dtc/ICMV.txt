@@ -1,366 +1,366 @@
-023900	Energiesparmode aktiv
+023900	Energy saving mode active
 02FF39	DM_TEST_APPL
-480B80	KL30 Uberspannung
-480B81	KL30 Unterspannung
-480B82	KL15N Uberspannung
-480B83	KL15N Unterspannung
-480B90	Steuergeratefehler
-480B91	logischer Flexray Transceiver Fehler: Power Sequenzing Reset durchgefuhrt
-480B92	Fehlerspeicher defekt
-480B93	Codierdatenfehler: falsches Fahrzeug (VIN)
-480B94	Codierdatenfehler: Transaktion gescheitert
-480B95	Codierdatenfehler: Signatur fehlerhaft
-480B96	Steuergerat nicht codiert
-480B97	Codierdatenfehler: ungultige Daten
-480B98	Codierdatenfehler: falsche Variante
-480BA0	Strommessung Proportionalventil-HA, unplausibel
-480BA1	Strommessung Proportionalventil-HA, nicht kalibriert
-480BA2	Strommessung Proportionalventil-VA, unplausibel
-480BA3	Strommessung Proportionalventil-VA, nicht kalibriert
-480BA4	Strommessung Richtungsventil, unplausibel
-480BA5	Strommessung Richtungsventil, nicht kalibriert
-480BA6	Strommessung Saugdrosselventil, unplausibel
-480BA7	Strommessung Saugdrosselventil, nicht kalibriert
-480BA8	Strommessung Fail-Safe-Ventil, unplausibel
-480BA9	Strommessung Fail-Safe-Ventil, nicht kalibriert
-480BB0	Lernen Drucksensor-VA, Nullpunkt konnte nicht gelernt werden
-480BB1	Lernen Drucksensor-VA, Sensorparameter fehlerhaft
-480BB2	Lernen Drucksensor-VA, nicht kalibriert
-480BB3	Lernen Drucksensor-HA, Nullpunkt konnte nicht gelernt werden
-480BB4	Lernen Drucksensor-HA, Sensorparameter fehlerhaft
-480BB5	Lernen Drucksensor-HA, nicht kalibriert
-480BB6	Offset Drucksensoren zu gross (bei stehendem Motor)
-480BC0	Versorgung Drucksensor-VA, Uberspannung
-480BC1	Versorgung Drucksensor-VA, Unterspannung
-480BC2	Versorgung Drucksensor-VA, Abriss Versorgung
-480BC3	Versorgung Drucksensor-VA, Abriss Masse
-480BC4	Versorgung Drucksensor HA, Uberspannung
-480BC5	Versorgung Drucksensor HA, Unterspannung
-480BC6	Versorgung Drucksensor HA, Abriss Versorgung
-480BC7	Versorgung Drucksensor HA, Abriss Masse
-480BC8	Versorgung Schaltstellungssensor, Uberspannung
-480BC9	Versorgung Schaltstellungssensor, Unterspannung
-480BCA	Schaltstellungssensor, Signal zu niedrig
-480BCB	Schaltstellungssensor, Signal zu hoch
-480BCC	Oelstandssensor, Uberspannung
-480BCD	Oelstandssensor, Unterspannung
-480BCE	Oelstandssensor, Abriss Versorgung
-480BCF	Oelstandssensor, Abriss Masse
-480BD0	Sensorkabelbaum abgesteckt oder unterbrochen
-480BD1	Ventilkabelbaum abgesteckt oder unterbrochen
-480BE0	Sicherheitsventil, Kurzschluss KL30
-480BE1	Sicherheitsventil, Kurzschluss KL31
-480BE2	Sicherheitsventil, offene Leitung
-480BE3	Sicherheitsventil, Kurzschluss Ventil
-480BE4	Richtungsventil, Kurzschluss KL30
-480BE5	Richtungsventil, Kurzschluss KL31
-480BE6	Richtungsventil, offene Leitung
-480BE7	Richtungsventil, Kurzschluss Ventil
-480BE8	Saugdrosselventil, Kurzschluss KL30
-480BE9	Saugdrosselventil, Kurzschluss KL31
-480BEA	Saugdrosselventil, offene Leitung
-480BEB	Saugdrosselventil, Kurzschluss Ventil
-480BEC	Proportionalventil-VA, Kurzschluss KL30
-480BED	Proportionalventil-VA, Kurzschluss KL31
-480BEE	Proportionalventil-VA, offene Leitung
-480BEF	Proportionalventil-VA, Kurzschluss Ventil
-480BF0	Proportionalventil-HA, Kurzschluss KL30
-480BF1	Proportionalventil-HA, Kurzschluss KL31
-480BF2	Proportionalventil-HA, offene Leitung
-480BF3	Proportionalventil-HA, Kurzschluss Ventil
-480BF4	Sicherheitsventil, Fehler bei Onlineuberwachung
-480BF5	Richtungsventil, Fehler bei Onlineuberwachung
-480BF6	Saugdrosselventil, Fehler bei Onlineuberwachung
-480BF7	Proportionalventil-VA, Fehler bei Onlineuberwachung
-480BF8	Proportionalventil-HA, Fehler bei Onlineuberwachung
-480C00	Olstand zu niedrig oder kein Signal (Motor steht)
-480C01	Olstand zu niedrig oder kein Signal (Motor lauft,Fzg. steht)
-480C02	Olstand zu niedrig oder kein Signal (Fzg. fahrt)
-480C0A	Status Richtungsventil unplausibel
-480C0B	Druckkonsistenz Gesamtsystem. Druck zu niedrig
-480C10	Druckkonsistenz VA, Druck zu niedrig
-480C11	Druckkonsistenz VA, Druck zu hoch
-480C12	Druckkonsistenz HA, Druck zu niedrig
-480C13	Druckkonsistenz HA, Druck zu hoch
-480C14	Drucksensor VA Signal zu niedrig (kein Hydraulikfehler)
-480C15	Drucksensor VA Signal zu hoch (kein Hydraulikfehler)
-480C16	Drucksensor HA Signal zu niedrig (kein Hydraulikfehler)
-480C17	Drucksensor HA Signal zu hoch (kein Hydraulikfehler)
-480C20	Lenkwinkelgradient zu hoch
-480C22	Fehleramplitude des Querbeschleunigungssignals zu hoch
-480C30	PreDrv: FS- und VA-Ventil unbestromt zu oder Sensor pVA defekt
-480C31	PreDrv: FS- und HA-Ventil unbestromt zu
-480C32	PreDrv: Volumenstrom zu gering (oder VA- und HA-Ventil bestromt offen)
-480C33	PreDrv: FS-Ventil unbestromt zu
-480C34	PreDrv: FS-Ventil unbestromt zu und VA-Ventil bestromt offen
-480C35	PreDrv: VA-Ventil bestromt offen
-480C36	PreDrv: FS-, HA-, VA- oder SD-Ventil, Strom zu hoch (kein Hydraulikfehler, SG-Fehler)
-480C37	PreDrv: Umlaufdruck temporar zu hoch wegen Tieftemperatur
-480C38	PreDrv: Umlaufdruck dauerhaft zu hoch (mindestens 15min)
-480C39	Motor wahrend Fahrt gestoppt (DME/DDE-Problem)
-480C3A	SG-Zuschalten wahrend Fahrt (Versorgungsunterbrechung oder SG-Reset)
-480C3B	PreDrv: Drucksensoren vertauscht
-480C3C	PreDrv: Proportionalventile vertauscht
-480C3D	PreDrv: Saugdrosselventil klemmt in Stellung gedrosselt
-480C3E	PreDrv: Saugdrosselventil klemmt in Stellung ungedrosselt
-480C40	PreDrv: Aufheizphase wegen Tieftemperatur
-480C41	PreDrv: Umlaufdruck temporar zu hoch
-480C42	PreDrv: VA-Ventil klemmt vor dem Ventiltest
-480C43	PreDrv: VA-Ventil klemmt nach dem Ventiltest
-480C50	Eigendiagnose: kein Start wegen externer Ursache
-480C51	Eigendiagnose: Abbruch durch Tester oder LL-Schicht
-480C53	Eigendiagnose: Abbruch wegen externer Ursache
-480C5F	Eigendiagnose: Sammelfehler
-480CD0	Inbetriebnahme: Staudruck an Vorderachse oder Hinterachse zu hoch (Dynamiktest VA)
-480CD1	Inbetriebnahme: VA-Ventil klemmt offen oder Drucksensor VA defekt (Druck kleiner 20 bar bei Dynamiktest VA)
-480CD2	Inbetriebnahme: VA-Ventil klemmt oder Drucksensor VA defekt (Druck kleiner 70 bar bei Dynamiktest VA)
-480CD3	Inbetriebnahme: Solldruck Vorderachse nicht erreicht (Druck grosser 70 bar bei Dynamiktest VA)
-480CD4	Inbetriebnahme: Druckaufbau Vorderachse zu schnell (Dynamiktest VA)
-480CD5	Inbetriebnahme: Druckaufbau Vorderachse zu langsam (Dynamiktest VA)
-480CD6	Inbetriebnahme: Solldruck Vorderachse erreicht, Toleranzband unterschritten (Dynamiktest VA)
-480CD7	Inbetriebnahme: Solldruck Vorderachse erreicht, Toleranzband uberschritten (Dynamiktest VA)
-480CD8	Inbetriebnahme: Enddruck an Vorderachse zu hoch (Dynamiktest VA)
-480CE0	Inbetriebnahme: Staudruck an Vorderachse oder Hinterachse zu hoch (Dynamiktest HA)
-480CE1	Inbetriebnahme: HA-Ventil klemmt (Druck kleiner 20 bar bei Dynamiktest HA)
-480CE2	Inbetriebnahme: HA-Ventil klemmt (Druck kleiner 70 bar bei Dynamiktest HA)
-480CE3	Inbetriebnahme: Solldruck Hinterachse nicht erreicht (Druck grosser 70 bar bei Dynamiktest HA)
-480CE4	Inbetriebnahme: Druckaufbau Hinterachse zu schnell (Dynamiktest HA)
-480CE5	Inbetriebnahme: Druckaufbau Hinterachse zu langsam (Dynamiktest HA)
-480CE6	Inbetriebnahme: Solldruck Hinterachse erreicht, Toleranzband unterschritten (Dynamiktest HA)
-480CE7	Inbetriebnahme: Solldruck Hinterachse erreicht, Toleranzband uberschritten (Dynamiktest HA)
-480CE8	Inbetriebnahme: Enddruck an Hinterachse zu hoch (Dynamiktest HA)
-480CE9	Inbetriebnahme: Druckdifferenz Vorderachse zu Hinterachse zu gross (Differenz grosser 7 bar bei Dynamiktest HA)
-480CEA	Inbetriebnahme: dauerhaft Luft im System (Dynamiktest HA), Massnahme: Inbetriebnahme nach 10min wiederholen
-480CEB	Inbetriebnahme: FS-Ventil bestromt offen oder kein Volumenstrom (Druck kleiner 20bar bei Dynamiktest VA und HA)
-480CEC	Inbetriebnahme: FS-Ventil bestromt offen oder kaum Volumenstrom (Druck kleiner 70bar bei Dynamiktest VA und HA)
-480CED	Inbetriebnahme: Solldruck nicht erreicht (Druck grosser 70bar bei Dynamiktest VA und HA)
-480CEE	Inbetriebnahme: Druckaufbau zu langsam (Dynamiktest VA und HA)
-480CF0	Inbetriebnahme: Strom/Druck Korrelation an Vorderachse zu niedrig
-480CF1	Inbetriebnahme: Strom/Druck Korrelation an Vorderachse zu hoch
-480CF2	Inbetriebnahme: Strom/Druck Korrelation an Hinterachse zu niedrig
-480CF3	Inbetriebnahme: Strom/Druck Korrelation an Hinterachse zu hoch
-480CF4	Inbetriebnahme: Sicherheitsdruck uberschritten (Druck grosser 180 bar bei Strom/Druck Test)
-480CF5	Inbetriebnahme: Druckminderung bei Bestromung SD-Ventil zu gering (SD-Ventil klemmt)
-480CFA	Inbetriebnahme: kein Start wegen externer Ursache
-480CFB	Inbetriebnahme: Abbruch durch Tester oder LL-Schicht
-480CFC	Inbetriebnahme: Abbruch wegen externer Ursache
-480D00	Stromaufnahme RK-L zu hoch
-480D01	Stromaufnahme RK-L zu niedrig
-480D02	Stromaufnahme RK-R zu hoch
-480D03	Stromaufnahme RK-R zu niedrig
-480D04	Hohenstand VL, unplausibel
-480D05	Hohenstand VR, unplausibel
-480D06	Hohenstand HL, unplausibel
-480D07	Hohenstand HR, unplausibel
-480D08	Radbeschleunigung VL unplausibel
-480D09	Radbeschleunigung VR unplausibel
-480D0A	Radbeschleunigung HL unplausibel
-480D0B	Radbeschleunigung HR unplausibel
-480D10	Versorgung Radknoten links, Kurzschluss KL30
-480D11	Versorgung Radknoten links, Kurzschluss KL31
-480D12	Versorgung Radknoten rechts, Kurzschluss KL30
-480D13	Versorgung Radknoten rechts, Kurzschluss KL31
+480B80	KL30 overvoltage
+480B81	KL30 undervoltage
+480B82	KL15N overvoltage
+480B83	KL15N undervoltage
+480B90	Control unit error
+480B91	logical FlexRay transceiver error: power sequencing reset performed
+480B92	Fault memory defective
+480B93	Coding data error: wrong vehicle (VIN)
+480B94	Coding data error: transaction failed
+480B95	Coding data error: signature faulty
+480B96	Control unit not coded
+480B97	Coding data error: invalid data
+480B98	Coding data error: wrong variant
+480BA0	Current measurement proportional valve rear axle, implausible
+480BA1	Current measurement proportional valve rear axle, not calibrated
+480BA2	Current measurement proportional valve front axle, implausible
+480BA3	Current measurement proportional valve front axle, not calibrated
+480BA4	Current measurement directional valve, implausible
+480BA5	Current measurement directional valve, not calibrated
+480BA6	Current measurement suction restrictor valve, implausible
+480BA7	Current measurement suction restrictor valve, not calibrated
+480BA8	Current measurement fail-safe valve, implausible
+480BA9	Current measurement fail-safe valve, not calibrated
+480BB0	Learning pressure sensor VA, zero point could not be learned
+480BB1	Learning pressure sensor VA, sensor parameters faulty
+480BB2	Learning pressure sensor VA, not calibrated
+480BB3	Learning pressure sensor HA, zero point could not be learned
+480BB4	Learning pressure sensor HA, sensor parameters faulty
+480BB5	Learning pressure sensor HA, not calibrated
+480BB6	Offset pressure sensors too large (with engine stopped)
+480BC0	Supply pressure sensor FA, overvoltage
+480BC1	Supply pressure sensor FA, undervoltage
+480BC2	Supply pressure sensor FA, supply break
+480BC3	Supply pressure sensor FA, ground break
+480BC4	Supply pressure sensor RA, overvoltage
+480BC5	Supply pressure sensor RA, undervoltage
+480BC6	Supply pressure sensor RA, supply break
+480BC7	Supply pressure sensor RA, ground break
+480BC8	Supply gear position sensor, overvoltage
+480BC9	Supply gear position sensor, undervoltage
+480BCA	Shift position sensor, signal too low
+480BCB	Shift position sensor, signal too high
+480BCC	Oil level sensor, overvoltage
+480BCD	Oil level sensor, undervoltage
+480BCE	Oil level sensor, supply break
+480BCF	Oil level sensor, ground break
+480BD0	Sensor wiring harness disconnected or interrupted
+480BD1	Valve wiring harness disconnected or interrupted
+480BE0	Safety valve, short circuit KL30
+480BE1	Safety valve, short circuit KL31
+480BE2	Safety valve, open line
+480BE3	Safety valve, short circuit valve
+480BE4	Directional valve, short circuit to KL30
+480BE5	Directional valve, short circuit to KL31
+480BE6	Directional valve, open line
+480BE7	Directional valve, short circuit valve
+480BE8	Suction throttle valve, short circuit KL30
+480BE9	Suction throttle valve, short circuit KL31
+480BEA	Suction throttle valve, open line
+480BEB	Suction throttle valve, short circuit valve
+480BEC	Proportional valve VA, short circuit to KL30
+480BED	Proportional valve VA, short circuit to KL31
+480BEE	Proportional valve VA, open line
+480BEF	Proportional valve VA, short circuit valve
+480BF0	Proportional valve HA, short circuit to KL30
+480BF1	Proportional valve HA, short circuit to KL31
+480BF2	Proportional valve HA, open line
+480BF3	Proportional valve HA, short circuit valve
+480BF4	Safety valve, error in online monitoring
+480BF5	Directional valve, error during online monitoring
+480BF6	Suction throttle valve, error in online monitoring
+480BF7	Proportional valve VA, error during online monitoring
+480BF8	Proportional valve HA, error during online monitoring
+480C00	Oil level too low or no signal (engine stopped)
+480C01	Oil level too low or no signal (engine running,vehicle stationary)
+480C02	Oil level too low or no signal (vehicle moving)
+480C0A	Status directional valve implausible
+480C0B	Pressure consistency overall system. Pressure too low
+480C10	Pressure consistency VA, pressure too low
+480C11	Pressure consistency VA, pressure too high
+480C12	Pressure consistency HA, pressure too low
+480C13	Pressure consistency HA, pressure too high
+480C14	Pressure sensor VA signal too low (no hydraulic error)
+480C15	Pressure sensor VA signal too high (no hydraulic error)
+480C16	Pressure sensor HA signal too low (no hydraulic error)
+480C17	Pressure sensor HA signal too high (no hydraulic error)
+480C20	Steering angle gradient too high
+480C22	Error amplitude of lateral acceleration signal too high
+480C30	PreDrv: FS and VA valve closed when de-energized or sensor pVA defective
+480C31	PreDrv: FS and HA valve closed when de-energized
+480C32	PreDrv: volume flow too low (or VA and HA valve open when energized)
+480C33	PreDrv: FS valve closed when de-energized
+480C34	PreDrv: FS valve closed when de-energized and VA valve open when energized
+480C35	PreDrv: VA valve open when energized
+480C36	PreDrv: FS, HA, VA or SD valve, current too high (no hydraulic fault, control unit fault)
+480C37	PreDrv: circulation pressure temporarily too high due to low temperature
+480C38	PreDrv: circulation pressure permanently too high (at least 15min)
+480C39	Engine stopped while driving (DME/DDE problem)
+480C3A	Control unit switched on while driving (supply interruption or control unit reset)
+480C3B	PreDrv: pressure sensors swapped
+480C3C	PreDrv: proportional valves swapped
+480C3D	PreDrv: suction throttle valve stuck in throttled position
+480C3E	PreDrv: suction throttle valve stuck in unthrottled position
+480C40	PreDrv: heat-up phase due to low temperature
+480C41	PreDrv: circulation pressure temporarily too high
+480C42	PreDrv: VA valve stuck before valve test
+480C43	PreDrv: VA valve stuck after valve test
+480C50	Self-diagnosis: no start due to external cause
+480C51	Self-diagnosis: aborted by tester or LL layer
+480C53	Self-diagnosis: aborted due to external cause
+480C5F	Self-diagnosis: collective error
+480CD0	Commissioning: back pressure at front axle or rear axle too high (dynamic test VA)
+480CD1	Commissioning: VA valve stuck open or pressure sensor VA defective (pressure less than 20 bar in dynamic test VA)
+480CD2	Commissioning: VA valve stuck or pressure sensor VA defective (pressure less than 70 bar in dynamic test VA)
+480CD3	Commissioning: setpoint pressure front axle not reached (pressure greater than 70 bar in dynamic test VA)
+480CD4	Commissioning: pressure build-up front axle too fast (dynamic test VA)
+480CD5	Commissioning: pressure build-up front axle too slow (dynamic test VA)
+480CD6	Commissioning: setpoint pressure front axle reached, below tolerance band (dynamic test VA)
+480CD7	Commissioning: setpoint pressure front axle reached, tolerance band exceeded (dynamic test VA)
+480CD8	Commissioning: final pressure at front axle too high (dynamic test VA)
+480CE0	Commissioning: back pressure at front axle or rear axle too high (dynamic test HA)
+480CE1	Commissioning: HA valve stuck (pressure less than 20 bar in dynamic test HA)
+480CE2	Commissioning: HA valve stuck (pressure less than 70 bar in dynamic test HA)
+480CE3	Commissioning: setpoint pressure rear axle not reached (pressure greater than 70 bar in dynamic test HA)
+480CE4	Commissioning: pressure build-up rear axle too fast (dynamic test HA)
+480CE5	Commissioning: pressure build-up rear axle too slow (dynamic test HA)
+480CE6	Commissioning: setpoint pressure rear axle reached, below tolerance band (dynamic test HA)
+480CE7	Commissioning: setpoint pressure rear axle reached, tolerance band exceeded (dynamic test HA)
+480CE8	Commissioning: final pressure at rear axle too high (dynamic test HA)
+480CE9	Commissioning: pressure difference front axle to rear axle too large (difference greater than 7 bar in dynamic test HA)
+480CEA	Commissioning: permanent air in system (dynamic test HA), action: repeat commissioning after 10min
+480CEB	Commissioning: FS valve energized open or no volume flow (pressure less than 20bar in dynamic test VA and HA)
+480CEC	Commissioning: FS valve energized open or hardly any volume flow (pressure less than 70bar in dynamic test VA and HA)
+480CED	Commissioning: setpoint pressure not reached (pressure greater than 70bar in dynamic test VA and HA)
+480CEE	Commissioning: pressure build-up too slow (dynamic test VA and HA)
+480CF0	Commissioning: current/pressure correlation at front axle too low
+480CF1	Commissioning: current/pressure correlation at front axle too high
+480CF2	Commissioning: current/pressure correlation at rear axle too low
+480CF3	Commissioning: current/pressure correlation at rear axle too high
+480CF4	Commissioning: safety pressure exceeded (pressure greater than 180 bar in current/pressure test)
+480CF5	Commissioning: pressure reduction when energizing SD valve too small (SD valve stuck)
+480CFA	Commissioning: no start due to external cause
+480CFB	Commissioning: aborted by tester or LL layer
+480CFC	Commissioning: aborted due to external cause
+480D00	Current consumption RK-L too high
+480D01	Current consumption RK-L too low
+480D02	Current consumption RK-R too high
+480D03	Current consumption RK-R too low
+480D04	Ride height VL, implausible
+480D05	Ride height VR, implausible
+480D06	Ride height HL, implausible
+480D07	Ride height HR, implausible
+480D08	Wheel acceleration VL implausible
+480D09	Wheel acceleration VR implausible
+480D0A	Wheel acceleration HL implausible
+480D0B	Wheel acceleration HR implausible
+480D10	Supply wheel node left, short circuit KL30
+480D11	Supply wheel node left, short circuit KL31
+480D12	Supply wheel node right, short circuit KL30
+480D13	Supply wheel node right, short circuit KL31
 D7441F	FlexRay physical bus error
 D74420	FlexRay controller error
 D74BFF	DM_TEST_COM
-D75400	Botschaft (55.3.4, Geschwindigkeit Fahrzeug): nicht empfangen
-D75401	Botschaft (55.3.4, Geschwindigkeit Fahrzeug): ausgefallen
-D75402	Botschaft (55.3.4, Geschwindigkeit Fahrzeug): Alive Fehler
-D75403	Botschaft (55.3.4, Geschwindigkeit Fahrzeug): CRC Fehler
-D75410	Botschaft (40.1.4, Drehmoment Kurbelwelle 1): nicht empfangen
-D75411	Botschaft (40.1.4, Drehmoment Kurbelwelle 1): ausgefallen
-D75412	Botschaft (40.1.4, Drehmoment Kurbelwelle 1): Alive Fehler
-D75413	Botschaft (40.1.4, Drehmoment Kurbelwelle 1): CRC Fehler
-D75420	Botschaft (39.1.2, Soll Anteil Steuerung Lenkung): nicht empfangen
-D75421	Botschaft (39.1.2, Soll Anteil Steuerung Lenkung): ausgefallen
-D75422	Botschaft (39.1.2, Soll Anteil Steuerung Lenkung): Alive Fehler
-D75423	Botschaft (39.1.2, Soll Anteil Steuerung Lenkung): CRC Fehler
-D75430	Botschaft (55.0.2, Querbeschleunigung Schwerpunkt): nicht empfangen
-D75431	Botschaft (55.0.2, Querbeschleunigung Schwerpunkt): ausgefallen
-D75432	Botschaft (55.0.2, Querbeschleunigung Schwerpunkt): Alive Fehler
-D75433	Botschaft (55.0.2, Querbeschleunigung Schwerpunkt): CRC Fehler
-D75440	Botschaft (272.4.8, Konfiguration Schalter Fahrdynamik): nicht empfangen
-D75441	Botschaft (272.4.8, Konfiguration Schalter Fahrdynamik): ausgefallen
-D75442	Botschaft (272.4.8, Konfiguration Schalter Fahrdynamik): Alive Fehler
-D75443	Botschaft (272.4.8, Konfiguration Schalter Fahrdynamik): CRC Fehler
-D75450	Botschaft (116.0.2, Klemmen): nicht empfangen
-D75451	Botschaft (116.0.2, Klemmen): ausgefallen
-D75452	Botschaft (116.0.2, Klemmen): Alive Fehler
-D75453	Botschaft (116.0.2, Klemmen): CRC Fehler
-D75460	Botschaft (252.1.4, Aussentemperatur): nicht empfangen
-D75461	Botschaft (252.1.4, Aussentemperatur): ausgefallen
-D75470	Botschaft (230.0.2, Daten Antriebsstrang 2): nicht empfangen
-D75471	Botschaft (230.0.2, Daten Antriebsstrang 2): ausgefallen
-D75472	Botschaft (230.0.2, Daten Antriebsstrang 2): Alive Fehler
-D75473	Botschaft (230.0.2, Daten Antriebsstrang 2): CRC Fehler
-D75480	Botschaft (18.0.1, Daten Roll-Over Sensor): nicht empfangen
-D75481	Botschaft (18.0.1, Daten Roll-Over Sensor): ausgefallen
-D75482	Botschaft (18.0.1, Daten Roll-Over Sensor): Alive Fehler
-D75483	Botschaft (18.0.1, Daten Roll-Over Sensor): CRC Fehler
-D75490	Botschaft (276.4.8, Kilometerstand): nicht empfangen
-D75491	Botschaft (276.4.8, Kilometerstand): ausgefallen
-D754A0	Botschaft (39.1.2, Anforderung Verteilung Wankmoment): nicht empfangen
-D754A1	Botschaft (39.1.2, Anforderung Verteilung Wankmoment): ausgefallen
-D754A2	Botschaft (39.1.2, Anforderung Verteilung Wankmoment): Alive Fehler
-D754A3	Botschaft (39.1.2, Anforderung Verteilung Wankmoment): CRC Fehler
-D754B0	Botschaft (109.0.2, Eigenlenkverhalten Fahrzeug): nicht empfangen
-D754B1	Botschaft (109.0.2, Eigenlenkverhalten Fahrzeug): ausgefallen
-D754B2	Botschaft (109.0.2, Eigenlenkverhalten Fahrzeug): Alive Fehler
-D754B3	Botschaft (109.0.2, Eigenlenkverhalten Fahrzeug): CRC Fehler
-D754C0	Botschaft (3.0.1, Status Radknoten VL): nicht empfangen
-D754C1	Botschaft (3.0.1, Status Radknoten VL): ausgefallen
-D754C2	Botschaft (3.0.1, Status Radknoten VL): Alive Fehler
-D754C3	Botschaft (3.0.1, Status Radknoten VL): CRC Fehler
-D754D0	Botschaft (4.0.1, Status Radknoten VR): nicht empfangen
-D754D1	Botschaft (4.0.1, Status Radknoten VR): ausgefallen
-D754D2	Botschaft (4.0.1, Status Radknoten VR): Alive Fehler
-D754D3	Botschaft (4.0.1, Status Radknoten VR): CRC Fehler
-D754E0	Botschaft (1.0.1, Status Radknoten HL): nicht empfangen
-D754E1	Botschaft (1.0.1, Status Radknoten HL): ausgefallen
-D754E2	Botschaft (1.0.1, Status Radknoten HL): Alive Fehler
-D754E3	Botschaft (1.0.1, Status Radknoten HL): CRC Fehler
-D754F0	Botschaft (2.0.1, Status Radknoten HR): nicht empfangen
-D754F1	Botschaft (2.0.1, Status Radknoten HR): ausgefallen
-D754F2	Botschaft (2.0.1, Status Radknoten HR): Alive Fehler
-D754F3	Botschaft (2.0.1, Status Radknoten HR): CRC Fehler
-D75500	Botschaft (7.0.1, Hohenstand Fahrzeug): nicht empfangen
-D75501	Botschaft (7.0.1, Hohenstand Fahrzeug): ausgefallen
-D75502	Botschaft (7.0.1, Hohenstand Fahrzeug): Alive Fehler
-D75503	Botschaft (7.0.1, Hohenstand Fahrzeug): CRC Fehler
-D75510	Botschaft (55.0.2, Langsbeschleunigung Schwerpunkt): nicht empfangen
-D75511	Botschaft (55.0.2, Langsbeschleunigung Schwerpunkt): ausgefallen
-D75512	Botschaft (55.0.2, Langsbeschleunigung Schwerpunkt): Alive Fehler
-D75513	Botschaft (55.0.2, Langsbeschleunigung Schwerpunkt): CRC Fehler
-D75520	Botschaft (47.1.2, Status Stabilisierung DSC): nicht empfangen
-D75521	Botschaft (47.1.2, Status Stabilisierung DSC): ausgefallen
-D75522	Botschaft (47.1.2, Status Stabilisierung DSC): Alive Fehler
-D75523	Botschaft (47.1.2, Status Stabilisierung DSC): CRC Fehler
-D75530	Botschaft (43.3.4, Ist Bremsmoment Summe): nicht empfangen
-D75531	Botschaft (43.3.4, Ist Bremsmoment Summe): ausgefallen
-D75532	Botschaft (43.3.4, Ist Bremsmoment Summe): Alive Fehler
-D75533	Botschaft (43.3.4, Ist Bremsmoment Summe): CRC Fehler
-D75540	Botschaft (40.3.4, Radmoment Antrieb 5): nicht empfangen
-D75541	Botschaft (40.3.4, Radmoment Antrieb 5): ausgefallen
-D75542	Botschaft (40.3.4, Radmoment Antrieb 5): Alive Fehler
-D75543	Botschaft (40.3.4, Radmoment Antrieb 5): CRC Fehler
-D75550	Botschaft (259.3.4, Status Niveauregulierung Fahrzeug): nicht empfangen
-D75551	Botschaft (259.3.4, Status Niveauregulierung Fahrzeug): ausgefallen
-D75552	Botschaft (259.3.4, Status Niveauregulierung Fahrzeug): Alive Fehler
-D75553	Botschaft (259.3.4, Status Niveauregulierung Fahrzeug): CRC Fehler
-D75560	Botschaft (56.0.2, Giergeschwindigkeit Fahrzeug): nicht empfangen
-D75561	Botschaft (56.0.2, Giergeschwindigkeit Fahrzeug): ausgefallen
-D75562	Botschaft (56.0.2, Giergeschwindigkeit Fahrzeug): Alive Fehler
-D75563	Botschaft (56.0.2, Giergeschwindigkeit Fahrzeug): CRC Fehler
-D75570	Botschaft (63.1.4, Soll Bremsmoment Summe Koordiniert): nicht empfangen
-D75571	Botschaft (63.1.4, Soll Bremsmoment Summe Koordiniert): ausgefallen
-D75572	Botschaft (63.1.4, Soll Bremsmoment Summe Koordiniert): Alive Fehler
-D75573	Botschaft (63.1.4, Soll Bremsmoment Summe Koordiniert): CRC Fehler
-D75580	Botschaft (46.0.1, Ist Drehzahl Rad): nicht empfangen
-D75581	Botschaft (46.0.1, Ist Drehzahl Rad): ausgefallen
-D75582	Botschaft (46.0.1, Ist Drehzahl Rad): Alive Fehler
-D75583	Botschaft (46.0.1, Ist Drehzahl Rad): CRC Fehler
-D75590	Botschaft (41.3.4, Radmoment Antrieb 1): nicht empfangen
-D75591	Botschaft (41.3.4, Radmoment Antrieb 1): ausgefallen
-D75592	Botschaft (41.3.4, Radmoment Antrieb 1): Alive Fehler
-D75593	Botschaft (41.3.4, Radmoment Antrieb 1): CRC Fehler
-D76C00	Signal (55.3.4, Geschwindigkeit_Fahrzeug_Schwerpunkt): Wert ungultig
-D76C01	Signal (55.3.4, Geschwindigkeit_Fahrzeug_Schwerpunkt): Qualifier ungultig
-D76C02	Signal (55.3.4, Geschwindigkeit_Fahrzeug_Schwerpunkt): Qualifier fehlerhaft
-D76C03	Signal (55.3.4, Fahrzustand_Fahrzeug): Wert ungultig
-D76C10	Signal (40.1.4, Ist_Drehzahl_Motor_Kurbelwelle): Wert ungultig
-D76C11	Signal (40.1.4, Ist_Drehzahl_Motor_Kurbelwelle): Qualifier ungultig
-D76C12	Signal (40.1.4, Ist_Drehzahl_Motor_Kurbelwelle): Qualifier fehlerhaft
-D76C20	Signal (39.1.2, Soll_Lenkwinkel_HA_Steuerung_Teilwert): Wert ungultig
-D76C21	Signal (39.1.2, Soll_Lenkwinkel_HA_Steuerung_Teilwert): Qualifier ungultig
-D76C22	Signal (39.1.2, Soll_Lenkwinkel_HA_Steuerung_Teilwert): Qualifier fehlerhaft
-D76C30	Signal (39.1.2, Soll_Lenkwinkel_VA_Steuerung_Teilwert): Wert ungultig
-D76C31	Signal (39.1.2, Soll_Lenkwinkel_VA_Steuerung_Teilwert): Qualifier ungultig
-D76C32	Signal (39.1.2, Soll_Lenkwinkel_VA_Steuerung_Teilwert): Qualifier fehlerhaft
-D76C40	Signal (55.0.2, Querbeschleunigung_Schwerpunkt): Wert ungultig
-D76C41	Signal (55.0.2, Querbeschleunigung_Schwerpunkt): Qualifier ungultig
-D76C42	Signal (55.0.2, Querbeschleunigung_Schwerpunkt): Qualifier fehlerhaft
-D76C43	Signal (55.0.2, Querbeschleunigung_Schwerpunkt): Fehleramplitude ungultig
-D76C50	Signal (272.4.8, Anforderung_Konfiguration_Schalter_Fahrdynamik): Wert ungultig
-D76C60	Signal (116.0.2, Status_Klemme): Wert ungultig
-D76C61	Signal (116.0.2, Status_Klemme_15n): Wert ungultig
-D76C70	Signal (252.1.4, Temperatur_Aussen): Wert ungultig
-D76C80	Signal (230.0.2, Temperatur_Motor_Antrieb): Wert ungultig
-D76C90	Signal (18.0.1, Wankgeschwindigkeit_Fahrzeug_Rohdaten): Wert ungultig
-D76C91	Signal (18.0.1, Wankgeschwindigkeit_Fahrzeug_Rohdaten): Qualifier ungultig
-D76C92	Signal (18.0.1, Wankgeschwindigkeit_Fahrzeug_Rohdaten): Qualifier fehlerhaft
-D76CA0	Signal (276.4.8, Wegstrecke_Kilometer): Wert ungultig
-D76CB0	Signal (39.1.2, Anforderung_Anderung_Verteilung_Wankmoment): Wert ungultig
-D76CB1	Signal (39.1.2, Anforderung_Anderung_Verteilung_Wankmoment): Qualifier ungultig
-D76CB2	Signal (39.1.2, Anforderung_Anderung_Verteilung_Wankmoment): Qualifier fehlerhaft
-D76CC0	Signal (109.0.2, Charakteristische_Geschwindigkeit): Wert ungultig
-D76CC1	Signal (109.0.2, Charakteristische_Geschwindigkeit): Qualifier ungultig
-D76CC2	Signal (109.0.2, Charakteristische_Geschwindigkeit): Qualifier fehlerhaft
-D76CC3	Signal (109.0.2, Charakteristische_Geschwindigkeit): Fehleramplitude ungultig
-D76CD0	Signal (3.0.1, Beschleunigung_Rad_VL): Wert ungultig
-D76CD1	Signal (3.0.1, Beschleunigung_Rad_VL): Qualifier ungultig
-D76CD2	Signal (3.0.1, Beschleunigung_Rad_VL): Qualifier fehlerhaft
-D76CE0	Signal (4.0.1, Beschleunigung_Rad_VR): Wert ungultig
-D76CE1	Signal (4.0.1, Beschleunigung_Rad_VR): Qualifier ungultig
-D76CE2	Signal (4.0.1, Beschleunigung_Rad_VR): Qualifier fehlerhaft
-D76CF0	Signal (1.0.1, Beschleunigung_Rad_HL): Wert ungultig
-D76CF1	Signal (1.0.1, Beschleunigung_Rad_HL): Qualifier ungultig
-D76CF2	Signal (1.0.1, Beschleunigung_Rad_HL): Qualifier fehlerhaft
-D76D00	Signal (2.0.1, Beschleunigung_Rad_HR): Wert ungultig
-D76D01	Signal (2.0.1, Beschleunigung_Rad_HR): Qualifier ungultig
-D76D02	Signal (2.0.1, Beschleunigung_Rad_HR): Qualifier fehlerhaft
-D76D10	Signal (7.0.1, Hohenstand_Fahrzeug_VL): Wert ungultig
-D76D11	Signal (7.0.1, Hohenstand_Fahrzeug_VL): Qualifier ungultig
-D76D12	Signal (7.0.1, Hohenstand_Fahrzeug_VL): Qualifier fehlerhaft
-D76D13	Signal (7.0.1, Hohenstand_Fahrzeug_VR): Wert ungultig
-D76D14	Signal (7.0.1, Hohenstand_Fahrzeug_VR): Qualifier ungultig
-D76D15	Signal (7.0.1, Hohenstand_Fahrzeug_VR): Qualifier fehlerhaft
-D76D16	Signal (7.0.1, Hohenstand_Fahrzeug_HL): Wert ungultig
-D76D17	Signal (7.0.1, Hohenstand_Fahrzeug_HL): Qualifier ungultig
-D76D18	Signal (7.0.1, Hohenstand_Fahrzeug_HL): Qualifier fehlerhaft
-D76D19	Signal (7.0.1, Hohenstand_Fahrzeug_HR): Wert ungultig
-D76D1A	Signal (7.0.1, Hohenstand_Fahrzeug_HR): Qualifier ungultig
-D76D1B	Signal (7.0.1, Hohenstand_Fahrzeug_HR): Qualifier fehlerhaft
-D76D30	Signal (55.0.2, Langsbeschleunigung Schwerpunkt): Wert ungultig
-D76D31	Signal (55.0.2, Langsbeschleunigung Schwerpunkt): Qualifier ungultig
-D76D32	Signal (55.0.2, Langsbeschleunigung Schwerpunkt): Qualifier fehlerhaft
-D76D40	Signal (3.0.1, Funktion_Radknoten_VL): Qualifier ungultig
-D76D41	Signal (3.0.1, Funktion_Radknoten_VL): Qualifier fehlerhaft
-D76D50	Signal (4.0.1, Funktion_Radknoten_VR): Qualifier ungultig
-D76D51	Signal (4.0.1, Funktion_Radknoten_VR): Qualifier fehlerhaft
-D76D60	Signal (1.0.1, Funktion_Radknoten_HL): Qualifier ungultig
-D76D61	Signal (1.0.1, Funktion_Radknoten_HL): Qualifier fehlerhaft
-D76D70	Signal (2.0.1, Funktion_Radknoten_HR): Qualifier ungultig
-D76D71	Signal (2.0.1, Funktion_Radknoten_HR): Qualifier fehlerhaft
-D76D80	Signal (47.1.2, Funktion_FDR): Qualifier ungultig
-D76D81	Signal (47.1.2, Funktion_FDR): Qualifier fehlerhaft
-D76D90	Signal (47.1.2, Funktion_ABS): Qualifier ungultig
-D76D91	Signal (47.1.2, Funktion_ABS): Qualifier fehlerhaft
-D76DA0	Signal (47.1.2, Funktion_ASC): Qualifier ungultig
-D76DA1	Signal (47.1.2, Funktion_ASC): Qualifier fehlerhaft
-D76DB0	Signal (43.3.4, Ist_Bremsmoment_Summe): Wert ungultig
-D76DB1	Signal (43.3.4, Ist_Bremsmoment_Summe): Qualifier ungultig
-D76DB2	Signal (43.3.4, Ist_Bremsmoment_Summe): Qualifier fehlerhaft
-D76DC0	Signal (40.3.4, Soll_Radmoment_Antriebsstrang_Summe_Koordiniert): Wert ungultig
-D76DD0	Signal (259.3.4, Funktion_LCS): Qualifier ungultig
-D76DD1	Signal (259.3.4, Funktion_LCS): Qualifier fehlerhaft
-D76DE0	Signal (56.0.2, Giergeschwindigkeit_Fahrzeug): Wert ungultig
-D76DE1	Signal (56.0.2, Giergeschwindigkeit_Fahrzeug): Qualifier ungultig
-D76DE2	Signal (56.0.2, Giergeschwindigkeit_Fahrzeug): Qualifier fehlerhaft
-D76DF0	Signal (63.1.4, Soll_Bremsmoment_Summe_Koordiniert): Wert ungultig
-D76DF2	Signal (63.1.4, Soll_Bremsmoment_Summe_Koordiniert): Qualifier fehlerhaft
-D76E00	Signal (230.0.2, Status_Antrieb_Fahrzeug): Wert ungultig
-D76E10	Signal (230.0.2, Status_Gangwahl_Antrieb): Wert ungultig
-D76E20	Signal (46.0.1, Ist_Drehzahl_Rad_HL): Wert ungultig
-D76E21	Signal (46.0.1, Ist_Drehzahl_Rad_HL): Qualifier ungultig
-D76E22	Signal (46.0.1, Ist_Drehzahl_Rad_HL): Qualifier fehlerhaft
-D76E30	Signal (46.0.1, Ist_Drehzahl_Rad_HR): Wert ungultig
-D76E31	Signal (46.0.1, Ist_Drehzahl_Rad_HR): Qualifier ungultig
-D76E32	Signal (46.0.1, Ist_Drehzahl_Rad_HR): Qualifier fehlerhaft
-D76F01	Signal (41.3.4, Ist_Radmoment_Antriebsstrang_Summe): Qualifier ungultig
-D76F02	Signal (41.3.4, Ist_Radmoment_Antriebsstrang_Summe): Qualifier fehlerhaft
-D76F10	Botschaft (72.1.2, Vorgabe Dampfer Anteil passiv): nicht empfangen
-D76F11	Botschaft (72.1.2, Vorgabe Dampfer Anteil passiv): ausgefallen
-D76F12	Botschaft (72.1.2, Vorgabe Dampfer Anteil passiv): Alive Fehler
-D76F13	Botschaft (72.1.2, Vorgabe Dampfer Anteil passiv): CRC Fehler
-D76F14	Signal (72.1.2, Vorgabe Dampfer Anteil passiv): Wert ungultig
-FFFFFF	unbekannter Fehlerort
+D75400	Message (55.3.4, vehicle speed): not received
+D75401	Message (55.3.4, vehicle speed): failed
+D75402	Message (55.3.4, vehicle speed): alive error
+D75403	Message (55.3.4, vehicle speed): CRC error
+D75410	Message (40.1.4, crankshaft torque 1): not received
+D75411	Message (40.1.4, crankshaft torque 1): failed
+D75412	Message (40.1.4, crankshaft torque 1): alive error
+D75413	Message (40.1.4, crankshaft torque 1): CRC error
+D75420	Message (39.1.2, setpoint share steering control): not received
+D75421	Message (39.1.2, setpoint share steering control): failed
+D75422	Message (39.1.2, setpoint share steering control): alive error
+D75423	Message (39.1.2, setpoint share steering control): CRC error
+D75430	Message (55.0.2, lateral acceleration center of gravity): not received
+D75431	Message (55.0.2, lateral acceleration center of gravity): failed
+D75432	Message (55.0.2, lateral acceleration center of gravity): alive error
+D75433	Message (55.0.2, lateral acceleration center of gravity): CRC error
+D75440	Message (272.4.8, configuration driving dynamics switch): not received
+D75441	Message (272.4.8, configuration driving dynamics switch): failed
+D75442	Message (272.4.8, configuration driving dynamics switch): alive error
+D75443	Message (272.4.8, configuration driving dynamics switch): CRC error
+D75450	Message (116.0.2, terminals): not received
+D75451	Message (116.0.2, terminals): failed
+D75452	Message (116.0.2, terminals): alive error
+D75453	Message (116.0.2, terminals): CRC error
+D75460	Message (252.1.4, outside temperature): not received
+D75461	Message (252.1.4, outside temperature): failed
+D75470	Message (230.0.2, data drivetrain 2): not received
+D75471	Message (230.0.2, data drivetrain 2): failed
+D75472	Message (230.0.2, data drivetrain 2): alive error
+D75473	Message (230.0.2, data drivetrain 2): CRC error
+D75480	Message (18.0.1, data roll-over sensor): not received
+D75481	Message (18.0.1, data roll-over sensor): failed
+D75482	Message (18.0.1, data roll-over sensor): alive error
+D75483	Message (18.0.1, data roll-over sensor): CRC error
+D75490	Message (276.4.8, mileage): not received
+D75491	Message (276.4.8, mileage): failed
+D754A0	Message (39.1.2, request roll moment distribution): not received
+D754A1	Message (39.1.2, request roll moment distribution): failed
+D754A2	Message (39.1.2, request roll moment distribution): alive error
+D754A3	Message (39.1.2, request roll moment distribution): CRC error
+D754B0	Message (109.0.2, vehicle self-steering behavior): not received
+D754B1	Message (109.0.2, vehicle self-steering behavior): failed
+D754B2	Message (109.0.2, vehicle self-steering behavior): alive error
+D754B3	Message (109.0.2, vehicle self-steering behavior): CRC error
+D754C0	Message (3.0.1, status wheel node VL): not received
+D754C1	Message (3.0.1, status wheel node VL): failed
+D754C2	Message (3.0.1, status wheel node VL): alive error
+D754C3	Message (3.0.1, status wheel node VL): CRC error
+D754D0	Message (4.0.1, status wheel node VR): not received
+D754D1	Message (4.0.1, status wheel node VR): failed
+D754D2	Message (4.0.1, status wheel node VR): alive error
+D754D3	Message (4.0.1, status wheel node VR): CRC error
+D754E0	Message (1.0.1, status wheel node HL): not received
+D754E1	Message (1.0.1, status wheel node HL): failed
+D754E2	Message (1.0.1, status wheel node HL): alive error
+D754E3	Message (1.0.1, status wheel node HL): CRC error
+D754F0	Message (2.0.1, status wheel node HR): not received
+D754F1	Message (2.0.1, status wheel node HR): failed
+D754F2	Message (2.0.1, status wheel node HR): alive error
+D754F3	Message (2.0.1, status wheel node HR): CRC error
+D75500	Message (7.0.1, vehicle ride height): not received
+D75501	Message (7.0.1, vehicle ride height): failed
+D75502	Message (7.0.1, vehicle ride height): alive error
+D75503	Message (7.0.1, vehicle ride height): CRC error
+D75510	Message (55.0.2, longitudinal acceleration center of gravity): not received
+D75511	Message (55.0.2, longitudinal acceleration center of gravity): failed
+D75512	Message (55.0.2, longitudinal acceleration center of gravity): alive error
+D75513	Message (55.0.2, longitudinal acceleration center of gravity): CRC error
+D75520	Message (47.1.2, status stabilization DSC): not received
+D75521	Message (47.1.2, status stabilization DSC): failed
+D75522	Message (47.1.2, status stabilization DSC): alive error
+D75523	Message (47.1.2, status stabilization DSC): CRC error
+D75530	Message (43.3.4, actual total braking torque): not received
+D75531	Message (43.3.4, actual total braking torque): failed
+D75532	Message (43.3.4, actual total braking torque): alive error
+D75533	Message (43.3.4, actual total braking torque): CRC error
+D75540	Message (40.3.4, wheel torque drive 5): not received
+D75541	Message (40.3.4, wheel torque drive 5): failed
+D75542	Message (40.3.4, wheel torque drive 5): alive error
+D75543	Message (40.3.4, wheel torque drive 5): CRC error
+D75550	Message (259.3.4, status vehicle level control): not received
+D75551	Message (259.3.4, status vehicle level control): failed
+D75552	Message (259.3.4, status vehicle level control): alive error
+D75553	Message (259.3.4, status vehicle level control): CRC error
+D75560	Message (56.0.2, vehicle yaw rate): not received
+D75561	Message (56.0.2, vehicle yaw rate): failed
+D75562	Message (56.0.2, vehicle yaw rate): alive error
+D75563	Message (56.0.2, vehicle yaw rate): CRC error
+D75570	Message (63.1.4, setpoint total braking torque coordinated): not received
+D75571	Message (63.1.4, setpoint total braking torque coordinated): failed
+D75572	Message (63.1.4, setpoint total braking torque coordinated): alive error
+D75573	Message (63.1.4, setpoint total braking torque coordinated): CRC error
+D75580	Message (46.0.1, actual wheel speed): not received
+D75581	Message (46.0.1, actual wheel speed): failed
+D75582	Message (46.0.1, actual wheel speed): alive error
+D75583	Message (46.0.1, actual wheel speed): CRC error
+D75590	Message (41.3.4, wheel torque drive 1): not received
+D75591	Message (41.3.4, wheel torque drive 1): failed
+D75592	Message (41.3.4, wheel torque drive 1): alive error
+D75593	Message (41.3.4, wheel torque drive 1): CRC error
+D76C00	Signal (55.3.4, Geschwindigkeit_Fahrzeug_Schwerpunkt): value invalid
+D76C01	Signal (55.3.4, Geschwindigkeit_Fahrzeug_Schwerpunkt): qualifier invalid
+D76C02	Signal (55.3.4, Geschwindigkeit_Fahrzeug_Schwerpunkt): qualifier faulty
+D76C03	Signal (55.3.4, Fahrzustand_Fahrzeug): value invalid
+D76C10	Signal (40.1.4, Ist_Drehzahl_Motor_Kurbelwelle): value invalid
+D76C11	Signal (40.1.4, Ist_Drehzahl_Motor_Kurbelwelle): qualifier invalid
+D76C12	Signal (40.1.4, Ist_Drehzahl_Motor_Kurbelwelle): qualifier faulty
+D76C20	Signal (39.1.2, Soll_Lenkwinkel_HA_Steuerung_Teilwert): value invalid
+D76C21	Signal (39.1.2, Soll_Lenkwinkel_HA_Steuerung_Teilwert): qualifier invalid
+D76C22	Signal (39.1.2, Soll_Lenkwinkel_HA_Steuerung_Teilwert): qualifier faulty
+D76C30	Signal (39.1.2, Soll_Lenkwinkel_VA_Steuerung_Teilwert): value invalid
+D76C31	Signal (39.1.2, Soll_Lenkwinkel_VA_Steuerung_Teilwert): qualifier invalid
+D76C32	Signal (39.1.2, Soll_Lenkwinkel_VA_Steuerung_Teilwert): qualifier faulty
+D76C40	Signal (55.0.2, Querbeschleunigung_Schwerpunkt): value invalid
+D76C41	Signal (55.0.2, Querbeschleunigung_Schwerpunkt): qualifier invalid
+D76C42	Signal (55.0.2, Querbeschleunigung_Schwerpunkt): qualifier faulty
+D76C43	Signal (55.0.2, Querbeschleunigung_Schwerpunkt): error amplitude invalid
+D76C50	Signal (272.4.8, Anforderung_Konfiguration_Schalter_Fahrdynamik): value invalid
+D76C60	Signal (116.0.2, Status_Klemme): value invalid
+D76C61	Signal (116.0.2, Status_Klemme_15n): value invalid
+D76C70	Signal (252.1.4, Temperatur_Aussen): value invalid
+D76C80	Signal (230.0.2, Temperatur_Motor_Antrieb): value invalid
+D76C90	Signal (18.0.1, Wankgeschwindigkeit_Fahrzeug_Rohdaten): value invalid
+D76C91	Signal (18.0.1, Wankgeschwindigkeit_Fahrzeug_Rohdaten): qualifier invalid
+D76C92	Signal (18.0.1, Wankgeschwindigkeit_Fahrzeug_Rohdaten): qualifier faulty
+D76CA0	Signal (276.4.8, Wegstrecke_Kilometer): value invalid
+D76CB0	Signal (39.1.2, Anforderung_Anderung_Verteilung_Wankmoment): value invalid
+D76CB1	Signal (39.1.2, Anforderung_Anderung_Verteilung_Wankmoment): qualifier invalid
+D76CB2	Signal (39.1.2, Anforderung_Anderung_Verteilung_Wankmoment): qualifier faulty
+D76CC0	Signal (109.0.2, Charakteristische_Geschwindigkeit): value invalid
+D76CC1	Signal (109.0.2, Charakteristische_Geschwindigkeit): qualifier invalid
+D76CC2	Signal (109.0.2, Charakteristische_Geschwindigkeit): qualifier faulty
+D76CC3	Signal (109.0.2, Charakteristische_Geschwindigkeit): error amplitude invalid
+D76CD0	Signal (3.0.1, Beschleunigung_Rad_VL): value invalid
+D76CD1	Signal (3.0.1, Beschleunigung_Rad_VL): qualifier invalid
+D76CD2	Signal (3.0.1, Beschleunigung_Rad_VL): qualifier faulty
+D76CE0	Signal (4.0.1, Beschleunigung_Rad_VR): value invalid
+D76CE1	Signal (4.0.1, Beschleunigung_Rad_VR): qualifier invalid
+D76CE2	Signal (4.0.1, Beschleunigung_Rad_VR): qualifier faulty
+D76CF0	Signal (1.0.1, Beschleunigung_Rad_HL): value invalid
+D76CF1	Signal (1.0.1, Beschleunigung_Rad_HL): qualifier invalid
+D76CF2	Signal (1.0.1, Beschleunigung_Rad_HL): qualifier faulty
+D76D00	Signal (2.0.1, Beschleunigung_Rad_HR): value invalid
+D76D01	Signal (2.0.1, Beschleunigung_Rad_HR): qualifier invalid
+D76D02	Signal (2.0.1, Beschleunigung_Rad_HR): qualifier faulty
+D76D10	Signal (7.0.1, Hohenstand_Fahrzeug_VL): value invalid
+D76D11	Signal (7.0.1, Hohenstand_Fahrzeug_VL): qualifier invalid
+D76D12	Signal (7.0.1, Hohenstand_Fahrzeug_VL): qualifier faulty
+D76D13	Signal (7.0.1, Hohenstand_Fahrzeug_VR): value invalid
+D76D14	Signal (7.0.1, Hohenstand_Fahrzeug_VR): qualifier invalid
+D76D15	Signal (7.0.1, Hohenstand_Fahrzeug_VR): qualifier faulty
+D76D16	Signal (7.0.1, Hohenstand_Fahrzeug_HL): value invalid
+D76D17	Signal (7.0.1, Hohenstand_Fahrzeug_HL): qualifier invalid
+D76D18	Signal (7.0.1, Hohenstand_Fahrzeug_HL): qualifier faulty
+D76D19	Signal (7.0.1, Hohenstand_Fahrzeug_HR): value invalid
+D76D1A	Signal (7.0.1, Hohenstand_Fahrzeug_HR): qualifier invalid
+D76D1B	Signal (7.0.1, Hohenstand_Fahrzeug_HR): qualifier faulty
+D76D30	Signal (55.0.2, longitudinal acceleration center of gravity): value invalid
+D76D31	Signal (55.0.2, longitudinal acceleration center of gravity): qualifier invalid
+D76D32	Signal (55.0.2, longitudinal acceleration center of gravity): qualifier faulty
+D76D40	Signal (3.0.1, Funktion_Radknoten_VL): qualifier invalid
+D76D41	Signal (3.0.1, Funktion_Radknoten_VL): qualifier faulty
+D76D50	Signal (4.0.1, Funktion_Radknoten_VR): qualifier invalid
+D76D51	Signal (4.0.1, Funktion_Radknoten_VR): qualifier faulty
+D76D60	Signal (1.0.1, Funktion_Radknoten_HL): qualifier invalid
+D76D61	Signal (1.0.1, Funktion_Radknoten_HL): qualifier faulty
+D76D70	Signal (2.0.1, Funktion_Radknoten_HR): qualifier invalid
+D76D71	Signal (2.0.1, Funktion_Radknoten_HR): qualifier faulty
+D76D80	Signal (47.1.2, Funktion_FDR): qualifier invalid
+D76D81	Signal (47.1.2, Funktion_FDR): qualifier faulty
+D76D90	Signal (47.1.2, Funktion_ABS): qualifier invalid
+D76D91	Signal (47.1.2, Funktion_ABS): qualifier faulty
+D76DA0	Signal (47.1.2, Funktion_ASC): qualifier invalid
+D76DA1	Signal (47.1.2, Funktion_ASC): qualifier faulty
+D76DB0	Signal (43.3.4, Ist_Bremsmoment_Summe): value invalid
+D76DB1	Signal (43.3.4, Ist_Bremsmoment_Summe): qualifier invalid
+D76DB2	Signal (43.3.4, Ist_Bremsmoment_Summe): qualifier faulty
+D76DC0	Signal (40.3.4, Soll_Radmoment_Antriebsstrang_Summe_Koordiniert): value invalid
+D76DD0	Signal (259.3.4, Funktion_LCS): qualifier invalid
+D76DD1	Signal (259.3.4, Funktion_LCS): qualifier faulty
+D76DE0	Signal (56.0.2, Giergeschwindigkeit_Fahrzeug): value invalid
+D76DE1	Signal (56.0.2, Giergeschwindigkeit_Fahrzeug): qualifier invalid
+D76DE2	Signal (56.0.2, Giergeschwindigkeit_Fahrzeug): qualifier faulty
+D76DF0	Signal (63.1.4, Soll_Bremsmoment_Summe_Koordiniert): value invalid
+D76DF2	Signal (63.1.4, Soll_Bremsmoment_Summe_Koordiniert): qualifier faulty
+D76E00	Signal (230.0.2, Status_Antrieb_Fahrzeug): value invalid
+D76E10	Signal (230.0.2, Status_Gangwahl_Antrieb): value invalid
+D76E20	Signal (46.0.1, Ist_Drehzahl_Rad_HL): value invalid
+D76E21	Signal (46.0.1, Ist_Drehzahl_Rad_HL): qualifier invalid
+D76E22	Signal (46.0.1, Ist_Drehzahl_Rad_HL): qualifier faulty
+D76E30	Signal (46.0.1, Ist_Drehzahl_Rad_HR): value invalid
+D76E31	Signal (46.0.1, Ist_Drehzahl_Rad_HR): qualifier invalid
+D76E32	Signal (46.0.1, Ist_Drehzahl_Rad_HR): qualifier faulty
+D76F01	Signal (41.3.4, Ist_Radmoment_Antriebsstrang_Summe): qualifier invalid
+D76F02	Signal (41.3.4, Ist_Radmoment_Antriebsstrang_Summe): qualifier faulty
+D76F10	Message (72.1.2, specification damper share passive): not received
+D76F11	Message (72.1.2, specification damper share passive): failed
+D76F12	Message (72.1.2, specification damper share passive): alive error
+D76F13	Message (72.1.2, specification damper share passive): CRC error
+D76F14	Signal (72.1.2, specification damper share passive): value invalid
+FFFFFF	unknown fault location

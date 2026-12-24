@@ -1,39 +1,39 @@
 009C48	mixing air flap left (LIN)
 009C49	mixing air flap right (LIN)
 009C4A	fresh air/recirculation/pressure valve (LIN)
-009C4B	de frost flap (LIN)
-009C4C	Fu room flap (LIN)
+009C4B	defrost flap (LIN)
+009C4C	Footwell flap (LIN)
 009C4D	Central drive (LIN)
-009C4E	Layering flap (LIN)
-009C50	Fondbel ftungsklappe (LIN)
-009C52	Bel ftungsklappe (LIN)
+009C4E	Stratification flap (LIN)
+009C50	Rear ventilation flap (LIN)
+009C52	Ventilation flap (LIN)
 009C53	PTC (LIN)
 009C54	Auto addressing (LIN)
-009C56	Tempera turf counter Fu room
-009C58	Tempera turf counter Interior
-009C5F	Tempera turf counter Bel ftung
+009C56	Temperature sensor footwell
+009C58	Temperature sensor interior
+009C5F	Temperature sensor ventilation
 009C61	5V output peripherals
 009C62	tempering type URF counter evaporator
 009C63	Switch control disk
 009C6C	12V output peripherals
 009C6E	Sun sensor
-009C75	under - / berspannung
-009C7B	hlergebl se Innenraumf
+009C75	under - / overvoltage
+009C7B	sensor blower interior
 009C8F	Power management intervention
-009C90	Steuerger t broken
-009C97	Schichtungspoti
+009C90	Control unit broken
+009C97	Stratification potentiometer
 009CA7	Saving active
 009CA8	heating system shutdown
 009CA9	heater communication
-009CB0	Heater GL hstift
-009CB1	Heater Brennluftgebl se
+009CB0	Heater glow plug
+009CB1	Heater combustion air blower
 009CB2	heating water pump
 009CB3	Heater solenoid valve
 009CB4	Heater metering pump
 009CB5	Heating temperature sensor
 009CB6	heater over / under voltage
-009CB7	heater GER t
-009CB8	Berhitzungssensor heater
+009CB7	heater device
+009CB8	Overheating sensor heater
 009CB9	heater flame boot
 009CBA	Heating heating fuel Pres
 009CBB	Heater LIN communication
@@ -43,25 +43,25 @@
 00E704	CAN-BUS. Physical bus error
 00E707	Can Bus off
 00E714	Can message of terminal status
-00E715	Can message au entemperatur
+00E715	Can message outside temperature
 00E716	Can message Dim
 00E717	Can message engine data
-00E718	Can message status print K ltekreislauf
-00E719	Can message mileage/reach
+00E718	Can message status pressure refrigerant circuit
+00E719	Can message mileage/range
 00E71A	Can message torque 3
-00E71B	Can message of W rmestrom motor
+00E71B	Can message of heat flow engine
 00E71C	Can message speed
 00E71D	Can message status PDC
-00E71E	Can-Botschaft Status BFS
-00E71F	Can-Botschaft Status FAS
+00E71E	CAN message status BFS
+00E71F	CAN message status FAS
 00E720	Can message power management consumer control
 00E721	Can message status sensor AUC
-00E722	Can message key status Funkschl
+00E722	Can message key status radio key
 00E723	CAN message status fitting disc front
-00E724	CAN message status stratification Fund
+00E724	CAN message status stratification rear
 00E725	The inside door handle lighting is controlled via CAN message by the ILC.
 00E726	CAN message units
-00E727	CAN-Botschaft LCD-Leuchtdichte
+00E727	CAN message LCD luminance
 00E728	CAN message relative time
 00E729	CAN message status HDC
 00E72A	CAN message status water valve

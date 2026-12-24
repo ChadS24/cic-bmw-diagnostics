@@ -1,8 +1,8 @@
-023800	Energiesparmode aktiv
+023800	Energy saving mode active
 02FF38	DM_TEST_APPL
-380DD4	Steuergerat interner Fehler , Checksummenfehler EEPROM
-380DD5	Steuergerat interner Fehler , Checksummenfehler FLASH
-380DD6	Steuergerat interner Fehler , Checksummenfehler RAM
+380DD4	Control unit internal error , checksum error EEPROM
+380DD5	Control unit internal error , checksum error FLASH
+380DD6	Control unit internal error , checksum error RAM
 382001	NVM_E_Write_failed
 382002	NVM_E_Read_failed
 382003	NVM_E_Control_failed
@@ -17,56 +17,56 @@
 38D700	DM_EVENT_Zeitbotschaft_Timeout
 38D701	DM_Queue_DELETED
 38D702	DM_Queue_FULL
-38D703	Timeout, Bus Botschaft Fahrzeugzustand
-480D80	Sensor hinten links, Sensorspannung grosser als Betriebsbereich, Kurzschluss zu UBat
-480D81	Sensor hinten links, Sensorspannung kleiner als Betriebsbereich, Kurzschluss gegen GND oder Leitungsbruch
-480D82	Sensor hinten rechts, Sensorspannung grosser als Betriebsbereich, Kurzschluss zu UBat
-480D83	Sensor hinten rechts, Sensorspannung kleiner als Betriebsbereich, Kurzschluss gegen GND oder Leitungsbruch
-480D84	Sensorversorgungsspannung hinten links grosser als Betriebsbereich, Kurzschluss zu UBat
-480D85	Sensorversorgungsspannung hinten links, kleiner als Betriebsbereich, Kurzschluss gegen GND oder Leitungsbruch
-480D86	SensorVersorgungsspannung hinten rechts grosser als Betriebsbereich, Kurzschluss zu UBat
-480D87	Sensorversorgungsspannung hinten rechts, kleiner als Betriebsbereich, Kurzschluss gegen GND oder Leitungsbruch
-480D88	Sensoraktivitat hinten links, ungultiges Signal
-480D89	Sensoraktivitat hinten rechts, ungultiges Signal
-480D90	Magnetventil hinten links, Kurzsschluss zu UBat oder Leitungsbruch
-480D91	Magnetventil hinten links, Kurzschluss gegen GND
-480D92	Magnetventil hinten rechts, Kurzsschluss zu UBat oder Leitungsbruch
-480D93	Magnetventil hinten rechts, Kurzschluss gegen GND
-480DA0	Ablassventilventi, Kurzsschluss zu UBat oder Leitungsbruch
-480DA1	Ablassventilventil , Kurzschluss gegen GND
-480DA5	Kompressorrelais, Kurzsschluss zu UBat oder Leitungsbruch
-480DA6	Kompressorrelais, Kurzschluss gegen GND
-480DB0	Regelzeit heben
-480DB1	Regelzeit senken
-480DB2	Regelzeit heben einseitig hinten links
-480DB3	Regelzeit heben einseitig hinten rechts
-480DB4	Regelzeit senken einseitig hinten links
-480DB5	Regelzeit senken einseitig hinten rechts
-480DC0	Steuergerat interner Fehler
-480DC6	Ub-Unterspannung
-480DC7	Ub-Uberspannung
-480DC8	Ub-Betriebsspannung unterhalb zulassigem Bereich
-480DD1	Steuergerat ist nicht Codiert oder arbeitet mit Default Codierdaten
-480DD2	Fehler wahrend der Codierdaten Transaktion aufgetreten
-480DD3	Signatur uber Nettocodierdaten ungultig. Default Codierdaten verwendet
-480DD4	Steuergerat ist nicht fur das Fahrzeug codiert, imn dem es verbaut ist. Vergleich CPS<--> VIN negativ
-480DD5	Die wahrend der Codiertransaktion gesendeten Daten sind nicht plausibel
+38D703	Timeout, bus message vehicle status
+480D80	Sensor rear left, sensor voltage greater than operating range, short circuit to UBat
+480D81	Sensor rear left, sensor voltage less than operating range, short circuit to GND or open circuit
+480D82	Sensor rear right, sensor voltage greater than operating range, short circuit to UBat
+480D83	Sensor rear right, sensor voltage less than operating range, short circuit to GND or open circuit
+480D84	Sensor supply voltage rear left greater than operating range, short circuit to UBat
+480D85	Sensor supply voltage rear left, less than operating range, short circuit to GND or open circuit
+480D86	Sensor supply voltage rear right greater than operating range, short circuit to UBat
+480D87	Sensor supply voltage rear right, less than operating range, short circuit to GND or open circuit
+480D88	Sensor activity rear left, invalid signal
+480D89	Sensor activity rear right, invalid signal
+480D90	Solenoid valve rear left, short circuit to UBat or line break
+480D91	Solenoid valve rear left, short circuit to GND
+480D92	Solenoid valve rear right, short circuit to UBat or line break
+480D93	Solenoid valve rear right, short circuit to GND
+480DA0	Drain valve, short circuit to UBat or line break
+480DA1	Drain valve, short circuit to GND
+480DA5	Compressor relay, short circuit to UBat or open circuit
+480DA6	Compressor relay, short circuit to GND
+480DB0	Control time raising
+480DB1	Control time lowering
+480DB2	Control time raising one-sided rear left
+480DB3	Control time raising one-sided rear right
+480DB4	Control time lowering one-sided rear left
+480DB5	Control time lowering one-sided rear right
+480DC0	Control unit internal error
+480DC6	Ub undervoltage
+480DC7	Ub overvoltage
+480DC8	Ub operating voltage below permissible range
+480DD1	Control unit is not coded or is working with default coding data
+480DD2	Error occurred during coding data transaction
+480DD3	Signature over net coding data invalid. Default coding data used
+480DD4	Control unit is not coded for the vehicle in which it is installed. Comparison CPS<--> VIN negative
+480DD5	The data sent during the coding transaction are implausible
 D7040B	K-CAN Bus
 D70414	K-CAN Control Module Bus OFF
 D70468	BODY-CAN Control Module Bus OFF
 D70BFF	DM_TEST_COM
-D70DA0	Timeout , Bus Botschaft STAT_ZV_KLAPPEN
-D70DA1	Ungultiges Signal , Bus Botschaft STAT_ZV_KLAPPEN
-D70DA2	Timeout , Bus Botschaft ENGINE_1
-D70DA3	Ungultiges Signal , Bus Botschaft ENGINE_1
-D70DA4	Timeout , Bus Botschaft Geschwindigkeit
-D70DA5	Ungultiges Signal , Bus Botschaft Geschwindigkeit
-D70DA6	Timeout , Bus Botschaft Klemmenstatus
-D70DA7	Ungultiges Signal , Bus Botschaft Klemmenstatus
-D70DB0	Timeout , Bus Botschaft Querbeschleunigung
-D70DB1	Ungultiges Signal , Bus Botschaft Querbeschleunigung
-D71400	Timeout , Bus Botschaft HohenstandsSensoren
-D71401	Ungultiges Signal , Bus Botschaft HohenstandsSensoren
-D71402	Ungultiges Signal , Bus Botschaft Sensor hinten links
-D71403	Ungultiges Signal , Bus Botschaft Sensor hinten rechts
-FFFFFF	unbekannter Fehlerort
+D70DA0	Timeout , bus message STAT_ZV_KLAPPEN
+D70DA1	Invalid signal , bus message STAT_ZV_KLAPPEN
+D70DA2	Timeout , bus message ENGINE_1
+D70DA3	Invalid signal , bus message ENGINE_1
+D70DA4	Timeout , bus message speed
+D70DA5	Invalid signal , bus message speed
+D70DA6	Timeout , bus message terminal status
+D70DA7	Invalid signal , bus message terminal status
+D70DB0	Timeout , bus message lateral acceleration
+D70DB1	Invalid signal , bus message lateral acceleration
+D71400	Timeout , bus message ride height sensors
+D71401	Invalid signal , bus message ride height sensors
+D71402	Invalid signal , bus message sensor rear left
+D71403	Invalid signal , bus message sensor rear right
+FFFFFF	unknown fault location

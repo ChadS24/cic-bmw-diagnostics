@@ -1,14 +1,14 @@
-00A048	No additional memory verfuegbar
+00A048	No additional memory available
 00A04A	Root certificate in your browser is invalid
 00A04B	The requested security level is not available at the WAP gateway
 00A04C	The OU field of the loaded WAP certificate is invalid
 00A04D	The current network is not supported
-00A04E	Gyro spending outside the specification
+00A04E	Gyro output outside the specification
 00A04F	No speed signal while GPS detects motion
 00A050	Too large tacho data
-00A051	Rueckwertsgang signal at odds with GPS
-00A052	Large or frequent Positionsspruenge (obsolete)
-00A053	Oscillator values ??outside size of the specification
+00A051	Reverse gear signal at odds with GPS
+00A052	Large or frequent position jumps (obsolete)
+00A053	Oscillator values outside of the specification
 00A054	Open GPS antenna connector
 00A055	Short circuit of the GPS antenna connector
 00A056	No connection to GPS DSP
@@ -33,7 +33,7 @@
 00A6E9	HIP: Failed to create a semaphore
 00A6EA	HIP: Error connecting to an IO cell
 00A6EB	HIP: Failed to create a task
-00A6EC	HIP: allocieren Error memory
+00A6EC	HIP: allocate error memory
 00A6ED	HIP: a message queue is full
 00A6EE	HIP: Error opening the serial port
 00A6EF	HIP: COCOM event, no recovery

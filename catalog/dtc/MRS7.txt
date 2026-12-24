@@ -1,129 +1,129 @@
-0093A8	Airbag Fahrer 1. Stufe
-0093A9	Gurtstrammer Fahrer
-0093AA	Gurtstrammer Beifahrer
-0093AB	Airbag Beifahrer 1. Stufe
-0093AC	Sitzairbag vorne Links
-0093AD	Sitzairbag vorne Rechts
-0093AE	Kopfstuetze Links
-0093AF	Kopfstuetze Rechts
-0093B2	Sicherheitsbatterieklemme
-0093B3	Airbag Beifahrer 2. Stufe
-0093B4	Airbag Fahrer 2. Stufe
-0093BA	Gurtkontakt Fahrer
-0093BB	Gurtkontakt Beifahrer
-0093BE	Passenger Airbag Off Schalter (POS)
-0093BF	Sitzpositionssensor Fahrer
-0093C0	Sitzpositionssensor Beifahrer
-0093C1	SBE - Beifahrer
-0093C2	SBE - Sitzmatte Beifahrer - interner Fehler
-0093C3	ODS - Sitzmatte Beifahrer
-0093C4	ODS - Sitzmatte Beifahrer Datenspeicher voll
-0093C5	ODS - Sitzmatte Beifahrer - System noch nicht freigegeben
-0093C8	UPFRONT Links
-0093C9	UPFRONT Rechts
-0093CA	MRSA B- Saule X Links
-0093CB	MRSA B- Saule X Rechts
-0093CC	MRSA B- Saule Y Links
-0093CD	MRSA B- Saule Y Rechts
-0093CE	MRSA Tur Links
-0093CF	MRSA Tur Rechts
-0093D0	Versorgungsspannung - Unterspannung
-0093D1	Versorgungsspannung - Ueberspannung
-0093D2	Passenger Airbag Off Leuchte (POL)
-0093D3	CBD -Block - CRC Fehler durch Schreiben Codierdaten
-0093D4	Crashtelegrammspeicher - Mindestens ein Crashtelegramm ist gespeichert
-0093D5	Crashtelegrammspeicher - Drei Crashtelegramme sind gespeichert
-0093D6	Zentralsteuergeraet - SG ist nicht verriegelt
-0093D7	Zentralsteuergeraet - Interner Fehler
-0093D8	ODS - Sitzmatte Beifahrer - System konnte nicht freigegeben werden
-0093D9	UPFRONT Links - falscher Messbereich / falsche ID
-0093DA	UPFRONT Links - Sensor Data Implausible
-0093DB	UPFRONT Rechts - falscher Messbereich / falsche ID
-0093DC	UPFRONT Rechts - Sensor Data Implausible
-0093DD	MRSA B- Saule X Links - falscher Messbereich / falsche ID
-0093DE	MRSA B- Saule X Links - Sensor Data Implausible
-0093DF	MRSA B- Saule X Rechts - falscher Messbereich / falsche ID
-0093E0	MRSA B- Saule X Rechts - Sensor Data Implausible
-0093E1	MRSA B- Saule Y Links - falscher Messbereich / falsche ID
-0093E2	MRSA B- Saule Y Links - Sensor Data Implausible
-0093E3	MRSA B- Saule Y Rechts - falscher Messbereich / falsche ID
-0093E4	MRSA B- Saule Y Rechts - Sensor Data Implausible
-0093E5	MRSA Tur Links - falscher Messbereich / falsche ID
-0093E6	MRSA Tur Links - Sensor Data Implausible
-0093E7	MRSA Tur Rechts - falscher Messbereich / falsche ID
-0093E8	MRSA Tur Rechts - Sensor Data Implausible
-0093EB	TCU-Ausgang
-0093EC	EEPROM passt nicht zur SW-Version
-0093ED	Zentralsteuergeraet/Satelliten - Unbekannter Fehler
-0093EE	MRSA Tur Links - Drucksensor ausserhalb Messbereich
-0093EF	MRSA Tur Links - Absolutdruck ausserhalb Messbereich
-0093F0	MRSA Tur Links - Differenz des Absolutdrucks ausserhalb Messbereich
-0093F1	MRSA Tur Rechts - Drucksensor ausserhalb Messbereich
-0093F2	MRSA Tur Rechts - Absolutdruck ausserhalb Messbereich
-0093F3	MRSA Tur Rechts - Differenz des Absolutdrucks ausserhalb Messbereich
-0093FB	SBR-Funktion - Geschwindigkeitssignal fehlt
-0093FE	Roll over Funktion Sensor nicht verbaut
-009400	SBE - Sitzmatte Beifahrer Fehlverbau - falscher Typ
-009408	Versorgungsspannung - Unterspannung wahrend PDC
-00940A	Versorgungsspannung - Ueberspannung wahrend PDC
-00940D	LCD_Leuchtdichte - Telegramm mit Helligkeitsinfo nicht empfangen
-009412	Knieairbag Fahrer
-009413	Knieairbag Beifahrer
-009419	Aufrollstrammer Fahrer
-00941A	Aufrollstrammer Beifahrer
-00941C	Codierdaten inkonsistent
-009420	SBE- Sitzmatte-Beifahrer - entspricht nicht der Codierung (falsche Baudrate)
-009423	Adaptiver Gurtkraftbegrenzer links
-009424	Adaptiver Gurtkraftbegrenzer rechts
-009425	Fussgaengerschutzsystem vorne links
-009426	Fussgaengerschutzsystem vorne rechts
-009427	Fussgaengerschutzsystem hinten links
-009428	Fussgaengerschutzsystem hinten rechts
-009429	FGS_SB Fussgangerschutzsensor Timeout Fahrzeug Geschwindigkeit bei Alert
-00942A	FGS_SB Fussgangerschutzsensor Timeout dynamische Daten Normal
-00942B	FGS_SB Fussgangerschutzsensor Timeout dynamische Daten Alert
-00942C	FGS_SB Fussgangerschutzsensor Timeout statische Daten
-00942D	FGS_SB Fussgangerschutzsensor Timeout Temperatur
-00942E	FGS_SB Fussgangerschutzsensor Offset Drift
-00942F	FGS_SB Fussgangerschutzsensor Plausibilitaet dynamische Daten
-009430	FGS_SB Fussgangerschutzsensor Sensorband - Falscher Messbereich / keine oder fehlerhafte ID
-009431	FGS_SB Fussgangerschutzsensor Sensorband - sensor data implausible
-009432	FGS_SB Fussgangerschutzsensor
-009433	FGS_SB Fussgangerschutzsensor PAS4 Init2 Daten fehlerhaft
-009434	CIS - Sitzmatte Beifahrer Kurzschluss
-009435	CIS - Sitzmatte Beifahrer Unterbrechung
-009436	CIS - Sitzmatte Beifahrer - Fehlercode unbelegt
-009437	CIS - Sitzmatte Beifahrer Masseanbindung Ruckenlehne
-009438	CIS - Sitzmatte Beifahrer Masseanbindung Sitzpfanne
-009439	CIS - Sitzmatte Beifahrer Heizungsdraht defekt
-00943A	CIS - Sitzmatte Beifahrer Kalibrierung nicht moglich / fehlgeschlagen
-00943B	CIS - Sitzmatte Beifahrer I/O Werte ausserhalb Messbereich
-00943C	CIS - Sitzmatte Beifahrer Sensorversorgung
-00943D	CIS - Sitzmatte Beifahrer Sensoransteuerung
-00943E	CIS - Sitzmatte Beifahrer Fehler interner Speicher
-00943F	CIS - Sitzmatte Beifahrer Codierung
-009440	CIS - Sitzmatte Beifahrer - Messwerte unplausibel
-009441	CIS - Sitzmatte Beifahrer - Fehlercode unbelegt
-009442	CIS - Sitzmatte Beifahrer - Fehlercode unbelegt
-009443	CIS - Sitzmatte Beifahrer - Fehlercode unbelegt
-009444	Batterieleitungsdiagnose Kurzschluss gegen Plus
-009445	Batterieleitungsdiagnose Kurzschluss gegen Masse
-009446	Batterieleitungsdiagnose zu hoher Wert wahrend PDC
-009447	Batterieleitungsdiagnose zu niedriger Wert wahrend PDC
-009448	Batterieleitungsdiagnose Unterbrechung Leitung wahrend PDC
-009449	Batterieleitungsdiagnose unplausibler Wert oberhalb Schwelle
-00944A	Batterieleitungsdiagnose unplausibler Wert unterhalb Schwelle
-00944B	Batterieleitungsdiagnose Unterbrechung B+ Leitung
-00944C	Adaptiver Seitenairbag links
-00944D	Adaptiver Seitenairbag rechts
-00944E	CIS - Sitzmatte Beifahrer
-00944F	Fussgaengerschutzsystem : Crash-Botschaft gespeichert
-009452	FGS_SB Fussgangerschutzsensor Offset Abgleich fehlerhaft
-009453	FGS_SS Fussgangerschutz Safing Sensor - Falscher Messbereich/keine oder fehlerhafte ID
-009454	FGS_SS Fussgangerschutz Safing Sensor - sensor data implausible
-009455	FGS Safing-Sensor
-009456	FGS_SB Fussgaegerschutzsensor Arming fehlt
-00C944	K-CAN Leitungsfehler - Allg.
-00C947	K-CAN Kommunikationsfehler
-00C94B	F-CAN Kommunikationsfehler
-00FFFF	unbekannter Fehlerort
+0093A8	Airbag driver stage 1
+0093A9	Belt tensioner driver
+0093AA	Belt tensioner passenger
+0093AB	Airbag passenger stage 1
+0093AC	Seat airbag front left
+0093AD	Seat airbag front right
+0093AE	Headrest left
+0093AF	Headrest right
+0093B2	Safety battery terminal
+0093B3	Airbag passenger stage 2
+0093B4	Airbag driver stage 2
+0093BA	Seat belt contact driver
+0093BB	Seat belt contact passenger
+0093BE	Passenger Airbag Off switch (POS)
+0093BF	Seat position sensor driver
+0093C0	Seat position sensor passenger
+0093C1	SBE - passenger
+0093C2	SBE - passenger seat mat - internal error
+0093C3	ODS - passenger seat mat
+0093C4	ODS - passenger seat mat data memory full
+0093C5	ODS - passenger seat mat - system not yet enabled
+0093C8	UPFRONT Left
+0093C9	UPFRONT right
+0093CA	MRSA B-pillar X left
+0093CB	MRSA B-pillar X right
+0093CC	MRSA B-pillar Y left
+0093CD	MRSA B-pillar Y right
+0093CE	MRSA Door Left
+0093CF	MRSA door right
+0093D0	Supply voltage - undervoltage
+0093D1	Supply voltage - overvoltage
+0093D2	Passenger Airbag Off light (POL)
+0093D3	CBD block - CRC error due to writing coding data
+0093D4	Crash telegram memory - at least one crash telegram is stored
+0093D5	Crash telegram memory - three crash telegrams are stored
+0093D6	Central control unit - control unit is not locked
+0093D7	Central control unit - internal error
+0093D8	ODS - passenger seat mat - system could not be enabled
+0093D9	UPFRONT left - wrong measuring range / wrong ID
+0093DA	UPFRONT Left - Sensor Data Implausible
+0093DB	UPFRONT right - wrong measuring range / wrong ID
+0093DC	UPFRONT right - Sensor Data Implausible
+0093DD	MRSA B-pillar X left - wrong measuring range / wrong ID
+0093DE	MRSA B-pillar X left - Sensor Data Implausible
+0093DF	MRSA B-pillar X right - wrong measuring range / wrong ID
+0093E0	MRSA B-pillar X right - Sensor Data Implausible
+0093E1	MRSA B-pillar Y left - wrong measuring range / wrong ID
+0093E2	MRSA B-pillar Y left - Sensor Data Implausible
+0093E3	MRSA B-pillar Y right - wrong measuring range / wrong ID
+0093E4	MRSA B-pillar Y right - Sensor Data Implausible
+0093E5	MRSA door left - wrong measuring range / wrong ID
+0093E6	MRSA Door Left - Sensor Data Implausible
+0093E7	MRSA door right - wrong measuring range / wrong ID
+0093E8	MRSA door right - Sensor Data Implausible
+0093EB	TCU output
+0093EC	EEPROM does not match SW version
+0093ED	Central control unit/satellites - unknown error
+0093EE	MRSA door left - pressure sensor outside measuring range
+0093EF	MRSA door left - absolute pressure outside measuring range
+0093F0	MRSA door left - difference of absolute pressure outside measuring range
+0093F1	MRSA door right - pressure sensor outside measuring range
+0093F2	MRSA door right - absolute pressure outside measuring range
+0093F3	MRSA door right - difference of absolute pressure outside measuring range
+0093FB	SBR function - speed signal missing
+0093FE	Rollover function sensor not installed
+009400	SBE - passenger seat mat incorrect installation - wrong type
+009408	Supply voltage - undervoltage during PDC
+00940A	Supply voltage - overvoltage during PDC
+00940D	LCD_Leuchtdichte - telegram with brightness info not received
+009412	Knee airbag driver
+009413	Knee airbag passenger
+009419	Belt tensioner driver
+00941A	Belt tensioner passenger
+00941C	Coding data inconsistent
+009420	SBE- passenger seat mat - does not match coding (wrong baud rate)
+009423	Adaptive belt force limiter left
+009424	Adaptive belt force limiter right
+009425	Pedestrian protection system front left
+009426	Pedestrian protection system front right
+009427	Pedestrian protection system rear left
+009428	Pedestrian protection system rear right
+009429	FGS_SB pedestrian protection sensor timeout vehicle speed during alert
+00942A	FGS_SB pedestrian protection sensor timeout dynamic data normal
+00942B	FGS_SB pedestrian protection sensor timeout dynamic data alert
+00942C	FGS_SB pedestrian protection sensor timeout static data
+00942D	FGS_SB pedestrian protection sensor timeout temperature
+00942E	FGS_SB pedestrian protection sensor offset drift
+00942F	FGS_SB pedestrian protection sensor plausibility dynamic data
+009430	FGS_SB pedestrian protection sensor sensor band - wrong measuring range / no or faulty ID
+009431	FGS_SB pedestrian protection sensor sensor band - sensor data implausible
+009432	FGS_SB pedestrian protection sensor
+009433	FGS_SB pedestrian protection sensor PAS4 Init2 data faulty
+009434	CIS - seat mat passenger short circuit
+009435	CIS - seat mat passenger interruption
+009436	CIS - seat mat passenger - fault code not assigned
+009437	CIS - seat mat passenger ground connection backrest
+009438	CIS - seat mat passenger ground connection seat pan
+009439	CIS - seat mat passenger heating wire defective
+00943A	CIS - seat mat passenger calibration not possible / failed
+00943B	CIS - seat mat passenger I/O values outside measuring range
+00943C	CIS - seat mat passenger sensor supply
+00943D	CIS - seat mat passenger sensor activation
+00943E	CIS - seat mat passenger error internal memory
+00943F	CIS - seat mat passenger coding
+009440	CIS - seat mat passenger - measured values implausible
+009441	CIS - seat mat passenger - fault code not assigned
+009442	CIS - seat mat passenger - fault code not assigned
+009443	CIS - seat mat passenger - fault code not assigned
+009444	Battery cable diagnosis short circuit to B+
+009445	Battery cable diagnosis short circuit to ground
+009446	Battery cable diagnosis value too high during PDC
+009447	Battery cable diagnosis value too low during PDC
+009448	Battery cable diagnosis open circuit line during PDC
+009449	Battery cable diagnosis implausible value above threshold
+00944A	Battery cable diagnosis implausible value below threshold
+00944B	Battery cable diagnosis open circuit B+ line
+00944C	Adaptive side airbag left
+00944D	Adaptive side airbag right
+00944E	CIS - seat mat passenger
+00944F	Pedestrian protection system : crash message stored
+009452	FGS_SB pedestrian protection sensor offset calibration faulty
+009453	FGS_SS pedestrian protection safing sensor - wrong measuring range/no or faulty ID
+009454	FGS_SS pedestrian protection safing sensor - sensor data implausible
+009455	FGS safing sensor
+009456	FGS_SB pedestrian protection sensor arming missing
+00C944	K-CAN line error - general
+00C947	K-CAN communication error
+00C94B	F-CAN communication error
+00FFFF	unknown fault location

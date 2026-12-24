@@ -155,19 +155,19 @@ int main(void)
     r = find(rows, n, "4A5E  Almacenada");           /* list = code + state only */
     CHECK(r >= 0);
     CHECK(find(rows, n, "4A5F  Presente") >= 0 && find(rows, n, "40E9  Almacenada") >= 0);
-    CHECK(find(rows, n, "Gluhstift") < 0);            /* no description in the list */
+    CHECK(find(rows, n, "Glow plug") < 0);            /* no description in the list */
     CHECK(find(rows, n, "3 aver") == 2 && find(rows, n, "Leer de nuevo") == n - 2);
     bd_select(a, r);                                  /* detail page + extended read */
     wait_idle(a);
     CHECK(detail_reads == 1);
     n = bd_rows(a, rows, 32);
     CHECK(bd_has_back(a));
-    CHECK(find(rows, n, "4A5E  Almacenada") >= 0 && find(rows, n, "Gluhstift Zylinder 2") >= 0);
+    CHECK(find(rows, n, "4A5E  Almacenada") >= 0 && find(rows, n, "Glow plug cylinder 2") >= 0);
     CHECK(find(rows, n, "Estado: 21") >= 0);
     CHECK(find(rows, n, "Frecuencia: 26 veces") >= 0 && find(rows, n, "Kilometraje: 65816 km") >= 0);
     CHECK(find(rows, n, "Contador LZ: 29") >= 0);
-    CHECK(find(rows, n, "Regenerationsstatus: 0x6B6E7174") >= 0);
-    CHECK(find(rows, n, "Motordrehzahl: 4884.50 rpm") >= 0);        /* EdiabasLib oracle: 4884.5 */
+    CHECK(find(rows, n, "Regeneration status: 0x6B6E7174") >= 0);
+    CHECK(find(rows, n, "Engine speed: 4884.50 rpm") >= 0);        /* EdiabasLib oracle: 4884.5 */
     CHECK(find(rows, n, "368.63 bar") >= 0);                        /* oracle: 368.627439 */
     bd_select(a, 0);                                  /* back to ECU */
     n = bd_rows(a, rows, 32);

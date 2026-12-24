@@ -6,8 +6,8 @@
 00A36E	Error_FOT_Temperature_Fault.
 00A36F	Error_Failed_Power_On_Self_Test.
 00A370	Error_DSP_Failure.
-00D68E	Obwohl Shutdown (Execute) geschickt wurde, ging das Licht nicht aus (Error_Light_Not_Off).
-00D690	Ringbruchdiagnose wurde durchgefuehrt (Error_Ring_Diagnose).
-00D691	Lange und/oder haeufige Unlocks (Error_Unlock_Long).
-00D692	Ein Device hat sich wegen Uebertemperatur abgeschaltet (Error_Temp_Shutdown).
-00FFFF	unbekannter Fehlerort
+00D68E	Although shutdown (Execute) was sent, the light did not go out (Error_Light_Not_Off).
+00D690	Ring break diagnosis was performed (Error_Ring_Diagnose).
+00D691	Long and/or frequent unlocks (Error_Unlock_Long).
+00D692	A device has switched off due to overtemperature (Error_Temp_Shutdown).
+00FFFF	unknown fault location

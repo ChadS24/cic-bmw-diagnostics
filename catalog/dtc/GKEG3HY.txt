@@ -1,352 +1,352 @@
-021800	SysFunktion: VSM-Energy-Mode (oder auch Operation-Mode) ungleich NORMAL
-02FF18	SysFunktion: Fur Testzwecke der DM Testfunktion (ApplDcmRoutineControlDmTest). Wird gesetzt wenn: Diagnose (0x31) DIAG_RID_0304_DM_TEST mit reqData = 0
-44CCD1	EDS A: Kurzschluss nach Masse
-44CCD2	EDS A: Kurzschluss nach Plus
-44CCD3	EDS A: Unterbrechung
-44CCD4	EDS A: Stromuberwachung hat zu grossen Wert erkannt
-44CCD5	EDS A: Stromuberwachung hat zu kleinen Wert wahrend Schaltung erkannt
-44CCD6	EDS A: Kurzschluss nach Masse, niederohmiger Nebenschluss nach Masse oder Unterbrechung
-44CCD7	EDS A: Allgemeiner Fehler, Feedback Signal ist nicht plausibel
-44CCD8	EDS A: statischer Nebenschluss - bei 0mA Ansteuerung
-44CCD9	EDS A: dynamischer Nebenschluss - bei >=50mA Ansteuerung
-44CCE1	EDS D: Kurzschluss nach Masse
-44CCE2	EDS D: Kurzschluss nach Plus
-44CCE3	EDS D: Unterbrechung
-44CCE4	EDS D: Stromuberwachung hat zu grossen Wert wahrend Schaltung erkannt
-44CCE5	EDS D: Stromuberwachung hat zu kleinen Wert erkannt
-44CCE6	EDS D: Kurzschluss nach Masse, niederohmiger Nebenschluss nach Masse oder Unterbrechung
-44CCE7	EDS D: Allgemeiner Fehler, Feedback Signal ist nicht plausibel
-44CCE8	EDS D: statischer Nebenschluss - bei 0mA Ansteuerung
-44CCE9	EDS D: dynamischer Nebenschluss - bei >=50mA Ansteuerung
-44CCF1	EDS B: Kurzschluss nach Masse
-44CCF2	EDS B: Kurzschluss nach Plus
-44CCF3	EDS B: Unterbrechung
-44CCF4	EDS B: Stromuberwachung hat zu grossen Wert erkannt
-44CCF5	EDS B: Stromuberwachung hat zu kleinen Wert wahrend Schaltung erkannt
-44CCF6	EDS B: Kurzschluss nach Masse, niederohmiger Nebenschluss nach Masse oder Unterbrechung
-44CCF7	EDS B: Allgemeiner Fehler, Feedback Signal ist nicht plausibel
-44CCF8	EDS B: statischer Nebenschluss - bei 0mA Ansteuerung
-44CCF9	EDS B: dynamischer Nebenschluss - bei >=50mA Ansteuerung
-44CD01	EDS E: Kurzschluss nach Masse
-44CD02	EDS E: Kurzschluss nach Plus
-44CD03	EDS E: Unterbrechung
-44CD04	EDS E: Stromuberwachung hat zu grossen Wert wahrend Schaltung erkannt
-44CD05	EDS E: Stromuberwachung hat zu kleinen Wert erkannt
-44CD06	EDS E: Kurzschluss nach Masse, niederohmiger Nebenschluss nach Masse oder Unterbrechung
-44CD07	EDS E: Allgemeiner Fehler, Feedback Signal ist nicht plausibel
-44CD08	EDS E: statischer Nebenschluss - bei 0mA Ansteuerung
-44CD09	EDS E: dynamischer Nebenschluss - bei >=50mA Ansteuerung
-44CD11	EDS C: Kurzschluss nach Masse
-44CD12	EDS C: Kurzschluss nach Plus
-44CD13	EDS C: Unterbrechung
-44CD14	EDS C: Stromuberwachung hat zu grossen Wert wahrend Schaltung erkannt
-44CD15	EDS C: Stromuberwachung hat zu kleinen Wert erkannt
-44CD16	EDS C: Kurzschluss nach Masse, niederohmiger Nebenschluss nach Masse oder Unterbrechung
-44CD17	EDS C: Allgemeiner Fehler, Feedback Signal ist nicht plausibel
-44CD18	EDS C: statischer Nebenschluss - bei 0mA Ansteuerung
-44CD19	EDS C: dynamischer Nebenschluss - bei >=50mA Ansteuerung
-44CD21	EDS K0: Kurzschluss nach Masse
-44CD22	EDS K0: Kurzschluss nach Plus
-44CD23	EDS K0: Unterbrechung
-44CD24	EDS K0: Stromuberwachung hat zu grossen Wert wahrend Schaltung erkannt
-44CD25	EDS K0: Stromuberwachung hat zu kleinen Wert wahrend Schaltung erkannt
-44CD26	EDS K0: Kurzschluss nach Masse, niederohmiger Nebenschluss nach Masse oder Unterbrechung
-44CD27	EDS K0: Allgemeiner Fehler, Feedback Signal ist nicht plausibel
-44CD28	EDS K0: statischer Nebenschluss - bei 0mA Ansteuerung
-44CD29	EDS K0: dynamischer Nebenschluss - bei >=50mA Ansteuerung
-44CD31	EDS SYS: Kurzschluss nach Masse
-44CD32	EDS SYS: Kurzschluss nach Plus
-44CD33	EDS SYS: Unterbrechung
-44CD34	EDS SYS: Stromuberwachung hat zu grossen Wert wahrend Schaltung erkannt
-44CD35	EDS SYS: Stromuberwachung hat zu kleinen Wert wahrend Schaltung erkannt
-44CD36	EDS SYS: Kurzschluss nach Masse, niederohmiger Nebenschluss nach Masse oder Unterbrechung
-44CD37	EDS SYS: Allgemeiner Fehler, Feedback Signal ist nicht plausibel
-44CD38	EDS SYS: statischer Nebenschluss - bei 0mA Ansteuerung
-44CD39	EDS SYS: dynamischer Nebenschluss - bei >=50mA Ansteuerung
-44CD41	EDS Pos: Kurzschluss nach Masse
-44CD42	EDS Pos: Kurzschluss nach Plus
-44CD43	EDS Pos: Unterbrechung
-44CD46	EDS Pos: Kurzschluss nach Masse, niederohmiger Nebenschluss nach Masse oder Unterbrechung
-44CD47	EDS Pos: Allgemeiner Fehler, Feedback Signal ist nicht plausibel
-44CD48	EDS Pos: statischer Nebenschluss - bei 0mA Ansteuerung
-44CD49	EDS Pos: dynamischer Nebenschluss - bei >=50mA Ansteuerung
-44CD81	MV Parksperrenhaltemagnet: Kurzschluss nach Masse
-44CD82	MV Parksperrenhaltemagnet: Kurzschluss nach Plus
-44CD83	MV Parksperrenhaltemagnet: Unterbrechung
-44CD86	MV Parksperrenhaltemagnet: Kurzschluss nach Masse, niederohmiger Nebenschluss nach Masse oder Unterbrechung
-44CD87	MV Parksperrenhaltemagnet: Allgemeiner Fehler, Feedback Signal ist nicht plausibel
-44CEE6	EDS-Logik: Aktuatoransteuerung / Sollposition (D/R) unplausibel
-44CFB1	Ubersetzungsuberwachung: Kupplungen A, D und E unplausibel
-44CFC1	Ubersetzungsuberwachung: Kupplungen A, B und D unplausibel
-44CFE1	Ubersetzungsuberwachung: Schaltung 1 -> x unplausibel
-44CFF1	Ubersetzungsuberwachung: Schaltung 2 -> x unplausibel
-44D001	Ubersetzungsuberwachung: Schaltung 3 -> x unplausibel
-44D011	Ubersetzungsuberwachung: Schaltung 4 -> x unplausibel
-44D021	Ubersetzungsuberwachung: Schaltung 5 -> x unplausibel
-44D031	Ubersetzungsuberwachung: Schaltung 6 -> x unplausibel
-44D041	Ubersetzungsuberwachung: Schaltung 7 -> x unplausibel
-44D051	Ubersetzungsuberwachung: Schaltung 8 -> x unplausibel
-44D061	Ubersetzungsuberwachung: Kupplungen A, B und C unplausibel
-44D071	Ubersetzungsuberwachung: Kupplungen A, B und E unplausibel
-44D081	Ubersetzungsuberwachung: Kupplungen B, C und E unplausibel
-44D091	Ubersetzungsuberwachung: Kupplungen B, D und E unplausibel
-44D0A1	Ubersetzungsuberwachung: Kupplungen B, C und D unplausibel
-44D0B1	Ubersetzungsuberwachung: Kupplungen C, D und E unplausibel
-44D0D1	Ubersetzungsuberwachung: Kupplung A unplausibel
-44D0E1	Ubersetzungsuberwachung: Kupplung B unplausibel
-44D0F1	Ubersetzungsuberwachung: Kupplung C unplausibel
-44D101	Ubersetzungsuberwachung: Kupplung D unplausibel
-44D111	Ubersetzungsuberwachung: Kupplung E unplausibel
-44D121	Ubersetzungsuberwachung: Kupplungen A und B unplausibel
-44D131	Ubersetzungsuberwachung: Kupplungen A und C unplausibel
-44D141	Ubersetzungsuberwachung: Kupplungen A und D unplausibel
-44D151	Ubersetzungsuberwachung: Kupplungen A und E unplausibel
-44D161	Ubersetzungsuberwachung: Kupplungen B und D unplausibel
-44D171	Ubersetzungsuberwachung: Kupplungen B und E unplausibel
-44D181	Ubersetzungsuberwachung: Kupplungen C und E unplausibel
-44D191	Ubersetzungsuberwachung: Kupplungen C und D unplausibel
-44D1A1	Ubersetzungsuberwachung: Kupplungen B und C unplausibel
-44D1B1	Ubersetzungsuberwachung: Kupplungen D und E unplausibel
-44D1C1	Ubersetzungsuberwachung: Kupplungen A, C und D unplausibel
-44D1D1	EGS Spannungsversorgung: Mindestspannung unterschritten (<7V)
-44D1E1	EGS Spannungsversorgung: Spannung zu klein (7 bis 9V)
-44D1F1	EGS Spannungsversorgung: Spannung zu gross (>17V)
-44D201	Endstufen Spannungsversorgung: Kurzschluss nach Masse
-44D202	Endstufen Spannungsversorgung: Kurzschluss nach Plus
-44D203	Endstufen Spannungsversorgung: Unterbrechung
-44D207	Endstufen Spannungsversorgung: FET lasst sich aufgrund defekter HW nicht einschalten oder SW-Fehler im Modul UDRMV
-44D214	Sensor Spannungsversorgung: Kurzschluss nach Plus / Spannung zu gross oder Sensorversorgung konnte nicht zur Reinitialisierung der Sensoren abgeschaltet werden
-44D215	Sensor Spannungsversorgung: Kurzschluss nach Masse oder Unterbrechung oder Spannung zu klein
-44D251	EGS Spannungsversorgung: Mindestspannung unterschritten (<6,5V)
-44D268	Unplausibler Abtriebsdrehzahlgradient
-44D2D2	Abtriebsdrehzahlsensor: Kurzschluss nach Plus
-44D2D6	Abtriebsdrehzahlsensor: Kurzschluss nach Masse oder Unterbrechung
-44D2E1	Schnittstelle DSC (Raddrehzahl): unzulassige Abweichung der Raddrehzahl (AVL_RPM_WHL_xxx, 0x254) von Abtriebsdrehzahl und Turbinendrehzahl
-44D303	Positionssensor: unplausibel
-44D304	Positionssensor: Parksperre zu lange in Zwischenposition
-44D305	Positionssensor: elektrischer Fehler an L3
-44D306	Positionssensor: elektrischer Fehler an L4
-44D311	Parksperre: fehlerhaft eingelegt
-44D321	Parksperre: nach Ablauf Timer fehlerhaft ausgelegt
-44D331	Lenkradtipp: Analog Eingang Kurzschluss nach Masse
-44D332	Lenkradtipp: Analog Eingang Kurzschluss nach Plus
-44D334	Lenkradtipp: Analog Eingang unplausibler elektrischer Status
-44D335	Lenkradtipp: CAN Paddle Signal ungultig
-44D341	Positionsventil: offen verklemmt in Druckversorgungsstellung
-44D371	Parksperrenmagnet defekt
-44D381	Parksperrenmagnet defekt bei ABS-Ausfall
-44D3D1	Oltemperatursensor: Kurzschluss nach Masse
-44D3D2	Oltemperatursensor: Kurzschluss nach Plus
-44D3D3	Oltemperatursensor: Unterbrechung
-44D3D8	Oltemperatursensor: Timeout wahrend Initialisierung oder elektrischer Nebenschluss
-44D3E4	Substrattemperatursensor: CG130 - Uberschreitung obere Schwelle
-44D3E5	Substrattemperatursensor: CG130 - Unterschreitung untere Schwelle
-44D3E6	Substrattemperatursensor: CG130 - defekt
-44D3E7	Substrattemperatursensor: CG130 - Plausibilisierungsfehler der Chip internen Komparatorausgange
-44D3F1	Substrattemperatursensor: Ubertemperatur im Getriebe (ca. 145C)
-44D404	Substrattemperatursensor: LM71 - Uberschreitung obere Schwelle
-44D405	Substrattemperatursensor: LM71 - Unterschreitung untere Schwelle
-44D406	Substrattemperatursensor: LM71 - allgemeiner Sensorfehler
-44D407	Substrattemperatursensor: LM71 - Timeout wahrend Initialisierung oder allgemeiner Sensorfehler
-44D5D1	Watchdog: Clockuberwachung - Frequenzabweichung erkannt
-44D5D2	Watchdog: Output Safety System - Reset aller EGS-Hardwarekomponenten durch Watchdog auf Sicherheitspfad, aufgrund fehlerhafter Watchdog Bedienung
-44D5D3	Watchdog: Probleme mit SW Komponenten festgestellt oder Checksummenfehler
-44D5D6	Watchdog: Output Safety System - Ein oder mehrere Testfalle des Endstufen-Tests haben wahrend Initialisierung einen Fehler erkannt
-44D5D7	Watchdog: Programm Flow Control hat eine Abweichung im Ablauf festgestellt
-44D5D9	Watchdog: Problem in der Watchdog-Kommunikation oder im externen Watchdog festgestellt
-44D5E1	EPROM: Checksummenuberwachung hat im Daten-, Programm-, Boot-, Abgleichdaten- oder Fertigungsdatenblock eine Abweichung festgestellt
-44D5F1	EEPROM: Daten konnen nicht gelesen werden (bei Initialisierung der EGS) oder es ist in Summe nur noch 1 Block beschreibbar
-44D611	Reset: Unterspannung wahrend Fahrt
-44D642	Shift-By-Wire: Falsche Weitergabe der Positionsvorgabe an den Schaltablauf
-44D643	Shift-By-Wire: Positionswechsel von D/P/N nach R oder R/P/N nach D ohne Fahrerwunsch
-44D644	Shift-By-Wire: kein Positionswechsel von N nach P / Auto-P oder R/D nach P oder R/D nach N trotz Fahrerwunsch
-44D645	Shift-By-Wire: Angezeigte Position ungleich eingelegter Position (N oder P statt D oder R / R statt D oder D statt R)
-44D646	Shift-By-Wire: Falsche Datenapplikation
-44D651	Motoreingriff: Schaltablaufsteuerung - Komplement unplausibel oder Gradient unplausibel oder unerlaubter Positiver Motoreingriff
-44D653	Motoreingriff: Anforderung ist nach interner Verarbeitung in der Signalverarbeitung unplausibel zu hoch
-44D661	Positionsplausibilisierung: Schalten von N oder P nach D oder R ohne Fahrerwunsch erkannt (mehr als 2 Kupplungen druckbeaufschlagt)
-44D663	Positionsplausibilisierung: Schalten von N oder P nach D oder R ohne Fahrerwunsch erkannt (mehr als 2 Kupplungen druckbeaufschlagt und Storzahler von Kupplung C am hochsten)
-44D664	Positionsplausibilisierung: Schalten von N oder P nach D oder R ohne Fahrerwunsch erkannt (mehr als 2 Kupplungen druckbeaufschlagt und Storzahler von Kupplung D am hochsten)
-44D665	Positionsplausibilisierung: Schalten von N oder P nach D oder R ohne Fahrerwunsch erkannt (mehr als 2 Kupplungen druckbeaufschlagt und Storzahler von Kupplung E am hochsten)
-44D671	Temperatursensorik: Hotmode 1 mit evtl. Anpassung des Schaltprogramms
-44D672	Temperatursensorik: Hotmode 2 mit Momentenreduktion
-44D673	Temperatursensorik: Hotmode 2 mit erfolgter Fahrermeldung
-44D674	Temperatursensorik: Hotmode 3 - Ubertemperatur mit moglicher Schadigung der Getriebolkuhlerleitungen erkannt
-44D675	Temperatursensorik: Hotmode 4 - Ubertemperatur mit Abschaltung der Anfahrkupplung durch Uberhitzung, Unterbrechung Kraftschluss und mogliche Schadigung der Anfahrkupplung bei haufigem Auftreten, bei haufigem Auftreten Tausch der Anfahrkupplung und Wechsel des Getriebeols notwendig
-44D6B1	Positiver Motoreingriff: CAN-Rucklesefehler auf FA-CAN
-44D6B2	Positiver Motoreingriff: CAN-Rucklesefehler auf A-CAN
-44DCE2	Kollision von Massnahmen der Prioritatsklasse 2 (mehr als ein elektrisches Notprogramm gleichzeitig aktiv)
-44DD01	Programmierung nicht moglich: Getriebe nicht in P oder N
-44DD02	Programmierung nicht moglich: Klemme 15 aus
-44DD03	Programmierung nicht moglich: Fahrzeuggeschwindigkeit oder Abtrieb > Schwelle
-44DD04	Programmierung nicht moglich: EWS nicht frei gegeben
-44DD05	Programmierung nicht moglich: Verbrennungsmotor an oder MSA-Stopp oder Turbinendrehzahl > Schwelle
-44DE51	Safety Reaction Manager: Eine vom Errorhandler angeforderte Fehlerreaktion wurde nicht innerhalb einer definierten Zeitspanne ausgelost.
-44DE61	Mikrocontroller Komponenten: Messungen aus Analog Digital Converter sind nicht mehr plausibel, Fehler in Kommunikation zwischen CPU / ASICs; Fehler in ECC-Logik, Fehler in Register Check
-44DE64	Mikrocontroller Komponenten: Die Level1- und Level2-Implementierung einer sicherheitskritischen Funktion (des HW Lieferanten) liefern unterschiedliche Ergebnisse zuruck
-44DED1	Positionsanzeige: CAN-Rucklesefehler in Botschaft DT_DISP_GRDT (3FDh) auf dem A-CAN
-44DED2	Positionsanzeige: CAN-Rucklesefehler in Botschaft DT_DISP_GRDT (3FDh) auf dem FA-CAN
-44DEE2	Positionsanzeige: Fehler im EGS-internen Signalverlauf in Botschaft DT_DISP_GRDT (3FDh)
-44DEF1	Schnittstelle DME/DDE (Motorleerlaufsolldrehzahl): (TAR_RPM_IDLG_DRV/TAR_RPM_IDLG_DRV_EXT, 0x3FB) Signal ungultig
-44DF01	EDS-Logik: Uberbestimmter Radsatz
-44DF48	Abtriebsdrehzahlsensor: unzulassige Abweichung der Abtriebsdrehzahl von Fahrzeuggeschwindigkeit uber CAN und von der internen Turbinendrehzahl
-44DFD2	Fehlverbau: Inkompatibilitat zwischen hydraulischem Schaltgerat und Steuergerate-Software
-44DFF2	SysFunktion: Abbruch des Services Codierdaten/CPS schreiben (WriteDataByIdentifier)
-44DFF3	SysFunktion: Signaturprufung der Nettocodierdaten durch das Steuergerat fehlgeschlagen
-44DFF4	SysFunktion: Fehlgeschlagener Vergleich zwischen CPS (Codierprufstempel) und VIN (VehicleIdentifcationNumber)
-44DFF6	SysFunktion: Steuergerat neu programmiert und noch nicht codiert ODER Steuergerat arbeitet mit Default-Nettocodierdaten
-44E032	Ubersetzungsuberwachung: alle Kupplungen unplausibel
-44E062	EDS-Logik: R-Gangsicherung bei zu hoher Fahrzeuggeschwindigkeit
-44E0D2	EDS-Logik: unerlaubtes Einlegen von P bei unplausibler Fahrzeuggeschwindigkeit
-44E0E2	EDS-Logik: Aktuatoransteuerung gegenuber Sollposition P unplausibel
-44E141	Sensorik: Doppelausfall von Substrattemperatursensor und Oltemperatursensor
-44E142	Sensorik: Ausfall von mindestens zwei Drehzahlen (Abtriebsdrehzahlsensor, Turbinendrehzahlsensor oder Raddrehzahl)
-44E143	Sensorik: Doppelausfall von Turbinendrehzahlsensor und Motordrehzahl
-44E144	Sensorik: Unzulassige Abweichung von Abbtriebsdrehzahl und Raddrehzahl
-44E145	Sensorik: Unzulassige Abweichung von Abtriebsdrehzahl und Turbinendrehzahl bei noch nicht angelernter Hinterachse
-44E152	Fahrzeuggeschwindigkeit: Blockierbremsung bei hoherer Geschwindigkeit uber eine Gradientenuberschreitung am Abtriebsdrehzahlsignal bei ausgefallener ABS-Funktion erkannt
-44E171	Anfahrkupplung IAE offnet nicht
-44E181	Anfahrkupplung IAE schliesst nicht
-44E191	Anfahrkupplung IAE schliesst unerwartet
-44E1A1	Anfahrkupplung IAE heiss
-44E1E1	Drehzahlen: CAN-Rucklesefehler im Signal RPM_GRDT_TURB / RPM_GRDT_NEGL in Botschaft DT_GRDT (1AFh) auf FA-CAN
-44E1E2	Drehzahlen: CAN-Rucklesefehler im Signal RPM_GRDT_TURB / RPM_GRDT_NEGL in Botschaft DT_GRDT (1AFh) auf A-CAN
-44E1F7	Oltemperatursensor: Temperatursprung erkannt d.h. Temperaturdifferenz zwischen zwei Messungen grosser als der zulassige Bereich
-44E207	Oltemperatursensor: Oltemperatur zu Substrattemperatur LM71 und Substrattemperatur CG130 unplausibel
-44E217	Substrattemperatursensor: Substrattemperatur LM71 zu Substrattemperatur CG130 und Oltemperatur unplausibel
-44E227	Substrattemperatursensor: Substrattemperatur CG130 zu Substrattemperatur LM71 und Oltemperatur unplausibel
-44E237	Fehler in der Berechung der virtuellen Turbinendrehzahl: Level 2
-44E247	N6-Drehzahlsensor: unzulassig Abweichung der N6-Drehzahl von Fahrzeuggeschwindigkeit uber CAN und von der internen Abtriebsdrehzahl
-44E252	N6-Drehzahlsensor: Kurzschluss nach Plus
-44E256	N6-Drehzahlsensor: Kurzschluss nach Masse oder Unterbrechung
-44E257	N6-Drehzahlsensor: Drehrichtung ungultig
-44E267	CAN: (A-CAN) CAN-Rucklesefehler - Negativer Motoreingriff (Status Anforderung Drehmoment Getriebe / Soll Drehmoment Kurbelwelle Schnell, 0xB0)
-44E271	Integrierte elektrische Pumpe (IEP): dauernder Ausfall (HW-Fehler)
-44E297	Plausibilisierung Drehzahlanforderung Verbrennungsmotor
-44E2A7	Plausibilisierung Drehzahlanforderung Elektromotor
-44E2B7	Plausibilisierung Drehzahlanforderung zur minimalen Drehzahlvorgabe Elektromotor
-44E2D1	Trennkupplung K0: unzulassiger Schlupf Stufe 1
-44E2E1	Trennkupplung K0: unzulassiger Schlupf Stufe 2
-44E2F1	Trennkupplung K0: unzulassiger Schlupf Stufe 3
-44E327	Trennkupplung K0: zu heiss
-44E337	Level 2: Trennkupplung K0: Ungewollter Kraftschluss
-44E341	Level 2: Komplementuberwachung der minimalen EM Drehzahl
-44E357	CAN Rucklesen: Solldrehzahl EM (A-CAN; RQ_TORQ_CRSH_GRB )
-44E367	CAN Rucklesen: Solldrehzahl VM (FA-CAN; TAR_DT_GRB_MOT_1)
-44E377	CAN Rucklesen: Getriebeaufnahmemoment (A-CAN; RQ_TORQ_CRSH_GRB )
-44E387	Getriebeaufnahmemoment: Moment ist nach interner Verarbeitung zu gross
-44E3D1	CAN Rucklesen: minimale Drehzahl EM (FA-CAN; ST_GRB_HYB, ST_GRB_ECU)
-44E3D7	CAN Rucklesen: minimale Drehzahl EM (A-CAN; ST_GRB_ECU, ST_GRB_ECU)
-44E3E1	Uberwachung der Motorkuhlwassertemperatur: (Temperatur_Motor_Antrieb, 0x3F9) Signal ungultig
-44E3F1	Uberwachung der Fahrdynamikregelung: (Qualifier_Funktion_FDR, 0x173) Signal ungultig oder Signal-Qualifier signalisiert eine schlechte Qualitat des Nutzsignals (Qualifier_Funktion_ABS, 0x173) Signal ungultig oder Signal-Qualifier signalisiert eine schlechte Qualitat des Nutzsignals (Qualifier_Funktion_ASC, 0x173) Signal ungultig oder Signal-Qualifier signalisiert eine schlechte Qualitat des Nutzsignals
-44E401	Integrierte elektrische Pumpe (IEP): dauernder Ausfall (Kommunikationsfehler)
-44E412	Negativer Motoreingriff: Anforderung ist nach interner Verarbeitung in der Signalverarbeitung unplausibel zu hoch
-44E417	Negativer Motoreingriff: Schaltablaufsteuerung - unplausibel starke Intensitat oder unerlaubter negativer Motoreingriff
-44E432	Ubersetzungsuberwachung: Fehler Integrierte elektrische Pumpe (IEP)
-44E482	Trennkupplung K0: Funktion eingeschrankt (Schliesst nicht)
-44E492	Trennkupplung K0: Funktion eingeschrankt (Offnet nicht)
-44E4A2	Schnittstelle DME/DDE: Zwangshochschaltung angefordert durch Ubertemperatur Motor oder Signal ungultig (Status Schalter Warmlauf Antrieb, 0x3FB)
-44E4B1	Hybridablaufsteuerung (HAS):: Ablaufsteuerung kann nicht weiterschalten, Trennkupplung (K0) Differenzdrehzahl ist zu gross
-44E4C1	Hybridablaufsteuerung (HAS): Ablaufsteuerung kann nicht weiterschalten, Elektromotor-Istdrehzahl ist zu klein
-44E4D1	Hybridablaufsteuerung (HAS): Uberwachung EM-Istdrehzahl zur Sicherstellung der Olversorgung
-44E4E1	Hybridablaufsteuerung (HAS): Uberwachung des max. Summenmoments auf unzulassige Verzogerung
-44E511	CAN: (FA-CAN) CAN-Rucklesefehler - Notlauf aktiv
-44E521	CAN: (FA-CAN) CAN-Rucklesefehler - Negativer Motoreingriff (Status Anforderung Drehmoment Getriebe / Soll Drehmoment Kurbelwelle Schnell, 0xB0)
-44E541	Uberwachung Zundungssignal: Status_Klemme, 0x12F Signal unglultig
-CF0403	CAN: (FA-CAN) Kommunikationsfehler
-CF040A	CAN: (FA-CAN) Baustein ausser Betrieb oder elektrischer Fehler
-CF047F	CAN: (A-CAN) Kommunikationsfehler
-CF0486	CAN: (A-CAN) Baustein ausser Betrieb oder elektrischer Fehler
-CF0BFF	SysFunktion: Fur Testzwecke der DM Testfunktion (ApplDcmRoutineControlDmTest). Wird gesetzt wenn: Diagnose (0x31) DIAG_RID_0304_DM_TEST mit reqData = 1
-CF1461	Botschaft (Diagnose OBD Motor, 397) fur (EGS_EL, A-CAN und FA-CAN) von (DME1, A-CAN und FA-CAN) fehlt
-CF14D1	CAN Rucklesen: Betriebsartumschaltung Momentensteuerung/Drehzahlsteuerung der DME durch EGS (A-CAN; RQ_TORQ_CRSH_GRB)
-CF1511	Botschaft (TORQ_GRB_HYB, 0x8D) fur (DME1, FA-CAN) von (EGS_HY, FA-CAN) Signal (ERRT_HYB_CTR_UNIT) Notlauf aktiv fehlerhaft
-CF1521	Botschaft-Gruppenfehler 1 (Auswirkung im Fahrbetrieb: deutlich) Botschaft fehlt, Empfanger EGS (A-CAN), Sender DME/DDE (A-CAN)
-CF1522	Botschaft-Gruppenfehler 1 (Auswirkung im Fahrbetrieb: deutlich) Botschaft nicht aktuell, Empfanger EGS (A-CAN), Sender DME/DDE (A-CAN)
-CF1523	Botschaft-Gruppenfehler 1 (Auswirkung im Fahrbetrieb: deutlich) Botschaft Prufsumme falsch, Empfanger EGS (A-CAN), Sender DME/DDE (A-CAN)
-CF1531	Botschaft-Gruppenfehler 2 (Auswirkung im Fahrbetrieb: moglich) Botschaft fehlt, Empfanger EGS (A-CAN), Sender DME/DDE (A-CAN)
-CF1532	Botschaft-Gruppenfehler 2 (Auswirkung im Fahrbetrieb: moglich) Botschaft nicht aktuell, Empfanger EGS (A-CAN), Sender DME/DDE (A-CAN)
-CF1533	Botschaft-Gruppenfehler 2 (Auswirkung im Fahrbetrieb: moglich) Botschaft Prufsumme falsch, Empfanger EGS (A-CAN), Sender DME/DDE (A-CAN)
-CF1541	Botschaft-Gruppenfehler 3 (Auswirkung im Fahrbetrieb: keine) Botschaft fehlt, Empfanger EGS (A-CAN), Sender DME/DDE (A-CAN)
-CF1542	Botschaft-Gruppenfehler 3 (Auswirkung im Fahrbetrieb: keine) Botschaft nicht aktuell, Empfanger EGS (A-CAN), Sender DME/DDE (A-CAN)
-CF1543	Botschaft-Gruppenfehler 3 (Auswirkung im Fahrbetrieb: keine) Botschaft Prufsumme falsch, Empfanger EGS (A-CAN), Sender DME/DDE (A-CAN)
-CF16B1	Botschaft-Gruppenfehler 1 (Auswirkung im Fahrbetrieb: deutlich) Botschaft fehlt, Empfanger EGS (FA-CAN), Sender DSC (FA-CAN)
-CF16B2	Botschaft-Gruppenfehler 1 (Auswirkung im Fahrbetrieb: deutlich) Botschaft nicht aktuell, Empfanger EGS (FA-CAN), Sender DSC (FA-CAN)
-CF16B3	Botschaft-Gruppenfehler 1 (Auswirkung im Fahrbetrieb: deutlich) Botschaft Prufsumme falsch, Empfanger EGS (FA-CAN), Sender DSC (FA-CAN)
-CF16C1	Botschaft-Gruppenfehler 2 (Auswirkung im Fahrbetrieb: moglich) Botschaft fehlt, Empfanger EGS (FA-CAN), Sender DSC (FA-CAN)
-CF16C2	Botschaft-Gruppenfehler 2 (Auswirkung im Fahrbetrieb: moglich) Botschaft nicht aktuell, Empfanger EGS (FA-CAN), Sender DSC (FA-CAN)
-CF16C3	Botschaft-Gruppenfehler 2 (Auswirkung im Fahrbetrieb: moglich) Botschaft Prufsumme falsch, Empfanger EGS (FA-CAN), Sender DSC (FA-CAN)
-CF16D1	Botschaft-Gruppenfehler 3 (Auswirkung im Fahrbetrieb: keine) Botschaft fehlt, Empfanger EGS (FA-CAN), Sender DSC (FA-CAN)
-CF16D2	Botschaft-Gruppenfehler 3 (Auswirkung im Fahrbetrieb: keine) Botschaft nicht aktuell, Empfanger EGS (FA-CAN), Sender DSC (FA-CAN)
-CF16D3	Botschaft-Gruppenfehler 3 (Auswirkung im Fahrbetrieb: keine) Botschaft Prufsumme falsch, Empfanger EGS (FA-CAN), Sender DSC (FA-CAN)
-CF1701	Schnittstelle GWS: (Status Gangwahlschalter, 0x197) Totalausfall der Kommunikation
-CF17A1	Botschaft (Status Gangwahlschalter, 0x197) fehlt, Empfanger EGS (A-CAN), Sender GWS (A-CAN)
-CF17A2	Botschaft (Status Gangwahlschalter, 0x197) nicht aktuell, Empfanger EGS (A-CAN), Sender GWS (A-CAN)
-CF17A3	Botschaft (Status Gangwahlschalter, 0x197) Prufsumme falsch, Empfanger EGS (A-CAN), Sender GWS (A-CAN)
-CF17B1	Botschaft (Status Gangwahlschalter, 0x197) fehlt, Empfanger EGS (FA-CAN), Sender GWS (FA-CAN)
-CF17B2	Botschaft (Status Gangwahlschalter, 0x197) nicht aktuell, Empfanger EGS (FA-CAN), Sender GWS (FA-CAN)
-CF17B3	Botschaft (Status Gangwahlschalter, 0x197) Prufsumme falsch, Empfanger EGS (FA-CAN), Sender GWS (FA-CAN)
-CF18C1	Botschaft-Gruppenfehler 1 (Auswirkung im Fahrbetrieb: deutlich) Botschaft fehlt, Empfanger EGS (FA-CAN), Sender ICM (FA-CAN)
-CF18C2	Botschaft-Gruppenfehler 1 (Auswirkung im Fahrbetrieb: deutlich) Botschaft nicht aktuell, Empfanger EGS (FA-CAN), Sender ICM (FA-CAN)
-CF18C3	Botschaft-Gruppenfehler 1 (Auswirkung im Fahrbetrieb: deutlich) Botschaft Prufsumme falsch, Empfanger EGS (FA-CAN), Sender ICM (FA-CAN)
-CF18D1	Botschaft-Gruppenfehler 2 (Auswirkung im Fahrbetrieb: moglich) Botschaft fehlt, Empfanger EGS (FA-CAN), Sender ICM (FA-CAN)
-CF18D2	Botschaft-Gruppenfehler 2 (Auswirkung im Fahrbetrieb: moglich) Botschaft nicht aktuell, Empfanger EGS (FA-CAN), Sender ICM (FA-CAN)
-CF18D3	Botschaft-Gruppenfehler 2 (Auswirkung im Fahrbetrieb: moglich) Botschaft Prufsumme falsch, Empfanger EGS (FA-CAN), Sender ICM (FA-CAN)
-CF18E1	Botschaft-Gruppenfehler 3 (Auswirkung im Fahrbetrieb: keine) Botschaft fehlt, Empfanger EGS (FA-CAN), Sender ICM (FA-CAN)
-CF18E2	Botschaft-Gruppenfehler 3 (Auswirkung im Fahrbetrieb: keine) Botschaft nicht aktuell, Empfanger EGS (FA-CAN), Sender ICM (FA-CAN)
-CF18E3	Botschaft-Gruppenfehler 3 (Auswirkung im Fahrbetrieb: keine) Botschaft Prufsumme falsch, Empfanger EGS (FA-CAN), Sender ICM (FA-CAN)
-CF19A1	Botschaft-Gruppenfehler 1 (Auswirkung im Fahrbetrieb: deutlich) Botschaft fehlt, Empfanger EGS (FA-CAN), Sender Kombi (FA-CAN)
-CF19B1	Botschaft-Gruppenfehler 2 (Auswirkung im Fahrbetrieb: moglich) Botschaft fehlt, Empfanger EGS (FA-CAN), Sender Kombi (FA-CAN)
-CF19C1	Botschaft-Gruppenfehler 3 (Auswirkung im Fahrbetrieb: keine) Botschaft fehlt, Empfanger EGS (FA-CAN), Sender Kombi (FA-CAN)
-CF20A1	Botschaft-Gruppenfehler 1 (Auswirkung im Fahrbetrieb: deutlich) Botschaft fehlt, Empfanger EGS (FA-CAN), Sender CAS/FEM/JBBF/FRMFA (FA-CAN)
-CF20A2	Botschaft-Gruppenfehler 1 (Auswirkung im Fahrbetrieb: deutlich) Botschaft nicht aktuell, Empfanger EGS (FA-CAN), Sender CAS/FEM/JBBF/FRMFA (FA-CAN)
-CF20A3	Botschaft-Gruppenfehler 1 (Auswirkung im Fahrbetrieb: deutlich) Botschaft Prufsumme falsch, Empfanger EGS (FA-CAN), Sender CAS/FEM/JBBF/FRMFA (FA-CAN)
-CF20B1	Botschaft-Gruppenfehler 2 (Auswirkung im Fahrbetrieb: moglich) Botschaft fehlt, Empfanger EGS (FA-CAN), Sender CAS/FEM/JBBF/FRMFA (FA-CAN)
-CF20B2	Botschaft-Gruppenfehler 2 (Auswirkung im Fahrbetrieb: moglich) Botschaft nicht aktuell, Empfanger EGS (FA-CAN), Sender CAS/FEM/JBBF/FRMFA (FA-CAN)
-CF20B3	Botschaft-Gruppenfehler 2 (Auswirkung im Fahrbetrieb: moglich) Botschaft Prufsumme falsch, Empfanger EGS (FA-CAN), Sender CAS/FEM/JBBF/FRMFA (FA-CAN)
-CF20C1	Botschaft-Gruppenfehler 3 (Auswirkung im Fahrbetrieb: keine) Botschaft fehlt, Empfanger EGS (FA-CAN), Sender CAS/FEM/JBBF/FRMFA (FA-CAN)
-CF20C2	Botschaft-Gruppenfehler 3 (Auswirkung im Fahrbetrieb: keine) Botschaft nicht aktuell, Empfanger EGS (FA-CAN), Sender CAS/FEM/JBBF/FRMFA (FA-CAN)
-CF20C3	Botschaft-Gruppenfehler 3 (Auswirkung im Fahrbetrieb: keine) Botschaft Prufsumme falsch, Empfanger EGS (FA-CAN), Sender CAS/FEM/JBBF/FRMFA (FA-CAN)
-CF2101	Botschaft (Bedienung Schaltpaddel, 0x207) fehlt, Empfanger EGS (FA-CAN), Sender FEM/SZL_LWS/SCR (FA-CAN)
-CF2102	Botschaft (Bedienung Schaltpaddel, 0x207) nicht aktuell, Empfanger EGS (FA-CAN), Sender FEM/SZL_LWS/SCR (FA-CAN)
-CF2103	Botschaft (Bedienung Schaltpaddel, 0x207) Prufsumme falsch, Empfanger EGS (FA-CAN), Sender FEM/SZL_LWS/SCR (FA-CAN)
-CF2301	Botschaft (Status Gurt Kontakt Sitzbelegung, 0x297) fehlt, Empfanger EGS (FA-CAN), Sender ACSM (FA-CAN)
-CF2302	Botschaft (Status Gurt Kontakt Sitzbelegung, 0x297) nicht aktuell, Empfanger EGS (FA-CAN), Sender ACSM (FA-CAN)
-CF2303	Botschaft (Status Gurt Kontakt Sitzbelegung, 0x297) Prufsumme falsch, Empfanger EGS (FA-CAN), Sender ACSM (FA-CAN)
-CF2501	Botschaft (Status Anhanger, 0x2E4) fehlt, Empfanger EGS (FA-CAN), Sender AHM (FA-CAN)
-CF26A1	Botschaft-Gruppenfehler 1 (Auswirkung im Fahrbetrieb: deutlich) Botschaft fehlt, Empfanger EGS (A-CAN), Sender EME (A-CAN)
-CF26A2	Botschaft-Gruppenfehler 1 (Auswirkung im Fahrbetrieb: deutlich) Botschaft nicht aktuell, Empfanger EGS (A-CAN), Sender EME (A-CAN)
-CF26A3	Botschaft-Gruppenfehler 1 (Auswirkung im Fahrbetrieb: deutlich) Botschaft Prufsumme falsch, Empfanger EGS (A-CAN), Sender EME (A-CAN)
-CF26B1	Botschaft-Gruppenfehler 2 (Auswirkung im Fahrbetrieb: moglich) Botschaft fehlt, Empfanger EGS (A-CAN), Sender EME (A-CAN)
-CF26B2	Botschaft-Gruppenfehler 2 (Auswirkung im Fahrbetrieb: moglich) Botschaft nicht aktuell, Empfanger EGS (A-CAN), Sender EME (A-CAN)
-CF26B3	Botschaft-Gruppenfehler 2 (Auswirkung im Fahrbetrieb: moglich) Botschaft Prufsumme falsch, Empfanger EGS (A-CAN), Sender EME (A-CAN)
-CF26C1	Botschaft-Gruppenfehler 3 (Auswirkung im Fahrbetrieb: keine) Botschaft fehlt, Empfanger EGS (A-CAN), Sender EME (A-CAN)
-CF26C2	Botschaft-Gruppenfehler 3 (Auswirkung im Fahrbetrieb: keine) Botschaft nicht aktuell, Empfanger EGS (A-CAN), Sender EME (A-CAN)
-CF26C3	Botschaft-Gruppenfehler 3 (Auswirkung im Fahrbetrieb: keine) Botschaft Prufsumme falsch, Empfanger EGS (A-CAN), Sender EME (A-CAN)
-CF2801	Botschaft-Gruppenfehler 3 (Auswirkung im Fahrbetrieb: keine) Botschaft fehlt, Empfanger EGS (A-CAN), Sender SME (A-CAN)
-CF2802	Botschaft-Gruppenfehler 3 (Auswirkung im Fahrbetrieb: keine) Botschaft nicht aktuell, Empfanger EGS (A-CAN), Sender SME (A-CAN)
-CF2803	Botschaft-Gruppenfehler 3 (Auswirkung im Fahrbetrieb: keine) Botschaft Prufsumme falsch, Empfanger EGS (A-CAN), Sender SME (A-CAN)
-CF2C01	Schnittstelle DME/DDE (Soll Betriebsart Antriebstrang Getriebe, 0xA7) Signal ungultig
-CF2C21	Schnittstelle DME/DDE (Drehzahl): (Ist_Drehzahl_Motor_Kurbelwelle, 0xA5) Signal ungultig oder Signal-Qualifier signalisiert eine schlechte Qualitat des Nutzsignals (Qualifier_Ist_Drehzahl_Motor_Kurbelwelle, 0xA5) Signal ungultig oder Signal-Qualifier signalisiert eine schlechte Qualitat des Nutzsignals
-CF2CA1	Schnittstelle DME/DDE (Anforderung Betriebsart Getriebestrang FAS, 0xA7) Signal ungultig
-CF2CE1	Schnittstelle DME/DDE (Fahrpedal): (AVL_ANG_ACPD, 0xD9) Signal ungultig oder Signal-Qualifier signalisiert eine schlechte Qualitat des Nutzsignals
-CF2D01	Schnittstelle DME/DDE: (Status OBD Zyklus, 0x397) Signal ungultig
-CF2E01	Schnittstelle DSC: (Ist Bremsmoment Summe, 0xEF) Signal ungultig
-CF2F02	Schnittstelle DSC (Raddrehzahl): (AVL_RPM_WHL_xxx, 0x254) Signal ungultig
-CF2FA1	Schnittstelle CAS/FEM: (Status Turkontakt Fahrertur, 0x2FC - Status Turkontakt Fahrertur Abgesichert, 0x1E1) Signal ungultig
-CF3101	Schnittstelle GWS: (FA-CAN) (OP_GWS_REL/OP_GWS, 0x197): Signal ungultig
-CF3102	Schnittstelle GWS: (A-CAN) (OP_GWS_REL/OP_GWS, 0x197): Signal ungultig
-CF3103	Schnittstelle GWS: Komplementfehler des GWS FA-CAN Signals
-CF3104	Schnittstelle GWS: Komplementfehler des GWS A-CAN Signals
-CF3141	Schnittstelle GWS: (Bedienung Getriebewahltaster P 1 2 / Bedienung Getriebewahltaster P 2 2 / Bedienung Gangwahlschalter Taster Parken, 0x197) Signal ungultig
-CF3192	Schnittstelle ACSM: (Status Gurtschloss Schalter Fahrer, 0x297) Signal ungultig
-CF31C1	Schnittstelle EME/DME (Motordrehzahl): Motoruberdrehzahl
-CF3501	Schnittstelle DSC: (Status Bremsung Fahrer, 0x173) Signal ungultig
-CF3538	Uberwachung Motorsignale (Einzelmomente): (Soll_Drehmoment_Verbrennungsmotor_unbegrenzt, 0x18E) Signal ungultig
-CF35B8	Uberwachung Motorsignale (Getriebeeingang): Ist_Drehzahl_E-Motor_1_P2, 0x90) Signal ungultig und K0 offen
-CF35C8	Uberwachung Motorsignale (Getriebeeingang): Ist_Drehzahl_E-Motor_1_P2, 0x90) Signal ungultig und K0 geschlossen
-CF3818	Uberwachung Motorsignale zur Dokumentation: (Ist_Drehmoment_E-Motor_1_P2, 0x90) Signal ungultig (Ist_Drehmoment_Kurbelwelle_Minimal, 0xA6) Signal ungultig (Ist_Drehmoment_Kurbelwelle_Fahrerwunsch_FAS, 0xA7) Signal ungultig
-CF3828	Uberwachung Motorsignale (Einzelmomente): Ist_Drehmoment_Motorstart, 0x8E) Signal ungultig Ist_Drehmoment_Verbrennungsmotor_P2, 0x113) Signal ungultig P2_Soll_Drehmoment_E-Motor_1_Motorsteuerung, 0x113) Signal ungultig
-CF3838	Uberwachung Motorsignale (Summenmomente): (Ist_Drehmoment_Kurbelwelle, 0xA5) Signal ungultig (Ist_Drehmoment_Kurbelwelle_DME/EGS, 0xA5) Signal ungultig
-CF3841	Hybridablaufsteuerung (HAS): HAS Sammelfehler
-FFFFFF	unbekannter Fehlerort
+021800	SysFunction: VSM energy mode (or operation mode) not equal to NORMAL
+02FF18	SysFunction: for test purposes of the DM test function (ApplDcmRoutineControlDmTest). Set when: diagnosis (0x31) DIAG_RID_0304_DM_TEST with reqData = 0
+44CCD1	EDS A: short circuit to ground
+44CCD2	EDS A: short circuit to B+
+44CCD3	EDS A: open circuit
+44CCD4	EDS A: current monitoring detected value too high
+44CCD5	EDS A: current monitoring detected value too low during shift
+44CCD6	EDS A: short circuit to ground, low-resistance shunt to ground or open circuit
+44CCD7	EDS A: general error, feedback signal implausible
+44CCD8	EDS A: static shunt - at 0mA activation
+44CCD9	EDS A: dynamic shunt - at >=50mA activation
+44CCE1	EDS D: short circuit to ground
+44CCE2	EDS D: short circuit to B+
+44CCE3	EDS D: open circuit
+44CCE4	EDS D: current monitoring detected value too high during shift
+44CCE5	EDS D: current monitoring detected value too low
+44CCE6	EDS D: short circuit to ground, low-resistance shunt to ground or open circuit
+44CCE7	EDS D: general error, feedback signal implausible
+44CCE8	EDS D: static shunt - at 0mA activation
+44CCE9	EDS D: dynamic shunt - at >=50mA activation
+44CCF1	EDS B: short circuit to ground
+44CCF2	EDS B: short circuit to B+
+44CCF3	EDS B: open circuit
+44CCF4	EDS B: current monitoring detected value too high
+44CCF5	EDS B: current monitoring detected value too low during shift
+44CCF6	EDS B: short circuit to ground, low-resistance shunt to ground or open circuit
+44CCF7	EDS B: general error, feedback signal implausible
+44CCF8	EDS B: static shunt - at 0mA activation
+44CCF9	EDS B: dynamic shunt - at >=50mA activation
+44CD01	EDS E: short circuit to ground
+44CD02	EDS E: short circuit to B+
+44CD03	EDS E: open circuit
+44CD04	EDS E: current monitoring detected value too high during shift
+44CD05	EDS E: current monitoring detected value too low
+44CD06	EDS E: short circuit to ground, low-resistance shunt to ground or open circuit
+44CD07	EDS E: general error, feedback signal implausible
+44CD08	EDS E: static shunt - at 0mA activation
+44CD09	EDS E: dynamic shunt - at >=50mA activation
+44CD11	EDS C: short circuit to ground
+44CD12	EDS C: short circuit to B+
+44CD13	EDS C: open circuit
+44CD14	EDS C: current monitoring detected value too high during shift
+44CD15	EDS C: current monitoring detected value too low
+44CD16	EDS C: short circuit to ground, low-resistance shunt to ground or open circuit
+44CD17	EDS C: general error, feedback signal implausible
+44CD18	EDS C: static shunt - at 0mA activation
+44CD19	EDS C: dynamic shunt - at >=50mA activation
+44CD21	EDS K0: short circuit to ground
+44CD22	EDS K0: short circuit to B+
+44CD23	EDS K0: open circuit
+44CD24	EDS K0: current monitoring detected value too high during shift
+44CD25	EDS K0: current monitoring detected value too low during shift
+44CD26	EDS K0: short circuit to ground, low-resistance shunt to ground or open circuit
+44CD27	EDS K0: general error, feedback signal implausible
+44CD28	EDS K0: static shunt - at 0mA activation
+44CD29	EDS K0: dynamic shunt - at >=50mA activation
+44CD31	EDS SYS: short circuit to ground
+44CD32	EDS SYS: short circuit to B+
+44CD33	EDS SYS: open circuit
+44CD34	EDS SYS: current monitoring detected value too high during shift
+44CD35	EDS SYS: current monitoring detected value too low during shift
+44CD36	EDS SYS: short circuit to ground, low-resistance shunt to ground or open circuit
+44CD37	EDS SYS: general error, feedback signal implausible
+44CD38	EDS SYS: static shunt - at 0mA activation
+44CD39	EDS SYS: dynamic shunt - at >=50mA activation
+44CD41	EDS Pos: short circuit to ground
+44CD42	EDS Pos: short circuit to B+
+44CD43	EDS Pos: open circuit
+44CD46	EDS Pos: short circuit to ground, low-resistance shunt to ground or open circuit
+44CD47	EDS Pos: general error, feedback signal implausible
+44CD48	EDS Pos: static shunt - at 0mA activation
+44CD49	EDS Pos: dynamic shunt - at >=50mA activation
+44CD81	MV parking lock holding magnet: short circuit to ground
+44CD82	MV parking lock holding magnet: short circuit to B+
+44CD83	MV parking lock holding magnet: open circuit
+44CD86	MV parking lock holding magnet: short circuit to ground, low-resistance shunt to ground or open circuit
+44CD87	MV parking lock holding magnet: general error, feedback signal is implausible
+44CEE6	EDS logic: actuator activation / setpoint position (D/R) implausible
+44CFB1	Ratio monitoring: clutches A, D and E implausible
+44CFC1	Ratio monitoring: clutches A, B and D implausible
+44CFE1	Ratio monitoring: shift 1 -> x implausible
+44CFF1	Ratio monitoring: shift 2 -> x implausible
+44D001	Ratio monitoring: shift 3 -> x implausible
+44D011	Ratio monitoring: shift 4 -> x implausible
+44D021	Ratio monitoring: shift 5 -> x implausible
+44D031	Ratio monitoring: shift 6 -> x implausible
+44D041	Ratio monitoring: shift 7 -> x implausible
+44D051	Ratio monitoring: shift 8 -> x implausible
+44D061	Ratio monitoring: clutches A, B and C implausible
+44D071	Ratio monitoring: clutches A, B and E implausible
+44D081	Ratio monitoring: clutches B, C and E implausible
+44D091	Ratio monitoring: clutches B, D and E implausible
+44D0A1	Ratio monitoring: clutches B, C and D implausible
+44D0B1	Ratio monitoring: clutches C, D and E implausible
+44D0D1	Ratio monitoring: clutch A implausible
+44D0E1	Ratio monitoring: clutch B implausible
+44D0F1	Ratio monitoring: clutch C implausible
+44D101	Ratio monitoring: clutch D implausible
+44D111	Ratio monitoring: clutch E implausible
+44D121	Ratio monitoring: clutches A and B implausible
+44D131	Ratio monitoring: clutches A and C implausible
+44D141	Ratio monitoring: clutches A and D implausible
+44D151	Ratio monitoring: clutches A and E implausible
+44D161	Ratio monitoring: clutches B and D implausible
+44D171	Ratio monitoring: clutches B and E implausible
+44D181	Ratio monitoring: clutches C and E implausible
+44D191	Ratio monitoring: clutches C and D implausible
+44D1A1	Ratio monitoring: clutches B and C implausible
+44D1B1	Ratio monitoring: clutches D and E implausible
+44D1C1	Ratio monitoring: clutches A, C and D implausible
+44D1D1	EGS power supply: below minimum voltage (<7V)
+44D1E1	EGS power supply: voltage too low (7 to 9V)
+44D1F1	EGS power supply: voltage too high (>17V)
+44D201	Output stage power supply: short circuit to ground
+44D202	Output stage power supply: short circuit to B+
+44D203	Output stage power supply: open circuit
+44D207	Output stage power supply: FET cannot be switched on due to defective HW or SW error in module UDRMV
+44D214	Sensor power supply: short circuit to B+ / voltage too high or sensor supply could not be switched off for reinitialization of sensors
+44D215	Sensor power supply: short circuit to ground or open circuit or voltage too low
+44D251	EGS power supply: below minimum voltage (<6,5V)
+44D268	Implausible output speed gradient
+44D2D2	Output speed sensor: short circuit to B+
+44D2D6	Output speed sensor: short circuit to ground or open circuit
+44D2E1	Interface DSC (wheel speed): impermissible deviation of wheel speed (AVL_RPM_WHL_xxx, 0x254) from output speed and turbine speed
+44D303	Position sensor: implausible
+44D304	Position sensor: parking lock too long in intermediate position
+44D305	Position sensor: electrical fault at L3
+44D306	Position sensor: electrical fault at L4
+44D311	Parking lock: incorrectly engaged
+44D321	Parking lock: incorrectly disengaged after timer expiry
+44D331	Steering wheel paddles: analog input short circuit to ground
+44D332	Steering wheel paddles: analog input short circuit to B+
+44D334	Steering wheel paddles: analog input implausible electrical status
+44D335	Steering wheel paddles: CAN paddle signal invalid
+44D341	Position valve: stuck open in pressure supply position
+44D371	Parking lock solenoid defective
+44D381	Parking lock solenoid defective with ABS failure
+44D3D1	Oil temperature sensor: short circuit to ground
+44D3D2	Oil temperature sensor: short circuit to B+
+44D3D3	Oil temperature sensor: open circuit
+44D3D8	Oil temperature sensor: timeout during initialization or electrical shunt
+44D3E4	Substrate temperature sensor: CG130 - upper threshold exceeded
+44D3E5	Substrate temperature sensor: CG130 - below lower threshold
+44D3E6	Substrate temperature sensor: CG130 - defective
+44D3E7	Substrate temperature sensor: CG130 - plausibility error of chip-internal comparator outputs
+44D3F1	Substrate temperature sensor: overtemperature in transmission (approx. 145C)
+44D404	Substrate temperature sensor: LM71 - upper threshold exceeded
+44D405	Substrate temperature sensor: LM71 - below lower threshold
+44D406	Substrate temperature sensor: LM71 - general sensor error
+44D407	Substrate temperature sensor: LM71 - timeout during initialization or general sensor error
+44D5D1	Watchdog: clock monitoring - frequency deviation detected
+44D5D2	Watchdog: Output Safety System - reset of all EGS hardware components by watchdog on safety path, due to faulty watchdog servicing
+44D5D3	Watchdog: problems with SW components detected or checksum error
+44D5D6	Watchdog: Output Safety System - one or more test cases of the output stage test detected an error during initialization
+44D5D7	Watchdog: program flow control has detected a deviation in the sequence
+44D5D9	Watchdog: problem detected in watchdog communication or in external watchdog
+44D5E1	EPROM: checksum monitoring detected a deviation in data, program, boot, calibration data or production data block
+44D5F1	EEPROM: data cannot be read (during EGS initialization) or in total only 1 block is still writable
+44D611	Reset: undervoltage while driving
+44D642	Shift-By-Wire: incorrect forwarding of position specification to shift sequence
+44D643	Shift-By-Wire: position change from D/P/N to R or R/P/N to D without driver request
+44D644	Shift-By-Wire: no position change from N to P / Auto-P or R/D to P or R/D to N despite driver request
+44D645	Shift-By-Wire: displayed position not equal to engaged position (N or P instead of D or R / R instead of D or D instead of R)
+44D646	Shift-By-Wire: wrong data application
+44D651	Engine intervention: shift sequence control - complement implausible or gradient implausible or unauthorized positive engine intervention
+44D653	Engine intervention: request implausibly high after internal processing in signal processing
+44D661	Position plausibility check: shift from N or P to D or R without driver request detected (more than 2 clutches pressurized)
+44D663	Position plausibility check: shift from N or P to D or R without driver request detected (more than 2 clutches pressurized and fault counter of clutch C highest)
+44D664	Position plausibility check: shift from N or P to D or R without driver request detected (more than 2 clutches pressurized and fault counter of clutch D highest)
+44D665	Position plausibility check: shift from N or P to D or R without driver request detected (more than 2 clutches pressurized and fault counter of clutch E highest)
+44D671	Temperature sensors: hot mode 1 with possible adaptation of shift program
+44D672	Temperature sensors: hot mode 2 with torque reduction
+44D673	Temperature sensors: hot mode 2 with driver message issued
+44D674	Temperature sensors: hot mode 3 - overtemperature with possible damage to transmission oil cooler lines detected
+44D675	Temperature sensors: hot mode 4 - overtemperature, starting clutch shut down, power flow interrupted, possible clutch damage; if frequent, replace starting clutch and transmission oil
+44D6B1	Positive engine intervention: CAN read-back error on FA-CAN
+44D6B2	Positive engine intervention: CAN read-back error on A-CAN
+44DCE2	Collision of measures of priority class 2 (more than one electrical emergency program active simultaneously)
+44DD01	Programming not possible: transmission not in P or N
+44DD02	Programming not possible: terminal 15 off
+44DD03	Programming not possible: vehicle speed or output > threshold
+44DD04	Programming not possible: EWS not enabled
+44DD05	Programming not possible: combustion engine on or MSA stop or turbine speed > threshold
+44DE51	Safety Reaction Manager: a fault reaction requested by the error handler was not triggered within a defined time span.
+44DE61	Microcontroller components: measurements from analog-to-digital converter no longer plausible, error in communication between CPU / ASICs; error in ECC logic, error in register check
+44DE64	Microcontroller components: the Level1 and Level2 implementation of a safety-critical function (of the HW supplier) return different results
+44DED1	Position display: CAN read-back error in message DT_DISP_GRDT (3FDh) on the A-CAN
+44DED2	Position display: CAN read-back error in message DT_DISP_GRDT (3FDh) on the FA-CAN
+44DEE2	Position display: error in EGS-internal signal path in message DT_DISP_GRDT (3FDh)
+44DEF1	Interface DME/DDE (engine idle speed setpoint): (TAR_RPM_IDLG_DRV/TAR_RPM_IDLG_DRV_EXT, 0x3FB) signal invalid
+44DF01	EDS logic: overdetermined gear set
+44DF48	Output speed sensor: impermissible deviation of output speed from vehicle speed via CAN and from internal turbine speed
+44DFD2	Incorrect installation: incompatibility between hydraulic shift unit and control unit software
+44DFF2	SysFunction: abort of service write coding data/CPS (WriteDataByIdentifier)
+44DFF3	SysFunction: signature check of net coding data by the control unit failed
+44DFF4	SysFunction: failed comparison between CPS (coding check stamp) and VIN (VehicleIdentifcationNumber)
+44DFF6	SysFunction: control unit reprogrammed and not yet coded OR control unit working with default net coding data
+44E032	Ratio monitoring: all clutches implausible
+44E062	EDS logic: reverse gear lock at excessive vehicle speed
+44E0D2	EDS logic: unauthorized engagement of P at implausible vehicle speed
+44E0E2	EDS logic: actuator activation implausible compared with setpoint position P
+44E141	Sensors: double failure of substrate temperature sensor and oil temperature sensor
+44E142	Sensors: failure of at least two speeds (output speed sensor, turbine speed sensor or wheel speed)
+44E143	Sensors: double failure of turbine speed sensor and engine speed
+44E144	Sensors: impermissible deviation of output speed and wheel speed
+44E145	Sensors: impermissible deviation of output speed and turbine speed with rear axle not yet taught in
+44E152	Vehicle speed: locked-wheel braking at higher speed detected via gradient exceedance on output speed signal with ABS function failed
+44E171	Starting clutch IAE does not open
+44E181	Starting clutch IAE does not close
+44E191	Starting clutch IAE closes unexpectedly
+44E1A1	Starting clutch IAE hot
+44E1E1	Speeds: CAN read-back error in signal RPM_GRDT_TURB / RPM_GRDT_NEGL in message DT_GRDT (1AFh) on FA-CAN
+44E1E2	Speeds: CAN read-back error in signal RPM_GRDT_TURB / RPM_GRDT_NEGL in message DT_GRDT (1AFh) on A-CAN
+44E1F7	Oil temperature sensor: temperature jump detected, i.e. temperature difference between two measurements greater than the permissible range
+44E207	Oil temperature sensor: oil temperature implausible relative to substrate temperature LM71 and substrate temperature CG130
+44E217	Substrate temperature sensor: substrate temperature LM71 implausible relative to substrate temperature CG130 and oil temperature
+44E227	Substrate temperature sensor: substrate temperature CG130 implausible relative to substrate temperature LM71 and oil temperature
+44E237	Error in calculation of virtual turbine speed: level 2
+44E247	N6 speed sensor: impermissible deviation of N6 speed from vehicle speed via CAN and from internal output speed
+44E252	N6 speed sensor: short circuit to B+
+44E256	N6 speed sensor: short circuit to ground or open circuit
+44E257	N6 speed sensor: direction of rotation invalid
+44E267	CAN: (A-CAN) CAN read-back error - negative engine intervention (status request torque transmission / setpoint torque crankshaft fast, 0xB0)
+44E271	Integrated electric pump (IEP): permanent failure (HW error)
+44E297	Plausibility check engine speed request combustion engine
+44E2A7	Plausibility check speed request electric motor
+44E2B7	Plausibility check speed request relative to minimum speed specification electric motor
+44E2D1	Separating clutch K0: impermissible slip level 1
+44E2E1	Separating clutch K0: impermissible slip level 2
+44E2F1	Separating clutch K0: impermissible slip level 3
+44E327	Separating clutch K0: too hot
+44E337	Level 2: disconnect clutch K0: unintended frictional connection
+44E341	Level 2: complement monitoring of minimum EM speed
+44E357	CAN read-back: setpoint speed EM (A-CAN; RQ_TORQ_CRSH_GRB )
+44E367	CAN read-back: setpoint speed VM (FA-CAN; TAR_DT_GRB_MOT_1)
+44E377	CAN read-back: transmission absorbed torque (A-CAN; RQ_TORQ_CRSH_GRB )
+44E387	Transmission input torque: torque too large after internal processing
+44E3D1	CAN read-back: minimum speed EM (FA-CAN; ST_GRB_HYB, ST_GRB_ECU)
+44E3D7	CAN read-back: minimum speed EM (A-CAN; ST_GRB_ECU, ST_GRB_ECU)
+44E3E1	Monitoring engine coolant temperature: (Temperatur_Motor_Antrieb, 0x3F9) signal invalid
+44E3F1	Driving dynamics control mon.: (Qualifier_Funktion_FDR, 0x173), (Qualifier_Funktion_ABS, 0x173), (Qualifier_Funktion_ASC, 0x173) signal invalid or qualifier reports poor signal quality
+44E401	Integrated electric pump (IEP): permanent failure (communication error)
+44E412	Negative engine intervention: request implausibly high after internal processing in signal processing
+44E417	Negative engine intervention: shift sequence control - implausibly high intensity or unauthorized negative engine intervention
+44E432	Ratio monitoring: error integrated electric pump (IEP)
+44E482	Separating clutch K0: function restricted (does not close)
+44E492	Separating clutch K0: function restricted (does not open)
+44E4A2	Interface DME/DDE: forced upshift requested due to engine overtemperature or signal invalid (status switch warm-up drive, 0x3FB)
+44E4B1	Hybrid sequence control (HAS):: sequence control cannot advance, disconnect clutch (K0) differential speed too large
+44E4C1	Hybrid sequence control (HAS): sequence control cannot advance, electric motor actual speed too low
+44E4D1	Hybrid sequence control (HAS): monitoring EM actual speed to ensure oil supply
+44E4E1	Hybrid sequence control (HAS): monitoring of max. total torque for impermissible deceleration
+44E511	CAN: (FA-CAN) CAN read-back error - emergency mode active
+44E521	CAN: (FA-CAN) CAN read-back error - negative engine intervention (status request torque transmission / setpoint torque crankshaft fast, 0xB0)
+44E541	Monitoring ignition signal: Status_Klemme, 0x12F signal invalid
+CF0403	CAN: (FA-CAN) communication error
+CF040A	CAN: (FA-CAN) module out of operation or electrical fault
+CF047F	CAN: (A-CAN) communication error
+CF0486	CAN: (A-CAN) module out of operation or electrical fault
+CF0BFF	SysFunction: for test purposes of the DM test function (ApplDcmRoutineControlDmTest). Set when: diagnosis (0x31) DIAG_RID_0304_DM_TEST with reqData = 1
+CF1461	Message (diagnosis OBD engine, 397) for (EGS_EL, A-CAN and FA-CAN) from (DME1, A-CAN and FA-CAN) missing
+CF14D1	CAN read-back: operating mode switchover torque control/speed control of DME by EGS (A-CAN; RQ_TORQ_CRSH_GRB)
+CF1511	Message (TORQ_GRB_HYB, 0x8D) for (DME1, FA-CAN) from (EGS_HY, FA-CAN) signal (ERRT_HYB_CTR_UNIT) emergency mode active faulty
+CF1521	Message group error 1 (effect on driving: significant) message missing, receiver EGS (A-CAN), transmitter DME/DDE (A-CAN)
+CF1522	Message group error 1 (effect on driving: significant) message not current, receiver EGS (A-CAN), transmitter DME/DDE (A-CAN)
+CF1523	Message group error 1 (effect on driving: significant) message checksum incorrect, receiver EGS (A-CAN), transmitter DME/DDE (A-CAN)
+CF1531	Message group error 2 (effect on driving: possible) message missing, receiver EGS (A-CAN), transmitter DME/DDE (A-CAN)
+CF1532	Message group error 2 (effect on driving: possible) message not current, receiver EGS (A-CAN), transmitter DME/DDE (A-CAN)
+CF1533	Message group error 2 (effect on driving: possible) message checksum incorrect, receiver EGS (A-CAN), transmitter DME/DDE (A-CAN)
+CF1541	Message group error 3 (effect on driving: none) message missing, receiver EGS (A-CAN), transmitter DME/DDE (A-CAN)
+CF1542	Message group error 3 (effect on driving: none) message not current, receiver EGS (A-CAN), transmitter DME/DDE (A-CAN)
+CF1543	Message group error 3 (effect on driving: none) message checksum incorrect, receiver EGS (A-CAN), transmitter DME/DDE (A-CAN)
+CF16B1	Message group error 1 (effect on driving: significant) message missing, receiver EGS (FA-CAN), transmitter DSC (FA-CAN)
+CF16B2	Message group error 1 (effect on driving: significant) message not current, receiver EGS (FA-CAN), transmitter DSC (FA-CAN)
+CF16B3	Message group error 1 (effect on driving: significant) message checksum incorrect, receiver EGS (FA-CAN), transmitter DSC (FA-CAN)
+CF16C1	Message group error 2 (effect on driving: possible) message missing, receiver EGS (FA-CAN), transmitter DSC (FA-CAN)
+CF16C2	Message group error 2 (effect on driving: possible) message not current, receiver EGS (FA-CAN), transmitter DSC (FA-CAN)
+CF16C3	Message group error 2 (effect on driving: possible) message checksum incorrect, receiver EGS (FA-CAN), transmitter DSC (FA-CAN)
+CF16D1	Message group error 3 (effect on driving: none) message missing, receiver EGS (FA-CAN), transmitter DSC (FA-CAN)
+CF16D2	Message group error 3 (effect on driving: none) message not current, receiver EGS (FA-CAN), transmitter DSC (FA-CAN)
+CF16D3	Message group error 3 (effect on driving: none) message checksum incorrect, receiver EGS (FA-CAN), transmitter DSC (FA-CAN)
+CF1701	Interface GWS: (status gear selector switch, 0x197) total failure of communication
+CF17A1	Message (status gear selector switch, 0x197) missing, receiver EGS (A-CAN), transmitter GWS (A-CAN)
+CF17A2	Message (status gear selector switch, 0x197) not current, receiver EGS (A-CAN), transmitter GWS (A-CAN)
+CF17A3	Message (status gear selector switch, 0x197) checksum incorrect, receiver EGS (A-CAN), transmitter GWS (A-CAN)
+CF17B1	Message (status gear selector switch, 0x197) missing, receiver EGS (FA-CAN), transmitter GWS (FA-CAN)
+CF17B2	Message (status gear selector switch, 0x197) not current, receiver EGS (FA-CAN), transmitter GWS (FA-CAN)
+CF17B3	Message (status gear selector switch, 0x197) checksum incorrect, receiver EGS (FA-CAN), transmitter GWS (FA-CAN)
+CF18C1	Message group error 1 (effect on driving: significant) message missing, receiver EGS (FA-CAN), transmitter ICM (FA-CAN)
+CF18C2	Message group error 1 (effect on driving: significant) message not current, receiver EGS (FA-CAN), transmitter ICM (FA-CAN)
+CF18C3	Message group error 1 (effect on driving: significant) message checksum incorrect, receiver EGS (FA-CAN), transmitter ICM (FA-CAN)
+CF18D1	Message group error 2 (effect on driving: possible) message missing, receiver EGS (FA-CAN), transmitter ICM (FA-CAN)
+CF18D2	Message group error 2 (effect on driving: possible) message not current, receiver EGS (FA-CAN), transmitter ICM (FA-CAN)
+CF18D3	Message group error 2 (effect on driving: possible) message checksum incorrect, receiver EGS (FA-CAN), transmitter ICM (FA-CAN)
+CF18E1	Message group error 3 (effect on driving: none) message missing, receiver EGS (FA-CAN), transmitter ICM (FA-CAN)
+CF18E2	Message group error 3 (effect on driving: none) message not current, receiver EGS (FA-CAN), transmitter ICM (FA-CAN)
+CF18E3	Message group error 3 (effect on driving: none) message checksum incorrect, receiver EGS (FA-CAN), transmitter ICM (FA-CAN)
+CF19A1	Message group error 1 (effect on driving: significant) message missing, receiver EGS (FA-CAN), transmitter Kombi (FA-CAN)
+CF19B1	Message group error 2 (effect on driving: possible) message missing, receiver EGS (FA-CAN), transmitter Kombi (FA-CAN)
+CF19C1	Message group error 3 (effect on driving: none) message missing, receiver EGS (FA-CAN), transmitter Kombi (FA-CAN)
+CF20A1	Message group error 1 (effect on driving: significant) message missing, receiver EGS (FA-CAN), transmitter CAS/FEM/JBBF/FRMFA (FA-CAN)
+CF20A2	Message group error 1 (effect on driving: significant) message not current, receiver EGS (FA-CAN), transmitter CAS/FEM/JBBF/FRMFA (FA-CAN)
+CF20A3	Message group error 1 (effect on driving: significant) message checksum incorrect, receiver EGS (FA-CAN), transmitter CAS/FEM/JBBF/FRMFA (FA-CAN)
+CF20B1	Message group error 2 (effect on driving: possible) message missing, receiver EGS (FA-CAN), transmitter CAS/FEM/JBBF/FRMFA (FA-CAN)
+CF20B2	Message group error 2 (effect on driving: possible) message not current, receiver EGS (FA-CAN), transmitter CAS/FEM/JBBF/FRMFA (FA-CAN)
+CF20B3	Message group error 2 (effect on driving: possible) message checksum incorrect, receiver EGS (FA-CAN), transmitter CAS/FEM/JBBF/FRMFA (FA-CAN)
+CF20C1	Message group error 3 (effect on driving: none) message missing, receiver EGS (FA-CAN), transmitter CAS/FEM/JBBF/FRMFA (FA-CAN)
+CF20C2	Message group error 3 (effect on driving: none) message not current, receiver EGS (FA-CAN), transmitter CAS/FEM/JBBF/FRMFA (FA-CAN)
+CF20C3	Message group error 3 (effect on driving: none) message checksum incorrect, receiver EGS (FA-CAN), transmitter CAS/FEM/JBBF/FRMFA (FA-CAN)
+CF2101	Message (operation shift paddles, 0x207) missing, receiver EGS (FA-CAN), transmitter FEM/SZL_LWS/SCR (FA-CAN)
+CF2102	Message (operation shift paddles, 0x207) not current, receiver EGS (FA-CAN), transmitter FEM/SZL_LWS/SCR (FA-CAN)
+CF2103	Message (operation shift paddles, 0x207) checksum incorrect, receiver EGS (FA-CAN), transmitter FEM/SZL_LWS/SCR (FA-CAN)
+CF2301	Message (status belt contact seat occupancy, 0x297) missing, receiver EGS (FA-CAN), transmitter ACSM (FA-CAN)
+CF2302	Message (status belt contact seat occupancy, 0x297) not current, receiver EGS (FA-CAN), transmitter ACSM (FA-CAN)
+CF2303	Message (status belt contact seat occupancy, 0x297) checksum incorrect, receiver EGS (FA-CAN), transmitter ACSM (FA-CAN)
+CF2501	Message (status trailer, 0x2E4) missing, receiver EGS (FA-CAN), transmitter AHM (FA-CAN)
+CF26A1	Message group error 1 (effect on driving: significant) message missing, receiver EGS (A-CAN), transmitter EME (A-CAN)
+CF26A2	Message group error 1 (effect on driving: significant) message not current, receiver EGS (A-CAN), transmitter EME (A-CAN)
+CF26A3	Message group error 1 (effect on driving: significant) message checksum incorrect, receiver EGS (A-CAN), transmitter EME (A-CAN)
+CF26B1	Message group error 2 (effect on driving: possible) message missing, receiver EGS (A-CAN), transmitter EME (A-CAN)
+CF26B2	Message group error 2 (effect on driving: possible) message not current, receiver EGS (A-CAN), transmitter EME (A-CAN)
+CF26B3	Message group error 2 (effect on driving: possible) message checksum incorrect, receiver EGS (A-CAN), transmitter EME (A-CAN)
+CF26C1	Message group error 3 (effect on driving: none) message missing, receiver EGS (A-CAN), transmitter EME (A-CAN)
+CF26C2	Message group error 3 (effect on driving: none) message not current, receiver EGS (A-CAN), transmitter EME (A-CAN)
+CF26C3	Message group error 3 (effect on driving: none) message checksum incorrect, receiver EGS (A-CAN), transmitter EME (A-CAN)
+CF2801	Message group error 3 (effect on driving: none) message missing, receiver EGS (A-CAN), transmitter SME (A-CAN)
+CF2802	Message group error 3 (effect on driving: none) message not current, receiver EGS (A-CAN), transmitter SME (A-CAN)
+CF2803	Message group error 3 (effect on driving: none) message checksum incorrect, receiver EGS (A-CAN), transmitter SME (A-CAN)
+CF2C01	Interface DME/DDE (setpoint operating mode drivetrain transmission, 0xA7) signal invalid
+CF2C21	Interface DME/DDE (engine speed): (Ist_Drehzahl_Motor_Kurbelwelle, 0xA5) invalid or poor signal quality (Qualifier_Ist_Drehzahl_Motor_Kurbelwelle, 0xA5) invalid or poor signal quality
+CF2CA1	Interface DME/DDE (request operating mode transmission train FAS, 0xA7) signal invalid
+CF2CE1	Interface DME/DDE (accelerator pedal): (AVL_ANG_ACPD, 0xD9) signal invalid or signal qualifier signals poor quality of useful signal
+CF2D01	Interface DME/DDE: (status OBD cycle, 0x397) signal invalid
+CF2E01	Interface DSC: (actual brake torque sum, 0xEF) signal invalid
+CF2F02	Interface DSC (wheel speed): (AVL_RPM_WHL_xxx, 0x254) signal invalid
+CF2FA1	Interface CAS/FEM: (status door contact driver's door, 0x2FC - status door contact driver's door secured, 0x1E1) signal invalid
+CF3101	Interface GWS: (FA-CAN) (OP_GWS_REL/OP_GWS, 0x197): signal invalid
+CF3102	Interface GWS: (A-CAN) (OP_GWS_REL/OP_GWS, 0x197): signal invalid
+CF3103	Interface GWS: complement error of GWS FA-CAN signal
+CF3104	Interface GWS: complement error of GWS A-CAN signal
+CF3141	Interface GWS: (operation transmission selector button P 1 2 / operation transmission selector button P 2 2 / operation gear selector switch park button, 0x197) signal invalid
+CF3192	Interface ACSM: (status seat belt buckle switch driver, 0x297) signal invalid
+CF31C1	Interface EME/DME (engine speed): engine overspeed
+CF3501	Interface DSC: (status braking driver, 0x173) signal invalid
+CF3538	Monitoring engine signals (individual torques): (Soll_Drehmoment_Verbrennungsmotor_unbegrenzt, 0x18E) signal invalid
+CF35B8	Monitoring engine signals (transmission input): Ist_Drehzahl_E-Motor_1_P2, 0x90) signal invalid and K0 open
+CF35C8	Monitoring engine signals (transmission input): Ist_Drehzahl_E-Motor_1_P2, 0x90) signal invalid and K0 closed
+CF3818	Engine signal mon. for documentation: (Ist_Drehmoment_E-Motor_1_P2, 0x90) invalid (Ist_Drehmoment_Kurbelwelle_Minimal, 0xA6) invalid (Ist_Drehmoment_Kurbelwelle_Fahrerwunsch_FAS, 0xA7) invalid
+CF3828	Engine signal mon. (indiv. torques): Ist_Drehmoment_Motorstart, 0x8E) invalid Ist_Drehmoment_Verbrennungsmotor_P2, 0x113) invalid P2_Soll_Drehmoment_E-Motor_1_Motorsteuerung, 0x113) invalid
+CF3838	Monitoring engine signals (total torques): (Ist_Drehmoment_Kurbelwelle, 0xA5) signal invalid (Ist_Drehmoment_Kurbelwelle_DME/EGS, 0xA5) signal invalid
+CF3841	Hybrid sequence control (HAS): HAS collective error
+FFFFFF	unknown fault location

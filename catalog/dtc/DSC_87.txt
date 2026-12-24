@@ -1,11 +1,11 @@
 005D8E	- incorrect sensor cluster.
 005D8F	- sensor cluster error internally.
-005D90	- Drehzahlfuehler electrically defective front left.
-005D91	- Drehzahlfuehler front left extrapolation.
-005D92	- Drehzahlfuehler pulse wheel front left periodic monitoring.
-005D93	- Drehzahlfuehler front left detecting starting v_Vergleich.
-005D94	- Drehzahlfuehler front left Langzeitueberwachung.
-005D95	- Drehzahlfuehler front left check for duplicate Impulsradfrequenz.
+005D90	- Wheel speed sensor electrically defective front left.
+005D91	- Wheel speed sensor front left extrapolation.
+005D92	- Wheel speed sensor pulse wheel front left periodic monitoring.
+005D93	- Wheel speed sensor front left detecting starting v_Vergleich.
+005D94	- Wheel speed sensor front left long-term monitoring.
+005D95	- Wheel speed sensor front left check for duplicate pulse wheel frequency.
 005D96	- rotation detection front left.
 005D97	- sensor cluster supply voltage out of valid range.
 005D9A	- pressure sensor front electrically defective left.
@@ -14,12 +14,12 @@
 005D9D	- Pressure sensor left front hydraulic leak Front
 005D9E	- pressure sensor, front left p1 gradient error.
 005D9F	- pressure sensor, front left plausibility fine tuning error.
-005DA0	- Drehzahlfuehler front right electrically defective.
-005DA1	- Drehzahlfuehler front right extrapolation.
-005DA2	- Drehzahlfuehler pulse wheel front right periodic monitoring.
-005DA3	- Drehzahlfuehler front right detecting starting v_Vergleich.
-005DA4	- Drehzahlfuehler front right Langzeitueberwachung.
-005DA5	- Drehzahlfuehler front right check for duplicate Impulsradfrequenz.
+005DA0	- Wheel speed sensor front right electrically defective.
+005DA1	- Wheel speed sensor front right extrapolation.
+005DA2	- Wheel speed sensor pulse wheel front right periodic monitoring.
+005DA3	- Wheel speed sensor front right detecting starting v_Vergleich.
+005DA4	- Wheel speed sensor front right long-term monitoring.
+005DA5	- Wheel speed sensor front right check for duplicate pulse wheel frequency.
 005DA6	- rotation detection front right.
 005DA7	- hydraulic leak front or rear axle
 005DAA	- pressure sensor, front right electrically defective.
@@ -28,12 +28,12 @@
 005DAD	- pressure sensor, front right hydraulic leak Front
 005DAE	- pressure sensor, front right p1 gradient error.
 005DAF	- pressure sensor, front right plausibility fine tuning error.
-005DB0	- Drehzahlfuehler rear electrically defective left.
-005DB1	- Drehzahlfuehler rear left extrapolation.
-005DB2	- Drehzahlfuehler pulse wheel rear left periodic monitoring.
-005DB3	- Drehzahlfuehler rear left detecting starting v_Vergleich.
-005DB4	- Drehzahlfuehler rear left Langzeitueberwachung.
-005DB5	- Drehzahlfuehler rear left check for duplicate Impulsradfrequenz.
+005DB0	- Wheel speed sensor rear electrically defective left.
+005DB1	- Wheel speed sensor rear left extrapolation.
+005DB2	- Wheel speed sensor pulse wheel rear left periodic monitoring.
+005DB3	- Wheel speed sensor rear left detecting starting v_Vergleich.
+005DB4	- Wheel speed sensor rear left long-term monitoring.
+005DB5	- Wheel speed sensor rear left check for duplicate pulse wheel frequency.
 005DB6	- rotation detection, rear left.
 005DBA	5 dBA - pressure sensor rear electrically defective left.
 005DBB	- pressure sensor rear left plausibility.
@@ -41,12 +41,12 @@
 005DBD	- pressure sensor rear left hydraulic leak rear axle
 005DBE	- pressure sensor rear left p1 gradient error.
 005DBF	- pressure sensor rear left plausibility fine tuning error.
-005DC0	- Drehzahlfuehler right rear electrically defective.
-005DC1	- Drehzahlfuehler rear right extrapolation.
-005DC2	- Drehzahlfuehler pulse wheel rear right periodic monitoring.
-005DC3	- Drehzahlfuehler right rear detecting starting v_Vergleich.
-005DC4	- Drehzahlfuehler rear right Langzeitueberwachung.
-005DC5	- Drehzahlfuehler rear right check for duplicate Impulsradfrequenz.
+005DC0	- Wheel speed sensor right rear electrically defective.
+005DC1	- Wheel speed sensor rear right extrapolation.
+005DC2	- Wheel speed sensor pulse wheel rear right periodic monitoring.
+005DC3	- Wheel speed sensor right rear detecting starting v_Vergleich.
+005DC4	- Wheel speed sensor rear right long-term monitoring.
+005DC5	- Wheel speed sensor rear right check for duplicate pulse wheel frequency.
 005DC6	- rotation detection right rear.
 005DCA	- Pressure sensor right rear electrically defective.
 005DCB	- pressure sensor, rear right plausibility.
@@ -58,31 +58,31 @@
 005DD1	- RPA EEPROM checksum error.
 005DD2	- missing intake valve adjustment data.
 005DD3	- ECU internal: ECU operating system (OSEC) recognizes ECU internal error
-005DD4	- RPA turned off by the air spring Steuergeraet
-005DD7	- RPA + can not sit up, during the initialization phase are collected no or insufficient calibration, tires for RPA + not suitable
-005DE0	- Lining Wear VA does not / incorrectly initialized.
+005DD4	- RPA turned off by the air spring control unit
+005DD7	- RPA + cannot be initialized: no or insufficient calibration data collected during the initialization phase, tires not suitable for RPA +
+005DE0	- Lining Wear VA not / incorrectly initialized.
 005DE1	- Lining Wear HA not / incorrectly initialized.
-005DE2	- Lining Wear VA reaches critical coating thickness.
-005DE3	- Lining Wear HA reaches critical coating thickness.
+005DE2	- Lining Wear VA reaches critical lining thickness.
+005DE3	- Lining Wear HA reaches critical lining thickness.
 005DEC	- Info. FLR (driving power reduction) activated
 005DEF	- Info. WLC (converter Launch Control) off / shut down
 005DF0	- Pump motor defective.
 005DF1	- faulty pump motor connector.
 005DF2	- Valve / ECU_Hardware error ROM / RAM_Check error.
 005DF4	- board power supply voltage <9 Volts.
-005DF5	- Steuergeraet error internally.
+005DF5	- Control unit internal error.
 005DF7	- board supply voltage> 18 volts.
 005DF8	- undervoltage Kl30
 005DFF	- pump motor max.speed exceeded.
-005E00	- band end test active.
-005E01	- band end test timeout.
-005E02	- band end test yaw rate sensor calibration error.
-005E03	- band end test yaw rate sensor error.
-005E04	- band end test lateral acceleration sensor error.
-005E05	- band end test lateral acceleration and yaw rate error: reversed.
-005E06	- band end test yaw rate sensor mounted incorrectly.
-005E07	- band end test lateral acceleration sensor mounted incorrectly.
-005E08	- band end test steering angle sensor error.
+005E00	- end-of-line test active.
+005E01	- end-of-line test timeout.
+005E02	- end-of-line test yaw rate sensor calibration error.
+005E03	- end-of-line test yaw rate sensor error.
+005E04	- end-of-line test lateral acceleration sensor error.
+005E05	- end-of-line test lateral acceleration and yaw rate error: reversed.
+005E06	- end-of-line test yaw rate sensor mounted incorrectly.
+005E07	- end-of-line test lateral acceleration sensor mounted incorrectly.
+005E08	- end-of-line test steering angle sensor error.
 005E09	- End-Test brake light switch error.
 005E18	- CAN DME / DDE message implausible.
 005E19	- CAN DME / DDE, engine torque not adjustable.
@@ -95,22 +95,22 @@
 005E24	- 1 pressure sensor implausible.
 005E25	- 1 pressure sensor implausible fine tuning error.
 005E26	- Power supply sensors.
-005E28	- LDM error: accelerator ueberwachung, LDM braking request opposite accelerator implausible
-005E29	- LDM error: Enable ueberwachung, LDM braking request without approval
-005E2A	- About brake recognition by DCC braking
+005E28	- LDM error: accelerator monitoring, LDM braking request opposite accelerator implausible
+005E29	- LDM error: Enable monitoring, LDM braking request without approval
+005E2A	- Overbraking detection by DCC braking
 005E2B	- Under braking detection by DCC braking
 005E2C	- hydraulic leak Front
-005E2D	- DSC Differenzdruckueberwachung front / rear exceeded the admissible differential pressure
-005E2E	- switch Rueckwaertsgang plausibility.
+005E2D	- DSC differential pressure monitoring front / rear exceeded the admissible differential pressure
+005E2E	- switch reverse gear plausibility.
 005E2F	- temperature sensor.
 005E30	- lateral acceleration sensor signal outside the valid range, or electrically damaged.
 005E31	- lateral acceleration sensor offset error.
 005E32	- lateral acceleration sensor implausible.
 005E33	- lateral acceleration sensor offset error.
-005E34	- Laengsbeschleunigungssensor signal outside the valid range, or electrically damaged.
-005E35	- Laengsbeschleunigungssensor implausible.
-005E36	- Laengsbeschleunigungssensor offset error.
-005E37	- Laengsbeschleunigungssensor self test error.
+005E34	- Longitudinal acceleration sensor signal outside the valid range, or electrically damaged.
+005E35	- Longitudinal acceleration sensor implausible.
+005E36	- Longitudinal acceleration sensor offset error.
+005E37	- Longitudinal acceleration sensor self test error.
 005E38	- yaw rate sensor signal outside the valid range, or electrically damaged.
 005E39	- yaw rate sensor offset error.
 005E3A	- yaw rate sensor offset error standstill.
@@ -135,9 +135,9 @@
 005E54	- GMK blocked due to permanent GMK control.
 005E58	- ASC ECU in the wrong vehicle.
 005E59	- coding errors.
-005E5B	- DSC button longer than 10sec pressured or errors.
+005E5B	- DSC button longer than 10sec pressed or errors.
 005E5C	- RPA button error.
-005E5D	- Bremsfluessigkeitsniveau low / switch defective.
+005E5D	- Brake fluid level low / switch defective.
 005E5E	- Brake light switch failure, plausibility errors.
 005E60	- PT-CAN Engine4 signal failure
 005E61	- PT-CAN Engine5 signal failure
@@ -148,7 +148,7 @@
 005E66	- F-CAN Engine4 signal failure
 005E67	- PT-CAN DCC signal err_1
 005E68	- PT-CAN DCC signal Fehler_2
-005E70	- Info: due to the driving result from passive getastetem DSC implausible sensor signals, RPA and other additional functions are shut down
+005E70	- Info: implausible sensor signals resulting from driving with DSC set to passive; RPA and other additional functions are shut down
 005EFB	- ELUP / vacuum system: Leakage vacuum system
 005EFE	defective vacuum sensor: ELUP / vacuum system - 5EFE
 005EFF	-ELUP / vacuum system: defective electric vacuum pump or control (AE)
@@ -184,20 +184,20 @@
 009501	- F-CAN SSL overvoltage UBatt> 16.5 V.
 009502	- F-CAN SZL steering angle sensor detected undervoltage
 009503	- F-CAN SSL detected steering angle sensor overvoltage
-009510	- FGR / ACC steering column switch (LST) depends (all tentative switch) - mechanically defective contact
+009510	- FGR / ACC steering column switch (LST) stuck (all push switches) - mechanically defective contact
 009511	- FGR / ACC steering column switch (LST) implausible - Invalid combination with cruise switch
 009512	- FGR / ACC steering column switch (LST) electrically defective.
-009518	- wiper switch (SWS) (all tentative switch) - mechanically defective contact.
-009519	- wiper switch (SWS) unplausibel- Invalid combination in the wiper switch
+009518	- wiper switch (SWS) (all push switches) - mechanically defective contact.
+009519	- wiper switch (SWS) implausible- Invalid combination in the wiper switch
 00951A	- wiper switch (SWS) switch defective - electrically defective.
 009520	- steering wheel MFL: mechanically defective contact.
 00C987	- F-CAN SZL no messages bus off.
 00C994	- (not receive message in administrable time) F-CAN SSL wheel speed communication with DSC, Timeout
 00C995	- F-CAN SSL wheel speed plausibility, communication with DSC, wheel speed> 300 km / h
 00C996	- F-CAN SSL wheel speed plausibility, communication with DSC, wheel speed <300km / h
-00C997	- (not receive message in administrable time) F-CAN SSL Radtoleranzabgleich, communication with DSC, Timeout
-00C998	- F-CAN SSL Radtoleranzabgleich plausibility, communication with DSC, Radtoleranzabgleich <-5%
-00C99A	- F-CAN SSL Radtoleranzabgleich plausibility, communication with DSC, Radtoleranzabgleich> 5%
+00C997	- (not receive message in administrable time) F-CAN SSL wheel tolerance calibration, communication with DSC, Timeout
+00C998	- F-CAN SSL wheel tolerance calibration plausibility, communication with DSC, wheel tolerance calibration <-5%
+00C99A	- F-CAN SSL wheel tolerance calibration plausibility, communication with DSC, wheel tolerance calibration> 5%
 00C99B	- F-CAN SSL Sync, no communication with DSC, timeout.
 00C99C	- F-CAN SSL, terminal status, no communication with DSC, timeout.
 00D347	- PT-CAN bus off.

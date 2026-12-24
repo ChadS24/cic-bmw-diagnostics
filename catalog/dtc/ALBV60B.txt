@@ -1,32 +1,32 @@
-00A768	Unter oder Ueberspannung
-00A769	Aktuator Fehler Links
-00A76A	SG Fehler
-00A76B	Klemmenstatus Signal
-00A76C	Bediennung Sitz Signal
-00A76D	Bediennung LBV Aktiv Signal
-00A76E	Bedienung Sitz memory Signal
-00A76F	Aussen Temperatur Signal
-00A770	Relative Zeit Signal
-00A771	Winkel Fahrpedal Signal
-00A772	Fahrzeug Geschwindigkeit Signal
-00A773	Laengsbeschleunigung Signal
-00A774	Querbeschleunigung Signal
-00A775	Gierrate Signal
-00A776	Kilometerstand Signal
-00A777	Lenkradwinkel Signal
-00A778	Lenkradwinkelgeschwindigkeit Signal
-00A779	Status Motor Laueft Signal
-00A77A	Gutkontakt FA Signal
-00A77B	Gurtkontakt BF Signal
-00A77C	Gewichtsklasse Signal
-00A77D	Status Modus Memory Speichern BF Signal
-00A77F	Fahrertur Signal
-00A780	Beifahrertur Signal
-00A781	Open Load Motor Links
-00A782	Open Load Motor Rechts
-00A783	Aktuator Fehler Rechts
+00A768	Under or overvoltage
+00A769	Actuator error left
+00A76A	Control unit error
+00A76B	Terminal status signal
+00A76C	Operation seat signal
+00A76D	Operation LBV active signal
+00A76E	Operation seat memory signal
+00A76F	Outside temperature signal
+00A770	Relative time signal
+00A771	Accelerator pedal angle signal
+00A772	Vehicle speed signal
+00A773	Longitudinal acceleration signal
+00A774	Lateral acceleration signal
+00A775	Yaw rate signal
+00A776	Mileage signal
+00A777	Steering wheel angle signal
+00A778	Steering wheel angular velocity signal
+00A779	Status engine running signal
+00A77A	Belt contact driver signal
+00A77B	Seat belt contact passenger signal
+00A77C	Weight class signal
+00A77D	Status mode memory store BF signal
+00A77F	Driver's door signal
+00A780	Passenger door signal
+00A781	Open Load Motor Left
+00A782	Open load motor right
+00A783	Actuator error right
 00A784	LWS-Offset
 00A785	AYS-Offset
-00A787	Energiesparmode aktiv
-00DF87	Bus Kommunikationsfehler Pt-CAN
-00FFFF	unbekannter Fehlerort
+00A787	Energy saving mode active
+00DF87	Bus communication error Pt-CAN
+00FFFF	unknown fault location

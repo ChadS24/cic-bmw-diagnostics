@@ -1,106 +1,106 @@
-009CA8	interner Fehler LM-II
-009CA9	Klemme 30A Anschluss fehlerhaft
-009CAA	Klemme 30B Anschluss fehlerhaft
-009CAB	eine Klemme 15 fehlt
-009CAC	Bremslichtschalter defekt
-009CAD	LWR-Poti defekt
-009CAE	Bedienteilfehler
-009CAF	Lichtschalterstellung 1 defekt
-009CB0	Lichtschalterstellung 2 defekt
-009CB1	Dimmer-Poti defekt
-009CB2	Sensor Hoehenstand vorne defekt
-009CB3	Sensor Hoehenstand hinten defekt
-009CB4	Energiesparmode aktiv
-009CB5	Unkonsistenz: Softwareversion und Codierindex
-009CB6	LWR-Spulenabriss
-009CB7	LWR-Treiberfehler
-009CB8	Kurzschlussfehler
-009CB9	Batterie tiefentladen
-009CBA	Tiefentladungsschutz der Batterie: Abschaltung Standlicht
-009CBB	Tiefentladungsschutz der Batterie: Abschaltung Parklicht
-009CBC	Kommunikation mit StepperMoterBox links gestoert
-009CBD	Kommunikation mit StepperMoterBox rechts gestoert
-009CBE	Achtung: Elektronik am linken Scheinwerfer (SMC) meldet Fehler
-009CBF	Achtung: Elektronik am rechten Scheinwerfer (SMC) meldet Fehler
-009CC0	Vergleich Fahrgestellnummer ALC mit SMC links unterschiedlich
-009CC1	Vergleich Fahrgestellnummer ALC mit SMC rechts unterschiedlich
-009CC2	Hardwareleitung zu SZL fehlt
+009CA8	internal error LM-II
+009CA9	Terminal 30A connection faulty
+009CAA	Terminal 30B connection faulty
+009CAB	one terminal 15 missing
+009CAC	Brake light switch defective
+009CAD	LWR potentiometer defective
+009CAE	Control panel error
+009CAF	Light switch position 1 defective
+009CB0	Light switch position 2 defective
+009CB1	Dimmer potentiometer defective
+009CB2	Ride height sensor front defective
+009CB3	Ride height sensor rear defective
+009CB4	Energy saving mode active
+009CB5	Inconsistency: software version and coding index
+009CB6	LWR coil break
+009CB7	LWR driver error
+009CB8	Short circuit error
+009CB9	Battery deeply discharged
+009CBA	Battery deep discharge protection: side light shutdown
+009CBB	Battery deep discharge protection: parking light shutdown
+009CBC	Communication with StepperMoterBox left faulty
+009CBD	Communication with StepperMoterBox right faulty
+009CBE	Caution: electronics on left headlight (SMC) reports error
+009CBF	Caution: electronics on right headlight (SMC) reports error
+009CC0	Comparison of VIN ALC with SMC left different
+009CC1	Comparison of VIN ALC with SMC right different
+009CC2	Hardware line to SZL missing
 009CC3	RLS: LinPhysicalBusError
 009CC4	RLS: LinProtocolError
 009CC5	RLS: NoResponse
-009CC6	Alive-Signal vom ALC-System fehlt
-009CC7	Tagfahrlichtsperre aktiv
-009CC8	LED-Hauptlicht-Modul (LHM) links: Fehler Steuergerateintern
-009CC9	LED-Hauptlicht-Modul (LHM) rechts: Fehler Steuergerateintern
-009CCA	LED-Hauptlicht-Modul (LHM) links: Defekt LED Abblendlicht
-009CCB	LED-Hauptlicht-Modul (LHM) rechts: Defekt LED Abblendlicht
-009CCC	LED-Hauptlicht-Modul (LHM) links: Defekt LED Fernlicht
-009CCD	LED-Hauptlicht-Modul (LHM) rechts: Defekt LED Fernlicht
-009CCE	LED-Hauptlicht-Modul (LHM) links: Fehler Hardwarekodierung LED-Binnings
-009CCF	LED-Hauptlicht-Modul (LHM) rechts: Fehler Hardwarekodierung LED-Binnings
-009CD0	LED-Hauptlicht-Modul (LHM) links: Kommunikationsfehler Thermomanagement
-009CD1	LED-Hauptlicht-Modul (LHM) rechts: Kommunikationsfehler Thermomanagement
-009CD2	LED-Hauptlicht-Modul (LHM) links: Ubertemperatur Scheinwerfer links
-009CD3	LED-Hauptlicht-Modul (LHM) rechts: Ubertemperatur Scheinwerfer rechts
-009CD4	LED-Hauptlicht-Modul (LHM) links: Defekt Lufter 1
-009CD5	LED-Hauptlicht-Modul (LHM) rechts: Defekt Lufter 1
-009CD6	LED-Hauptlicht-Modul (LHM) links: Defekt Lufter 2
-009CD7	LED-Hauptlicht-Modul (LHM) rechts: Defekt Lufter 2
-009CD8	LED-Hauptlicht-Modul (LHM) links: Defekt Temperatursensor
-009CD9	LED-Hauptlicht-Modul (LHM) rechts: Defekt Temperatursensor
-009CDA	LED-Hauptlicht-Modul (LHM) links: Unterspannung LHM links
-009CDB	LED-Hauptlicht-Modul (LHM) rechts: Unterspannung LHM rechts
-009CDC	LED-Hauptlicht-Modul (LHM) links: Fehler Kl. 30b am LHM links
-009CDD	LED-Hauptlicht-Modul (LHM) rechts: Fehler Kl. 30b am LHM rechts
-009CDE	Timeout LINStatusbotschaft LED-Hauptlicht-Modul (LHM) links
-009CDF	Timeout LINStatusbotschaft LED-Hauptlicht-Modul (LHM) rechts
-009CE0	LED-Hauptlicht-Modul (LHM) links: Uberspannung LHM links
-009CE1	LED-Hauptlicht-Modul (LHM) links: Uberspannung LHM rechts
-009CE2	TMS links meldet Fehler
-009CE3	TMS rechts meldet Fehler
-00A8A8	Fernlicht bzw. Abbiegelicht links defekt
-00A8A9	Fernlicht bzw. Abbiegelicht rechts defekt
-00A8AA	Abblendlicht links defekt
-00A8AB	Abblendlicht rechts defekt
-00A8AC	E60-Xenon bis 03/07 und E60-Halogen ab 03/07, E65, RR01: Begrenzungslicht links defekt; E60-Halogen bis 03/07: Begrenzungslicht links aussen defekt; E63, E64 ab 09/07, RR02: Zusatzfahrtrichtungsanzeiger links defekt
-00A8AD	E60-Xenon bis 03/07 und E60-Halogen ab 03/07, E65, RR01: Begrenzungslicht rechts defekt; E60-Halogen bis 03/07: Begrenzungslicht rechts aussen defekt; E63, E64 ab 09/07, RR02: Zusatzfahrtrichtungsanzeiger rechts defekt
-00A8AE	Nebelscheinwerfer links defekt; RR02: Umschaltung Frontleuchtenkombination links defekt
-00A8AF	Nebelscheinwerfer rechts defekt; RR02: Umschaltung Frontleuchtenkombination rechts defekt
-00A8B0	Fahrtrichtungsanzeiger links vorne 1 defekt
-00A8B1	Fahrtrichtungsanzeiger rechts vorne 1 defekt
-00A8B2	Fahrtrichtungsanzeiger links hinten defekt
-00A8B3	Fahrtrichtungsanzeiger rechts hinten defekt
-00A8B4	Seitenmarkierungslicht defekt
-00A8B5	Bremslicht links defekt
-00A8B6	Bremslicht rechts defekt
-00A8B7	Bremslicht mitte defekt
-00A8B8	Schlusslicht/Bremslicht links defekt
-00A8B9	Schlusslicht/Bremslicht rechts defekt
-00A8BA	E65, RR: Schlusslicht links defekt; E60-Halogen bis 03/07: Begrenzungslicht links innen defekt; E61 ab 03/07: Schlusslicht links innen defekt; E63/E64 ab 09/07: Spannungsversorgung Blinker vorne links
-00A8BB	E65, RR: Schlusslicht rechts defekt; E60-Halogen bis 03/07: Begrenzungslicht rechts innen defekt; E61 ab 03/07: Schlusslicht rechts innen defekt; E63/E64 ab 09/07: Spannungsversorgung Blinker vorne rechts
-00A8BC	Kennzeichenlicht links defekt
-00A8BD	Kennzeichenlicht rechts defekt
-00A8BE	Nicht US, CDN: Nebelschlusslicht links defekt; US, CDN: Break-Force-Display links defekt
-00A8BF	Nicht US, CDN: Nebelschlusslicht rechts defekt; US, CDN: Break-Force-Display rechts defekt
-00A8C0	Rueckfahrlicht links defekt
-00A8C1	Rueckfahrlicht rechts defekt
-00A8C2	E63/E64 bis 09/07, E65: Fahrtrichtungsanzeiger links vorne 2 defekt; E60/E61 ab 03/07: Bremslicht links innen defekt; RR US: Fahrtrichtungsanzeiger links hinten 2 defekt
-00A8C3	E63/E64 bis 09/07, E65: Fahrtrichtungsanzeiger rechts vorne 2 defekt; E60/E61 ab 03/07: Bremslicht rechts innen defekt; RR US: Fahrtrichtungsanzeiger rechts hinten 2 defekt
-00A8C4	Tagfahrlicht links defekt; RR02: Begrenzungslicht links defekt
-00A8C5	Tagfahrlicht rechts defekt; RR02: Begrenzungslicht rechts defekt
-00A8C6	Klemme 58g defekt
-00A8C7	Bi-Xenonklappe defekt
-00E504	Bus Leitungsfehler K-CAN
-00E507	Bus Kommunikationsfehler K-CAN
-00E50B	Bus Kommunikationsfehler PT-CAN
-00E514	Telegramm Lenkwinkel Timeout
-00E515	Telegramm Status-AHM Timeout
-00E516	Telegramm Bedienung Lenkstock Timeout
-00E517	Telegramm Status DSC Timeout
-00E518	Telegramm Status Fahrlicht Timeout
-00E519	Telegramm Geschwindigkeit Timeout
-00E51A	Telegramm Gierrate Timeout
-00E51B	Telegramm Klemmenstatus Timeout
-00E51C	Telegramm Fernlichtassistent Timeout
-00E51D	Telegramm Lenkwinkel Timeout PT-CAN
-00FFFF	unbekannter Fehlerort
+009CC6	Alive signal from ALC system missing
+009CC7	Daytime running light lock active
+009CC8	LED main light module (LHM) left: control unit internal error
+009CC9	LED main light module (LHM) right: control unit internal error
+009CCA	LED main light module (LHM) left: low beam LED defective
+009CCB	LED main light module (LHM) right: low beam LED defective
+009CCC	LED main light module (LHM) left: high beam LED defective
+009CCD	LED main light module (LHM) right: high beam LED defective
+009CCE	LED main light module (LHM) left: error in hardware coding of LED binning
+009CCF	LED main light module (LHM) right: error in hardware coding of LED binning
+009CD0	LED main light module (LHM) left: thermal management communication error
+009CD1	LED main light module (LHM) right: thermal management communication error
+009CD2	LED main light module (LHM) left: overtemperature headlight left
+009CD3	LED main light module (LHM) right: overtemperature headlight right
+009CD4	LED main light module (LHM) left: fan 1 defective
+009CD5	LED main light module (LHM) right: fan 1 defective
+009CD6	LED main light module (LHM) left: fan 2 defective
+009CD7	LED main light module (LHM) right: fan 2 defective
+009CD8	LED main light module (LHM) left: temperature sensor defective
+009CD9	LED main light module (LHM) right: temperature sensor defective
+009CDA	LED main light module (LHM) left: undervoltage LHM left
+009CDB	LED main light module (LHM) right: undervoltage LHM right
+009CDC	LED main light module (LHM) left: error terminal 30b at LHM left
+009CDD	LED main light module (LHM) right: error terminal 30b at LHM right
+009CDE	Timeout LIN status message LED main light module (LHM) left
+009CDF	Timeout LIN status message LED main light module (LHM) right
+009CE0	LED main light module (LHM) left: overvoltage LHM left
+009CE1	LED main light module (LHM) left: overvoltage LHM right
+009CE2	TMS left reports error
+009CE3	TMS right reports error
+00A8A8	High beam or cornering light left defective
+00A8A9	High beam or cornering light right defective
+00A8AA	Low beam left defective
+00A8AB	Low beam right defective
+00A8AC	E60 xenon to 03/07, E60 halogen from 03/07, E65, RR01: left parking light faulty; E60 halogen to 03/07: left outer parking light faulty; E63/E64 from 09/07, RR02: left side indicator faulty
+00A8AD	E60 xenon to 03/07, E60 halogen from 03/07, E65, RR01: right parking light faulty; E60 halogen to 03/07: right outer parking light faulty; E63/E64 from 09/07, RR02: right side indicator faulty
+00A8AE	Front fog light left defective; RR02: switchover of front light cluster left defective
+00A8AF	Front fog light right defective; RR02: switchover of front light cluster right defective
+00A8B0	Turn signal left front 1 defective
+00A8B1	Turn signal right front 1 defective
+00A8B2	Turn signal left rear defective
+00A8B3	Turn signal right rear defective
+00A8B4	Side marker light defective
+00A8B5	Brake light left defective
+00A8B6	Brake light right defective
+00A8B7	Brake light center defective
+00A8B8	Tail light/brake light left defective
+00A8B9	Tail light/brake light right defective
+00A8BA	E65, RR: left tail light faulty; E60 halogen to 03/07: left inner parking light faulty; E61 from 03/07: left inner tail light faulty; E63/E64 from 09/07: front left turn signal supply
+00A8BB	E65, RR: right tail light faulty; E60 halogen to 03/07: right inner parking light faulty; E61 from 03/07: right inner tail light faulty; E63/E64 from 09/07: front right turn signal supply
+00A8BC	License plate light left defective
+00A8BD	License plate light right defective
+00A8BE	Not US, CDN: rear fog light left defective; US, CDN: Break-Force-Display left defective
+00A8BF	Not US, CDN: rear fog light right defective; US, CDN: Break-Force-Display right defective
+00A8C0	Reversing light left defective
+00A8C1	Reversing light right defective
+00A8C2	E63/E64 up to 09/07, E65: turn signal front left 2 defective; E60/E61 from 03/07: brake light left inner defective; RR US: turn signal rear left 2 defective
+00A8C3	E63/E64 up to 09/07, E65: turn signal front right 2 defective; E60/E61 from 03/07: brake light right inner defective; RR US: turn signal rear right 2 defective
+00A8C4	Daytime running light left defective; RR02: side marker light left defective
+00A8C5	Daytime running light right defective; RR02: side marker light right defective
+00A8C6	Terminal 58g defective
+00A8C7	Bi-Xenon shutter defective
+00E504	Bus line fault K-CAN
+00E507	Bus communication error K-CAN
+00E50B	Bus communication error PT-CAN
+00E514	Telegram steering angle timeout
+00E515	Telegram status AHM timeout
+00E516	Telegram steering column stalk operation timeout
+00E517	Telegram status DSC timeout
+00E518	Telegram status driving light timeout
+00E519	Telegram speed timeout
+00E51A	Telegram yaw rate timeout
+00E51B	Telegram terminal status timeout
+00E51C	Telegram high beam assistant timeout
+00E51D	Telegram steering angle timeout PT-CAN
+00FFFF	unknown fault location

@@ -37,9 +37,9 @@
 004F60	Circuit monitoring 6-5
 004F6A	Thermal shutdown EGS
 004F6B	Oil-age threshold
-004F6F	Rmigkeit high Drehungleichf
+004F6F	Rotational irregularity high
 004F70	Engine overspeed
-004F71	Combined operated emergency release timed out
+004F71	Instrument cluster operated emergency release timed out
 004FB0	Internal error 1 (EPROM/FLASH)
 004FB1	Internal error 2 (EEPROM)
 004FB2	Internal error 3 (watchdog)
@@ -53,10 +53,10 @@
 00507C	Incorrectly inserted the Park lock
 00507D	Incorrectly interpreted the Park lock
 0050DC	Double-fault location info CAN / serial line
-0050DD	Combination replacement functions
+0050DD	Instrument cluster substitute functions
 005140	CAN Timeout DME
 005141	CAN Timeout DSC
-005142	CAN Timeout Kombi
+005142	CAN timeout instrument cluster
 005143	CAN Timeout ACC
 005144	CAN Timeout CAS
 005145	CAN Timeout EMF

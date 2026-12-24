@@ -4,7 +4,7 @@ Reads EDIABAS PRG files (host only, never shipped) and writes plain text:
   ecus.tsv   series proto addr var diag sgbd group name
   dtc/<SGBD>.txt   one fault per line: CODEHEX<TAB>text
   catalog.json  statistics / gaps
-German texts are written in English where tools/de_en.tsv has them (see translations.py).
+Texts are written in English where tools/de_en.tsv has them (see translations.py).
 usage: bmw_catalog.py <EDIABAS Ecu dir> <English Ecu dir|-> <out dir>
 """
 import json

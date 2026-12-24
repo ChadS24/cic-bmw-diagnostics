@@ -1,37 +1,37 @@
-00A208	Sicherung 30BB1 / Leitungsbruch
-00A209	Sicherung 30SB1 / Leitungsbruch
-00A20A	Stromsensor
-00A20B	Ansteuerung Hochstromrelais 86TR
-00A20C	Reizgassensor Frischluftklappe links
-00A20D	Reizgassensor Frischluftklappe rechts
-00A20E	Reizgassensor Nahe Motorlufter
-00A20F	Flaschendruck Luftanlage
-00A210	Taster Luftanlage
-00A211	Magnetventil Luftanlage
-00A212	Unit-Wire Motorraum
-00A213	Unit-Wire unten rechts
-00A214	Unit-Wire unten links
-00A215	Taster Feuerloschanlage
-00A216	Zundpille Feuerloschflasche links
-00A217	Zundpille Feuerloschflasche rechts
-00A218	Ansteuerung Hydropumpe 86HP
-00A221	Magnetventile Fahrertur
-00A222	Magnetventile Beifahrertur
-00A223	Magnetventile Fahrertur hinten
-00A224	Magnetventile Beifahrertur hinten
-00A226	Uberhitzung Hydropumpe
-00A227	Produktions-/Werkstattmodus
-00A228	Endschalter Schottwand
-00A229	Magnetventil Not Fahrertur
-00A22A	Magnetventil Not Beifahrertur
-00A22B	Magnetventil Not Fahrertur hinten
-00A22C	Magnetventil Not Beifahrertur hinten
-00A22D	Taster Scheibenheizung
-00A22E	Frontscheibe Heizfeld links
-00A22F	Frontscheibe Heizfeld rechts
-00A230	Seitenscheibe Heizfeld links
-00A231	Seitenscheibe Heizfeld rechts
-00A232	Taster Sicherung Vorderturen
-00A233	Notausstieg
-00A238	Zundpille Startbatterieklemme
-00FFFF	unbekannter Fehlerort
+00A208	Fuse 30BB1 / open circuit
+00A209	Fuse 30SB1 / open circuit
+00A20A	Current sensor
+00A20B	Activation high-current relay 86TR
+00A20C	Air quality sensor fresh air flap left
+00A20D	Air quality sensor fresh air flap right
+00A20E	Air quality sensor near engine fan
+00A20F	Reservoir pressure air system
+00A210	Button air system
+00A211	Solenoid valve air system
+00A212	Unit wire engine compartment
+00A213	Unit wire bottom right
+00A214	Unit wire bottom left
+00A215	Button fire extinguishing system
+00A216	Igniter fire extinguisher bottle left
+00A217	Igniter fire extinguisher bottle right
+00A218	Activation hydraulic pump 86HP
+00A221	Solenoid valves driver door
+00A222	Solenoid valves passenger door
+00A223	Solenoid valves driver door rear
+00A224	Solenoid valves passenger door rear
+00A226	Overheating hydraulic pump
+00A227	Production/workshop mode
+00A228	Limit switch bulkhead
+00A229	Solenoid valve emergency driver door
+00A22A	Solenoid valve emergency passenger door
+00A22B	Solenoid valve emergency driver door rear
+00A22C	Solenoid valve emergency passenger door rear
+00A22D	Button window heating
+00A22E	Windscreen heating field left
+00A22F	Windscreen heating field right
+00A230	Side window heating element left
+00A231	Side window heating element right
+00A232	Button lock front doors
+00A233	Emergency exit
+00A238	Igniter starter battery terminal
+00FFFF	unknown fault location

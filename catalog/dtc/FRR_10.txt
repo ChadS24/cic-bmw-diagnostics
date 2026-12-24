@@ -1,144 +1,144 @@
-022100	Energiesparmode - aktiv --- (Transportmodus aktiv)
-02FF21	Diagnosemaster - Dummy Application DTC --- (Test Diagnosemaster: unbedeutender Fehler )
-482100	Steuergerat intern - Conti - EEPROM Fehler
-482101	Steuergerat intern - Conti - Walzen Fehler
-482102	Steuergerat intern - Conti - Spiegel Fehler
-482103	Steuergerat intern - Conti - Powermodul Fehler
-482104	Steuergerat intern - Conti - RAM/ROM Fehler
-482105	Steuergerat intern - Conti - Watchdog Fehler
-482106	Steuergerat intern - Conti - Start-up Hardware Fehler
-482107	Steuergerat intern - Conti - Start-up Software Fehler
-482108	Steuergerat intern - Conti - FLSP/PPAR Fehler
-482109	Steuergerat intern - Conti - Unbekannte HW Version
-48210A	Steuergerat intern - Conti - Temperaturspiegel Fehler
-48210B	Steuergerat intern - Conti - Interne Spannungsfehler
-48210D	Schnittstelle KAFAS - Hinweis Funktionsfehler in KAFAS
-48211A	Botschaftsfehler (Daten Fahrspurerkennung***, ID: DT_LNDT_*** ) Sender: KAFAS - Timeout
-48211B	Signalfehler (Daten Fahrspurerkennung ***, ID: DT_LNDT_***) Sender: KAFAS - Ungultig
-48211C	Botschaftsfehler (Status Objektdaten KAFAS, ID: ST_OBJDT_KAFAS ) Sender: KAFAS - Timeout
-48211D	Signalfehler (Status Objektdaten KAFAS, ID: ST_OBJDT_KAFAS) Sender: KAFAS - Undefiniert
-48211E	Codierung - Transaktion gescheitert
-48211F	Codierung - Signatur fehlerhaft
-482120	Codierung - ungueltige Daten
-482121	Codierung - Steuergeraet nicht codiert
-482122	Codierung - Falsches Fahrzeug
-482123	Flash - Loeschen gescheitert
-482124	Flash - Schreiben gescheitert
-482125	Flash - Lesen gescheitert
-482126	Flash - Vergleich gescheitert
-482127	Diagnosemaster - Warteschlange voll
-482128	Diagnosemaster - Warteschlange geloescht
-482129	Nichtfluchtiger Speicher - Schreiben gescheitert
-48212A	Nichtfluchtiger Speicher - Lesen gescheitert
-48212B	Nichtfluchtiger Speicher - Kontrolle gescheitert
-48212C	Nichtfluchtiger Speicher - Loeschen gescheitert
-48212D	Nichtfluchtiger Speicher - Schreiben gesamt gescheitert
-48212E	Nichtfluchtiger Speicher - Lesen gesamt gescheitert
-48212F	Nichtfluchtiger Speicher - Falsche Config-ID
-482130	Kalibrierung - nicht durchgefuhrt
-482131	Funktionsfehler Sensor - Temporare Radarstorung durch Einstrahlung/Interferenz
-482133	Spannungsversorgung FRR - Unterspannung
-482134	Spannungsversorgung FRR - Uberspannung
-482135	Schnittstelle ICM - Unplausible Werte, FRR
-482136	Funktionsfehler - Sensor - Dejustiert
-482137	Funktionsfehler - Sensor - Blindheit
-482138	Funktionsfehler - Sensor - Temperatur zu hoch
-482139	Funktionsfehler - Sensor - Temperatur zu niedrig
-48213C	Busfehler - Unterspannung Fahrzeug
-48213D	Busfehler - Ueberspannung Fahrzeug
-D14BFF	Diagnosemaster - Dummy Network DTC --- (Test Diagnosemaster)
-D14C02	Busfehler (S/SF-CAN) - Bus Performance
-D14C0A	Busfehler (S/SF-CAN) - Bus OFF
-D15408	Botschaftsfehler (Fahrzeug Daten SF-CAN 1, ID: VEH_DT_SFCAN_1) Sender: ICM_QL - Timeout
-D15409	Botschaftsfehler (Fahrzeug Daten SF-CAN 1, ID: VEH_DT_SFCAN_1) Sender: ICM_QL - Checksumme
-D1540A	Botschaftsfehler (Fahrzeug Daten SF-CAN 1, ID: VEH_DT_SFCAN_1) Sender: ICM_QL - Alive
-D1540B	Botschaftsfehler (Fahrzeug Daten SF-CAN 2, ID: VEH_DT_SFCAN_2) Sender: ICM_QL - Timeout
-D1540C	Botschaftsfehler (Fahrzeug Daten SF-CAN 2, ID: VEH_DT_SFCAN_2) Sender: ICM_QL - Checksumme
-D1540D	Botschaftsfehler (Fahrzeug Daten SF-CAN 2, ID: VEH_DT_SFCAN_2) Sender: ICM_QL - Alive
-D1540E	Botschaftsfehler (Fahrzeug Dynamik Daten, ID: VEH_DYNMC_DT) Sender: ICM_QL - Timeout
-D1540F	Botschaftsfehler (Fahrzeug Dynamik Daten, ID: VEH_DYNMC_DT) Sender: ICM_QL - Checksumme
-D15410	Botschaftsfehler (Fahrzeug Dynamik Daten, ID: VEH_DYNMC_DT) Sender: ICM_QL - Alive
-D1541E	Botschaftsfehler (Lenkwinkel Vorderachse Effektiv SF-CAN, ID: STEA_FTAX_EFFV_SFCAN) Sender: ICM_QL - Timeout
-D1541F	Botschaftsfehler (Lenkwinkel Vorderachse Effektiv SF-CAN, ID: STEA_FTAX_EFFV_SFCAN) Sender: ICM_QL - Checksumme
-D15423	Botschaftsfehler (Lenkwinkel Vorderachse Effektiv SF-CAN, ID: STEA_FTAX_EFFV_SFCAN) Sender: ICM_QL - Alive
-D1544E	Signalfehler (Fahrgestellnummer, ID: FAHRGESTELLNUMMER) Sender: CAS, FEM, ICM-QL - Ungultig
-D15482	Botschaftsfehler (Fahrgestellnummer, ID: FAHRGESTELLNUMMER) Sender: CAS, FEM, ICM-QL - Timeout
-D154B8	Botschaftsfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Timeout
-D154B9	Botschaftsfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Checksumme
-D154BA	Botschaftsfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Alive
-D154BE	Signalfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Ungultig
-D154BF	Signalfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Undefiniert
-D154C2	Botschaftsfehler (Giergeschwindigkeit Fahrzeug, ID: VYAW_VEH) Sender: ICM_QL - Timeout
-D154C3	Botschaftsfehler (Giergeschwindigkeit Fahrzeug, ID: VYAW_VEH) Sender: ICM_QL - Checksumme
-D154C4	Botschaftsfehler (Giergeschwindigkeit Fahrzeug, ID: VYAW_VEH) Sender: ICM_QL - Alive
-D154C8	Signalfehler (Giergeschwindigkeit Fahrzeug, ID: VYAW_VEH) Sender: ICM_QL - Ungultig
-D154C9	Signalfehler (Giergeschwindigkeit Fahrzeug, ID: VYAW_VEH) Sender: ICM_QL - Undefiniert
-D1551C	Signalfehler (Langsbeschleunigung Schwerpunkt, ID: ACLNX_MASSCNTR) Sender: ICM_QL - Ungultig
-D1551D	Signalfehler (Langsbeschleunigung Schwerpunkt, ID: ACLNX_MASSCNTR) Sender: ICM_QL - Undefiniert
-D15542	Botschaftsfehler (Querbeschleunigung Schwerpunkt, ID: ACLNY_MASSCNTR) Sender: ICM_QL - Timeout
-D15543	Botschaftsfehler (Querbeschleunigung Schwerpunkt, ID: ACLNY_MASSCNTR) Sender: ICM_QL - Checksumme
-D15544	Botschaftsfehler (Querbeschleunigung Schwerpunkt, ID: ACLNY_MASSCNTR) Sender: ICM_QL - Alive
-D15548	Signalfehler (Querbeschleunigung Schwerpunkt, ID: ACLNY_MASSCNTR) Sender: ICM_QL - Ungultig
-D15549	Signalfehler (Querbeschleunigung Schwerpunkt, ID: ACLNY_MASSCNTR) Sender: ICM_QL - Undefiniert
-D15724	Botschaftsfehler (Daten Navigation, ID: DT_NAVI) Sender: ICM_QL - Timeout
-D15728	Signalfehler (Daten Navigation, ID: DT_NAVI) Sender: ICM_QL - Ungultig
-D15729	Signalfehler (Daten Navigation, ID: DT_NAVI) Sender: ICM_QL - Undefiniert
-D159CE	Botschaftsfehler (Konditionierung Bremsassistent Frontraumuberwachung, ID: COND_BRAS_HDWOBS) Sender: ICM_QL - Timeout
-D159CF	Botschaftsfehler (Konditionierung Bremsassistent Frontraumuberwachung, ID: COND_BRAS_HDWOBS) Sender: ICM_QL - Checksumme
-D159D0	Botschaftsfehler (Konditionierung Bremsassistent Frontraumuberwachung, ID: COND_BRAS_HDWOBS) Sender: ICM_QL - Alive
-D159D2	Signalfehler (Konditionierung Bremsassistent Frontraumuberwachung, ID: COND_BRAS_HDWOBS) Sender: ICM_QL - Ungultig
-D159D3	Signalfehler (Konditionierung Bremsassistent Frontraumuberwachung, ID: COND_BRAS_HDWOBS) Sender: ICM_QL - Undefiniert
-D15A3E	Signalfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Qualifier
-D15A3F	Signalfehler (Giergeschwindigkeit Fahrzeug, ID: VYAW_VEH) Sender: ICM_QL - Qualifier
-D15A57	Signalfehler (Langsbeschleunigung Schwerpunkt, ID: ACLNX_MASSCNTR) Sender: ICM_QL - Qualifier
-D15A62	Signalfehler (Querbeschleunigung Schwerpunkt, ID: ACLNY_MASSCNTR) Sender: ICM_QL - Qualifier
-D15B2C	Botschaftsfehler (Langsbeschleunigung Schwerpunkt, ID: ACLNX_MASSCNTR) Sender: ICM_QL - Timeout
-D15B2E	Botschaftsfehler (Langsbeschleunigung Schwerpunkt, ID: ACLNX_MASSCNTR) Sender: ICM_QL - Checksumme
-D15B2F	Botschaftsfehler (Langsbeschleunigung Schwerpunkt, ID: ACLNX_MASSCNTR) Sender: ICM_QL - Alive
-D15B5D	Botschaftsfehler (Status LDM, ID: ST_LDM) Sender: ICM_QL - Timeout
-D15B5E	Botschaftsfehler (Status LDM, ID: ST_LDM) Sender: ICM_QL - Checksumme
-D15B5F	Botschaftsfehler (Status LDM, ID: ST_LDM) Sender: ICM_QL - Alive
-D15B61	Signalfehler (Status LDM, ID: ST_LDM) Sender: ICM_QL - Ungultig
-D15B62	Signalfehler (Status LDM, ID: ST_LDM) Sender: ICM_QL - Undefiniert
-D15C09	Botschaftsfehler (Fahrzeug Dynamik Daten Geschatzt, ID: VEH_DYNMC_DT_ESTI) Sender: ICM_QL - Timeout
-D15C17	Botschaftsfehler (Fahrer Aktion Bremsmoment, ID: DV_ACTN_BRTORQ) Sender: ICM_QL - Timeout
-D15C23	Botschaftsfehler (Fahrer Aktion Bremsmoment, ID: DV_ACTN_BRTORQ) Sender: ICM_QL - Checksumme
-D15C24	Botschaftsfehler (Fahrer Aktion Bremsmoment, ID: DV_ACTN_BRTORQ) Sender: ICM_QL - Alive
-D15C25	Signalfehler (Fahrer Aktion Bremsmoment, ID: DV_ACTN_BRTORQ) Sender: ICM_QL - Ungultig
-D15C26	Signalfehler (Fahrer Aktion Bremsmoment, ID: DV_ACTN_BRTORQ) Sender: ICM_QL - Undefiniert
-D15C27	Signalfehler (Fahrer Aktion Bremsmoment, ID: DV_ACTN_BRTORQ) Sender: ICM_QL - Qualifier
-D15C28	Botschaftsfehler (Fahrer Aktion Fahrpedal, ID: DV_ACTN_ACPD) Sender: ICM_QL - Timeout
-D15C29	Botschaftsfehler (Fahrer Aktion Fahrpedal, ID: DV_ACTN_ACPD) Sender: ICM_QL - Checksumme
-D15C2A	Botschaftsfehler (Fahrer Aktion Fahrpedal, ID: DV_ACTN_ACPD) Sender: ICM_QL - Alive
-D15C2B	Signalfehler (Fahrer Aktion Fahrpedal, ID: DV_ACTN_ACPD) Sender: ICM_QL - Ungultig
-D15C2C	Signalfehler (Fahrer Aktion Fahrpedal, ID: DV_ACTN_ACPD) Sender: ICM_QL - Undefiniert
-D15C2D	Signalfehler (Fahrer Aktion Fahrpedal, ID: DV_ACTN_ACPD) Sender: ICM_QL - Qualifier
-D15C2E	Botschaftsfehler (Fahrer Aktion Lenkrad, ID: DV_ACTN_STW) Sender: ICM_QL - Timeout
-D15C2F	Botschaftsfehler (Fahrer Aktion Lenkrad, ID: DV_ACTN_STW) Sender: ICM_QL - Checksumme
-D15C30	Botschaftsfehler (Fahrer Aktion Lenkrad, ID: DV_ACTN_STW) Sender: ICM_QL - Alive
-D15C31	Signalfehler (Fahrer Aktion Lenkrad, ID: DV_ACTN_STW) Sender: ICM_QL - Ungultig
-D15C32	Signalfehler (Fahrer Aktion Lenkrad, ID: DV_ACTN_STW) Sender: ICM_QL - Undefiniert
-D15C33	Signalfehler (Fahrer Aktion Lenkrad, ID: DV_ACTN_STW) Sender: ICM_QL - Qualifier
-D16503	Signalfehler (Objektdaten KAFAS erweitert***, ID: OBJDT_KAFAS_EXT_*** ) Sender: KAFAS - Ungultig
-D16504	Signalfehler (Objektdaten KAFAS erweitert***, ID: OBJDT_KAFAS_EXT_*** ) Sender: KAFAS Undefiniert
-D16506	Botschaftsfehler (Objektdaten KAFAS***, ID: OBJDT_KAFAS_***) Sender: KAFAS - Timeout
-D16509	Signalfehler (Objektdaten KAFAS***, ID: OBJDT_KAFAS_***) Sender: KAFAS Ungultig
-D1650A	Signalfehler (Objektdaten KAFAS***, ID: OBJDT_KAFAS_***) Sender: KAFAS Undefiniert
-D16512	Botschaftsfehler (Objektdaten KAFAS erweitert***, ID: OBJDT_KAFAS_EXT_*** ) Sender: KAFAS - Timeout
-D16C1C	Signalfehler (Fahrzeug Dynamik Daten Geschatzt, ID: VEH_DYNMC_DT_ESTI) Sender: ICM_QL - Ungultig
-D16C1D	Signalfehler (Fahrzeug Dynamik Daten Geschatzt, ID: VEH_DYNMC_DT_ESTI) Sender: ICM_QL - Undefiniert
-D16C29	Signalfehler (Fahrzeug Dynamik Daten Geschatzt, ID: VEH_DYNMC_DT_ESTI) Sender: ICM_QL - Qualifier
-D16C57	Signalfehler (Fahrzeug Daten SF-CAN 1, ID: VEH_DT_SFCAN_1) Sender: ICM_QL - Ungultig
-D16C6A	Signalfehler (Fahrzeug Daten SF-CAN 1, ID: VEH_DT_SFCAN_1) Sender: ICM_QL - Undefiniert
-D16C6B	Signalfehler (Fahrzeug Daten SF-CAN 1, ID: VEH_DT_SFCAN_1) Sender: ICM_QL - Qualifier
-D16C6C	Signalfehler (Fahrzeug Daten SF-CAN 2, ID: VEH_DT_SFCAN_2) Sender: ICM_QL - Ungultig
-D16C6D	Signalfehler (Fahrzeug Daten SF-CAN 2, ID: VEH_DT_SFCAN_2) Sender: ICM_QL - Undefiniert
-D16C6E	Signalfehler (Fahrzeug Daten SF-CAN 2, ID: VEH_DT_SFCAN_2) Sender: ICM_QL - Qualifier
-D16C6F	Signalfehler (Fahrzeug Dynamik Daten, ID: VEH_DYNMC_DT) Sender: ICM_QL - Ungultig
-D16C70	Signalfehler (Fahrzeug Dynamik Daten, ID: VEH_DYNMC_DT) Sender: ICM_QL - Undefiniert
-D16C71	Signalfehler (Fahrzeug Dynamik Daten, ID: VEH_DYNMC_DT) Sender: ICM_QL - Qualifier
-D16C80	Signalfehler (Status LDM, ID: ST_LDM) Sender: ICM_QL - Qualifier
-D16C87	Signalfehler (Lenkwinkel Vorderachse Effektiv SF-CAN, ID: STEA_FTAX_EFFV_SFCAN) Sender: ICM_QL - Ungultig
-D16C88	Signalfehler (Lenkwinkel Vorderachse Effektiv SF-CAN, ID: STEA_FTAX_EFFV_SFCAN) Sender: ICM_QL - Undefiniert
-D16C89	Signalfehler (Lenkwinkel Vorderachse Effektiv SF-CAN, ID: STEA_FTAX_EFFV_SFCAN) Sender: ICM_QL - Qualifier
-FFFFFF	unbekannter Fehlerort
+022100	Energy saving mode - active --- (transport mode active)
+02FF21	Diagnostic master - dummy application DTC --- (test diagnostic master: insignificant error )
+482100	Control unit internal - Conti - EEPROM error
+482101	Control unit internal - Conti - Roller error
+482102	Control unit internal - Conti - Mirror error
+482103	Control unit internal - Conti - Power module error
+482104	Control unit internal - Conti - RAM/ROM error
+482105	Control unit internal - Conti - Watchdog error
+482106	Control unit internal - Conti - Start-up hardware error
+482107	Control unit internal - Conti - Start-up software error
+482108	Control unit internal - Conti - FLSP/PPAR error
+482109	Control unit internal - Conti - Unknown HW version
+48210A	Control unit internal - Conti - Temperature mirror error
+48210B	Control unit internal - Conti - Internal voltage error
+48210D	Interface KAFAS - note function error in KAFAS
+48211A	Message error (data lane detection***, ID: DT_LNDT_*** ) transmitter: KAFAS - Timeout
+48211B	Signal error (data lane detection ***, ID: DT_LNDT_***) Transmitter: KAFAS - Invalid
+48211C	Message error (status object data KAFAS, ID: ST_OBJDT_KAFAS ) transmitter: KAFAS - Timeout
+48211D	Signal error (status object data KAFAS, ID: ST_OBJDT_KAFAS) Transmitter: KAFAS - Undefined
+48211E	Coding - transaction failed
+48211F	Coding - signature faulty
+482120	Coding - invalid data
+482121	Coding - control unit not coded
+482122	Coding - wrong vehicle
+482123	Flash - erase failed
+482124	Flash - write failed
+482125	Flash - read failed
+482126	Flash - compare failed
+482127	Diagnostic master - queue full
+482128	Diagnostic master - queue cleared
+482129	Non-volatile memory - write failed
+48212A	Non-volatile memory - read failed
+48212B	Non-volatile memory - check failed
+48212C	Non-volatile memory - delete failed
+48212D	Non-volatile memory - write all failed
+48212E	Non-volatile memory - read all failed
+48212F	Non-volatile memory - wrong config ID
+482130	Calibration - not performed
+482131	Function error sensor - temporary radar interference due to irradiation/interference
+482133	Power supply FRR - undervoltage
+482134	Power supply FRR - overvoltage
+482135	Interface ICM - implausible values, FRR
+482136	Function error - sensor - misaligned
+482137	Function error - sensor - blindness
+482138	Function error - sensor - temperature too high
+482139	Function error - sensor - temperature too low
+48213C	Bus error - vehicle undervoltage
+48213D	Bus error - vehicle overvoltage
+D14BFF	Diagnostic master - dummy network DTC --- (test diagnostic master)
+D14C02	Bus error (S/SF-CAN) - Bus Performance
+D14C0A	Bus error (S/SF-CAN) - Bus OFF
+D15408	Message error (vehicle data SF-CAN 1, ID: VEH_DT_SFCAN_1) transmitter: ICM_QL - Timeout
+D15409	Message error (vehicle data SF-CAN 1, ID: VEH_DT_SFCAN_1) transmitter: ICM_QL - checksum
+D1540A	Message error (vehicle data SF-CAN 1, ID: VEH_DT_SFCAN_1) transmitter: ICM_QL - Alive
+D1540B	Message error (vehicle data SF-CAN 2, ID: VEH_DT_SFCAN_2) transmitter: ICM_QL - Timeout
+D1540C	Message error (vehicle data SF-CAN 2, ID: VEH_DT_SFCAN_2) transmitter: ICM_QL - checksum
+D1540D	Message error (vehicle data SF-CAN 2, ID: VEH_DT_SFCAN_2) transmitter: ICM_QL - Alive
+D1540E	Message error (vehicle dynamics data, ID: VEH_DYNMC_DT) transmitter: ICM_QL - Timeout
+D1540F	Message error (vehicle dynamics data, ID: VEH_DYNMC_DT) transmitter: ICM_QL - checksum
+D15410	Message error (vehicle dynamics data, ID: VEH_DYNMC_DT) transmitter: ICM_QL - Alive
+D1541E	Message error (steering angle front axle effective SF-CAN, ID: STEA_FTAX_EFFV_SFCAN) transmitter: ICM_QL - Timeout
+D1541F	Message error (steering angle front axle effective SF-CAN, ID: STEA_FTAX_EFFV_SFCAN) transmitter: ICM_QL - checksum
+D15423	Message error (steering angle front axle effective SF-CAN, ID: STEA_FTAX_EFFV_SFCAN) transmitter: ICM_QL - Alive
+D1544E	Signal error (vehicle identification number, ID: FAHRGESTELLNUMMER) Transmitter: CAS, FEM, ICM-QL - Invalid
+D15482	Message error (vehicle identification number, ID: FAHRGESTELLNUMMER) transmitter: CAS, FEM, ICM-QL - Timeout
+D154B8	Message error (vehicle speed, ID: V_VEH) transmitter: ICM_QL - Timeout
+D154B9	Message error (vehicle speed, ID: V_VEH) transmitter: ICM_QL - checksum
+D154BA	Message error (vehicle speed, ID: V_VEH) transmitter: ICM_QL - Alive
+D154BE	Signal error (vehicle speed, ID: V_VEH) Transmitter: ICM_QL - Invalid
+D154BF	Signal error (vehicle speed, ID: V_VEH) Transmitter: ICM_QL - Undefined
+D154C2	Message error (vehicle yaw rate, ID: VYAW_VEH) transmitter: ICM_QL - Timeout
+D154C3	Message error (vehicle yaw rate, ID: VYAW_VEH) transmitter: ICM_QL - checksum
+D154C4	Message error (vehicle yaw rate, ID: VYAW_VEH) transmitter: ICM_QL - Alive
+D154C8	Signal error (vehicle yaw rate, ID: VYAW_VEH) Transmitter: ICM_QL - Invalid
+D154C9	Signal error (vehicle yaw rate, ID: VYAW_VEH) Transmitter: ICM_QL - Undefined
+D1551C	Signal error (longitudinal acceleration center of gravity, ID: ACLNX_MASSCNTR) Transmitter: ICM_QL - Invalid
+D1551D	Signal error (longitudinal acceleration center of gravity, ID: ACLNX_MASSCNTR) Transmitter: ICM_QL - Undefined
+D15542	Message error (lateral acceleration center of gravity, ID: ACLNY_MASSCNTR) transmitter: ICM_QL - Timeout
+D15543	Message error (lateral acceleration center of gravity, ID: ACLNY_MASSCNTR) transmitter: ICM_QL - checksum
+D15544	Message error (lateral acceleration center of gravity, ID: ACLNY_MASSCNTR) transmitter: ICM_QL - Alive
+D15548	Signal error (lateral acceleration center of gravity, ID: ACLNY_MASSCNTR) Transmitter: ICM_QL - Invalid
+D15549	Signal error (lateral acceleration center of gravity, ID: ACLNY_MASSCNTR) Transmitter: ICM_QL - Undefined
+D15724	Message error (data navigation, ID: DT_NAVI) transmitter: ICM_QL - Timeout
+D15728	Signal error (data navigation, ID: DT_NAVI) Transmitter: ICM_QL - Invalid
+D15729	Signal error (data navigation, ID: DT_NAVI) Transmitter: ICM_QL - Undefined
+D159CE	Message error (conditioning brake assistant front area monitoring, ID: COND_BRAS_HDWOBS) transmitter: ICM_QL - Timeout
+D159CF	Message error (conditioning brake assistant front area monitoring, ID: COND_BRAS_HDWOBS) transmitter: ICM_QL - checksum
+D159D0	Message error (conditioning brake assistant front area monitoring, ID: COND_BRAS_HDWOBS) transmitter: ICM_QL - Alive
+D159D2	Signal error (conditioning brake assistant front area monitoring, ID: COND_BRAS_HDWOBS) Transmitter: ICM_QL - Invalid
+D159D3	Signal error (conditioning brake assistant front area monitoring, ID: COND_BRAS_HDWOBS) Transmitter: ICM_QL - Undefined
+D15A3E	Signal error (vehicle speed, ID: V_VEH) Transmitter: ICM_QL - Qualifier
+D15A3F	Signal error (vehicle yaw rate, ID: VYAW_VEH) Transmitter: ICM_QL - Qualifier
+D15A57	Signal error (longitudinal acceleration center of gravity, ID: ACLNX_MASSCNTR) Transmitter: ICM_QL - Qualifier
+D15A62	Signal error (lateral acceleration center of gravity, ID: ACLNY_MASSCNTR) Transmitter: ICM_QL - Qualifier
+D15B2C	Message error (longitudinal acceleration center of gravity, ID: ACLNX_MASSCNTR) transmitter: ICM_QL - Timeout
+D15B2E	Message error (longitudinal acceleration center of gravity, ID: ACLNX_MASSCNTR) transmitter: ICM_QL - checksum
+D15B2F	Message error (longitudinal acceleration center of gravity, ID: ACLNX_MASSCNTR) transmitter: ICM_QL - Alive
+D15B5D	Message error (status LDM, ID: ST_LDM) transmitter: ICM_QL - Timeout
+D15B5E	Message error (status LDM, ID: ST_LDM) transmitter: ICM_QL - checksum
+D15B5F	Message error (status LDM, ID: ST_LDM) transmitter: ICM_QL - Alive
+D15B61	Signal error (status LDM, ID: ST_LDM) Transmitter: ICM_QL - Invalid
+D15B62	Signal error (status LDM, ID: ST_LDM) Transmitter: ICM_QL - Undefined
+D15C09	Message error (vehicle dynamics data estimated, ID: VEH_DYNMC_DT_ESTI) transmitter: ICM_QL - Timeout
+D15C17	Message error (driver action brake torque, ID: DV_ACTN_BRTORQ) transmitter: ICM_QL - Timeout
+D15C23	Message error (driver action brake torque, ID: DV_ACTN_BRTORQ) transmitter: ICM_QL - checksum
+D15C24	Message error (driver action brake torque, ID: DV_ACTN_BRTORQ) transmitter: ICM_QL - Alive
+D15C25	Signal error (driver action brake torque, ID: DV_ACTN_BRTORQ) Transmitter: ICM_QL - Invalid
+D15C26	Signal error (driver action brake torque, ID: DV_ACTN_BRTORQ) Transmitter: ICM_QL - Undefined
+D15C27	Signal error (driver action brake torque, ID: DV_ACTN_BRTORQ) Transmitter: ICM_QL - Qualifier
+D15C28	Message error (driver action accelerator pedal, ID: DV_ACTN_ACPD) transmitter: ICM_QL - Timeout
+D15C29	Message error (driver action accelerator pedal, ID: DV_ACTN_ACPD) transmitter: ICM_QL - checksum
+D15C2A	Message error (driver action accelerator pedal, ID: DV_ACTN_ACPD) transmitter: ICM_QL - Alive
+D15C2B	Signal error (driver action accelerator pedal, ID: DV_ACTN_ACPD) Transmitter: ICM_QL - Invalid
+D15C2C	Signal error (driver action accelerator pedal, ID: DV_ACTN_ACPD) Transmitter: ICM_QL - Undefined
+D15C2D	Signal error (driver action accelerator pedal, ID: DV_ACTN_ACPD) Transmitter: ICM_QL - Qualifier
+D15C2E	Message error (driver action steering wheel, ID: DV_ACTN_STW) transmitter: ICM_QL - Timeout
+D15C2F	Message error (driver action steering wheel, ID: DV_ACTN_STW) transmitter: ICM_QL - checksum
+D15C30	Message error (driver action steering wheel, ID: DV_ACTN_STW) transmitter: ICM_QL - Alive
+D15C31	Signal error (driver action steering wheel, ID: DV_ACTN_STW) Transmitter: ICM_QL - Invalid
+D15C32	Signal error (driver action steering wheel, ID: DV_ACTN_STW) Transmitter: ICM_QL - Undefined
+D15C33	Signal error (driver action steering wheel, ID: DV_ACTN_STW) Transmitter: ICM_QL - Qualifier
+D16503	Signal error (object data KAFAS extended***, ID: OBJDT_KAFAS_EXT_*** ) Transmitter: KAFAS - Invalid
+D16504	Signal error (object data KAFAS extended***, ID: OBJDT_KAFAS_EXT_*** ) Transmitter: KAFAS Undefined
+D16506	Message error (object data KAFAS***, ID: OBJDT_KAFAS_***) transmitter: KAFAS - Timeout
+D16509	Signal error (object data KAFAS***, ID: OBJDT_KAFAS_***) Transmitter: KAFAS Invalid
+D1650A	Signal error (object data KAFAS***, ID: OBJDT_KAFAS_***) Transmitter: KAFAS Undefined
+D16512	Message error (object data KAFAS extended***, ID: OBJDT_KAFAS_EXT_*** ) transmitter: KAFAS - Timeout
+D16C1C	Signal error (vehicle dynamics data estimated, ID: VEH_DYNMC_DT_ESTI) Transmitter: ICM_QL - Invalid
+D16C1D	Signal error (vehicle dynamics data estimated, ID: VEH_DYNMC_DT_ESTI) Transmitter: ICM_QL - Undefined
+D16C29	Signal error (vehicle dynamics data estimated, ID: VEH_DYNMC_DT_ESTI) Transmitter: ICM_QL - Qualifier
+D16C57	Signal error (vehicle data SF-CAN 1, ID: VEH_DT_SFCAN_1) Transmitter: ICM_QL - Invalid
+D16C6A	Signal error (vehicle data SF-CAN 1, ID: VEH_DT_SFCAN_1) Transmitter: ICM_QL - Undefined
+D16C6B	Signal error (vehicle data SF-CAN 1, ID: VEH_DT_SFCAN_1) Transmitter: ICM_QL - Qualifier
+D16C6C	Signal error (vehicle data SF-CAN 2, ID: VEH_DT_SFCAN_2) Transmitter: ICM_QL - Invalid
+D16C6D	Signal error (vehicle data SF-CAN 2, ID: VEH_DT_SFCAN_2) Transmitter: ICM_QL - Undefined
+D16C6E	Signal error (vehicle data SF-CAN 2, ID: VEH_DT_SFCAN_2) Transmitter: ICM_QL - Qualifier
+D16C6F	Signal error (vehicle dynamics data, ID: VEH_DYNMC_DT) Transmitter: ICM_QL - Invalid
+D16C70	Signal error (vehicle dynamics data, ID: VEH_DYNMC_DT) Transmitter: ICM_QL - Undefined
+D16C71	Signal error (vehicle dynamics data, ID: VEH_DYNMC_DT) Transmitter: ICM_QL - Qualifier
+D16C80	Signal error (status LDM, ID: ST_LDM) Transmitter: ICM_QL - Qualifier
+D16C87	Signal error (steering angle front axle effective SF-CAN, ID: STEA_FTAX_EFFV_SFCAN) Transmitter: ICM_QL - Invalid
+D16C88	Signal error (steering angle front axle effective SF-CAN, ID: STEA_FTAX_EFFV_SFCAN) Transmitter: ICM_QL - Undefined
+D16C89	Signal error (steering angle front axle effective SF-CAN, ID: STEA_FTAX_EFFV_SFCAN) Transmitter: ICM_QL - Qualifier
+FFFFFF	unknown fault location

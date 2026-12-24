@@ -1,22 +1,22 @@
-00656E	Funktionsabbruch durch Unterspannung
-00656F	Funktionsabbruch durch Uberspannung
-006570	Steuergerat fehlerhaft/nicht kodiert
-006571	Speicherfehler RAM/ROM
-006573	Kalibrierung des Steuergerats fehlerhaft/nicht vorhanden
-006574	Lastkreis SERVO_VENTIL_PLUS: Kurzschluss zu Klemme31
-006575	Lastkreis SERVO_VENTIL_MINUS/SERVO_VENTIL_PLUS: Kurzschluss zu Klemme30
-006576	Lastkreis SERVO_VENTIL_MINUS: Kurzschluss zu Klemme31
-006577	Lastkreis SERVO_VENTIL_PLUS/SERVO_VENTIL_MINUS: Openload
-006578	Lastkreis SERVO_VENTIL_PLUS/SERVO_VENTIL_MINUS: Kurzschluss
-006579	Servo-Regler: Strom unplausibel bei Initialisierung
-006580	Servo-Regler: Strom unplausibel im Betrieb
-006581	KL15 WakeUp fehlerhaft
+00656E	Function aborted due to undervoltage
+00656F	Function aborted due to overvoltage
+006570	Control unit faulty/not coded
+006571	Memory error RAM/ROM
+006573	Calibration of control unit faulty/not present
+006574	Load circuit SERVO_VENTIL_PLUS: short circuit to terminal 31
+006575	Load circuit SERVO_VENTIL_MINUS/SERVO_VENTIL_PLUS: short circuit to terminal 30
+006576	Load circuit SERVO_VENTIL_MINUS: short circuit to terminal 31
+006577	Load circuit SERVO_VENTIL_PLUS/SERVO_VENTIL_MINUS: Openload
+006578	Load circuit SERVO_VENTIL_PLUS/SERVO_VENTIL_MINUS: short circuit
+006579	Servo controller: current implausible during initialization
+006580	Servo controller: current implausible during operation
+006581	KL15 wake-up faulty
 00CC87	PT-CAN: Control Module Bus-OFF
-00CC94	Botschaft (Klemmenstatus, 130)
-00CC95	Botschaft (Motordaten, 1D0)
-00CC96	Botschaft (Geschwindigkeit, 1A0)
-00CC97	Botschaft (Lenkradwinkel, C4)
-00CC98	Botschaft (Kilometerstand/Reichweite, 330)
-00CC99	Botschaft (Aussentemperatur/Relativzeit, 310)
-00CC9A	Botschaft (Dampferprogramm, 326)
-00FFFF	unbekannter Fehlerort
+00CC94	Message (terminal status, 130)
+00CC95	Message (engine data, 1D0)
+00CC96	Message (speed, 1A0)
+00CC97	Message (steering wheel angle, C4)
+00CC98	Message (mileage/range, 330)
+00CC99	Message (outside temperature/relative time, 310)
+00CC9A	Message (damper program, 326)
+00FFFF	unknown fault location

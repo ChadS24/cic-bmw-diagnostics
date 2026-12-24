@@ -1,16 +1,16 @@
-00A388	Rot-Signal vom RGB Eingang ausserhalb der Toleranz
-00A389	Gruen-Signal vom RGB Eingang ausserhalb Toleranz oder RGB-Verbindung fehlerhaft
-00A38A	Blau-Signal vom RGB Eingang ausserhalb der Toleranz
-00A38B	Sync-Signal vom RGB Eingang ausserhalb der Toleranz
-00A38C	FBAS-Eingangssignal ausserhalb der Toleranz
-00A392	Rot-Signal vom RGB Ausgang1 ausserhalb der Toleranz
-00A393	Gruen-Signal vom RGB Ausgang1 ausserhalb Toleranz oder RGB-Verbindung fehlerhaft
-00A394	Blau-Signal vom RGB Ausgang1 ausserhalb der Toleranz
-00A395	Rot-Signal vom RGB Ausgang2 ausserhalb der Toleranz
-00A396	Gruen-Signal vom RGB Ausgang2 ausserhalb Toleranz oder RGB-Verbindung fehlerhaft
-00A397	Blau-Signal vom RGB Ausgang2 ausserhalb der Toleranz
-00DBCE	Obwohl Shutdown(Execute) geschickt wurde ging das Licht nicht aus. (Error_Light_Not_Off).
-00DBD0	Ringbruchdiagnose wurde durchgefuehrt (Error_Ring_Diagnose).
-00DBD1	Lange und/oder haeufige Unlocks (Error_Unlock_Long).
-00DBD2	Ein Device hat sich wegen Uebertemperatur abgeschaltet (Error_Temp_Shutdown).
-00FFFF	unbekannter Fehlerort
+00A388	Red signal from RGB input outside tolerance
+00A389	Green signal from RGB input outside tolerance or RGB connection faulty
+00A38A	Blue signal from RGB input outside tolerance
+00A38B	Sync signal from RGB input outside tolerance
+00A38C	CVBS input signal outside tolerance
+00A392	Red signal from RGB output1 outside tolerance
+00A393	Green signal from RGB output 1 outside tolerance or RGB connection faulty
+00A394	Blue signal from RGB output 1 outside tolerance
+00A395	Red signal from RGB output2 outside tolerance
+00A396	Green signal from RGB output 2 outside tolerance or RGB connection faulty
+00A397	Blue signal from RGB output 2 outside tolerance
+00DBCE	Although shutdown(Execute) was sent the light did not go out. (Error_Light_Not_Off).
+00DBD0	Ring break diagnosis was performed (Error_Ring_Diagnose).
+00DBD1	Long and/or frequent unlocks (Error_Unlock_Long).
+00DBD2	A device has switched off due to overtemperature (Error_Temp_Shutdown).
+00FFFF	unknown fault location

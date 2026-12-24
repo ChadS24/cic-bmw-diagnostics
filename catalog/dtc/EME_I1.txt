@@ -1,230 +1,230 @@
-021A00	Energiesparmode aktiv
-02FF1A	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
-21EA00	interner Fehler, Ebene3, ROM-Fehler mc0
-21EA01	interner Fehler, Ebene3, RAM-Fehler mc0
-21EA02	interner Fehler, Ebene3, Stack-Fehler mc0
-21EA06	interner Fehler, FZM: Systemzustand unplausibel
-21EA09	Parksperre, Sensor: Signal 1 Kurzschluss nach Masse
-21EA0A	Parksperre, Sensor: Signal 1 Kurzschluss nach Plus
-21EA0B	Parksperre, Sensor: Signal 2 Kurzschluss nach Masse
-21EA0C	Parksperre, Sensor: Signal 2 Kurzschluss nach Plus
-21EA0D	Parksperre, Sensor: Sensoren inkonsistent
-21EA0E	Parksprerre, HB-Spannung: nicht im zulassigen Bereich
-21EA10	Parksprerre, Aktuator: Maximalstromuberwachung
-21EA11	Parksperre, Aktuator: PS-Position in der zulassigen Zeit nicht erreicht
-21EA12	Parksperre, Aktuator: keine Anderung der PS-Position
-21EA13	Parksperre, Aktuator: angeforderte Position konnte nicht erreicht werden
-21EA14	Parksperre, Init: Keine Daten fur PS offen/geschlossen im NV-Ram vorhanden
-21EA15	Parksperre, EWS: Abgleich nicht erfolgreich
-21EA16	interner Fehler, Ebene3, Doppelablage-Fehler mc0
-21EA17	interner Fehler, Ebene3, Interner ADC-Fehler mc0
-21EA19	interner Fehler, Ebene3, Programablauf-Fehler mc0
-21EA1A	ELUP, Sensor: Unterdrucksensor elektrischer Fehler
-21EA1B	ELUP, Aktuator: keine Gegeninduktion
-21EA1C	ELUP, Aktuator: Kurzschluss nach Plus
-21EA1D	ELUP, Aktuator: Kurzschluss nach Masse
-21EA1E	ELUP, Aktuator: Unterbrechung oder nicht angesteckt
-21EA1F	ELUP, Treiber: Strom zu hoch
-21EA20	ELUP, Treiber: Schaltet nicht durch
-21EA21	ELUP, Treiber: Temperatur zu hoch
-21EA22	ELUP, Sensor: Temperatur Sensor defekt
-21EA23	interner Fehler, Ebene3, Konfigregister-Fehler mc0
-21EA24	interner Fehler, Ebene3, Ebene2Prime-Fehler mc0
-21EA25	interner Fehler, Ebene3, Externer Watchdog-Fehler mc0
-21EA27	Interner Fehler, Montagemodus aktiv
-21EA28	Parksperre, FUSI: Ebene1/Ebene2 Fehler
-21EA29	FUSI, Langsdynamik: Quadrantenplausibilisierung
-21EA60	DCDC, Messwertuberprufung, Fataler Fehler in Messwerterfassung U_LV
-21EA61	DCDC, Messwertuberprufung, Fataler Fehler in Messwerterfassung I_LV
-21EA62	DCDC, Messwertuberprufung, Fehler in Messwerterfassung_Notlauf moglich
-21EA6B	DCDC, ProtectionHandler, Strom auf LV-Seite zu hoch
-21EA6E	DCDC, ProtectionHandler, Spannung auf LV-Seite zu hoch
-21EA71	DCDC, Uberwachung, Spannung auf HV-Seite zu hoch
-21EA72	DCDC, Uberwachung, Spannung auf HV-Seite zu niedrig
-21EA76	DCDC, Uberwachung, Fehler Masseanbindung_Notlauf
-21EA77	Hochvoltsicherheitsmanager, HW AKS aktiv, Anforderer: Crash Klemme 30C
-21EA78	Hochvoltsicherheitsmanager, HW AKS aktiv, Anforderer: CY320 MC0
-21EA79	Hochvoltsicherheitsmanager, HW AKS aktiv, Anforderer: CY320 MC2
-21EA95	interner Fehler, Ebene3, ROM-Fehler mc2
-21EA96	interner Fehler, Ebene3, RAM-Fehler mc2
-21EA97	interner Fehler, Ebene3, Stack-Fehler mc2
-21EA98	interner Fehler, Ebene3, Doppelablage-Fehler mc2
-21EA99	interner Fehler, Ebene3, Interner ADC-Fehler mc2
-21EA9B	interner Fehler, Ebene3, Programablauf-Fehler mc2
-21EA9C	interner Fehler, Ebene3, Konfigregister-Fehler mc2
-21EA9D	interner Fehler, Ebene3, Ebene2Prime-Fehler mc2
-21EA9E	interner Fehler, Ebene3, Externer Watchdog-Fehler mc2
-21EA9F	interner Fehler, FUSI, Abschaltpfadtest-Fehler mc2
-21EAA1	Sensorfehler, Messwerterfassung, Winkelgeber/Drehzahlgeber defekt
-21EAAE	interner Fehler, AEPH, Zwischenkreisspannung oberen Grenzwert uberschritten
-21EAAF	interner Fehler, AEPH, Zwischenkreisspannung unteren Grenzwert unterschritten
-21EAB2	interner Fehler, AEPH, Gatetreiber Zwischenkreisspannung oberen Grenzwert uberschritten
-21EAB3	interner Fehler, AEPH, Gatetreiber Zwischenkreisspannung unteren Grenzwert unterschritten
-21EAB4	interner Fehler, AEPH, Interne 12V-Versorgungsspannung oberen Grenzwert uberschritten
-21EAB5	interner Fehler, AEPH, Interne 12V-Versorgungsspannung unteren Grenzwert unterschritten
-21EAB6	interner Fehler, AEPH, Interne 5V-Spannung vom CY320_MC0 oberen Grenzwert uberschritten
-21EAB7	interner Fehler, AEPH, Interne 5V-Spannung vom CY320_MC0 unteren Grenzwert unterschritten
-21EAB8	interner Fehler, AEPH, Interne 3V3-Spannung vom CY320_MC0 oberen Grenzwert uberschritten
-21EAB9	interner Fehler, AEPH, Interne 3V3-Spannung vom CY320_MC0 unteren Grenzwert unterschritten
-21EABA	interner Fehler, AEPH, Interne 1V5-Spannung vom CY320_MC0 oberen Grenzwert uberschritten
-21EABB	interner Fehler, AEPH, Interne 1V5-Spannung vom CY320_MC0 unteren Grenzwert unterschritten
-21EABC	interner Fehler, AEPH, Interne 5V-Spannung vom CY320_MC2 oberen Grenzwert uberschritten
-21EABD	interner Fehler, AEPH, Interne 5V-Spannung vom CY320_MC2 unteren Grenzwert unterschritten
-21EABE	interner Fehler, AEPH, interne 3V3-Spannung vom CY320_MC2 oberen Grenzwert uberschritten
-21EABF	interner Fehler, AEPH, Interne 3V3-Spannung vom CY320_MC2 unteren Grenzwert unterschritten
-21EAC0	interner Fehler, AEPH, Interne 1V5-Spannung vom CY320_MC2 oberen Grenzwert uberschritten
-21EAC1	interner Fehler, AEPH, Interne 1V5-Spannung vom CY320_MC2 unteren Grenzwert unterschritten
-21EADA	interner Fehler, AEPH, Temperatur auf dem Digitalbord am 320_MC0 oberen Grenzwert uberschritten
-21EADB	interner Fehler, AEPH, Temperatur auf dem Digitalbord am 320_MC0 unteren Grenzwert unterschritten
-21EAE0	interner Fehler, AEPH, Temperatur auf dem Digitalbord am 320_MC2 oberen Grenzwert uberschritten
-21EAE1	interner Fehler, AEPH, Temperatur auf dem Digitalbord am 320_MC2 unteren Grenzwert unterschritten
-21EAE6	interner Fehler, AEPH, Temperatur uber internen Temperatursensor des MC0 oberen Grenzwert uberschritten
-21EAE7	interner Fehler, AEPH, Temperatur uber internen Temperatursensor des MC0 unteren Grenzwert unterschritten
-21EAE8	interner Fehler, AEPH, Temperatur uber internen Temperatursensor des MC2 oberen Grenzwert uberschritten
-21EAE9	interner Fehler, AEPH, Temperatur uber internen Temperatursensor des MC2 unteren Grenzwert unterschritten
-21EAF0	EME, Plausibilisierung der Reglerspannungen
-21EAF1	EME, Hochvoltzwischenkreis: Spannungsgrenze Speicher uberschritten
-21EAF2	EME, Hochvoltzwischenkreis: Spannungsgrenze Speicher unterschritten
-21EAF3	EME, Hochvoltzwischenkreis: Lade-Stromgrenze Speicher uberschritten
-21EAF4	EME, Hochvoltzwischenkreis: Entlade-Stromgrenze Speicher uberschritten
-21EAF5	EME, interner Fehler, Momentenpfad: Abweichung Sollmoment Fehler
-21EAF6	EME, Versorgungsspannung, Wertebereichsverletzung: Unterspannung 12V-Versorgung
-21EAF7	Sensorfehler, Messwerterfassung, Sensor: Messsignal Motortemperatur 1 Kurzschluss zu GND
-21EAF8	Sensorfehler, Messwerterfassung, Sensor: Messsignal Motortemperatur 1 Kurzschluss zu UBAT
-21EAF9	Sensorfehler, Messwerterfassung, Sensor: Messsignal Motortemperatur 2 Kurzschluss zu GND
-21EAFA	Sensorfehler, Messwerterfassung, Sensor: Messsignal Motortemperatur 2 Kurzschluss zu UBAT
-21EAFB	Sensorfehler, Messwerterfassung, Sensor: Sensorsignal Pedalwertgeber 1 Kurzschluss zu GND
-21EAFC	Sensorfehler, Messwerterfassung, Sensor: Sensorsignal Pedalwertgeber 1 Kurzschluss zu UBAT
-21EAFD	Sensorfehler, Messwerterfassung, Sensor: Sensorsignal Pedalwertgeber 2 Kurzschluss zu GND
-21EAFE	Sensorfehler, Messwerterfassung, Sensor: Sensorsignal Pedalwertgeber 2 Kurzschluss zu UBAT
-21EAFF	Sensorfehler, Messwerterfassung, Sensor: Bremsunterdrucksensorsignal Kurzschluss zu GND
-21EB00	Sensorfehler, Messwerterfassung, Sensor: Bremsunterdrucksensorsignal Kurzschluss zu UBAT
-21EB03	DCDC, Hardware, Bauteilschutz, Unplausibler DutyCycle in Tiefsetzsteller 1
-21EB04	DCDC, Hardware, Bauteilschutz, Unplausibler DutyCycle in Tiefsetzsteller 2
-21EB05	DCDC, Hardware, Bauteilschutz, Uberschreitung max. LV-Spannung
-21EB06	DCDC, Hardware, Bauteilschutz, Uberschreitung max. LV-Strom
-21EB07	DCDC, Hardware, Bauteilschutz, Uberschreitung max. Peak-Strom in Tiefsetzsteller Phase 1
-21EB08	DCDC, Hardware, Bauteilschutz, Uberschreitung max. Peak-Strom in Tiefsetzsteller Phase 2
-21EB09	DCDC, Hardware, Bauteilschutz, Uberschreitung max. Grenzspannung am Tiefsetzstellerausgang
-21EB0A	DCDC, Hardware, Bauteilschutz, Uberschreitung max. Peak-Strom im Resonanzkreis
-21EB0B	DCDC, Hardware, Bauteilschutz, Uberschreitung max. Temperatur am Kuhlkorper des Tiefsetzstellers
-21EB0C	DCDC, Hardware, Bauteilschutz, Uberschreitung max. Temperatur am Kuhlkorper des Gegentaktwandlers
-21EB0D	DCDC, Hardware, Bauteilschutz, Uberschreitung max. Temperatur am Kuhlkorper des Gleichrichters
-21EB0E	DCDC, Hardware, Bauteilschutz, Uberschreitung der max. Board-Temperatur
-21EB0F	DCDC, Hardware, Bauteilschutz, Unplausibler Wirkungsgrad
-21EB10	DCDC, Uberwachung, Fehler HW-Regler, Sollwerte werden nicht eingeregelt
-21EB11	DCDC, Hardware, Bauteilschutz, Unplausibles Ubersetzungsverhaltnis GTW
-21EB12	DCDC, Hardware, Bauteilschutz, Thermalmodel, JunctionTemp Schalter TS1
-21EB13	DCDC, Hardware, Bauteilschutz, Thermalmodel, JunctionTemp Schalter TS2
-21EB14	DCDC, Hardware, Bauteilschutz, Thermalmodel, JunctionTemp Diode TS1
-21EB15	DCDC, Hardware, Bauteilschutz, Thermalmodel, JunctionTemp Diode TS2
-21EB16	DCDC, Hardware, Bauteilschutz, Thermalmodel, JunctionTemp Schalter GTW HS1
-21EB17	DCDC, Hardware, Bauteilschutz, Thermalmodel, JunctionTemp Schalter GTW HS2
-21EB18	DCDC, Hardware, Bauteilschutz, Thermalmodel, JunctionTemp Schalter GTW LS1
-21EB19	DCDC, Hardware, Bauteilschutz, Thermalmodel, JunctionTemp Schalter GTW LS2
-21EB1A	DCDC, Hardware, Bauteilschutz, Thermalmodel, JunctionTemp GR1
-21EB1B	DCDC, Hardware, Bauteilschutz, Thermalmodel, JunctionTemp Schalter GR2
-21EB1C	DCDC, Hardware, Bauteilschutz, Unplausibler Resonanzstrom
-21EB2A	EME durch EWS gesperrt
-21EB2B	Interner Fehler, Messwerterfassung, interner Sensor defekt MC0
-21EB2C	Interner Fehler, Messwerterfassung, interner Sensor defekt MC2
-21EB2D	Messwerterfassung, Hardwarekalibrationswerte, eine bzw. mehrere Werte fehlen auf dem MC0
-21EB2E	Messwerterfassung, Hardwarekalibrationswerte, eine bzw. mehrere Werte fehlen auf dem MC2
-21EB2F	DCDC, SPI Kommunikation, DCDC- nach Controller-Board fehlerhaft
-21EB30	DCDC, SPI Kommunikation, Controller- nach DCDC-Board fehlerhaft
-21EB31	SLE, SPI Kommunikation, Lader- nach Controller-Board fehlerhaft
-21EB32	SLE, SPI Kommunikation, Controller- nach Lader-Board fehlerhaft
-21EB33	interner Fehler, FUSI, aktive Entladung-Fehler
-21EB34	Qualfierueberwachung, Signalausfall CAN von eDME
-21EB35	Qualfierueberwachung, Signalausfall CAN von SME
-21EB36	Qualfierueberwachung, Signalausfall Intern
-21EB37	Qualfierueberwachung, Signalausfall Resolver
-21EB38	Parksperre, Strommittelwert Kabel PS-Aktuator zu hoch
-21EB3B	HW-AKS aktiv, Angefordert durch FUSI, BTS oder Hardwareschaltung
-21EB3C	HW-Freilauf aktiv, Angefordert durch FUSI, BTS oder Hardwareschaltung
-21EB3D	interne Fehler, Inkompatibilitat zwischen TriCore/PIC Softwareversionen
-21EB3E	E-Maschine Resolverabgleich nicht durchgefuhrt oder Rotorlagesensor-Offset nicht im Toleranzband.
-21EB40	Interner Fehler, HVIL, KS Ausgang gegen Masse oder KS Eingang gegen B+
-21EB41	Interner Fehler, HVIL, KS Ausgang gegen B+ oder KS Eingang gegen Masse
-21EB42	Interner Fehler, HVIL, Kurzschluss Eingang gegen Ausgang oder Leitung offen
-21EB43	Interner Fehler, HVIL, fehlerhaftes Signal
-21EB44	DCDC, Hardware, Bauteilschutz, GateTreiberVersorgung
-21EB45	Inverter, Temperatur ungultig, nicht kompensierbar
-21EB46	Inverter, Temperatur ungultig, kompensierbar
-21EB47	Inverter, Dauerhafte Ubertemperatur IGBT/Diode
-21EB48	Inverter, Erhohte Temperaturspreizung Platine zu IGBT/Diode
-21EB49	Inverter, Dauerhafte Ubertemperatur NTC
-21EB4A	Inverter, Dauerhafte Ubertemperatur Kuhlmittel
-21EB5C	Interner Fehler, Freilauf Modus aktiv
-21EB5D	Interner Fehler, Freilauf Modus und 6km/h uberschritten
-21EB5E	FUSI, Radblockiererkennung: Anforderung AKS aktiv
-21EB5F	Leistungselektronik Pulswechselrichter, Stromregler verhindert Betrieb
-21EB62	FUSI, Nullmomentenplausibilisierung aktiv
-21EB63	Inverter, Fehlerhafter positiver Id-Strom erkannt
-21EB64	Inverter, DC Uberstrom erkannt
-21EB65	Interner Fehler, Reset auf MC0
-21EB66	Interner Fehler, Reset auf MC2
-21EB67	DCDC, Bauteilschutz, Uberspannung U_LV redundante Messung
-21EB68	DCDC, Bauteilschutz, Uberstrom I_LV redundante Messung
-21EB69	interner Fehler, AEPH, Temperatur auf dem Digitalboard, Boardmitte oberen Grenzwert uberschritten
-21EB6A	interner Fehler, AEPH, Temperatur auf dem Digitalboard, Boardmitte unteren Grenzwert unterschritten
-21EB6B	interner Fehler, HVSM, Zwischenkreisspannung oberen Grenzwert uberschritten
-21EB6C	interner Fehler, HVSM, Zwischenkreisspannung unteren Grenzwert unterschritten
-21EB6D	FUSI, CPLD AKS Anforderung, CPLD FuSi/BTS Sammelfehler
-21EB6E	Funktionssicherheitsmanager, DCDC Gleichrichterabschaltung, Ruckmeldung unplausibel
-21EB6F	Messwerterfassung, Hardwarekalibrationswerte, CRC Fehler MC0
-21EB70	Messwerterfassung, Hardwarekalibrationswerte, CRC Fehler MC2
-21EB71	Hochvoltsicherheitsmanager, HW AKS aktiv, Anforderer: Crash Hardwarepin
-21EB72	Hochvoltsicherheitsmanager, HW AKS aktiv, Anforderer: Crash Airbag SG MRS5
-21EB73	Hochvoltsicherheitsmanager, HW AKS aktiv, Anforderer: Dual Port RAM defekt
-21EB74	Hochvoltsicherheitsmanager, HW AKS aktiv, Anforderer: eDME
-21EB77	DCDC, Unzulassige MC6 Software Version
-21EB78	Inverter, Dauerhafte Ubertemperatur am Gatetrieber
-21EB79	Inverter, Ubertragener Kuhlmittelvolumenstrom unterhalb zulassiger Schwelle
-21EB7A	Resolver, Fehler Plausibilisierung Winkel
-21EE80	EME, Stromplausibilisierung der drei Phasen: Summe der Phasenstrome ausserhalb des erlaubten Bereichs
-21EEC5	Externer Temperatursensor E-Maschine Signal Wertebereichsverletzung : Untere Schwelle
-21EEC6	Externer Temperatursensor E-Maschine Signal Wertebereichsverletzung: Obere Schwelle
-21EF09	Interne EME-Temperatur Leistungselektronik Pulswechselrichter: Obere Temperaturschwelle uberschritten
-21EF10	EME, Stromsensor Phase U: Uberstrom oder Sensor defekt
-21EF18	EME, Stromsemnsor Phase V: Uberstrom oder Sensor defekt
-21EF20	EME, Stromsemnsor Phase W: Uberstrom oder Sensor defekt
-21EF41	EME, E-Maschinenregelung, E-Maschine: Temperatur uber 1. Schwelle
-21EF42	EME, E-Maschinenregelung, E-Maschine: Temperatur uber 2. Schwelle
-21EF43	EME, E-Maschinenregelung, E-Maschine: Uberdrehzahl erkannt
+021A00	Energy saving mode active
+02FF1A	Dummy fault memory entry in component error area for test purposes only
+21EA00	internal error, level 3, ROM error mc0
+21EA01	internal error, level 3, RAM error mc0
+21EA02	internal error, level 3, stack error mc0
+21EA06	internal error, FZM: system state implausible
+21EA09	Parking lock, sensor: signal 1 short circuit to ground
+21EA0A	Parking lock, sensor: signal 1 short circuit to B+
+21EA0B	Parking lock, sensor: signal 2 short circuit to ground
+21EA0C	Parking lock, sensor: signal 2 short circuit to B+
+21EA0D	Parking lock, sensor: sensors inconsistent
+21EA0E	Parking lock, HB voltage: not within permissible range
+21EA10	Parking lock, actuator: maximum current monitoring
+21EA11	Parking lock, actuator: PS position not reached within permissible time
+21EA12	Parking lock, actuator: no change of PS position
+21EA13	Parking lock, actuator: requested position could not be reached
+21EA14	Parking lock, init: no data for PS open/closed present in NV-RAM
+21EA15	Parking lock, EWS: calibration not successful
+21EA16	internal error, level 3, double storage error mc0
+21EA17	internal error, level 3, internal ADC error mc0
+21EA19	internal error, level 3, program flow error mc0
+21EA1A	ELUP, sensor: vacuum sensor electrical error
+21EA1B	ELUP, actuator: no mutual induction
+21EA1C	ELUP, actuator: short circuit to B+
+21EA1D	ELUP, actuator: short circuit to ground
+21EA1E	ELUP, actuator: open circuit or not connected
+21EA1F	ELUP, driver: current too high
+21EA20	ELUP, driver: does not switch through
+21EA21	ELUP, driver: temperature too high
+21EA22	ELUP, sensor: temperature sensor defective
+21EA23	internal error, level 3, configuration register error mc0
+21EA24	internal error, level 3, level 2 prime error mc0
+21EA25	internal error, level 3, external watchdog error mc0
+21EA27	Internal error, assembly mode active
+21EA28	Parking lock, FUSI: level1/level2 error
+21EA29	FUSI, longitudinal dynamics: quadrant plausibility check
+21EA60	DCDC, measured value check, fatal error in measured value acquisition U_LV
+21EA61	DCDC, measured value check, fatal error in measured value acquisition I_LV
+21EA62	DCDC, measured value check, error in Messwerterfassung_Notlauf possible
+21EA6B	DCDC, ProtectionHandler, current on LV side too high
+21EA6E	DCDC, ProtectionHandler, voltage on LV side too high
+21EA71	DCDC, monitoring, voltage on HV side too high
+21EA72	DCDC, monitoring, voltage on HV side too low
+21EA76	DCDC, monitoring, error Masseanbindung_Notlauf
+21EA77	High-voltage safety manager, HW AKS active, requester: crash terminal 30C
+21EA78	High-voltage safety manager, HW AKS active, requester: CY320 MC0
+21EA79	High-voltage safety manager, HW AKS active, requester: CY320 MC2
+21EA95	internal error, level 3, ROM error mc2
+21EA96	internal error, level 3, RAM error mc2
+21EA97	internal error, level 3, stack error mc2
+21EA98	internal error, level 3, double storage error mc2
+21EA99	internal error, level 3, internal ADC error mc2
+21EA9B	internal error, level 3, program flow error mc2
+21EA9C	internal error, level 3, configuration register error mc2
+21EA9D	internal error, level 3, level 2 prime error mc2
+21EA9E	internal error, level 3, external watchdog error mc2
+21EA9F	internal error, FUSI, shutdown path test error mc2
+21EAA1	Sensor error, measured value acquisition, angle sensor/speed sensor defective
+21EAAE	internal error, AEPH, DC link voltage upper limit exceeded
+21EAAF	internal error, AEPH, DC link voltage below lower limit
+21EAB2	internal error, AEPH, gate driver DC link voltage upper limit exceeded
+21EAB3	internal error, AEPH, gate driver DC link voltage below lower limit
+21EAB4	internal error, AEPH, internal 12V supply voltage upper limit exceeded
+21EAB5	internal error, AEPH, internal 12V supply voltage below lower limit
+21EAB6	internal error, AEPH, internal 5V voltage of CY320_MC0 upper limit exceeded
+21EAB7	internal error, AEPH, internal 5V voltage of CY320_MC0 below lower limit
+21EAB8	internal error, AEPH, internal 3V3 voltage of CY320_MC0 upper limit exceeded
+21EAB9	internal error, AEPH, internal 3V3 voltage of CY320_MC0 below lower limit
+21EABA	internal error, AEPH, internal 1V5 voltage of CY320_MC0 upper limit exceeded
+21EABB	internal error, AEPH, internal 1V5 voltage of CY320_MC0 below lower limit
+21EABC	internal error, AEPH, internal 5V voltage of CY320_MC2 upper limit exceeded
+21EABD	internal error, AEPH, internal 5V voltage of CY320_MC2 below lower limit
+21EABE	internal error, AEPH, internal 3V3 voltage of CY320_MC2 upper limit exceeded
+21EABF	internal error, AEPH, internal 3V3 voltage of CY320_MC2 below lower limit
+21EAC0	internal error, AEPH, internal 1V5 voltage of CY320_MC2 upper limit exceeded
+21EAC1	internal error, AEPH, internal 1V5 voltage of CY320_MC2 below lower limit
+21EADA	internal error, AEPH, temperature on the digital board at 320_MC0 upper limit exceeded
+21EADB	internal error, AEPH, temperature on the digital board at 320_MC0 below lower limit
+21EAE0	internal error, AEPH, temperature on the digital board at 320_MC2 upper limit exceeded
+21EAE1	internal error, AEPH, temperature on the digital board at 320_MC2 below lower limit
+21EAE6	internal error, AEPH, temperature via internal temperature sensor of MC0 upper limit exceeded
+21EAE7	internal error, AEPH, temperature via internal temperature sensor of MC0 below lower limit
+21EAE8	internal error, AEPH, temperature via internal temperature sensor of MC2 upper limit exceeded
+21EAE9	internal error, AEPH, temperature via internal temperature sensor of MC2 below lower limit
+21EAF0	EME, plausibility check of controller voltages
+21EAF1	EME, high-voltage DC link: voltage limit of storage unit exceeded
+21EAF2	EME, high-voltage DC link: below voltage limit of storage unit
+21EAF3	EME, high-voltage DC link: charge current limit of storage unit exceeded
+21EAF4	EME, high-voltage DC link: discharge current limit of storage unit exceeded
+21EAF5	EME, internal error, torque path: deviation setpoint torque error
+21EAF6	EME, supply voltage, value range violation: undervoltage 12V supply
+21EAF7	Sensor error, measured value acquisition, sensor: measuring signal motor temperature 1 short circuit to GND
+21EAF8	Sensor error, measured value acquisition, sensor: measuring signal motor temperature 1 short circuit to UBAT
+21EAF9	Sensor error, measured value acquisition, sensor: measuring signal motor temperature 2 short circuit to GND
+21EAFA	Sensor error, measured value acquisition, sensor: measuring signal motor temperature 2 short circuit to UBAT
+21EAFB	Sensor error, measured value acquisition, sensor: sensor signal pedal position sensor 1 short circuit to GND
+21EAFC	Sensor error, measured value acquisition, sensor: sensor signal pedal position sensor 1 short circuit to UBAT
+21EAFD	Sensor error, measured value acquisition, sensor: sensor signal pedal position sensor 2 short circuit to GND
+21EAFE	Sensor error, measured value acquisition, sensor: sensor signal pedal position sensor 2 short circuit to UBAT
+21EAFF	Sensor error, measured value acquisition, sensor: brake vacuum sensor signal short circuit to GND
+21EB00	Sensor error, measured value acquisition, sensor: brake vacuum sensor signal short circuit to UBAT
+21EB03	DCDC, hardware, component protection, implausible duty cycle in buck converter 1
+21EB04	DCDC, hardware, component protection, implausible duty cycle in buck converter 2
+21EB05	DCDC, hardware, component protection, max. LV voltage exceeded
+21EB06	DCDC, hardware, component protection, max. LV current exceeded
+21EB07	DCDC, hardware, component protection, max. peak current in buck converter phase 1 exceeded
+21EB08	DCDC, hardware, component protection, max. peak current in buck converter phase 2 exceeded
+21EB09	DCDC, hardware, component protection, max. limit voltage at buck converter output exceeded
+21EB0A	DCDC, hardware, component protection, max. peak current in resonant circuit exceeded
+21EB0B	DCDC, hardware, component protection, max. temperature at heat sink of buck converter exceeded
+21EB0C	DCDC, hardware, component protection, max. temperature at heat sink of push-pull converter exceeded
+21EB0D	DCDC, hardware, component protection, max. temperature at heat sink of rectifier exceeded
+21EB0E	DCDC, hardware, component protection, max. board temperature exceeded
+21EB0F	DCDC, hardware, component protection, implausible efficiency
+21EB10	DCDC, monitoring, HW controller error, setpoints not being regulated
+21EB11	DCDC, hardware, component protection, implausible transformation ratio GTW
+21EB12	DCDC, hardware, component protection, thermal model, junction temp switch TS1
+21EB13	DCDC, hardware, component protection, thermal model, junction temp switch TS2
+21EB14	DCDC, hardware, component protection, thermal model, junction temp diode TS1
+21EB15	DCDC, hardware, component protection, thermal model, junction temp diode TS2
+21EB16	DCDC, hardware, component protection, thermal model, junction temp switch GTW HS1
+21EB17	DCDC, hardware, component protection, thermal model, junction temp switch GTW HS2
+21EB18	DCDC, hardware, component protection, thermal model, junction temp switch GTW LS1
+21EB19	DCDC, hardware, component protection, thermal model, junction temp switch GTW LS2
+21EB1A	DCDC, hardware, component protection, thermal model, junction temp GR1
+21EB1B	DCDC, hardware, component protection, thermal model, junction temp switch GR2
+21EB1C	DCDC, hardware, component protection, implausible resonant current
+21EB2A	EME locked by EWS
+21EB2B	Internal error, measured value acquisition, internal sensor defective MC0
+21EB2C	Internal error, measured value acquisition, internal sensor defective MC2
+21EB2D	Measured value acquisition, hardware calibration values, one or more values missing on MC0
+21EB2E	Measured value acquisition, hardware calibration values, one or more values missing on MC2
+21EB2F	DCDC, SPI communication, DCDC to controller board faulty
+21EB30	DCDC, SPI communication, controller to DCDC board faulty
+21EB31	SLE, SPI communication, charger to controller board faulty
+21EB32	SLE, SPI communication, controller to charger board faulty
+21EB33	internal error, FUSI, active discharge error
+21EB34	Qualifier monitoring, signal failure CAN from eDME
+21EB35	Qualifier monitoring, signal failure CAN from SME
+21EB36	Qualifier monitoring, signal failure internal
+21EB37	Qualifier monitoring, signal failure resolver
+21EB38	Parking lock, mean current cable PS actuator too high
+21EB3B	HW AKS active, requested by FUSI, BTS or hardware circuit
+21EB3C	HW freewheeling active, requested by FUSI, BTS or hardware circuit
+21EB3D	internal error, incompatibility between TriCore/PIC software versions
+21EB3E	Electric machine resolver calibration not performed or rotor position sensor offset not within tolerance band.
+21EB40	Internal error, HVIL, SC output to ground or SC input to B+
+21EB41	Internal error, HVIL, SC output to B+ or SC input to ground
+21EB42	Internal error, HVIL, short circuit input to output or line open
+21EB43	Internal error, HVIL, faulty signal
+21EB44	DCDC, hardware, component protection, gate driver supply
+21EB45	Inverter, temperature invalid, not compensable
+21EB46	Inverter, temperature invalid, compensable
+21EB47	Inverter, permanent overtemperature IGBT/diode
+21EB48	Inverter, increased temperature spread circuit board to IGBT/diode
+21EB49	Inverter, permanent overtemperature NTC
+21EB4A	Inverter, permanent overtemperature coolant
+21EB5C	Internal error, freewheel mode active
+21EB5D	Internal error, freewheel mode and 6km/h exceeded
+21EB5E	FUSI, wheel lock detection: AKS request active
+21EB5F	Power electronics pulse-controlled inverter, current controller prevents operation
+21EB62	FUSI, zero torque plausibility check active
+21EB63	Inverter, faulty positive Id current detected
+21EB64	Inverter, DC overcurrent detected
+21EB65	Internal error, reset on MC0
+21EB66	Internal error, reset on MC2
+21EB67	DCDC, component protection, overvoltage U_LV redundant measurement
+21EB68	DCDC, component protection, overcurrent I_LV redundant measurement
+21EB69	internal error, AEPH, temperature on the digital board, board center upper limit exceeded
+21EB6A	internal error, AEPH, temperature on the digital board, board center below lower limit
+21EB6B	internal error, HVSM, DC link voltage upper limit exceeded
+21EB6C	internal error, HVSM, DC link voltage below lower limit
+21EB6D	FUSI, CPLD AKS request, CPLD FuSi/BTS group error
+21EB6E	Functional safety manager, DCDC rectifier shutdown, feedback implausible
+21EB6F	Measured value acquisition, hardware calibration values, CRC error MC0
+21EB70	Measured value acquisition, hardware calibration values, CRC error MC2
+21EB71	High-voltage safety manager, HW AKS active, requester: crash hardware pin
+21EB72	High-voltage safety manager, HW AKS active, requester: crash airbag control unit MRS5
+21EB73	High-voltage safety manager, HW AKS active, requester: dual port RAM defective
+21EB74	High-voltage safety manager, HW AKS active, requester: eDME
+21EB77	DCDC, impermissible MC6 software version
+21EB78	Inverter, permanent overtemperature at gate driver
+21EB79	Inverter, transmitted coolant volume flow below permissible threshold
+21EB7A	Resolver, angle plausibility check error
+21EE80	EME, current plausibility check of the three phases: sum of phase currents outside the permitted range
+21EEC5	External temperature sensor electric machine signal range violation : lower threshold
+21EEC6	External temperature sensor electric machine signal range violation: upper threshold
+21EF09	Internal EME temperature power electronics pulse-controlled inverter: upper temperature threshold exceeded
+21EF10	EME, current sensor phase U: overcurrent or sensor defective
+21EF18	EME, current sensor phase V: overcurrent or sensor defective
+21EF20	EME, current sensor phase W: overcurrent or sensor defective
+21EF41	EME, electric machine control, electric machine: temperature above 1st threshold
+21EF42	EME, electric machine control, electric machine: temperature above 2nd threshold
+21EF43	EME, electric machine control, electric machine: overspeed detected
 CF8486	A-CAN Control Module Bus OFF
-CF8BFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
-CF9402	A-CAN, Botschaft ausgefallenl DEGR_MOT_TRCT
-CF9403	A-CAN, Botschaft ausgefallenl ENERG_COSP_ERR_ST_KLE
-CF9404	A-CAN, Botschaft ausgefallen KLEMMEN
-CF9405	A-CAN, Botschaft ausgefallen LIM_CHG_DCHG_HVSTO
-CF9406	A-CAN, Botschaft ausgefallen LIM_KLE
-CF9407	A-CAN, Botschaft ausgefallen ST_CHG_HVSTO_3
-CF940D	A-CAN, Botschaft ausgefallen SPEC_CHGE
-CF940E	A-CAN, Botschaft ausgefallen SPEC_DCDC_CNV
-CF940F	A-CAN, Botschaft ausgefallen SPEC_ELUP
-CF9410	A-CAN, Botschaft ausgefallen SPEC_MOM_PRET
-CF9411	A-CAN, Botschaft ausgefallen SPEC_MOT_TRCT
-CF9412	A-CAN, Botschaft ausgefallen SPEC_PLK
-CF9413	A-CAN, Botschaft ausgefallen ST_HYB_2
-CF9414	A-CAN, Botschaft ausgefallen STAT_HVSTO_2
-CF9415	A-CAN, Botschaft ausgefallen AVL_DT_KLE
-CF9416	A-CAN, Botschaft ausgefallen AVL_DT_KLE_LT
-CF9417	A-CAN, CRC Fehler SPEC_ELUP
-CF9418	A-CAN, Alive-Counter Fehler SPEC_ELUP
-CF9419	A-CAN, CRC Fehler, SPEC_MOT_TRCT
-CF941A	A-CAN, Alive-Counter Fehler SPEC-MOT_TRCT
-CF941B	A-CAN, CRC Fehler SPEC_PLK
-CF941C	A-CAN, Alive-Counter Fehler SPEC_PLK
-CF941D	A-CAN, CAN_Signal ungultig RQ_ELUP, Botschaft ELUP_SPEC
-CF941E	A-CAN, Botschaft ausgefallen AVL_RPM_WHL_UPRT
-CF941F	A-CAN, Botschaft ausgefallen CTR_CRASH_SWO_EKP
-CF9420	A-CAN, Botschaft ausgefallen FZZSTD
-CF9421	A-CAN, Botschaft ausgefallen KILOMETERSTAND
-CF9422	A-CAN, Botschaft ausgefallen RELATIVZEIT
-CF9423	A-CAN, Botschaft ausgefallen V_VEH
-CF9424	A-CAN, CRC Fehler V_VEH
-CF9425	A-CAN, Alive-Counter Fehler V_VEH
-CF9426	A-CAN, Botschaft ausgefallen FAHRGESTELLNUMMER
-CF9427	A-CAN, Botschaft ausgefallen DT_SME_S1
-FFFFFF	unbekannter Fehlerort
+CF8BFF	Dummy fault memory entry in network error area for test purposes only
+CF9402	A-CAN, message failed DEGR_MOT_TRCT
+CF9403	A-CAN, message failed ENERG_COSP_ERR_ST_KLE
+CF9404	A-CAN, message failed KLEMMEN
+CF9405	A-CAN, message failed LIM_CHG_DCHG_HVSTO
+CF9406	A-CAN, message failed LIM_KLE
+CF9407	A-CAN, message failed ST_CHG_HVSTO_3
+CF940D	A-CAN, message failed SPEC_CHGE
+CF940E	A-CAN, message failed SPEC_DCDC_CNV
+CF940F	A-CAN, message failed SPEC_ELUP
+CF9410	A-CAN, message failed SPEC_MOM_PRET
+CF9411	A-CAN, message failed SPEC_MOT_TRCT
+CF9412	A-CAN, message failed SPEC_PLK
+CF9413	A-CAN, message failed ST_HYB_2
+CF9414	A-CAN, message failed STAT_HVSTO_2
+CF9415	A-CAN, message failed AVL_DT_KLE
+CF9416	A-CAN, message failed AVL_DT_KLE_LT
+CF9417	A-CAN, CRC error SPEC_ELUP
+CF9418	A-CAN, alive counter error SPEC_ELUP
+CF9419	A-CAN, CRC error, SPEC_MOT_TRCT
+CF941A	A-CAN, alive counter error SPEC-MOT_TRCT
+CF941B	A-CAN, CRC error SPEC_PLK
+CF941C	A-CAN, alive counter error SPEC_PLK
+CF941D	A-CAN, CAN_Signal invalid RQ_ELUP, message ELUP_SPEC
+CF941E	A-CAN, message failed AVL_RPM_WHL_UPRT
+CF941F	A-CAN, message failed CTR_CRASH_SWO_EKP
+CF9420	A-CAN, message failed FZZSTD
+CF9421	A-CAN, message failed KILOMETERSTAND
+CF9422	A-CAN, message failed RELATIVZEIT
+CF9423	A-CAN, message failed V_VEH
+CF9424	A-CAN, CRC error V_VEH
+CF9425	A-CAN, alive counter error V_VEH
+CF9426	A-CAN, message failed FAHRGESTELLNUMMER
+CF9427	A-CAN, message failed DT_SME_S1
+FFFFFF	unknown fault location

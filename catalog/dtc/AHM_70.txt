@@ -18,7 +18,7 @@
 009DF9	AHM hardware signal flashing: open circuit or short circuit to ground
 009DFA	AHM terminal 30f_b: No power supply / interruption
 009DFB	AHM terminal 30f_a: No power supply / interruption
-009DFC	AHM hardware signal stoplight: line fault with contact to on-board voltage
+009DFC	AHM hardware signal brake light: line fault with contact to on-board voltage
 009DFD	AHV Interface: Line fault with contact to on-board voltage
 009DFE	AHM hardware signal flashing: line fault with contact to on-board voltage
 009DFF	AHM brake light: overload or short-circuit to ground
@@ -34,34 +34,34 @@
 00AAA9	AHM Reversing Light: broken lamp or open circuit
 00AAAA	AHM terminal 30f_a: under voltage <10.5 volts
 00AAAB	AHM terminal 30f_b: under voltage <10.5 volts
-00AAAC	AHM terminal 30f_a: Surge> 15.5 volts
-00AAAD	AHM terminal 30f_b: Surge> 15.5 volts
+00AAAC	AHM terminal 30f_a: overvoltage > 15.5 volts
+00AAAD	AHM terminal 30f_b: overvoltage > 15.5 volts
 00AAAE	AHM bottom: shutdown due to undervoltage
 00AAAF	Coding_Event_Not_Coded
 00AAB0	AHV: Internal Control unit error
 00AAB1	AHV: Undervoltage detected
 00AAB2	AHV: Overvoltage detected
-00AAB3	AHV-Hall sensor short circuit or interruption to minus
+00AAB3	AHV-Hall sensor short circuit or interruption to ground
 00AAB4	AHV Hall sensor short circuit to positive
 00AAB5	AHV Engine: defect or mechanical failure
 00AAB6	AHV Engine: line break
-00AAB7	AHV Engine: Short-circuit to negative
+00AAB7	AHV Engine: Short-circuit to ground
 00AAB8	AHV Engine: Short circuit to positive
-00AAB9	AHV Engine: overcurrent shutdown
+00AAB9	AHV motor: overcurrent shutdown
 00AABA	AHV Engine: Offset reached current limit
 00AABB	AHV: retightening failed
-00AABC	AHV: Loosen failed
+00AABC	AHV: Release failed
 00AABD	AHV: Not initialized
 00AABE	Microswitch socket: Line break or short circuit
 00AABF	AHV: CRC_Berechnung failed
 00AAC0	AHV: v> 0 km / h with diagnostic control AHV engine
-00AAC1	AHV button: defect or line fault with short circuit to negative
+00AAC1	AHV button: defect or line fault with short circuit to ground
 00AAC2	AHV-end sensor 1: Line break
 00AAC3	AHV-end sensor 1: Short circuit to positive
-00AAC4	AHV-end sensor 1: Short circuit to minus
+00AAC4	AHV-end sensor 1: Short circuit to ground
 00AAC5	AHV-end sensor 2: Line break
 00AAC6	AHV-end sensor 2 Short circuit to positive
-00AAC7	AHV-end sensor 2: Short circuit to minus
+00AAC7	AHV-end sensor 2: Short circuit to ground
 00AAC8	AHM has passed invalid CAN signal: Status_Klemme_15
 00AAC9	AHM has passed invalid CAN signal: Status_Klemme_50
 00AACA	AHM has passed invalid CAN signal: Status_Kontakt_Heckklappe

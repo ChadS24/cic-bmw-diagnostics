@@ -9,28 +9,28 @@
 00271C	CDKLSH - Oxygen sensor after cat.
 00271D	CDKHSV - Oxygen sensor heater before cat.
 00271E	CDKHSH - Oxygen sensor heater after cat.
-00271F	CDKLATP - Lambda sensor periode duration ageing
+00271F	CDKLATP - Lambda sensor period duration ageing
 002720	CDKLATV - Lambda sensor ageing TV
 002721	CDKLASH - Lambda sensor ageing after cat
 002722	CDKLSV2 - Oxygen sensor2 before cat.
 002723	CDKHSVE2 - Output heater oxygen sensor before catalyst bank2
 002724	CDKLSH2 - Oxygen sensor2 after cat.
-002725	CDKLATP2 - Lambda sensor periode duration ageing bank2
+002725	CDKLATP2 - Lambda sensor period duration ageing bank2
 002726	CDKLATV2 - Lambda sensor ageing TV bank2
 002727	CDKLASH2 - Lambda sensor ageing after cat bank2
-002728	CDKFRAO - LR-Adaption multipl. area2
-002729	CDKFRAO2 - LR-Adaption multipl. area2 (bank2)
-00272A	CDKFRAU - LR-Adaption multipl. area1
-00272B	CDKFRAU2 - LR-Adaption multipl. area1 (bank1)
-00272C	CDKRKAT - LR-Adaption add. per time
+002728	CDKFRAO - LR adaptation multipl. area2
+002729	CDKFRAO2 - LR adaptation multipl. area2 (bank2)
+00272A	CDKFRAU - LR adaptation multipl. area1
+00272B	CDKFRAU2 - LR adaptation multipl. area1 (bank1)
+00272C	CDKRKAT - LR adaptation add. per time
 00272D	CDKRKAT2 - LR-Adaption add. per time (Bank2)
-00272E	CDKRKAZ - LR-Adaption add. per ignition
+00272E	CDKRKAZ - LR adaptation add. per ignition
 00272F	CDKRKAZ2 - LR-Adaption add. per ignition bank2
 002731	CDKENWS - Camshaft control inlet
 002732	CDKENWS2 - NW-Control of inlet Bank2
 002737	CDKWFS - EWS3.3 Manipulation protection
 002738	CDKKAT - Catalytic-converter conversion
-002739	CDKKATSP - Cat-konversion LSU
+002739	CDKKATSP - Cat conversion LSU
 00273A	CDKKATSP2 - Catalytic-converter conversion LSU bank2
 00273D	CDKKAT2 - Catalytic-converter conversion (bank2)
 002742	CDKMD00 - Misfire detection cyl.1
@@ -54,7 +54,7 @@
 002761	CDKSLS2 - Secondary air system bank2
 002762	CDKSLV - Secondary air valve
 002763	CDKSLV2 - Secondary air valve bank2
-002764	CDKSLPE - Control stagerelais secondary air pump
+002764	CDKSLPE - Control stage relay secondary air pump
 002765	CDKSLVE - Control air system valve
 002769	CDKDVEFO - Spring test DK-controller open spring
 00276B	CDKSLVE2 - Control secondary air valve bank2
@@ -66,22 +66,22 @@
 002776	CDKMFL - interface MFL
 002777	CDKUFSKA - Monitoring controller function
 002778	CDKKUPPL - Switch clutch
-002779	CDKURRAM - SG self-test RAM
+002779	CDKURRAM - Control unit self-test RAM
 00277A	CDKBREMS - Switch brakes
-00277B	CDKURROM - SG self-test ROM
-00277C	CDKURRST - SG self-test Reset
+00277B	CDKURROM - Control unit self-test ROM
+00277C	CDKURRST - Control unit self-test reset
 00277D	CDKUB - Battery Voltage
 00277E	CDKMDB - Moment restrictor level 1
 00277F	CDKN - Crankshaft sensor
-002780	CDKBM - Ref. marking generator
+002780	CDKBM - Ref. mark sensor
 002781	CDKPH - Camshaft sensor inlet
 002782	CDKPH2 - Camshaft sensor outlet
 002783	CDKLM - Hot film air mass meter
-002785	CDKDK - DK-Potentiometer
+002785	CDKDK - DK potentiometer
 002786	CDKDK1P - Throttle-valve potentiometer 1
 002787	CDKDK2P - Throttle-valve potentiometer 2
 002788	CDKVFZ - Vehicle speed
-002789	CDKSWE - Bad way detection
+002789	CDKSWE - Rough road detection
 00278A	CDKTUM - Ambient temperature
 00278B	CDKTM - Engine temperature
 00278C	CDKTA - Intake air temperature
@@ -149,7 +149,7 @@
 0027E8	CDKKRTP - Knock regulation Test impulse
 0027E9	CDKKRNT2 - Knock sensor zero test bank2
 0027EA	CDKCHDEV - CAN-Timeout HDEV
-0027EB	CDKCTXU - CAN-Timeout TXU
+0027EB	CDKCTXU - CAN timeout TXU
 0027EC	CDKCGE - CAN EGS signal failure
 0027ED	CDKCAS - CAN ASC/DSC signal failure
 0027EE	CDKCINS - CAN Instrument cluster signal failure
@@ -217,7 +217,7 @@
 002856	CDKDVUSE - VVT-Supply volatge for the sensor
 002857	CDKDVUSE2 - VVT-Supply volatge for the sensor (bank2)
 002858	CDKDVLRN - VVT-Teaching function at stop
-002859	CDKDVLRN2 - VVT-Teaching function at stop (bank2)
+002859	CDKDVLRN2 - VVT-Learning function at stop (bank2)
 00285A	CDKDVSTE - VVT-Actuator monitoring
 00285B	CDKDVSTE2 - VVT-Actuator monitoring (Bank2)
 00285C	CDKDVCAN - VVT-CAN-communication
@@ -233,7 +233,7 @@
 002866	CDKDVAN - VVT-stops leaning necessary
 002867	CDKDVOVL - VVT-system overload
 002868	CDKDVOVL2 - VVT-system overload bank2
-00287C	CDKDSS - Pressure sensor suction tube
+00287C	CDKDSS - Pressure sensor intake manifold
 002880	CDKAGRS - AGR system
 002889	CDKNVRMON - plausibility monitoring of the RAM backup
 0028C8	CDKFRST - LR-Deviation
@@ -247,7 +247,7 @@
 0028D8	CDKNVRBUR - board-net switched off, error memory deleted
 0028DB	CDKMINHUB - multip. min lift adaption stop
 0028DC	CDKDGENB2 - Generator 2 Communication
-002908	CDKCDSC - CAN Timeout DSG SG
+002908	CDKCDSC - CAN timeout DSG control unit
 002909	CDKCEGS - CAN Timeout Gear Box ECU
 00290A	CDKAFS - Active Front Steering Moment
 00292B	CDKLSUIA - LSU adjustment line bank1
@@ -262,7 +262,7 @@
 00299C	CDKDIBS2 - IBS BSD error #2
 00299D	CDKDIBS3 - IBS BSD error #3
 0029A8	CDKPMBN - Powermanagement network error
-0029A9	CDKPMBATT - Powermanagement
+0029A9	CDKPMBATT - Power management
 0029AE	CDKTESG - Tank ventilation system rude leakage
 00CD87	CDKCANA - PT - CAN bus off
 00CD8B	CDKCANB - Local CAN Bus Off
