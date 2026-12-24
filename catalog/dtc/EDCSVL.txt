@@ -1,16 +1,16 @@
-00633C	Interner Fehler Steuergeraet
-00633D	Fehler Daempfer
-00633E	Steuergeraet nicht Codiert oder unplausible Daten
-00633F	Daempfer auf falscher Seite verbaut
+00633C	Internal error control unit
+00633D	Error damper
+00633E	Control unit not coded or implausible data
+00633F	Damper installed on wrong side
 00F244	FlexRay Bus Error (Transceiver)
-00F247	FlexRay Synchronisation (Controller)
-00F254	FlexRay Botschaft (Vorgabe Daempfer Strom VDM)
-00F255	FlexRay Botschaft (Vorgabe Daempfkraft VDM)
-00F256	FlexRay Botschaft (Hoehenstand)
-00F257	FlexRay Botschaft (Dombeschleunigung)
-00F258	FlexRay Botschaft (Aussentemperatur/ Relativzeit)
-00F259	FlexRay Botschaft (Geschwindigkeit FlexRay)
-00F25A	FlexRay Botschaft (Motordaten FlexRay)
-00F25B	FlexRay Botschaft (Netzwerkmanagement)
-00F25C	FlexRay Botschaft (Klemmenstatus)
-00FFFF	unbekannter Fehlerort
+00F247	FlexRay synchronization (controller)
+00F254	FlexRay message (specification damper current VDM)
+00F255	FlexRay message (specification damping force VDM)
+00F256	FlexRay message (ride height)
+00F257	FlexRay message (strut tower acceleration)
+00F258	FlexRay message (outside temperature/ relative time)
+00F259	FlexRay message (speed FlexRay)
+00F25A	FlexRay message (engine data FlexRay)
+00F25B	FlexRay message (network management)
+00F25C	FlexRay message (terminal status)
+00FFFF	unknown fault location

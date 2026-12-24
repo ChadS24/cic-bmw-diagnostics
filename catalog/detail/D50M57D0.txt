@@ -1,64 +1,64 @@
 P	3	4	5	7
-U	81	1	0	6.30159	1	0	mg/Hub	angesaugte Luftmasse pro Zylinder
-U	85	1	0	0.787712	1	0	%	Messpunkt fur korrigiertes Tastverhaltnis der Zuheizeransteuerung
-U	87	1	0	0.787398	1	0	%	Linearisierter APP1
-U	88	1	0	0.787398	1	0	%	Linearisierter APP2
-U	8B	1	0	9.8461	1	0	hPa	Atmospharendruck
-U	8C	1	0	21.6545	1	0	mV	Rohspannung ADC-Signal Atmospharendruck
-U	8F	1	0	0.787712	1	0	%	Tastverhaltnis - Ladedrucksteller
-U	91	1	0	9.8461	1	0	hPa	Ladedruckwert
-U	92	1	0	21.6545	1	0	mV	Spannungsrohwert des Ladedrucksensors
-U	93	1	0	162.926	1	0	mV	Batteriespannung
-U	95	1	0	1.00392	1	-50.2686	deg C	Kuhlmitteltemperatur
-U	96	1	0	21.6545	1	0	mV	Wassertemperatur - Spannungsrohwert
-U	98	1	0	1	1	0	-	Abluftklappenansteuerung
-U	99	1	0	0.787712	1	0	%	Tastverhaltnis - Abgasruckfuhrsteller
-U	9B	1	0	1	1	0	-	Regenerationsanforderung fur Abgasnachbehandlung (drehzahlsynchron)
-U	9D	1	0	1	1	0	-	Meta-Status der KW- und NW-Ereignisverwaltung
-U	9E	1	0	27.5824	1	0	rpm	mittlere Motordrehzahl
-U	9F	1	0	29.2569	1	-2486.83	Nm	aktuelles ruckgerechnetes inneres Motormoment
-U	A0	1	0	1.00392	1	-50.2686	deg C	Kraftstofftemperatur
-U	A1	1	0	21.6545	1	0	mV	Spannungsrohwert der Kraftstofftemperatur
-U	A2	1	0	0.787712	1	0	%	Tastverhaltnis - Elektroluefter
-U	A4	1	0	1	1	0	rpm	Ist-Drehzahl EKP
-U	A6	1	0	1	1	0	-	Gluhanforderung
-U	A9	1	0	1	1	0	-	Herkunft des letzten Reset ( >0 = Recovery )
+U	81	1	0	6.30159	1	0	mg/Hub	intake air mass per cylinder
+U	85	1	0	0.787712	1	0	%	Meas. point corr. duty cycle aux. heater activ.
+U	87	1	0	0.787398	1	0	%	Linearized APP1
+U	88	1	0	0.787398	1	0	%	Linearized APP2
+U	8B	1	0	9.8461	1	0	hPa	Atmospheric pressure
+U	8C	1	0	21.6545	1	0	mV	Raw voltage ADC signal atmospheric pressure
+U	8F	1	0	0.787712	1	0	%	Duty cycle - boost pressure actuator
+U	91	1	0	9.8461	1	0	hPa	Boost pressure value
+U	92	1	0	21.6545	1	0	mV	Raw voltage of boost pressure sensor
+U	93	1	0	162.926	1	0	mV	Battery voltage
+U	95	1	0	1.00392	1	-50.2686	deg C	Coolant temperature
+U	96	1	0	21.6545	1	0	mV	Water temperature - raw voltage value
+U	98	1	0	1	1	0	-	Exhaust air flap activation
+U	99	1	0	0.787712	1	0	%	Duty cycle - EGR actuator
+U	9B	1	0	1	1	0	-	Regen. request exhaust aftertr. (speed-sync.)
+U	9D	1	0	1	1	0	-	Meta status of crankshaft/camshaft event mgmt
+U	9E	1	0	27.5824	1	0	rpm	average engine speed
+U	9F	1	0	29.2569	1	-2486.83	Nm	current back-calculated inner engine torque
+U	A0	1	0	1.00392	1	-50.2686	deg C	Fuel temperature
+U	A1	1	0	21.6545	1	0	mV	Raw voltage of fuel temperature
+U	A2	1	0	0.787712	1	0	%	Duty cycle - electric fan
+U	A4	1	0	1	1	0	rpm	Actual speed EKP
+U	A6	1	0	1	1	0	-	Glow request
+U	A9	1	0	1	1	0	-	Origin of last reset ( >0 = recovery )
 U	AB	1	0	1	1	0	-	LowAdress recovery location
 U	AC	1	0	1	1	0	-	HighAdress recovery location
-U	AD	1	0	1.00392	1	-50.2686	deg C	Ansauglufttemperatur
-U	AE	1	0	1.00392	1	-50.2686	deg C	Ladelufttemperatur nach Ladeluftkuhler
-U	B0	1	0	21.6545	1	0	mV	Meta-Status der KW- und NW-Ereignisverwaltung
-U	B2	1	0	162.926	1	0	mV	Batteriespannung im IBSCD
-U	B3	1	0	0.833311	1	-50.4999	Grad C	Batterietemperatur
-U	B4	1	0	3.92426	1	-200	A	aktueller Batteriestrom
-U	B6	1	0	0.39384	1	0	mg/cyc	Einspritzmenge Sollwert ohne Mengenausgleichsregelung
-U	B8	1	0	29.2569	1	-2486.83	Nm	Leerlaufreglermoment
-U	BD	1	0	1e-05	1	0	-	Adaptierte Sauerstoffkonzentration
-U	BE	1	0	0.787712	1	0	%	Ausgangstastverhaltnis - Mengenregelventil
-U	BF	1	0	1	1	0	-	Ausgangssignal Oldruckschalter
-U	C2	1	0	3.33011	1	-50.0223	deg C	Abgastemperatur vor Oxidationskatalysator
-U	C4	1	0	21.6545	1	0	mV	Abgastemperatur vor Oxidationskatalysator Rohwert
-U	C7	1	0	0.787712	1	0	%	Ausgangstastverhaltnis - Raildruckregelventil
-U	C8	1	0	9.8461	1	0	hPa	Abgasdruck vor Partikelfilter
-U	C9	1	0	9.8461	1	0	hPa	Druck vor Partikelfilter (korrigiert)
-U	CA	1	0	3.33011	1	-50.0223	deg C	Abgastemperatur vor Partikelfilter
-U	CB	1	0	1	1	0	-	Zustand - Plausibilisierung
-U	CC	1	0	21.6545	1	0	mV	Spannungsrohwert vom Absolutdrucksensor vor dem Partikelfilter
-U	CE	1	0	21.6545	1	0	mV	Spannungsrohwert der Abgastemperatur vor dem Partikelfilter
-U	D0	1	0	8.35911	1	0	m^3/h	berechneter Abgasvolumenstrom im Partikelfilter
-U	D3	1	0	0.01	1	0	g	Aschenmasse im Partikelfilter
-U	D4	1	0	0.01	1	0	g	Russmasse im Partikelfilter
-U	D5	1	0	0.01	1	0	g	Simulierte Russmasse im Partikelfilter
-U	D8	1	0	9.8461	1	0	hPa	Differenzdruck uber Partikelfilter
-U	DE	1	0	0.999001	1	0	l/h	Vorforderpumpe Ansteuertastverhaltnis
-U	DF	1	0	7.87712	1	0	bar	maximaler Raildruck der letzten 10 ms
-U	E0	1	0	21.6545	1	0	mV	Rohwert des Raildrucks
-U	E1	1	0	7.87712	1	0	bar	Raildruck - Sollwert
-U	E2	1	0	0.787712	1	0	%	Tastverhaltnis - Drosselklappe
-U	E4	1	0	0.787712	1	0	%	Tastverhaltnis - Drallklappe
-U	E5	1	0	0.986972	1	0	km/h	Fahrzeuggeschwindigkeit
-U	F0	1	0	0.780183	1	-100	%	Korrekturwert - shut off
-U	F1	1	0	0.780183	1	-100	%	Ladungszustand - Batterie
+U	AD	1	0	1.00392	1	-50.2686	deg C	Intake air temperature
+U	AE	1	0	1.00392	1	-50.2686	deg C	Charge air temperature after intercooler
+U	B0	1	0	21.6545	1	0	mV	Meta status of crankshaft/camshaft event mgmt
+U	B2	1	0	162.926	1	0	mV	Battery voltage in IBSCD
+U	B3	1	0	0.833311	1	-50.4999	Grad C	Battery temperature
+U	B4	1	0	3.92426	1	-200	A	present battery current
+U	B6	1	0	0.39384	1	0	mg/cyc	Injection qty setpoint w/o qty balance control
+U	B8	1	0	29.2569	1	-2486.83	Nm	Idle controller torque
+U	BD	1	0	1e-05	1	0	-	Adapted oxygen concentration
+U	BE	1	0	0.787712	1	0	%	Output duty cycle - quantity control valve
+U	BF	1	0	1	1	0	-	Output signal oil pressure switch
+U	C2	1	0	3.33011	1	-50.0223	deg C	Exhaust temperature before oxidation catalyst
+U	C4	1	0	21.6545	1	0	mV	Exhaust temp. before oxidation cat. raw value
+U	C7	1	0	0.787712	1	0	%	Output duty cycle - rail pressure control valve
+U	C8	1	0	9.8461	1	0	hPa	Exhaust pressure before particulate filter
+U	C9	1	0	9.8461	1	0	hPa	Pressure before particulate filter (corrected)
+U	CA	1	0	3.33011	1	-50.0223	deg C	Exhaust temperature before particulate filter
+U	CB	1	0	1	1	0	-	State - plausibility check
+U	CC	1	0	21.6545	1	0	mV	Raw voltage of abs. pressure sensor before DPF
+U	CE	1	0	21.6545	1	0	mV	Raw voltage of exhaust temp. before DPF
+U	D0	1	0	8.35911	1	0	m^3/h	calculated exhaust volume flow in DPF
+U	D3	1	0	0.01	1	0	g	Ash mass in particulate filter
+U	D4	1	0	0.01	1	0	g	Soot mass in particulate filter
+U	D5	1	0	0.01	1	0	g	Simulated soot mass in particulate filter
+U	D8	1	0	9.8461	1	0	hPa	Differential pressure across particulate filter
+U	DE	1	0	0.999001	1	0	l/h	Pre-supply pump activation duty cycle
+U	DF	1	0	7.87712	1	0	bar	maximum rail pressure of last 10 ms
+U	E0	1	0	21.6545	1	0	mV	Raw value of rail pressure
+U	E1	1	0	7.87712	1	0	bar	Rail pressure - setpoint
+U	E2	1	0	0.787712	1	0	%	Duty cycle - throttle valve
+U	E4	1	0	0.787712	1	0	%	Duty cycle - swirl flap
+U	E5	1	0	0.986972	1	0	km/h	Vehicle speed
+U	F0	1	0	0.780183	1	-100	%	Correction value - shut off
+U	F1	1	0	0.780183	1	-100	%	State of charge - battery
 M	003E90	9E,95,DF,B6,81,91,87,93,E5,9D
 M	003E91	9E,95,DF,B6,81,91,87,93,E5,9D
 M	003EB0	9E,95,DF,B6,81,91,87,93,E5,8B

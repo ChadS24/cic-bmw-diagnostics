@@ -44,11 +44,11 @@
 00AB99	right Side View camera dirty
 00AB9A	Side View left dirty camera
 00AB9B	Dirty rear view camera
-00AB9C	TV_R camera not recognised
-00AB9D	TV_L camera not recognised
-00AB9E	SV_R camera not recognised
-00AB9F	SV_L camera not recognised
-00ABA0	RV camera not recognised
+00AB9C	TV_R camera not recognized
+00AB9D	TV_L camera not recognized
+00AB9E	SV_R camera not recognized
+00AB9F	SV_L camera not recognized
+00ABA0	RV camera not recognized
 00CA84	CAN-bus line error
 00CA87	CAN-bus communication error
 00CA94	Lin bus error, TV_r
@@ -57,7 +57,7 @@
 00CA97	Lin bus error, SV_l
 00CA98	Lin bus error, RV
 00CA9A	K-CAN 328 h (relative time)
-00CA9B	K-CAN 330 h (mileage/reach)
+00CA9B	K-CAN 330 h (mileage/range)
 00CA9C	K-CAN 1A0h (speed vehicle)
 00CA9D	K-CAN 3A0h (vehicle status)
 00CA9E	K-CAN 21Ah (lamp status)
@@ -67,7 +67,7 @@
 00CAA2	K-CAN 2E4h (status trailer)
 00CAA3	K-CAN 314 h (status lights)
 00CAA4	K-CAN 304 h (State power)
-00CAA5	K-CAN 1A6h (road vehicle)
+00CAA5	K-CAN 1A6h (distance traveled)
 00CAA6	K-CAN 2FCh (ZV and fold-out condition)
 00CAA7	K-CAN 36Dh distance measurement PDC
 00CAA8	K-CAN 2CAh outdoor temperature
@@ -75,5 +75,5 @@
 00CAAA	K-can ID 306h vehicle inclination
 00CAAB	K-CAN 3AFh status activation function parking
 00CAAC	K-CAN 377h status function PDC
-00CAAD	K-can ID 3B0h status speed backwards
+00CAAD	K-can ID 3B0h status reverse gear
 00FFFF	unknown place

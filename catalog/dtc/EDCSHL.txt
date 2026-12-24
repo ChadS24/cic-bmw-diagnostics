@@ -1,16 +1,16 @@
-00637C	Interner Fehler Steuergeraet
-00637D	Fehler Daempfer
-00637E	Steuergeraet nicht Codiert oder unplausible Daten
-00637F	Daempfer auf falscher Seite verbaut
+00637C	Internal error control unit
+00637D	Error damper
+00637E	Control unit not coded or implausible data
+00637F	Damper installed on wrong side
 00F2C4	FlexRay Bus Error (Transceiver)
-00F2C7	FlexRay Synchronisation (Controller)
-00F2D4	FlexRay Botschaft (Vorgabe Daempfer Strom VDM)
-00F2D5	FlexRay Botschaft (Vorgabe Daempfkraft VDM)
-00F2D6	FlexRay Botschaft (Hoehenstand)
-00F2D7	FlexRay Botschaft (Dombeschleunigung)
-00F2D8	FlexRay Botschaft (Aussentemperatur/ Relativzeit)
-00F2D9	FlexRay Botschaft (Geschwindigkeit FlexRay)
-00F2DA	FlexRay Botschaft (Motordaten FlexRay)
-00F2DB	FlexRay Botschaft (Netzwerkmanagement)
-00F2DC	FlexRay Botschaft (Klemmenstatus)
-00FFFF	unbekannter Fehlerort
+00F2C7	FlexRay synchronization (controller)
+00F2D4	FlexRay message (specification damper current VDM)
+00F2D5	FlexRay message (specification damping force VDM)
+00F2D6	FlexRay message (ride height)
+00F2D7	FlexRay message (strut tower acceleration)
+00F2D8	FlexRay message (outside temperature/ relative time)
+00F2D9	FlexRay message (speed FlexRay)
+00F2DA	FlexRay message (engine data FlexRay)
+00F2DB	FlexRay message (network management)
+00F2DC	FlexRay message (terminal status)
+00FFFF	unknown fault location

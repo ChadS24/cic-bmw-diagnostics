@@ -1,43 +1,43 @@
-021600	Energiesparmode aktiv
+021600	Energy saving mode active
 02FF16	DM Test Application
-480200	Hardwarefehler Steuergerat
-480201	Uberwachung
-480202	Fahrgestellnummervergleich
-480203	Unterspannung Klemme 15n oder 30 (< 9 V)
-480204	Uberspannung Klemme 15n oder 30 (> 15 V)
-480205	Motorblockade
-480206	Codierdatenfehler
-480207	Motorpositionssensor
-480208	Motorspannung, Motorstrom
-480209	Motorposition
-48020A	Sperrenfehler
-48020B	Selbsthemmungsuberwachung
-48020C	Kombinierte Lage- und Drehzahluberwachung
-48020D	Spurstangenlagesensor
-48020E	Diversitares Rechnen
-48020F	Flashfehler
-480210	Betriebsystem
-480211	Klemme 30
-480212	Aufstartverzogerung
-480213	Motorposition initialisieren
-480214	Unterspannung Klemme 15n (< 9 V)
-480215	Unterspannung Klemme 30 (< 9 V)
-480216	Uberspannung Klemme 15n (> 15 V)
-480217	Uberspannung Klemme 30 (> 15 V)
-480218	Elmosfehler
-480219	Softwarefehler
-48021A	Taskuberwachungsfehler
-48021B	Enstufenubertemperatur
-48021C	Zwischenkreisfehler
-48021D	Endstufenfehler
-48021E	AD-Wandlerfehler
-48021F	Sperrenanzugsspannung < 10V
-CE841F	Flexray physikalischer Busfehler
-CE8420	Flexray Controllerfehler
+480200	Hardware error control unit
+480201	Monitoring
+480202	Vehicle identification number comparison
+480203	Undervoltage terminal 15n or 30 (< 9 V)
+480204	Overvoltage terminal 15n or 30 (> 15 V)
+480205	Motor blockage
+480206	Coding data error
+480207	Motor position sensor
+480208	Motor voltage, motor current
+480209	Motor position
+48020A	Lock error
+48020B	Self-locking monitoring
+48020C	Combined position and speed monitoring
+48020D	Tie rod position sensor
+48020E	Diverse computing
+48020F	Flash error
+480210	Operating system
+480211	Terminal 30
+480212	Start-up delay
+480213	Initialize motor position
+480214	Undervoltage terminal 15n (< 9 V)
+480215	Undervoltage terminal 30 (< 9 V)
+480216	Overvoltage terminal 15n (> 15 V)
+480217	Overvoltage terminal 30 (> 15 V)
+480218	Elmos error
+480219	Software error
+48021A	Task monitoring error
+48021B	Output stage overtemperature
+48021C	DC link error
+48021D	Output stage error
+48021E	A/D converter error
+48021F	Lock pull-in voltage < 10V
+CE841F	FlexRay physical bus error
+CE8420	FlexRay controller error
 CE8BFF	DM Test Network
-CE9400	Kommunikation Zeituberschreitung
-CE9401	Botschaft (Sollwinkel von ICM-QL) Fehler
-CE9402	Botschaft (Klemmen von CAS) Fehler
-CE9403	Botschaft (Fahrgestellnummer von CAS) Fehler
-CE9404	Winkelfehler ICM
-FFFFFF	unbekannter Fehlerort
+CE9400	Communication timeout
+CE9401	Message (setpoint angle from ICM-QL) error
+CE9402	Message (terminals from CAS) error
+CE9403	Message (vehicle identification number from CAS) error
+CE9404	Angle error ICM
+FFFFFF	unknown fault location

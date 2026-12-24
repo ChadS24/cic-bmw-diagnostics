@@ -1,27 +1,27 @@
-024B00	Energiesparmode aktiv
+024B00	Energy saving mode active
 02FF4B	DM_TEST_APPL - Dummy Appl DTC Diagnose Master
-B7FA80	Steuergeraet nicht codiert
-B7FA81	Codierdaten-Transaktion fehlgeschlagen
-B7FA82	Signatur uber Nettocodierdaten ungueltig
-B7FA83	Steuergeraet falsch codiert
-B7FA84	Codierdaten-Transaktion mit ungueltigen Daten
+B7FA80	Control unit not coded
+B7FA81	Coding data transaction failed
+B7FA82	Signature over net coding data invalid
+B7FA83	Control unit incorrectly coded
+B7FA84	Coding data transaction with invalid data
 B7FA85	unused
-B7FA86	Uberspannung erkannt
-B7FA87	Interner Steuergeratefehler Hardware
-B7FA88	Interner Steuergeratefehler Software
-B7FA90	FBAS-Ausgang 1: Kurzschluss
-B7FA91	FBAS-Ausgang 1: Unterbrechung oder fehlerhafte Senke
-B7FA92	Kurzschluss Antenne 1
-B7FA93	Antenne 1 nicht verbunden, hohe Impedanz
-B7FA94	Kurzschluss Antenne 2
-B7FA95	Antenne 2 nicht verbunden, hohe Impedanz
-B7FA96	Kurzschluss Antenne 3
-B7FA97	Antenne 3 nicht verbunden, hohe Impedanz
-B7FAA0	FBAS-Ausgang 2: Kurzschluss
-B7FAA1	FBAS-Ausgang 2: Unterbrechung oder fehlerhafte Senke
-DBC43F	Empfangerknoten: hat Nachricht nicht abgenommen; Puffer voll
-DBC440	Uberwachungsschaltung hat Reset ausgelost
-DBC442	Sender- Empfangerbaustein (FOT): Temperatur ubersteigt kritische Schwelle
-DBC445	EHC hat bei fatalem Fehler vom INIC einen Reset ausgelost
+B7FA86	Overvoltage detected
+B7FA87	Internal control unit error hardware
+B7FA88	Internal control unit error software
+B7FA90	CVBS output 1: short circuit
+B7FA91	CVBS output 1: open circuit or faulty sink
+B7FA92	Short circuit antenna 1
+B7FA93	Antenna 1 not connected, high impedance
+B7FA94	Short circuit antenna 2
+B7FA95	Antenna 2 not connected, high impedance
+B7FA96	Short circuit antenna 3
+B7FA97	Antenna 3 not connected, high impedance
+B7FAA0	CVBS output 2: short circuit
+B7FAA1	CVBS output 2: open circuit or faulty sink
+DBC43F	Receiver node: did not accept message; buffer full
+DBC440	Monitoring circuit has triggered reset
+DBC442	Transmitter/receiver module (FOT): temperature exceeds critical threshold
+DBC445	EHC triggered a reset on fatal error from INIC
 DBCBFF	DM_TEST_COM - Dummy Network DTC Diagnose Master
-FFFFFF	unbekannter Fehlerort
+FFFFFF	unknown fault location

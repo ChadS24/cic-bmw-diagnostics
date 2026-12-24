@@ -1,130 +1,130 @@
-00600C	Bremsscheibe hinten links nicht erreicht
-00600D	Bremsscheibe hinten rechts nicht erreicht
-00600E	Feststellmotor links Spannkraft nicht erreicht
-00600F	Feststellmotor rechts Spannkraft nicht erreicht
-006010	Feststellmotor links mechanischer Fehler
-006011	Feststellmotor rechts mechanischer Fehler
-006012	Feststellmotor links mechanische Reibung zu gross oder mechanischer Fehler
-006013	Feststellmotor rechts mechanische Reibung zu gross oder mechanischer Fehler
-006015	Steuergerat nicht codiert
-006016	Interner Steuergeratefehler - Systemfunktionstest
-006017	Rolluberwachungslimit wurde erreicht
-006018	Bedienelement Leitung 1 - Kurzschluss gegen U-Batt
-006019	Bedienelement Leitung 1 - Leitungsunterbrechung oder Kurzschluss gegen Masse
-00601A	Bedienelement Leitung 1 - Leitungsunterbrechung
-00601B	Bedienelement Leitung 2 - Kurzschluss gegen U-Batt
-00601C	Bedienelement Leitung 2 - Kurzschluss gegen Masse
-00601D	Bedienelement Leitung 2 - Leitungsunterbrechung
-00601E	Bedienelement Leitung 3 - Kurzschluss gegen U-Batt
-00601F	Bedienelement Leitung 3 - Kurzschluss gegen Masse
-006020	Bedienelement Leitung 3 - Leitungsunterbrechung
-006021	Bedienelement Leitung 4 - Kurzschluss gegen U-Batt
-006022	Bedienelement Leitung 4 - Kurzschluss gegen Masse
-006023	Bedienelement Leitung 4 - Leitungsunterbrechung
-006024	Bedienelement Leitung 5 - Kurzschluss gegen U-Batt
-006025	Bedienelement Leitung 5 - Kurzschluss gegen Masse
-006026	Bedienelement Leitung 5 - Leitungsunterbrechung
-006027	Bedienelement fur elektrische Feststellbremse - mehr als ein Leitungssignal nicht gultig
-006028	Bedienelement fur elektrische Feststellbremse - unstabiler Zustand
-006029	Bedienelement fur elektrische Feststellbremse - permanent betatigt
-00602A	Bedienelement fur elektrische Feststellbremse - nicht vorhanden
-00602B	Bedienelement fur elektrische Feststellbremse - unplausibles Signal
-00602C	Weckleitung - Kurzschluss gegen Masse
-00602D	Weckleitung unplausibel
-00602E	Funktionsbeleuchtung Bedienelement - Kurzschluss gegen U-Batt
-00602F	Funktionsbeleuchtung Bedienelement - Kurzschluss gegen Masse
-006030	Versorgungsspannung - Unterspannung erkannt
-006031	Versorgungsspannung - Uberspannung erkannt
-006032	Versorgungsspannung - Leitungsunterbrechung
-006033	Funktionseinschrankung durch Unterspannung
-006034	Funktionseinschrankung durch Uberspannung
-006035	Feststellmotor links Spannungsversorgung - Signal oder Wert oberhalb der Schwelle
-006036	Feststellmotor rechts Spannungsversorgung - Signal oder Wert oberhalb der Schwelle
-006037	Feststellmotor links Spannungsversorgung - Leitungsunterbrechnung
-006038	Feststellmotor rechts Spannungsversorgung - Leitungsunterbrechnung
-006039	Feststellmotor links Spannungsversorgung - Kein Signal oder Wert
-00603A	Feststellmotor rechts Spannungsversorgung - Kein Signal oder Wert
-00603B	Feststellmotor links Spannungsversorgung - unplausibles Signal oder Wert
-00603C	Feststellmotor rechts Spannungsversorgung - unplausibles Signal oder Wert
-00603D	Steuergerat linker Kanal - Leitungsunterbrechnung oder Kurzschluss gegen Masse
-00603E	Steuergerat rechter Kanal - Leitungsunterbrechnung oder Kurzschluss gegen Masse
-00603F	Steuergerat linker Kanal - Kein Signal oder Wert
-006040	Steuergerat rechter Kanal - Kein Signal oder Wert
-006041	Feststellmotor links schwergangig
-006042	Feststellmotor rechts schwergangig
-006043	Temperatursensor Feststellmotor links - Kurzschluss gegen Masse
-006044	Temperatursensor Feststellmotor rechts - Kurzschluss gegen Masse
-006045	Temperatursensor Feststellmotor links - Kurzschluss gegen Masse, Leitungsunterbrechung oder Sensorfehler
-006046	Temperatursensor Feststellmotor rechts - Kurzschluss gegen Masse, Leitungsunterbrechung oder Sensorfehler
-006047	Temperatursensor Feststellmotor - Abweichung zu gross
-006048	Feststellmotor links - Stromkalibierfehler
-006049	Feststellmotor rechts - Stromkalibierfehler
-00604A	Feststellmotor links Versorgungsleitung - Kurzschluss gegen U-Batt
-00604B	Feststellmotor rechts Versorgungsleitung - Kurzschluss gegen U-Batt
-00656C	Feststellmotor links Versorgungsleitung - Kurzschluss gegen Masse
-00656D	Feststellmotor rechts Versorgungsleitung - Kurzschluss gegen Masse
-00656E	Motor Zuleitung B+ links - Leitungsunterbrechung
-00656F	Motor Zuleitung B+ rechts - Leitungsunterbrechung
-006570	Stillegungsstufe 1E1 - Elektromechanischer Modus - Schnittstelle zum DSC defekt
-006571	Stillegungsstufe 1E1 - Elektromechanischer Modus - DSC setzt dynamische Abbremsung nicht um
-006572	Stillegungsstufe 1E1 - Elektromechanischer Modus - DSC meldet dynamische Abbremsung ohne Anforderung von EMF
-006573	Stillegungsstufe 1E0 - Eingeschrankter hydraulischer Modus - DSC sendet ungultige DFA_EMF Frequenz
-006574	Stillegungsstufe 1E0 - Eingeschrankter hydraulischer Modus - DSC sendet nicht erlaubte DFA_EMF Frequenz
-006575	Stillegungsstufe 1E0 - Eingeschrankter hydraulischer Modus - Fahrzeuggeschwindigkeit (CAN) und DFA_EMF Frequenz nicht plausibel
-006576	Stillegungsstufe 1E2 - Gesamtstilllegung - Fahrzeuggeschwindigkeit ungultig
-006577	Interner Steuergeratefehler - Steuergerate-Kalibrierdaten ungultig
-006578	Interner Steuergeratefehler - Freigabeleitung des Relais nicht gesetzt
-006579	Interner Steuergeratefehler - Main Micro Checksumme fehlerhaft
-00657A	Interner Steuergeratefehler - Main Micro Update Counter fehlerhaft
-00657B	Interner Steuergeratefehler - Failsafe Micro Update Counter fehlerhaft
-00657C	Interner Steuergeratefehler - Failsafe Micro Checksumme fehlerhaft
-00657D	Interner Steuergeratefehler - Spannung im Failsafe Micro ausserhalb dem spez. Wertebereich
-00657E	Interner Steuergeratefehler - Referenzspannung ungultig
-00657F	Interner Steuergeratefehler - Bedienelement fur elektrische Feststellbremse vom Failsafe Micro
-006580	Funktionsbeleuchtung Bedienelement - Leitungsunterbrechung
-006581	Bremsenstatus ungleich
-006582	Fahrzeug rollt trotz Nachspannen
-006583	Taster Richtung Ziehen Defekt
-006584	Taster Richtung Drucken Defekt
+00600C	Brake disc rear left not reached
+00600D	Brake disc rear right not reached
+00600E	Parking brake motor left clamping force not reached
+00600F	Parking brake motor right clamping force not reached
+006010	Parking brake motor left mechanical error
+006011	Parking brake motor right mechanical error
+006012	Parking brake motor left mechanical friction too high or mechanical error
+006013	Parking brake motor right mechanical friction too high or mechanical error
+006015	Control unit not coded
+006016	Internal control unit error - system function test
+006017	Roll monitoring limit was reached
+006018	Control element line 1 - short circuit to B+
+006019	Control element line 1 - open circuit or short circuit to ground
+00601A	Control element line 1 - open circuit
+00601B	Control element line 2 - short circuit to B+
+00601C	Control element line 2 - short circuit to ground
+00601D	Control element line 2 - open circuit
+00601E	Control element line 3 - short circuit to B+
+00601F	Control element line 3 - short circuit to ground
+006020	Control element line 3 - open circuit
+006021	Control element line 4 - short circuit to B+
+006022	Control element line 4 - short circuit to ground
+006023	Control element line 4 - open circuit
+006024	Control element line 5 - short circuit to B+
+006025	Control element line 5 - short circuit to ground
+006026	Control element line 5 - open circuit
+006027	Control element for electric parking brake - more than one line signal invalid
+006028	Control element for electric parking brake - unstable state
+006029	Control element for electric parking brake - permanently actuated
+00602A	Control element for electric parking brake - not present
+00602B	Control element for electric parking brake - implausible signal
+00602C	Wake-up line - short circuit to ground
+00602D	Wake-up line implausible
+00602E	Function lighting control element - short circuit to U-Batt
+00602F	Function lighting control element - short circuit to ground
+006030	Supply voltage - undervoltage detected
+006031	Supply voltage - overvoltage detected
+006032	Supply voltage - open circuit
+006033	Function restriction due to undervoltage
+006034	Function restriction due to overvoltage
+006035	Parking brake motor left power supply - signal or value above threshold
+006036	Parking brake motor right power supply - signal or value above threshold
+006037	Parking brake motor left power supply - open circuit
+006038	Parking brake motor right power supply - open circuit
+006039	Parking brake motor left power supply - no signal or value
+00603A	Parking brake motor right power supply - no signal or value
+00603B	Parking brake motor left power supply - implausible signal or value
+00603C	Parking brake motor right power supply - implausible signal or value
+00603D	Control unit left channel - Open circuit or short circuit to ground
+00603E	Control unit right channel - Open circuit or short circuit to ground
+00603F	Control unit left channel - No signal or value
+006040	Control unit right channel - No signal or value
+006041	Parking brake motor left sluggish
+006042	Parking brake motor right sluggish
+006043	Temperature sensor parking motor left - short circuit to ground
+006044	Temperature sensor parking motor right - short circuit to ground
+006045	Temperature sensor parking motor left - short circuit to ground, open circuit or sensor error
+006046	Temperature sensor parking motor right - short circuit to ground, open circuit or sensor error
+006047	Temperature sensor parking motor - deviation too large
+006048	Parking brake motor left - current calibration error
+006049	Parking brake motor right - current calibration error
+00604A	Parking brake motor left supply line - short circuit to U-Batt
+00604B	Parking brake motor right supply line - short circuit to U-Batt
+00656C	Parking brake motor left supply line - short circuit to ground
+00656D	Parking brake motor right supply line - short circuit to ground
+00656E	Motor feed line B+ left - open circuit
+00656F	Motor feed line B+ right - open circuit
+006570	Deactivation level 1E1 - Electromechanical mode - Interface to DSC defective
+006571	Deactivation level 1E1 - Electromechanical mode - DSC does not implement dynamic braking
+006572	Deactivation level 1E1 - Electromechanical mode - DSC reports dynamic braking without request from EMF
+006573	Deactivation level 1E0 - Restricted hydraulic mode - DSC sends invalid DFA_EMF frequency
+006574	Deactivation level 1E0 - Restricted hydraulic mode - DSC sends unpermitted DFA_EMF frequency
+006575	Deactivation level 1E0 - Restricted hydraulic mode - Vehicle speed (CAN) and DFA_EMF frequency implausible
+006576	Deactivation level 1E2 - Complete deactivation - Vehicle speed invalid
+006577	Internal control unit error - control unit calibration data invalid
+006578	Internal control unit error - relay enable line not set
+006579	Internal control unit error - main micro checksum faulty
+00657A	Internal control unit error - main micro update counter faulty
+00657B	Internal control unit error - failsafe micro update counter faulty
+00657C	Internal control unit error - failsafe micro checksum faulty
+00657D	Internal control unit error - voltage in failsafe micro outside the specified value range
+00657E	Internal control unit error - reference voltage invalid
+00657F	Internal control unit error - operating element for electric parking brake from failsafe micro
+006580	Function lighting control element - open circuit
+006581	Brake status unequal
+006582	Vehicle rolling despite re-tensioning
+006583	Button direction pull defective
+006584	Button direction press defective
 006585	TRW Dummy DTC 10
 006586	TRW Dummy DTC 11
 006587	TRW Dummy DTC 12
 006588	TRW Dummy DTC 13
 00D387	CAN Bus
-00D395	Botschaft TORQUE_1 (ID:0xA8) - Fehler in Alive-Zahler
-00D396	Botschaft TORQUE_1 (ID:0xA8) - Timeout
-00D397	Botschaft TORQUE_1 (ID:0xA8) - Fehler in Checksumme oder DLC
-00D398	Botschaft TORQUE_3 (ID:0xAA) - Fehler in Alive-Zahler
-00D399	Botschaft TORQUE_3 (ID:0xAA) - Timeout
-00D39A	Botschaft TORQUE_3 (ID:0xAA) - Fehler in Checksumme oder DLC
-00D39B	Botschaft GESCHWINDIGKEIT (ID:0x1A0) - Fehler in Alive-Zahler
-00D39C	Botschaft GESCHWINDIGKEIT (ID:0x1A0) - Timeout
-00D39D	Botschaft GESCHWINDIGKEIT (ID:0x1A0) - Fehler in Checksumme oder DLC
-00D39E	Botschaft GETRIEBEDATEN (ID:0xBA) - Fehler in Alive-Zahler
-00D39F	Botschaft GETRIEBEDATEN (ID:0xBA) - Timeout
-00D3A0	Botschaft GETRIEBEDATEN (ID:0xBA) - Fehler in Checksumme oder DLC
-00D3A1	Botschaft KLEMMENSTATUS (ID:0x130) - Fehler in Alive-Zahler
-00D3A2	Botschaft KLEMMENSTATUS (ID:0x130) - Timeout
-00D3A3	Botschaft KLEMMENSTATUS (ID:0x130) - Fehler in Checksumme oder DLC
-00D3A4	Botschaft ENGINE_1 (ID:0x1D0) - Fehler in Alive-Zahler
-00D3A5	Botschaft ENGINE_1 (ID:0x1D0) - Timeout
-00D3A6	Botschaft ENGINE_1 (ID:0x1D0) - Fehler in Checksumme oder DLC
-00D3A7	Botschaft STAT_DSC (ID:0x19E) - Fehler in Alive-Zahler
-00D3A8	Botschaft STAT_DSC (ID:0x19E) - Timeout
-00D3A9	Botschaft STAT_DSC (ID:0x19E) - Fehler in Checksumme oder DLC
-00D3AA	Botschaft TEMP_BREMSE (ID:0x37E) - Fehler in Alive-Zahler
-00D3AB	Botschaft TEMP_BREMSE (ID:0x37E) - Timeout
-00D3AC	Botschaft TEMP_BREMSE (ID:0x37E) - Fehler in Checksumme oder DLC
-00D3AD	Botschaft A_TEMP_RELATIVZEIT (ID:0x310) - Timeout
-00D3AE	Botschaft A_TEMP_RELATIVZEIT (ID:0x310) - Fehler in DLC
-00D3AF	Botschaft BREMSDRUCK_RAD (ID:0x2B2) - Timeout
-00D3B0	Botschaft BREMSDRUCK_RAD (ID:0x2B2) - Fehler in DLC
-00D3B1	Botschaft DIMMUNG (ID: 0x202) - Timeout
-00D3B2	Botschaft DIMMUNG (ID: 0x202) - Fehler in DLC
-00D3B3	Botschaft FLLUPT_GPWSUP (ID:0x3BE) - Timeout
-00D3B4	Botschaft FLLUPT_GPWSUP (ID:0x3BE) - Fehler in DLC
-00D3B5	Botschaft GESCHWINDIGKEIT_RAD (ID:0xCE) - Timeout
-00D3B6	Botschaft GESCHWINDIGKEIT_RAD (ID:0xCE) - Fehler in DLC
-00D3B7	Botschaft KILOMETERSTAND (ID:0x330) - Timeout
-00D3B8	Botschaft KILOMETERSTAND (ID:0x330) - Fehler in DLC
-00FFFF	unbekannter Fehlerort
+00D395	Message TORQUE_1 (ID:0xA8) - error in alive counter
+00D396	Message TORQUE_1 (ID:0xA8) - timeout
+00D397	Message TORQUE_1 (ID:0xA8) - error in checksum or DLC
+00D398	Message TORQUE_3 (ID:0xAA) - error in alive counter
+00D399	Message TORQUE_3 (ID:0xAA) - timeout
+00D39A	Message TORQUE_3 (ID:0xAA) - error in checksum or DLC
+00D39B	Message GESCHWINDIGKEIT (ID:0x1A0) - error in alive counter
+00D39C	Message GESCHWINDIGKEIT (ID:0x1A0) - timeout
+00D39D	Message GESCHWINDIGKEIT (ID:0x1A0) - error in checksum or DLC
+00D39E	Message GETRIEBEDATEN (ID:0xBA) - error in alive counter
+00D39F	Message GETRIEBEDATEN (ID:0xBA) - timeout
+00D3A0	Message GETRIEBEDATEN (ID:0xBA) - error in checksum or DLC
+00D3A1	Message KLEMMENSTATUS (ID:0x130) - error in alive counter
+00D3A2	Message KLEMMENSTATUS (ID:0x130) - timeout
+00D3A3	Message KLEMMENSTATUS (ID:0x130) - error in checksum or DLC
+00D3A4	Message ENGINE_1 (ID:0x1D0) - error in alive counter
+00D3A5	Message ENGINE_1 (ID:0x1D0) - timeout
+00D3A6	Message ENGINE_1 (ID:0x1D0) - error in checksum or DLC
+00D3A7	Message STAT_DSC (ID:0x19E) - error in alive counter
+00D3A8	Message STAT_DSC (ID:0x19E) - timeout
+00D3A9	Message STAT_DSC (ID:0x19E) - error in checksum or DLC
+00D3AA	Message TEMP_BREMSE (ID:0x37E) - error in alive counter
+00D3AB	Message TEMP_BREMSE (ID:0x37E) - timeout
+00D3AC	Message TEMP_BREMSE (ID:0x37E) - error in checksum or DLC
+00D3AD	Message A_TEMP_RELATIVZEIT (ID:0x310) - timeout
+00D3AE	Message A_TEMP_RELATIVZEIT (ID:0x310) - error in DLC
+00D3AF	Message BREMSDRUCK_RAD (ID:0x2B2) - timeout
+00D3B0	Message BREMSDRUCK_RAD (ID:0x2B2) - error in DLC
+00D3B1	Message DIMMUNG (ID: 0x202) - timeout
+00D3B2	Message DIMMUNG (ID: 0x202) - error in DLC
+00D3B3	Message FLLUPT_GPWSUP (ID:0x3BE) - timeout
+00D3B4	Message FLLUPT_GPWSUP (ID:0x3BE) - error in DLC
+00D3B5	Message GESCHWINDIGKEIT_RAD (ID:0xCE) - timeout
+00D3B6	Message GESCHWINDIGKEIT_RAD (ID:0xCE) - error in DLC
+00D3B7	Message KILOMETERSTAND (ID:0x330) - timeout
+00D3B8	Message KILOMETERSTAND (ID:0x330) - error in DLC
+00FFFF	unknown fault location

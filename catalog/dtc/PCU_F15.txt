@@ -1,51 +1,51 @@
-022E00	Energiesparmode aktiv
-02FF2E	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
-803D00	Codierung: Steuergerat ist nicht codiert
-803D01	Codierung: Unplausible Daten wahrend Transaktion
-803D02	Codierung: Codierung passt nicht zum Fahrzeug
-803D03	Codierung: Signatur fur Daten ungultig
-803D04	Codierung: Fehler bei Codierung aufgetreten
-803D05	PCU: Netz N1, Uberspannung
-803D06	PCU: Weckleitung, Leitungsunterbrechung oder Kurzschluss nach Masse
-803D09	PCU: Weckleitung, Kurzschluss nach Plus
-803D0A	PCU: Netz N1, Unterspannung
-803D0B	PCU: Anschluss Netz N1, Kurzschluss nach Masse
-803D0D	PCU: Weckleitung, Kurzschluss nach Masse
-803D0E	PCU: Anschluss Netz N2, Kurzschluss nach Plus
-803D0F	Zusatzbatterie (ES2): Kapazitat nicht ausreichend
-803D10	Zusatzbatterie (ES2): Zellschluss erkannt
-803D11	PCU: Netz N2, Uberstrom
-803D12	Zusatzbatterie (ES2): Zusatzbatterie an PCU nicht angeschlossen
-803D13	PCU: Anschluss Netz N2, Kurzschluss nach Masse
-803D14	PCU: Netz N2, Uberspannung
-803D15	PCU: Anschluss Netz N1, Leitungsunterbrechung
-803D16	PCU: Anschluss Netz N2, Leitungsunterbrechung
-803D17	PCU: Netz N1, Uberstrom
-803D19	PCU: Ubertemperatur
-803D1A	Zusatzbatterie (ES2): Zusatzbatterie tiefentladen
-803D1B	PCU: Netz N2, Unterspannung
-803D1C	Unterspannung erkannt
-803D1D	Uberspannung erkannt
-803D1E	PCU hat einen internen Systemfehler
-803D1F	Interne Spannung nicht stabil
-803D20	Stromfluss in das Gerat auf N1 Seite fur Stromrichtung N2 nach N1
-803D21	Stromfluss in das Gerat auf N2 Seite fur Stromrichtung N1 nach N2
-803D22	Zusatzbatterie: Anschluss Netz N2, Kurzschluss nach Masse
-803D49	PCU: ROM-Fehler (Prufsumme)
-803D4A	PCU: ROM-Fehler (ausgelost durch EccH)
-803D4B	PCU: Fehler bei RAM-Test
-803D4C	PCU: Fehler bei der Prufung des Stacks
-803D4D	Unterspannung N1 erkannt (Langzeit)
-803D4E	Unterspannung N2 erkannt (Langzeit)
-803D4F	Unterspannung Kl. 30F erkannt (Langzeit)
-803D50	Signal zur Crash-Abschaltung empfangen
+022E00	Energy saving mode active
+02FF2E	Dummy fault memory entry in component error area for test purposes only
+803D00	Coding: control unit is not coded
+803D01	Coding: implausible data during transaction
+803D02	Coding: coding does not match the vehicle
+803D03	Coding: signature for data invalid
+803D04	Coding: error occurred during coding
+803D05	PCU: network N1, overvoltage
+803D06	PCU: wake-up line, open circuit or short circuit to ground
+803D09	PCU: wake-up line, short circuit to B+
+803D0A	PCU: network N1, undervoltage
+803D0B	PCU: connection network N1, short circuit to ground
+803D0D	PCU: wake-up line, short circuit to ground
+803D0E	PCU: connection network N2, short circuit to B+
+803D0F	Auxiliary battery (ES2): capacity insufficient
+803D10	Auxiliary battery (ES2): cell short circuit detected
+803D11	PCU: network N2, overcurrent
+803D12	Auxiliary battery (ES2): auxiliary battery not connected to PCU
+803D13	PCU: connection network N2, short circuit to ground
+803D14	PCU: network N2, overvoltage
+803D15	PCU: connection network N1, open circuit
+803D16	PCU: connection network N2, open circuit
+803D17	PCU: network N1, overcurrent
+803D19	PCU: overtemperature
+803D1A	Auxiliary battery (ES2): auxiliary battery deeply discharged
+803D1B	PCU: network N2, undervoltage
+803D1C	Undervoltage detected
+803D1D	Overvoltage detected
+803D1E	PCU has an internal system error
+803D1F	Internal voltage not stable
+803D20	Current flow into the unit on N1 side for current direction N2 to N1
+803D21	Current flow into the unit on N2 side for current direction N1 to N2
+803D22	Auxiliary battery: connection network N2, short circuit to ground
+803D49	PCU: ROM error (checksum)
+803D4A	PCU: ROM error (triggered by EccH)
+803D4B	PCU: error during RAM test
+803D4C	PCU: error during stack check
+803D4D	Undervoltage N1 detected (long-term)
+803D4E	Undervoltage N2 detected (long-term)
+803D4F	Undervoltage terminal 30F detected (long-term)
+803D50	Signal for crash cut-off received
 D4840A	FA-CAN Control Module Bus OFF
-D48BFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
-D49400	Zeituberschreitung von ST_ENERG_GEN Frame
-D49401	Zeituberschreitung von DT_PT_2 Frame
-D49402	Zeituberschreitung von FLLUPT_GPWSUP Frame
-D49403	Zeituberschreitung von POWERMGMT_CTR_COS Frame
-D49404	Zeituberschreitung von KLEMMEN Frame
-D49405	Zeituberschreitung von CTR_CR Frame
-D49406	Timeout: Keine CAN-Kommunikation trotz Klemme 15 ein
-FFFFFF	unbekannter Fehlerort
+D48BFF	Dummy fault memory entry in network error area for test purposes only
+D49400	Timeout of ST_ENERG_GEN frame
+D49401	Timeout of DT_PT_2 frame
+D49402	Timeout of FLLUPT_GPWSUP frame
+D49403	Timeout of POWERMGMT_CTR_COS frame
+D49404	Timeout of KLEMMEN frame
+D49405	Timeout of CTR_CR frame
+D49406	Timeout: no CAN communication despite terminal 15 on
+FFFFFF	unknown fault location

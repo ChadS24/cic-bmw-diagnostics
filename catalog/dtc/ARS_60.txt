@@ -9,14 +9,14 @@
 005D54	learn pressure sensor front axle
 005D55	learn pressure sensor rear axle
 005D57	learn lateral acceleration sensor
-005D5A	consistence LWL
-005D5B	consistence pressure front axle
-005D5C	consistence pressure rear axle
-005D5E	consistence current measurement Prop-valve
-005D5F	consistence current measurement changing valves
-005D60	oillevel sensor
+005D5A	consistency LWL
+005D5B	consistency pressure front axle
+005D5C	consistency pressure rear axle
+005D5E	consistency current measurement proportional valve
+005D5F	consistency current measurement switching valves
+005D60	oil level sensor
 005D61	KL30 ARS-ECU
-005D62	ECU intern
+005D62	ECU internal
 005D64	Coding data error
 005D65	status direction valve
 005D67	Consistence VIN
@@ -34,7 +34,7 @@
 005D75	implementing: Fail safe valve or Fail safe throttle or front axle valve sticks ope
 005D76	implementing: pressure sensor interchanged
 005D77	implementing: Pressure setup Front-Axle to slow or caracteristic line FA pFA(l) (VBL problem) or sensor pFA defect
-005D78	implementing: Front axle valve stucks closed
+005D78	implementing: Front axle valve stuck closed
 005D79	implementing: summary leak FA or sensor pFA defect
 005D7A	implementing: characteristic line front axle
 005D7D	implementing: oscillation motor HA tightly
@@ -50,19 +50,19 @@
 005D8B	implementing: characteristic line fault rear axle
 00626C	Consistence lateral acceleration CAN signal
 00626D	Consistence lateral acceleration ARS Sensor
-006271	Predrive Check: Fail safe and front axle without power closed or sensor P_FA defect
-006272	Predrive Check: Fail safe and rear axle valve witout power closed
-006273	Predrive Check: Fail safe Okay, front axle and rear axle open when powered up
-006274	Predrive Check: Fail safe without power closed and front axle okay
-006275	Predrive Check: Fail safe without power closed and front axle open, rear axle valve
-006276	Predrive Check: Front axle valve powerd up open
-006277	Predrive Check: FS or HA oer VA- valve stream
-006278	Predrive Check: circulation pressure temporary to high (possibly oil to cold)
-006279	Predrive Check: circulation pressure durable to high
-00627A	Predrive Check: motor stopped during run
-00627B	Predrive Check: hook up afer reset during run
-006288	implementing: quer analog sensor defect
-006289	implementing: quer analog sensor sign failure
+006271	Predrive Check: fail-safe and front axle valve closed when de-energized or sensor P_FA defective
+006272	Predrive Check: fail-safe and rear axle valve closed when de-energized
+006273	Predrive Check: fail-safe okay, front axle and rear axle valve open when energized
+006274	Predrive Check: fail-safe closed when de-energized and front axle okay
+006275	Predrive Check: fail-safe closed when de-energized and front axle valve open, rear axle valve
+006276	Predrive Check: front axle valve open when energized
+006277	Predrive Check: FS or HA or VA valve current
+006278	Predrive Check: circulation pressure temporarily too high (possibly oil too cold)
+006279	Predrive Check: circulation pressure permanently too high
+00627A	Predrive Check: engine stopped while driving
+00627B	Predrive Check: engagement after reset while driving
+006288	implementing: lateral analog sensor defect
+006289	implementing: lateral analog sensor sign failure
 00628A	implementing: low level failure or predrive failure implementing start
 00628B	implementing: implementing aborted
 00D1C7	CAN bus off
@@ -71,12 +71,12 @@
 00D1DF	CAN Speed vehicle
 00D1E0	CAN Outside temperature
 00D1E1	CAN temperature engine cooling water
-00D1E2	CAN status Clamp 15
-00D1E3	CAN status Clamp 50 ingnition switch postion starter
+00D1E2	CAN status terminal 15
+00D1E3	CAN status terminal 50 ignition switch position starter
 00D1E4	CAN angle of steering wheel
 00D1E5	CAN engine-speed engine
 00D1E8	CAN gradient angle of steering wheel
-00D1EB	CAN current kilometres
+00D1EB	CAN current kilometers
 00D1ED	CAN status DSC
 00D1F1	CAN Message Speed
-00D1F2	CAN Message clamb status
+00D1F2	CAN message terminal status

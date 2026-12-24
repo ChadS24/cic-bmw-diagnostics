@@ -16,20 +16,20 @@
 002733	CDKFMAS - Mix adaption summ error Bank2
 002737	CDKWFS - EWS3.3 manipulation guard
 002738	CDKKAT - Catalytic conversion
-002742	CDKMD00 - Failure recognition cyl.1
-002743	CDKMD01 - Failure recognition cyl.7
-002744	CDKMD02 - Failure recognition cyl.5
-002745	CDKMD03 - Failure recognition cyl.11
-002746	CDKMD04 - Failure recognition cyl.3
-002747	CDKMD05 - Failure recognition cyl.9
-002748	CDKMD06 - Failure recognition cyl.6
-002749	CDKMD07 - Failure recognition cyl.12
-00274A	CDKMD08 - Failure recognition cyl.2
-00274B	CDKMD09 - Failure recognition cyl.8
-00274C	CDKMD10 - Failure recognition cyl.4
-00274D	CDKMD11 - Failure recognition cyl.10
-00274E	CDKMD - Failure recognition sum error
-002753	CDKDZKU0 - Monitor magneto 1
+002742	CDKMD00 - Misfire detection cyl.1
+002743	CDKMD01 - Misfire detection cyl.7
+002744	CDKMD02 - Misfire detection cyl.5
+002745	CDKMD03 - Misfire detection cyl.11
+002746	CDKMD04 - Misfire detection cyl.3
+002747	CDKMD05 - Misfire detection cyl.9
+002748	CDKMD06 - Misfire detection cyl.6
+002749	CDKMD07 - Misfire detection cyl.12
+00274A	CDKMD08 - Misfire detection cyl.2
+00274B	CDKMD09 - Misfire detection cyl.8
+00274C	CDKMD10 - Misfire detection cyl.4
+00274D	CDKMD11 - Misfire detection cyl.10
+00274E	CDKMD - Misfire detection sum error
+002753	CDKDZKU0 - Monitor ignition coil 1
 002754	CDKDZKU1 - Control igniter 5
 002755	CDKDZKU2 - Control igniter 3
 002756	CDKDZKU3 - Control igniter 6
@@ -40,7 +40,7 @@
 00275B	CDKDZKU2 - Control igniter 9
 00275C	CDKDZKU3 - Control igniter 12
 00275D	CDKDZKU4 - Control igniter 8
-00275E	CDKDZKU5 - Monitor magneto 10
+00275E	CDKDZKU5 - Monitor ignition coil 10
 002760	CDKSLS - Secondary air system
 002762	CDKSLV - Secondary air valve
 002764	CDKSLPE - Activate relay for secondary air pump
@@ -95,12 +95,12 @@
 0027B0	CDKTUME - environment temperature sensor, Signal
 0027B1	CDKTUMP - environment temperature sensor, Plausibility
 0027B3	CDKEGFE - Throttle valve/HFM matching activation
-0027B4	CDKDSU - Pressure sensor environment
+0027B4	CDKDSU - Ambient pressure sensor
 0027B5	CDKENWSE - Activation of inlet VANOS
 0027B7	CDKKPE - Activation of fuel pump relay
 0027B8	CDKPDDSS - Plausibility differential pressure sensor
-0027B9	CDKPUE - Environment pressure sensor, Signal
-0027BA	CDKPUR - Environment pressure sensor, Plausibility
+0027B9	CDKPUE - Ambient pressure sensor, Signal
+0027BA	CDKPUR - Ambient pressure sensor, Plausibility
 0027BB	CDKANWS - camshaft control outlet
 0027BD	CDKANWSE - Activation of outlet VANOS
 0027C1	CDKPHM - Master camshaft sensor
@@ -167,7 +167,7 @@
 002844	CDKICLSU - Self-diagnostic CJ125 SPI communication
 002846	CDKANSKE - Activation of intake valve
 002847	CDKDDSA - Pressure switch activation
-002848	CDKHDEVRE - Output relay HDEV SG
+002848	CDKHDEVRE - Output relay HDEV control unit
 002849	CDKLSUIP - Cable break on pump current
 00284A	CDKLSUKS - Short circuit probe cables against earth or Ub
 00284B	CDKASVE - Control return blocking valve
@@ -177,8 +177,8 @@
 002851	CDKDVFFS2 - VVT-direction sensor (Bank2)
 002852	CDKDVFRS - VVT reference sensor
 002853	CDKDVFRS2 - VVT reference sensor (bank2)
-002854	CDKDVPLA - VVT sensor plausibilisation
-002855	CDKDVPLA2 - VVT sensor plausibilisation (bank2)
+002854	CDKDVPLA - VVT sensor plausibilization
+002855	CDKDVPLA2 - VVT sensor plausibilization (bank2)
 002856	CDKDVUSE - VVT sensor supply voltage
 002857	CDKDVUSE2 - VVT sensor supply voltage (bank2)
 002858	CDKDVLRN - VVT learn function stop
@@ -253,7 +253,7 @@
 00292D	CDKLSUUN - LSU Nernst cell break
 002930	CDKLSUVM - LSU virtual earth break
 002932	CDKMSVE - output pressure control valve
-002937	CDKUFRKC - Function monitor: Lambda plausibilisation
+002937	CDKUFRKC - Function monitor: Lambda plausibilization
 002940	CDKHDEVH5 - high pressure injection valve high side 2
 002941	CDKHDEVH6 - high pressure injection valve high side 4
 002942	CDKHDEVL5 - high pressure injection valve low side 2
@@ -261,7 +261,7 @@
 002944	CDKUF2SG - DME coupling messages
 00296C	CDKCTXU - CAN timeout TXU
 00296D	CDKMBV - Engine torque bank comparison
-002971	CDKSGAPL - Program and data state plausibilisation of master and slave
+002971	CDKSGAPL - Program and data state plausibilization of master and slave
 00297C	CDKRLMAX - RL limiting
 00298E	CDKHDEV1 - high pressure injection valve 1
 00298F	CDKHDEV2 - high pressure injection valve 5

@@ -24,33 +24,33 @@
 0097BF	Timeout ID 71H (SIM)
 0097C0	Coding data Checksum error
 0097C1	Stack overflow
-0097C2	Pre-Drive-Check_3 : to few telegrams
+0097C2	Pre-Drive-Check_3 : too few telegrams
 0097C3	Pre-Drive-Check_3 : Data error in telegrams
 0097C4	Pre-Drive-Check_3 : Transfer error
-0097C5	unplausible crash severity
-0097C6	Short cut or Interruption H/L-Side-Switch detonation circuit1
-0097C7	Short cut detonation circuit1 to Ground
-0097C8	Short cut detonation circuit1 to Plus
-0097C9	Resistor detonation pill detonation circuit1 to few
-0097CA	Resistor detonation pill detonation circuit1 to big
+0097C5	implausible crash severity
+0097C6	Short circuit or Interruption H/L-Side-Switch detonation circuit1
+0097C7	Short circuit detonation circuit1 to Ground
+0097C8	Short circuit detonation circuit1 to Plus
+0097C9	Resistor detonation pill detonation circuit1 too low
+0097CA	Resistor detonation pill detonation circuit1 too large
 0097CB	Resistor detonation pill detonation circuit1 not measured
-0097CC	Interruption detonation circuit1
-0097CD	Voltage detonation circuit1 n.i.O.
-0097CE	Detonation capacity detonation circuit1 n.i.O.
-0097CF	Coding/Configuration detonation circuit1 dissonant
-0097D0	Interruption Discharge circuit detonation circuit1
-0097D1	Short cut or Interruption H/L-Side-Switch detonation circuit2
-0097D2	Short cut detonation circuit2 to Ground
-0097D3	Short cut detonation circuit2 to Plus
-0097D4	Resistor detonation pill detonation circuit2 to few
-0097D5	Resistor detonation pill detonation circuit2 to big
+0097CC	Interruption firing circuit1
+0097CD	Voltage detonation circuit1 not OK
+0097CE	Detonation capacity detonation circuit1 not OK
+0097CF	Coding/Configuration firing circuit1 inconsistent
+0097D0	Interruption Discharge circuit firing circuit1
+0097D1	Short circuit or Interruption H/L-Side-Switch detonation circuit2
+0097D2	Short circuit detonation circuit2 to Ground
+0097D3	Short circuit detonation circuit2 to Plus
+0097D4	Resistor detonation pill detonation circuit2 too low
+0097D5	Resistor detonation pill detonation circuit2 too large
 0097D6	Resistor detonation pill detonation circuit2 not measured
-0097D7	Interruption detonation circuit2
-0097D8	Voltage detonation circuit2 n.i.O.
-0097D9	Detonation capacity detonation circuit2 n.i.O.
-0097DA	Coding/Configuration detonation circuit2 dissonant
-0097DB	Interruption Discharge circuit detonation circuit2
-0097DC	seat belt buckle switch 1 Short cut
+0097D7	Interruption firing circuit2
+0097D8	Voltage detonation circuit2 not OK
+0097D9	Detonation capacity detonation circuit2 not OK
+0097DA	Coding/Configuration firing circuit2 inconsistent
+0097DB	Interruption Discharge circuit firing circuit2
+0097DC	seat belt buckle switch 1 Short circuit
 0097DD	seat belt buckle switch 1 Interruption
 0097DE	Error in alarm path
 0097DF	communication failure OC3
@@ -61,20 +61,20 @@
 0097E4	OC3 Pre load
 0097FC	Protocol error SBE1
 0097FD	Interruption SBE1
-0097FE	Short cut SBE1
+0097FE	Short circuit SBE1
 0097FF	communication failure SBE1
 009800	Algorithm-parameter inconsistent
 009801	EAM-parameter inconsistent
 009802	Detonation activated
 009803	COP-Watchdog faulty
-009804	Short cut or Interruption Low side switch detonation circuit1
-009805	Short cut or Interruption High side switch detonation circuit1
-009806	Short cut or Interruption Low side switch detonation circuit2
-009807	Short cut or Interruption High side switch detonation circuit2
-009812	Communication with detonation-IC disturbed
+009804	Short circuit or Interruption Low side switch detonation circuit1
+009805	Short circuit or Interruption High side switch detonation circuit1
+009806	Short circuit or Interruption Low side switch detonation circuit2
+009807	Short circuit or Interruption High side switch detonation circuit2
+009812	Communication with ignition-IC disturbed
 009813	Energy saving mode active
-009814	Hall switch:Short cut
-009815	Hall switch:unplausible value
+009814	Hall switch:Short circuit
+009815	Hall switch: implausible value
 009816	Hall switch:Interruption
 009817	Voltage control ASE lower limiting value below target
 009818	Voltage control ASE upper limiting value exceeded

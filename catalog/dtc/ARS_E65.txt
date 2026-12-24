@@ -12,15 +12,15 @@
 005D57	learn lateral acceleration sensor
 005D58	gradient pressure sensor front axle
 005D59	gradient pressure sensor rear axle
-005D5A	consistence LWL
-005D5B	consistence pressure front axle
-005D5C	consistence pressure rear axle
-005D5D	consistence lateral acceleration sensor
-005D5E	consistence current measurement Prop-valve
-005D5F	consistence current measurement changing valves
-005D60	oillevel sensor
+005D5A	consistency LWL
+005D5B	consistency pressure front axle
+005D5C	consistency pressure rear axle
+005D5D	consistency lateral acceleration sensor
+005D5E	consistency current measurement proportional valve
+005D5F	consistency current measurement switching valves
+005D60	oil level sensor
 005D61	KL30 ARS-ECU
-005D62	ECU intern
+005D62	ECU internal
 005D63	implementing
 005D64	Coding data error
 005D65	status direction valve
@@ -52,8 +52,8 @@
 00D1DF	CAN Speed vehicle
 00D1E0	CAN Outside temperature
 00D1E1	CAN temperature engine cooling water
-00D1E2	CAN status Clamp 15
-00D1E3	CAN status Clamp 50 ingnition switch postion starter
+00D1E2	CAN status terminal 15
+00D1E3	CAN status terminal 50 ignition switch position starter
 00D1E4	CAN angle of steering wheel
 00D1E5	CAN engine-speed engine
 00D1E6	CAN Speed wheel front left or wheel front right
@@ -61,6 +61,6 @@
 00D1E8	CAN gradient angle of steering wheel
 00D1E9	CAN VIN
 00D1EA	CAN panel EDCK Program Comfort-Sport
-00D1EB	CAN current kilometres
+00D1EB	CAN current kilometers
 00D1EC	CAN status ABS
 00D1ED	CAN status DSC

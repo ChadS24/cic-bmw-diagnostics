@@ -1,34 +1,34 @@
-005208	Stellmotor Verkabelung
-0052D0	Inkrementalgeber DIR - Leitung
-0052D1	Inkrementalgeber Versorgung
-0052D2	Inkrementalgeber IMP - Leitung
-0052D4	Inkrementalgeber unplausibel
-005398	Prufsummenfehler Programmcode
-005399	Prufsummenfehler EEPROM
-00539A	Watchdog Fehlfunktion
-00539B	Pruffehler RAM
-00539D	Steuergerat interner Fehler
-00539E	Funktionsfehler VTG Gesamtsystem
-0053A0	Steuergerat nicht codiert bzw. Codierung ist fehlerhaft
-0053FB	Fehlende Versorgung
-0053FC	KL30 Versorgungsspannung
-0053FD	KL30g Versorgungsspannung
-0053FE	Unerwarteter Reset
-0053FF	Kl15 Plausibilitat
-005460	Motorstrommessung Plausibilitat
-005461	Fehler Stellmotoransteuerung
-005462	Fehler Stellmotor oder erhohter Kraftbedarf Kupplung
-005463	Bruch Mechanik
-0054C4	Kalibrierung fehlerhaft
-0054C5	Motorstrommessung Offset Strommessung
-0054C6	Olverschleiss
-0054C7	Modell - Inkrementalgeber unplausibel
-0054C8	Klassierwiderstand am Stellmotor
-0054C9	Temperatursensor am Stellmotor
-0055C0	Allrad Abschaltung. Abbruch VGSG-Allrad-Notlaufregelung wegen falscher CAN-Signale.
+005208	Servomotor wiring
+0052D0	Incremental encoder DIR - line
+0052D1	Incremental encoder supply
+0052D2	Incremental encoder IMP - line
+0052D4	Incremental encoder implausible
+005398	Checksum error program code
+005399	Checksum error EEPROM
+00539A	Watchdog malfunction
+00539B	RAM test error
+00539D	Control unit internal error
+00539E	Function error VTG overall system
+0053A0	Control unit not coded or coding is faulty
+0053FB	Missing supply
+0053FC	KL30 supply voltage
+0053FD	KL30g supply voltage
+0053FE	Unexpected reset
+0053FF	Kl15 plausibility
+005460	Motor current measurement plausibility
+005461	Error servomotor activation
+005462	Error servomotor or increased force requirement clutch
+005463	Mechanical breakage
+0054C4	Calibration faulty
+0054C5	Motor current measurement offset current measurement
+0054C6	Oil wear
+0054C7	Model - incremental encoder implausible
+0054C8	Classification resistor at servomotor
+0054C9	Temperature sensor on servomotor
+0055C0	All-wheel drive shutdown. VGSG all-wheel drive emergency control aborted due to incorrect CAN signals.
 0055C1	ALLRADVERLUST
-0055C2	Allrad Abschaltung. Keine DXC Sollmomentenvorgabe.
-0055C3	VGSG-Allrad-Notlaufregelung aktiviert. Keine DXC Sollmomentenvorgabe.
+0055C2	All-wheel drive shutdown. No DXC torque setpoint specification.
+0055C3	VGSG all-wheel emergency control activated. No DXC torque setpoint specification.
 0055C4	CAN_MESSAGE_SOLL_MOM_ANF, BB
 0055C5	CAN_MESSAGE_TORQUE_3, AA
 0055C6	CAN_MESSAGE_GESCHWINDIGKEIT_RAD, CE
@@ -62,4 +62,4 @@
 00CF62	CAN_TIMEOUT_WMOM_DRV_1, 143
 00CF63	CAN_TIMEOUT_WMOM_DRV_4, DC
 00CF64	CAN_TIMEOUT_WMOM_DRV_5, DD
-00FFFF	unbekannter Fehlerort
+00FFFF	unknown fault location

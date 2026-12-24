@@ -1,12 +1,12 @@
-00A268	JBIT2 IBus Line Fehler A268
-00A269	SOS Key Line Fehler A269
-00A26A	CrashLine Line Fehler A26A
-00A26B	TelCommander Line Fehler A26B ab FBI SW 6.B.0, PU 09/02: Fehlereintrag inaktiviert
-00A26C	JNAV IBus Line Fehler A26C
-00A26E	EEPROM Fehler A26E
-00A26F	TelCommander Taste hangt A26F
-00E14E	Obwohl Shutdown(Execute) geschickt wurde ging das Licht nicht aus. (Error_Light_Not_Off).
-00E150	Ringbruchdiagnose wurde durchgefuehrt (Error_Ring_Diagnose).
-00E151	Lange und/oder haeufige Unlocks (Error_Unlock_Long).
-00E152	Ein Device hat sich wegen Uebertemperatur abgeschaltet (Error_Temp_Shutdown).
-00FFFF	unbekannter Fehlerort
+00A268	JBIT2 IBus Line error A268
+00A269	SOS key line error A269
+00A26A	CrashLine line error A26A
+00A26B	TelCommander line error A26B from FBI SW 6.B.0, PU 09/02: fault entry deactivated
+00A26C	JNAV IBus Line error A26C
+00A26E	EEPROM error A26E
+00A26F	TelCommander button stuck A26F
+00E14E	Although shutdown(Execute) was sent the light did not go out. (Error_Light_Not_Off).
+00E150	Ring break diagnosis was performed (Error_Ring_Diagnose).
+00E151	Long and/or frequent unlocks (Error_Unlock_Long).
+00E152	A device has switched off due to overtemperature (Error_Temp_Shutdown).
+00FFFF	unknown fault location

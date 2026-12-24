@@ -1,52 +1,52 @@
-002711	Codierung: Steuergerat nicht codiert
-002712	Codierung: Fehler bei Codierung aufgetreten
-002713	Codierung: Signatur fur Daten ungultig
-002714	Codierung: Codierung passt nicht zum Fahrzeug
-002715	Codierung: Unplausible Daten wahrend Transaktion
-025F00	Energiesparmode aktiv
+002711	Coding: control unit not coded
+002712	Coding: error occurred during coding
+002713	Coding: signature for data invalid
+002714	Coding: coding does not match the vehicle
+002715	Coding: implausible data during transaction
+025F00	Energy saving mode active
 027E00	VSM_EVENT_OPMODE
 02FF5F	DUMMY_APPLICATION_DTC
-800600	Interner Komponentenfehler Steuergerat
-800601	Interner Komponentenfehler Kamera
-800603	Interner Softwarefehler
-800604	Temperatur unterhalb des Arbeitsbereichs
-800605	Temperatur oberhalb des Arbeitsbereichs
-800606	Unterspannung erkannt
-800607	Uberspannung erkannt
-800608	Sensorsichtfeld verdeckt
-800609	Horizontale Dejustage erkannt
-80060A	Vertikale Dejustage erkannt
-80060B	Sensitivitat verstellt
-80060C	Interner Komponentenfehler ALS-Sensor
-800611	Codierung: Steuergerat nicht codiert
-800612	Codierung: Fehler bei Codierung aufgetreten
-800613	Codierung: Signatur fur Daten ungultig
-800614	Codierung: Codierung passt nicht zum Fahrzeug
-800615	Codierung: Unplausible Daten wahrend Transaktion
-E0C40B	K-CAN Bus: Defekt erkannt
+800600	Internal component error control unit
+800601	Internal component error camera
+800603	Internal software error
+800604	Temperature below working range
+800605	Temperature above working range
+800606	Undervoltage detected
+800607	Overvoltage detected
+800608	Sensor field of view obstructed
+800609	Horizontal misalignment detected
+80060A	Vertical misalignment detected
+80060B	Sensitivity adjusted
+80060C	Internal component error ALS sensor
+800611	Coding: control unit not coded
+800612	Coding: error occurred during coding
+800613	Coding: signature for data invalid
+800614	Coding: coding does not match the vehicle
+800615	Coding: implausible data during transaction
+E0C40B	K-CAN bus: defect detected
 E0C414	K-CAN Control Module Bus OFF
 E0CBFF	DUMMY_NETWORK_DTC
-E0D400	Botschaft (0x2ca , Aussentemperatur): Ausfall
-E0D401	Botschaft (0x1ee ,Bedienung Lenkstocktaster): Ausfall
-E0D402	Botschaft (0x3f9 , Daten Antriebsstrang 2): Ausfall
-E0D403	Botschaft (0x202 , Dimmung): Ausfall
-E0D404	Botschaft (0x380 , Fahrgestellnummer): Ausfall
-E0D405	Botschaft (0x3a0 , Fahrzeugzustand): Ausfall
-E0D406	Botschaft (0x1a1 , Geschwindigkeit Fahrzeug): Ausfall
-E0D407	Botschaft (0x19f , Giergeschwindigkeit Fahrzeug): Ausfall
-E0D408	Botschaft (0x330 , Kilometerstand Reichweite): Ausfall
-E0D409	Botschaft (0x21a , Lampenzustand): Ausfall
-E0D40A	Botschaft (0x199 , Laengsbeschleunignung Schwerpunkt): Ausfall
-E0D40B	Botschaft (0x226 , Regensensor Wischgeschwindigkeit): Ausfall
-E0D40C	Botschaft (0x328 , Relativzeit): Ausfall
-E0D40D	Botschaft (0x36a, Status FLA): Ausfall
-E0D40E	Botschaft (0x3b0 , Status Gang Rueckwaerts): Ausfall
-E0D40F	Botschaft (0x12f, Klemmenstatus): Ausfall
-E0EC00	Signal (0x1ee) ungultig empfangen: Bedienung Lenkstocktaster
-E0EC01	Signal (0x3f9) ungultig empfangen: Status Gangwahl Antrieb
-E0EC02	Signal (0x202) ungultig empfangen: Steuerung Beleuchtung Schalter
-E0EC03	Signal (0x1a1) ungultig empfangen: Fahrzustand Fahrzeug
-E0EC04	Signal (0x1a1) ungultig empfangen: Geschwindigkeit Fahrzeug Schwerpunkt
-E0EC05	Signal (0x19f) ungultig empfangen: Giergeschwindigkeit Fahrzeug
-E0EC06	Signal (0x3b0) ungultig empfangen: Status Gang Ruckwarts
-FFFFFF	unbekannter Fehlerort
+E0D400	Message (0x2ca , outside temperature): failure
+E0D401	Message (0x1ee ,steering column button operation): failure
+E0D402	Message (0x3f9 , data drivetrain 2): failure
+E0D403	Message (0x202 , dimming): failure
+E0D404	Message (0x380 , VIN): failure
+E0D405	Message (0x3a0 , vehicle condition): failure
+E0D406	Message (0x1a1 , vehicle speed): failure
+E0D407	Message (0x19f , vehicle yaw rate): failure
+E0D408	Message (0x330 , mileage/range): failure
+E0D409	Message (0x21a , lamp status): failure
+E0D40A	Message (0x199 , longitudinal acceleration center of gravity): failure
+E0D40B	Message (0x226 , rain sensor wiper speed): failure
+E0D40C	Message (0x328 , relative time): failure
+E0D40D	Message (0x36a, status FLA): failure
+E0D40E	Message (0x3b0 , status reverse gear): failure
+E0D40F	Message (0x12f, terminal status): failure
+E0EC00	Signal (0x1ee) received invalid: operation steering column stalk button
+E0EC01	Signal (0x3f9) received invalid: status gear selection drive
+E0EC02	Signal (0x202) received invalid: control lighting switch
+E0EC03	Signal (0x1a1) received invalid: vehicle driving state
+E0EC04	Signal (0x1a1) received invalid: vehicle speed center of gravity
+E0EC05	Signal (0x19f) received invalid: vehicle yaw rate
+E0EC06	Signal (0x3b0) received invalid: status reverse gear
+FFFFFF	unknown fault location

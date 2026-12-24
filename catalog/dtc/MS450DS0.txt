@@ -1,21 +1,21 @@
 000000	0000 failure location not dated
 002712	DMTL magnetic valve: controlled
-002715	Lamdasensor heater before cat bank 2: controller
-002716	Lamdasensor heater after cat bank 1: controller
-002717	Lamdasensor heater after cat bank 2: controller
+002715	Oxygen sensor heater before cat bank 2: controller
+002716	Oxygen sensor heater after cat bank 1: controller
+002717	Oxygen sensor heater after cat bank 2: controller
 002718	Canshaft generator: positioning
 002719	crank shaft sensor: cycle duration
 00271A	O2-sensor before KAT Bank 1: signal
 00271C	O2-sensor behind KAT Bank 1: signal
-00271D	Lamdasensor heater before cat bank 1: controller
-00271F	Lambdasensor aging bank 1: periode duration
-002720	Lambdasensor aging bank 1: switching time
-002721	Lambdasensor aging after cat bank 1
+00271D	Oxygen sensor heater before cat bank 1: controller
+00271F	Oxygen sensor aging bank 1: period duration
+002720	Oxygen sensor aging bank 1: switching time
+002721	Oxygen sensor aging after cat bank 1
 002722	O2-sensor before KAT Bank 2: signal
 002724	O2-sensor behind KAT Bank 1: signal
-002725	Lambdasensor aging bank 2: periode duration
-002726	Lambdasensor aging bank 2: switching time
-002727	Lambdasensor aging after cat bank 2
+002725	Oxygen sensor aging bank 2: period duration
+002726	Oxygen sensor aging bank 2: switching time
+002727	Oxygen sensor aging after cat bank 2
 002734	Throttle flap poti 1: signal not plausible against heated film air mass sensor
 002735	Throttle flap poti 2: signal not plausible against heated film air mass sensor
 002737	EWS 3.3 manipulation protection
@@ -32,8 +32,8 @@
 002746	mis-fire cylinder 2
 002747	mis-fire cylinder 4
 00274E	mis-fire on several cylinders
-002750	Throttle flap-position controller: stikes for a short time
-002751	Throttle flap-position controller: stikes all the time
+002750	Throttle valve position controller: sticks for a short time
+002751	Throttle valve position controller: sticks all the time
 002752	Throttle flap-position controller: hard movement
 002753	Ignition coil cyl. 1
 002754	Ignition coil cyl. 5
@@ -41,8 +41,8 @@
 002756	Ignition coil cyl. 6
 002757	Ignition coil cyl. 2
 002758	Ignition coil cyl. 4
-002760	Secondar air system
-002761	Secondar air system
+002760	Secondary air system
+002761	Secondary air system
 002762	secondary air valve
 002764	Relay sec.air pump: controller
 002765	solenoid valve secondary air: activation
@@ -58,15 +58,15 @@
 002778	clutch switch
 002779	DME-selftest: RAM
 002783	heated film at air mass measuring sensor
-002786	Throttel flap poti 1
-002787	Throttel flap poti 2
+002786	Throttle valve potentiometer 1
+002787	Throttle valve potentiometer 2
 002788	Vehicle speed
 00278B	Temp.sensor engine cooling
 00278C	Temp.sensor intake air
 00278D	Temp.sensor radiator
-00278F	generator: under uproar
+00278F	generator: under-excited
 002790	coolant-outlet-temperature: implausible
-002794	Throttel flap controller
+002794	Throttle valve controller
 002796	Throttle flap: adaption wrong
 00279B	thermostat look-up table cooling: mechanic
 00279C	Therm. mapping cooling: control
@@ -82,7 +82,7 @@
 0027A9	Injection valve cyl. 6
 0027AA	Injection valve cyl. 2
 0027AB	Injection valve cyl. 4
-0027B2	break-light-switch: signal
+0027B2	brake-light-switch: signal
 0027B4	Ambient-pressure sensor
 0027B5	Camshaft control inlet bank1: controller
 0027B7	Gas pump relay: control
@@ -91,8 +91,8 @@
 0027BD	Camshaft control outlet bank1: controller
 0027C2	AC-compressor controller
 0027C3	Therm. oil level sensor
-0027C4	main relais
-0027C5	break-light-test-switch: signal
+0027C4	main relay
+0027C5	brake-light-test-switch: signal
 0027C7	Main relay: switching delay
 0027CA	DMTL pump: controlled
 0027CC	DMTL: leakage
@@ -103,8 +103,8 @@
 0027D2	Ignition cyl. 6
 0027D3	Ignition cyl. 2
 0027D4	Ignition cyl. 4
-0027D6	Ideal controller: position closed
-0027D7	Ideal controller: position open
+0027D6	Idle controller: position closed
+0027D7	Idle controller: position open
 0027D9	DMTL heater: controlled
 0027DA	BSD-generator
 0027DB	accelerator pedal and brake pedal: signal implausible
@@ -121,7 +121,7 @@
 0027F7	Pedal input poti1
 0027F8	Pedal input poti2
 0027F9	Start auto.: control
-0027FB	controlled air managment: activation
+0027FB	controlled air management: activation
 002800	Telegram (I-combi 2) missing from combi-ECU
 002801	idle-speed implausible (air leakage)
 002804	driving speed regulation: requirement
@@ -136,8 +136,8 @@
 00280E	Telegram (SMG 1) missing from SMG-ECU
 00280F	message (ASC 4) missing from ASC-ECU
 002811	local CAN communication error
-002812	oil tempture
-00281A	telegramm (TxU) missing
+002812	oil temperature
+00281A	telegram (TxU) missing
 00281B	Telegram (EKP) missing from EKP-ECU
 00281C	bit serial data interface (BSD): signal
 00281D	BSD generator: signal
@@ -145,8 +145,8 @@
 00282F	PT-CAN communication error
 002830	DME-selftest: checksum
 002831	DME self diagnostics: CPU monitoring
-00283A	Olzustandssensor
-00283F	Oil pressure switch: signal un feasible
+00283A	Oil condition sensor
+00283F	Oil pressure switch: signal implausible
 002869	DME self diagnostics: RAM-check failed
 00286A	DME self diagnostics: knock sensor module
 00286B	DME self diagnostics: multi output module
@@ -194,30 +194,30 @@
 0028C2	O2-sensor before KAT Bank 2
 0028C3	O2-sensor heater before KAT Bank 1: function
 0028C4	O2-sensor heater before KAT Bank 2: function
-0028C5	Lambdasensor after cat bank1: systemcheck
-0028C6	Lambdasensor after cat bank2: systemcheck
+0028C5	Oxygen sensor after cat bank 1: system check
+0028C6	Oxygen sensor after cat bank 2: system check
 0028CA	Ozone exchange: too low
 0028CB	Ozone sensor 2
 0028CC	Ozone sensor 1
-0028CF	full pump: emergency switch off
+0028CF	fuel pump: emergency switch off
 0028D0	Fuel pump
 0028DD	air mass system
 0028E6	O2-sensor bank1 analysis unit: self-test
 0028E7	O2-sensor bank2 analysis unit: self-test
-0028E8	Lambdasensor bank1: trimm control
-0028E9	Lambdasensor bank2: trimm control
+0028E8	Oxygen sensor bank 1: trim control
+0028E9	Oxygen sensor bank 2: trim control
 0028EA	O2-sensor behind KAT Bank 1: signal
 0028EB	O2-sensor behind KAT Bank 2: signal
-0028EC	Lambdasensor after cat bank1: after full load
-0028ED	Lambdasensor after cat bank2: after full load
-0028F0	Lambdasensor after cat bank1: systemcheck
-0028F1	Lambdasensor after cat bank2: systemcheck
-0028F2	Lambdasensor bank1: trimm control
-0028F3	Lambdasensor bank2: trimm control
-0028F4	Lambdasensor before cat bank1: cold test
-0028F5	Lambdasensor before cat bank2: cold test
-0028F6	Lambdasensor after cat bank1: cold test
-0028F7	Lambdasensor after cat bank2: cold test
+0028EC	Oxygen sensor after cat bank 1: after full load
+0028ED	Oxygen sensor after cat bank 2: after full load
+0028F0	Oxygen sensor after cat bank 1: system check
+0028F1	Oxygen sensor after cat bank 2: system check
+0028F2	Oxygen sensor bank 1: trim control
+0028F3	Oxygen sensor bank 2: trim control
+0028F4	Oxygen sensor before cat bank 1: cold test
+0028F5	Oxygen sensor before cat bank 2: cold test
+0028F6	Oxygen sensor after cat bank 1: cold test
+0028F7	Oxygen sensor after cat bank 2: cold test
 0028F9	roughness: segment time measurement
 0028FA	torque in shift phase
 0028FB	Active Cruise Control (ACC)
@@ -225,51 +225,51 @@
 002900	DME-selftest
 00293C	telegram monitoring: torque requirement AFS
 00293D	telegram monitoring: EKP
-002947	Telgram monitoring: torque request ACC
+002947	Telegram monitoring: torque request ACC
 002948	Telegram monitoring: ARS
 002949	Telegram monitoring: CAS
-00294A	Telgram monitoring: torque request SMG
+00294A	Telegram monitoring: torque request SMG
 00294B	Telegram monitoring: speed DSC
 00294C	Telegram monitoring: status DSC
-00294D	Telgram monitoring: torque request EGS
-00294E	Telegram monitoring: transmition data EGS/SMG
-00294F	Telgram monitoring: torque request SMG
+00294D	Telegram monitoring: torque request EGS
+00294E	Telegram monitoring: transmission data EGS/SMG
+00294F	Telegram monitoring: torque request SMG
 002950	Telegram monitoring: AC
 002951	Telegram monitoring: temp. combi
 002952	Telegram monitoring: km-count combi
 002953	Telegram monitoring: status combi
-002954	Telegram monitoring: batt.voltage powermodul
-002955	Telegram monitoring: charge voltage powermodul
+002954	Telegram monitoring: batt. voltage power module
+002955	Telegram monitoring: charge voltage power module
 002956	Telegram monitoring: cruise control
 002957	Telegram monitoring: steering angle
 002958	Telegram monitoring: sport switch
 002960	O2-sensor before KAT Bank 1
 002961	O2-sensor before KAT Bank 2
-002962	Lambdasensor before cat bank1: dynamics
-002963	Lambdasensor before cat bank2: dynamics
-002964	Lambdasensor before cat bank1: ceramic temp.
-002965	Lambdasensor before cat bank2: ceramic temp.
+002962	Oxygen sensor before cat bank 1: dynamics
+002963	Oxygen sensor before cat bank 2: dynamics
+002964	Oxygen sensor before cat bank 1: ceramic temp.
+002965	Oxygen sensor before cat bank 2: ceramic temp.
 002966	O2-sensor before KAT Bank 1: signal
 002967	O2-sensor before KAT Bank 2: signal
-00296A	Lambda sensors befor cat switched
+00296A	Oxygen sensors before catalytic converter swapped
 00296B	Lambda sensors after cat switched
 002973	O2-sensor before KAT Bank 1: lines
 002974	O2-sensor before KAT Bank 2: lines
-002986	Lambdasensor before cat bank1: systemcheck
-002987	Lambdasensor before cat bank2: systemcheck
-002988	Lambdasensor before cat bank1: systemcheck
-002989	Lambdasensor before cat bank2: systemcheck
-002990	NOx-sensor 1: systemcheck
-002991	NOx-sensor 2: systemcheck
-002992	NOx-sensor 1: systemcheck dynamic
-002993	NOx-sensor 2: systemcheck dynamic
+002986	Oxygen sensor before cat bank 1: system check
+002987	Oxygen sensor before cat bank 2: system check
+002988	Oxygen sensor before cat bank 1: system check
+002989	Oxygen sensor before cat bank 2: system check
+002990	NOx-sensor 1: system check
+002991	NOx-sensor 2: system check
+002992	NOx-sensor 1: system check dynamic
+002993	NOx-sensor 2: system check dynamic
 002994	NOx-sensor 1: heater power
 002995	NOx-sensor 2: heater power
-002996	NOx-sensor 1: systemcheck plausibility
+002996	NOx-sensor 1: system check plausibility
 002997	NOx-sensor 2: OBD-II-diagnostics plausibility
-002998	NOx-sensor 1: systemcheck
-002999	NOx-sensor 2: systemcheck
-00299A	error managment EGS
+002998	NOx-sensor 1: system check
+002999	NOx-sensor 2: system check
+00299A	error management EGS
 00299B	battery sensor: signal
 00299C	batterysensor: Function
 00299D	battery sensor: data transmission
@@ -279,16 +279,16 @@
 0029A1	O2-sensor behind KAT Bank 1: signal
 0029A2	O2-sensor before KAT Bank 2: signal
 0029A3	O2-sensor before KAT Bank 2: signal
-0029A4	Lamdasensor heater before cat bank 1: controller
-0029A5	Lamdasensor heater before cat bank 2: controller
+0029A4	Oxygen sensor heater before cat bank 1: controller
+0029A5	Oxygen sensor heater before cat bank 2: controller
 0029A6	O2-sensor before KAT Bank 1: signal
 0029A7	O2-sensor before KAT Bank 1: signal
 0029A8	telegram monitoring failure: network failure power management
-0029A9	telegram monitoring failure: battery Powermanagement
+0029A9	telegram monitoring failure: battery power management
 0029AB	torque request with CAN
 0029AE	Tank flap
 0029AF	telegram and signal monitoring KL.15
-0029B5	Secondar air system
+0029B5	Secondary air system
 0029B6	cylinder switch off
 002AD8	EAC-Sensor, Control
 002AD9	EAC-Sensor, Coding
@@ -297,7 +297,7 @@
 002DC6	tank filling level value, Plausibility
 002EFF	electric ventilation, self diagnostics
 002F09	intake air temperature sensor, Plausibility
-002F4F	Fahrzeuggeschwindigkeit, Plausibility
+002F4F	Vehicle speed, plausibility
 002F99	environment temperature sensor, Plausibility
 002F9A	environment temperature sensor, communication
 003C1D	crank shaft sensor: signal
@@ -317,11 +317,11 @@
 00CD9C	telegram monitoring (speed, 1A0)
 00CD9D	telegram monitoring (gearbox data, BA)
 00CD9F	telegram monitoring (mileage, 330)
-00CDA0	telegram monitoring (clamp status, 130)
-00CDA1	telegram monitoring (stearing angle, C4)
+00CDA0	telegram monitoring (terminal status, 130)
+00CDA1	telegram monitoring (steering angle, C4)
 00CDA2	telegram monitoring (power management battery voltage, 3B4)
 00CDA3	telegram monitoring (power management charging voltage, 334)
-00CDA4	telegram monitoring (status ARS-modul, 1AC)
+00CDA4	telegram monitoring (status ARS module, 1AC)
 00CDA5	telegram monitoring (status DSC, 19E)
 00CDA6	telegram monitoring (status EKP, 335)
 00CDA7	telegram monitoring (reverse gear, 3B0)

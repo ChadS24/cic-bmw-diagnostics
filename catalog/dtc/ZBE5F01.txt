@@ -1,59 +1,59 @@
-026800	Energiesparmode aktiv
-02FF68	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
-801580	Stellglied (Kippen/Rotieren): Unplausible Position erkannt
-801585	Unterspannung erkannt
-801586	Ueberspannung erkannt
-801590	Codierung: Steuergerat ist nicht codiert
-801591	Codierung: Codierung passt nicht zum Fahrzeug
-801592	Codierung: Fehler bei Codierung aufgetreten
-801593	Codierung: Signatur fur Daten ungultig
-801594	Codierung: Unplausible Daten wahrend Transaktion
-801595	Interner Komponetenfehler Touchfeld
-801599	Interner Steuergeratefehler
-80159A	Bedieneinheit Fond-Controller: Interner Steuergeratefehler
-80159B	Fondmodul: Suchbeleuchtung defekt
-E30415	IuK-CAN Physikalischer Busfehler
+026800	Energy saving mode active
+02FF68	Dummy fault memory entry in component error area for test purposes only
+801580	Actuator (tilting/rotating): implausible position detected
+801585	Undervoltage detected
+801586	Overvoltage detected
+801590	Coding: control unit is not coded
+801591	Coding: coding does not match the vehicle
+801592	Coding: error occurred during coding
+801593	Coding: signature for data invalid
+801594	Coding: implausible data during transaction
+801595	Internal component error touch pad
+801599	Internal control unit error
+80159A	Rear controller control panel: internal control unit error
+80159B	Rear module: search lighting defective
+E30415	IuK-CAN physical bus error
 E3041E	IuK-CAN Control Module Bus OFF
-E3045F	BODY-CAN Physikalischer Busfehler
+E3045F	BODY-CAN physical bus error
 E30468	BODY-CAN Control Module Bus OFF
-E30BFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
-E31400	Botschaft (0x202, Dimmung): Ausfall
-E31401	Botschaft (0x3A0, Fahrzeugzustand): Ausfall
-E31402	Botschaft (0x330,KilometerstandReichweite): Ausfall
-E31403	Botschaft (0x12F,Klemmen): Ausfall
-E31404	Botschaft (0x3C, CON_VEH): Ausfall (Sender ZGW sendet nicht)
-E31405	Botschaft (0x393,LCD_Helligkeit_Regelung): Ausfall
-E32407	Signal (0x202) ungultig empfangen: Steuerung_Beleuchtung_Schalter
-E32408	Signal (0x330) ungultig empfangen: Wegstrecke_Kilometer
-E32409	Signal (0x12F) ungultig empfangen: Status_Fahrzeug_Zustand
-E3240A	Signal (0x12F) ungultig empfangen: Status_Klemme
-E3240B	Signal (0x271) ungultig empfangen: Sender_Konfiguration_Profil_Drehgeber_Fond_Infotainment
-E3240C	Signal (0x271) ungultig empfangen: Option_Konfiguration_Profil_Drehgeber_Fond_Infotainment
-E3240D	Signal (0x271) ungultig empfangen: Empfanger_Konfiguration_Profil_Drehgeber_Fond_Infotainment
-E3240E	Signal (0x271) ungultig empfangen: Handle_Konfiguration_Profil_Drehgeber_Fond_Infotainment
-E3240F	Signal (0x271) ungultig empfangen: Maximal_Anzahl_Raste_Profil_Drehgeber_Fond_Infotainment
-E32411	Signal (0x271) ungultig empfangen: Start_Position_Profil_Drehgeber_Fond_Infotainment
-E32413	Signal (0x271) ungultig empfangen: Sensorverbund_Konfiguration_Profil_Drehgeber_Fond_Infotainment
-E32414	Signal (0x580,ID2 = 152) ungultig empfangen: Sender_Setzen_Teilnehmer_Bedienelement
-E32415	Signal (0x580,ID2 = 152) ungultig empfangen: Empfanger_Setzen_Teilnehmer_Bedienelement
-E32416	Signal (0x580,ID2 = 152) ungultig empfangen: Teilnehmer_Setzen_Teilnehmer_Bedienelement
-E32417	Signal (0x580,ID2 = 152) ungultig empfangen: Sensorverbund_Setzen_Teilnehmer_Bedienelement
-E32418	Signal (0x580,ID2 = 152) ungultig empfangen: Sensor_Setzen_Teilnehmer_Bedienelement
-E32419	Signal (0x393) ungultig empfangen: Ziel_LCD_Leuchtdichte
-E3241A	Signal (0x393) ungultig empfangen: Dampfung_LCD_Leuchtdichte
-E3241B	Signal(0x268) ungultig empfangen: Sender_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
-E3241C	Signal(0x268) ungultig empfangen: Empfanger_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
-E3241D	Signal(0x268) ungultig empfangen: Sensorverbund_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
-E3241E	Signal(0x268) ungultig empfangen: Anzeige_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
-E3241F	Signal(0x268) ungultig empfangen: Typ_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
-E32420	Signal(0x268) ungultig empfangen: Zeit_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
-E32421	Signal(0x268) ungultig empfangen: Einschaltzeit_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
-E32422	Signal(0x268) ungultig empfangen: Ausschaltzeit_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
-E32423	Signal (0x580,ID2 = 156) ungultig empfangen: Sender_Konfiguration_Profil_Drehgeber_Anwender
-E32424	Signal (0x580,ID2 = 156) ungultig empfangen: Option_Konfiguration_Profil_Drehgeber_Anwender
-E32425	Signal (0x580,ID2 = 156) ungultig empfangen: Empfanger_Konfiguration_Profil_Drehgeber_Anwender
-E32426	Signal (0x580,ID2 = 156) ungultig empfangen: Sensorverbund_Konfiguration_Profil_Drehgeber_Anwender
-E32427	Signal (0x580,ID2 = 156) ungultig empfangen: Start_Position_Profil_Drehgeber_Anwender
-E32428	Signal (0x580,ID2 = 156) ungultig empfangen: Handle_Konfiguration_Profil_Drehgeber_Anwender
-E32429	Signal (0x580,ID2 = 152) ungultig empfangen: Handle_Setzen_Teilnehmer_Bedienelement
-FFFFFF	unbekannter Fehlerort
+E30BFF	Dummy fault memory entry in network error area for test purposes only
+E31400	Message (0x202, dimming): failure
+E31401	Message (0x3A0, vehicle status): failure
+E31402	Message (0x330,mileage/range): failure
+E31403	Message (0x12F,terminals): failure
+E31404	Message (0x3C, CON_VEH): failure (transmitter ZGW not transmitting)
+E31405	Message (0x393,LCD_Helligkeit_Regelung): failure
+E32407	Signal (0x202) received invalid: Steuerung_Beleuchtung_Schalter
+E32408	Signal (0x330) received invalid: Wegstrecke_Kilometer
+E32409	Signal (0x12F) received invalid: Status_Fahrzeug_Zustand
+E3240A	Signal (0x12F) received invalid: Status_Klemme
+E3240B	Signal (0x271) received invalid: Sender_Konfiguration_Profil_Drehgeber_Fond_Infotainment
+E3240C	Signal (0x271) received invalid: Option_Konfiguration_Profil_Drehgeber_Fond_Infotainment
+E3240D	Signal (0x271) received invalid: Empfanger_Konfiguration_Profil_Drehgeber_Fond_Infotainment
+E3240E	Signal (0x271) received invalid: Handle_Konfiguration_Profil_Drehgeber_Fond_Infotainment
+E3240F	Signal (0x271) received invalid: Maximal_Anzahl_Raste_Profil_Drehgeber_Fond_Infotainment
+E32411	Signal (0x271) received invalid: Start_Position_Profil_Drehgeber_Fond_Infotainment
+E32413	Signal (0x271) received invalid: Sensorverbund_Konfiguration_Profil_Drehgeber_Fond_Infotainment
+E32414	Signal (0x580,ID2 = 152) received invalid: Sender_Setzen_Teilnehmer_Bedienelement
+E32415	Signal (0x580,ID2 = 152) received invalid: Empfanger_Setzen_Teilnehmer_Bedienelement
+E32416	Signal (0x580,ID2 = 152) received invalid: Teilnehmer_Setzen_Teilnehmer_Bedienelement
+E32417	Signal (0x580,ID2 = 152) received invalid: Sensorverbund_Setzen_Teilnehmer_Bedienelement
+E32418	Signal (0x580,ID2 = 152) received invalid: Sensor_Setzen_Teilnehmer_Bedienelement
+E32419	Signal (0x393) received invalid: Ziel_LCD_Leuchtdichte
+E3241A	Signal (0x393) received invalid: Dampfung_LCD_Leuchtdichte
+E3241B	Signal(0x268) received as invalid: Sender_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
+E3241C	Signal(0x268) received as invalid: Empfanger_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
+E3241D	Signal(0x268) received as invalid: Sensorverbund_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
+E3241E	Signal(0x268) received as invalid: Anzeige_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
+E3241F	Signal(0x268) received as invalid: Typ_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
+E32420	Signal(0x268) received as invalid: Zeit_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
+E32421	Signal(0x268) received as invalid: Einschaltzeit_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
+E32422	Signal(0x268) received as invalid: Ausschaltzeit_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
+E32423	Signal (0x580,ID2 = 156) received invalid: Sender_Konfiguration_Profil_Drehgeber_Anwender
+E32424	Signal (0x580,ID2 = 156) received invalid: Option_Konfiguration_Profil_Drehgeber_Anwender
+E32425	Signal (0x580,ID2 = 156) received invalid: Empfanger_Konfiguration_Profil_Drehgeber_Anwender
+E32426	Signal (0x580,ID2 = 156) received invalid: Sensorverbund_Konfiguration_Profil_Drehgeber_Anwender
+E32427	Signal (0x580,ID2 = 156) received invalid: Start_Position_Profil_Drehgeber_Anwender
+E32428	Signal (0x580,ID2 = 156) received invalid: Handle_Konfiguration_Profil_Drehgeber_Anwender
+E32429	Signal (0x580,ID2 = 152) received invalid: Handle_Setzen_Teilnehmer_Bedienelement
+FFFFFF	unknown fault location

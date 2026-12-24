@@ -1,54 +1,54 @@
-024800	Energiesparmode aktiv
+024800	Energy saving mode active
 02FF48	DEBUG_DMClient_TriggerDTCEntry - Application DTC
-800D01	FBAS-Eingang 1: kein Video- oder Sync-Signal vorhanden
-800D02	FBAS-Eingang 2: kein Video- oder Sync-Signal vorhanden
-800D03	FBAS-Eingang 3: kein Video- oder Sync-Signal vorhanden
-800D04	FBAS-Eingang 4: kein Video- oder Sync-Signal vorhanden
-800D05	FBAS-Eingang 5: kein Video- oder Sync-Signal vorhanden
-800D06	FBAS-Eingang 6: kein Video- oder Sync-Signal vorhanden
-800D07	FBAS-Eingang 7: kein Video- oder Sync-Signal vorhanden
-800D21	FBAS-Eingang 1: Signal ausserhalb der Toleranz
-800D22	FBAS-Eingang 2: Signal ausserhalb der Toleranz
-800D23	FBAS-Eingang 3: Signal ausserhalb der Toleranz
-800D24	FBAS-Eingang 4: Signal ausserhalb der Toleranz
-800D25	FBAS-Eingang 5: Signal ausserhalb der Toleranz
-800D26	FBAS-Eingang 6: Signal ausserhalb der Toleranz
-800D27	FBAS-Eingang 7: Signal ausserhalb der Toleranz
-800D40	Unzulassiger Videopfad empfangen
-800D41	FBAS-Ausgang 1: Kurzschluss
-800D42	FBAS-Ausgang 2: Kurzschluss
-800D43	FBAS-Ausgang 3: Kurzschluss
-800D44	FBAS-Ausgang 4: Kurzschluss
-800D45	FBAS-Ausgang 5: Kurzschluss
-800D46	FBAS-Ausgang 6: Kurzschluss
-800D47	FBAS-Ausgang 7: Kurzschluss
-800D61	FBAS-Ausgang 1: Unterbrechung oder fehlerhafte Senke
-800D62	FBAS-Ausgang 2: Unterbrechung oder fehlerhafte Senke
-800D63	FBAS-Ausgang 3: Unterbrechung oder fehlerhafte Senke
-800D64	FBAS-Ausgang 4: Unterbrechung oder fehlerhafte Senke
-800D65	FBAS-Ausgang 5: Unterbrechung oder fehlerhafte Senke
-800D66	FBAS-Ausgang 6: Unterbrechung oder fehlerhafte Senke
-800D67	FBAS-Ausgang 7: Unterbrechung oder fehlerhafte Senke
-800DA1	Unterspannung erkannt
-800DA2	Ueberspannung erkannt
-800DB0	Interner Steuergeraetefehler Hardware
-800DB8	Interner Steuergeraetefehler Software
-DB040B	K-CAN Bus: Defekt erkannt
+800D01	CVBS input 1: no video or sync signal present
+800D02	CVBS input 2: no video or sync signal present
+800D03	CVBS input 3: no video or sync signal present
+800D04	CVBS input 4: no video or sync signal present
+800D05	CVBS input 5: no video or sync signal present
+800D06	CVBS input 6: no video or sync signal present
+800D07	CVBS input 7: no video or sync signal present
+800D21	CVBS input 1: signal outside tolerance
+800D22	CVBS input 2: signal outside tolerance
+800D23	CVBS input 3: signal outside tolerance
+800D24	CVBS input 4: signal outside tolerance
+800D25	CVBS input 5: signal outside tolerance
+800D26	CVBS input 6: signal outside tolerance
+800D27	CVBS input 7: signal outside tolerance
+800D40	Impermissible video path received
+800D41	CVBS output 1: short circuit
+800D42	CVBS output 2: short circuit
+800D43	CVBS output 3: short circuit
+800D44	CVBS output 4: short circuit
+800D45	CVBS output 5: short circuit
+800D46	CVBS output 6: short circuit
+800D47	CVBS output 7: short circuit
+800D61	CVBS output 1: open circuit or faulty sink
+800D62	CVBS output 2: open circuit or faulty sink
+800D63	CVBS output 3: open circuit or faulty sink
+800D64	CVBS output 4: open circuit or faulty sink
+800D65	CVBS output 5: open circuit or faulty sink
+800D66	CVBS output 6: open circuit or faulty sink
+800D67	CVBS output 7: open circuit or faulty sink
+800DA1	Undervoltage detected
+800DA2	Overvoltage detected
+800DB0	Internal control unit error hardware
+800DB8	Internal control unit error software
+DB040B	K-CAN bus: defect detected
 DB0414	K-CAN: Control Module Bus OFF
 DB041E	IuK-CAN Control Module Bus OFF
 DB0BFF	DEBUG_DMClient_TriggerDTCEntry - Network DTC
-DB1400	Botschaft (0x2FB, CONFIG_VSW): Alive-Zahler-Fehler
-DB1401	Botschaft (0x12F, Klemmen): Ausfall
-DB1402	Botschaft (0x2CA, Aussentemperatur): Ausfall
-DB1403	Botschaft (0x328, Relativzeit): Ausfall
-DB1404	Botschaft (0x330, Kilometerstand/Reichweite): Ausfall
-DB1405	Botschaft (0x3A0, Fahrzeugzustand): Ausfall
-DB1407	Botschaft (0x3BE, Nachlaufzeit Stromversorgung): Ausfall
-DB2C01	Signal ([2FB]) ungultig empfangen: [SU_VSW_OUT_1]
-DB2C02	Signal ([2FB]) ungultig empfangen: [SU_VSW_OUT_2]
-DB2C03	Signal ([2FB]) ungultig empfangen: [SU_VSW_OUT_3]
-DB2C04	Signal ([2FB]) ungultig empfangen: [SU_VSW_OUT_4]
-DB2C05	Signal ([2FB]) ungultig empfangen: [SU_VSW_OUT_5]
-DB2C06	Signal ([2FB]) ungultig empfangen: [SU_VSW_OUT_6]
-DB2C07	Signal ([2FB]) ungultig empfangen: [SU_VSW_OUT_7]
-FFFFFF	unbekannter Fehlerort
+DB1400	Message (0x2FB, CONFIG_VSW): alive counter error
+DB1401	Message (0x12F, terminals): failure
+DB1402	Message (0x2CA, outside temperature): failure
+DB1403	Message (0x328, relative time): failure
+DB1404	Message (0x330, mileage/range): failure
+DB1405	Message (0x3A0, vehicle status): failure
+DB1407	Message (0x3BE, power supply after-run time): failure
+DB2C01	Signal ([2FB]) received invalid: [SU_VSW_OUT_1]
+DB2C02	Signal ([2FB]) received invalid: [SU_VSW_OUT_2]
+DB2C03	Signal ([2FB]) received invalid: [SU_VSW_OUT_3]
+DB2C04	Signal ([2FB]) received invalid: [SU_VSW_OUT_4]
+DB2C05	Signal ([2FB]) received invalid: [SU_VSW_OUT_5]
+DB2C06	Signal ([2FB]) received invalid: [SU_VSW_OUT_6]
+DB2C07	Signal ([2FB]) received invalid: [SU_VSW_OUT_7]
+FFFFFF	unknown fault location

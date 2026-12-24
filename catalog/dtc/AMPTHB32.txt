@@ -1,35 +1,35 @@
-023700	Energiesparmode aktiv
-02FF37	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
-B7F481	Codierung: Steuergerat ist nicht codiert
-B7F482	Codierung: Fehler bei Codierung aufgetreten
-B7F483	Codierung: Signatur fur Daten ungultig
-B7F484	Codierung: Codierung passt nicht zum Fahrzeug
-B7F485	Codierung: Unplausible Daten wahrend Transaktion
-B7F490	Interner Steuergeratefehler Software
-B7F491	Interner Steuergeratefehler Hardware
-B7F492	Ungultige Codierdaten fur Equalizing
-B7F4A0	Steuergerat: Ubertemperatur erkannt
-B7F4A1	Fehler Lautsprecherkanal links vorne (Mitteltoner, wenn getrennt angesteuert)
-B7F4A2	Fehler Lautsprecherkanal rechts vorne (Mitteltoner, wenn getrennt angesteuert)
-B7F4A3	Fehler Lautsprecherkanal Center vorne (Mitteltoner, wenn getrennt angesteuert)
-B7F4A4	Fehler Lautsprecherkanal Ture hinten links (Mitteltoner, wenn getrennt angesteuert)
-B7F4A5	Fehler Lautsprecherkanal Ture hinten rechts (Mitteltoner, wenn getrennt angesteuert)
-B7F4A6	Fehler Lautsprecherkanal links hinten (Mitteltoner, wenn getrennt angesteuert)
-B7F4A7	Fehler Lautsprecherkanal rechts hinten (Mitteltoner, wenn getrennt angesteuert)
-B7F4A8	Fehler Lautsprecherkanal Bass vorne links
-B7F4A9	Fehler Lautsprecherkanal Bass vorne rechts
-B7F4B5	Verbindung Verstarker zum Mikrophon 1: Leitungsunterbrechung
-B7F4B6	Verbindung Verstarker zum Mikrophon 1: Kurzschluss nach Plus
-B7F4B7	Verbindung Verstarker zum Mikrophon 1: Kurzschluss nach Masse
-B7F4BC	Kein RADON-Signal obwohl Motor lauft
-B7F4BD	Pegel auf ASD-Eingang obwohl Motor nicht lauft
-B7F4E0	Logikteil: Unterspannung erkannt
-B7F4E1	Lastteil: Unterspannung erkannt
-B7F4E2	Logikteil: Uberspannung erkannt
-B7F4E3	Lastteil: Uberspannung erkannt
-D6C43F	MOST: Empfanger hat Nachricht nicht abgenommen
+023700	Energy saving mode active
+02FF37	Dummy fault memory entry in component error area for test purposes only
+B7F481	Coding: control unit is not coded
+B7F482	Coding: error occurred during coding
+B7F483	Coding: signature for data invalid
+B7F484	Coding: coding does not match the vehicle
+B7F485	Coding: implausible data during transaction
+B7F490	Internal control unit error software
+B7F491	Internal control unit error hardware
+B7F492	Invalid coding data for equalizing
+B7F4A0	Control unit: overtemperature detected
+B7F4A1	Error loudspeaker channel left front (midrange, if separately activated)
+B7F4A2	Error loudspeaker channel right front (midrange, if separately activated)
+B7F4A3	Error loudspeaker channel center front (midrange, if separately activated)
+B7F4A4	Error loudspeaker channel door rear left (midrange, if separately activated)
+B7F4A5	Error loudspeaker channel door rear right (midrange, if separately activated)
+B7F4A6	Error loudspeaker channel left rear (midrange, if separately activated)
+B7F4A7	Error loudspeaker channel right rear (midrange, if separately activated)
+B7F4A8	Error loudspeaker channel bass front left
+B7F4A9	Error loudspeaker channel bass front right
+B7F4B5	Connection amplifier to microphone 1: open circuit
+B7F4B6	Connection amplifier to microphone 1: short circuit to B+
+B7F4B7	Connection amplifier to microphone 1: short circuit to ground
+B7F4BC	No RADON signal although engine running
+B7F4BD	Level at ASD input although engine not running
+B7F4E0	Logic section: undervoltage detected
+B7F4E1	Power section: undervoltage detected
+B7F4E2	Logic section: overvoltage detected
+B7F4E3	Power section: overvoltage detected
+D6C43F	MOST: receiver did not accept message
 D6C440	Reset
-D6C442	Abschaltung Ubertemperatur
+D6C442	Overtemperature shutdown
 D6C445	MOST: Reset
-D6CBFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
-FFFFFF	unbekannter Fehlerort
+D6CBFF	Dummy fault memory entry in network error area for test purposes only
+FFFFFF	unknown fault location

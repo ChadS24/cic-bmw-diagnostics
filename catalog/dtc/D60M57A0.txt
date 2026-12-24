@@ -1,28 +1,28 @@
 003E90	Crankshaft sensor, signal
 003E91	Crankshaft sensor, signal
-003EB0	Speed ??calculation
+003EB0	Speed calculation
 003EC0	Camshaft sensor, signal
 003EC1	Camshaft sensor, signal
 003EC7	Monitoring master / slave
 003EDC	variant coding
 003EDD	variant coding
-003EE0	Kuehlmitteltemperatursensor, Signal
-003EE1	Kuehlmitteltemperatursensor, Signal
-003EE2	Kuehlmitteltemperatursensor, Signal
-003EE3	Kuehlmitteltemperatursensor, Signal
-003EEA	Power Management quiescent current (Layer_PMRUHVERL)
-003EEB	Power Management quiescent current (Layer_PMRUHVERL)
-003EEC	Power Management quiescent current (Layer_PMRUHVERL)
-003EED	Power Management quiescent current (Layer_PMRUHVERL)
-003EF3	Kuehlmitteltemperatursensor, plausibility
-003EFA	Thermal Oelniveausensor (Layer_TOENS)
-003EFB	Thermal Oelniveausensor (Layer_TOENS)
-003EFC	Thermal Oelniveausensor (Layer_TOENS)
-003EFD	Thermal Oelniveausensor (Layer_TOENS)
-003F00	Ladedruckfuehler, Signal
-003F01	Ladedruckfuehler, Signal
-003F02	Ladedruckfuehler, Signal
-003F03	Ladedruckfuehler, Signal
+003EE0	Coolant temperature sensor, signal
+003EE1	Coolant temperature sensor, signal
+003EE2	Coolant temperature sensor, signal
+003EE3	Coolant temperature sensor, signal
+003EEA	Power management closed-circuit current (Layer_PMRUHVERL)
+003EEB	Power management closed-circuit current (Layer_PMRUHVERL)
+003EEC	Power management closed-circuit current (Layer_PMRUHVERL)
+003EED	Power management closed-circuit current (Layer_PMRUHVERL)
+003EF3	Coolant temperature sensor, plausibility
+003EFA	Thermal oil level sensor (Layer_TOENS)
+003EFB	Thermal oil level sensor (Layer_TOENS)
+003EFC	Thermal oil level sensor (Layer_TOENS)
+003EFD	Thermal oil level sensor (Layer_TOENS)
+003F00	Boost pressure sensor, signal
+003F01	Boost pressure sensor, signal
+003F02	Boost pressure sensor, signal
+003F03	Boost pressure sensor, signal
 003F0A	CAN bus C
 003F0B	CAN bus C
 003F0C	CAN bus C
@@ -60,21 +60,21 @@
 003F80	Ambient temperature sensor, signal
 003F81	Ambient temperature sensor, signal
 003F82	Ambient temperature sensor, signal
-003F90	Oeldrucksensor, Signal
-003F91	Oeldrucksensor, Signal
+003F90	Oil pressure sensor, signal
+003F91	Oil pressure sensor, signal
 003F97	Boost pressure plate, supply voltage
-003FA0	Oeltemperatursensor
-003FA1	Oeltemperatursensor
-003FA2	Oeltemperatursensor
-003FA3	Oeltemperatursensor
+003FA0	Oil temperature sensor
+003FA1	Oil temperature sensor
+003FA2	Oil temperature sensor
+003FA3	Oil temperature sensor
 003FC0	Air flow sensor
 003FD0	Air flow sensor
 003FE0	Air flow sensor
 003FE1	Air flow sensor
 003FF0	Air flow sensor
 003FF1	Air flow sensor
-004000	Kraftstofftemperaturfuehler, Signal
-004001	Kraftstofftemperaturfuehler, Signal
+004000	Fuel temperature sensor, signal
+004001	Fuel temperature sensor, signal
 004010	Exhaust back pressure sensor before particle filter, signal
 004011	Exhaust back pressure sensor before particle filter, signal
 004020	Exhaust gas temperature sensor before particle filter, signal
@@ -82,10 +82,10 @@
 004030	Exhaust gas temperature sensor upstream of the catalyst, signal
 004031	Exhaust gas temperature sensor upstream of the catalyst, signal
 004032	Exhaust gas temperature sensor upstream of the catalyst, signal
-004060	Ambient pressure sensor (in Steuergeraet installed), signal
-004061	Ambient pressure sensor (in Steuergeraet installed), signal
-004062	Ambient pressure sensor (in Steuergeraet installed), signal
-004063	Ambient pressure sensor (in Steuergeraet installed), signal
+004060	Ambient pressure sensor (installed in control unit), signal
+004061	Ambient pressure sensor (installed in control unit), signal
+004062	Ambient pressure sensor (installed in control unit), signal
+004063	Ambient pressure sensor (installed in control unit), signal
 004072	Clutch switch, signal
 004073	Clutch switch, signal
 004082	Brake light / brake test switch signals
@@ -107,14 +107,14 @@
 004113	Fault path of air condition power stage (N)
 004120	DDE main relay
 004121	DDE main relay
-004130	Swirl flap plate, driving
-004141	Swirl flap plate, driving
-004152	Swirl flap plate, driving
-004153	Swirl flap plate, driving
-004155	Exhaust flap plate, driving
-004156	Exhaust flap plate, driving
-004157	Exhaust flap plate, driving
-004158	Exhaust flap plate, driving
+004130	Swirl flap plate, activation
+004141	Swirl flap plate, activation
+004152	Swirl flap plate, activation
+004153	Swirl flap plate, activation
+004155	Exhaust flap plate, control
+004156	Exhaust flap plate, control
+004157	Exhaust flap plate, control
+004158	Exhaust flap plate, control
 004160	Relay pre-feed pump, control
 004161	Relay pre-feed pump, control
 004162	Relay pre-feed pump, control
@@ -130,25 +130,25 @@
 004188	Exhaust gas temperature sensor before Cat, Signal
 004191	Boost pressure plate, driving
 004195	Torque demand air conditioning
-00419A	Ambient pressure sensor (in Steuergeraet installed)
-00419B	Ambient pressure sensor (in Steuergeraet installed)
+00419A	Ambient pressure sensor (installed in control unit)
+00419B	Ambient pressure sensor (installed in control unit)
 0041A2	Boost pressure plate, driving
 0041A3	Boost pressure plate, driving
-0041A6	Embassy (CBS_RESET, 0x580)
-0041A7	Embassy (CBS_RESET, 0x580)
-0041A8	Embassy (CBS_RESET, 0x580)
-0041AA	Ladedruckfuehler
-0041AB	Ladedruckfuehler
-0041B0	Abgasrueckfuehrsteller, control
+0041A6	Message (CBS_RESET, 0x580)
+0041A7	Message (CBS_RESET, 0x580)
+0041A8	Message (CBS_RESET, 0x580)
+0041AA	Boost pressure sensor
+0041AB	Boost pressure sensor
+0041B0	Exhaust gas recirculation actuator, control
 0041B5	Fault path for Gearbox Temperature
 0041BA	Exhaust back pressure sensor
 0041BB	Exhaust back pressure sensor
-0041C0	Exhaust flap plate, driving
-0041C1	Exhaust flap plate, driving
-0041C2	Exhaust flap plate, driving
-0041C3	Exhaust flap plate, driving
+0041C0	Exhaust flap plate, control
+0041C1	Exhaust flap plate, control
+0041C2	Exhaust flap plate, control
+0041C3	Exhaust flap plate, control
 0041CD	Plausibility pressure sensors
-0041D1	Abgasrueckfuehrsteller, control
+0041D1	Exhaust gas recirculation actuator, control
 0041D5	Lambda probe signal Nernst
 0041D6	Lambda probe signal Nernst
 0041D7	Lambda probe signal Nernst
@@ -157,17 +157,17 @@
 0041DB	Engine mount 2, control
 0041DC	Engine mount 2, control
 0041DD	Engine mount 2, control
-0041E2	Abgasrueckfuehrsteller, control
-0041E3	Abgasrueckfuehrsteller, control
+0041E2	Exhaust gas recirculation actuator, control
+0041E3	Exhaust gas recirculation actuator, control
 0041E5	Lambda probe signal pump current
 0041E6	Lambda probe signal pump current
 0041E7	Lambda probe signal pump current
 0041E8	Lambda probe signal pump current
 0041ED	cyclic authentication
-0041F0	Elektroluefter, control
-0041F1	Elektroluefter, control
-0041F2	Elektroluefter, control
-0041F3	Elektroluefter, control
+0041F0	Electric fan, control
+0041F1	Electric fan, control
+0041F2	Electric fan, control
+0041F3	Electric fan, control
 0041F5	Lambda probe signal virtual ground
 0041F6	Lambda probe signal virtual ground
 0041F7	Lambda probe signal virtual ground
@@ -177,43 +177,43 @@
 004206	Lambda probe heating control
 004207	Lambda probe heating control
 004208	Lambda probe heating control
-00420B	Abgasrueckfuehr control the regeneration operation
+00420B	Exhaust gas recirculation control the regeneration operation
 004211	Glow plug cylinder 1, control
 004212	Glow plug cylinder 1, control
 004213	Glow plug cylinder 1, control
 004217	lambda probe
-00421B	Abgasrueckfuehr control 2 in the regeneration operation
+00421B	Exhaust gas recirculation control 2 in the regeneration operation
 004221	Glow plug cylinder 2, control
 004222	Glow plug cylinder 2, control
 004223	Glow plug cylinder 2, control
 004225	lambda probe
 004226	lambda probe
-00422A	Abgasrueckfuehr control the regeneration operation
+00422A	Exhaust gas recirculation control the regeneration operation
 004231	Glow plug cylinder 3, control
 004232	Glow plug cylinder 3, control
 004233	Glow plug cylinder 3, control
-004235	Steuergeraet internally 21
-004236	Steuergeraet internally 21
-00423A	Abgasrueckfuehr control 2 in the regeneration operation
+004235	Control unit internal 21
+004236	Control unit internal 21
+00423A	Exhaust gas recirculation control 2 in the regeneration operation
 004241	Glow plug cylinder 4, control
 004242	Glow plug cylinder 4, control
 004243	Glow plug cylinder 4, control
-004245	Steuergeraet internally 22
-004246	Steuergeraet internally 22
-00424D	trans tion mode RgnNrm
+004245	Control unit internal 22
+004246	Control unit internal 22
+00424D	transition mode RgnNrm
 004251	Glow plug cylinder 5, control
 004252	Glow plug cylinder 5, control
 004253	Glow plug cylinder 5, control
-004258	Steuergeraet internally 23
+004258	Control unit internal 23
 00425D	Accelerator pedal module potentiometer, plausibility
 004261	Glow plug cylinder 6, control
 004262	Glow plug cylinder 6, control
 004263	Glow plug cylinder 6, control
 004267	Lambda probe shunt detection
 00426E	BSD - communicate with subscriber 0 (Intelligent Battery Sensor)
-004271	Glow Plug cylinder 7, driving
-004272	Glow Plug cylinder 7, driving
-004273	Glow Plug cylinder 7, driving
+004271	Glow Plug cylinder 7, control
+004272	Glow Plug cylinder 7, control
+004273	Glow Plug cylinder 7, control
 004275	Lambda probe heating
 004276	Lambda probe heating
 00427E	BSD - communication with participants 1
@@ -222,10 +222,10 @@
 004283	Glow plug cylinder 8 control
 00428B	Boost pressure control low pressure stage, deviation
 00428E	BSD - communication with subscriber 2
-004293	Steuergeraet internally 16
+004293	Control unit internal 16
 00429A	Boost pressure control low pressure stage, deviation
 00429E	BSD - communication with participants 3
-0042AE	BSD - communication with participants 4 (Oelqualitaetssensor)
+0042AE	BSD - communication with participants 4 (oil quality sensor)
 0042B5	speed monitoring
 0042BE	BSD - communication with participants 5
 0042C0	Oil pressure indicator light, control
@@ -244,39 +244,39 @@
 0042F4	Fuel filter
 004302	Flow control valve, control
 004303	Flow control valve, control
-00430E	Embassy (VEHICLE TYPE, 0x388)
-00430F	Embassy (VEHICLE TYPE, 0x388)
+00430E	Message (VEHICLE TYPE, 0x388)
+00430F	Message (VEHICLE TYPE, 0x388)
 004310	Flow control valve, control
 004321	Flow control valve, control
-004324	Kuehlluftklappensystem
-004325	Embassy (DREHMOMENT_ANF_SSG, 0xBD)
-004326	Embassy (DREHMOMENT_ANF_SSG, 0xBD)
-004327	Embassy (DREHMOMENT_ANF_SSG, 0xBD)
-004328	Embassy (DREHMOMENT_ANF_SSG, 0xBD)
-004329	Kuehlluftklappensystem
-00432F	Kuehlluftklappensystem
+004324	Cooling air flap system
+004325	Message (DREHMOMENT_ANF_SSG, 0xBD)
+004326	Message (DREHMOMENT_ANF_SSG, 0xBD)
+004327	Message (DREHMOMENT_ANF_SSG, 0xBD)
+004328	Message (DREHMOMENT_ANF_SSG, 0xBD)
+004329	Cooling air flap system
+00432F	Cooling air flap system
 004332	Rail pressure control valve control
 004333	Rail pressure control valve control
-004334	Kuehlluftklappensystem
-004335	Kuehlerjalousie (controlled kidney), control
-004336	Kuehlerjalousie (controlled kidney), control
-004337	Kuehlerjalousie (controlled kidney), control
-004338	Kuehlerjalousie (controlled kidney), control
+004334	Cooling air flap system
+004335	Radiator shutter (controlled kidney), control
+004336	Radiator shutter (controlled kidney), control
+004337	Radiator shutter (controlled kidney), control
+004338	Radiator shutter (controlled kidney), control
 004340	Rail pressure control valve control
-004344	Kuehlluftklappensystem, control
-004349	Kuehlluftklappensystem, control
-00434E	Kuehlluftklappensystem, control
-00434F	Kuehlluftklappensystem, control
+004344	Cooling air flap system, control
+004349	Cooling air flap system, control
+00434E	Cooling air flap system, control
+00434F	Cooling air flap system, control
 004351	Rail pressure control valve control
 004360	Current regulation for rail pressure control valve
 004361	Current regulation for rail pressure control valve
 004362	Current regulation for rail pressure control valve
-00437D	Drehmomentueberwachung DCC
+00437D	Torque monitoring DCC
 004382	Rail pressure control valve actuator test
-00438A	Embassy (ANF_RADMOM_PT, 0xBF)
-00438B	Embassy (ANF_RADMOM_PT, 0xBF)
-00438C	Embassy (ANF_RADMOM_PT, 0xBF)
-00438D	Embassy (ANF_RADMOM_PT, 0xBF)
+00438A	Message (ANF_RADMOM_PT, 0xBF)
+00438B	Message (ANF_RADMOM_PT, 0xBF)
+00438C	Message (ANF_RADMOM_PT, 0xBF)
+00438D	Message (ANF_RADMOM_PT, 0xBF)
 004390	Charge air temperature sensor signal
 004391	Charge air temperature sensor signal
 004392	Charge air temperature sensor signal
@@ -297,14 +297,14 @@
 0043EA	Quantity average adaptation
 0043EB	Quantity average adaptation
 0043ED	Quantity average adaptation
-0043EF	Vorfoerderdrucksensor, offset test
+0043EF	Pre-supply pressure sensor, offset test
 0043F0	Electric heater, control
 0043F1	Electric heater, control
 0043F2	Electric heater, control
 0043F3	Electric heater, control
 0043FD	lambda probe
 0043FF	Fuel temperature sensor, plausibility
-004403	Steuergeraet internally 17
+004403	Control unit internal 17
 00440A	lambda probe
 00440B	lambda probe
 004410	Injector cylinder 1, control
@@ -335,10 +335,10 @@
 004441	Injector cylinder 4, control
 004442	Injector cylinder 4, control
 004443	Injector cylinder 4, control
-004445	Embassy (DREHMOMENT_ANF_AFS, 0xB9)
-004446	Embassy (DREHMOMENT_ANF_AFS, 0xB9)
-004447	Embassy (DREHMOMENT_ANF_AFS, 0xB9)
-004448	Embassy (DREHMOMENT_ANF_AFS, 0xB9)
+004445	Message (DREHMOMENT_ANF_AFS, 0xB9)
+004446	Message (DREHMOMENT_ANF_AFS, 0xB9)
+004447	Message (DREHMOMENT_ANF_AFS, 0xB9)
+004448	Message (DREHMOMENT_ANF_AFS, 0xB9)
 00444A	Injector cylinder 4, control
 00444B	Injector cylinder 4, control
 00444C	Injector cylinder 4, control
@@ -347,8 +347,8 @@
 004451	Injector cylinder 5, control
 004452	Injector cylinder 5, control
 004453	Injector cylinder 5, control
-004457	Embassy (STEERING ANGLE, 0xC4)
-004458	Embassy (STEERING ANGLE, 0xC4)
+004457	Message (STEERING ANGLE, 0xC4)
+004458	Message (STEERING ANGLE, 0xC4)
 00445A	Injector cylinder 5, control
 00445B	Injector cylinder 5, control
 00445C	Injector cylinder 5, control
@@ -361,13 +361,13 @@
 00446B	Injector cylinder 6, control
 00446C	Injector cylinder 6, control
 00446D	Injector cylinder 6, control
-004473	Steuergeraet internally 18
+004473	Control unit internal 18
 00447A	lambda probe
 00447B	lambda probe
-004480	Steuergeraet internally 19
+004480	Control unit internal 19
 00448A	lambda probe
 00448B	lambda probe
-004491	Steuergeraet internally 20
+004491	Control unit internal 20
 00449A	Boost pressure plate
 00449B	Boost pressure plate
 00449D	Boost pressure plate
@@ -418,10 +418,10 @@
 0044F7	Zero quantity adaptation injector cylinder 6
 0044F8	Zero quantity adaptation injector cylinder 6
 0044FC	Boost pressure plate
-004501	Abgasrueckfuehr control, control deviation
-004507	Abgasrueckfuehr control, control deviation
-00450A	Exhaust gas temperature control before Kat, deviation
-00450B	Exhaust gas temperature control before Kat, deviation
+004501	Exhaust gas recirculation control, control deviation
+004507	Exhaust gas recirculation control, control deviation
+00450A	Exhaust gas temperature control before cat, deviation
+00450B	Exhaust gas temperature control before cat, deviation
 00451A	Exhaust gas temperature control before particulate filter system deviation
 00451B	Exhaust gas temperature control before particulate filter system deviation
 004521	Boost pressure control, control deviation
@@ -432,46 +432,46 @@
 00453D	Powertrain CAN bus
 00455A	Current control for motor bearings, analog value acquisition
 00455B	Current control for motor bearings, analog value acquisition
-004560	Rail pressure plausibility quantitative control
-004567	Embassy (CODIERUNG_PM, 0x395)
-004568	Embassy (CODIERUNG_PM, 0x395)
+004560	Rail pressure plausibility quantity control
+004567	Message (CODIERUNG_PM, 0x395)
+004568	Message (CODIERUNG_PM, 0x395)
 00456A	Current control for motor bearings 2, analog value acquisition
 00456B	Current control for motor bearings 2, analog value acquisition
-004570	Rail pressure plausibility quantitative control
-004577	Embassy (CTR_CRASH_SWO_EKP, 0x135)
-004578	Embassy (CTR_CRASH_SWO_EKP, 0x135)
+004570	Rail pressure plausibility quantity control
+004577	Message (CTR_CRASH_SWO_EKP, 0x135)
+004578	Message (CTR_CRASH_SWO_EKP, 0x135)
 00457A	Exhaust gas temperature before cat, plausibility
 00457D	Exhaust gas temperature before cat, plausibility
-004580	Rail pressure plausibility quantitative control
+004580	Rail pressure plausibility quantity control
 004587	Fuel filter
 00458A	Exhaust gas temperature before cat during regeneration, plausibility
-004590	Rail pressure plausibility quantitative control
-004597	Embassy (PRGG_CCTR, 0x331)
-004598	Embassy (PRGG_CCTR, 0x331)
+004590	Rail pressure plausibility quantity control
+004597	Message (PRGG_CCTR, 0x331)
+004598	Message (PRGG_CCTR, 0x331)
 00459A	Exhaust gas temperature before particulate filter, plausibility
 00459D	Exhaust gas temperature before particulate filter, plausibility
-0045A0	Rail pressure plausibility quantitative control
+0045A0	Rail pressure plausibility quantity control
 0045AA	Exhaust gas temperature before particulate filter during regeneration, plausibility
 0045E3	Monitoring master / slave
 0045F2	Monitoring master / slave
 0045F3	Monitoring master / slave
-0045F5	Embassy (DREHMOMENT_ANF_ACC, 0xB7)
-0045F6	Embassy (DREHMOMENT_ANF_ACC, 0xB7)
-0045F7	Embassy (DREHMOMENT_ANF_ACC, 0xB7)
-0045F8	Embassy (DREHMOMENT_ANF_ACC, 0xB7)
+0045F5	Message (DREHMOMENT_ANF_ACC, 0xB7)
+0045F6	Message (DREHMOMENT_ANF_ACC, 0xB7)
+0045F7	Message (DREHMOMENT_ANF_ACC, 0xB7)
+0045F8	Message (DREHMOMENT_ANF_ACC, 0xB7)
 004600	Rail pressure plausibility pressure control
 004605	particulate filter system
 004610	Rail pressure plausibility pressure control
-004618	Ambient pressure sensor (in Steuergeraet installed)
+004618	Ambient pressure sensor (installed in control unit)
 004620	Rail pressure plausibility pressure control
 004628	particulate filter system
 004630	Rail pressure plausibility pressure control
-004637	Embassy (Park Consumer, 0x?)
-004638	Embassy (Park Consumer, 0x?)
+004637	Message (Park Consumer, 0x?)
+004638	Message (Park Consumer, 0x?)
 004640	Rail pressure plausibility pressure control
-004645	Abgasrueckfuehrsteller
+004645	Exhaust gas recirculation actuator
 004650	Rail pressure plausibility pressure regulated (nv)
-004656	Steuergeraet internally 24
+004656	Control unit internal 24
 004660	supply voltage
 004661	supply voltage
 004665	particulate filter system
@@ -486,23 +486,23 @@
 004690	Supply voltage 3
 004691	Supply voltage 3
 004697	throttle
-0046A0	Steuergeraet internal 1
-0046A1	Steuergeraet internal 1
-0046A2	Steuergeraet internal 1
-0046A3	Steuergeraet internal 1
+0046A0	Control unit internal 1
+0046A1	Control unit internal 1
+0046A2	Control unit internal 1
+0046A3	Control unit internal 1
 0046A7	Swirl flap plate
-0046B0	Steuergeraet internally 2
-0046B1	Steuergeraet internally 2
-0046B2	Steuergeraet internally 2
-0046B3	Steuergeraet internally 2
+0046B0	Control unit internal 2
+0046B1	Control unit internal 2
+0046B2	Control unit internal 2
+0046B3	Control unit internal 2
 0046B7	Swirl flap plate
-0046C0	Steuergeraet internally 3
-0046C1	Steuergeraet internally 3
+0046C0	Control unit internal 3
+0046C1	Control unit internal 3
 0046C7	Swirl flap plate
-0046D0	Steuergeraet internal 4
-0046D1	Steuergeraet internal 4
-0046D2	Steuergeraet internal 4
-0046D3	Steuergeraet internal 4
+0046D0	Control unit internal 4
+0046D1	Control unit internal 4
+0046D2	Control unit internal 4
+0046D3	Control unit internal 4
 0046D5	Compressor bypass flap control
 0046D6	Compressor bypass flap control
 0046D7	Compressor bypass flap control
@@ -510,36 +510,36 @@
 0046E5	Wastegate valve control
 0046EA	Diagnostic Mode Pressure Test
 0046F6	Wastegate valve control
-004703	Steuergeraet internally 7
+004703	Control unit internal 7
 004707	Wastegate valve control
 004708	Wastegate valve control
-004711	Steuergeraet internally 8
-004712	Steuergeraet internally 8
-004713	Steuergeraet internally 8
+004711	Control unit internal 8
+004712	Control unit internal 8
+004713	Control unit internal 8
 004715	Dummy error 1
 004716	Dummy error 1
 004717	Dummy error 1
 004718	Dummy error 1
-00471A	Motoroel critical Oelmasse
-00471B	Motoroel critical Oelmasse
-004723	Steuergeraet internally 9
+00471A	Engine oil critical oil mass
+00471B	Engine oil critical oil mass
+004723	Control unit internal 9
 00472B	Motor oil, oil viscosity critical
 004730	Flow control valve flow control
 004731	Flow control valve flow control
 004732	Flow control valve flow control
-004740	Steuergeraet internally 11
+004740	Control unit internal 11
 004763	Internal Control unit 13 (N)
-004772	Steuergeraet internally 14
-004773	Steuergeraet internally 14
-004780	Steuergeraet internally 15
-004781	Steuergeraet internally 15
-004782	Steuergeraet internally 15
-004783	Steuergeraet internally 15
+004772	Control unit internal 14
+004773	Control unit internal 14
+004780	Control unit internal 15
+004781	Control unit internal 15
+004782	Control unit internal 15
+004783	Control unit internal 15
 004792	Monitoring master / slave
 004793	Monitoring master / slave
-0047F7	Embassy (STAT_SITZBELEGUNG_GURT, 0x2FA)
-0047F8	Embassy (STAT_SITZBELEGUNG_GURT, 0x2FA)
-004803	Drehmomentueberwachung ACC
+0047F7	Message (STAT_SITZBELEGUNG_GURT, 0x2FA)
+0047F8	Message (STAT_SITZBELEGUNG_GURT, 0x2FA)
+004803	Torque monitoring ACC
 00480A	particulate filter system
 004810	Torque engagement ACC
 00481A	particulate filter system
@@ -554,9 +554,9 @@
 004831	Intake
 004832	Intake
 00483D	throttle
-004841	Abgasrueckfuehr control 2, the control deviation
+004841	Exhaust gas recirculation control 2, the control deviation
 00484A	Accelerator pedal module potentiometer signal
-004850	Abgasrueckfuehr control 2, the control deviation
+004850	Exhaust gas recirculation control 2, the control deviation
 004857	Swirl flap plate
 00485A	EGR Cooler Bypass valve control
 00485B	EGR Cooler Bypass valve control
@@ -564,27 +564,27 @@
 00485D	EGR Cooler Bypass valve control
 004863	Cruise control
 004867	Swirl flap plate
-00486D	Steuergeraet
+00486D	Control unit
 004870	Misfire identification in a plurality of cylinders
 004877	Swirl flap plate
 004880	Dropouts ID cylinder 1
 004887	Swirl flap plate
 004890	Dropouts ID cylinder 2
 004896	Swirl flap plate
-0048A2	Embassy (ASC1)
-0048A3	Embassy (ASC1)
-0048A5	Embassy (VEH_MOD, 0x315)
-0048A6	Embassy (VEH_MOD, 0x315)
-0048A7	Embassy (VEH_MOD, 0x315)
-0048A8	Embassy (VEH_MOD, 0x315)
-0048B2	Embassy (ASC2)
-0048B3	Embassy (ASC2)
-0048C2	Embassy (EGS1)
-0048C3	Embassy (EGS1)
-0048D2	Embassy (INSTR2)
-0048D3	Embassy (INSTR2)
-0048E2	Embassy (INSTR3)
-0048E3	Embassy (INSTR3)
+0048A2	Message (ASC1)
+0048A3	Message (ASC1)
+0048A5	Message (VEH_MOD, 0x315)
+0048A6	Message (VEH_MOD, 0x315)
+0048A7	Message (VEH_MOD, 0x315)
+0048A8	Message (VEH_MOD, 0x315)
+0048B2	Message (ASC2)
+0048B3	Message (ASC2)
+0048C2	Message (EGS1)
+0048C3	Message (EGS1)
+0048D2	Message (INSTR2)
+0048D3	Message (INSTR2)
+0048E2	Message (INSTR3)
+0048E3	Message (INSTR3)
 0048F0	A CAN bus
 0048F1	A CAN bus
 0048F2	A CAN bus
@@ -599,22 +599,22 @@
 004940	Dropouts ID cylinder 4
 004950	Dropouts ID cylinder 5
 004960	Dropouts ID cylinder 6
-004991	Embassy (STAT_KOMBI, 0x1B4)
-004992	Embassy (STAT_KOMBI, 0x1B4)
-004993	Embassy (STAT_KOMBI, 0x1B4)
-0049A2	Embassy (A_TEMP_RELATIVZEIT, 0x310)
-0049A3	Embassy (A_TEMP_RELATIVZEIT, 0x310)
-0049A7	Embassy (RQ_STG_EFAN, 0x?)
-0049A8	Embassy (RQ_STG_EFAN, 0x?)
-0049B7	Embassy (STAT_EKP, 0x335)
-0049B8	Embassy (STAT_EKP, 0x335)
+004991	Message (STAT_KOMBI, 0x1B4)
+004992	Message (STAT_KOMBI, 0x1B4)
+004993	Message (STAT_KOMBI, 0x1B4)
+0049A2	Message (A_TEMP_RELATIVZEIT, 0x310)
+0049A3	Message (A_TEMP_RELATIVZEIT, 0x310)
+0049A7	Message (RQ_STG_EFAN, 0x?)
+0049A8	Message (RQ_STG_EFAN, 0x?)
+0049B7	Message (STAT_EKP, 0x335)
+0049B8	Message (STAT_EKP, 0x335)
 0049C5	Exhaust gas temperature sensor upstream of the turbine, signal
 0049C6	Exhaust gas temperature sensor upstream of the turbine, signal
-0049D7	Embassy (ASC4)
-0049D8	Embassy (ASC4)
+0049D7	Message (ASC4)
+0049D8	Message (ASC4)
 0049E7	throttle
-0049F2	Embassy (WHEEL_SPEED, 0xCE)
-0049F3	Embassy (WHEEL_SPEED, 0xCE)
+0049F2	Message (WHEEL_SPEED, 0xCE)
+0049F3	Message (WHEEL_SPEED, 0xCE)
 0049F7	Swirl flap plate
 004A02	Wake-up line (BN 12h) and terminal 15 (BN 11h)
 004A03	Wake-up line (BN 12h) and terminal 15 (BN 11h)
@@ -659,32 +659,32 @@
 004A61	EWS manipulation
 004A62	EWS manipulation
 004A63	EWS manipulation
-004A65	Power management board network (Layer_PMBN)
-004A66	Power management board network (Layer_PMBN)
-004A67	Power management board network (Layer_PMBN)
-004A68	Power management board network (Layer_PMBN)
+004A65	Power management vehicle electrical system (Layer_PMBN)
+004A66	Power management vehicle electrical system (Layer_PMBN)
+004A67	Power management vehicle electrical system (Layer_PMBN)
+004A68	Power management vehicle electrical system (Layer_PMBN)
 004A70	Map FMTC_trq2qBas_MAP wrong
-004A7D	Drehmomentueberwachung DCC
+004A7D	Torque monitoring DCC
 004A80	Charge air hose monitoring
 004A8A	Dummy error (Layer_FltMngTst)
 004A8B	Dummy error (Layer_FltMngTst)
 004A8C	Dummy error (Layer_FltMngTst)
 004A8D	Dummy error (Layer_FltMngTst)
-004A92	Embassy (ASC3)
-004A93	Embassy (ASC3)
-004A97	Embassy (CBS_RESET_2, 0x580)
-004A98	Embassy (CBS_RESET_2, 0x580)
+004A92	Message (ASC3)
+004A93	Message (ASC3)
+004A97	Message (CBS_RESET_2, 0x580)
+004A98	Message (CBS_RESET_2, 0x580)
 004A9C	generator
-004AA2	Embassy (EGS2)
-004AA3	Embassy (EGS2)
-004AA7	Embassy (STAT_ANHAENGER, 0x2E4)
-004AA8	Embassy (STAT_ANHAENGER, 0x2E4)
+004AA2	Message (EGS2)
+004AA3	Message (EGS2)
+004AA7	Message (STAT_ANHAENGER, 0x2E4)
+004AA8	Message (STAT_ANHAENGER, 0x2E4)
 004AAC	glow plug
 004AB0	electric heater
 004AB2	electric heater
-004AB7	Embassy (UHRZEIT_DATUM, 0x2F8)
-004AB8	Embassy (UHRZEIT_DATUM, 0x2F8)
-004ABC	Oelqualitaetssensor
+004AB7	Message (UHRZEIT_DATUM, 0x2F8)
+004AB8	Message (UHRZEIT_DATUM, 0x2F8)
+004ABC	Oil quality sensor
 004AC0	Electrical heater 2 (nv)
 004AC2	Electrical heater 2 (nv)
 004AD0	Electric auxiliary heater 3 (nv)
@@ -692,10 +692,10 @@
 004AD5	Zero quantity adaptation injector cylinder 1
 004AD6	Zero quantity adaptation injector cylinder 1
 004ADD	Diagnostic mode startup test
-004AE0	E-Boxluefter, control
-004AE1	E-Boxluefter, control
-004AE2	E-Boxluefter, control
-004AE3	E-Boxluefter, control
+004AE0	E-box fan, control
+004AE1	E-box fan, control
+004AE2	E-box fan, control
+004AE3	E-box fan, control
 004AE5	Zero quantity adaptation injector cylinder 2
 004AE6	Zero quantity adaptation injector cylinder 2
 004AEA	Diagnostic mode injection cut
@@ -703,13 +703,13 @@
 004AF1	Control devices temperature sensor signal
 004AF5	Zero quantity adaptation injector cylinder 3
 004AF6	Zero quantity adaptation injector cylinder 3
-004AFA	Under pressure sensor vacuum servo, Signal
-004AFB	Under pressure sensor vacuum servo, Signal
+004AFA	Vacuum sensor vacuum servo, Signal
+004AFB	Vacuum sensor vacuum servo, Signal
 004B00	Control devices temperature
 004B05	Zero quantity adaptation injector cylinder 4
 004B06	Zero quantity adaptation injector cylinder 4
-004B0A	Vorfoederdrucksensor, Signal
-004B0B	Vorfoederdrucksensor, Signal
+004B0A	Pre-supply pressure sensor, signal
+004B0B	Pre-supply pressure sensor, signal
 004B10	Smoothness regulator
 004B11	Smoothness regulator
 004B15	Zero quantity adaptation injector cylinder 5
@@ -718,27 +718,27 @@
 004B1B	Fuel filter heater, control
 004B1C	Fuel filter heater, control
 004B1D	Fuel filter heater, control
-004B20	Elektroluefter
-004B22	Elektroluefter
+004B20	Electric fan
+004B22	Electric fan
 004B25	Zero quantity adaptation injector cylinder 6
 004B26	Zero quantity adaptation injector cylinder 6
-004B30	Elektroluefter 2 (nv)
-004B32	Elektroluefter 2 (nv)
-004B35	Oelqualitaetssensor (Layer_QLT)
-004B36	Oelqualitaetssensor (Layer_QLT)
-004B37	Oelqualitaetssensor (Layer_QLT)
-004B38	Oelqualitaetssensor (Layer_QLT)
-004B40	Elektroluefter 3 (nv)
-004B42	Elektroluefter 3 (nv)
-004B4A	Embassy (DREHMOMENT_ANF_STE, 0xB1)
-004B4B	Embassy (DREHMOMENT_ANF_STE, 0xB1)
-004B4C	Embassy (DREHMOMENT_ANF_STE, 0xB1)
-004B4D	Embassy (DREHMOMENT_ANF_STE, 0xB1)
-004B50	amount adjustment
+004B30	Electric fan 2 (nv)
+004B32	Electric fan 2 (nv)
+004B35	Oil quality sensor (Layer_QLT)
+004B36	Oil quality sensor (Layer_QLT)
+004B37	Oil quality sensor (Layer_QLT)
+004B38	Oil quality sensor (Layer_QLT)
+004B40	Electric fan 3 (nv)
+004B42	Electric fan 3 (nv)
+004B4A	Message (DREHMOMENT_ANF_STE, 0xB1)
+004B4B	Message (DREHMOMENT_ANF_STE, 0xB1)
+004B4C	Message (DREHMOMENT_ANF_STE, 0xB1)
+004B4D	Message (DREHMOMENT_ANF_STE, 0xB1)
+004B50	quantity adjustment
 004B5C	Steering torque demand (EHB3)
 004B5D	Steering torque demand (EHB3)
 004B60	Amount drift compensation
-004B90	Raildruckueberwachung at engine start
+004B90	Rail pressure monitoring at engine start
 004BA0	Intake air temperature sensor signal
 004BA1	Intake air temperature sensor signal
 004BB0	Supply air mass meter
@@ -762,49 +762,49 @@
 004BDB	Low-pressure fuel control (Layer_NDR1)
 004BDC	Low-pressure fuel control (Layer_NDR1)
 004BDD	Low-pressure fuel control (Layer_NDR1)
-004BE2	Embassy (GEARBX_DATA, 0xBA)
-004BE3	Embassy (GEARBX_DATA, 0xBA)
-004BE7	Embassy (GEARBX_DATA2, 0x1A2)
-004BE8	Embassy (GEARBX_DATA2, 0x1A2)
+004BE2	Message (GEARBX_DATA, 0xBA)
+004BE3	Message (GEARBX_DATA, 0xBA)
+004BE7	Message (GEARBX_DATA2, 0x1A2)
+004BE8	Message (GEARBX_DATA2, 0x1A2)
 004BEA	Low-pressure fuel control (Layer_NDR2)
 004BEB	Low-pressure fuel control (Layer_NDR2)
 004BEC	Low-pressure fuel control (Layer_NDR2)
 004BED	Low-pressure fuel control (Layer_NDR2)
-004BF2	Embassy (HEAT_AC, 0x1B5)
-004BF3	Embassy (HEAT_AC, 0x1B5)
-004BF7	Embassy (MILEAGE_RANGE, 0x330)
-004BF8	Embassy (MILEAGE_RANGE, 0x330)
-004BFA	Vorfoederdrucksensor 2, Signal
-004BFB	Vorfoederdrucksensor 2, Signal
-004C00	Embassy (OP_CRCTLACC, 0x194)
-004C01	Embassy (OP_CRCTLACC, 0x194)
-004C02	Embassy (OP_CRCTLACC, 0x194)
-004C03	Embassy (OP_CRCTLACC, 0x194)
-004C06	Embassy (STAT_ARS, 0x1AC)
-004C07	Embassy (STAT_ARS, 0x1AC)
-004C08	Embassy (STAT_ARS, 0x1AC)
+004BF2	Message (HEAT_AC, 0x1B5)
+004BF3	Message (HEAT_AC, 0x1B5)
+004BF7	Message (MILEAGE_RANGE, 0x330)
+004BF8	Message (MILEAGE_RANGE, 0x330)
+004BFA	Pre-supply pressure sensor 2, signal
+004BFB	Pre-supply pressure sensor 2, signal
+004C00	Message (OP_CRCTLACC, 0x194)
+004C01	Message (OP_CRCTLACC, 0x194)
+004C02	Message (OP_CRCTLACC, 0x194)
+004C03	Message (OP_CRCTLACC, 0x194)
+004C06	Message (STAT_ARS, 0x1AC)
+004C07	Message (STAT_ARS, 0x1AC)
+004C08	Message (STAT_ARS, 0x1AC)
 004C0A	Diagnostic mode flow control valve hysteresis
-004C12	Embassy (STAT_DSC, 0x19E)
-004C13	Embassy (STAT_DSC, 0x19E)
-004C15	Embassy (TERMINAL, 0x130)
-004C16	Embassy (TERMINAL, 0x130)
-004C17	Embassy (TERMINAL, 0x130)
-004C18	Embassy (TERMINAL, 0x130)
+004C12	Message (STAT_DSC, 0x19E)
+004C13	Message (STAT_DSC, 0x19E)
+004C15	Message (TERMINAL, 0x130)
+004C16	Message (TERMINAL, 0x130)
+004C17	Message (TERMINAL, 0x130)
+004C18	Message (TERMINAL, 0x130)
 004C1A	Diagnostic Mode rail pressure control valve hysteresis
-004C20	Embassy (TORQUE_DSC, 0xB6)
-004C21	Embassy (TORQUE_DSC, 0xB6)
-004C22	Embassy (TORQUE_DSC, 0xB6)
-004C23	Embassy (TORQUE_DSC, 0xB6)
+004C20	Message (TORQUE_DSC, 0xB6)
+004C21	Message (TORQUE_DSC, 0xB6)
+004C22	Message (TORQUE_DSC, 0xB6)
+004C23	Message (TORQUE_DSC, 0xB6)
 004C27	Message (VELOCITY, 0x1A0)
 004C28	Message (VELOCITY, 0x1A0)
-004C3C	Embassy (SOLL_MOM_ANF, 0xBB)
-004C3D	Embassy (SOLL_MOM_ANF, 0xBB)
+004C3C	Message (SOLL_MOM_ANF, 0xBB)
+004C3D	Message (SOLL_MOM_ANF, 0xBB)
 004CAA	Generator (Layer_GENEL)
 004CAB	Generator (Layer_GENEL)
 004CAC	Generator (Layer_GENEL)
 004CAD	Generator (Layer_GENEL)
-004CB2	Embassy (PWRMNG_LOADV, 0x334)
-004CB3	Embassy (PWRMNG_LOADV, 0x334)
+004CB2	Message (PWRMNG_LOADV, 0x334)
+004CB3	Message (PWRMNG_LOADV, 0x334)
 004CBA	Generator (Layer_GENELB)
 004CBB	Generator (Layer_GENELB)
 004CBC	Generator (Layer_GENELB)
@@ -840,21 +840,21 @@
 004D1C	Generator (Layer_GENUPL)
 004D1D	Generator (Layer_GENUPL)
 004D23	particulate filter system
-004D2A	Embassy (STATUS_EMF, 0x201)
-004D2B	Embassy (STATUS_EMF, 0x201)
-004D2C	Embassy (STATUS_EMF, 0x201)
-004D2D	Embassy (STATUS_EMF, 0x201)
-004D3A	Embassy (STELLANF_EMF, 0x1A7)
-004D3B	Embassy (STELLANF_EMF, 0x1A7)
-004D3C	Embassy (STELLANF_EMF, 0x1A7)
-004D3D	Embassy (STELLANF_EMF, 0x1A7)
+004D2A	Message (STATUS_EMF, 0x201)
+004D2B	Message (STATUS_EMF, 0x201)
+004D2C	Message (STATUS_EMF, 0x201)
+004D2D	Message (STATUS_EMF, 0x201)
+004D3A	Message (STELLANF_EMF, 0x1A7)
+004D3B	Message (STELLANF_EMF, 0x1A7)
+004D3C	Message (STELLANF_EMF, 0x1A7)
+004D3D	Message (STELLANF_EMF, 0x1A7)
 004D40	particulate filter system
 004D4A	particulate filter system
 004D73	particulate filter system
-004DDC	Embassy (ANZEIGE_GETRIEBE, 0x1D2)
-004DDD	Embassy (ANZEIGE_GETRIEBE, 0x1D2)
-004DF0	Embassy (TORQUE_GEARBX, 0xB5)
-004DF1	Embassy (TORQUE_GEARBX, 0xB5)
-004DF2	Embassy (TORQUE_GEARBX, 0xB5)
-004DF3	Embassy (TORQUE_GEARBX, 0xB5)
+004DDC	Message (ANZEIGE_GETRIEBE, 0x1D2)
+004DDD	Message (ANZEIGE_GETRIEBE, 0x1D2)
+004DF0	Message (TORQUE_GEARBX, 0xB5)
+004DF1	Message (TORQUE_GEARBX, 0xB5)
+004DF2	Message (TORQUE_GEARBX, 0xB5)
+004DF3	Message (TORQUE_GEARBX, 0xB5)
 00CD87	Powertrain CAN bus

@@ -22,18 +22,18 @@
 009ABD	Timeout ID 21H (SSBF)
 009ABE	Timeout ID 22H (SSH)
 009ABF	Timeout ID 71H (SIM)
-009AC0	Coding data Checksummen error
+009AC0	Coding data checksum error
 009AC1	Stack overflow
-009AC2	Pre-Drive-Check_3 : to few telegrams
+009AC2	Pre-Drive-Check_3 : too few telegrams
 009AC3	Pre-Drive-Check_3 : Data error in telegrams
 009AC4	Pre-Drive-Check_3 : Transfer error
-009AC5	unplausible crash severity
-009AC6	Error Acceleration sensor:Offset to big (x-direction)
-009AC7	Error Acceleration sensor:Self check value to big (x-direction)
-009AC8	Error Acceleration sensor:Self check value to few (x-direction)
-009AC9	Error Acceleration sensor:Offset to big (y-direction)
-009ACA	Error Acceleration sensor:Self check value to big (y-direction)
-009ACB	Error Acceleration sensor:Self check value to few (y-direction)
+009AC5	implausible crash severity
+009AC6	Error Acceleration sensor:Offset too big (x-direction)
+009AC7	Error Acceleration sensor:Self check value too big (x-direction)
+009AC8	Error Acceleration sensor:Self check value too low (x-direction)
+009AC9	Error Acceleration sensor:Offset too big (y-direction)
+009ACA	Error Acceleration sensor:Self check value too big (y-direction)
+009ACB	Error Acceleration sensor:Self check value too low (y-direction)
 009ACC	Algorithm-parameter inconsistent
 009ACD	COP-Watchdog faulty
 009AF0	Energy saving mode active

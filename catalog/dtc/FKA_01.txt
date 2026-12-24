@@ -1,93 +1,93 @@
-027900	Energiesparmode aktiv
-02FF79	Debug Funktion Applikation
-801000	PTC-Modul: Kurzschluss nach Plus der PWM-Leitung oder Unterbrechung der Masse am PTC-Modul links
-801001	PTC-Modul: Ubertemperatur an Leiterplatte links
-801002	PTC-Modul: Kurzschluss nach Plus der PWM-Leitung oder Unterbrechung der Masse am PTC-Modul rechts
-801003	PTC-Modul: Ubertemperatur an Leiterplatte rechts
-801004	PTC-Modul: Uber- oder Unterspannung am PTC-Modul links
-801005	PTC-Modul: Uber- oder Unterspannung am PTC-Modul rechts
-801006	PTC-Modul: Kurzschluss nach Minus oder Unterbrechung PTC-Modul links
-801007	PTC-Modul: Kurzschluss nach Minus oder Unterbrechung PTC-Modul rechts
-801008	PTC-Modul: Kurzschluss nach Plus oder interner PTC-Fehler links
-801009	PWM-Signal, PTC links hinten: Kurzschluss nach Masse oder Unterbrechung
-80100A	PTC-Modul: Kurzschluss nach Plus oder interner PTC-Fehler rechts
-80100B	PWM-Signal, PTC rechts hinten: Kurzschluss nach Masse oder Unterbrechung
-80100C	PWM-Signal, Geblaseendstufe hinten: Kurzschluss nach Plus
-80100D	PWM-Signal, Geblaseendstufe hinten: Kurzschluss nach Masse oder Unterbrechung
-80100E	Fuhler Innentemperatur: Kurzschluss nach Plus oder Unterbrechung
-80100F	Fuhler Innentemperatur: Kurzschluss nach Masse
-801010	Fuhler Beluftungstemperatur links hinten: Kurzschluss nach Plus oder Unterbrechung
-801011	Fuhler Beluftungstemperatur links hinten: Kurzschluss nach Masse
-801012	Fuhler Beluftungstemperatur rechts hinten: Kurzschluss nach Plus oder Unterbrechung
-801013	Fuhler Beluftungstemperatur rechts hinten: Kurzschluss nach Masse
-801014	Fuhler Fussraum hinten links: Kurzschluss nach Plus oder Unterbrechung
-801015	Fuhler Fussraum hinten links: Kurzschluss nach Masse
-801016	Fuhler Fussraum hinten rechts: Kurzschluss nach Plus oder Unterbrechung
-801017	Fuhler Fussraum hinten rechts: Kurzschluss nach Masse
-801018	Schichtungspotentiometer links hinten: Kurzschluss nach Plus oder Unterbrechung
-801019	Schichtungspotentiometer links hinten: Kurzschluss nach Masse
-80101A	Schichtungspotentiometer rechts hinten: Kurzschluss nach Plus oder Unterbrechung
-80101B	Schichtungspotentiometer rechts hinten: Kurzschluss nach Masse
-80101C	DC/DC Konverter Monitor: Kurzschluss nach Plus oder Unterbrechung
-80101E	Externe 5 Volt: Spannung uber 8 Volt
-80101F	Externe 5 Volt: Spannung unter 2 Volt
-801020	InnenfuhlerGeblase: Motor blockiert
-801021	Interner Steuergeratefehler
-801022	Unterspannung erkannt
-801023	Uberspannung erkannt
-801024	Steuergerat wurde nach dem Flashen nicht codiert
-801025	Die wahrend einer Codierdatentransaktion gesendeten Daten sind unplausibel
-801026	Signatur uber Nettocodierdaten ist ungultig
-801027	Steuergerat ist nicht fur das Fahrzeug codiert, in welchem es verbaut ist
-801028	Fehler wahrend der Codierdatentransaktion aufgetreten
-801029	Leiterplatte: Hardware Variante kann nicht erkannt werden
-80102A	Heiz/Klimasystem: Leistung reduziert aufgrund Verbraucherreduzierung
-80102B	PTC-Modul hinten links: Kurzschluss nach Plus der PWM-Leitung
-80102C	PTC-Modul hinten links: Ubertemperatur an Leiterplatte
-80102D	PTC-Modul hinten rechts: Kurzschluss nach Plus der PWM-Leitung
-80102E	PTC-Modul hinten rechts: Ubertemperatur an Leiterplatte
-80102F	PTC-Modul hinten: Keine Ansteuerung wegen Unterspannung
-801030	PTC-Modul hinten links: Kurzschluss oder interner PTC-Fehler
-801031	PWM-Signal, PTC hinten links: Kurzschluss nach Masse oder Unterbrechung
-801032	PTC-Modul hinten rechts: Kurzschluss oder interner PTC-Fehler
-801033	PWM-Signal, PTC hinten rechts: Kurzschluss nach Masse oder Unterbrechung
-E7440B	K-CAN Bus: Defekt erkannt
+027900	Energy saving mode active
+02FF79	Debug function application
+801000	PTC module: short circuit to B+ of PWM line or open circuit of ground at PTC module left
+801001	PTC module: overtemperature at circuit board left
+801002	PTC module: short circuit to B+ of PWM line or open circuit of ground at PTC module right
+801003	PTC module: overtemperature at circuit board right
+801004	PTC module: over- or undervoltage at PTC module left
+801005	PTC module: over- or undervoltage at PTC module right
+801006	PTC module: short circuit to ground or open circuit PTC module left
+801007	PTC module: short circuit to ground or open circuit PTC module right
+801008	PTC module: short circuit to B+ or internal PTC error left
+801009	PWM signal, PTC left rear: short circuit to ground or open circuit
+80100A	PTC module: short circuit to B+ or internal PTC error right
+80100B	PWM signal, PTC right rear: short circuit to ground or open circuit
+80100C	PWM signal, blower output stage rear: short circuit to B+
+80100D	PWM signal, blower output stage rear: short circuit to ground or open circuit
+80100E	Interior temperature sensor: short circuit to B+ or open circuit
+80100F	Interior temperature sensor: short circuit to ground
+801010	Ventilation temperature sensor left rear: short circuit to B+ or open circuit
+801011	Ventilation temperature sensor left rear: short circuit to ground
+801012	Ventilation temperature sensor right rear: short circuit to B+ or open circuit
+801013	Ventilation temperature sensor right rear: short circuit to ground
+801014	Footwell sensor rear left: short circuit to B+ or open circuit
+801015	Footwell sensor rear left: short circuit to ground
+801016	Footwell sensor rear right: short circuit to B+ or open circuit
+801017	Footwell sensor rear right: short circuit to ground
+801018	Stratification potentiometer rear left: short circuit to B+ or open circuit
+801019	Stratification potentiometer rear left: short circuit to ground
+80101A	Stratification potentiometer rear right: short circuit to B+ or open circuit
+80101B	Stratification potentiometer rear right: short circuit to ground
+80101C	DC/DC converter monitor: short circuit to B+ or interruption
+80101E	External 5 volt: voltage above 8 volts
+80101F	External 5 volt: voltage below 2 volts
+801020	Interior sensor blower: motor blocked
+801021	Internal control unit error
+801022	Undervoltage detected
+801023	Overvoltage detected
+801024	Control unit was not coded after flashing
+801025	The data sent during a coding data transaction are implausible
+801026	Signature over net coding data is invalid
+801027	Control unit is not coded for the vehicle in which it is installed
+801028	Error occurred during coding data transaction
+801029	Printed circuit board: hardware variant cannot be detected
+80102A	Heating/air conditioning system: power reduced due to consumer reduction
+80102B	PTC module rear left: short circuit to B+ of PWM line
+80102C	PTC module rear left: overtemperature at circuit board
+80102D	PTC module rear right: short circuit to B+ of PWM line
+80102E	PTC module rear right: overtemperature at circuit board
+80102F	PTC module rear: no activation due to undervoltage
+801030	PTC module rear left: short circuit or internal PTC error
+801031	PWM signal, PTC rear left: short circuit to ground or open circuit
+801032	PTC module rear right: short circuit or internal PTC error
+801033	PWM signal, PTC rear right: short circuit to ground or open circuit
+E7440B	K-CAN bus: defect detected
 E74414	K-CAN: Control Module Bus OFF
-E74BFF	Debug Funktion Netzwerk
-E75400	Botschaft (0x2CA, Aussentemperatur): Ausfall
-E75401	Botschaft (0x3F8, Steuerung Klima Fond): Ausfall
-E75402	Botschaft (0x202, Dimmung): Ausfall
-E75403	Botschaft (0x3F9, Daten Antriebsstrang 2): Ausfall
-E75404	Botschaft (0x330, Kilometerstand/Reichweite): Ausfall
-E75405	Botschaft (0x12F, Klemmen): Ausfall
-E75406	Botschaft (0x393, LCD Helligkeit Regelung): Ausfall
-E75407	Botschaft (0x3B3, Powermanagement Verbrauchersteuerung): Ausfall
-E75408	Botschaft (0x22E, Status BFSH): Ausfall
-E75409	Botschaft (0x236, Status FASH): Ausfall
-E7540A	Botschaft (0x242, Status Klima Front): Ausfall
-E7540B	Botschaft (0x2EA, Status Klima Luftverteilung BF): Ausfall
-E7540C	Botschaft (0x2E6, Status Klima Luftverteilung FA): Ausfall
-E7540D	Signal (Temperatur_Aussen in 0x2CA): ungultig empfangen
-E7540E	Signal (Steuerung_Motor_Geblase_Fond in 0x3F8): ungultig empfangen
-E7540F	Signal (Temperatur_Soll_Fussraum_FAH in 0x3F8): ungultig empfangen
-E75410	Signal (Temperatur_Soll_Fussraum_BFH in 0x3F8): ungultig empfangen
-E75411	Signal (Steuerung_Beleuchtung_Schalter in 0x202): ungultig empfangen
-E75412	Signal (Status_Antrieb_Fahrzeug in 0x3F9): ungultig empfangen
-E75413	Signal (Temperatur_Motor_Antrieb in 0x3F9): ungultig empfangen
-E75414	Signal (Status_Klemme in 0x12F): ungultig empfangen
-E75415	Signal (Ziel_LCD_Leuchtdichte in 0x393): ungultig empfangen
-E75416	Signal (Dampfung_LCD_Leuchtdichte in 0x393): ungultig empfangen
-E75417	Signal (Steuerung_Leistung_Verbraucher in 0x3B3): ungultig empfangen
-E75418	Signal (Status_Sitzklima_BFH in 0x22E): ungultig empfangen
-E75419	Signal (Status_Sitzheizung_BFH in 0x22E): ungultig empfangen
-E7541A	Signal (Status_Sitzklima_FAH in 0x236): ungultig empfangen
-E7541B	Signal (Status_Sitzheizung_FAH in 0x236): ungultig empfangen
-E7541C	Signal (Temperatur_Soll_FA in 0x242): ungultig empfangen
-E7541D	Signal (Temperatur_Soll_BF in 0x242): ungultig empfangen
-E7541E	Botschaft (0x3A0, Fahrzeugzustand): Ausfall
-E7541F	Botschaft (0x247, Status Klima Luftverteilung Fond): Ausfall
-E75420	Signal (Status_Luftverteilung_Unten_FAH in 0x247): ungultig empfangen
-E75421	Signal (Status_Luftverteilung_Unten_BFH in 0x247): ungultig empfangen
-E75422	Botschaft (0x1A1, Geschwindigkeit Fahrzeug): Ausfall
-E75423	Signal (Geschwindigkeit_Fahrzeug_Schwerpunkt in 0x1A1): ungultig empfangen
-FFFFFF	unbekannter Fehlerort
+E74BFF	Debug function network
+E75400	Message (0x2CA, outside temperature): failure
+E75401	Message (0x3F8, control rear air conditioning): failure
+E75402	Message (0x202, dimming): failure
+E75403	Message (0x3F9, data drivetrain 2): failure
+E75404	Message (0x330, mileage/range): failure
+E75405	Message (0x12F, terminals): failure
+E75406	Message (0x393, LCD brightness control): failure
+E75407	Message (0x3B3, power management consumer control): failure
+E75408	Message (0x22E, status BFSH): failure
+E75409	Message (0x236, status FASH): failure
+E7540A	Message (0x242, status air conditioning front): failure
+E7540B	Message (0x2EA, status air conditioning air distribution BF): failure
+E7540C	Message (0x2E6, status air conditioning air distribution FA): failure
+E7540D	Signal (Temperatur_Aussen in 0x2CA): received invalid
+E7540E	Signal (Steuerung_Motor_Geblase_Fond in 0x3F8): received invalid
+E7540F	Signal (Temperatur_Soll_Fussraum_FAH in 0x3F8): received invalid
+E75410	Signal (Temperatur_Soll_Fussraum_BFH in 0x3F8): received invalid
+E75411	Signal (Steuerung_Beleuchtung_Schalter in 0x202): received invalid
+E75412	Signal (Status_Antrieb_Fahrzeug in 0x3F9): received invalid
+E75413	Signal (Temperatur_Motor_Antrieb in 0x3F9): received invalid
+E75414	Signal (Status_Klemme in 0x12F): received invalid
+E75415	Signal (Ziel_LCD_Leuchtdichte in 0x393): received invalid
+E75416	Signal (Dampfung_LCD_Leuchtdichte in 0x393): received invalid
+E75417	Signal (Steuerung_Leistung_Verbraucher in 0x3B3): received invalid
+E75418	Signal (Status_Sitzklima_BFH in 0x22E): received invalid
+E75419	Signal (Status_Sitzheizung_BFH in 0x22E): received invalid
+E7541A	Signal (Status_Sitzklima_FAH in 0x236): received invalid
+E7541B	Signal (Status_Sitzheizung_FAH in 0x236): received invalid
+E7541C	Signal (Temperatur_Soll_FA in 0x242): received invalid
+E7541D	Signal (Temperatur_Soll_BF in 0x242): received invalid
+E7541E	Message (0x3A0, vehicle status): failure
+E7541F	Message (0x247, status air conditioning air distribution rear): failure
+E75420	Signal (Status_Luftverteilung_Unten_FAH in 0x247): received invalid
+E75421	Signal (Status_Luftverteilung_Unten_BFH in 0x247): received invalid
+E75422	Message (0x1A1, vehicle speed): failure
+E75423	Signal (Geschwindigkeit_Fahrzeug_Schwerpunkt in 0x1A1): received invalid
+FFFFFF	unknown fault location

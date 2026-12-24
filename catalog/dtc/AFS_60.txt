@@ -1,7 +1,7 @@
-00612C	Hardware failure Steuergeraet
-00612D	Hydraulikoeltemperatur
+00612C	Hardware failure control unit
+00612D	Hydraulic oil temperature
 00612E	VIN comparison
-00612F	Codierdatenfehler
+00612F	Coding data error
 006130	Boot or Flash error MPC
 006131	Flash operation or error NEC
 006132	redundant driver steering angle above
@@ -18,10 +18,10 @@
 00613E	mechanical lock error
 00613F	Plausibility steering angle wheel (total steering angle)
 006140	Redundancy comparison driver steering angle above
-006141	Motordynamikueberwachung
+006141	Engine dynamics monitoring
 006142	ECO-valve in the SGM
 006143	Servo valve in SGM
-006144	Selbsthemmungsueberwachung
+006144	Self-locking monitoring
 006145	no monitoring of the angle sum relationship
 006146	Engine temperature sensor
 006147	Sensor supply steering angle wheel (total steering angle)
@@ -43,21 +43,21 @@
 00CE90	not used
 00CE91	not used
 00CE92	not used
-00CE93	Embassy (steering wheel angle above, ID = 0C8) initialization
+00CE93	Message (steering wheel angle above, ID = 0C8) initialization
 00CE94	Message (driving dynamics sensor 2, ID = 0C7) of F-CAN
 00CE95	Message (driving dynamics sensor 1, ID = 0CB) of F-CAN
-00CE96	Embassy (wheel speeds, id = 0CE) DSC F-CAN
-00CE97	Embassy (steering angle wheel (total steering angle), ID = 0C3) F-CAN
-00CE98	Embassy (DSC control interventions, id = 11E) of DSC F-CAN
-00CE99	Embassy (steering wheel angle above, ID = 0C8) of SSL F-CAN
-00CE9A	Embassy (Radtoleranzabgleich, ID = 374) of DSC PT-CAN
-00CE9B	Embassy (vehicle condition, id = 1A0) DSC PT-CAN
-00CE9C	Embassy (DSC status, id = 19E) of DSC PT-CAN
-00CE9D	Embassy (engine torque 1, ID = 0A8) DME PT-CAN
-00CE9E	Embassy (engine torque 3, id = 0AA) DME PT-CAN
-00CE9F	Embassy (motor data, ID = 1D0) DME PT-CAN
-00CEA0	Embassy (Status steering support, id = 0E0) of SGM PT-CAN
+00CE96	Message (wheel speeds, id = 0CE) DSC F-CAN
+00CE97	Message (steering angle wheel (total steering angle), ID = 0C3) F-CAN
+00CE98	Message (DSC control interventions, id = 11E) of DSC F-CAN
+00CE99	Message (steering wheel angle above, ID = 0C8) of SSL F-CAN
+00CE9A	Message (wheel tolerance calibration, ID = 374) of DSC PT-CAN
+00CE9B	Message (vehicle condition, id = 1A0) DSC PT-CAN
+00CE9C	Message (DSC status, id = 19E) of DSC PT-CAN
+00CE9D	Message (engine torque 1, ID = 0A8) DME PT-CAN
+00CE9E	Message (engine torque 3, id = 0AA) DME PT-CAN
+00CE9F	Message (engine data, ID = 1D0) DME PT-CAN
+00CEA0	Message (Status steering support, id = 0E0) of SGM PT-CAN
 00CEA1	Message (terminal status, ID = 130) of CAS PT-CAN
-00CEA2	Embassy (chassis number, ID = 380) of CAS PT-CAN
-00CEA3	Embassy (mileage, ID = 330) of KI PT-CAN
+00CEA2	Message (chassis number, ID = 380) of CAS PT-CAN
+00CEA3	Message (mileage, ID = 330) of KI PT-CAN
 00FFFF	unknown fault

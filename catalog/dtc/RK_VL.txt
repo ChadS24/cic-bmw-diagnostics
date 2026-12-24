@@ -1,64 +1,64 @@
-02A500	Energiesparmodus aktiv
-02FFA5	Dummy Applikationsfehler fur DM-Test
-480F20	SG intern: Unterspannung erkannt
-480F21	SG intern: Uberspannung erkannt
-480F22	SG intern: Radbeschleunigungssensor - Fehler bei Diagnosetest
-480F23	SG intern: Radbeschleunigungsensor - Wert unterhalb Schwelle
-480F24	SG intern: Radbeschleunigungsensor - Wert oberhalb Schwelle
-480F25	SG intern: Radbeschleunigungsensor - Statusfehler
-480F26	SG intern: Lastkreis Spule Druckstufe - Spulenstrom zu hoch
-480F27	SG intern: Lastkreis Spule Druckstufe - Spulenabriss
-480F28	SG intern: Lastkreis Spule Druckstufe - Windungsschluss Spule
-480F2A	SG intern: Lastkreis Spule Druckstufe - Kurzschluss nach Masse
-480F2B	SG intern: Basissoftware - Online Stromregler Plausibilisierung Druckstufe
-480F2C	SG intern: Basissoftware - ROM/SWE-Parameter Stromregler ausserhalb des gultigen Bereichs
-480F2D	SG intern: Basissoftware - EEEPROM Parameter Stromregler ausserhalb des gultigen Bereichs
-480F2E	SG intern: Basissoftware - Stromabgleich Checksumme ungueltig
-480F2F	SG intern: Basissoftware - Spannungs-/Stromabgleichwerte fehlerhaft
-480F31	SG intern: Basissoftware - Stromregler Druckstufe nicht aktiv
-480F32	SG intern: Basissoftware - Stromregler Zugstufe nicht aktiv
-480F3D	SG intern: CAF Version ist inkompatibel zu SG-SW
-480F3E	SG intern: Variante aus Fahrzeugauftrag nicht im Steuergeraet-SW vorhanden
-480F3F	SG intern: OSEK Time nicht synchron
-480F41	SG intern: Lastkreis Spule Zugstufe - Spulenstrom zu hoch
-480F42	SG intern: Lastkreis Spule Zugstufe - Spulenabriss
-480F43	SG intern: Lastkreis Spule Zugstufe - Windungsschluss Spule
-480F45	SG intern: Lastkreis Spule Zugstufe - Kurzschluss nach Masse
-480F46	SG intern: Basissoftware - Online Stromregler Plausibilisierung Zugstufe
-480F47	SG intern: Codierung - nicht codiert
-480F48	SG intern: Codierung - Ubertragung fehlgeschlagen
-480F49	SG intern: Codierung - Signaturfehler
-480F4A	SG intern: Codierung - falsche Fahrgestellnummer
-480F4B	SG intern: Codierung - ungultige Codierdaten
-480F4C	SG intern: Kennfeld-Fehler
-480F4D	SG intern: Online Speicherfehler
-480F4E	SG intern: CPU Fehler
+02A500	Energy saving mode active
+02FFA5	Dummy application error for DM test
+480F20	Control unit internal: undervoltage detected
+480F21	Control unit internal: overvoltage detected
+480F22	Control unit internal: wheel acceleration sensor - error during diagnostic test
+480F23	Control unit internal: wheel acceleration sensor - value below threshold
+480F24	Control unit internal: wheel acceleration sensor - value above threshold
+480F25	Control unit internal: wheel acceleration sensor - status error
+480F26	Control unit internal: load circuit coil compression stage - coil current too high
+480F27	Control unit internal: load circuit coil compression stage - coil open circuit
+480F28	Control unit internal: load circuit coil compression stage - coil winding short
+480F2A	Control unit internal: load circuit coil compression stage - short circuit to ground
+480F2B	Control unit internal: basic software - online current controller plausibility check compression stage
+480F2C	Control unit internal: basic software - ROM/SWE parameters current controller outside the valid range
+480F2D	Control unit internal: basic software - EEEPROM parameters current controller outside the valid range
+480F2E	Control unit internal: basic software - current calibration checksum invalid
+480F2F	Control unit internal: basic software - voltage/current calibration values faulty
+480F31	Control unit internal: basic software - current controller compression stage not active
+480F32	Control unit internal: basic software - current controller rebound stage not active
+480F3D	Control unit internal: CAF version is incompatible with control unit SW
+480F3E	Control unit internal: variant from vehicle order not present in control unit SW
+480F3F	Control unit internal: OSEK time not synchronous
+480F41	Control unit internal: load circuit coil rebound stage - coil current too high
+480F42	Control unit internal: load circuit coil rebound stage - coil open circuit
+480F43	Control unit internal: load circuit coil rebound stage - coil winding short
+480F45	Control unit internal: load circuit coil rebound stage - short circuit to ground
+480F46	Control unit internal: basic software - online current controller plausibility check rebound stage
+480F47	Control unit internal: coding - not coded
+480F48	Control unit internal: coding - transmission failed
+480F49	Control unit internal: coding - signature error
+480F4A	Control unit internal: coding - wrong vehicle identification number
+480F4B	Control unit internal: coding - invalid coding data
+480F4C	Control unit internal: characteristic map error
+480F4D	Control unit internal: online memory error
+480F4E	Control unit internal: CPU error
 F2441F	FlexRay physical bus error on BUS
 F24420	FlexRay controller error on BUS
-F24BFF	Dummy Netzwerkfehler fur DM-Test
-F25400	FlexRay Botschaftsfehler - Dombeschleunigung
-F25401	FlexRay Botschaftsfehler - Kilometerstand
-F25403	FlexRay Botschaftsfehler - Hohenstand Fahrzeug
-F25404	FlexRay Botschaftsfehler - Klemmen
-F25406	FlexRay Botschaftsfehler - Geschwindigkeit Fahrzeug
-F25407	FlexRay Botschaftsfehler - Vorgabe Dampfer Anteil passiv
-F25408	FlexRay Botschaftsfehler - Vorgabe Dampfer Skyhookkraft
-F25409	FlexRay Botschaftsfehler - Vorgabe Druckstufe Dampfer Anteil passiv
-F2540A	FlexRay Botschaftsfehler - Daten Antriebsstrang 2
-F2540B	FlexRay Botschaftsfehler - Aussentemperatur
-F26C00	FlexRay Signalfehler - Aussentemperatur
-F26C06	FlexRay Signalfehler - Zustand Strasse
-F26C0B	FlexRay Signalfehler - Geschwindigkeit Fahrzeug
-F26C11	FlexRay Signalfehler - Hohenstand Fahrzeug
-F26C12	FlexRay Signalfehler - Status_Antrieb_Fahrzeug
-F26C13	FlexRay Signalfehler - Status Fahrzeug Zustand
-F26C14	FlexRay Signalfehler - Status Klemme
-F26C15	FlexRay Signalfehler - Status Klemme 15N
-F26C21	FlexRay Signalfehler - Dampfer Druckstufe Anteil passiv langsam
-F26C22	FlexRay Signalfehler - Dampfer Anteil passiv langsam
-F26C23	FlexRay Signalfehler - Steuerung Radknoten
-F26C24	FlexRay Signalfehler - Qualifier Funktion VDC
-F26C25	FlexRay Signalfehler - Status Stillstand Fahrzeug VDC
-F26C26	FlexRay Signalfehler - Soll Skyhookkraft Dampfer
-F26C27	FlexRay Signalfehler - Kilometerstand
-FFFFFF	unbekannter Fehlerort
+F24BFF	Dummy network error for DM test
+F25400	FlexRay message error - strut tower acceleration
+F25401	FlexRay message error - mileage
+F25403	FlexRay message error - vehicle ride height
+F25404	FlexRay message error - terminals
+F25406	FlexRay message error - vehicle speed
+F25407	FlexRay message error - specification damper passive component
+F25408	FlexRay message error - specification damper skyhook force
+F25409	FlexRay message error - specification damper compression stage passive component
+F2540A	FlexRay message error - drivetrain data 2
+F2540B	FlexRay message error - outside temperature
+F26C00	FlexRay signal error - outside temperature
+F26C06	FlexRay signal error - road condition
+F26C0B	FlexRay signal error - vehicle speed
+F26C11	FlexRay signal error - vehicle ride height
+F26C12	FlexRay signal error - Status_Antrieb_Fahrzeug
+F26C13	FlexRay signal error - status vehicle condition
+F26C14	FlexRay signal error - status terminal
+F26C15	FlexRay signal error - status terminal 15N
+F26C21	FlexRay signal error - damper compression stage passive component slow
+F26C22	FlexRay signal error - damper passive component slow
+F26C23	FlexRay signal error - wheel node control
+F26C24	FlexRay signal error - qualifier function VDC
+F26C25	FlexRay signal error - status vehicle standstill VDC
+F26C26	FlexRay signal error - setpoint skyhook force damper
+F26C27	FlexRay signal error - mileage
+FFFFFF	unknown fault location

@@ -1,74 +1,74 @@
-000000	XXXX Unbekannter Fehlerort
-003E90	(0) Drehzahlgeber Kurbelwelle
-003E91	(0) Drehzahlgeber Kurbelwelle
-003EA0	(0) Drehzahlgeber Kurbelwelle
-003EA1	(0) Drehzahlgeber Kurbelwelle
-003EB0	(0) Drehzahlberechnung
-003EC0	(0) Nockenwellengeber
-003EC1	(0) Nockenwellengeber
-003ED0	(0) Nockenwellengeber
-003ED1	(0) Nockenwellengeber
-003EE0	(280) Kuehlmitteltemperaturfuehler
-003EE1	(279) Kuehlmitteltemperaturfuehler
-003EE2	(277) Kuehlmitteltemperaturfuehler
-003EF3	(0) Kuehlmitteltemperaturfuehler Plaus (nv)
-003F00	(568) Ladedruckfuehler
-003F01	(567) Ladedruckfuehler
-003F02	(565) Ladedruckfuehler
-003F03	(566) Ladedruckfuehler
-003F10	(0) Pedalwertgeber
-003F11	(0) Pedalwertgeber
-003F13	(0) Pedalwertgeber
-003F20	(0) Pedalwertgeber PGS
-003F21	(0) Pedalwertgeber PGS
-003F23	(0) Pedalwertgeber PGS
-003F30	(403) Raildrucksensor
-003F31	(402) Raildrucksensor
-003F40	(0) Raildrucksensor Offsmaxmin (nv)
-003F41	(0) Raildrucksensor Offsmaxmin (nv)
-003F50	(0) Fahrgeschwindigkeitssignal
-003F51	(0) Fahrgeschwindigkeitssignal
-003F52	(0) Fahrgeschwindigkeitssignal
-003F53	(0) Fahrgeschwindigkeitssignal
-003F62	(1280) Fahrgeschwindigkeitssignal ueber CAN
-003F70	(275) Ansauglufttemperaturfuehler
-003F71	(274) Ansauglufttemperaturfuehler
-003F80	(115) Umgebungstemperaturfuehler (nv)
-003F81	(114) Umgebungstemperaturfuehler (nv)
-003F90	(0) Oeldruckfuehler (nv)
-003F91	(0) Oeldruckfuehler (nv)
+000000	XXXX unknown fault location
+003E90	(0) Crankshaft speed sensor
+003E91	(0) Crankshaft speed sensor
+003EA0	(0) Crankshaft speed sensor
+003EA1	(0) Crankshaft speed sensor
+003EB0	(0) Engine speed calculation
+003EC0	(0) Camshaft sensor
+003EC1	(0) Camshaft sensor
+003ED0	(0) Camshaft sensor
+003ED1	(0) Camshaft sensor
+003EE0	(280) Coolant temperature sensor
+003EE1	(279) Coolant temperature sensor
+003EE2	(277) Coolant temperature sensor
+003EF3	(0) Coolant temperature sensor plausibility (nv)
+003F00	(568) Boost pressure sensor
+003F01	(567) Boost pressure sensor
+003F02	(565) Boost pressure sensor
+003F03	(566) Boost pressure sensor
+003F10	(0) Accelerator pedal sensor
+003F11	(0) Accelerator pedal sensor
+003F13	(0) Accelerator pedal sensor
+003F20	(0) Accelerator pedal sensor PGS
+003F21	(0) Accelerator pedal sensor PGS
+003F23	(0) Accelerator pedal sensor PGS
+003F30	(403) Rail pressure sensor
+003F31	(402) Rail pressure sensor
+003F40	(0) Rail pressure sensor Offsmaxmin (nv)
+003F41	(0) Rail pressure sensor Offsmaxmin (nv)
+003F50	(0) Vehicle speed signal
+003F51	(0) Vehicle speed signal
+003F52	(0) Vehicle speed signal
+003F53	(0) Vehicle speed signal
+003F62	(1280) Vehicle speed signal via CAN
+003F70	(275) Intake air temperature sensor
+003F71	(274) Intake air temperature sensor
+003F80	(115) Ambient temperature sensor (nv)
+003F81	(114) Ambient temperature sensor (nv)
+003F90	(0) Oil pressure sensor (nv)
+003F91	(0) Oil pressure sensor (nv)
 003FA0	(0) error path of oil temperature sensor (nv)
 003FA1	(0) error path of oil temperature sensor (nv)
 003FA3	(0) error path of oil temperature sensor (nv)
-003FB0	(259) Luftmassenmesser
-003FB1	(258) Luftmassenmesser
-003FC0	(257) Luftmassenmesser
-003FD0	(257) Luftmassenmesser
-003FD8	(0) Luftmassenmesser
-003FE0	(0) Luftmassenmesser (nv)
-003FE1	(0) Luftmassenmesser (nv)
-003FF0	(0) Luftmassenmesser (nv)
-003FF1	(0) Luftmassenmesser (nv)
+003FB0	(259) Air mass meter
+003FB1	(258) Air mass meter
+003FC0	(257) Air mass meter
+003FD0	(257) Air mass meter
+003FD8	(0) Air mass meter
+003FE0	(0) Air mass meter (nv)
+003FE1	(0) Air mass meter (nv)
+003FF0	(0) Air mass meter (nv)
+003FF1	(0) Air mass meter (nv)
 004000	(0) Fuel Temperature sensor (nv)
 004001	(0) Fuel Temperature sensor (nv)
-004010	(0) Abgasgegendruckfuehler vor Partikelfilter (nv)
-004011	(0) Abgasgegendruckfuehler vor Partikelfilter (nv)
-004020	(0) Abgastemperaturfuehler vor Partikelfilter (nv)
-004021	(0) Abgastemperaturfuehler vor Partikelfilter (nv)
-004030	(0) Abgastemperaturfuehler vor Katalysator (nv)
-004031	(0) Abgastemperaturfuehler vor Katalysator (nv)
+004010	(0) Exhaust back-pressure sensor before particulate filter (nv)
+004011	(0) Exhaust back-pressure sensor before particulate filter (nv)
+004020	(0) Exhaust temperature sensor before particulate filter (nv)
+004021	(0) Exhaust temperature sensor before particulate filter (nv)
+004030	(0) Exhaust temperature sensor before catalytic converter (nv)
+004031	(0) Exhaust temperature sensor before catalytic converter (nv)
 004040	(0) DFP for SRC error of Tank 1 (nv)
 004041	(0) DFP for SRC error of Tank 1 (nv)
 004050	(0) DFP for SRC error of Tank 2 (nv)
 004051	(0) DFP for SRC error of Tank 2 (nv)
-004060	(8745) Atmosphaerendruckfuehler (im Steuergeraet verbaut)
-004061	(8744) Atmosphaerendruckfuehler (im Steuergeraet verbaut)
-004072	(0) Kupplungsschalter
-004073	(0) Kupplungsschalter
-004083	(0) Bremslicht- / Bremstestschalter
+004060	(8745) Atmospheric pressure sensor (installed in control unit)
+004061	(8744) Atmospheric pressure sensor (installed in control unit)
+004072	(0) Clutch switch
+004073	(0) Clutch switch
+004083	(0) Brake light / brake test switch
 004093	(0) Error path for AccPed and Brake Plausibility (nv)
-0040A0	(0) Generatorlastsignal
-0040A1	(0) Generatorlastsignal
+0040A0	(0) Alternator load signal
+0040A1	(0) Alternator load signal
 0040B0	(0) Fault path 1 for air condition pressure (nv)
 0040B1	(0) Fault path 1 for air condition pressure (nv)
 0040B2	(0) Fault path 1 for air condition pressure (nv)
@@ -78,100 +78,100 @@
 0040D0	(0) Fault path for analog air condition pressure (nv)
 0040D1	(0) Fault path for analog air condition pressure (nv)
 0040E0	(0) Generator
-0040F0	(0) Partikelfiltersystem (nv)
-004100	(0) Klimaleistungsausgang
-004101	(0) Klimaleistungsausgang
-004102	(0) Klimaleistungsausgang
-004103	(0) Klimaleistungsausgang
+0040F0	(0) Particulate filter system (nv)
+004100	(0) Air conditioning power output
+004101	(0) Air conditioning power output
+004102	(0) Air conditioning power output
+004103	(0) Air conditioning power output
 004112	(0) Fault path of air condition power stage (nv)
 004113	(0) Fault path of air condition power stage (nv)
-004120	(5782) DDE-Hauptrelais
-004121	(5782) DDE-Hauptrelais
-004130	(5141) Drallklappe KS B+
-004141	(5142) Drallklappe KS B-
-004152	(5143) Drallklappe Uet Untbr
-004153	(5144) Drallklappe Uet Untbr
-004160	(0) Relais Vorfoerderpumpe
-004161	(0) Relais Vorfoerderpumpe
-004162	(0) Relais Vorfoerderpumpe
-004163	(0) Relais Vorfoerderpumpe
-004170	(0) Additiv-Dosierpumpe (nv)
-004171	(0) Additiv-Dosierpumpe (nv)
-004172	(0) Additiv-Dosierpumpe (nv)
-004173	(0) Additiv-Dosierpumpe (nv)
-004180	(4624) Ladedrucksteller KS B+
-004191	(4625) Ladedrucksteller KS B-
-0041A2	(4626) Ladedrucksteller UeT Unt
-0041A3	(4627) Ladedrucksteller UeT Unt
-0041B0	(8514) Abgasrueckfuehrsteller KS B+
-0041C0	(0) Abluftklappenansteuerung
-0041C1	(0) Abluftklappenansteuerung
-0041C2	(0) Abluftklappenansteuerung
-0041C3	(0) Abluftklappenansteuerung
-0041D1	(8513) Abgasrueckfuehrsteller KS B-
-0041E2	(1159) Abgasrueckfuehrsteller Unt Ueb
-0041E3	(0) Abgasrueckfuehrsteller Unt Ueb
-0041F0	(0) Elektroluefter
-0041F1	(0) Elektroluefter
-0041F2	(0) Elektroluefter
-0041F3	(0) Elektroluefter
-004203	(1648) Gluehsteuergeraet
-004211	(1649) Gluehkerze an Zylinder 1
-004212	(1649) Gluehkerze an Zylinder 1
-004213	(1649) Gluehkerze an Zylinder 1
-004221	(1650) Gluehkerze an Zylinder 2
-004222	(1650) Gluehkerze an Zylinder 2
-004223	(1650) Gluehkerze an Zylinder 2
-004231	(1651) Gluehkerze an Zylinder 3
-004232	(1651) Gluehkerze an Zylinder 3
-004233	(1651) Gluehkerze an Zylinder 3
-004241	(1652) Gluehkerze an Zylinder 4
-004242	(1652) Gluehkerze an Zylinder 4
-004243	(1652) Gluehkerze an Zylinder 4
-004251	(0) Gluehkerze an Zylinder 5 (nv)
-004252	(0) Gluehkerze an Zylinder 5 (nv)
-004253	(0) Gluehkerze an Zylinder 5 (nv)
-004261	(0) Gluehkerze an Zylinder 6 (nv)
-004262	(0) Gluehkerze an Zylinder 6 (nv)
-004263	(0) Gluehkerze an Zylinder 6 (nv)
-004271	(0) Gluehkerze an Zylinder 7 (nv)
-004272	(0) Gluehkerze an Zylinder 7 (nv)
-004273	(0) Gluehkerze an Zylinder 7 (nv)
-004281	(0) Gluehkerze an Zylinder 8 (nv)
-004282	(0) Gluehkerze an Zylinder 8 (nv)
-004283	(0) Gluehkerze an Zylinder 8 (nv)
-0042A0	(0) Gluehrelais (nv)
-0042A1	(0) Gluehrelais (nv)
-0042A2	(0) Gluehrelais (nv)
-0042A3	(0) Gluehrelais (nv)
-0042B1	(0) Gluehrelais (nv)
-0042B2	(0) Gluehrelais (nv)
-0042C0	(0) Oeldruckkontrolllampe
-0042C1	(0) Oeldruckkontrolllampe
-0042C2	(0) Oeldruckkontrolllampe
-0042C3	(0) Oeldruckkontrolllampe
+004120	(5782) DDE main relay
+004121	(5782) DDE main relay
+004130	(5141) Swirl flap short circuit B+
+004141	(5142) Swirl flap short circuit B-
+004152	(5143) Swirl flap overtemperature/open circuit
+004153	(5144) Swirl flap overtemperature/open circuit
+004160	(0) Relay pre-supply pump
+004161	(0) Relay pre-supply pump
+004162	(0) Relay pre-supply pump
+004163	(0) Relay pre-supply pump
+004170	(0) Additive metering pump (nv)
+004171	(0) Additive metering pump (nv)
+004172	(0) Additive metering pump (nv)
+004173	(0) Additive metering pump (nv)
+004180	(4624) Boost pressure actuator short circuit B+
+004191	(4625) Boost pressure actuator short circuit B-
+0041A2	(4626) Boost pressure actuator overtemperature/open circuit
+0041A3	(4627) Boost pressure actuator overtemperature/open circuit
+0041B0	(8514) EGR actuator short circuit B+
+0041C0	(0) Exhaust air flap activation
+0041C1	(0) Exhaust air flap activation
+0041C2	(0) Exhaust air flap activation
+0041C3	(0) Exhaust air flap activation
+0041D1	(8513) EGR actuator short circuit B-
+0041E2	(1159) EGR actuator open circuit/overtemperature
+0041E3	(0) EGR actuator open circuit/overtemperature
+0041F0	(0) Electric fan
+0041F1	(0) Electric fan
+0041F2	(0) Electric fan
+0041F3	(0) Electric fan
+004203	(1648) Glow control unit
+004211	(1649) Glow plug on cylinder 1
+004212	(1649) Glow plug on cylinder 1
+004213	(1649) Glow plug on cylinder 1
+004221	(1650) Glow plug on cylinder 2
+004222	(1650) Glow plug on cylinder 2
+004223	(1650) Glow plug on cylinder 2
+004231	(1651) Glow plug on cylinder 3
+004232	(1651) Glow plug on cylinder 3
+004233	(1651) Glow plug on cylinder 3
+004241	(1652) Glow plug on cylinder 4
+004242	(1652) Glow plug on cylinder 4
+004243	(1652) Glow plug on cylinder 4
+004251	(0) Glow plug on cylinder 5 (nv)
+004252	(0) Glow plug on cylinder 5 (nv)
+004253	(0) Glow plug on cylinder 5 (nv)
+004261	(0) Glow plug on cylinder 6 (nv)
+004262	(0) Glow plug on cylinder 6 (nv)
+004263	(0) Glow plug on cylinder 6 (nv)
+004271	(0) Glow plug on cylinder 7 (nv)
+004272	(0) Glow plug on cylinder 7 (nv)
+004273	(0) Glow plug on cylinder 7 (nv)
+004281	(0) Glow plug on cylinder 8 (nv)
+004282	(0) Glow plug on cylinder 8 (nv)
+004283	(0) Glow plug on cylinder 8 (nv)
+0042A0	(0) Glow relay (nv)
+0042A1	(0) Glow relay (nv)
+0042A2	(0) Glow relay (nv)
+0042A3	(0) Glow relay (nv)
+0042B1	(0) Glow relay (nv)
+0042B2	(0) Glow relay (nv)
+0042C0	(0) Oil pressure warning light
+0042C1	(0) Oil pressure warning light
+0042C2	(0) Oil pressure warning light
+0042C3	(0) Oil pressure warning light
 0042D0	(1616) Power Stage fault status for MIL (nv)
 0042D1	(1616) Power Stage fault status for MIL (nv)
 0042D2	(1616) Power Stage fault status for MIL (nv)
 0042D3	(1616) Power Stage fault status for MIL (nv)
-0042E2	(0) Umschaltung Raildruckregelung PCV
-0042F2	(0) Umschaltung Raildruckregelung MeUn
-004302	(4752) Mengenregelventil Uet Unt
-004303	(4753) Mengenregelventil Uet Unt
-004310	(4754) Mengenregelventil KS B+
-004321	(4755) Mengenregelventil KS B-
-004332	(144) Raildruckregelventil Unt Uet
-004333	(145) Raildruckregelventil Unt Uet
-004340	(146) Raildruckregelventil KS B+
-004351	(145) Raildruckregelventil KS B-
-004360	(4213) Raildruckregelventil Stromregelung
-004361	(4214) Raildruckregelventil Stromregelung
-004362	(4215) Raildruckregelventil Stromregelung
-004378	(137) Raildruckregelventil Test (nv)
-004382	(4728) Raildruckregelventil Stellertest
-004390	(4677) Ladelufttemperaturfuehler
-004391	(4678) Ladelufttemperaturfuehler
-004397	(4759) Mengenregelventil Stellertest
+0042E2	(0) Rail pressure control changeover PCV
+0042F2	(0) Rail pressure control changeover MeUn
+004302	(4752) Quantity control valve overtemperature/open circuit
+004303	(4753) Quantity control valve overtemperature/open circuit
+004310	(4754) Quantity control valve short circuit B+
+004321	(4755) Quantity control valve short circuit B-
+004332	(144) Rail pressure control valve open circuit/overtemperature
+004333	(145) Rail pressure control valve open circuit/overtemperature
+004340	(146) Rail pressure control valve short circuit B+
+004351	(145) Rail pressure control valve short circuit B-
+004360	(4213) Rail pressure control valve current control
+004361	(4214) Rail pressure control valve current control
+004362	(4215) Rail pressure control valve current control
+004378	(137) Rail pressure control valve test (nv)
+004382	(4728) Rail pressure control valve actuator test
+004390	(4677) Charge air temperature sensor
+004391	(4678) Charge air temperature sensor
+004397	(4759) Quantity control valve actuator test
 0043A0	(0) Error path for the starter relay actuator (nv)
 0043A1	(0) Error path for the starter relay actuator (nv)
 0043A2	(0) Error path for the starter relay actuator (nv)
@@ -184,189 +184,189 @@
 0043D1	(0) fault path for short circuit to ground for TVA power stage (nv)
 0043E2	(0) fault path for no load and excess temparature for TVA power stage (nv)
 0043E3	(0) fault path for no load and excess temparature for TVA power stage (nv)
-0043F0	(0) Elektrischer Zuheizer
-0043F1	(0) Elektrischer Zuheizer
-0043F2	(0) Elektrischer Zuheizer
-0043F3	(0) Elektrischer Zuheizer
-004410	(513) Injektor Zylinder 1
-004411	(513) Injektor Zylinder 1
-004412	(513) Injektor Zylinder 1
-004413	(513) Injektor Zylinder 1
-00441A	(0) Injektor Zylinder 1_1
-00441B	(0) Injektor Zylinder 1_1
-00441C	(513) Injektor Zylinder 1_1
-00441D	(0) Injektor Zylinder 1_1
-004420	(514) Injektor Zylinder 2
-004421	(514) Injektor Zylinder 2
-004422	(514) Injektor Zylinder 2
-004423	(514) Injektor Zylinder 2
-00442A	(0) Injektor Zylinder 2_1
-00442B	(0) Injektor Zylinder 2_1
-00442C	(514) Injektor Zylinder 2_1
-00442D	(0) Injektor Zylinder 2_1
-004430	(515) Injektor Zylinder 3
-004431	(515) Injektor Zylinder 3
-004432	(515) Injektor Zylinder 3
-004433	(515) Injektor Zylinder 3
-00443A	(0) Injektor Zylinder 3_1
-00443B	(0) Injektor Zylinder 3_1
-00443C	(515) Injektor Zylinder 3_1
-00443D	(0) Injektor Zylinder 3_1
-004440	(516) Injektor Zylinder 4
-004441	(516) Injektor Zylinder 4
-004442	(516) Injektor Zylinder 4
-004443	(516) Injektor Zylinder 4
-00444A	(0) Injektor Zylinder 4_1
-00444B	(0) Injektor Zylinder 4_1
-00444C	(516) Injektor Zylinder 4_1
-00444D	(0) Injektor Zylinder 4_1
-004450	(0) Injektor Zylinder 5 (nv)
-004451	(0) Injektor Zylinder 5 (nv)
-004452	(0) Injektor Zylinder 5 (nv)
-004453	(0) Injektor Zylinder 5 (nv)
-00445A	(0) Injektor Zylinder 5_1 (nv)
-00445B	(0) Injektor Zylinder 5_1 (nv)
-00445C	(0) Injektor Zylinder 5_1 (nv)
-00445D	(0) Injektor Zylinder 5_1 (nv)
-004460	(0) Injektor Zylinder 6 (nv)
-004461	(0) Injektor Zylinder 6 (nv)
-004462	(0) Injektor Zylinder 6 (nv)
-004463	(0) Injektor Zylinder 6 (nv)
-00446A	(0) Injektor Zylinder 6_1 (nv)
-00446B	(0) Injektor Zylinder 6_1 (nv)
-00446C	(0) Injektor Zylinder 6_1 (nv)
-00446D	(0) Injektor Zylinder 6_1 (nv)
-0044A0	(512) Injektoren Bank 1
-0044A1	(512) Injektoren Bank 1
-0044A2	(0) Injektoren Bank 1
-0044A3	(512) Injektoren Bank 1
-0044AA	(0) Injektoren Bank 1_1
-0044AB	(0) Injektoren Bank 1_1
-0044AC	(512) Injektoren Bank 1_1
-0044AD	(0) Injektoren Bank 1_1
-0044B0	(0) Injektoren Bank 2 (nv)
-0044B1	(0) Injektoren Bank 2 (nv)
-0044B2	(0) Injektoren Bank 2 (nv)
-0044B3	(0) Injektoren Bank 2 (nv)
-0044BA	(0) Injektoren Bank 2_1 (nv)
-0044BB	(0) Injektoren Bank 2_1 (nv)
-0044BC	(0) Injektoren Bank 2_1 (nv)
-0044BD	(0) Injektoren Bank 2_1 (nv)
-004501	(1025) Abgasrueckfuehr-Regelung
-004507	(1026) Abgasrueckfuehr-Regelung
-004521	(4629) Ladedruckregelung neg
-004530	(4628) Ladedruckregelung pos
-004560	(4224) Raildruck-Plausibilitaet mengengeregelt Maxpos
-004570	(0) Raildruck-Plausibilitaet mengengeregelt Maxposfuelflow
-004580	(4226) Raildruck-Plausibilitaet mengengeregelt Neg
-004590	(135) Raildruck-Plausibilitaet mengengeregelt Minpres
-0045A0	(136) Raildruck-Plausibilitaet mengengeregelt Maxpres
-0045C0	(0) Raildruck-Plausibilitaet mengengeregelt setmetov (nv)
-004600	(4240) Raildruck-Plausibilitaet druckgeregelt posdev
-004610	(0) Raildruck-Plausibilitaet druckgeregelt posdevTV
-004620	(4242) Raildruck-Plausibilitaet druckgeregelt negdevclosPCV
-004630	(135) Raildruck-Plausibilitaet druckgeregelt MinP
-004640	(136) Raildruck-Plausibilitaet druckgeregelt MaxP
-004650	(0) Raildruck-Plausibilitaet druckgeregelt PlausP/I (nv)
-004660	(0) Versorgungsspannung
-004661	(0) Versorgungsspannung
-004670	(0) Speisespannung 1
-004671	(0) Speisespannung 1
-004680	(1603) Speisespannung 2
-004681	(1602) Speisespannung 2
-004690	(0) Speisespannung 3
-004691	(0) Speisespannung 3
-0046A0	(512) Steuergeraet intern 1
-0046A1	(512) Steuergeraet intern 1
-0046A2	(512) Steuergeraet intern 1
-0046A3	(512) Steuergeraet intern 1
-0046B0	(512) Steuergeraet intern 2
-0046B1	(512) Steuergeraet intern 2
-0046B2	(512) Steuergeraet intern 2
-0046B3	(512) Steuergeraet intern 2
-0046C0	(0) Steuergeraet intern 3
-0046D0	(0) Steuergeraet intern 4
-0046D1	(0) Steuergeraet intern 4
-0046D2	(0) Steuergeraet intern 4
-0046D3	(0) Steuergeraet intern 4
-0046E3	(0) Steuergeraet intern 5
-0046F0	(0) Steuergeraet intern 6
-0046F1	(0) Steuergeraet intern 6
-004703	(0) Steuergeraet intern 7
-004711	(0) Steuergeraet intern 8
-004712	(0) Steuergeraet intern 8
-004713	(0) Steuergeraet intern 8
-004723	(0) Steuergeraet intern 9
-004730	(4756) Mengenregelventil Stromregelung
-004731	(4757) Mengenregelventil Stromregelung
-004732	(4758) Mengenregelventil Stromregelung
-004740	(0) Steuergeraet intern 11
-004750	(0) Steuergeraet intern 12
-004753	(0) Steuergeraet intern 12
-004763	(0) Steuergeraet intern 13 (nv)
-004772	(0) Steuergeraet intern 14 (nv)
-004773	(0) Steuergeraet intern 14 (nv)
-004780	(0) Steuergeraet intern 15
-004781	(0) Steuergeraet intern 15
-004782	(0) Steuergeraet intern 15
-004783	(0) Steuergeraet intern 15
+0043F0	(0) Electric auxiliary heater
+0043F1	(0) Electric auxiliary heater
+0043F2	(0) Electric auxiliary heater
+0043F3	(0) Electric auxiliary heater
+004410	(513) Injector cylinder 1
+004411	(513) Injector cylinder 1
+004412	(513) Injector cylinder 1
+004413	(513) Injector cylinder 1
+00441A	(0) Injector cylinder 1_1
+00441B	(0) Injector cylinder 1_1
+00441C	(513) Injector cylinder 1_1
+00441D	(0) Injector cylinder 1_1
+004420	(514) Injector cylinder 2
+004421	(514) Injector cylinder 2
+004422	(514) Injector cylinder 2
+004423	(514) Injector cylinder 2
+00442A	(0) Injector cylinder 2_1
+00442B	(0) Injector cylinder 2_1
+00442C	(514) Injector cylinder 2_1
+00442D	(0) Injector cylinder 2_1
+004430	(515) Injector cylinder 3
+004431	(515) Injector cylinder 3
+004432	(515) Injector cylinder 3
+004433	(515) Injector cylinder 3
+00443A	(0) Injector cylinder 3_1
+00443B	(0) Injector cylinder 3_1
+00443C	(515) Injector cylinder 3_1
+00443D	(0) Injector cylinder 3_1
+004440	(516) Injector cylinder 4
+004441	(516) Injector cylinder 4
+004442	(516) Injector cylinder 4
+004443	(516) Injector cylinder 4
+00444A	(0) Injector cylinder 4_1
+00444B	(0) Injector cylinder 4_1
+00444C	(516) Injector cylinder 4_1
+00444D	(0) Injector cylinder 4_1
+004450	(0) Injector cylinder 5 (nv)
+004451	(0) Injector cylinder 5 (nv)
+004452	(0) Injector cylinder 5 (nv)
+004453	(0) Injector cylinder 5 (nv)
+00445A	(0) Injector cylinder 5_1 (nv)
+00445B	(0) Injector cylinder 5_1 (nv)
+00445C	(0) Injector cylinder 5_1 (nv)
+00445D	(0) Injector cylinder 5_1 (nv)
+004460	(0) Injector cylinder 6 (nv)
+004461	(0) Injector cylinder 6 (nv)
+004462	(0) Injector cylinder 6 (nv)
+004463	(0) Injector cylinder 6 (nv)
+00446A	(0) Injector cylinder 6_1 (nv)
+00446B	(0) Injector cylinder 6_1 (nv)
+00446C	(0) Injector cylinder 6_1 (nv)
+00446D	(0) Injector cylinder 6_1 (nv)
+0044A0	(512) Injectors bank 1
+0044A1	(512) Injectors bank 1
+0044A2	(0) Injectors bank 1
+0044A3	(512) Injectors bank 1
+0044AA	(0) Injectors bank 1_1
+0044AB	(0) Injectors bank 1_1
+0044AC	(512) Injectors bank 1_1
+0044AD	(0) Injectors bank 1_1
+0044B0	(0) Injectors bank 2 (nv)
+0044B1	(0) Injectors bank 2 (nv)
+0044B2	(0) Injectors bank 2 (nv)
+0044B3	(0) Injectors bank 2 (nv)
+0044BA	(0) Injectors bank 2_1 (nv)
+0044BB	(0) Injectors bank 2_1 (nv)
+0044BC	(0) Injectors bank 2_1 (nv)
+0044BD	(0) Injectors bank 2_1 (nv)
+004501	(1025) Exhaust gas recirculation control
+004507	(1026) Exhaust gas recirculation control
+004521	(4629) Boost pressure control neg
+004530	(4628) Boost pressure control pos
+004560	(4224) Rail pressure plausibility quantity-controlled Maxpos
+004570	(0) Rail pressure plausibility quantity-controlled Maxposfuelflow
+004580	(4226) Rail pressure plausibility quantity-controlled Neg
+004590	(135) Rail pressure plausibility quantity-controlled Minpres
+0045A0	(136) Rail pressure plausibility quantity-controlled Maxpres
+0045C0	(0) Rail pressure plausibility quantity-controlled setmetov (nv)
+004600	(4240) Rail pressure plausibility pressure-controlled posdev
+004610	(0) Rail pressure plausibility pressure-controlled posdevTV
+004620	(4242) Rail pressure plausibility pressure-controlled negdevclosPCV
+004630	(135) Rail pressure plausibility pressure-controlled MinP
+004640	(136) Rail pressure plausibility pressure-controlled MaxP
+004650	(0) Rail pressure plausibility pressure-controlled PlausP/I (nv)
+004660	(0) Supply voltage
+004661	(0) Supply voltage
+004670	(0) Supply voltage 1
+004671	(0) Supply voltage 1
+004680	(1603) Supply voltage 2
+004681	(1602) Supply voltage 2
+004690	(0) Supply voltage 3
+004691	(0) Supply voltage 3
+0046A0	(512) Control unit internal 1
+0046A1	(512) Control unit internal 1
+0046A2	(512) Control unit internal 1
+0046A3	(512) Control unit internal 1
+0046B0	(512) Control unit internal 2
+0046B1	(512) Control unit internal 2
+0046B2	(512) Control unit internal 2
+0046B3	(512) Control unit internal 2
+0046C0	(0) Control unit internal 3
+0046D0	(0) Control unit internal 4
+0046D1	(0) Control unit internal 4
+0046D2	(0) Control unit internal 4
+0046D3	(0) Control unit internal 4
+0046E3	(0) Control unit internal 5
+0046F0	(0) Control unit internal 6
+0046F1	(0) Control unit internal 6
+004703	(0) Control unit internal 7
+004711	(0) Control unit internal 8
+004712	(0) Control unit internal 8
+004713	(0) Control unit internal 8
+004723	(0) Control unit internal 9
+004730	(4756) Quantity control valve current control
+004731	(4757) Quantity control valve current control
+004732	(4758) Quantity control valve current control
+004740	(0) Control unit internal 11
+004750	(0) Control unit internal 12
+004753	(0) Control unit internal 12
+004763	(0) Control unit internal 13 (nv)
+004772	(0) Control unit internal 14 (nv)
+004773	(0) Control unit internal 14 (nv)
+004780	(0) Control unit internal 15
+004781	(0) Control unit internal 15
+004782	(0) Control unit internal 15
+004783	(0) Control unit internal 15
 0047A0	(0) MFC error path for Misfire cylinder 0 (nv)
 0047B0	(0) MFC error path for Misfire cylinder 1 (nv)
 0047C0	(0) MFC error path for Misfire cylinder 2 (nv)
 0047D0	(0) MFC error path for Misfire cylinder 3 (nv)
 0047E0	(0) MFC error path for Misfire cylinder 4 (nv)
 0047F0	(0) MFC error path for Misfire cylinder 5 (nv)
-0048A2	(0) CAN Botschaftsueberwachung ASC1
-0048B2	(0) CAN Botschaftsueberwachung ASC2
-0048C2	(0) CAN Botschaftsueberwachung EGS1
-0048D2	(0) CAN Botschaftsueberwachung INSTR2
-0048E2	(0) CAN Botschaftsueberwachung INSTR3
+0048A2	(0) CAN message monitoring ASC1
+0048B2	(0) CAN message monitoring ASC2
+0048C2	(0) CAN message monitoring EGS1
+0048D2	(0) CAN message monitoring INSTR2
+0048E2	(0) CAN message monitoring INSTR3
 0048F2	(0) CAN Bus
 0048F3	(0) CAN Bus
-004900	(0) Momenteneingriff (nv)
+004900	(0) Torque intervention (nv)
 004910	(0) faultpath CAN B (nv)
 004912	(0) faultpath CAN B (nv)
 004913	(0) faultpath CAN B (nv)
-004920	(0) Momenteneingriff Getriebe (nv)
-004A02	(0) Klemme 15
-004A03	(0) Klemme 15
-004A10	(0) Bitserielle Datenschnittstelle BSD
-004A13	(0) Bitserielle Datenschnittstelle BSD
-004A30	(0) Multifunktionsschalter
-004A31	(0) Multifunktionsschalter
-004A32	(0) Multifunktionsschalter
-004A33	(0) Multifunktionsschalter
-004A41	(0) EWS Schnittstellenfehler
-004A42	(0) EWS Schnittstellenfehler
-004A43	(0) EWS Schnittstellenfehler
-004A50	(0) EWS EEPROM Wechselcodeablage fehlerhaft
-004A51	(0) EWS EEPROM Wechselcodeablage fehlerhaft
-004A60	(0) EWS Manupulation
-004A61	(0) EWS Manupulation
-004A62	(0) EWS Manupulation
-004A63	(0) EWS Manupulation
-004A70	(0) Kennfeld FMTC_trq2qBas_MAP falsch
+004920	(0) Torque intervention transmission (nv)
+004A02	(0) Terminal 15
+004A03	(0) Terminal 15
+004A10	(0) Bit-serial data interface BSD
+004A13	(0) Bit-serial data interface BSD
+004A30	(0) Multifunction switch
+004A31	(0) Multifunction switch
+004A32	(0) Multifunction switch
+004A33	(0) Multifunction switch
+004A41	(0) EWS interface error
+004A42	(0) EWS interface error
+004A43	(0) EWS interface error
+004A50	(0) EWS EEPROM rolling code storage faulty
+004A51	(0) EWS EEPROM rolling code storage faulty
+004A60	(0) EWS manipulation
+004A61	(0) EWS manipulation
+004A62	(0) EWS manipulation
+004A63	(0) EWS manipulation
+004A70	(0) Map FMTC_trq2qBas_MAP incorrect
 004A80	(0) fault path for a detected detached charge air tube
-004A92	(0) CAN Botschaftsueberwachung ASC3
-004AA2	(0) CAN Botschaftsueberwachung EGS2
-004AB0	(0) Elektrischer Zuheizer
-004AC0	(0) Elektrischer Zuheizer 2 (nv)
-004AD0	(0) Elektrischer Zuheizer 3 (nv)
-004AE0	(0) E-Boxluefter
-004AE1	(0) E-Boxluefter
-004AE2	(0) E-Boxluefter
-004AE3	(0) E-Boxluefter
-004AF0	(0) Steuergeraetetemperaturfuehler
-004AF1	(0) Steuergeraetetemperaturfuehler
-004B00	(0) Steuergeraetetemperatur
-004B10	(4630) Laufruheregler
-004B11	(4631) Laufruheregler
-004B20	(0) Elektroluefter
-004B30	(0) Elektroluefter 2 (nv)
-004B40	(0) Elektroluefter 3 (nv)
-004B50	(0) Mengenabgleich
-004B60	(0) Mengendriftkompensation
-004B71	(0) ZMS Pulsation
-004B80	(0) Raildruck-Plausibilitaet mengengeregelt panicpress (nv)
-004B90	(0) Raildruckueberwachung Start
+004A92	(0) CAN message monitoring ASC3
+004AA2	(0) CAN message monitoring EGS2
+004AB0	(0) Electric auxiliary heater
+004AC0	(0) Electric auxiliary heater 2 (nv)
+004AD0	(0) Electric auxiliary heater 3 (nv)
+004AE0	(0) E-box fan
+004AE1	(0) E-box fan
+004AE2	(0) E-box fan
+004AE3	(0) E-box fan
+004AF0	(0) Control unit temperature sensor
+004AF1	(0) Control unit temperature sensor
+004B00	(0) Control unit temperature
+004B10	(4630) Smooth running controller
+004B11	(4631) Smooth running controller
+004B20	(0) Electric fan
+004B30	(0) Electric fan 2 (nv)
+004B40	(0) Electric fan 3 (nv)
+004B50	(0) Quantity calibration
+004B60	(0) Quantity drift compensation
+004B71	(0) ZMS pulsation
+004B80	(0) Rail pressure plausibility quantity-controlled panicpress (nv)
+004B90	(0) Rail pressure monitoring start
 00CD87	(0) CAN Bus

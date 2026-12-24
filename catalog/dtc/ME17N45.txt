@@ -1,9 +1,9 @@
-000000	not bedatet 0000 fault
+000000	not assigned 0000 fault
 002715	0x2715 misfire at low tank level
-00273D	0x273D ignition coil cylinder 1, Zundkreisuberwachung
-00273E	0x273E ignition coil cylinder 3 Zundkreisuberwachung
-00273F	0x273F ignition coil cylinder 4, Zundkreisuberwachung
-002740	0x2740 ignition coil cylinder 2 Zundkreisuberwachung
+00273D	0x273D ignition coil cylinder 1, ignition circuit monitoring
+00273E	0x273E ignition coil cylinder 3 ignition circuit monitoring
+00273F	0x273F ignition coil cylinder 4, ignition circuit monitoring
+002740	0x2740 ignition coil cylinder 2 ignition circuit monitoring
 002755	0x2755 fuel level sensor
 002756	0x2756 fuel level sensor
 002757	0x2757 fuel level sensor
@@ -24,9 +24,9 @@
 002779	0x2779 misfire, cylinder 4
 00277A	0x277A misfire, cylinder 4
 00277B	0x277B misfire, cylinder 4
-00277D	0x277D misfire, barrel 2
-00277E	0x277E misfire, barrel 2
-00277F	0x277F misfire, barrel 2
+00277D	0x277D misfire, cylinder 2
+00277E	0x277E misfire, cylinder 2
+00277F	0x277F misfire, cylinder 2
 002781	0x2781 misfire, several cylinders
 002782	0x2782 misfire, several cylinders
 002783	0x2783 misfire, several cylinders
@@ -42,12 +42,12 @@
 002840	0x2840 VANOS solenoid valve outlet control
 002841	0x2841 VANOS solenoid valve outlet control
 002842	0x2842 VANOS solenoid valve outlet control
-002845	0x2845 VANOS, outlet: Steller movement
+002845	0x2845 VANOS, exhaust: actuator movement
 002870	0x2870 VANOS inlet: Adaptation stop
 002877	0x2877 VANOS solenoid valve inlet, control
 002878	0x2878 VANOS solenoid valve inlet, control
 00287A	0x287A VANOS solenoid valve inlet, control
-00287D	0x287D VANOS inlet: Steller movement
+00287D	0x287D VANOS, intake: actuator movement
 002888	0x2888 Valvetronic, minimum stroke
 002968	0x2968 intake camshaft sensor
 00296A	0x296A intake camshaft sensor
@@ -64,9 +64,9 @@
 002987	0x2987 exhaust camshaft
 002A35	0x2A35 lambda probe upstream of the catalyst, dynamics
 002A47	0x2A47 lambda probe upstream of the catalyst, heater input
-002A50	0x2A50 heating lambda probe on the catalyst, driving
-002A51	0x2A51 heating lambda probe on the catalyst, driving
-002A53	0x2A53 heating lambda probe on the catalyst, driving
+002A50	0x2A50 heating lambda probe on the catalyst, activation
+002A51	0x2A51 heating lambda probe on the catalyst, activation
+002A53	0x2A53 heating lambda probe on the catalyst, activation
 002A56	0x2A56 heating lambda probe on the catalyst, function
 002A60	0x2A60 lambda probe heating before catalyst activation
 002A61	0x2A61 lambda probe heating before catalyst activation
@@ -85,13 +85,13 @@
 002A7D	0x2A7D lambda probe on the catalyst, electrically
 002A7E	0x2A7E lambda probe on the catalyst, electrically
 002A7F	0x2A7F lambda probe on the catalyst, electrically
-002A8B	0x2A8B lambda probe upstream of the catalyst, match line
+002A8B	0x2A8B lambda probe upstream of the catalyst, calibration line
 002A90	0x2A90 lambda probe upstream of the catalyst, pump current line
 002A92	0x2A92 lambda probe upstream of the catalyst, pump current line
 002A93	0x2A93 lambda probe upstream of the catalyst, pump current line
 002A98	0x2A98 lambda probe upstream of the catalyst, probe lines
 002A99	0x2A99 lambda probe upstream of the catalyst, probe lines
-002AA3	0x2AA3 lambda probe upstream of the catalyst, Nernstleitung
+002AA3	0x2AA3 Oxygen sensor before catalytic converter, Nernst line
 002AAB	0x2AAB lambda probe upstream of the catalyst, virtual ground
 002AB4	0x2AB4 lambda probe upstream of the catalyst, electrically
 002AC1	0x2AC1 lambda probe upstream of the catalyst, plausibility
@@ -102,9 +102,9 @@
 002ACD	0x2ACD lambda probe on the catalyst, dynamics in overrun operation
 002AD2	0x2AD2 lambda probe on the catalyst, dynamics in overrun operation
 002AF8	0x2AF8 accelerator pedal module, plausibility
-002AF9	0x2AF9 differential pressure sensor draft tube signal
-002AFA	0x2AFA differential pressure sensor draft tube signal
-002AFC	0x2AFC differential pressure sensor draft tube signal
+002AF9	0x2AF9 differential pressure sensor intake manifold signal
+002AFA	0x2AFA differential pressure sensor intake manifold signal
+002AFC	0x2AFC differential pressure sensor intake manifold signal
 002B01	0x2B01 throttle valve 1
 002B02	0x2B02 throttle valve 1
 002B03	0x2B03 throttle valve 1
@@ -123,14 +123,14 @@
 002B25	0x2B25 Throttle, opening spring testing
 002B26	0x2B26 Throttle, opening spring testing
 002B2B	0x2B2B throttle actuator, position monitoring
-002B2F	0x2B2F Throttle, Notluftpunkt
+002B2F	0x2B2F Throttle, emergency air point
 002B31	0x2B31 throttle actuator, control range
 002B32	0x2B32 throttle actuator, control range
 002B37	0x2B37 Throttle
-002B39	0x2B39 Throttle, demolition adaptation due to environmental conditions
-002B3A	0x2B3A Throttle, demolition adaptation due to environmental conditions
+002B39	0x2B39 Throttle, adaptation aborted due to environmental conditions
+002B3A	0x2B3A Throttle, adaptation aborted due to environmental conditions
 002B3F	0x2B3F Throttle, testing lower stop
-002B43	0x2B43 Throttle, lower mechanical stop: Demolition on re-learning
+002B43	0x2B43 Throttle, lower mechanical stop: aborted on re-learning
 002B47	0x2B47 Throttle, amplifier equalization
 002B49	Accelerator pedal module 0x2B49, accelerator sensor signal 1
 002B4A	0x2B4A accelerator pedal module, accelerator sensor signal 1
@@ -185,13 +185,13 @@
 002C8B	0x2C8B multifunction steering wheel, communication
 002C8D	0x2C8D power management, battery monitoring
 002C8E	0x2C8E power management, battery monitoring
-002C90	0x2C90 power management, network monitoring board
-002C91	0x2C91 power management, network monitoring board
-002C93	0x2C93 power management, network monitoring board
+002C90	0x2C90 power management, vehicle electrical system monitoring
+002C91	0x2C91 power management, vehicle electrical system monitoring
+002C93	0x2C93 power management, vehicle electrical system monitoring
 002C96	0x2C96 power management, closed-circuit current violation
-002C9C	0x2C9C-board voltage, DME main relay
-002C9D	0x2C9D-board voltage, DME main relay
-002C9E	0x2C9E-board voltage, DME main relay
+002C9C	0x2C9C vehicle electrical system voltage, DME main relay
+002C9D	0x2C9D vehicle electrical system voltage, DME main relay
+002C9E	0x2C9E vehicle electrical system voltage, DME main relay
 002D53	0x2D53 knock control, error checking
 002D54	0x2D54 injector cylinder 1, control
 002D55	0x2D55 injector cylinder 1, control
@@ -209,10 +209,10 @@
 002D8C	0x2D8C knock sensor, electrically
 002D8D	0x2D8D knock sensor, electrically
 002D8E	0x2D8E knock sensor, electrically
-002D8F	0x2D8F knock sensor 2 are electrically
-002D90	0x2D90 knock sensor 2 are electrically
-002D91	0x2D91 knock sensor 2 are electrically
-002D92	0x2D92 knock sensor 2 are electrically
+002D8F	0x2D8F knock sensor 2, electrically
+002D90	0x2D90 knock sensor 2, electrically
+002D91	0x2D91 knock sensor 2, electrically
+002D92	0x2D92 knock sensor 2, electrically
 002D9B	0x2D9B knock sensor signal
 002D9C	0x2D9C knock sensor signal
 002D9F	0x2D9F knock sensor 2, signal
@@ -222,13 +222,13 @@
 002E20	0x2E20 generator plausibility: electrically
 002E24	0x2E24 generator electrically
 002E28	0x2E28 generator plausibility: Temperature
-002E2C	0x2E2C generator, overtemperature
+002E2C	0x2E2C Alternator, overtemperature
 002E30	0x2E30 generator
 002E31	0x2E31 generator
 002E32	0x2E32 generator
 002E33	0x2E33 generator
 002E34	0x2E34 generator mechanically
-002E38	0x2E38 generator controller wrongly
+002E38	0x2E38 generator controller incorrect
 002E3C	0x2E3C generator type incorrect
 002E40	0x2E40 Intelligent Battery sensor, self-diagnosis 2
 002E42	0x2E42 Intelligent Battery sensor, self-diagnosis 2
@@ -241,7 +241,7 @@
 002E4B	0x2E4B Intelligent Battery sensor, self-diagnosis 1
 002E4F	0x2E4F BSD message of the intelligent battery sensor is missing
 002E5F	0x2E5F BSD message of the oil condition sensor is missing
-002EE9	0x2EE9 engine oil temperature, EGS-compulsive upshift
+002EE9	0x2EE9 Engine oil temperature, EGS forced upshift
 002EF1	0x2EF1 intake air temperature sensor signal
 002EF2	0x2EF2 intake air temperature sensor signal
 002F09	0x2F09 temperature sensor radiator outlet, signal
@@ -252,8 +252,8 @@
 002F26	0x2F26 ambient temperature sensor, signal
 002F28	0x2F28 ambient temperature sensor, signal
 002FAA	0x2FAA brake light switch
-002FAC	0x2FAC Motorabstellzeit, plausibility
-002FAD	0x2FAD Motorabstellzeit, plausibility
+002FAC	0x2FAC Engine off time, plausibility
+002FAD	0x2FAD Engine off time, plausibility
 002FB7	0x2FB7 power saving mode
 002FC1	0x2FC1 clutch switch signal
 002FC4	0x2FC4 oil pressure switch, plausibility
@@ -331,5 +331,5 @@
 00317A	0x317A message (Request powertrain wheel torque, BF) is missing
 00317E	0x317E message (time / date, 2F8) is missing
 003182	0x3182 message (Status trailers, 2E4) is missing
-0031A2	0x31A2 message (status as of consumers, 5E0)
+0031A2	0x31A2 message (status of consumers, 5E0)
 00FFFF	unknown fault

@@ -1,42 +1,42 @@
-009C48	Mischluftklappe (LIN)
-009C4A	Frischluft/Umluftklappe (LIN)
-009C4D	Zentralantrieb Kulissenscheibe (LIN)
-009C54	Autoadressierung (LIN)
-009C56	Temperaturfuhler Fussraum
-009C58	Temperaturfuhler Innenraum
-009C5F	Temperaturfuhler Beluftung
-009C61	5V-Versorgung Peripherie
-009C62	Temperaturfuhler Verdampfer
-009C63	Referenzschalter Kulissenscheibe
-009C6C	12V-Versorgung Peripherie
-009C75	Unter/Uberspannung
-009C90	Steuergeraet defekt
-009CA7	Energiesparmode aktiv
-00E704	CAN Bus physikalischer Busfehler
+009C48	Blend air flap (LIN)
+009C4A	Fresh air/recirculated air flap (LIN)
+009C4D	Central drive slotted disc (LIN)
+009C54	Auto-addressing (LIN)
+009C56	Temperature sensor footwell
+009C58	Temperature sensor interior
+009C5F	Temperature sensor ventilation
+009C61	5V supply peripherals
+009C62	Temperature sensor evaporator
+009C63	Reference switch gate disc
+009C6C	12V supply peripherals
+009C75	Under/overvoltage
+009C90	Control unit defective
+009CA7	Energy saving mode active
+00E704	CAN bus physical bus error
 00E707	CAN Bus OFF
-00E714	CAN Botschaft Klemmenstatus
-00E715	CAN Botschaft Aussentemperatur
-00E716	CAN Botschaft Dimmung
-00E717	CAN Botschaft Motordaten
-00E718	CAN Botschaft Status Druck Kaltekreislauf
-00E719	CAN Botschaft Kilometer/Reichweite
-00E71A	CAN Botschaft Drehmoment 3
-00E71B	CAN Botschaft Waermestrom Motor
-00E71C	CAN Botschaft Geschwindigkeit
-00E71D	CAN Botschaft Status PDC
-00E71E	CAN Botschaft Status BFS
-00E71F	CAN Botschaft Status FAS
-00E720	CAN Botschaft Powermanagement Verbrauchersteuerung
-00E721	CAN Botschaft Status Sensor AUC
-00E722	CAN Botschaft Status Funkschlussel
-00E725	CAN Botschaft Fahrgestellnummer
-00E728	CAN Botschaft Relativzeit
-00E72A	CAN Botschaft Status Wasserventil
-00E72B	CAN Botschaft Status Zusatzwasserpumpe
-00E72D	CAN Botschaft Status Ventil Klimakompressor
-00E72E	CAN Botschaft Status MSA
-00E72F	CAN Botschaft Status Fahrlicht
-00E730	CAN Botschaft Status HHS
-00E733	CAN Botschaft Fahrzeugtyp
-00E737	CAN Botschaft Nachlaufzeit Stromversorgung
-00FFFF	unbekannter Fehlerort
+00E714	CAN message terminal status
+00E715	CAN message outside temperature
+00E716	CAN message dimming
+00E717	CAN message engine data
+00E718	CAN message status refrigerant circuit pressure
+00E719	CAN message kilometers/range
+00E71A	CAN message torque 3
+00E71B	CAN message engine heat flow
+00E71C	CAN message speed
+00E71D	CAN message status PDC
+00E71E	CAN message status BFS
+00E71F	CAN message status FAS
+00E720	CAN message power management consumer control
+00E721	CAN message status sensor AUC
+00E722	CAN message status radio key
+00E725	CAN message vehicle identification number
+00E728	CAN message relative time
+00E72A	CAN message status water valve
+00E72B	CAN message status auxiliary water pump
+00E72D	CAN message status A/C compressor valve
+00E72E	CAN message status MSA
+00E72F	CAN message status driving lights
+00E730	CAN message status HHS
+00E733	CAN message vehicle type
+00E737	CAN message after-run time power supply
+00FFFF	unknown fault location

@@ -1,203 +1,203 @@
-020700	Energiesparmode aktiv
-02FF07	Dummy-DTC: Applikationsfehler zum Testen
-21F000	Interlock Leitung unterbrochen
-21F001	Interlock Leitung: Kurzschluss auf Versorgung 12V
-21F002	Interlock Leitung: Kurzschluss nach Masse
-21F003	Interlock Wechselsignal wird nicht generiert
-21F004	Interlock Leitung: Allgemeiner Fehler
-21F005	Interlock Leitung: Durchfuhrungsfehler
-21F006	VCC_5V ausserhalb des gultigen Bereichs (oben)
-21F007	VCC_5V ausserhalb des gultigen Bereichs (unten)
-21F008	VCC_3.3V ausserhalb des gultigen Bereichs (oben)
-21F009	VCC_3.3V ausserhalb des gultigen Bereichs (unten)
-21F00A	VCC_2.5V ausserhalb des gultigen Bereichs (oben)
-21F00B	VCC_2.5V ausserhalb des gultigen Bereichs (unten)
-21F00C	VCC_1.5V ausserhalb des gultigen Bereichs (oben)
-21F00D	VCC_1.5V ausserhalb des gultigen Bereichs (unten)
-21F011	Klemme15 unplausibel/fehlerhaft
-21F012	Klemme30C unplausibel
-21F013	Klemme30C Unterspannung
-21F018	EME, interner Fehler: ROM-Initialisierung fehlgeschlagen
-21F019	EME, interner Fehler: ROM-Fehler im Betrieb
-21F01A	EME, interner Fehler: RAM-Initialisierung fehlgeschlagen
-21F01B	EME, interner Fehler: RAM-Fehler im Betrieb
-21F01C	EME, interner Fehler: EEPROM defekt
-21F030	EME, Versorgungsspannung: Spannung zu hoch / interner Sensor defekt
-21F032	EME, Versorgungsspannung: Spannung zu niedrig / interner Sensor defekt / Masseanschluss fehlt
-21F034	EME, Software: Inkompatible Softwareversion programmiert
-21F035	EME, interner Fehler: HW-Identifikation aus EEPROM nicht lesbar
-21F038	Vorladung kann nicht in max. Vorladezeit ausgefuhrt werden
-21F039	I_BATT_Precharge liegt ausserhalb des gultigen Bereichs (oben)
-21F03A	I_BATT_Precharge liegt ausserhalb des gultigen Bereichs (unten)
-21F03C	Schutz(e) auf Batt Plus lasst sich nicht schliessen
-21F03D	Schutz(e) auf Batt Minus lasst sich nicht schliessen
-21F03E	Schutz(e) auf Batt Plus lasst sich nicht offnen
-21F03F	Schutz(e) auf Batt Minus lasst sich nicht offnen
-21F040	Hauptschutz (Plus) ist demnachst funktionsunfahig
-21F041	Hauptschutz (Minus) ist demnachst funktionsunfahig
-21F042	Vorladeschutz ist demnachst funktionsunfahig
-21F043	Hauptschutz (Plus) ist funktionsunfahig
-21F044	Hauptschutz (Minus) ist funktionsunfahig
-21F045	Vorladeschutz ist funktionsunfahig
-21F046	Schutzefunktion gesperrt da Transportbit gesetzt
-21F047	Kuhlventil kann nicht geoffnet werden
-21F048	Initialisierung fehlgeschlagen
-21F049	Oscillator AUS
-21F04A	Periodic Time fehlgeschlagen
-21F04B	Kuhlventil kann nicht geschlossen werden
-21F04C	ISA-ASIC interface nicht initialisiert
-21F04D	Konfigurations- oder Arbeitsregister des Controllers fehlerhaft
-21F04E	Startup Interrupt Test fehlerhaft
-21F04F	Startup Register Test fehlerhaft
-21F053	Kommunikation konnte nicht gestartet werden
-21F056	HW Kommunikation fehlerhaft
-21F059	Kommunikation zwischen BMC und CSC gestort
-21F05A	CSC Konfiguration nicht kompatibel
-21F05C	Kuhlmitteltemperatur am Einlauf in die Batterie kritisch
-21F060	Interner Isolationswiderstand ausserhalb des gultigen Bereichs (unten)
-21F061	Isolationswiderstand Messeinheit defekt
-21F062	Isolation Plus Bereichsfehler
-21F063	Isolation Minus Bereichsfehler
-21F064	Externer Isolationswiderstand ausserhalb des gultigen Bereichs (unten)
+020700	Energy saving mode active
+02FF07	Dummy DTC: application error for testing
+21F000	Interlock line open circuit
+21F001	Interlock line: short circuit to 12V supply
+21F002	Interlock line: short circuit to ground
+21F003	Interlock alternating signal not generated
+21F004	Interlock line: general error
+21F005	Interlock line: feedthrough error
+21F006	VCC_5V outside the valid range (upper)
+21F007	VCC_5V outside the valid range (lower)
+21F008	VCC_3.3V outside the valid range (upper)
+21F009	VCC_3.3V outside the valid range (lower)
+21F00A	VCC_2.5V outside the valid range (upper)
+21F00B	VCC_2.5V outside the valid range (lower)
+21F00C	VCC_1.5V outside the valid range (upper)
+21F00D	VCC_1.5V outside the valid range (lower)
+21F011	Terminal 15 implausible/faulty
+21F012	Terminal 30C implausible
+21F013	Terminal 30C undervoltage
+21F018	EME, internal error: ROM initialization failed
+21F019	EME, internal error: ROM error during operation
+21F01A	EME, internal error: RAM initialization failed
+21F01B	EME, internal error: RAM error during operation
+21F01C	EME, internal error: EEPROM defective
+21F030	EME, supply voltage: voltage too high / internal sensor defective
+21F032	EME, supply voltage: voltage too low / internal sensor defective / ground connection missing
+21F034	EME, software: incompatible software version programmed
+21F035	EME, internal error: HW identification from EEPROM not readable
+21F038	Precharge cannot be completed within max. precharge time
+21F039	I_BATT_Precharge outside the valid range (upper)
+21F03A	I_BATT_Precharge outside the valid range (lower)
+21F03C	Contactor(s) on Batt plus cannot be closed
+21F03D	Contactor(s) on Batt minus cannot be closed
+21F03E	Contactor(s) on Batt plus cannot be opened
+21F03F	Contactor(s) on Batt minus cannot be opened
+21F040	Main contactor (positive) will soon be non-functional
+21F041	Main contactor (negative) will soon be non-functional
+21F042	Precharge protection will soon be inoperative
+21F043	Main contactor (positive) is non-functional
+21F044	Main contactor (negative) is non-functional
+21F045	Precharge protection is inoperative
+21F046	Contactor function locked as transport bit set
+21F047	Cooling valve cannot be opened
+21F048	Initialization failed
+21F049	Oscillator OFF
+21F04A	Periodic time failed
+21F04B	Cooling valve cannot be closed
+21F04C	ISA-ASIC interface not initialized
+21F04D	Configuration or working register of controller faulty
+21F04E	Startup interrupt test faulty
+21F04F	Startup register test faulty
+21F053	Communication could not be started
+21F056	HW communication faulty
+21F059	Communication between BMC and CSC faulty
+21F05A	CSC configuration not compatible
+21F05C	Coolant temperature at battery inlet critical
+21F060	Internal insulation resistance outside the valid range (low)
+21F061	Insulation resistance measuring unit defective
+21F062	Insulation plus range error
+21F063	Insulation minus range error
+21F064	External insulation resistance outside valid range (low)
 21F068	Isolation Dc Link Plus
 21F069	Isolation Dc Link Minus
-21F06A	Isolation Batt Plus Bereichsfehler
-21F06B	Isolation Batt Minus Bereichsfehler
-21F06C	Isolation Contactor Plus Bereichsfehler
-21F06D	Isolation Contactor Minus Bereichsfehler
-21F070	BCC: berechneter EOL erreicht
-21F071	BCC: Battery ist extrem unausgewogen
-21F072	BCC: einige Zellen sind defekt
-21F073	BCC: EEPROM Lesefehler (InternalData Listed)
-21F074	BCC: EEPROM Lesefehler (InternalData IntegrityFailed)
-21F075	BCC: EEPROM Lesefehler (Bal Listed)
-21F076	BCC: EEPROM Lesefehler (Bal IntegrityFailed)
-21F077	BCC: JCS/NV-Daten unplaussibel (SOH, Warranty Information)
-21F07E	BCC: Alterungsbestimmung notwendig
-21F084	Ersatzwert fur Batteriespannung muss gebildet werden
-21F085	Batteriespannung kann nicht ermittelt werden, d.h. auch keine Ersatzwertbildung moglich
-21F086	Ersatzwert fur Zwischenkreisspannung muss gebildet werden
-21F087	Zwischenkreisspannung kann nicht ermittelt werden, d.h. auch keine Ersatzwertbildung moglich
-21F088	Ersatzwert fur Batterietemperatur muss gebildet werden
-21F089	Batterietemperatur kann nicht ermittelt werden, d.h. auch keine Ersatzwertbildung moglich
+21F06A	Insulation battery plus range error
+21F06B	Insulation battery minus range error
+21F06C	Insulation contactor plus range error
+21F06D	Insulation contactor minus range error
+21F070	BCC: calculated EOL reached
+21F071	BCC: battery is extremely unbalanced
+21F072	BCC: some cells are defective
+21F073	BCC: EEPROM read error (InternalData Listed)
+21F074	BCC: EEPROM read error (InternalData IntegrityFailed)
+21F075	BCC: EEPROM read error (Bal Listed)
+21F076	BCC: EEPROM read error (Bal IntegrityFailed)
+21F077	BCC: JCS/NV data implausible (SOH, Warranty Information)
+21F07E	BCC: ageing determination required
+21F084	Substitute value for battery voltage must be generated
+21F085	Battery voltage cannot be determined, i.e. no substitute value possible either
+21F086	Substitute value for DC link voltage must be generated
+21F087	DC link voltage cannot be determined, i.e. no substitute value formation possible either
+21F088	Substitute value for battery temperature must be generated
+21F089	Battery temperature cannot be determined, i.e. no substitute value possible either
 21F08A	BCC: derating maximum charge voltage
 21F08B	BCC: derating minimum discharge voltage
-21F0A0	<Critical Close> ist gesetzt
-21F0A1	<Critical Close> ist nicht moglich
-21F0A2	<Critical Close> ist nicht moglich im aktuellen Fahrzyklus
-21F0A3	EME, interner Fehler, Ebene 2: Programmablauffehler
-21F0A4	EME, interner Fehler, Ebene 2: Resetursachenermittelung konnte nicht aus dem EEPROM lesen
-21F0A5	Resetursachenermittelung konnte die Uberwachungsmodul-Resetinformationen nicht lesen
-21F0A8	EME, interner Fehler, Ebene 2: Watchdog CY320 kann nicht konfiguriert werden
-21F0A9	EME, interner Fehler, Ebene 2: Fehlerzahler des Uberwachungsmoduls ist grosser 4
-21F0AA	EME, interner Fehler, Ebene 2: Fehlerzahler des Uberwachungsmoduls verandert sich trotz Fehler nicht
-21F0AB	Level 1: Irregularer Powerdown detektiert
-21F0AC	Klemme30 ausserhalb des gultigen Bereichs (zu hoch) fur CAN
-21F0AD	Klemme30 ausserhalb des gultigen Bereichs (zu niedrig) fur CAN
-21F0AE	CSC Ausgleichseinheit defekt
-21F0AF	CSC Zellverbindung defekt
-21F0B0	CSC Messhardware defekt
-21F0B1	SEH: Trotz bestatigtem, sicherheitsrelevantem Fehlerzustand ist die Leistungsendstufe nicht abgeschaltet
-21F0B2	es wurde ein Reset aufgrund eines Uberwachungsfehlers ausgefuhrt
-21F0B3	Crash Ereignis ermittelt (EKP via CAN signalisiert)
-21F0B4	EME, interner Fehler, Ebene 3: die maximales Resetanzahl eines spezifischen Fehlers erreicht
-21F0B5	Ebene 3: Interlock Check wird nicht mehr korrekt durchgefuehrt
-21F0B6	Ebene 3: Isolationsueberwachung wird nicht mehr korrekt durchgefuehrt
-21F0B7	Ebene 3: Safety-relevante ISO Daten sind korumpiert
-21F0B8	Ebene 3: Safety-relevante Interlock Daten sind korumpiert
-21F0B9	Ebene 3: Safety-relevante Daten der Batterielast-Uberwachung sind korumpiert
-21F0BA	Ebene 3: Batterielastueberwachung wird nicht mehr korrekt durchgefuehrt
-21F0BB	EME, interner Fehler, Ebene 3: Reset durch externes Uberwachungsmodul
-21F0D1	Kuhlkreislauf Temperatur Sensor Rohwert ausserhalb des gultigen Bereichs (unten)
-21F0D2	Kuhlkreislauf Temperatur Sensor Rohwert ausserhalb des gultigen Bereichs (oben)
-21F0E0	Batterie Temperatur Sensor 1 unplausibel / fehlerhaft
-21F0E3	Batterie Ubertemperatur Sensor 1 (1.Schwelle)
-21F0E4	CSE Temperatur Sensor 1 ungultig
-21F0E5	Batterie Temperatur Sensor 1 ausserhalb gultiger Bereich (oben)
-21F0E6	Batterie Temperatur Sensor 1 ausserhalb gultiger Bereich (unten)
-21F0E8	Batterie Temperatur Sensor2 unplausibel / fehlerhaft
-21F0EB	Batterie Ubertemperatur Sensor2 (1.Schwelle)
-21F0EC	Wert der 2.Batterietemperatur ungultig
-21F0ED	Batterie Temperatur Sensor2 ausserhalb gultiger Bereich (oben)
-21F0EE	Batterie Temperatur Sensor2 ausserhalb gultiger Bereich (unten)
-21F0F0	Batterie Temperatur Sensor3 unplausibel / fehlerhaft
-21F0F3	Batterie Ubertemperatur Sensor3 (1.Schwelle)
-21F0F4	Wert der 3.Batterietemperatur ungultig
-21F0F5	Batterie Temperatur Sensor3 ausserhalb gultiger Bereich (oben)
-21F0F6	Batterie Temperatur Sensor3 ausserhalb gultiger Bereich (unten)
-21F0F8	Batterie Temperatur Sensor4 unplausibel / fehlerhaft
-21F0FB	Batterie Ubertemperatur Sensor4 (1.Schwelle)
-21F0FC	Wert der 4.Batterietemperatur ungultig
-21F0FD	Batterie Temperatur Sensor4 ausserhalb gultiger Bereich (oben)
-21F0FE	Batterie Temperatur Sensor4 ausserhalb gultiger Bereich (unten)
-21F118	dynamischer Stromgrenzwert fur Batterieladen fehlerhaft (Wertabweichung)
-21F119	dynamischer Stromgrenzwert fur Batterieentladen (Wertabweichung)
-21F11A	dynamischer Spannungsgrenzwert fur Batterieladen fehlerhaft (Wertabweichung)
-21F11B	dynamischer Spannungsgrenzwert fur Batterieentladen (Wertabweichung)
-21F11C	SOC sehr klein
-21F11D	SOC klein
-21F11E	SOC sehr hoch
-21F11F	Uberstrom gemessen
-21F120	CSC_Volt kritische Schwelle (oben)
-21F121	CSC_Volt kritische Unterspannung (1.Schwelle)
-21F123	CSC_Volt kritische Unterspannung (2.Schwelle)
-21F124	Wert der Zellspannung ungultig
-21F125	Summe der Einzelzellspannungen unplausibel
-21F12A	Schutze wurden unter Last geoffnet
-21F12B	Vorladen zum Schutz der Elektronik temporar gesperrt
-21F12C	Verschlissenes Schutz(e) auf Batt Plus lasst sich nicht offnen
-21F12D	Verschlissenes Schutz(e) auf Batt Minus lasst sich nicht offnen
-21F138	HW Uberstrom Test des Sensors
-21F139	HW Abschaltlogik freigegeben (Schutze geoffnet)
-21F13B	HW Overcurrent gesetzt
-21F13C	HW Ubertemperatur, Uberspannung oder Unterspannung ausgelost
-21F13D	Takt-Signal wird nicht erzeugt
-21F13F	HW-Abschaltung fehlerhaft
-21F148	Externer Crashsensor: Crash detektiert (KL30C)
-21F150	HV_Spannung_ZK ausserhalb des gultigen Bereichs (oben)
-21F151	HV_Spannung_ZK ausserhalb des gultigen Bereichs (unten)
-21F152	HV_Spannung unplausibel / fehlerhaft
-21F160	I_BATT ausserhalb des gultigen Bereichs (oben)
-21F161	I_BATT ausserhalb des gultigen Bereichs (unten)
-21F162	I_BATT unplausibel / fehlerhaft
-21F168	Singel CSC Package Voltage ausserhalb des gultigen Bereichs
-21F169	Summe der CSC-Pack-Spannungen unplausibel
-21F16A	Interne ISO-Spannung unplausibel
-21F16B	Externe ISO-Spannung unplausibel
-21F170	ISO Referenzspannung PLUS ausserhalb des gultigen Bereichsbands (oben)
-21F171	ISO Refernzspannung MINUS ausserhalb des gultigen Bereichsbands (oben)
-21F172	VCC_12V ausserhalb des gultigen Bereichs (oben)
-21F173	VCC_12V ausserhalb des gultigen Bereichs (unten)
-21F174	ISO Referenzspannung PLUS ausserhalb des gultigen Bereichsbands (unten)
-21F175	ISO Referenzspannung MINUS ausserhalb des gultigen Bereichsbands (unten)
-21F178	Stromplausibilisierung nicht moglich
-21F179	Spannungsplausibilisierung nicht moglich
-21F180	Temperaturplausibilisierung nicht moglich
-21F181	Kl30C-Plausibilisierung nicht moglich
-21F182	Sicherheitsprufung noch nicht beendet
-21F183	Zwischenkreisspannung liegt oberhalb der Batteriespannung
-21F184	Momentaner Isolationswiderstand unterhalb des kritischen Grenzwertes.
-21F185	Uberwachung von Strom- und Zeitgenzen wahrend Kommandiert Stromlos
-21F186	Langzeituberwachung von Kommandiert Stromlos
-21F187	Level 3: Safety-relevante Daten der Uberwachung sind korumpiert
-21F189	HV Strom Datenubertragung fehlerhaft
-21F18A	HV Spannung Datenubertragung fehlerhaft
-CAC400	Botschaft (Steuerung Crashabschaltung EKP, FA-CAN, 0x135): Ausfall
-CAC401	Botschaft (Fahrzeugzustand, FA-CAN, 0x3A0): Ausfall
-CAC402	Botschaft (Klemmen, FA-CAN, 0x12F): Ausfall
-CAC403	Botschaft (Relativzeit, FA-CAN, 0x328): Ausfall
-CAC404	Botschaft (Freigabe Kuhlung Hochvoltspeicher, FA-CAN, 0x37B): Ausfall
-CAC405	Botschaft (ZV und Klappenzustand, FA-CAN, 0x2FC): Ausfall
-CAC406	Zeituberschreitung von CAN-Botschaft KILOMETERSTAND
-CAC407	Botschaft (Geschwindigkeit Fahrzeug, FA-CAN, 0x1A1): Ausfall
-CAC40A	Zeituberschreitung von CAN-Botschaft ST_MOT_1
-CAC40C	Botschaft (Aussentemperatur, FA-CAN, 0x2CA): Ausfall
-CAC40D	Zeituberschreitung von CAN-Botschaft DT_PT_1
-CAC40E	Zeituberschreitung von CAN-Botschaft DT_PT_2
-CAC40F	Zeituberschreitung von CAN-Botschaft TORQ_CRSH_1
-CAC410	CRC der Nutzdaten von CAN-Botschaft ST_MOT_1 fehlerhaft
-CAC411	Zahler von CAN-Botschaft ST_MOT_1 fehlerhaft
-CAC412	Zeituberschreitung von CAN-BotschaftST_DCDC
+21F0A0	<Critical Close> is set
+21F0A1	<Critical Close> is not possible
+21F0A2	<Critical Close> is not possible in the current driving cycle
+21F0A3	EME, internal error, level 2: program sequence error
+21F0A4	EME, internal error, level 2: reset cause determination could not read from EEPROM
+21F0A5	Reset cause determination could not read the monitoring module reset information
+21F0A8	EME, internal error, level 2: watchdog CY320 cannot be configured
+21F0A9	EME, internal error, level 2: error counter of monitoring module greater than 4
+21F0AA	EME, internal error, level 2: error counter of monitoring module does not change despite error
+21F0AB	Level 1: irregular power-down detected
+21F0AC	Terminal 30 outside the valid range (too high) for CAN
+21F0AD	Terminal 30 outside the valid range (too low) for CAN
+21F0AE	CSC balancing unit defective
+21F0AF	CSC cell connection defective
+21F0B0	CSC measuring hardware defective
+21F0B1	SEH: despite confirmed safety-relevant fault state, the power output stage is not switched off
+21F0B2	a reset was carried out due to a monitoring error
+21F0B3	Crash event detected (EKP signalled via CAN)
+21F0B4	EME, internal error, level 3: maximum number of resets of a specific error reached
+21F0B5	Level 3: interlock check no longer performed correctly
+21F0B6	Level 3: insulation monitoring no longer performed correctly
+21F0B7	Level 3: safety-relevant ISO data corrupted
+21F0B8	Level 3: safety-relevant interlock data corrupted
+21F0B9	Level 3: safety-relevant data of battery load monitoring corrupted
+21F0BA	Level 3: battery load monitoring no longer performed correctly
+21F0BB	EME, internal error, level 3: reset by external monitoring module
+21F0D1	Cooling circuit temperature sensor raw value outside the valid range (low)
+21F0D2	Cooling circuit temperature sensor raw value outside the valid range (high)
+21F0E0	Battery temperature sensor 1 implausible / faulty
+21F0E3	Battery overtemperature sensor 1 (1st threshold)
+21F0E4	CSE temperature sensor 1 invalid
+21F0E5	Battery temperature sensor 1 outside valid range (upper)
+21F0E6	Battery temperature sensor 1 outside valid range (lower)
+21F0E8	Battery temperature Sensor2 implausible / faulty
+21F0EB	Battery overtemperature Sensor2 (1st threshold)
+21F0EC	Value of 2nd battery temperature invalid
+21F0ED	Battery temperature Sensor2 outside valid range (upper)
+21F0EE	Battery temperature Sensor2 outside valid range (lower)
+21F0F0	Battery temperature Sensor3 implausible / faulty
+21F0F3	Battery overtemperature Sensor3 (1st threshold)
+21F0F4	Value of 3rd battery temperature invalid
+21F0F5	Battery temperature Sensor3 outside valid range (upper)
+21F0F6	Battery temperature Sensor3 outside valid range (lower)
+21F0F8	Battery temperature Sensor4 implausible / faulty
+21F0FB	Battery overtemperature Sensor4 (1st threshold)
+21F0FC	Value of 4th battery temperature invalid
+21F0FD	Battery temperature Sensor4 outside valid range (upper)
+21F0FE	Battery temperature Sensor4 outside valid range (lower)
+21F118	dynamic current limit for battery charging faulty (value deviation)
+21F119	dynamic current limit for battery discharging (value deviation)
+21F11A	dynamic voltage limit for battery charging faulty (value deviation)
+21F11B	dynamic voltage limit for battery discharging (value deviation)
+21F11C	SOC very low
+21F11D	SOC low
+21F11E	SOC very high
+21F11F	Overcurrent measured
+21F120	CSC_Volt critical threshold (upper)
+21F121	CSC_Volt critical undervoltage (1st threshold)
+21F123	CSC_Volt critical undervoltage (2nd threshold)
+21F124	Value of cell voltage invalid
+21F125	Sum of single cell voltages implausible
+21F12A	Contactors were opened under load
+21F12B	Precharging temporarily blocked to protect the electronics
+21F12C	Worn contactor(s) on batt positive cannot be opened
+21F12D	Worn contactor(s) on batt negative cannot be opened
+21F138	HW overcurrent test of sensor
+21F139	HW shutdown logic enabled (contactors opened)
+21F13B	HW overcurrent set
+21F13C	HW overtemperature, overvoltage or undervoltage triggered
+21F13D	Clock signal is not generated
+21F13F	HW shutdown faulty
+21F148	External crash sensor: crash detected (KL30C)
+21F150	HV_Spannung_ZK outside the valid range (upper)
+21F151	HV_Spannung_ZK outside the valid range (lower)
+21F152	HV_Spannung implausible / faulty
+21F160	I_BATT outside the valid range (upper)
+21F161	I_BATT outside the valid range (lower)
+21F162	I_BATT implausible / faulty
+21F168	Single CSC package voltage outside the valid range
+21F169	Sum of CSC pack voltages implausible
+21F16A	Internal ISO voltage implausible
+21F16B	External ISO voltage implausible
+21F170	ISO reference voltage PLUS outside the valid range band (upper)
+21F171	ISO reference voltage MINUS outside the valid range band (upper)
+21F172	VCC_12V outside the valid range (upper)
+21F173	VCC_12V outside the valid range (lower)
+21F174	ISO reference voltage PLUS outside the valid range band (lower)
+21F175	ISO reference voltage MINUS outside the valid range band (lower)
+21F178	Current plausibility check not possible
+21F179	Voltage plausibility check not possible
+21F180	Temperature plausibility check not possible
+21F181	Kl30C plausibility check not possible
+21F182	Safety check not yet completed
+21F183	DC link voltage is above the battery voltage
+21F184	Momentary insulation resistance below the critical limit.
+21F185	Monitoring of current and time limits during commanded de-energized
+21F186	Long-term monitoring of commanded de-energized state
+21F187	Level 3: safety-relevant monitoring data corrupted
+21F189	HV current data transmission faulty
+21F18A	HV voltage data transmission faulty
+CAC400	Message (control crash shut-off EKP, FA-CAN, 0x135): failure
+CAC401	Message (vehicle condition, FA-CAN, 0x3A0): failure
+CAC402	Message (terminals, FA-CAN, 0x12F): failure
+CAC403	Message (relative time, FA-CAN, 0x328): failure
+CAC404	Message (enable cooling high-voltage battery, FA-CAN, 0x37B): failure
+CAC405	Message (central locking and flap status, FA-CAN, 0x2FC): failure
+CAC406	Timeout of CAN message KILOMETERSTAND
+CAC407	Message (vehicle speed, FA-CAN, 0x1A1): failure
+CAC40A	Timeout of CAN message ST_MOT_1
+CAC40C	Message (outside temperature, FA-CAN, 0x2CA): failure
+CAC40D	Timeout of CAN message DT_PT_1
+CAC40E	Timeout of CAN message DT_PT_2
+CAC40F	Timeout of CAN message TORQ_CRSH_1
+CAC410	CRC of the payload data of CAN message ST_MOT_1 faulty
+CAC411	Counter of CAN message ST_MOT_1 faulty
+CAC412	Timeout of CAN message ST_DCDC (BotschaftST_DCDC)
 CAC486	Sub-Hybrid CAN Bus Off
-CACBFF	Dummy-DTC: Netzwerkfehler zum Testen
-FFFFFF	unbekannter Fehlerort
+CACBFF	Dummy DTC: network error for testing
+FFFFFF	unknown fault location

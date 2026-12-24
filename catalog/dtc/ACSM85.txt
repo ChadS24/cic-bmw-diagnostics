@@ -29,56 +29,56 @@
 0093C7	SLV passenger
 0093C8	UPFRONT driver's side
 0093C9	UPFRONT passenger side
-0093CA	Satellite B- Saeule X driver's side
-0093CB	Satellite B- Saeule X passenger side
+0093CA	Satellite B-pillar X driver's side
+0093CB	Satellite B-pillar X passenger side
 0093CC	Satellite B-pillar Y driver's side
 0093CD	Satellite B-pillar Y passenger side
-0093CE	Satellite Tuere driver's side
-0093CF	Satellite Tuere passenger side
+0093CE	Satellite door driver's side
+0093CF	Satellite door passenger side
 0093D0	Supply voltage - undervoltage
 0093D1	Supply voltage - overvoltage
 0093D2	Passenger Airbag Off lamp (POL)
 0093D3	CBD block - CRC error by writing coding
 0093D4	Crash Message memory - At least one crash telegram is stored
 0093D5	Crash Message memory - Three Crash messages are stored
-0093D6	Zentralsteuergeraet - SG is not locked
-0093D7	Zentralsteuergeraet - Internal error
+0093D6	Central control unit - control unit is not locked
+0093D7	Central control unit - Internal error
 0093D8	OC3 - system could not be released
 0093D9	UPFRONT driver's side - wrong measuring range
 0093DA	UPFRONT driver's side - sensor data implausible
 0093DB	UPFRONT passenger side - wrong measuring range
 0093DC	UPFRONT passenger side sensor data implausible
-0093DD	Satellite B- Saeule X driver's side - wrong measuring range
-0093DE	Satellite B- Saeule X driver's side - sensor data implausible
-0093DF	Satellite B- Saeule X passenger side - wrong measuring range
-0093E0	Satellite B- Saeule X passenger side - sensor data implausible
-0093E1	Satellite B- Saeule Y driver's side - wrong measuring range
+0093DD	Satellite B-pillar X driver's side - wrong measuring range
+0093DE	Satellite B-pillar X driver's side - sensor data implausible
+0093DF	Satellite B-pillar X passenger side - wrong measuring range
+0093E0	Satellite B-pillar X passenger side - sensor data implausible
+0093E1	Satellite B-pillar Y driver's side - wrong measuring range
 0093E2	Satellite B-pillar Y driver's side - sensor data implausible
-0093E3	Satellite B- Saeule Y passenger side - wrong measuring range
+0093E3	Satellite B-pillar Y passenger side - wrong measuring range
 0093E4	Satellite B-pillar Y passenger side - sensor data implausible
-0093E5	Satellite Tuere driver's side - wrong measuring range
-0093E6	Satellite Tuere driver's side - sensor data implausible
-0093E7	Satellite Tuere passenger side - wrong measuring range
-0093E8	Satellite Tuere passenger side - sensor data implausible
+0093E5	Satellite door driver's side - wrong measuring range
+0093E6	Satellite door driver's side - sensor data implausible
+0093E7	Satellite door passenger side - wrong measuring range
+0093E8	Satellite door passenger side - sensor data implausible
 0093EB	TCU Ausgang_ (interface telephone - Alarm)
 0093EC	EEPROM layout does not match the software version
-0093ED	Zentralsteuergeraet - Satelilliten unknown error
-0093EE	Satellite Tuere driver's side - pressure sensor measuring range except
-0093F1	Satellite Tuere passenger side - pressure sensor measuring range except
+0093ED	Central control unit - satellites unknown error
+0093EE	Satellite door driver's side - pressure sensor measuring range except
+0093F1	Satellite door passenger side - pressure sensor measuring range except
 0093F7	ZK16 / knee airbag Passenger
 0093F8	ZK17 / anchor-fitting driver
 0093F9	ZK18 / headrest driver
 0093FA	ZK19 / headrest passenger
-0093FB	Speed ??- missing speed signal
+0093FB	Speed - missing speed signal
 0093FC	B + - line
 0093FD	B - line
 0093FE	not fitted sensor - rollover Function
 0093FF	Rollover Controller
-009400	SBE - Fehlverbau SBE - Type
-009401	Rollover Controller - Alive counters flawed
+009400	SBE - incorrect installation SBE - type
+009401	Rollover Controller - Alive counters faulty
 009402	Rollover Controller - Internal error
-009403	Rollover Controller - Ausloesekreis left
-009404	Rollover Controller - Ausloesekreis right
+009403	Rollover Controller - firing circuit left
+009404	Rollover Controller - firing circuit right
 009405	Rollover controllers - memory is full
 009406	Rollover Controller - undervoltage
 009407	Rollover Controller - PDC takes too long

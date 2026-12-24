@@ -1,56 +1,56 @@
-005209	Klemme 30: Unterspannung
-00520A	Klemme 30: Uberspannung
-00520B	Klemme 30: Leitungsunterbrechung
-00520C	Klemme 30g: Unterspannung
-00520D	Klemme 30g: Leitungsunterbrechung
-005212	Motorlagesensor: fehlerhaft
-005213	Stellmotor: Fehler Lastkreis
-005214	Elektrischer Lastkreis: fehlerhaft
-005215	Steuergerat: interner Fehler (Watchdog)
-005216	Steuergerat: Ubertemperatur
-005219	Steuergerat: EEPROM Schreib-Lese-Fehler
-00521A	Steuergerat: EEPROM End of Life
-00521C	Steuergerat: nicht kodiert
-00521D	Kodierdaten: unplausibel
-00521E	Steuergerat: unerlaubter Kreuztausch
-00521F	Gestelltes Moment ausserhalb Momentenkennlinie
-005220	Anschlagsuche: unplausibel
-005221	Ankerkreiswiderstand: unplausibel
-005222	Steuergerat: Fehler Gesamtsystem
-005223	Ende Lebensdauer Getriebe erreicht
-005224	VTG: Olverschleiss
-005225	Klassierung: fehlt
-005226	Erstkalibrierung: fehlt
-005227	Kalibrierung: fehlerhaft
-00522A	Steuergerat: interner Fehler (Watchdog, unerwarteter Reset)
-00522B	Steuergerat: interner Fehler (Watchdog, deaktiviert)
-00522D	Steuergerat: interner Fehler
-00522E	Offset-Kompensation: fehlerhaft
-005245	Falschverbau - Allradverteilergetriebe passt nicht zur Fahrzeugvariante
-005246	Falschverbau - Allradverteilergetriebe ATCx5L passt nicht zur Fahrzeugvariante
-005247	VTG: Kalibrierwinkelabweichung ausserhalb Toleranz
-005248	VTG: Klassierungsplausibilisierung fehlgeschlagen oder nicht durchfuhrbar
-005249	Allradverteilergetriebe temporar stillgelegt
-00524A	Allradverteilergetriebe temporar stillgelegt - Aktuatorschutz
-00524D	Unerwartete Deaktivierung PWM
-00524E	Motorlagesensor: fehlerhaft
-00524F	Schutzfunktion Antriebsstrang deaktiviert
-005252	Gestelltes Moment ausserhalb Momentenkennlinie
-00CF4B	PT-CAN Kommunikationsfehler
-00CF57	Botschaft (Engine 1, 1D0): Botschaft fehlt
-00CF5D	Botschaft (Kilometerstand/Reichweite, 330): Botschaft fehlt
-00CF5E	Botschaft (Klemmenstatus, 130): Botschaft fehlt
-00CF60	Botschaft (Sollmomentanforderung, BB): Botschaft fehlt
-00CF63	Botschaft (Drehmoment 3 PT-CAN, AA): Botschaft fehlt
-00CF6D	Botschaft (Kilometerstand/Reichweite, 330): Fehler in der Botschaft
-00CF6E	Botschaft (Klemmenstatus, 130): Fehler in der Botschaft
-00CF70	Botschaft (Sollmomentanforderung, BB): Fehler in der Botschaft
-00CF73	Botschaft (Drehmoment 3 PT-CAN, AA): Fehler in der Botschaft
-00CF77	Botschaft (Engine 1, 1D0): unplausibles Signal oder Wert
-00CF7D	Signal vom Kombiinstrument: Kilometerstand/Reichweite
-00CF7E	Signal vom CAS: Klemmenstatus
-00CF80	Signal von der DSC: Sollmomentenanforderung
-00CF83	Signal von der Motorsteuerung: Drehmoment 3
-00CF86	Botschaft (Drehmoment 3 PT-CAN, AA): Botschaft fehlt
-00CF8C	Pruefstandsmodus
-00FFFF	unbekannter Fehlerort
+005209	Terminal 30: undervoltage
+00520A	Terminal 30: overvoltage
+00520B	Terminal 30: open circuit
+00520C	Terminal 30g: undervoltage
+00520D	Terminal 30g: open circuit
+005212	Motor position sensor: faulty
+005213	Servomotor: load circuit error
+005214	Electrical load circuit: faulty
+005215	Control unit: internal error (watchdog)
+005216	Control unit: overtemperature
+005219	Control unit: EEPROM write/read error
+00521A	Control unit: EEPROM end of life
+00521C	Control unit: not coded
+00521D	Coding data: implausible
+00521E	Control unit: illegal cross-swap
+00521F	Set torque outside torque characteristic
+005220	End stop search: implausible
+005221	Armature circuit resistance: implausible
+005222	Control unit: error overall system
+005223	Transmission end of service life reached
+005224	VTG: oil wear
+005225	Classification: missing
+005226	Initial calibration: missing
+005227	Calibration: faulty
+00522A	Control unit: internal error (watchdog, unexpected reset)
+00522B	Control unit: internal error (watchdog, deactivated)
+00522D	Control unit: internal error
+00522E	Offset compensation: faulty
+005245	Incorrect installation - transfer case does not match vehicle variant
+005246	Incorrect installation - transfer case ATCx5L does not match vehicle variant
+005247	VTG: calibration angle deviation outside tolerance
+005248	VTG: classification plausibility check failed or cannot be performed
+005249	All-wheel drive transfer case temporarily deactivated
+00524A	All-wheel drive transfer case temporarily deactivated - actuator protection
+00524D	Unexpected deactivation PWM
+00524E	Motor position sensor: faulty
+00524F	Protection function drivetrain deactivated
+005252	Set torque outside torque characteristic
+00CF4B	PT-CAN communication error
+00CF57	Message (Engine 1, 1D0): message missing
+00CF5D	Message (mileage/range, 330): message missing
+00CF5E	Message (terminal status, 130): message missing
+00CF60	Message (setpoint torque request, BB): message missing
+00CF63	Message (torque 3 PT-CAN, AA): message missing
+00CF6D	Message (mileage/range, 330): error in message
+00CF6E	Message (terminal status, 130): error in message
+00CF70	Message (setpoint torque request, BB): error in message
+00CF73	Message (torque 3 PT-CAN, AA): error in message
+00CF77	Message (Engine 1, 1D0): implausible signal or value
+00CF7D	Signal from instrument cluster: mileage/range
+00CF7E	Signal from CAS: terminal status
+00CF80	Signal from DSC: setpoint torque request
+00CF83	Signal from engine control: torque 3
+00CF86	Message (torque 3 PT-CAN, AA): message missing
+00CF8C	Test bench mode
+00FFFF	unknown fault location

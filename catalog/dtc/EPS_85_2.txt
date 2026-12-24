@@ -1,11 +1,11 @@
-00610C	Error Code 34: Comparision Rotor-angle<->Steering-angle
+00610C	Error Code 34: comparison rotor angle<->steering angle
 00610D	Error Code 1: CAN
 00610E	Error Code 2: Temperature
 00610F	Error Code 3: EEPROM, no risk
 006110	Error Code 4: Feed-in-sensor
 006111	Error Code 5: ROM Checksum
 006112	Error Code 6: Ignition
-006113	Error Code 7: more intelligent watchdog
+006113	Error Code 7: intelligent watchdog
 006114	Error Code 8: compare
 006115	Error Code 9: RAM
 006116	Error Code 10: Relay
@@ -32,6 +32,6 @@
 00612B	Error Code 31: Sport-switch signal
 00612C	Error Code 32: Day-/Night-switch signal
 00612D	Error Code 33: Steering-angle-correction
-00612E	Error Code 34: Comparision Rotor-angle<->Steering-angle
+00612E	Error Code 34: comparison rotor angle<->steering angle
 00D6FE	Error Code 32: Day-/Night-switch signal
 00FFFF	Unknown error location

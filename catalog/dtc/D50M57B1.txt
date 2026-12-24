@@ -24,16 +24,16 @@
 003F25	boost air hose monitoring
 003F30	(0193) rail pressure sensor
 003F31	(0192) rail pressure sensor
-003F35	boost air hose monitoring im Leerlauf
+003F35	boost air hose monitoring at idle
 003F40	(3000) rail pressure sensor Offset-Test
 003F41	(3001) rail pressure sensor Offset-Test
-003F48	Redundante Auswertung break-light-/break-test-switch
+003F48	Redundant evaluation brake light/brake test switch
 003F50	(0503) driving speed signal
 003F51	driving speed signal
 003F52	driving speed signal
 003F53	(0501) driving speed signal
 003F57	(1272) manifold pressure actuator
-003F62	(0500) driving speed signal ueber CAN
+003F62	(0500) driving speed signal via CAN
 003F70	input-air temperature sensor
 003F71	input-air temperature sensor
 003F72	input-air temperature sensor
@@ -69,8 +69,8 @@
 004063	(2227) environment pressure sensor (implemented in ECU)
 004072	clutch switch
 004073	clutch switch
-004082	break-light-/break-test-switch
-004083	break-light-/break-test-switch
+004082	brake-light-/brake-test-switch
+004083	brake-light-/brake-test-switch
 004093	security case
 0040A0	generator loading signal
 0040A1	generator loading signal
@@ -86,8 +86,8 @@
 00410C	swirl flap actuator
 004112	Fault path of air condition power stage (nv)
 004113	Fault path of air condition power stage (nv)
-004120	DDE-main-relais
-004121	DDE-main-relais
+004120	DDE main relay
+004121	DDE main relay
 004130	(1425) swirl flap actuator
 004141	(1426) swirl flap actuator
 004152	(1427) swirl flap actuator
@@ -135,58 +135,58 @@
 0041F5	(2253) Lambda probe, Signal virtual Mass
 0041F6	(2252) Lambda probe, Signal virtual Mass
 0041F7	(2251) Lambda probe, Signal virtual Mass
-0041F8	Lambda probe, Signal virtual Mass
+0041F8	Lambda probe, Signal virtual ground
 004203	glow control unit
 004205	(0032) Lambda probe, activation heating
 004206	(0031) Lambda probe, activation heating
 004207	(0030) Lambda probe, activation heating
 004208	Lambda probe, activation heating
-004211	Glow plug zylinder 1
-004212	Glow plug zylinder 1
-004213	Glow plug zylinder 1
+004211	Glow plug cylinder 1
+004212	Glow plug cylinder 1
+004213	Glow plug cylinder 1
 004217	Lambda probe
-004221	Glow plug zylinder 2
-004222	Glow plug zylinder 2
-004223	Glow plug zylinder 2
+004221	Glow plug cylinder 2
+004222	Glow plug cylinder 2
+004223	Glow plug cylinder 2
 004225	(0132) Lambda probe
 004226	(0131) Lambda probe
-004231	Glow plug zylinder 3
-004232	Glow plug zylinder 3
-004233	Glow plug zylinder 3
+004231	Glow plug cylinder 3
+004232	Glow plug cylinder 3
+004233	Glow plug cylinder 3
 004235	internal ECU 21
 004236	internal ECU 21
-004241	Glow plug zylinder 4
-004242	Glow plug zylinder 4
-004243	Glow plug zylinder 4
+004241	Glow plug cylinder 4
+004242	Glow plug cylinder 4
+004243	Glow plug cylinder 4
 004245	internal ECU 22
 004246	internal ECU 22
-004251	Glow plug zylinder 5
-004252	Glow plug zylinder 5
-004253	Glow plug zylinder 5
+004251	Glow plug cylinder 5
+004252	Glow plug cylinder 5
+004253	Glow plug cylinder 5
 004258	internal ECU 23
-004261	Glow plug zylinder 6
-004262	Glow plug zylinder 6
-004263	Glow plug zylinder 6
+004261	Glow plug cylinder 6
+004262	Glow plug cylinder 6
+004263	Glow plug cylinder 6
 004267	Lambda probe, shunt detection
-004271	Glow plug zylinder 7
-004272	Glow plug zylinder 7
-004273	Glow plug zylinder 7
+004271	Glow plug cylinder 7
+004272	Glow plug cylinder 7
+004273	Glow plug cylinder 7
 004275	Lambda probe, heating
 004276	Lambda probe, heating
-004281	Glow plug zylinder 8
-004282	Glow plug zylinder 8
-004283	Glow plug zylinder 8
+004281	Glow plug cylinder 8
+004282	Glow plug cylinder 8
+004283	Glow plug cylinder 8
 004287	Lambda probe
 004288	Lambda probe
 004293	internal ECU 16
 004296	Lambda probe
 004298	Lambda probe
-0042A0	glow relais (nv)
-0042A1	glow relais (nv)
-0042A2	glow relais (nv)
-0042A3	glow relais (nv)
-0042B1	glow relais (nv)
-0042B2	glow relais (nv)
+0042A0	glow relay (nv)
+0042A1	glow relay (nv)
+0042A2	glow relay (nv)
+0042A3	glow relay (nv)
+0042B1	glow relay (nv)
+0042B2	glow relay (nv)
 0042B5	engine speed control
 0042C0	oil-pressure indicator lamp
 0042C1	oil-pressure indicator lamp
@@ -198,23 +198,23 @@
 0042D3	Power Stage fault status for MIL (nv)
 0042E2	rail-pressure-regulation switching PCV
 0042F2	rail-pressure-regulation switching MeUn
-004302	(0001) volume-check-valve
-004303	(1291) volume-check-valve
-004310	(0004) volume-check-valve
-004321	volume-check-valve
+004302	(0001) volume-control-valve
+004303	(1291) volume-control-valve
+004310	(0004) volume-control-valve
+004321	volume-control-valve
 004332	rail-pressure-regulation-valve
 004333	rail-pressure-regulation-valve
 004340	rail-pressure-regulation-valve
 004351	(0091) rail-pressure-regulation-valve
-004360	current control fuer rail-pressure-regulation-valve
-004361	current control fuer rail-pressure-regulation-valve
-004362	current control fuer rail-pressure-regulation-valve
+004360	current control for rail-pressure-regulation-valve
+004361	current control for rail-pressure-regulation-valve
+004362	current control for rail-pressure-regulation-valve
 004378	rail-pressure-regulation-valve test (nv)
 004382	rail-pressure-regulation-valve actuator test
 004390	(1246) boost air temperature sensor
 004391	(1245) boost air temperature sensor
 004392	boost air temperature sensor
-004397	volume-check-valve actuator test
+004397	volume-control-valve actuator test
 0043A0	Starter lock relay
 0043A1	Starter lock relay
 0043A2	Starter lock relay
@@ -287,10 +287,10 @@
 0044A1	injector bank 1
 0044A2	injector bank 1
 0044A3	injector bank 1
-0044A5	null set adaption injector cylinder 1
-0044A6	null set adaption injector cylinder 1
-0044A7	null set adaption injector cylinder 1
-0044A8	null set adaption injector cylinder 1
+0044A5	zero quantity adaptation injector cylinder 1
+0044A6	zero quantity adaptation injector cylinder 1
+0044A7	zero quantity adaptation injector cylinder 1
+0044A8	zero quantity adaptation injector cylinder 1
 0044AA	injector bank 1_1
 0044AB	injector bank 1_1
 0044AC	injector bank 1_1
@@ -299,10 +299,10 @@
 0044B1	injector bank 2
 0044B2	injector bank 2
 0044B3	injector bank 2
-0044B5	null set adaption injector cylinder 2
-0044B6	null set adaption injector cylinder 2
-0044B7	null set adaption injector cylinder 2
-0044B8	null set adaption injector cylinder 2
+0044B5	zero quantity adaptation injector cylinder 2
+0044B6	zero quantity adaptation injector cylinder 2
+0044B7	zero quantity adaptation injector cylinder 2
+0044B8	zero quantity adaptation injector cylinder 2
 0044BA	injector bank 2_1
 0044BB	injector bank 2_1
 0044BC	injector bank 2_1
@@ -310,30 +310,30 @@
 0044C0	number of wanted fuel injections limited
 0044C1	number of wanted fuel injections limited
 0044C2	number of wanted fuel injections limited
-0044C5	null set adaption injector cylinder 3
-0044C6	null set adaption injector cylinder 3
-0044C7	null set adaption injector cylinder 3
-0044C8	null set adaption injector cylinder 3
-0044D5	null set adaption injector cylinder 4
-0044D6	null set adaption injector cylinder 4
-0044D7	null set adaption injector cylinder 4
-0044D8	null set adaption injector cylinder 4
-0044E5	null set adaption injector cylinder 5
-0044E6	null set adaption injector cylinder 5
-0044E7	null set adaption injector cylinder 5
-0044E8	null set adaption injector cylinder 5
+0044C5	zero quantity adaptation injector cylinder 3
+0044C6	zero quantity adaptation injector cylinder 3
+0044C7	zero quantity adaptation injector cylinder 3
+0044C8	zero quantity adaptation injector cylinder 3
+0044D5	zero quantity adaptation injector cylinder 4
+0044D6	zero quantity adaptation injector cylinder 4
+0044D7	zero quantity adaptation injector cylinder 4
+0044D8	zero quantity adaptation injector cylinder 4
+0044E5	zero quantity adaptation injector cylinder 5
+0044E6	zero quantity adaptation injector cylinder 5
+0044E7	zero quantity adaptation injector cylinder 5
+0044E8	zero quantity adaptation injector cylinder 5
 0044F0	plausibility rail-pressure pressure regulated (nv)
-0044F5	null set adaption injector cylinder 6
-0044F6	null set adaption injector cylinder 6
-0044F7	null set adaption injector cylinder 6
-0044F8	null set adaption injector cylinder 6
+0044F5	zero quantity adaptation injector cylinder 6
+0044F6	zero quantity adaptation injector cylinder 6
+0044F7	zero quantity adaptation injector cylinder 6
+0044F8	zero quantity adaptation injector cylinder 6
 004501	(0401) exhaust recirculation regulation
 004507	(0402) exhaust recirculation regulation
-004512	thermic oil level sensor
-004513	thermic oil level sensor
+004512	thermal oil level sensor
+004513	thermal oil level sensor
 004521	(1296) manifold pressure regulation
 004530	(1297) manifold pressure regulation
-004541	thermic oil level sensor
+004541	thermal oil level sensor
 004560	(3002) plausibility rail-pressure volume regulated
 004570	plausibility rail-pressure volume regulated
 004580	(3003) plausibility rail-pressure volume regulated
@@ -388,9 +388,9 @@
 004712	internal ECU 8
 004713	internal ECU 8
 004723	internal ECU 9
-004730	volume-check-valve current control
-004731	volume-check-valve current control
-004732	volume-check-valve current control
+004730	volume-control-valve current control
+004731	volume-control-valve current control
+004732	volume-control-valve current control
 004740	internal ECU 11
 004750	internal ECU 12
 004753	internal ECU 12
@@ -421,11 +421,11 @@
 004857	swirl flap actuator
 004863	driving speed regulation
 004867	swirl flap actuator
-004870	engine cutout detection in several cylinders
+004870	misfire detection in several cylinders
 004877	swirl flap actuator
-004880	engine cutout detection cylinder 1
+004880	misfire detection cylinder 1
 004887	swirl flap actuator
-004890	engine cutout detection cylinder 2
+004890	misfire detection cylinder 2
 004896	swirl flap actuator
 0048A2	message (ASC1)
 0048A3	message (ASC1)
@@ -443,16 +443,16 @@
 004912	(3200) CAN Bus B
 004913	(3201) CAN Bus B
 004920	torque intervention Gear (nv)
-004930	engine cutout detection cylinder 3
-004940	engine cutout detection cylinder 4
-004950	engine cutout detection cylinder 5
-004960	engine cutout detection cylinder 6
+004930	misfire detection cylinder 3
+004940	misfire detection cylinder 4
+004950	misfire detection cylinder 5
+004960	misfire detection cylinder 6
 0049D7	message (ASC4)
 0049D8	message (ASC4)
 0049E7	throttle valve actuator
 0049F7	swirl flap actuator
-004A02	Clamp 15
-004A03	Clamp 15
+004A02	Terminal 15
+004A03	Terminal 15
 004A10	bit-serial data interface BSD
 004A13	bit-serial data interface BSD
 004A30	MFL steering wheel
@@ -468,7 +468,7 @@
 004A61	EWS manipulation
 004A62	EWS manipulation
 004A63	EWS manipulation
-004A70	characteristic diagram FMTC_trq2qBas_MAP falsch
+004A70	characteristic diagram FMTC_trq2qBas_MAP incorrect
 004A80	boost air hose monitoring
 004A92	message (ASC3)
 004A93	message (ASC3)
@@ -480,29 +480,29 @@
 004AC2	electric coolant temperature heater 2 (nv)
 004AD0	electric coolant temperature heater 3 (nv)
 004AD2	electric coolant temperature heater 3 (nv)
-004AD5	null set adaption injector cylinder 1
-004AD6	null set adaption injector cylinder 1
+004AD5	zero quantity adaptation injector cylinder 1
+004AD6	zero quantity adaptation injector cylinder 1
 004AE0	E-box fan
 004AE1	E-box fan
 004AE2	E-box fan
 004AE3	E-box fan
-004AE5	null set adaption injector cylinder 2
-004AE6	null set adaption injector cylinder 2
-004AF0	ECU temperaturefuehler
-004AF1	ECU temperaturefuehler
-004AF5	null set adaption injector cylinder 3
-004AF6	null set adaption injector cylinder 3
+004AE5	zero quantity adaptation injector cylinder 2
+004AE6	zero quantity adaptation injector cylinder 2
+004AF0	ECU temperature sensor
+004AF1	ECU temperature sensor
+004AF5	zero quantity adaptation injector cylinder 3
+004AF6	zero quantity adaptation injector cylinder 3
 004B00	ECU temperature
-004B05	null set adaption injector cylinder 4
-004B06	null set adaption injector cylinder 4
+004B05	zero quantity adaptation injector cylinder 4
+004B06	zero quantity adaptation injector cylinder 4
 004B10	(1278) engine-roughness regulator
 004B11	(1279) engine-roughness regulator
-004B15	null set adaption injector cylinder 5
-004B16	null set adaption injector cylinder 5
+004B15	zero quantity adaptation injector cylinder 5
+004B16	zero quantity adaptation injector cylinder 5
 004B20	electric fan
 004B22	electric fan
-004B25	null set adaption injector cylinder 6
-004B26	null set adaption injector cylinder 6
+004B25	zero quantity adaptation injector cylinder 6
+004B26	zero quantity adaptation injector cylinder 6
 004B30	electric fan 2 (nv)
 004B32	electric fan 2 (nv)
 004B40	electric fan 3 (nv)
@@ -521,14 +521,14 @@
 004BC0	(0102) air mass sensor
 004BC1	(0103) air mass sensor
 004BC2	(0101) air mass sensor
-004BC5	input-air temperature sensor (Referenzsignal fuer air mass sensor)
-004BC6	input-air temperature sensor (Referenzsignal fuer air mass sensor)
-004BC7	input-air temperature sensor (Referenzsignal fuer air mass sensor)
+004BC5	input-air temperature sensor (reference signal for air mass sensor)
+004BC6	input-air temperature sensor (reference signal for air mass sensor)
+004BC7	input-air temperature sensor (reference signal for air mass sensor)
 004BD2	torque requirement ARS
-004BD5	engine bearing
-004BD6	engine bearing
-004BD7	engine bearing
-004BD8	engine bearing
+004BD5	engine mount
+004BD6	engine mount
+004BD7	engine mount
+004BD8	engine mount
 004C40	particle filter heating
 004C41	particle filter heating
 004C42	particle filter heating

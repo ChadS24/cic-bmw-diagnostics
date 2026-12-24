@@ -94,10 +94,10 @@
 0057B3	Lost communication with Torque1
 0057B5	Lost communication with Torque3
 0057B6	Lost communication with Engine1
-0057B9	Lost communication with Geschwindigkeit
+0057B9	Lost communication with speed
 0057BA	Lost communication with Status DSC
-0057BB	Lost communication with Radgeschwindigkeit
-0057BC	Lost communication with Kilometerstand/Reichweite (Kombi)
+0057BB	Lost communication with wheel speed
+0057BC	Lost communication with mileage/range (KOMBI)
 0057C0	Lost communication with Outside Temperature Relative Time
 0057C1	Lost communication with Wheel Tolerance Comparision
 0057C2	Lost communication with Instrument Pack Status
@@ -107,7 +107,7 @@
 0057C8	Lost communication with Steering Wheel Angle DSC
 0057C9	Lost communication with Brake Pressure Wheel DSC
 0057CA	Lost communication with Acceleration data
-0057CB	Lost communication with Drehmomentanforderung DSC
+0057CB	Lost communication with torque request DSC
 0057CC	Lost communication with Engine2
 0057D0	Lost communication with Automatic Stability Control 1
 0057D1	Lost communication with Automatic Stability Control 2
@@ -126,17 +126,17 @@
 0057E4	Invalid Data Received from Torque1
 0057E6	Invalid Data Received from Torque3
 0057E7	Invalid Data Received from Engine1
-0057EA	Invalid Data Received from Geschwindigkeit
+0057EA	Invalid Data Received from speed
 0057EB	Invalid Data Received from Status DSC
-0057EC	Invalid Data Received from Drehmomentanforderung DSC
+0057EC	Invalid Data Received from torque request DSC
 0057EF	Invalid Data Received from Torque2
 0057F0	Message Monitoring Torque 1 Checksum Error
 0057F1	Message Monitoring Torque 3 Checksum Error
 0057F4	Message Monitoring Status DSC Checksum Error
-0057F6	Message Monitoring Geschwindigkeit Checksum Error
+0057F6	Message Monitoring speed Checksum Error
 0057FA	Invalid Data Received from Acceleration data
 0057FB	Message Monitoring Torque 2 Checksum Error
-0057FC	Message Monitoring Drehmomentanforderung DSC Checksum Error
+0057FC	Message Monitoring torque request DSC Checksum Error
 005800	Message Monitoring Acceleration data
 005816	Engine Control Module error : CAN torque signal
 005817	Engine Control Module error : CAN torque reduction
@@ -146,7 +146,7 @@
 00581D	Dynamic Stability Control error : CAN Right Rear Wheel Speed
 00581E	Engine Control Module error : CAN Engine Speed
 00581F	Car Access System error : CAN Terminal 15 Signal
-005820	CAN Wheel speed Comparision to Transmission Output Speed
+005820	CAN wheel speed comparison to transmission output speed
 005821	Engine Control Module error : CAN Brake switch signal
 005822	Engine Control Module error : CAN engine temperature signal
 005823	Engine Control Module error : CAN accelerator pedal signal
@@ -162,10 +162,10 @@
 0058C2	Internal Power-up Temperature Sensor - Circuit Low Input
 0058D1	Internal Power-up Temperature Sensor - Circuit High Input
 00CF07	CAN Bus Monitoring
-00CF14	Lost communication with Car Access System : Klemmenstatus
-00CF15	Lost communication with Drehmomentanforderung ACC
-00CF16	Lost communication with Bedienung Getriebewahlschalter
-00CF17	Lost communication with Gateway : Vehicle Modus
+00CF14	Lost communication with Car Access System : terminal status
+00CF15	Lost communication with torque request ACC
+00CF16	Lost communication with gear selector switch operation
+00CF17	Lost communication with Gateway : Vehicle Mode
 00CF18	Lost communication with Trailer Module Status
 00CF19	Lost communication with Longitudinal Dynamics Management : Request Powertrain Wheel Torque
 00CF1A	Lost communication with Car Access System : Status Door Lock System
@@ -173,21 +173,21 @@
 00CF1C	Lost communication with DME
 00CF1D	Lost communication with DSC
 00CF1E	Lost communication with KOMBI
-00CF1F	Invalid Data Received from Car Access System : Klemmenstatus
-00CF20	Invalid Data Received from Drehmomentanforderung ACC
-00CF21	Invalid Data Received from Bedienung Getriebewahlschalter
-00CF22	Invalid Data Received from Gateway : Vehicle Modus
+00CF1F	Invalid Data Received from Car Access System : terminal status
+00CF20	Invalid Data Received from torque request ACC
+00CF21	Invalid Data Received from gear selector switch operation
+00CF22	Invalid Data Received from Gateway : Vehicle Mode
 00CF23	Invalid Data Received from Instrument Pack Status
 00CF24	Invalid Data Received from Longitudinal Dynamics Management : Request Powertrain Wheel Torque
 00CF25	Invalid Data Received from Engine Controller
 00CF26	Invalid Data Received from DSC Controller
-00CF27	Message Monitoring Car Access System : Klemmenstatus Checksum Error
-00CF28	Message Monitoring Drehmomentanforderung ACC Checksum Error
-00CF29	Message Monitoring Gateway : Vehicle Modus Checksum Error
+00CF27	Message Monitoring Car Access System : terminal status Checksum Error
+00CF28	Message Monitoring torque request ACC Checksum Error
+00CF29	Message Monitoring Gateway : Vehicle Mode Checksum Error
 00CF2A	Message Monitoring Instrument Pack Status Checksum Error
 00CF2B	Message Monitoring Longitudinal Dynamics Management : Request Powertrain Wheel Torque Checksum Error
 00CF2C	Message Monitoring Engine controller
 00CF2D	Message Monitoring DSC controller
 00CF2E	Invalid Data Received from Automatic Stability Control 5
 00CF2F	Message Monitoring Automatic Stability Control 5
-00FFFF	unbekannter Fehlerort
+00FFFF	unknown fault location

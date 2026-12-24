@@ -24,61 +24,61 @@
 00953F	Timeout ID 71H (SIM)
 009540	Coding data Checksum error
 009541	Stack overflow
-009542	Pre-Drive-Check_3 : to few telegrams
+009542	Pre-Drive-Check_3 : too few telegrams
 009543	Pre-Drive-Check_3 : Data error in telegrams
 009544	Pre-Drive-Check_3 : Transfer error
-009545	unplausible crash severity
+009545	implausible crash severity
 009546	Short circuit or Interruption H/L-Side-Switch detonation circuit1
 009547	Short circuit detonation circuit1 to Ground
 009548	Short circuit detonation circuit1 to Plus
-009549	Resistor detonation pill detonation circuit1 to few
-00954A	Resistor detonation pill detonation circuit1 to big
+009549	Resistor detonation pill detonation circuit1 too low
+00954A	Resistor detonation pill detonation circuit1 too large
 00954B	Resistor detonation pill detonation circuit1 not measured
-00954C	Interruption detonation circuit1
-00954D	Voltage detonation circuit1 n.i.O.
-00954E	Detonation capacity detonation circuit1 n.i.O.
-00954F	Coding/Configuration detonation circuit1 dissonant
-009550	Interruption Discharge circuit detonation circuit1
+00954C	Interruption firing circuit1
+00954D	Voltage detonation circuit1 not OK
+00954E	Detonation capacity detonation circuit1 not OK
+00954F	Coding/Configuration firing circuit1 inconsistent
+009550	Interruption Discharge circuit firing circuit1
 009551	Short circuit or Interruption H/L-Side-Switch detonation circuit2
 009552	Short circuit detonation circuit2 to Ground
 009553	Short circuit detonation circuit2 to Plus
-009554	Resistor detonation pill detonation circuit2 to few
-009555	Resistor detonation pill detonation circuit2 to big
+009554	Resistor detonation pill detonation circuit2 too low
+009555	Resistor detonation pill detonation circuit2 too large
 009556	Resistor detonation pill detonation circuit2 not measured
-009557	Interruption detonation circuit2
-009558	Voltage detonation circuit2 n.i.O.
-009559	Detonation capacity detonation circuit2 n.i.O.
-00955A	Coding/Configuration detonation circuit2 dissonant
-00955B	Interruption Discharge circuit detonation circuit2
+009557	Interruption firing circuit2
+009558	Voltage detonation circuit2 not OK
+009559	Detonation capacity detonation circuit2 not OK
+00955A	Coding/Configuration firing circuit2 inconsistent
+00955B	Interruption Discharge circuit firing circuit2
 00955C	Short circuit or Interruption H/L-Side-Switch detonation circuit3
 00955D	Short circuit detonation circuit3 to Ground
 00955E	Short circuit detonation circuit3 to Plus
-00955F	Resistor detonation pill detonation circuit3 to few
-009560	Resistor detonation pill detonation circuit3 to big
+00955F	Resistor detonation pill detonation circuit3 too low
+009560	Resistor detonation pill detonation circuit3 too large
 009561	Resistor detonation pill detonation circuit3 not measured
-009562	Interruption detonation circuit3
-009563	Voltage detonation circuit3 n.i.O.
-009564	Detonation capacity detonation circuit3 n.i.O.
-009565	Coding/Configuration detonation circuit3 dissonant
-009566	Interruption Discharge circuit detonation circuit3
+009562	Interruption firing circuit3
+009563	Voltage detonation circuit3 not OK
+009564	Detonation capacity detonation circuit3 not OK
+009565	Coding/Configuration firing circuit3 inconsistent
+009566	Interruption Discharge circuit firing circuit3
 009567	Short circuit or Interruption H/L-Side-Switch detonation circuit4
 009568	Short circuit detonation circuit4 to Ground
 009569	Short circuit detonation circuit4 to Plus
-00956A	Resistor detonation pill detonation circuit4 to few
-00956B	Resistor detonation pill detonation circuit4 to big
+00956A	Resistor detonation pill detonation circuit4 too low
+00956B	Resistor detonation pill detonation circuit4 too large
 00956C	Resistor detonation pill detonation circuit4 not measured
-00956D	Interruption detonation circuit4
-00956E	Voltage detonation circuit4 n.i.O.
-00956F	Detonation capacity detonation circuit4 n.i.O.
-009570	Coding/Configuration detonation circuit4 dissonant
-009571	Interruption Discharge circuit detonation circuit4
+00956D	Interruption firing circuit4
+00956E	Voltage detonation circuit4 not OK
+00956F	Detonation capacity detonation circuit4 not OK
+009570	Coding/Configuration firing circuit4 inconsistent
+009571	Interruption Discharge circuit firing circuit4
 009572	Error in alarm path
-009573	Error Acceleration sensor:Offset to big (x-direction)
-009574	Error Acceleration sensor:Self check value to big (x-direction)
-009575	Error Acceleration sensor:Self check value to few (x-direction)
-009576	Error Acceleration sensor:Offset to big (y-direction)
-009577	Error Acceleration sensor:Self check value to big (y-direction)
-009578	Error Acceleration sensor:Self check value to few (y-direction)
+009573	Error Acceleration sensor:Offset too big (x-direction)
+009574	Error Acceleration sensor:Self check value too big (x-direction)
+009575	Error Acceleration sensor:Self check value too low (x-direction)
+009576	Error Acceleration sensor:Offset too big (y-direction)
+009577	Error Acceleration sensor:Self check value too big (y-direction)
+009578	Error Acceleration sensor:Self check value too low (y-direction)
 009579	Status error Acceleration sensor (y-direction)
 00957A	Algorithm-parameter inconsistent
 00957B	EAM-parameter inconsistent
@@ -92,7 +92,7 @@
 00958E	Short circuit or Interruption High side switch detonation circuit3
 00958F	Short circuit or Interruption Low side switch detonation circuit4
 009590	Short circuit or Interruption High side switch detonation circuit4
-009591	Communication with detonation-IC disturbed
+009591	Communication with ignition-IC disturbed
 009592	Voltage control ASE lower limiting value below target
 009593	Voltage control ASE upper limiting value exceeded
 009594	Energy saving mode active

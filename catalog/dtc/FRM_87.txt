@@ -8,11 +8,11 @@
 009CAF	Light switch position 1 defective
 009CB0	Light switch position 2 faulty
 009CB1	Dimmer potentiometer defective
-009CB2	LWR Poti defective
-009CB3	Sensor height stand defective front
+009CB2	LWR potentiometer defective
+009CB3	Sensor ride height defective front
 009CB4	Sensor height level, rear defective
 009CB5	Energy-saving mode active
-009CB6	LWR coils demolition
+009CB6	LWR coils open circuit
 009CB7	LWR driver error
 009CB8	disturbed SPI (EEPROM, LWR)
 009CB9	Short circuit fault 4
@@ -27,13 +27,13 @@
 009CC2	Communication with mirror passenger side disturbed
 009CC3	Mirrors Heated driver's side defect
 009CC4	Heated side mirrors passenger side defective
-009CC5	Hall sensor defective FH Fahrertuer
-009CC6	Hall sensor defective FH Beifahrertuer
-009CC7	Time windows FH-Fahrertuer disturbed
-009CC8	Time windows FH-Beifahrertuer disturbed
+009CC5	Hall sensor defective FH driver door
+009CC6	Hall sensor defective FH passenger door
+009CC7	Time windows window lifter driver door disturbed
+009CC8	Time windows window lifter passenger door disturbed
 009CC9	FH EEPROM disturbed
-009CCA	Relay FH-Fahrertuer defective
-009CCB	Relay FH-Beifahrertuer defective
+009CCA	Relay FH driver door defective
+009CCB	Relay FH passenger door defective
 009CCC	Deep discharge protection of the battery: Switch off parking light
 009CCD	Deep discharge protection of the battery: Switch off parking light
 009CCE	deeply discharged battery
@@ -46,7 +46,7 @@
 009CD5	Communication disturbed with belt feeder passenger side
 00E584	CAN low, physical errors
 00E585	CAN high, short circuit VB
-00E586	Ground Shift to high
+00E586	Ground Shift too high
 00E587	Controller K-CAN, bus Off
 00E588	Controller PT-CAN, Bus Off
 00E58B	Controller PT-CAN, Bus Off

@@ -4,6 +4,7 @@ Reads EDIABAS PRG files (host only, never shipped) and writes plain text:
   ecus.tsv   series proto addr var diag sgbd group name
   dtc/<SGBD>.txt   one fault per line: CODEHEX<TAB>text
   catalog.json  statistics / gaps
+Texts are written in English where tools/de_en.tsv has them (see translations.py).
 usage: bmw_catalog.py <EDIABAS Ecu dir> <English Ecu dir|-> <out dir>
 """
 import json
@@ -13,6 +14,7 @@ import unicodedata
 from pathlib import Path
 
 import prg
+import translations
 
 SERIES = re.compile(r'^[EF]\d\d?[a-z]?$')
 FAULT_TABLES = {'FORTTEXTE'}
@@ -36,8 +38,13 @@ def index_files(d):
     return {f.name.lower(): f for f in Path(d).iterdir() if f.suffix.lower() in ('.prg', '.grp')}
 
 
-def faults(path):
-    out = {}
+def english(tr, text):
+    return tr.get(text, text)
+
+
+def faults(path, tr):
+    """code -> text, and how many texts tr translated."""
+    out, translated = {}, 0
     for name, rows in prg.tables(path, FAULT_TABLES):
         for r in rows:
             try:
@@ -47,14 +54,16 @@ def faults(path):
             text = ascii_text(r.get('ORTTEXT', ''))
             text = re.sub(r'^%X\s+' % code, '', text, flags=re.I)  # PRG repeats the code
             if text:
-                out[code] = text
-    return out
+                out[code] = english(tr, text)
+                translated += out[code] != text
+    return out, translated
 
 
 def main(ecu_dir, eng_dir, out_dir):
     de = index_files(ecu_dir)
     en = index_files(eng_dir) if eng_dir != '-' else {}
     out = Path(out_dir)
+    tr = translations.load()
     (out / 'dtc').mkdir(parents=True, exist_ok=True)
     grtb = dict(prg.tables(de['t_grtb.prg']))
     ecus, missing = [], set()
@@ -70,9 +79,10 @@ def main(ecu_dir, eng_dir, out_dir):
             else:
                 addr, var, diag = f[0], '*', f[1]
             ecus.append((r['BAUREIHE'], proto, addr, var, diag, r['SGBD'], r['GRUPPE'],
-                         ascii_text(r['STEUERGERAET'])))
+                         english(tr, ascii_text(r['STEUERGERAET']))))
     ecus = sorted(set(ecus))
     stats = {'dtc_files': 0, 'dtc_total': 0, 'english': 0}
+    translated = 0
     for sgbd in sorted({e[5] for e in ecus}):
         name = sgbd.lower() + '.prg'
         src = en.get(name) or de.get(name)
@@ -80,7 +90,7 @@ def main(ecu_dir, eng_dir, out_dir):
             missing.add(sgbd)
             continue
         try:
-            table = faults(src)
+            table, n = faults(src, tr)
         except Exception as ex:  # unreadable PRG: report, keep going
             missing.add(sgbd + ' (' + type(ex).__name__ + ')')
             continue
@@ -92,13 +102,14 @@ def main(ecu_dir, eng_dir, out_dir):
         stats['dtc_files'] += 1
         stats['dtc_total'] += len(table)
         stats['english'] += src in en.values()
+        translated += n
     with (out / 'ecus.tsv').open('w', encoding='ascii', newline='\n') as f:
         for e in ecus:
             f.write('\t'.join(e) + '\n')
     by = {}
     for e in ecus:
         by.setdefault(e[0], {'KWP': 0, 'UDS': 0})[e[1]] += 1
-    stats.update(ecus=len(ecus), series=by, missing_sgbd=sorted(missing))
+    stats.update(ecus=len(ecus), series=by, missing_sgbd=sorted(missing), translated=translated)
     (out / 'catalog.json').write_text(json.dumps(stats, indent=1), encoding='ascii')
     print(json.dumps({k: v for k, v in stats.items() if k != 'missing_sgbd'}))
     print('missing sgbd:', len(missing))

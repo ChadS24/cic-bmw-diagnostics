@@ -1,48 +1,48 @@
-0093A8	Coprozessor Kommunikationsfehler
-0093A9	Klemme 30A Anschluss fehlerhaft
-0093AA	Klemme 30B Anschluss fehlerhaft
-0093AB	Relaiskleber MPM-Relais ein
-0093AC	Relaiskleber MPM-Relais aus
-0093AD	MPM kein SVIN
-0093AE	Hallsensor FH-Fahrertuer defekt
-0093AF	Hallsensor FH-Beifahrertuer defekt
-0093B0	Relais FH-Fahrertuer defekt
-0093B1	Relais FH-Beifahrertuer defekt
-0093B2	Spiegelheizung und/oder EC-Glas Fahrerseite defekt
-0093B3	Antrieb Spiegel Fahrerseite defekt
-0093B4	Antrieb Beiklappen Spiegel Fahrerseite defekt
-0093B5	Spiegelheizung und/oder EC-Glas Beifahrerseite defekt
-0093B6	Antrieb Spiegel Beifahrerseite defekt
-0093B7	Antrieb Beiklappen Spiegel Beifahrerseite defekt
-0093B8	Servotronik: Timeout Klemmentelegramm
-0093B9	Servotronik: Klemme 15 ungueltig
-0093BA	Servotronik: Motortimeout
-0093BB	Servotronik: Motorstatus ungueltig
-0093BC	Servotronik: DSC Telegrammtimeout
-0093BD	Servotronik: Geschwindigkeit ungueltig
-0093BE	Servotronik: Klemme 30A fehlt
-0093BF	Servotronik: FDC Timeout
-0093C0	Servotronik: FDC-Modus ungueltig
-0093C1	Servotronik: Hardware defekt
-0093C2	Schaltnuss: Kontakt defekt
-0093C3	Zentralverriegelung: Kurzschluss Leitung ZV_MER
-0093C4	Zentralverriegelung: Kurzschluss Leitung ZV_MVFRT
-0093C5	Zentralverriegelung: Kurzschluss Leitung ZV_MVR
-0093C6	Zentralverriegelung: Kurzschluss Leitung ZV_MZS
-0093C7	Klemme 30 Anschluss fehlerhaft
-0093C8	LCPA Fehler Motorsensor
-0093C9	keine LIN-Kommunikation zum Spiegel Fahrerseite
-0093CA	keine LIN-Kommunikation zum Spiegel Beifahrerseite
-0093CB	keine LIN-Kommunikation zum Schalterblock
-0093CC	keine LIN-Kommunikation zum LCPA
-0093CD	keine LIN-Kommunikation zur Sitzheizung Fahrerseite
-0093CE	keine LIN-Kommunikation zur Sitzheizung Beifahrerseite
-0093CF	Sitzheizung Fahrerseite defekt
-0093D0	Sitzheizung Beifahrerseite defekt
-0093E7	Energiesparmode aktiv
-00C904	CAN-Low, Physikalischer Fehler
-00C905	CAN-High, Kurzschluss VB
-00C906	Ground Shift, zu hoch
+0093A8	Coprocessor communication error
+0093A9	Terminal 30A connection faulty
+0093AA	Terminal 30B connection faulty
+0093AB	Relay contacts welded MPM relay on
+0093AC	Relay contacts welded MPM relay off
+0093AD	MPM no SVIN
+0093AE	Hall sensor FH driver door defective
+0093AF	Hall sensor FH passenger door defective
+0093B0	Relay FH driver door defective
+0093B1	Relay FH passenger door defective
+0093B2	Mirror heating and/or EC glass driver's side defective
+0093B3	Drive mirror driver's side defective
+0093B4	Drive fold-in mirror driver's side defective
+0093B5	Mirror heating and/or EC glass passenger's side defective
+0093B6	Drive mirror passenger's side defective
+0093B7	Drive fold-in mirror passenger's side defective
+0093B8	Servotronic: timeout terminal telegram
+0093B9	Servotronic: terminal 15 invalid
+0093BA	Servotronic: engine timeout
+0093BB	Servotronic: engine status invalid
+0093BC	Servotronic: DSC telegram timeout
+0093BD	Servotronic: speed invalid
+0093BE	Servotronic: terminal 30A missing
+0093BF	Servotronic: FDC timeout
+0093C0	Servotronic: FDC mode invalid
+0093C1	Servotronic: hardware defective
+0093C2	Shift switch: contact defective
+0093C3	Central locking: short circuit line ZV_MER
+0093C4	Central locking: short circuit line ZV_MVFRT
+0093C5	Central locking: short circuit line ZV_MVR
+0093C6	Central locking: short circuit line ZV_MZS
+0093C7	Terminal 30 connection faulty
+0093C8	LCPA motor sensor error
+0093C9	no LIN communication to mirror driver's side
+0093CA	no LIN communication to mirror passenger's side
+0093CB	no LIN communication to switch block
+0093CC	no LIN communication to LCPA
+0093CD	no LIN communication to seat heating driver's side
+0093CE	no LIN communication to seat heating passenger's side
+0093CF	Seat heating driver's side defective
+0093D0	Seat heating passenger's side defective
+0093E7	Energy saving mode active
+00C904	CAN low, physical error
+00C905	CAN high, short circuit VB
+00C906	Ground shift, too high
 00C907	Controller K-CAN, Bus Off
 00C908	Controller PT-CAN, Bus Off
-00FFFF	unbekannter Fehlerort
+00FFFF	unknown fault location

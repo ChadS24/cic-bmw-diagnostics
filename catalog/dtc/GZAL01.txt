@@ -1,23 +1,23 @@
-024600	Energiesparmode aktiv
-024608	Codierung: Steuergerat ist nicht codiert
-024609	Codierung: Fehler bei Codierdatentransaktion aufgetreten
-02460A	Codierung: Signatur der Codierdaten ungultig
-02460B	Codierung: Codierdaten passen nicht zum Fahrzeug
-02460C	Codierung: Unplausible Daten wahrend Codierdatentransaktion
-02FF46	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
-805680	Spotlight: Kurzschluss Kathode
-805681	LED Versorgung: Kurzschluss
-805682	Spotlight: Leitungsunterbrechung
-805683	Designleuchte: Kurzschluss Kathode
-805685	Designleuchte: Leitungsunterbrechung
-805686	Schrittmotor defekt
-805687	Schrittmotortreiber defekt
-80568B	Abschaltung wegen Ubertemperatur
-80568F	Unterspannung
-805690	Uberspannung
-805695	Botschaft 0x22C (CTR_GZA) - Timeout
-805696	Signal CTR_GZADL ungultig
-805697	Steuersignal Gezieltes Anleuchten ungultig
+024600	Energy saving mode active
+024608	Coding: control unit is not coded
+024609	Coding: error occurred during coding data transaction
+02460A	Coding: signature of the coding data invalid
+02460B	Coding: coding data do not match the vehicle
+02460C	Coding: implausible data during coding data transaction
+02FF46	Dummy fault memory entry in component error area for test purposes only
+805680	Spotlight: short circuit cathode
+805681	LED supply: short circuit
+805682	Spotlight: open circuit
+805683	Design light: short circuit cathode
+805685	Design light: open circuit
+805686	Stepper motor defective
+805687	Stepper motor driver defective
+80568B	Shutdown due to overtemperature
+80568F	Undervoltage
+805690	Overvoltage
+805695	Message 0x22C (CTR_GZA) - timeout
+805696	Signal CTR_GZADL invalid
+805697	Control signal targeted illumination invalid
 DA8514	B2-CAN Control Module Bus OFF
-DA8BFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
-FFFFFF	unbekannter Fehlerort
+DA8BFF	Dummy fault memory entry in network error area for test purposes only
+FFFFFF	unknown fault location

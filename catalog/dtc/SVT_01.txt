@@ -1,49 +1,49 @@
-020E00	Energiesparmode - aktiv
-02FF0E	Diagnosemaster - Dummy Application DTC
-482D00	Funktionsabbruch bei Unterspannung
-482D01	Funktionsabbruch bei Uberspannung
-482D02	Codierung - Steuergeraet nicht codiert
-482D03	Steuergerat intern - Speicherfehler RAM/ROM
-482D05	Steuergerat intern - Kalibrierung fehlerhaft/nicht vorhanden
-482D06	Servo-Ventil - Plus: Kurzschluss zu Klemme31
-482D07	Servo-Ventil - Plus/Minus: Kurzschluss zu Klemme30
-482D08	Servo-Ventil - Minus: Kurzschluss zu Klemme31
-482D09	Servo-Ventil - Plus/Minus: Openload
-482D0A	Servo-Ventil - Plus/Minus: Kurzschluss
-482D0B	Servo-Regler - Strom unplausibel bei Initialisierung
-482D0C	Servo-Regler - Strom unplausibel im Betrieb
-482D0D	EVV-Ventil - Plus: Kurzschluss zu Klemme31
-482D0E	EVV-Ventil - Plus/Minus: Kurzschluss zu Klemme30
-482D0F	EVV-Ventil - Minus: Kurzschluss zu Klemme31
-482D10	EVV-Ventil - Plus/Minus: Openload
-482D11	EVV-Ventil - Plus/Minus: Kurzschluss
-482D12	EVV-Regler - Strom unplausibel bei Initialisierung
-482D13	EVV-Regler - Strom unplausibel im Betrieb
+020E00	Energy saving mode - active
+02FF0E	Diagnostic master - dummy application DTC
+482D00	Function aborted at undervoltage
+482D01	Function aborted at overvoltage
+482D02	Coding - control unit not coded
+482D03	Control unit internal - Memory error RAM/ROM
+482D05	Control unit internal - Calibration faulty/not present
+482D06	Servo valve - plus: short circuit to terminal 31
+482D07	Servo valve - plus/minus: short circuit to terminal 30
+482D08	Servo valve - minus: short circuit to terminal 31
+482D09	Servo valve - plus/minus: open load
+482D0A	Servo valve - plus/minus: short circuit
+482D0B	Servo controller - current implausible during initialization
+482D0C	Servo controller - current implausible during operation
+482D0D	EVV valve - plus: short circuit to terminal 31
+482D0E	EVV valve - plus/minus: short circuit to terminal 30
+482D0F	EVV valve - minus: short circuit to terminal 31
+482D10	EVV valve - plus/minus: open load
+482D11	EVV valve - plus/minus: short circuit
+482D12	EVV controller - current implausible during initialization
+482D13	EVV controller - current implausible during operation
 CC840A	FA-CAN: Control Module Bus OFF
-CC8BFF	Diagnosemaster - Dummy Network DTC
-CC9428	Botschaftsfehler (Aussentemperatur, ID: A_TEMP) Sender: Kombi, Kombi_Basis - Timeout
-CC942C	Signalfehler (Aussentemperatur, ID: A_TEMP) Sender: Kombi, Kombi_Basis - Ungultig
-CC9449	Botschaftsfehler (Soll Strom Normiert Servotronic ECO, ID: TAR_I_SVT_ECO) Sender: ICM_QL/DME - Timeout
-CC9465	Botschaftsfehler (Soll Strom Normiert Servotronic ECO, ID: TAR_I_SVT_ECO) Sender: ICM_QL/DME - Alive
-CC9468	Signalfehler (Soll Strom Normiert Servotronic ECO, ID: TAR_I_SVT_ECO) Sender: ICM_QL/DME - Ungultig
-CC9469	Signalfehler (Soll Strom Normiert Servotronic ECO, ID: TAR_I_SVT_ECO) Sender: ICM_QL/DME - Undefiniert
-CC94AC	Botschaftsfehler (Fahrzeugzustand, ID: FZZSTD) Sender: FEM, JBBF - Timeout
-CC94B2	Signalfehler (Fahrzeugzustand, ID: FZZSTD) Sender: FEM, JBBF - Ungultig
-CC94B3	Signalfehler (Fahrzeugzustand, ID: FZZSTD) Sender: FEM, JBBF - Undefiniert
-CC94B8	Botschaftsfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Timeout
-CC94BE	Signalfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Ungultig
-CC94BF	Signalfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Undefiniert
-CC94F2	Botschaftsfehler (Kilometerstand/Reichweite, ID: KILOMETERSTAND) Sender: Kombi, Kombi_Basis - Timeout
-CC94F6	Signalfehler (Kilometerstand/Reichweite, ID: KILOMETERSTAND) Sender: Kombi, Kombi_Basis - Ungultig
-CC94F8	Botschaftsfehler (Klemmen, ID: KLEMMEN) Sender: CAS, FEM - Timeout
-CC94FC	Signalfehler (Klemmen, ID: KLEMMEN) Sender: CAS, FEM - Ungultig
-CC94FD	Signalfehler (Klemmen, ID: KLEMMEN) Sender: CAS, FEM - Undefiniert
-CC958C	Botschaftsfehler (Relativzeit, ID: RELATIVZEIT) Sender: Kombi, Kombi_Basis - Timeout
-CC9590	Signalfehler (Relativzeit, ID: RELATIVZEIT) Sender: Kombi, Kombi_Basis - Ungultig
-CC9591	Signalfehler (Relativzeit, ID: RELATIVZEIT) Sender: Kombi, Kombi_Basis - Undefiniert
-CC9744	Botschaftsfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME1 - Timeout
-CC99AB	Signalfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME1 - Ungultig
-CCAC05	Signalfehler (Aussentemperatur, ID: A_TEMP) Sender: Kombi, Kombi_Basis - Undefiniert
-CCAC0D	Signalfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME1 - Undefiniert
-CCAC2A	Signalfehler (Kilometerstand/Reichweite, ID: KILOMETERSTAND) Sender: Kombi, Kombi_Basis - Undefiniert
-FFFFFF	unbekannter Fehlerort
+CC8BFF	Diagnostic master - dummy network DTC
+CC9428	Message error (outside temperature, ID: A_TEMP) transmitter: Kombi, Kombi_Basis - Timeout
+CC942C	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, Kombi_Basis - Invalid
+CC9449	Message error (target current normalized Servotronic ECO, ID: TAR_I_SVT_ECO) transmitter: ICM_QL/DME - Timeout
+CC9465	Message error (target current normalized Servotronic ECO, ID: TAR_I_SVT_ECO) transmitter: ICM_QL/DME - Alive
+CC9468	Signal error (target current normalized Servotronic ECO, ID: TAR_I_SVT_ECO) Transmitter: ICM_QL/DME - Invalid
+CC9469	Signal error (target current normalized Servotronic ECO, ID: TAR_I_SVT_ECO) Transmitter: ICM_QL/DME - Undefined
+CC94AC	Message error (vehicle condition, ID: FZZSTD) transmitter: FEM, JBBF - Timeout
+CC94B2	Signal error (vehicle condition, ID: FZZSTD) Transmitter: FEM, JBBF - Invalid
+CC94B3	Signal error (vehicle condition, ID: FZZSTD) Transmitter: FEM, JBBF - Undefined
+CC94B8	Message error (vehicle speed, ID: V_VEH) transmitter: ICM_QL - Timeout
+CC94BE	Signal error (vehicle speed, ID: V_VEH) Transmitter: ICM_QL - Invalid
+CC94BF	Signal error (vehicle speed, ID: V_VEH) Transmitter: ICM_QL - Undefined
+CC94F2	Message error (mileage/range, ID: KILOMETERSTAND) transmitter: Kombi, Kombi_Basis - Timeout
+CC94F6	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, Kombi_Basis - Invalid
+CC94F8	Message error (terminals, ID: KLEMMEN) transmitter: CAS, FEM - Timeout
+CC94FC	Signal error (terminals, ID: KLEMMEN) Transmitter: CAS, FEM - Invalid
+CC94FD	Signal error (terminals, ID: KLEMMEN) Transmitter: CAS, FEM - Undefined
+CC958C	Message error (relative time, ID: RELATIVZEIT) transmitter: Kombi, Kombi_Basis - Timeout
+CC9590	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, Kombi_Basis - Invalid
+CC9591	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, Kombi_Basis - Undefined
+CC9744	Message error (data drivetrain 2, ID: DT_PT_2) transmitter: DME1 - Timeout
+CC99AB	Signal error (data drivetrain 2, ID: DT_PT_2) Transmitter: DME1 - Invalid
+CCAC05	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, Kombi_Basis - Undefined
+CCAC0D	Signal error (data drivetrain 2, ID: DT_PT_2) Transmitter: DME1 - Undefined
+CCAC2A	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, Kombi_Basis - Undefined
+FFFFFF	unknown fault location

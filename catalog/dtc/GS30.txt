@@ -11,23 +11,23 @@
 004EF7	Hydraulic pressure sensor
 004EF8	Engine speed hardwired
 004EF9	Sensor clutch speed
-004EFA	Sensor selector angle: attrition limit reached
+004EFA	Sensor selector angle: wear limit reached
 004F6C	Error gear/clutch
 004F6D	Clutch overheating
-004F6E	Hydraulic pressure to low
+004F6E	Hydraulic pressure too low
 004F6F	Error hydraulic pump
 004F72	Error clutch
-004F73	Error gearbox, take out of gear not succecful
-004F74	Error gearbox, unitended take out of gear
-004F75	Error gearbox, take in of gear/shift not succesful or not possible
-004F76	Error clutch, rpm to high
+004F73	Error gearbox, disengaging gear not successful
+004F74	Error gearbox, unintended disengagement of gear
+004F75	Error gearbox, engaging gear/shift not successful or not possible
+004F76	Error clutch, rpm too high
 004FB0	Internal error: ROM
 004FB1	Internal error: EEPROM
 004FB2	Error safety processor
 004FB3	Internal error: RAM
 004FB4	Error main processor: watchdog
-004FB5	Error mainprocessor: AD converter
-004FB6	Error power supply clamp 30
+004FB5	Error main processor: AD converter
+004FB6	Error power supply terminal 30
 005014	Battery Voltage
 005016	Sensor voltage supply
 005017	Selector lever current supply
@@ -57,26 +57,26 @@
 0051B2	CAN virtual accelerator value
 0051B3	CAN engine oil temperature
 0051B4	CAN outside temperature
-0051B5	Brake signal incositant with wired signal
+0051B5	Brake signal inconsistent with wired signal
 0051B6	CAN error engine interrupt
-0051B7	CAN Signal steering wheel paddels invalid
+0051B7	CAN signal steering wheel paddles invalid
 0051B8	CAN Signal status DSC invalid
 0051B9	CAN Signal ACC torque requirement invalid
 0051BA	CAN Signal door switch invalid
 0051BB	CAN Signal status KL_15 invalid
 0051BC	CAN Signal sport-switch invalid
 00CF07	Error CAN Controller
-00CF14	CAN messagge from DME: Drehmoment 1
-00CF15	CAN messagge from DME: Drehmoment 2
-00CF16	CAN messagge from DME: Drehmoment 3
-00CF17	CAN messagge from DME: engine data
-00CF19	CAN messagge from DSC: wheel speed PT-CAN
-00CF1A	CAN messagge from DSC: Status DSC PT-CAN
-00CF1C	CAN messagge from DSC: torsional moment requirement
-00CF20	CAN messagge from CAS: central lock and flap status
-00CF21	CAN messagge from instrument: outside temperatur relativ time
-00CF26	CAN messagge from Active Cruise-Control (ACC): torsional moment requirement
-00CF27	CAN messagge from Switch cluster steering column (SZL): use of gear mode switch
-00CF29	CAN messagge from trailer module: Status trailer
-00CF2A	CAN messagge from middle console center switch (SZM): vehicle mode
+00CF14	CAN message from DME: torque 1
+00CF15	CAN message from DME: torque 2
+00CF16	CAN message from DME: torque 3
+00CF17	CAN message from DME: engine data
+00CF19	CAN message from DSC: wheel speed PT-CAN
+00CF1A	CAN message from DSC: status DSC PT-CAN
+00CF1C	CAN message from DSC: torque request
+00CF20	CAN message from CAS: central locking and flap status
+00CF21	CAN message from instrument cluster: outside temperature, relative time
+00CF26	CAN message from Active Cruise Control (ACC): torque request
+00CF27	CAN message from steering column switch cluster (SZL): gear mode switch operation
+00CF29	CAN message from trailer module: status trailer
+00CF2A	CAN message from center console switch center (SZM): vehicle mode
 00FFFF	Unknown error location

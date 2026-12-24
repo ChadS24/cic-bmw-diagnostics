@@ -1,30 +1,30 @@
-00A9C8	Hochspannung Unterspannung
-00A9C9	Hochspannung Uberspannung
-00A9CA	Hochspannung ausserhalb Toleranz
-00A9CB	Inverter Temperatur unzulassig
-00A9CC	Fehler Temperatursensor
-00A9CD	Leistungsausgang Kurzschluss
-00A9CE	Leistungsausgang Unterbrechung
-00A9CF	Fehler Sensor Ausgangsstrom
-00A9D1	Uberlast
-00A9D2	Interner Kommunikationsfehler CRC
-00A9D3	Interner Kommunikationsfehler
-00A9D4	Hochlauf gestort
-00A9D5	Uberdruck Kuhlmittel
-00A9D6	Uberspannung 12 Volt Versorgung
-00A9D7	Unterspannung 12 Volt Versorgung
-00A9D8	ECU Selbsttest
-00A9D9	Unterdruck Kuhlmittel
-00A9DA	Funktionseinschrankung wegen Begrenzung Motorstrom - temporare Situation - Kompressor Tausch nicht erforderlich!
-00A9DB	Funktionseinschrankung wegen Spannungsbegrenzung - temporare Situation - Kompressor Tausch nicht erforderlich!
-00A9DC	Funktionseinschrankung wegen Ubertemperatur Inverter - temporare Situation - Kompressor Tausch nicht erforderlich!
-00A9DD	Funktionseinschrankung wegen Leistungsbegrenzung - temporare Situation - Kompressor Tausch nicht erforderlich!
-00DCC4	PT-CAN Bus: Kommunikationsfehler
-00DCC6	Botschaft (ID 310h, Aussentemperatur/Referenzzeit): Zeituberwachung
-00DCC7	Botschaft (ID 29Ch, Freigabe Klimakompressor Elektrisch): Zeituberwachung
-00DCC8	Botschaft (ID 330h, Kilometerstand): Zeituberwachung
-00DCC9	Botschaft (ID 130h, Klemmenstatus): Zeituberwachung
-00DCCA	Botschaft (ID 2D2h, Status Druck Kaltekreislauf): Zeituberwachung
-00DCCC	Botschaft (ID 29Dh, Steuerung Klimakompressor Elektrisch): Zeituberwachung
-00DCCD	Botschaft (ID 2B7h, Status Hochvoltbatterie): Zeituberwachung
-00FFFF	Unbekannter Fehlerort
+00A9C8	High voltage undervoltage
+00A9C9	High voltage overvoltage
+00A9CA	High voltage outside tolerance
+00A9CB	Inverter temperature not permissible
+00A9CC	Error temperature sensor
+00A9CD	Power output short circuit
+00A9CE	Power output open circuit
+00A9CF	Error sensor output current
+00A9D1	Overload
+00A9D2	Internal communication error CRC
+00A9D3	Internal communication error
+00A9D4	Start-up faulty
+00A9D5	Overpressure coolant
+00A9D6	Overvoltage 12 volt supply
+00A9D7	Undervoltage 12 volt supply
+00A9D8	ECU self-test
+00A9D9	Coolant vacuum
+00A9DA	Function restriction due to motor current limitation - temporary situation - compressor replacement not required!
+00A9DB	Function restriction due to voltage limitation - temporary situation - compressor replacement not required!
+00A9DC	Function restriction due to inverter overtemperature - temporary situation - compressor replacement not required!
+00A9DD	Function restriction due to power limitation - temporary situation - compressor replacement not required!
+00DCC4	PT-CAN bus: communication error
+00DCC6	Message (ID 310h, outside temperature/reference time): time monitoring
+00DCC7	Message (ID 29Ch, enable electric A/C compressor): time monitoring
+00DCC8	Message (ID 330h, mileage): time monitoring
+00DCC9	Message (ID 130h, terminal status): time monitoring
+00DCCA	Message (ID 2D2h, status refrigerant circuit pressure): time monitoring
+00DCCC	Message (ID 29Dh, control electric A/C compressor): time monitoring
+00DCCD	Message (ID 2B7h, status high-voltage battery): time monitoring
+00FFFF	Unknown fault location

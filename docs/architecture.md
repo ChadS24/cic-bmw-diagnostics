@@ -45,9 +45,17 @@ The catalog is plain text derived from the EDIABAS PRG files and committed in `c
 | `detail/<SGBD>.txt` | 171 extended-data layouts (KWP) |
 | `types.txt` | CAS VIN type keys mapped to E-series chassis |
 
+Many PRG texts are German, even in the English PRG set, and part of BMW's English is a poor machine translation.
+`tools/de_en.tsv` maps each such text, exactly as the generators write it, to its English text (source<TAB>English):
+German texts translated, wrong English corrected. Both generators apply it; texts without an entry stay as they are,
+and `catalog.json` counts the fault texts it changed in `translated`. `english` counts the fault tables read from
+the English PRG set, whatever language their texts are in. Signal and message names (with underscores or in capitals)
+are kept as BMW writes them, German included, so they can still be looked up.
+
 ```powershell
 python tools/bmw_catalog.py C:/EDIABAS/Ecu C:/EDIABAS/EnglishEcu catalog
 python tools/bmw_detail.py        # learns and checks the extended-data layouts
+python tools/translations.py catalog   # applies tools/de_en.tsv to an existing catalog
 ```
 
 `bmw_catalog.py` reads `T_GRTB` (`ZUORDNUNGSTABELLE`, `...UDS`, `...HYBRID`) for the units of every E and

@@ -1,59 +1,59 @@
-0057E4	Adaption ungultig
-0057E6	Signal Motorlagesensor Daten ungultig
-0057E7	Signal von der DSC Raddrehzahl unplausibel
-0057E9	Sollmomentenvorgabe vom ICM unplausibel
-0057EA	Programmierbedingungen nicht erfullt
-0057EB	Verschleisende erreicht links
-0057EC	Verschleisende erreicht rechts
-0057ED	Mechanischer Fehler links
-0057EE	Mechanischer Fehler rechts
-0057F0	Signal Motorlagesensor Daten ungultig links
-0057F1	Signal Motorlagesensor Daten ungultig rechts
-005848	Steuergerat: Interner ECU Fehler
-005849	Versorgungsspannung zu niedrig
-00584A	Versorgungsspannung zu hoch
-00584B	Digitale Klemme 15 und CAN Klemme 15 nicht plausibel
-005860	Oltemperatursensor Momenten-Stelleinheit links Kurzschluss nach Masse
-005861	Oltemperatursensor Momenten-Stelleinheit links Kurzschluss Plus oder Leitungsunterbrechung
-005863	Oltemperatursensor Momenten-Stelleinheit rechts Kurzschluss nach Masse
-005864	Oltemperatursensor Momenten-Stelleinheit rechts Kurzschluss Plus oder Leitungsunterbrechung
-005880	Motorlagesensor Momenten-Stelleinheit links Versorgungsspannung Kurzschluss Masse oder Unterspannung
-005881	Motorlagesensor Momenten-Stelleinheit links Versorgungsspannung Kurzschluss Plus
-005882	Motorlagesensor Momenten-Stelleinheit rechts Versorgungsspannung Kurzschluss Masse oder Unterspannung
-005883	Motorlagesensor Momenten-Stelleinheit rechts Versorgungsspannung Kurzschluss Plus
-005885	Motorlagesensor Momenten-Stelleinheit links Signalverlust
-005886	Motorlagesensor Momenten-Stelleinheit links Signalfehler
-005889	Motorlagesensor Momenten-Stelleinheit rechts Signalverlust
-00588A	Motorlagesensor Momenten-Stelleinheit rechts Signalfehler
-0058A0	Temperatursensor Stellmotor links Kurzschluss Masse
-0058A1	Temperatursensor Stellmotor links Kurzschluss Plus oder Leitungsunterbrechung
-0058A3	Temperatursensor Stellmotor rechts Kurzschluss Masse
-0058A4	Temperatursensor Stellmotor rechts Kurzschluss Plus oder Leitungsunterbrechung
-0058A6	Stellmotor Momenten-Stelleinheit links Phase U, V, W Kurzschluss Plus
-0058A7	Stellmotor Momenten-Stelleinheit links Phase U, V, W Kurzschluss Masse
-0058A8	Stellmotor Momenten-Stelleinheit links Phase U, V, W Leitungsunterbrechung
-0058A9	Stellmotoransteuerung links Elektrischer Fehler
-0058AF	Stellmotor Momenten-Stelleinheit rechts Phase U, V, W Kurzschluss Plus
-0058B0	Stellmotor Momenten-Stelleinheit rechts U, V, W Kurzschluss Masse
-0058B1	Stellmotor Momenten-Stelleinheit rechts U, V, W Leitungsunterbrechung
-0058B2	Stellmotoransteuerung rechts Elektrischer Fehler
-0058E2	Olalterung
-00CCCB	ICM CAN Kommunikationsfehler
-00CCCF	PT CAN Kommunikationsfehler
-00CCE2	Botschaft ( Sollmomentenvorgabe , ICM-CAN) von ICM fehlt
-00CCE3	Botschaft ( Sollmomentenvorgabe , ICM-CAN) von ICM nicht aktuell
-00CCE4	Botschaft ( Sollmomentenvorgabe , ICM-CAN) von ICM fehlerhaft
-00CCE5	Botschaft ( Drehmoment 1, PT-CAN) von Motorsteuerung fehlt
-00CCE6	Botschaft ( Drehmoment 3, PT-CAN) von Motorsteuerung fehlt
-00CCE7	Botschaft ( Geschwindigkeit Rad, PT-CAN) von der DSC fehlt
-00CCE8	Botschaft ( Lenkradwinkel , PT-CAN) von DSC fehlt
-00CCE9	Botschaft ( Klemmenstatus , PT-CAN) von CAS fehlt
-00CCEA	Botschaft ( Status DSC, PT-CAN) von DSC fehlt
-00CCEB	Botschaft ( Getriebedaten 2, PT-CAN) von EGS fehlt
-00CCEC	Botschaft ( Uhrzeit - Datum , PT-CAN) von Kombiinstrument fehlt
-00CCED	Botschaft ( Kilometerstand , PT-CAN) von Kombiinstrument fehlt
-00CCEE	Botschaft (Powermanagement-Batteriespannung , PT-CAN) von Motorsteuerung fehlt
-00CCEF	Botschaft ( Daten DSC, ICM-CAN) von ICM fehlt
-00CCF0	Botschaft ( Daten DSC, ICM-CAN) von ICM nicht aktuell
-00CCF1	Botschaft ( Daten DSC, ICM-CAN) von ICM fehlerhaft
-00FFFF	unbekannter Fehlerort
+0057E4	Adaptation invalid
+0057E6	Signal motor position sensor data invalid
+0057E7	Signal from DSC wheel speed implausible
+0057E9	Setpoint torque specification from ICM implausible
+0057EA	Programming conditions not met
+0057EB	Wear limit reached left
+0057EC	Wear limit reached right
+0057ED	Mechanical error left
+0057EE	Mechanical error right
+0057F0	Signal motor position sensor data invalid left
+0057F1	Signal motor position sensor data invalid right
+005848	Control unit: internal ECU error
+005849	Supply voltage too low
+00584A	Supply voltage too high
+00584B	Digital terminal 15 and CAN terminal 15 implausible
+005860	Oil temperature sensor torque control unit left short circuit to ground
+005861	Oil temperature sensor torque control unit left short circuit to B+ or open circuit
+005863	Oil temperature sensor torque control unit right short circuit to ground
+005864	Oil temperature sensor torque control unit right short circuit to B+ or open circuit
+005880	Motor position sensor torque actuator unit left supply voltage short circuit to ground or undervoltage
+005881	Motor position sensor torque actuator unit left supply voltage short circuit to B+
+005882	Motor position sensor torque actuator unit right supply voltage short circuit to ground or undervoltage
+005883	Motor position sensor torque actuator unit right supply voltage short circuit to B+
+005885	Motor position sensor torque actuator unit left signal loss
+005886	Motor position sensor torque actuator unit left signal error
+005889	Motor position sensor torque actuator unit right signal loss
+00588A	Motor position sensor torque actuator unit right signal error
+0058A0	Temperature sensor servomotor left short circuit to ground
+0058A1	Temperature sensor servomotor left short circuit to B+ or open circuit
+0058A3	Temperature sensor servomotor right short circuit to ground
+0058A4	Temperature sensor servomotor right short circuit to B+ or open circuit
+0058A6	Servomotor torque actuator unit left phase U, V, W short circuit to B+
+0058A7	Servomotor torque actuator unit left phase U, V, W short circuit to ground
+0058A8	Servomotor torque actuator unit left phase U, V, W open circuit
+0058A9	Servomotor activation left electrical error
+0058AF	Servomotor torque actuator unit right phase U, V, W short circuit to B+
+0058B0	Servomotor torque actuator unit right U, V, W short circuit to ground
+0058B1	Servomotor torque actuator unit right U, V, W open circuit
+0058B2	Servomotor activation right electrical error
+0058E2	Oil ageing
+00CCCB	ICM CAN communication error
+00CCCF	PT CAN communication error
+00CCE2	Message ( torque setpoint specification , ICM-CAN) from ICM missing
+00CCE3	Message ( torque setpoint specification , ICM-CAN) from ICM not current
+00CCE4	Message ( torque setpoint specification , ICM-CAN) from ICM faulty
+00CCE5	Message ( torque 1, PT-CAN) from engine control missing
+00CCE6	Message ( torque 3, PT-CAN) from engine control missing
+00CCE7	Message ( wheel speed, PT-CAN) from DSC missing
+00CCE8	Message ( steering wheel angle , PT-CAN) from DSC missing
+00CCE9	Message ( terminal status , PT-CAN) from CAS missing
+00CCEA	Message ( DSC status, PT-CAN) from DSC missing
+00CCEB	Message ( transmission data 2, PT-CAN) from EGS missing
+00CCEC	Message ( time - date , PT-CAN) from instrument cluster missing
+00CCED	Message ( mileage , PT-CAN) from instrument cluster missing
+00CCEE	Message (power management battery voltage , PT-CAN) from engine control missing
+00CCEF	Message ( data DSC, ICM-CAN) from ICM missing
+00CCF0	Message ( data DSC, ICM-CAN) from ICM not current
+00CCF1	Message ( data DSC, ICM-CAN) from ICM faulty
+00FFFF	unknown fault location

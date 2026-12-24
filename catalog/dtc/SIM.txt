@@ -22,12 +22,12 @@
 0093BD	Timeout ID 21H (SSBF)
 0093BE	Timeout ID 22H (SSH)
 0093BF	Timeout ID 43H (ZGM)
-0093C0	Coding data Checksummen error
+0093C0	Coding data checksum error
 0093C1	Stack overflow
-0093C2	Pre-Drive-Check_3 : to few telegrams
+0093C2	Pre-Drive-Check_3 : too few telegrams
 0093C3	Pre-Drive-Check_3 : Data error in telegrams
 0093C4	Pre-Drive-Check_3 : Transfer error
-0093C5	unplausible crash severity
+0093C5	implausible crash severity
 0093C6	Error in alarm path
 0093C8	Module deactivated: 2 (SZL)
 0093C9	Module deactivated: 3 (SASL)
@@ -53,5 +53,5 @@
 0093DE	Detonation activated
 0093DF	Under voltage detected
 0093E0	COP-Watchdog faulty
-009487	No communication with telefon
+009487	No communication with telephone
 009488	Theft alarm pressed

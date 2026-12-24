@@ -1,13 +1,13 @@
-023D00	Energiesparmode aktiv
+023D00	Energy saving mode active
 02FF3D	DM_TEST_APPL
-800181	Interner Komponentenfehler: Hintergrundbeleuchtung defekt
-800182	Unterspannung erkannt
-800183	Interner Komponentenfehler: Temperaturfuhler LEDs defekt
-800184	Interner Komponentenfehler: Schrittmotor Hohenverstellung defekt
-800185	Interner Komponentenfehler: Schrittmotor Bildrotation defekt
-800192	LVDS-Leitung: kein Video- oder Sync-Signal erkannt
-800198	Uberspannung erkannt
-8001A1	Ubertemperatur an LEDs erkannt
+800181	Internal component error: backlighting defective
+800182	Undervoltage detected
+800183	Internal component error: LED temperature sensor defective
+800184	Internal component error: height adjustment stepper motor defective
+800185	Internal component error: image rotation stepper motor defective
+800192	LVDS line: no video or sync signal detected
+800198	Overvoltage detected
+8001A1	Overtemperature at LEDs detected
 8001B7	CODING_EVENT_NOT_CODED
 8001B8	CODING_EVENT_TRANSACTION_FAILED
 8001B9	CODING_EVENT_SIGNATURE_ERROR
@@ -16,23 +16,23 @@
 D8440B	K-CAN Bus Defective Detected
 D84414	K-CAN Control Module Bus OFF
 D84BFF	DM_TEST_COM
-D85400	Botschaft (0x23A, Status Funkschluessel): Ausfall
-D85402	Botschaft (0x12F, Klemmen): Ausfall
-D85404	Botschaft (0x393, LCD Helligkeit Regelung): Ausfall
-D85405	Botschaft (0x202, Dimmung): Ausfall
-D85406	Botschaft (0x314, Status Fahrlicht): Ausfall
-D85407	Botschaft (0x330, Kilometerstand): Ausfall
-D85409	Botschaft (0x1B3, Status Anzeige Kombi): Alive
-D8540A	Botschaft (0x3A0, Fahrzeugzustand): Ausfall
-D8540C	Botschaft (3F9h, Daten Antriebsstrang 2): Ausfall
-D86C00	Signal (0x314): ungueltig empfangen: Status Wert Fahrlicht
-D86C01	Signal (0x296): ungueltig empfangen: Bilddaten HUD
-D86C02	Signal (0x12F): ungueltig empfangen: Status Klemme
-D86C03	Signal (0x296): ungueltig empfangen: Hinterleuchtung HUD
-D86C04	Signal (0x393): ungueltig empfangen: Umgebungshelligkeit
-D86C05	Signal (0x202): ungueltig empfangen: Steuerung Beleuchtung Schalter
-D86C06	Signal (0x314): ungueltig empfangen: Status Fahrlicht Grund
-D86C07	Signal (0x330): ungueltig empfangen: Wegstrecke Kilometer
-D86C08	Signal (0x1B3): ungueltig empfangen: Alive-Signal von Instrumentenkombination
-D86C09	Signal(0x3F9): ungueltig empfangen: ST_DRV_VEH
-FFFFFF	unbekannter Fehlerort
+D85400	Message (0x23A, status radio key): failure
+D85402	Message (0x12F, terminals): failure
+D85404	Message (0x393, LCD brightness control): failure
+D85405	Message (0x202, dimming): failure
+D85406	Message (0x314, status driving light): failure
+D85407	Message (0x330, mileage): failure
+D85409	Message (0x1B3, status display KOMBI): alive
+D8540A	Message (0x3A0, vehicle status): failure
+D8540C	Message (3F9h, data drivetrain 2): failure
+D86C00	Signal (0x314): received invalid: status value driving light
+D86C01	Signal (0x296): received invalid: image data HUD
+D86C02	Signal (0x12F): received invalid: status terminal
+D86C03	Signal (0x296): received invalid: backlighting HUD
+D86C04	Signal (0x393): received invalid: ambient brightness
+D86C05	Signal (0x202): received invalid: control lighting switch
+D86C06	Signal (0x314): received invalid: status driving light reason
+D86C07	Signal (0x330): received invalid: distance kilometers
+D86C08	Signal (0x1B3): received invalid: alive signal from instrument cluster
+D86C09	Signal(0x3F9): received as invalid: ST_DRV_VEH
+FFFFFF	unknown fault location

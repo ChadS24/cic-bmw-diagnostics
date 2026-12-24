@@ -13,9 +13,9 @@
 00A395	red signal from RGB input outside of tolerance
 00A396	green signal from RGB output1 outside of tolerance or RGB-Connection defective
 00A397	blue signal from RGB output 2 outside of range
-00DBCC	although shutdown (execute) was send, the light doesn't shut off. (Error_Light_Not_Off).
-00DBCE	although shutdown (execute) was send, the light doesn't shut off. (Error_Light_Not_Off).
+00DBCC	although shutdown (execute) was sent, the light doesn't shut off. (Error_Light_Not_Off).
+00DBCE	although shutdown (execute) was sent, the light doesn't shut off. (Error_Light_Not_Off).
 00DBD0	Ring diagnosis check done (Error_Ring_Diagnose).
-00DBD1	to long or/and to much unlocks (error_unlock_long).
+00DBD1	too long or/and too many unlocks (error_unlock_long).
 00DBD2	One device has been shut down by over temp (Error_Temp_Shutdown).
 00FFFF	Unknown error location

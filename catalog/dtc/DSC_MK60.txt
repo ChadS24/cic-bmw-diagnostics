@@ -1,31 +1,31 @@
 005D8C	Sensor-Cluster Timeout CAN
-005D8E	wrong Sensorcluster
-005D8F	Sensorcluster internal failure
+005D8E	wrong sensor cluster
+005D8F	Sensor cluster internal failure
 005D90	wheel speed sensor front left electrical failure
 005D91	wheel speed sensor front left extrapolation
-005D92	wheel speed sensor exicter ring front left periodic supervision
-005D93	wheel speed sensor front left run-up detection, speed comparision
+005D92	wheel speed sensor exciter ring front left periodic monitoring
+005D93	wheel speed sensor front left run-up detection, speed comparison
 005D94	wheel speed sensor front left long term supervision
 005D95	wheel speed sensor front left double frequency check
 005D96	Sensor-Cluster CAN Bus-Off
-005D97	Sensorcluster Supply voltage out of range
+005D97	Sensor cluster supply voltage out of range
 005D99	Sensor-Cluster CAN Error
 005DA0	wheel speed sensor front right electrical failure
 005DA1	wheel speed sensor front right extrapolation
-005DA2	wheel speed sensor exicter ring front right periodic supervision
-005DA3	wheel speed sensor front right run-up detection, speed comparision
+005DA2	wheel speed sensor exciter ring front right periodic monitoring
+005DA3	wheel speed sensor front right run-up detection, speed comparison
 005DA4	wheel speed sensor front right long term supervision
 005DA5	wheel speed sensor front right double frequency check
 005DB0	wheel speed sensor rear left electrical failure
 005DB1	wheel speed sensor rear left extrapolation
-005DB2	wheel speed sensor exicter ring rear left periodic supervision
-005DB3	wheel speed sensor rear left run-up detection, speed comparision
+005DB2	wheel speed sensor exciter ring rear left periodic monitoring
+005DB3	wheel speed sensor rear left run-up detection, speed comparison
 005DB4	wheel speed sensor rear left long term supervision
 005DB5	wheel speed sensor rear left double frequency check
 005DC0	wheel speed sensor rear right electrical failure
 005DC1	wheel speed sensor rear right extrapolation
-005DC2	wheel speed sensor exicter ring rear right periodic supervision
-005DC3	wheel speed sensor rear right run-up detection, speed comparision
+005DC2	wheel speed sensor exciter ring rear right periodic monitoring
+005DC3	wheel speed sensor rear right run-up detection, speed comparison
 005DC4	wheel speed sensor rear right long term supervision
 005DC5	wheel speed sensor rear right double frequency check
 005DF0	pump unit
@@ -50,7 +50,7 @@
 005E19	CAN DME/DDE, engine torque not adjustable
 005E1A	CAN DME/DDE Signal Error
 005E1E	CAN Timeout LWS
-005E1F	ABS/ASC/DSC: VIN not initilised, execute LWS calibration
+005E1F	ABS/ASC/DSC: VIN not initialized, execute LWS calibration
 005E20	pressure Sensor 1 electrical failure
 005E21	pressure Sensor 2 electrical failure
 005E24	pressure Sensor 1/2 not plausible

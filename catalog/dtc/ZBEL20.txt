@@ -1,22 +1,22 @@
-026700	Energiesparmode aktiv
-02FF67	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
-801400	Stellglied (Kippen/Rotieren): Unplausible Position erkannt
-801401	Codierung: Fehler bei Codierung aufgetreten
-801402	Codierung: Signatur fur Daten ungultig
-801403	Codierung: Codierung passt nicht zum Fahrzeug
-801404	Codierung: Unplausible Daten wahrend Transaktion
-801405	Unterspannung erkannt
-801406	Ueberspannung erkannt
-801407	Interner Steuergeratefehler
-801408	Codierung: Steuergerat ist nicht codiert
-801409	Flash loschen fehlgeschlagen
-80140A	Flash schreiben fehlgeschlagen
-80140B	Flash lesen fehlgeschlagen
-80140C	Flash verify fehlgeschlagen
+026700	Energy saving mode active
+02FF67	Dummy fault memory entry in component error area for test purposes only
+801400	Actuator (tilting/rotating): implausible position detected
+801401	Coding: error occurred during coding
+801402	Coding: signature for data invalid
+801403	Coding: coding does not match the vehicle
+801404	Coding: implausible data during transaction
+801405	Undervoltage detected
+801406	Overvoltage detected
+801407	Internal control unit error
+801408	Coding: control unit is not coded
+801409	Flash erase failed
+80140A	Flash write failed
+80140B	Flash read failed
+80140C	Flash verify failed
 801411	DM_EVENT_ZEITBOTSCHAFTTIMEOUT_ZGW
 E2C40B	K-CAN
 E2C414	K-CAN Control Module Bus OFF
 E2C41E	IuK-CAN Control Module Bus OFF
 E2C468	BODY-CAN Control Module Bus OFF
-E2CBFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fuer Testzwecke
-FFFFFF	unbekannter Fehlerort
+E2CBFF	Dummy fault memory entry in network error area for test purposes only
+FFFFFF	unknown fault location

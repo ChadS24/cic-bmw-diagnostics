@@ -13,7 +13,7 @@
 004EE8	Turbine speed sensor
 004EE9	Output speed sensor
 004EEB	Output speed - Gradient too high
-004EF2	Getriebeoeltemperatursensor
+004EF2	Transmission oil temperature sensor
 004EF3	Temperature sensor control unit
 004EFB	Overtemperature gear
 004F53	Converter lockup clutch is opened in error
@@ -24,32 +24,32 @@
 004F72	Start-monitoring
 004F73	Monitoring Hill Holder function
 004F77	Faulty Positive engine intervention
-004F81	A clutch Ubersetzungsueberwachung
-004F82	Ubersetzungsueberwachung clutch B
-004F83	Ubersetzungsueberwachung clutch C
+004F81	A clutch ratio monitoring
+004F82	Ratio monitoring clutch B
+004F83	Ratio monitoring clutch C
 004F84	Translation secover monitoring clutch D
-004F85	Ubersetzungsueberwachung clutch E
-004F87	Ubersetzungsueberwachung circuit 1-2
-004F88	Ubersetzungsueberwachung circuit 2-3
-004F89	Ubersetzungsueberwachung circuit 3-4
-004F8A	Ubersetzungsueberwachung circuit 4-5
-004F8B	Ubersetzungsueberwachung circuit 5-6
-004F8C	Ubersetzungsueberwachung circuit 6-5
-004F8D	Ubersetzungsueberwachung circuit 5-4
-004F8E	Ubersetzungsueberwachung circuit 4-3
-004F8F	Ubersetzungsueberwachung circuit 3-2
-004F90	Ubersetzungsueberwachung circuit 2-1
-004F91	Ubersetzungsueberwachung coupling A-D
-004F92	Ubersetzungsueberwachung clutch A-C
-004F93	Ubersetzungsueberwachung coupling A-B
-004F94	Ubersetzungsueberwachung clutch A-E
-004F95	Ubersetzungsueberwachung clutch B-E
-004F96	Ubersetzungsueberwachung clutch C-E
-004F97	Ubersetzungsueberwachung clutch B-D
-004F98	Translation monitoring circuit 6-4
-004F99	Translation monitoring circuit 5-3
-004F9A	Translation monitoring circuit 4-2
-004F9B	Translation monitoring circuit 3-1
+004F85	Ratio monitoring clutch E
+004F87	Ratio monitoring shift 1-2
+004F88	Ratio monitoring shift 2-3
+004F89	Ratio monitoring shift 3-4
+004F8A	Ratio monitoring shift 4-5
+004F8B	Ratio monitoring shift 5-6
+004F8C	Ratio monitoring shift 6-5
+004F8D	Ratio monitoring shift 5-4
+004F8E	Ratio monitoring shift 4-3
+004F8F	Ratio monitoring shift 3-2
+004F90	Ratio monitoring shift 2-1
+004F91	Ratio monitoring clutches A-D
+004F92	Ratio monitoring clutch A-C
+004F93	Ratio monitoring clutches A-B
+004F94	Ratio monitoring clutch A-E
+004F95	Ratio monitoring clutch B-E
+004F96	Ratio monitoring clutch C-E
+004F97	Ratio monitoring clutch B-D
+004F98	Ratio monitoring shift 6-4
+004F99	Ratio monitoring shift 5-3
+004F9A	Ratio monitoring shift 4-2
+004F9B	Ratio monitoring shift 3-1
 004F9D	Engine idle speed
 004F9E	WLC function canceled
 004F9F	WLC entry not possible
@@ -76,25 +76,25 @@
 00511B	error coding
 005123	EWS blocks in the transmission control
 0051A6	Error motor signal
-0051A8	Signal from the motor control faulty: throttle / accelerator pedal
+0051A8	Signal from the engine control faulty: throttle / accelerator pedal
 0051A9	Signal status cycle PFC invalid or missing
-0051AA	Signal from GWS flawed: Position Information
+0051AA	Signal from GWS faulty: Position Information
 0051AB	Signal from GWS incorrect: P button
-0051AE	Signal from the motor control implausible: Brake Light Switch
+0051AE	Signal from the engine control implausible: Brake Light Switch
 0051B0	Signal from the DSC implausible: brake pressure signal
 00CF07	Communication error: PT-CAN
-00CF25	Message of SSFA: seat occupancy Gurtkontakte
+00CF25	Message of SSFA: seat occupancy belt contacts
 00CF27	Message of SSL: use gear selector
-00CF29	Message of AHM: Status followers
+00CF29	Message of AHM: Status trailer
 00CF2A	Message of tractors: vehicle mode
-00CF2B	News of the LDM: Request wheel torque drive train
+00CF2B	Message from the LDM: Request wheel torque drive train
 00CF2E	Position information about LIN from the control unit GWS
-00CF2F	Embassy (LIN) from GWS: electrical gear selector
-00CF30	Embassy (CAN) from GWS: electrical gear selector
-00CF33	Embassy of the motor control is missing
-00CF34	News of the DSC is missing
+00CF2F	Message (LIN) from GWS: electrical gear selector
+00CF30	Message (CAN) from GWS: electrical gear selector
+00CF33	Message of the engine control is missing
+00CF34	Message from the DSC is missing
 00CF35	Messages from CAS missing
-00CF37	Embassy of CAS to K-Bus error
-00CF38	Embassy of VDM: Status damper program
-00CF39	News of the IHKA missing
+00CF37	Message of CAS to K-Bus error
+00CF38	Message of VDM: Status damper program
+00CF39	Message from the IHKA missing
 00FFFF	unknown fault

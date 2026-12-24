@@ -1,15 +1,15 @@
-009528	Short cut or Interruption Low side switch detonation circuit1
-009529	Short cut or Interruption High side switch detonation circuit1
-00952A	Short cut or Interruption Low side switch detonation circuit2
-00952B	Short cut or Interruption High side switch detonation circuit2
-00952C	Short cut or Interruption Low side switch detonation circuit3
-00952D	Short cut or Interruption High side switch detonation circuit3
-00952E	Short cut or Interruption Low side switch detonation circuit4
-00952F	Short cut or Interruption High side switch detonation circuit4
-009530	Short cut or Interruption Low side switch detonation circuit5
-009531	Short cut or Interruption High side switch detonation circuit5
-009532	Short cut or Interruption Low side switch detonation circuit6
-009533	Short cut or Interruption High side switch detonation circuit6
+009528	Short circuit or Interruption Low side switch detonation circuit1
+009529	Short circuit or Interruption High side switch detonation circuit1
+00952A	Short circuit or Interruption Low side switch detonation circuit2
+00952B	Short circuit or Interruption High side switch detonation circuit2
+00952C	Short circuit or Interruption Low side switch detonation circuit3
+00952D	Short circuit or Interruption High side switch detonation circuit3
+00952E	Short circuit or Interruption Low side switch detonation circuit4
+00952F	Short circuit or Interruption High side switch detonation circuit4
+009530	Short circuit or Interruption Low side switch detonation circuit5
+009531	Short circuit or Interruption High side switch detonation circuit5
+009532	Short circuit or Interruption Low side switch detonation circuit6
+009533	Short circuit or Interruption High side switch detonation circuit6
 009534	Voltage control ASE lower limiting value exceeded
 009535	Voltage control ASE upper limiting value below target
 009536	Stack overflow
@@ -46,89 +46,89 @@
 00983F	Timeout ID 71H (E85: SIM/E6x: SGM Status)
 009840	Coding data Checksum error
 009841	coding data wrong
-009842	PDC_3: to few telegrams
+009842	PDC_3: too few telegrams
 009843	PDC_3: Data error in telegrams
 009844	PDC_3: Transfer error
-009845	Unplausible crash severity
-009846	Short cut or Interruption H/L-Side-Switch detonation circuit1 (E85: front airbag left stage 1/E6x: Aktive headrest Left)
-009847	Short cut detonation circuit1 (E85: front airbag left stage 1/E6x: Aktive headrest Left) to ground
-009848	Short cut detonation circuit1 (E85: front airbag left stage 1/E6x: Aktive headrest Left) to Ubatt
-009849	Resistor detonation pill detonation circuit1 (E85: front airbag left stage 1/E6x: Aktive headrest Left) to small
-00984A	Resistor detonation pill detonation circuit1 (E85: front airbag left stage 1/E6x: Aktive headrest Left) to huge
-00984B	Resistor detonation pill detonation circuit1 (E85: front airbag left stage 1/E6x: Aktive headrest Left) not measured
-00984C	Interruption detonation circuit1 (E85: front airbag left stage 1/E6x: Aktive headrest Left)
-00984D	Voltage detonation circuit1 (E85: front airbag left stage 1/E6x: Aktive headrest Left) n.i.O.
-00984E	Detonation capacity detonation circuit1 (E85: front airbag left stage 1/E6x: Aktive headrest Left) n.i.O.
-00984F	coding/configuration detonation circuit1 (E85: front airbag left stage 1/E6x: Aktive headrest Left) dissonant
-009850	Interruption Discharge circuit detonation circuit1 (E85: front airbag left stage 1/E6x: Aktive headrest Left)
-009851	Short cut or Interruption H/L-Side-Switch detonation circuit2 (E85: front airbag left stage 2/E6x: Aktive headrest Right)
-009852	Short cut detonation circuit2 (E85: front airbag left stage 2/E6x: Aktive headrest Right) to ground
-009853	Short cut detonation circuit2 (E85: front airbag left stage 2/E6x: Aktive headrest Right) to Ubatt
-009854	Resistor detonation pill detonation circuit2 (E85: front airbag left stage 2/E6x: Aktive headrest Right) to small
-009855	Resistor detonation pill detonation circuit2 (E85: front airbag left stage 2/E6x: Aktive headrest Right) to huge
-009856	Resistor detonation pill detonation circuit2 (E85: front airbag left stage 2/E6x: Aktive headrest Right) not measured
-009857	Interruption detonation circuit2 (E85: front airbag left stage 2/E6x: Aktive headrest Right)
-009858	Voltage detonation circuit2 (E85: front airbag left stage 2/E6x: Aktive headrest Right) n.i.O.
-009859	Detonation capacity detonation circuit2 (E85: front airbag left stage 2/E6x: Aktive headrest Right) n.i.O.
-00985A	coding/configuration detonation circuit2 (E85: front airbag left stage 2/E6x: Aktive headrest Right) dissonant
-00985B	Interruption Discharge circuit detonation circuit2 (E85: front airbag left stage 2/E6x: Aktive headrest Right)
+009845	Implausible crash severity
+009846	Short cut or Interruption H/L-Side-Switch detonation circuit1 (E85: front airbag left stage 1/E6x: active headrest Left)
+009847	Short cut detonation circuit1 (E85: front airbag left stage 1/E6x: active headrest Left) to ground
+009848	Short cut detonation circuit1 (E85: front airbag left stage 1/E6x: active headrest Left) to Ubatt
+009849	Squib resistance firing circuit 1 (E85: front airbag left stage 1/E6x: active head restraint left) too low
+00984A	Squib resistance firing circuit 1 (E85: front airbag left stage 1/E6x: active head restraint left) too high
+00984B	Squib resistance firing circuit 1 (E85: front airbag left stage 1/E6x: active head restraint left) not measured
+00984C	Interruption detonation circuit1 (E85: front airbag left stage 1/E6x: Active headrest Left)
+00984D	Voltage detonation circuit1 (E85: front airbag left stage 1/E6x: active headrest Left) not OK
+00984E	Detonation capacity detonation circuit1 (E85: front airbag left stage 1/E6x: Active headrest Left) not OK
+00984F	coding/configuration detonation circuit1 (E85: front airbag left stage 1/E6x: active headrest Left) dissonant
+009850	Interruption Discharge circuit detonation circuit1 (E85: front airbag left stage 1/E6x: Active headrest Left)
+009851	Short cut or Interruption H/L-Side-Switch detonation circuit2 (E85: front airbag left stage 2/E6x: active headrest Right)
+009852	Short cut detonation circuit2 (E85: front airbag left stage 2/E6x: active headrest Right) to ground
+009853	Short cut detonation circuit2 (E85: front airbag left stage 2/E6x: active headrest Right) to Ubatt
+009854	Squib resistance firing circuit 2 (E85: front airbag left stage 2/E6x: active head restraint right) too low
+009855	Squib resistance firing circuit 2 (E85: front airbag left stage 2/E6x: active head restraint right) too high
+009856	Squib resistance firing circuit 2 (E85: front airbag left stage 2/E6x: active head restraint right) not measured
+009857	Interruption detonation circuit2 (E85: front airbag left stage 2/E6x: Active headrest Right)
+009858	Voltage detonation circuit2 (E85: front airbag left stage 2/E6x: active headrest Right) not OK
+009859	Detonation capacity detonation circuit2 (E85: front airbag left stage 2/E6x: Active headrest Right) not OK
+00985A	coding/configuration detonation circuit2 (E85: front airbag left stage 2/E6x: active headrest Right) dissonant
+00985B	Interruption Discharge circuit detonation circuit2 (E85: front airbag left stage 2/E6x: Active headrest Right)
 00985C	Short cut or Interruption H/L-Side-Switch detonation circuit3 (Seat belt tensioner left)
 00985D	Short cut detonation circuit3 (Seat belt tensioner left) to ground
 00985E	Short cut detonation circuit3 (Seat belt tensioner left) to Ubatt
-00985F	Resistor detonation pill detonation circuit3 (Seat belt tensioner left) to small
-009860	Resistor detonation pill detonation circuit3 (Seat belt tensioner left) to huge
-009861	Resistor detonation pill detonation circuit3 (Seat belt tensioner left) not measured
+00985F	Squib resistance firing circuit 3 (seat belt tensioner left) too low
+009860	Squib resistance firing circuit 3 (seat belt tensioner left) too high
+009861	Squib resistance firing circuit 3 (seat belt tensioner left) not measured
 009862	Interruption detonation circuit3 (Seat belt tensioner left)
-009863	Voltage detonation circuit3 (Seat belt tensioner left) n.i.O.
-009864	Detonation capacity detonation circuit3 (Seat belt tensioner left) n.i.O.
+009863	Voltage detonation circuit3 (Seat belt tensioner left) not OK
+009864	Detonation capacity detonation circuit3 (Seat belt tensioner left) not OK
 009865	coding/configuration detonation circuit3 (Seat belt tensioner left) dissonant
 009866	Interruption Discharge circuit detonation circuit3 (ESeat belt tensioner left)
-009867	Short cut or Interruption H/L-Side-Switch detonation circuit4 (E85: side airbag left/E60,E61: Thorax airbag rear left/E63,E64: knee airbag front left)
-009868	Short cut detonation circuit4 (E85: side airbag left/E60,E61: Thorax airbag rear left/E63,E64: knee airbag front left) to ground
+009867	Short circuit or Interruption H/L-Side-Switch detonation circuit4 (E85: side airbag left/E60,E61: Thorax airbag rear left/E63,E64: knee airbag front left)
+009868	Short circuit detonation circuit4 (E85: side airbag left/E60,E61: Thorax airbag rear left/E63,E64: knee airbag front left) to ground
 009869	Short cut detonation circuit4 (E85: side airbag left/E60,E61: Thorax airbag rear left/E63,E64: knee airbag front left) to Ubatt
-00986A	Resistor detonation pill detonation circuit4 (E85: side airbag left/E60,E61: Thorax airbag rear left/E63,E64: knee airbag front left) to small
-00986B	Resistor detonation pill detonation circuit4 (E85: side airbag left/E60,E61: Thorax airbag rear left/E63,E64: knee airbag front left) to huge
+00986A	Resistor detonation pill detonation circuit4 (E85: side airbag left/E60,E61: Thorax airbag rear left/E63,E64: knee airbag front left) too small
+00986B	Resistor detonation pill detonation circuit4 (E85: side airbag left/E60,E61: Thorax airbag rear left/E63,E64: knee airbag front left) too large
 00986C	Resistor detonation pill detonation circuit4 (E85: side airbag left/E60,E61: Thorax airbag rear left/E63,E64: knee airbag front left) not measured
-00986D	Interruption detonation circuit4 (E85: side airbag left/E60,E61: Thorax airbag rear left/E63,E64: knee airbag front left)
-00986E	Voltage detonation circuit4 (E85: side airbag left/E60,E61: Thorax airbag rear left/E63,E64: knee airbag front left) n.i.O.
-00986F	Detonation capacity detonation circuit4 (E85: side airbag left/E60,E61: Thorax airbag rear left/E63,E64: knee airbag front left) n.i.O.
-009870	coding/configuration detonation circuit4 (E85: side airbag left/E60,E61: Thorax airbag rear left/E63,E64: knee airbag front left) dissonant
-009871	Interruption Discharge circuit detonation circuit4 (E85: side airbag left/E60,E61: Thorax airbag rear left/E63,E64: knee airbag front left)
+00986D	Interruption firing circuit4 (E85: side airbag left/E60,E61: Thorax airbag rear left/E63,E64: knee airbag front left)
+00986E	Voltage detonation circuit4 (E85: side airbag left/E60,E61: Thorax airbag rear left/E63,E64: knee airbag front left) not OK
+00986F	Detonation capacity detonation circuit4 (E85: side airbag left/E60,E61: Thorax airbag rear left/E63,E64: knee airbag front left) not OK
+009870	coding/configuration firing circuit4 (E85: side airbag left/E60,E61: Thorax airbag rear left/E63,E64: knee airbag front left) inconsistent
+009871	Interruption Discharge circuit firing circuit4 (E85: side airbag left/E60,E61: Thorax airbag rear left/E63,E64: knee airbag front left)
 009872	Short cut or Interruption H/L-Side-Switch detonation circuit5 (E85: Reserved/E6x: Seat belt tensioner rear left)
 009873	Short cut detonation circuit5 (E85: Reserved/E6x: Seat belt tensioner rear left) to ground
 009874	Short cut detonation circuit5 (E85: Reserved/E6x: Seat belt tensioner rear left) to Ubatt
-009875	Resistor detonation pill detonation circuit5 (E85: Reserved/E6x: Seat belt tensioner rear left) to small
-009876	Resistor detonation pill detonation circuit5 (E85: Reserved/E6x: Seat belt tensioner rear left) to huge
-009877	Resistor detonation pill detonation circuit5 (E85: Reserved/E6x: Seat belt tensioner rear left) not measured
+009875	Squib resistance firing circuit 5 (E85: reserved/E6x: seat belt tensioner rear left) too low
+009876	Squib resistance firing circuit 5 (E85: reserved/E6x: seat belt tensioner rear left) too high
+009877	Squib resistance firing circuit 5 (E85: reserved/E6x: seat belt tensioner rear left) not measured
 009878	Interruption detonation circuit5 (E85: Reserved/E6x: Seat belt tensioner rear left)
-009879	Voltage detonation circuit5 (E85: Reserved/E6x: Seat belt tensioner rear left) n.i.O.
-00987A	Detonation capacity detonation circuit5 (E85: Reserved/E6x: Seat belt tensioner rear left) n.i.O.
+009879	Voltage detonation circuit5 (E85: Reserved/E6x: Seat belt tensioner rear left) not OK
+00987A	Detonation capacity detonation circuit5 (E85: Reserved/E6x: Seat belt tensioner rear left) not OK
 00987B	coding/configuration detonation circuit5 (E85: Reserved/E6x: Seat belt tensioner rear left) dissonant
 00987C	Interruption Discharge circuit detonation circuit5 (E85: Reserved/E6x: Seat belt tensioner rear left)
-00987D	Short cut or Interruption H/L-Side-Switch detonation circuit6 (E85: knee airbag/E6x: Head-Airbag left)
-00987E	Short cut detonation circuit6 (E85: knee airbag/E6x: Head-Airbag left) to ground
+00987D	Short circuit or Interruption H/L-Side-Switch detonation circuit6 (E85: knee airbag/E6x: Head-Airbag left)
+00987E	Short circuit detonation circuit6 (E85: knee airbag/E6x: Head-Airbag left) to ground
 00987F	Short cut detonation circuit6 (E85: knee airbag/E6x: Head-Airbag left) to Ubatt
-009880	Resistor detonation pill detonation circuit6 (E85: knee airbag/E6x: Head-Airbag left) to small
-009881	Resistor detonation pill detonation circuit6 (E85: knee airbag/E6x: Head-Airbag left) to huge
+009880	Resistor detonation pill detonation circuit6 (E85: knee airbag/E6x: Head-Airbag left) too small
+009881	Resistor detonation pill detonation circuit6 (E85: knee airbag/E6x: Head-Airbag left) too large
 009882	Resistor detonation pill detonation circuit6 (E85: knee airbag/E6x: Head-Airbag left) not measured
-009883	Interruption detonation circuit6 (E85: knee airbag/E6x: Head-Airbag left)
-009884	Voltage detonation circuit6 (E85: knee airbag/E6x: Head-Airbag left) n.i.O.
-009885	Detonation capacity detonation circuit6 (E85: knee airbag/E6x: Head-Airbag left) n.i.O.
-009886	coding/configuration detonation circuit6 (E85: knee airbag/E6x: Head-Airbag left) dissonant
-009887	Interruption Discharge circuit detonation circuit6 (E85: knee airbag/E6x: Head-Airbag left)
-009888	Error Acceleration sensor x: Offset to big
-009889	Error Acceleration sensor x: Self check value to few
-00988A	Error Acceleration sensor x: Self check value to big
-00988B	Error Acceleration sensor y: Offset to big
-00988C	Error Acceleration sensor y: Self check value to few
-00988D	Error Acceleration sensor y: Self check value to big
+009883	Interruption firing circuit6 (E85: knee airbag/E6x: Head-Airbag left)
+009884	Voltage detonation circuit6 (E85: knee airbag/E6x: Head-Airbag left) not OK
+009885	Detonation capacity detonation circuit6 (E85: knee airbag/E6x: Head-Airbag left) not OK
+009886	coding/configuration firing circuit6 (E85: knee airbag/E6x: Head-Airbag left) inconsistent
+009887	Interruption Discharge circuit firing circuit6 (E85: knee airbag/E6x: Head-Airbag left)
+009888	Error Acceleration sensor x: Offset too big
+009889	Error Acceleration sensor x: Self check value too low
+00988A	Error Acceleration sensor x: Self check value too big
+00988B	Error Acceleration sensor y: Offset too big
+00988C	Error Acceleration sensor y: Self check value too low
+00988D	Error Acceleration sensor y: Self check value too big
 00988E	Status error Acceleration sensor
-00988F	Hall switch Short cut
-009890	Hall switch unplausible measured value
+00988F	Hall switch Short circuit
+009890	Hall switch implausible measured value
 009891	Hall switch Interruption
 009892	Error in alarm path
 009893	Interruption SBE1
-009894	Short cut SBE1
+009894	Short circuit SBE1
 009895	Communication error SBE1
 009896	Algorithm-Parameter inconsistent
 009897	EAM-parameter inconsistent

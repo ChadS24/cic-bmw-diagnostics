@@ -1,8 +1,8 @@
 P	0	1	2	4
-U	1	1	0	1	2	-40	Grad C	Aussentemperatur
-U	2	1	0	1	1	-48	Grad C	Kuehlmitteltemperatur
-U	3	1	0	1	10	0	Volt	Batteriespannung
-U	4	4	1	1	1	0	s	Relativzeit
+U	1	1	0	1	2	-40	Grad C	Outside temperature
+U	2	1	0	1	1	-48	Grad C	Coolant temperature
+U	3	1	0	1	10	0	Volt	Battery voltage
+U	4	4	1	1	1	0	s	Relative time
 M	00A1E8	1,2,3,4
 M	00A1E9	1,2,3,4
 M	00A1EB	1,2,3,4

@@ -1,10 +1,10 @@
-00A5C8	Fehler MOST/CAN-Gateway
-00A5C9	Fehler LCD/Inverter MMIGT
-00A5CB	FeTraWe-Mode fur MOST-Verbund ist aktiv
-00D584	CAN-Low, Physikalischer Busfehler
+00A5C8	Error MOST/CAN gateway
+00A5C9	Error LCD/inverter MMIGT
+00A5CB	FeTraWe mode for MOST network is active
+00D584	CAN low, physical bus error
 00D587	Controller, Bus off
-00D58E	Obwohl Shutdown(Execute) geschickt wurde ging das Licht nicht aus. (Error_Light_Not_Off).
-00D590	Ringbruchdiagnose wurde durchgefuehrt (Error_Ring_Diagnose).
-00D591	Lange und/oder haeufige Unlocks (Error_Unlock_Long).
-00D592	Ein Device hat sich wegen Uebertemperatur abgeschaltet (Error_Temp_Shutdown).
-00FFFF	unbekannter Fehlerort
+00D58E	Although shutdown(Execute) was sent the light did not go out. (Error_Light_Not_Off).
+00D590	Ring break diagnosis was performed (Error_Ring_Diagnose).
+00D591	Long and/or frequent unlocks (Error_Unlock_Long).
+00D592	A device has switched off due to overtemperature (Error_Temp_Shutdown).
+00FFFF	unknown fault location

@@ -28,23 +28,23 @@
 00C530	Internal signal with respect to the vertical direction: implausible
 00C535	Route / travel storage area on the HDD: corrupt
 00C536	My POI storage area on the HDD: corrupt
-00C537	Objectives storage area on the HDD: corrupt
+00C537	Destinations storage area on the HDD: corrupt
 00C538	Address space on the HDD: corrupt
 00C53A	Calculation error of the navigation computer
 00C53F	Top HiFi Amplifier communication error
-00C540	Speaker output lines front left: line break
+00C540	Speaker output lines front left: open circuit
 00C541	front speaker output lines left: Short circuit to positive
 00C542	Speaker output lines front left: short circuit to ground
 00C543	Speaker output lines front left: short circuit between the two lines
-00C544	Speaker output lines front right: line break
+00C544	Speaker output lines front right: open circuit
 00C545	Front speaker output leads right: Short circuit to positive
 00C546	Speaker output lines front right: short circuit to ground
 00C547	Speaker output lines front right: short circuit between the two lines
-00C548	Speaker output lines rear left: line break
+00C548	Speaker output lines rear left: open circuit
 00C549	Speaker output lines rear left: Short circuit to positive
 00C54A	Speaker output lines rear left: short circuit to ground
 00C54B	Speaker output lines rear left: short circuit between the two lines
-00C54C	Speaker output lines rear right: line break
+00C54C	Speaker output lines rear right: open circuit
 00C54D	Speaker output lines rear right: Short circuit to positive
 00C54E	Speaker output lines rear right: short circuit to ground
 00C54F	Speaker output lines rear right: short circuit between the two lines
@@ -72,11 +72,11 @@
 00C589	External overvoltage
 00C58A	Flash Ethernet connection: link status is not ok from the Ethernet driver
 00C58C	USB VBUS connection head unit to the USB user interface: Short circuit to ground
-00C58D	Demolition of the current PIA process for vehicle status change
+00C58D	Abort of the current PIA process for vehicle status change
 00C58E	Signature porting import file corrupt
 00C58F	File structure of the file to be imported porting corrupt
 00C590	Version porting file to import unknown
-00C591	Demolition of the current PIA process by user interaction
+00C591	Abort of the current PIA process by user interaction
 00C592	PIA software error
 00C593	Not enough memory to external storage device
 00C594	Error writing to external storage device
@@ -90,7 +90,7 @@
 00C59D	For a PIA ID several telegrams were delivered with different configuration information
 00C59E	Delivered by a PIA function current profile number differs from the noted in the Head Unit
 00C59F	Coding errors workspace
-00C5A0	Codierunsfehler Master Section
+00C5A0	Coding error Master Section
 00C5A1	Motherboard hardware failure
 00C5A2	Flash File System error
 00C5A3	Fatal software error: new flash software
@@ -110,8 +110,8 @@
 00C5BF	SDARS module not active
 00E1C4	K-CAN line fault
 00E1C7	K-CAN communication error
-00E1CC	Device has not decreased the monitoring message or confirmed (Error_Monitoring)
-00E1CD	Awakening device has three times unsuccessfully, the network tries to awaken (Error_WakeUp_Failed)
+00E1CC	Device has not accepted the monitoring message or confirmed (Error_Monitoring)
+00E1CD	Wake-up device tried three times unsuccessfully to wake up the network (Error_WakeUp_Failed)
 00E1CE	Although Shutdown (Execute) was sent the light did not go out (Error_Light_Not_Off)
 00E1CF	Central Registry does not match the target configuration (Error_Registry_New)
 00E1D0	Ring fault diagnosis was carried out (Error_Ring_Diagnose)

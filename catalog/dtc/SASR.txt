@@ -22,77 +22,77 @@
 0095BD	Timeout ID 21H (SSBF)
 0095BE	Timeout ID 22H (SSH)
 0095BF	Timeout ID 71H (SIM)
-0095C0	Coding data Checksummen error
+0095C0	Coding data checksum error
 0095C1	Stack overflow
-0095C2	Pre-Drive-Check_3 : to few telegrams
+0095C2	Pre-Drive-Check_3 : too few telegrams
 0095C3	Pre-Drive-Check_3 : Data error in telegrams
 0095C4	Pre-Drive-Check_3 : Transfer error
-0095C5	unplausible crash severity
-0095C6	Short cut or Interruption H/L-Side-Switch detonation circuit1
-0095C7	Short cut detonation circuit1 to Ground
-0095C8	Short cut detonation circuit1 to Plus
-0095C9	Resistor detonation pill detonation circuit1 to few
-0095CA	Resistor detonation pill detonation circuit1 to big
+0095C5	implausible crash severity
+0095C6	Short circuit or Interruption H/L-Side-Switch detonation circuit1
+0095C7	Short circuit detonation circuit1 to Ground
+0095C8	Short circuit detonation circuit1 to Plus
+0095C9	Resistor detonation pill detonation circuit1 too low
+0095CA	Resistor detonation pill detonation circuit1 too large
 0095CB	Resistor detonation pill detonation circuit1 not measured
-0095CC	Interruption detonation circuit1
-0095CD	Voltage detonation circuit1 n.i.O.
-0095CE	Detonation capacity detonation circuit1 n.i.O.
-0095CF	Coding/Configuration detonation circuit1 dissonant
-0095D0	Interruption Discharge circuit detonation circuit1
-0095D1	Short cut or Interruption H/L-Side-Switch detonation circuit2
-0095D2	Short cut detonation circuit2 to Ground
-0095D3	Short cut detonation circuit2 to Plus
-0095D4	Resistor detonation pill detonation circuit2 to few
-0095D5	Resistor detonation pill detonation circuit2 to big
+0095CC	Interruption firing circuit1
+0095CD	Voltage detonation circuit1 not OK
+0095CE	Detonation capacity detonation circuit1 not OK
+0095CF	Coding/Configuration firing circuit1 inconsistent
+0095D0	Interruption Discharge circuit firing circuit1
+0095D1	Short circuit or Interruption H/L-Side-Switch detonation circuit2
+0095D2	Short circuit detonation circuit2 to Ground
+0095D3	Short circuit detonation circuit2 to Plus
+0095D4	Resistor detonation pill detonation circuit2 too low
+0095D5	Resistor detonation pill detonation circuit2 too large
 0095D6	Resistor detonation pill detonation circuit2 not measured
-0095D7	Interruption detonation circuit2
-0095D8	Voltage detonation circuit2 n.i.O.
-0095D9	Detonation capacity detonation circuit2 n.i.O.
-0095DA	Coding/Configuration detonation circuit2 dissonant
-0095DB	Interruption Discharge circuit detonation circuit2
-0095DC	Short cut or Interruption H/L-Side-Switch detonation circuit3
-0095DD	Short cut detonation circuit3 to Ground
-0095DE	Short cut detonation circuit3 to Plus
-0095DF	Resistor detonation pill detonation circuit3 to few
-0095E0	Resistor detonation pill detonation circuit3 to big
+0095D7	Interruption firing circuit2
+0095D8	Voltage detonation circuit2 not OK
+0095D9	Detonation capacity detonation circuit2 not OK
+0095DA	Coding/Configuration firing circuit2 inconsistent
+0095DB	Interruption Discharge circuit firing circuit2
+0095DC	Short circuit or Interruption H/L-Side-Switch detonation circuit3
+0095DD	Short circuit detonation circuit3 to Ground
+0095DE	Short circuit detonation circuit3 to Plus
+0095DF	Resistor detonation pill detonation circuit3 too low
+0095E0	Resistor detonation pill detonation circuit3 too large
 0095E1	Resistor detonation pill detonation circuit3 not measured
-0095E2	Interruption detonation circuit3
-0095E3	Voltage detonation circuit3 n.i.O.
-0095E4	Detonation capacity detonation circuit3 n.i.O.
-0095E5	Coding/Configuration detonation circuit3 dissonant
-0095E6	Interruption Discharge circuit detonation circuit3
-0095E7	Short cut or Interruption H/L-Side-Switch detonation circuit4
-0095E8	Short cut detonation circuit4 to Ground
-0095E9	Short cut detonation circuit4 to Plus
-0095EA	Resistor detonation pill detonation circuit4 to few
-0095EB	Resistor detonation pill detonation circuit4 to big
+0095E2	Interruption firing circuit3
+0095E3	Voltage detonation circuit3 not OK
+0095E4	Detonation capacity detonation circuit3 not OK
+0095E5	Coding/Configuration firing circuit3 inconsistent
+0095E6	Interruption Discharge circuit firing circuit3
+0095E7	Short circuit or Interruption H/L-Side-Switch detonation circuit4
+0095E8	Short circuit detonation circuit4 to Ground
+0095E9	Short circuit detonation circuit4 to Plus
+0095EA	Resistor detonation pill detonation circuit4 too low
+0095EB	Resistor detonation pill detonation circuit4 too large
 0095EC	Resistor detonation pill detonation circuit4 not measured
-0095ED	Interruption detonation circuit4
-0095EE	Voltage detonation circuit4 n.i.O.
-0095EF	Detonation capacity detonation circuit4 n.i.O.
-0095F0	Coding/Configuration detonation circuit4 dissonant
-0095F1	Interruption Discharge circuit detonation circuit4
+0095ED	Interruption firing circuit4
+0095EE	Voltage detonation circuit4 not OK
+0095EF	Detonation capacity detonation circuit4 not OK
+0095F0	Coding/Configuration firing circuit4 inconsistent
+0095F1	Interruption Discharge circuit firing circuit4
 0095F2	Error in alarm path
-0095F3	Error Acceleration sensor:Offset to big (x-direction)
-0095F4	Error Acceleration sensor:Self check value to big (x-direction)
-0095F5	Error Acceleration sensor:Self check value to few (x-direction)
-0095F6	Error Acceleration sensor:Offset to big (y-direction)
-0095F7	Error Acceleration sensor:Self check value to big (y-direction)
-0095F8	Error Acceleration sensor:Self check value to few (y-direction)
+0095F3	Error Acceleration sensor:Offset too big (x-direction)
+0095F4	Error Acceleration sensor:Self check value too big (x-direction)
+0095F5	Error Acceleration sensor:Self check value too low (x-direction)
+0095F6	Error Acceleration sensor:Offset too big (y-direction)
+0095F7	Error Acceleration sensor:Self check value too big (y-direction)
+0095F8	Error Acceleration sensor:Self check value too low (y-direction)
 0095F9	Status error Acceleration sensor (y-direction)
 0095FA	Algorithm parameter inconsistent
 0095FB	EAM-parameter inconsistent
 0095FC	Detonation activated
 0095FD	COP-Watchdog faulty
-009609	Short cut or Interruption Low side switch detonation circuit1
-00960A	Short cut or Interruption High side switch detonation circuit1
-00960B	Short cut or Interruption Low side switch detonation circuit2
-00960C	Short cut or Interruption High side switch detonation circuit2
-00960D	Short cut or Interruption Low side switch detonation circuit3
-00960E	Short cut or Interruption High side switch detonation circuit3
-00960F	Short cut or Interruption Low side switch detonation circuit4
-009610	Short cut or Interruption High side switch detonation circuit4
-009611	Communication with detonation-IC disturbed
+009609	Short circuit or Interruption Low side switch detonation circuit1
+00960A	Short circuit or Interruption High side switch detonation circuit1
+00960B	Short circuit or Interruption Low side switch detonation circuit2
+00960C	Short circuit or Interruption High side switch detonation circuit2
+00960D	Short circuit or Interruption Low side switch detonation circuit3
+00960E	Short circuit or Interruption High side switch detonation circuit3
+00960F	Short circuit or Interruption Low side switch detonation circuit4
+009610	Short circuit or Interruption High side switch detonation circuit4
+009611	Communication with ignition-IC disturbed
 009612	Voltage control ASE lower limiting value below target
 009613	Voltage control ASE upper limiting value exceeded
 009614	Energy saving mode active

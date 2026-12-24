@@ -22,55 +22,55 @@
 00963D	Time out ID 21H (SSBF)
 00963E	Time out ID 22H (SSH)
 00963F	Time out ID 71H (SIM)
-009640	Coding data Checksummen error
+009640	Coding data checksum error
 009641	Stack overflow
-009642	Pre-Drive-Check_3 : to few telegrams
+009642	Pre-Drive-Check_3 : too few telegrams
 009643	Pre-Drive-Check_3 : Data error in telegrams
 009644	Pre-Drive-Check_3 : Transfer error
-009645	unplausible crash severity
-009646	Short cut or Interruption H/L-Side-Switch detonation circuit1
-009647	Short cut detonation circuit1 to Ground
-009648	Short cut detonation circuit1 to Plus
-009649	Resistor detonation pill detonation circuit1 to few
-00964A	Resistor detonation pill detonation circuit1 to big
+009645	implausible crash severity
+009646	Short circuit or Interruption H/L-Side-Switch detonation circuit1
+009647	Short circuit detonation circuit1 to Ground
+009648	Short circuit detonation circuit1 to Plus
+009649	Resistor detonation pill detonation circuit1 too low
+00964A	Resistor detonation pill detonation circuit1 too large
 00964B	Resistor detonation pill detonation circuit1 not measured
-00964C	Interruption detonation circuit1
-00964D	Voltage detonation circuit1 n.i.O.
-00964E	Detonation capacity detonation circuit1 n.i.O.
-00964F	Coding/Configuration detonation circuit1 dissonant
-009650	Interruption Discharge circuit detonation circuit1
-009651	Short cut or Interruption H/L-Side-Switch detonation circuit2
-009652	Short cut detonation circuit2 to Ground
-009653	Short cut detonation circuit2 to Plus
-009654	Resistor detonation pill detonation circuit2 to few
-009655	Resistor detonation pill detonation circuit2 to big
+00964C	Interruption firing circuit1
+00964D	Voltage detonation circuit1 not OK
+00964E	Detonation capacity detonation circuit1 not OK
+00964F	Coding/Configuration firing circuit1 inconsistent
+009650	Interruption Discharge circuit firing circuit1
+009651	Short circuit or Interruption H/L-Side-Switch detonation circuit2
+009652	Short circuit detonation circuit2 to Ground
+009653	Short circuit detonation circuit2 to Plus
+009654	Resistor detonation pill detonation circuit2 too low
+009655	Resistor detonation pill detonation circuit2 too large
 009656	Resistor detonation pill detonation circuit2 not measured
-009657	Interruption detonation circuit2
-009658	Voltage detonation circuit2 n.i.O.
-009659	Detonation capacity detonation circuit2 n.i.O.
-00965A	Coding/Configuration detonation circuit2 dissonant
-00965B	Interruption Discharge circuit detonation circuit2
+009657	Interruption firing circuit2
+009658	Voltage detonation circuit2 not OK
+009659	Detonation capacity detonation circuit2 not OK
+00965A	Coding/Configuration firing circuit2 inconsistent
+00965B	Interruption Discharge circuit firing circuit2
 00965D	Error in alarm path
 00965E	Algorithm-parameter inconsistent
 00965F	EAM-parameter inconsistent
 009660	Detonation activated
 009661	pressure sensor parity error
 009662	pressure sensor SRDY-clock error
-009663	pressure sensor Data area Inital oscillatin error
+009663	pressure sensor data area initial oscillation error
 009664	pressure sensor EEPROM inconsistent
 009665	pressure sensor self check Time out
 009666	pressure sensor filter error
 009667	COP-Watchdog faulty
-009672	pressure sensor Data area unplausibel
-009673	pressure sensor pressure delta unplausibel
+009672	pressure sensor Data area implausible
+009673	pressure sensor pressure delta implausible
 009674	pressure sensor Error at check 1
 009675	pressure sensor Error at array-check
 009676	pressure sensor Error SIORX overrun
-009677	Short cut or Interruption Low side switch detonation circuit1
-009678	Short cut or Interruption High side switch detonation circuit1
-009679	Short cut or Interruption Low side switch detonation circuit2
-00967A	Short cut or Interruption High side switch detonation circuit2
-00967B	Communication with detonation-IC disturbed
+009677	Short circuit or Interruption Low side switch detonation circuit1
+009678	Short circuit or Interruption High side switch detonation circuit1
+009679	Short circuit or Interruption Low side switch detonation circuit2
+00967A	Short circuit or Interruption High side switch detonation circuit2
+00967B	Communication with ignition-IC disturbed
 00967C	Voltage control ASE lower limiting value below target
 00967D	Voltage control ASE upper limiting value exceeded
 00967E	Energy saving mode active

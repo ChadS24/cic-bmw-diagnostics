@@ -23,31 +23,31 @@
 00963E	Time out ID 22H
 00963F	Time out ID 71H
 009640	Coding data Checksum error
-009642	Pre-Drive-Check_3 : to little telegram
+009642	Pre-Drive-Check_3 : too few telegrams
 009643	Pre-Drive-Check_3 : data error at telegram
 009644	Pre-Drive-Check_3 : communication error
-009645	unplausible crash severity
-009646	short or (wiring) break H/L-Side-Switch detonation circuit1
-009647	short detonation circuit1 after Ground
-009648	short detonation circuit1 after Plus
-009649	resistor detonation pill detonation circuit1 to small
-00964A	resistor detonation pill detonation circuit1 to big
-00964B	resistor detonation pill detonation circuit1 not measured
+009645	implausible crash severity
+009646	short or (wiring) break H/L-Side-Switch firing circuit1
+009647	short firing circuit1 to Ground
+009648	short firing circuit1 to B+
+009649	resistance squib firing circuit1 too small
+00964A	resistance squib firing circuit1 too big
+00964B	resistance squib firing circuit1 not measured
 00964C	(wiring) break detonation circuit1
-00964D	Voltage detonation circuit1 n.i.O.
-00964E	ignition capacitor detonation circuit1 n.i.O.
-00964F	Coding/Configuration detonation circuit1 dissonant
+00964D	Voltage detonation circuit1 not OK
+00964E	ignition capacitor detonation circuit1 not OK
+00964F	Coding/Configuration firing circuit1 inconsistent
 009650	(wiring) break Discharge circuit detonation circuit1
-009651	short or (wiring) break H/L-Side-Switch detonation circuit2
-009652	short detonation circuit2 after Ground
-009653	short detonation circuit2 after Plus
-009654	resistor detonation pill detonation circuit2 to small
-009655	resistor detonation pill detonation circuit2 to big
-009656	resistor detonation pill detonation circuit2 not measured
+009651	short or (wiring) break H/L-Side-Switch firing circuit2
+009652	short firing circuit2 to Ground
+009653	short firing circuit2 to B+
+009654	resistance squib firing circuit2 too small
+009655	resistance squib firing circuit2 too big
+009656	resistance squib firing circuit2 not measured
 009657	(wiring) break detonation circuit2
-009658	Voltage detonation circuit2 n.i.O.
-009659	ignition capacitor detonation circuit2 n.i.O.
-00965A	Coding/Configuration detonation circuit2 dissonant
+009658	Voltage detonation circuit2 not OK
+009659	ignition capacitor detonation circuit2 not OK
+00965A	Coding/Configuration firing circuit2 inconsistent
 00965B	(wiring) break Discharge circuit detonation circuit2
 00965C	reserved 3
 00965D	Error at alarm path
@@ -56,7 +56,7 @@
 009660	Detonation activated
 009661	pressure sensor parity error
 009662	pressure sensor SRDY-clock error
-009663	pressure sensor Data area Inital oscillating error
+009663	pressure sensor data area initial oscillation error
 009664	pressure sensor EEPROM inconsistent
 009665	pressure sensor self check Time out
 009666	pressure sensor filter error
@@ -67,14 +67,14 @@
 009675	pressure sensor Error at array-check
 009676	pressure sensor Error SIORX overrun
 009677	Energy saving mode active
-009678	communication with Detonation-IC disturbed
+009678	communication with firing IC disturbed
 009679	short or (wiring) break low-side-contactor detonation circuit1
 00967A	short or (wiring) break high-side-contactor detonation circuit1
 00967B	short or (wiring) break low-side-contactor detonation circuit2
 00967C	short or (wiring) break high-side-contactor detonation circuit2
 00967D	Voltage supervision ASE lower Limit value fall below
 00967E	Voltage supervision ASE upper Limit value exceed
-00967F	Clamp 30 missing
+00967F	Terminal 30 missing
 009B48	ambient light defect
 009B49	mirror position poti sensor 1 defect
 009B4A	mirror position poti sensor 2 defect
@@ -86,13 +86,13 @@
 009B52	power window Hall Sensor defect
 009B53	power window Relay defect
 009B54	power window EEPROM Checksum error
-009B55	exterior mirror engine 1 defect
-009B56	exterior mirror engine 2 defect
-009B57	exterior mirror Flap-engine defect
+009B55	exterior mirror motor 1 defect
+009B56	exterior mirror motor 2 defect
+009B57	exterior mirror Flap-motor defect
 009B58	exterior mirror Error Common-cable
 009B59	switch-block Defect
-009B5A	Software at check-Modus
-009B5B	central locking lock-engine Defect
-009B5C	central locking save-engine Defect
+009B5A	Software in check mode
+009B5B	central locking lock-motor Defect
+009B5C	central locking deadlock-motor Defect
 009B5D	central locking Common-cable Defect
 009B5E	entry illumination Defect

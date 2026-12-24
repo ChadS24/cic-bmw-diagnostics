@@ -1,66 +1,66 @@
 P	3	4	5	7
-U	81	1	0	6.30159	1	0	mg/Hub	Luftmasse pro Zylinder
-U	85	1	0	0.787712	1	0	%	Tastverhaltnis Zuheizer
-U	87	1	0	0.787398	1	0	%	Linearisierter APP1
-U	88	1	0	0.787398	1	0	%	Linearisierter APP2
-U	8B	1	0	9.8461	1	0	mbar	Umgebungsdruck
-U	8C	1	0	21.6545	1	0	mV	Spannung Umgebungsdrucksensor
-U	8F	1	0	0.787712	1	0	%	Tastverhaltnis Ladedrucksteller
-U	91	1	0	9.8461	1	0	mbar	Ladedruck Istwert
-U	92	1	0	21.6545	1	0	mV	Spannung Ladedruckfuhler
-U	93	1	0	162.926	1	0	mV	Batteriespannung
-U	95	1	0	1.00392	1	-50.2686	C	Kuhlmitteltemperatur
-U	96	1	0	21.6545	1	0	mV	Spannung Kuhlmitteltemperatursensor
-U	98	1	0	1	1	0	-	Abluftklappenansteuerung
-U	99	1	0	0.787712	1	0	%	Tastverhaltnis Abgasruckfuhrsteller
-U	9B	1	0	1	1	0	-	Regenerationsanforderung fur Abgasnachbehandlung
-U	9D	1	0	1	1	0	-	Status Synchronisation
-U	9E	1	0	27.5824	1	0	1/min	Motordrehzahl
-U	9F	1	0	29.2569	1	-2486.83	Nm	aktuelles ruckgerechnetes inneres Motormoment
-U	A0	1	0	1.00392	1	-50.2686	C	Kraftstofftemperatur
-U	A1	1	0	21.6545	1	0	mV	Spannung Kraftstofftemperaturfuhler
-U	A2	1	0	0.787712	1	0	%	Tastverhaltnis Elektrolufter
-U	A4	1	0	49.95	1	0	1/min	Ist-Drehzahl EKP
-U	A6	1	0	1	1	0	-	Zustand der Gluhanzeige
-U	A9	1	0	1	1	0	-	Herkunft des letzten Reset
-U	AA	1	0	1	1	0	-	Steuergeratinterne Recovery-Adresse (low word, low byte)
-U	AB	1	0	1	1	0	-	Steuergeratinterne Recovery-Adresse (low word, high byte)
-U	AC	1	0	1	1	0	-	Steuergeratinterne Recovery-Adresse (high word, low byte)
-U	AD	1	0	1.00392	1	-50.2686	C	Ansauglufttemperatur
-U	AE	1	0	1.00392	1	-50.2686	C	Ladelufttemperatur
-U	B0	1	0	21.6545	1	0	mV	Spannung Ladelufttemperatursensor
-U	B2	1	0	0.064004	1	6	V	Batteriespannung im IBSCD
-U	B3	1	0	0.833311	1	-50.4999	Grad C	Batterietemperatur
-U	B4	1	0	3.92426	1	-200	A	aktueller Batteriestrom
-U	B6	1	0	0.39384	1	0	mg/Hub	Einspritzmenge
-U	B8	1	0	29.2569	1	-2486.83	Nm	Leerlaufreglermoment
-U	B9	1	0	0.787712	1	0	%	Ausgabewert von PWM-EST nach Batteriespannungskorrektur
-U	BD	1	0	0.002341	1	-0.299625	-	Adaptierte Sauerstoffkonzentration die an externe Module ubertragen wird
-U	BE	1	0	0.787712	1	0	%	Tastverhaltnis Mengenregelventil
-U	BF	1	0	1	1	0	-	Ausgangssignal Oldruckschalter
-U	C2	1	0	3.33011	1	-50.0223	C	Abgastemperatur vor Oxidationskatalysator
-U	C4	1	0	21.6545	1	0	mV	Spannung Abgastemperatursensor vor Oxidationskatalysator
-U	C7	1	0	0.787712	1	0	%	Tastverhaltnis Raildruckregelventil
-U	C8	1	0	9.8461	1	0	mbar	Abgasgegendruck vor Partikelfilter
-U	C9	1	0	9.8461	1	0	mbar	Druck vor Partikelfilter (korrigiert)
-U	CA	1	0	3.33011	1	-50.0223	C	Abgastemperatur vor Partikelfilter
-U	CB	1	0	1	1	0	-	Zustand - Plausibilisierung
-U	CC	1	0	21.6545	1	0	mV	Spannung Abgasgegendrucksensor
-U	CE	1	0	21.6545	1	0	mV	Spannung Abgastemperatursensor vor Partikelfilter
-U	D0	1	0	8.35911	1	0	m^3/h	Abgasvolumenstrom im Partikelfilter
-U	D3	1	0	0.999001	1	0	g	Aschenmasse im Partikelfilter
-U	D4	1	0	0.999001	1	0	g	Russmasse im Partikelfilter
-U	D5	1	0	0.999001	1	0	g	Simulierte Russmasse im Partikelfilter
-U	D8	1	0	9.8461	1	0	mbar	Differenzdruck uber Partikelfilter
-U	DE	1	0	0.999001	1	0	l/h	Vorfordermenge Sollwert
-U	DF	1	0	7.87712	1	0	bar	Raildruck Ist
-U	E0	1	0	21.6545	1	0	mV	Spannung Raildrucksensor
-U	E1	1	0	7.87712	1	0	bar	Raildruck Soll
-U	E2	1	0	0.787712	1	0	%	Tastverhaltnis Drosselklappe
-U	E4	1	0	0.787712	1	0	%	Tastverhaltnis Drallklappen
-U	E5	1	0	0.986972	1	0	km/h	Fahrzeuggeschwindigkeit
-U	F0	1	0	1.02407	1	-100	%	Faktor fur Batteriealterung
-U	F1	1	0	1.02407	1	-100	%	Batterieladezustand
+U	81	1	0	6.30159	1	0	mg/Hub	Air mass per cylinder
+U	85	1	0	0.787712	1	0	%	Duty cycle supplementary heater
+U	87	1	0	0.787398	1	0	%	Linearized APP1
+U	88	1	0	0.787398	1	0	%	Linearized APP2
+U	8B	1	0	9.8461	1	0	mbar	Ambient pressure
+U	8C	1	0	21.6545	1	0	mV	Voltage ambient pressure sensor
+U	8F	1	0	0.787712	1	0	%	Duty cycle boost pressure actuator
+U	91	1	0	9.8461	1	0	mbar	Boost pressure actual value
+U	92	1	0	21.6545	1	0	mV	Voltage boost pressure sensor
+U	93	1	0	162.926	1	0	mV	Battery voltage
+U	95	1	0	1.00392	1	-50.2686	C	Coolant temperature
+U	96	1	0	21.6545	1	0	mV	Voltage coolant temperature sensor
+U	98	1	0	1	1	0	-	Exhaust air flap activation
+U	99	1	0	0.787712	1	0	%	Duty cycle EGR actuator
+U	9B	1	0	1	1	0	-	Regeneration request for exhaust aftertreatment
+U	9D	1	0	1	1	0	-	Status synchronization
+U	9E	1	0	27.5824	1	0	1/min	Engine speed
+U	9F	1	0	29.2569	1	-2486.83	Nm	current back-calculated inner engine torque
+U	A0	1	0	1.00392	1	-50.2686	C	Fuel temperature
+U	A1	1	0	21.6545	1	0	mV	Voltage fuel temperature sensor
+U	A2	1	0	0.787712	1	0	%	Duty cycle electric fan
+U	A4	1	0	49.95	1	0	1/min	Actual speed EKP
+U	A6	1	0	1	1	0	-	State of glow indicator
+U	A9	1	0	1	1	0	-	Origin of last reset
+U	AA	1	0	1	1	0	-	Ctrl unit recovery addr. (low word, low byte)
+U	AB	1	0	1	1	0	-	Ctrl unit recovery addr. (low word, high byte)
+U	AC	1	0	1	1	0	-	Ctrl unit recovery addr. (high word, low byte)
+U	AD	1	0	1.00392	1	-50.2686	C	Intake air temperature
+U	AE	1	0	1.00392	1	-50.2686	C	Charge air temperature
+U	B0	1	0	21.6545	1	0	mV	Voltage charge air temperature sensor
+U	B2	1	0	0.064004	1	6	V	Battery voltage in IBSCD
+U	B3	1	0	0.833311	1	-50.4999	Grad C	Battery temperature
+U	B4	1	0	3.92426	1	-200	A	present battery current
+U	B6	1	0	0.39384	1	0	mg/Hub	Injection quantity
+U	B8	1	0	29.2569	1	-2486.83	Nm	Idle controller torque
+U	B9	1	0	0.787712	1	0	%	Output value PWM-EST after batt. voltage corr.
+U	BD	1	0	0.002341	1	-0.299625	-	Adapted O2 concentration sent to ext. modules
+U	BE	1	0	0.787712	1	0	%	Duty cycle quantity control valve
+U	BF	1	0	1	1	0	-	Output signal oil pressure switch
+U	C2	1	0	3.33011	1	-50.0223	C	Exhaust temperature before oxidation catalyst
+U	C4	1	0	21.6545	1	0	mV	Voltage exh. temp. sensor before oxidation cat.
+U	C7	1	0	0.787712	1	0	%	Duty cycle rail pressure control valve
+U	C8	1	0	9.8461	1	0	mbar	Exhaust back pressure before particulate filter
+U	C9	1	0	9.8461	1	0	mbar	Pressure before particulate filter (corrected)
+U	CA	1	0	3.33011	1	-50.0223	C	Exhaust temperature before particulate filter
+U	CB	1	0	1	1	0	-	State - plausibility check
+U	CC	1	0	21.6545	1	0	mV	Voltage exhaust back pressure sensor
+U	CE	1	0	21.6545	1	0	mV	Voltage exhaust temp. sensor before DPF
+U	D0	1	0	8.35911	1	0	m^3/h	Exhaust volume flow in particulate filter
+U	D3	1	0	0.999001	1	0	g	Ash mass in particulate filter
+U	D4	1	0	0.999001	1	0	g	Soot mass in particulate filter
+U	D5	1	0	0.999001	1	0	g	Simulated soot mass in particulate filter
+U	D8	1	0	9.8461	1	0	mbar	Differential pressure across particulate filter
+U	DE	1	0	0.999001	1	0	l/h	Pre-supply quantity setpoint
+U	DF	1	0	7.87712	1	0	bar	Rail pressure actual
+U	E0	1	0	21.6545	1	0	mV	Voltage rail pressure sensor
+U	E1	1	0	7.87712	1	0	bar	Rail pressure setpoint
+U	E2	1	0	0.787712	1	0	%	Duty cycle throttle valve
+U	E4	1	0	0.787712	1	0	%	Duty cycle swirl flaps
+U	E5	1	0	0.986972	1	0	km/h	Vehicle speed
+U	F0	1	0	1.02407	1	-100	%	Factor for battery aging
+U	F1	1	0	1.02407	1	-100	%	Battery state of charge
 M	003E90	9E,95,DF,B6,81,91,87,93,E5,9D
 M	003E91	9E,95,DF,B6,81,91,87,93,E5,9D
 M	003EB0	9E,95,DF,B6,81,91,87,93,E5,8B

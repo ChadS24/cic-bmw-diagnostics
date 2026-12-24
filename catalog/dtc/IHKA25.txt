@@ -1,127 +1,127 @@
-027800	Energiesparmode aktiv
-02FF78	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
-801180	Motor Entfrostung: Intitialisierungsfehler
-801181	Motor Entfrostung: interner Motorfehler
-801182	Motor Entfrostung: Blockierung
-801183	Motor Beluftung: Intitialisierungsfehler
-801184	Motor Beluftung: interner Motorfehler
-801185	Motor Beluftung: Blockierung
+027800	Energy saving mode active
+02FF78	Dummy fault memory entry in component error area for test purposes only
+801180	Motor defrosting: initialization error
+801181	Motor defrosting: internal motor error
+801182	Motor defrosting: blockage
+801183	Motor ventilation: initialization error
+801184	Motor ventilation: internal motor error
+801185	Motor ventilation: blockage
 80118A	Reserve
-80118B	Kompressor: Abschaltung wegen Uberdruck im Kaltemittelkreislauf
-80118C	Kompressor: Abschaltung wegen Unterdruck im Kaltemittelkreislauf
-80118D	Kompressor: Abschaltung wegen fehlender DME-Freigabe
-80118F	Motor Fussraum: Intitialisierungsfehler
-801190	Motor Fussraum: interner Motorfehler
-801191	Motor Fussraum: Blockierung
-80119B	Motor Schichtung vorn: Intitialisierungsfehler
-80119C	Motor Schichtung vorn: interner Motorfehler
-80119D	Motor Schichtung vorn: Blockierung
-8011A0	Powermanagement: Reduzierung Geblaseleistung
-8011A1	Powermanagement: Reduzierung oder Abschaltung der heizbaren Heckscheibe
-8011A7	Motor Frischluft/Staudruck: Intitialisierungsfehler
-8011A8	Motor Frischluft/Staudruck: interner Motorfehler
-8011A9	Motor Frischluft/Staudruck: Blockierung
-8011AD	Fuhler Innentemperatur: Kurzschluss nach Plus oder Unterbrechung
-8011AE	Fuhler Innentemperatur: Kurzschluss nach Minus
-8011AF	Verdampfertemperaturfuhler: Kurzschluss nach Plus oder Unterbrechung
-8011B0	Verdampfertemperaturfuhler: Kurzschluss nach Minus
-8011B5	Fuhler Beluftung: Kurzschluss nach Plus oder Unterbrechung
-8011B6	Fuhler Beluftung: Kurzschluss nach Minus
-8011B9	Schichtungspotentiometer: Kurzschluss nach Plus oder Unterbrechung
-8011BA	Schichtungspotentiometer: Kurzschluss nach Minus
-8011C1	FBM-Taste 1: Taste klemmt oder langer als x Sekunden betatigt
-8011C2	FBM-Taste 2: Taste klemmt oder langer als x Sekunden betatigt
-8011C3	FBM-Taste 3: Taste klemmt oder langer als x Sekunden betatigt
-8011C4	FBM-Taste 4: Taste klemmt oder langer als x Sekunden betatigt
-8011C5	FBM-Taste 5: Taste klemmt oder langer als x Sekunden betatigt
-8011C6	FBM-Taste 6: Taste klemmt oder langer als x Sekunden betatigt
-8011C7	FBM-Taste 7: Taste klemmt oder langer als x Sekunden betatigt
-8011C8	FBM-Taste 8: Taste klemmt oder langer als x Sekunden betatigt
-8011C9	Eject-Taste: Taste klemmt oder langer als x Sekunden betatigt
-8011CA	MODE-Taste: Taste klemmt oder langer als x Sekunden betatigt
-8011CB	TP, AM/FM, TRF-Taste: Taste klemmt oder langer als x Sekunden betatigt
+80118B	Compressor: shutdown due to overpressure in refrigerant circuit
+80118C	Compressor: shutdown due to underpressure in refrigerant circuit
+80118D	Compressor: shutdown due to missing DME release
+80118F	Motor footwell: initialization error
+801190	Motor footwell: internal motor error
+801191	Motor footwell: blockage
+80119B	Motor stratification front: initialization error
+80119C	Motor stratification front: internal motor error
+80119D	Motor stratification front: blockage
+8011A0	Power management: blower output reduction
+8011A1	Power management: reduction or shutdown of heated rear window
+8011A7	Motor fresh air/ram pressure: initialization error
+8011A8	Motor fresh air/ram pressure: internal motor error
+8011A9	Motor fresh air/ram pressure: blockage
+8011AD	Interior temperature sensor: short circuit to B+ or open circuit
+8011AE	Interior temperature sensor: short circuit to ground
+8011AF	Evaporator temperature sensor: short circuit to B+ or open circuit
+8011B0	Evaporator temperature sensor: short circuit to ground
+8011B5	Ventilation sensor: short circuit to B+ or open circuit
+8011B6	Ventilation sensor: short circuit to ground
+8011B9	Stratification potentiometer: short circuit to B+ or open circuit
+8011BA	Stratification potentiometer: short circuit to ground
+8011C1	FBM button 1: button stuck or pressed longer than x seconds
+8011C2	FBM button 2: button stuck or pressed longer than x seconds
+8011C3	FBM button 3: button stuck or pressed longer than x seconds
+8011C4	FBM button 4: button stuck or pressed longer than x seconds
+8011C5	FBM button 5: button stuck or pressed longer than x seconds
+8011C6	FBM button 6: button stuck or pressed longer than x seconds
+8011C7	FBM button 7: button stuck or pressed longer than x seconds
+8011C8	FBM button 8: button stuck or pressed longer than x seconds
+8011C9	Eject button: button stuck or pressed for longer than x seconds
+8011CA	MODE button: button jammed or pressed for longer than x seconds
+8011CB	TP, AM/FM, TRF button: button stuck or pressed longer than x seconds
 8011CC	Reserve
 8011CD	Reserve
-8011CE	ON/OFF-Taste: Taste klemmt oder langer als x Sekunden betatigt
-8011CF	Audiobedienteil: Alle FBM-Tasten gedruckt
-8011D0	Standheizgerat, Gluhstift: Kurzschluss nach Plus oder Unterbrechung
-8011D1	Standheizgerat, Gluhstift: Kurzschluss nach Masse
-8011D2	Standheizgerat, Gluhstift: Referenzwiderstand nicht erreicht
-8011D3	Standheizgerat, Brennluftgeblase: Kurzschluss nach Plus oder Unterbrechung
-8011D4	Standheizgerat, Brennluftgeblase: Kurzschluss nach Masse
-8011D5	Standheizgerat, Brennluftgeblase: Blockierung
-8011D6	Standheizgerat, Brennluftgeblase: Schwergangigkeit
-8011D7	Standheizgerat, Wasserpumpe: Kurzschluss nach Plus oder Unterbrechung
-8011D8	Standheizgerat, Wasserpumpe: Kurzschluss nach Masse
-8011D9	Standheizgerat, Magnetventil: Kurzschluss nach Plus oder Unterbrechung
-8011DA	Standheizgerat, Magnetventil: Kurzschluss nach Masse
-8011DB	Standheizgerat, Dosierpumpe: Kurzschluss nach Plus oder Unterbrechung
-8011DC	Standheizgerat, Dosierpumpe: Kurzschluss nach Masse
-8011DD	Standheizgerat, Temperatursensor: Kurzschluss nach Plus oder Unterbrechung
-8011DE	Standheizgerat, Temperatursensor: Kurzschluss nach Masse
-8011DF	Standheizgerat: Uberspannung erkannt
-8011E0	Standheizgerat: Unterspannung erkannt
-8011E1	Standheizgerat: Heizgerat verriegelt wegen Uberhitzung
-8011E2	Standheizgerat: Heizgerat verriegelt
-8011E3	Standheizgerat: Steuergerat defekt (RAM,ROM,SW)
-8011E4	Standheizgerat: EOL Checksummenfehler
-8011E5	Standheizgerat, Uberhitzungssensor: Signal oberhalb Schwelle
-8011E6	Standheizgerat: Flammabbruch
-8011E7	Standheizgerat: Flammabbruch: wiederholter Abbruch im Heizzyklus
-8011E8	Standheizgerat: Flamme-Start-Kein Start: Keine Flamme im Normalbetrieb
-8011E9	Standheizgerat: Flamme-Start-Kein Start: Keine Flamme im Testbetrieb
-8011EA	Standheizgerat: Kraftstoffvorwarmung: Unterbrechung oder Kurzschluss nach Plus
-8011EB	Standheizgerat: Kraftstoffvorwarmung-Kurzschluss nach Masse
-8011EC	Standheizgerat: LIN-Kommunikation-Bit Error
-8011ED	Standheizgerat: LIN-Kommunikation-Baudratedetection fehlgeschlagen
-8011EE	Standheizgerat: LIN-Kommunikation-LIN-Time out (-> Notlauf:Abschaltung)
-8011EF	Standheizgerat: LIN-Kommunikation-Signal mit Ungultigkeitssignatur
-8011F0	Standheizgerat, Systemfehler: Uberschreitung der Heizzeitvorgabe
-8011F1	Standheizgerat, Systemfehler: Not-Aus wurde angefordert, qualmen moglich
-8011F2	Standheizgerat: Absperrventil: Unterbrechung oder Kurzschluss nach Plus
-8011F3	Standheizgerat, Absperrventil: Kurzschluss nach Masse
-8011F4	Standheizgerat: Systembedingte Abschaltung - Verbraucherabschaltung
-8011F5	Standheizgerat: Systembedingte Abschaltung - Tankreserve erreicht
-8011F6	PTC-Modul: Kurzschluss oder Unterbrechung im Heizstrang
-8011F8	PTC-Modul: Ubertemperatur
-8011F9	PTC-Modul: Reduzierung Heizleistung wegen Powermanagement
-8011FA	PTC-Modul: Unter- oder Uberspannung
-8011FE	Standheizgerat: Fremdlicht (Wendel defekt/unterbrochen) oder Gluhstift defekt
-8011FF	STandheizgerat: Leitungsbefullung nicht erfolgt
-80120A	Autoadressierung (LIN): Autoadressierung fehlgeschlagen
-80120C	Interner Steuergeratefehler
-80120D	Unterspannung erkannt
-80120E	Uberspannung erkannt
-801211	Codierung: Steuergerat ist nicht codiert
-801212	Codierung: Unplausible Daten wahrend Transaktion
-801213	Codierung: Signatur fur Daten ungultig
-801214	Codierung: Codierung passt nicht zum Fahrzeug
-801215	Codierung: Fehler bei Codierung aufgetreten
-801290	Sensorversorgungsspannung: Kurzschluss gegen Minus
-801291	12V Peripherie: Kurzschluss nach Minus
-8012A0	Mikroschalter Zentralantrieb: Unplausibler Zustand - dauerhaft geoffnet
-8012A1	Mikroschalter Zentralantrieb: Unplausibler Zustand - dauerhaft geschlossen
-8012A2	Mikroschalter Zentralantrieb: Unplausible Nockenerkennung
-8012B7	Fuhler Fussraum: Kurzschluss nach Plus oder Unterbrechung
-8012B8	Fuhler Fussraum: Kurzschluss nach Minus
-8012C1	Motor Mischluft links: Intitialisierungsfehler
-8012C2	Motor Mischluft links: interner Motorfehler
-8012C3	Motor Mischluft links: Blockierung
-8012C4	Motor Mischluft rechts: Intitialisierungsfehler
-8012C5	Motor Mischluft rechts: interner Motorfehler
-8012C6	Motor Mischluft rechts: Blockierung
-8012C7	Motor Zentralantrieb: Intitialisierungsfehler
-8012C8	Motor Zentralantrieb: interner Motorfehler
-8012C9	Motor Zentralantrieb: Blockierung
-8012CA	Motor Temperatur/Luftmenge hinten links und rechts: Intitialisierungsfehler
-8012CB	Motor Temperatur/Luftmenge hinten links und rechts: interner Motorfehler
-8012CC	Motor Temperatur/Luftmenge hinten links und rechts: Blockierung
-8012CD	Motor Mischluft: Intitialisierungsfehler
-8012CE	Motor Mischluft: interner Motorfehler
-8012CF	Motor Mischluft: Blockierung
-801300	Lautstarkeregler defekt
-801302	Audiobedienteil: interner Fehler
-801304	Audiobedienteil: Kommunikationsfehler
+8011CE	ON/OFF button: button jammed or pressed longer than x seconds
+8011CF	Audio control panel: all FBM buttons pressed
+8011D0	Auxiliary heater, glow plug: short circuit to B+ or interruption
+8011D1	Auxiliary heater, glow plug: short circuit to ground
+8011D2	Auxiliary heater, glow plug: reference resistance not reached
+8011D3	Auxiliary heater, combustion air blower: short circuit to B+ or interruption
+8011D4	Auxiliary heater, combustion air blower: short circuit to ground
+8011D5	Auxiliary heater, combustion air blower: blocked
+8011D6	Auxiliary heater, combustion air blower: stiff running
+8011D7	Auxiliary heater, water pump: short circuit to B+ or interruption
+8011D8	Auxiliary heater, water pump: short circuit to ground
+8011D9	Auxiliary heater, solenoid valve: short circuit to B+ or interruption
+8011DA	Auxiliary heater, solenoid valve: short circuit to ground
+8011DB	Auxiliary heater, metering pump: short circuit to B+ or interruption
+8011DC	Auxiliary heater, metering pump: short circuit to ground
+8011DD	Auxiliary heater, temperature sensor: short circuit to B+ or interruption
+8011DE	Auxiliary heater, temperature sensor: short circuit to ground
+8011DF	Auxiliary heater: overvoltage detected
+8011E0	Auxiliary heater: undervoltage detected
+8011E1	Auxiliary heater: heater locked due to overheating
+8011E2	Auxiliary heater: heater locked
+8011E3	Auxiliary heater: control unit defective (RAM,ROM,SW)
+8011E4	Auxiliary heater: EOL checksum error
+8011E5	Auxiliary heater, overheating sensor: signal above threshold
+8011E6	Auxiliary heater: flame-out
+8011E7	Auxiliary heater: flame-out: repeated flame-out in heating cycle
+8011E8	Auxiliary heater: flame start no start: no flame in normal mode
+8011E9	Auxiliary heater: flame start no start: no flame in test mode
+8011EA	Auxiliary heater: fuel preheating: interruption or short circuit to B+
+8011EB	Auxiliary heater: fuel preheating short circuit to ground
+8011EC	Auxiliary heater: LIN communication bit error
+8011ED	Auxiliary heater: LIN communication baud rate detection failed
+8011EE	Auxiliary heater: LIN communication LIN timeout (-> emergency mode: shutdown)
+8011EF	Auxiliary heater: LIN communication signal with invalidity signature
+8011F0	Auxiliary heater, system error: heating time specification exceeded
+8011F1	Auxiliary heater, system error: emergency off requested, smoke possible
+8011F2	Auxiliary heater: shut-off valve: interruption or short circuit to B+
+8011F3	Auxiliary heater, shut-off valve: short circuit to ground
+8011F4	Auxiliary heater: system-related shutdown - consumer shutdown
+8011F5	Auxiliary heater: system-related shutdown - tank reserve reached
+8011F6	PTC module: short circuit or open circuit in heating string
+8011F8	PTC module: overtemperature
+8011F9	PTC module: heating output reduction due to power management
+8011FA	PTC module: under- or overvoltage
+8011FE	Auxiliary heater: extraneous light (filament defective/interrupted) or glow plug defective
+8011FF	Auxiliary heater: line filling not performed
+80120A	Auto-addressing (LIN): auto-addressing failed
+80120C	Internal control unit error
+80120D	Undervoltage detected
+80120E	Overvoltage detected
+801211	Coding: control unit is not coded
+801212	Coding: implausible data during transaction
+801213	Coding: signature for data invalid
+801214	Coding: coding does not match the vehicle
+801215	Coding: error occurred during coding
+801290	Sensor supply voltage: short circuit to ground
+801291	12V peripherals: short circuit to ground
+8012A0	Microswitch central drive: implausible state - permanently open
+8012A1	Microswitch central drive: implausible state - permanently closed
+8012A2	Microswitch central drive: implausible cam detection
+8012B7	Footwell sensor: short circuit to B+ or open circuit
+8012B8	Footwell sensor: short circuit to ground
+8012C1	Motor blend air left: initialization error
+8012C2	Motor blend air left: internal motor error
+8012C3	Motor blend air left: blockage
+8012C4	Motor blend air right: initialization error
+8012C5	Motor blend air right: internal motor error
+8012C6	Motor blend air right: blockage
+8012C7	Motor central drive: initialization error
+8012C8	Motor central drive: internal motor error
+8012C9	Motor central drive: blockage
+8012CA	Motor temperature/air volume rear left and right: initialization error
+8012CB	Motor temperature/air volume rear left and right: internal motor error
+8012CC	Motor temperature/air volume rear left and right: blockage
+8012CD	Motor blend air: initialization error
+8012CE	Motor blend air: internal motor error
+8012CF	Motor blend air: blockage
+801300	Volume control defective
+801302	Audio control panel: internal error
+801304	Audio control panel: communication error
 801370	Reserve
 801371	Reserve
 801372	Reserve
@@ -131,94 +131,94 @@
 801376	Reserve
 801377	Reserve
 801378	Reserve
-E7040B	K-CAN Physikalischer Busfehler
+E7040B	K-CAN physical bus error
 E70414	K-CAN Control Module Bus OFF
-E70BFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fur Testzwecke
-E70C19	LIN-Bus: Motor Mischluft: antwortet nicht
-E70C1A	LIN-Bus: Motor Fondbeluftungsklappe: antwortet nicht
-E70C1B	LIN-Bus: Motor Zentralantrieb: antwortet nicht
-E70C1C	LIN-Bus: Motor Mischluft rechts: antwortet nicht
-E70C1D	LIN-Bus: Motor Mischluft links: antwortet nicht
-E70C1E	LIN-Bus: Motor Entfrostung: antwortet nicht
-E70C1F	LIN-Bus: Motor Beluftung: antwortet nicht
-E70C23	LIN-Bus: Motor Fussraum: antwortet nicht
-E70C27	LIN-Bus: Motor Schichtung: antwortet nicht
-E70C2B	LIN-Bus: Motor FrischluftStaudruck: antwortet nicht
-E70C2C	LIN-Bus: Audiobedienteil: antwortet nicht
-E70C2E	LIN-Bus: PTC-Modul: antwortet nicht
-E71400	Botschaft (0x2CA, Aussentemperatur): Ausfall
-E71401	Botschaft (0x202, Dimmung): Ausfall
-E71402	Botschaft (0x3F9, Daten Antriebsstrang 2): Ausfall
-E71403	Botschaft (0x330, KilometerstandReichweite): Ausfall
-E71404	Botschaft (0x12F, Klemmen): Ausfall
-E71405	Botschaft (0x393, LCD Helligkeit Regelung): Ausfall
-E71406	Botschaft (0x3B3, Powermanagement Verbrauchersteuerung): Ausfall
-E71407	Botschaft (0x3D3, Status Solarsensor): Ausfall
-E71408	Botschaft (0x22A, Status BFS): Ausfall
-E71409	Botschaft (0x2D2, Status Druck Kaltekreislauf): Ausfall
-E7140A	Botschaft (0x232, Status FAS): Ausfall
-E7140B	Botschaft (0x2D1, Status Beschlag Scheibe V): Ausfall
-E7140C	Botschaft (0x2F7, Einheiten): Ausfall
-E7140D	Botschaft (0x2D3, Status Schichtung Fond): Ausfall
-E7140E	Botschaft (0x2D0, Status Sensor AUC): Ausfall
-E7140F	Botschaft (0x380, Fahrgestellnummer): Ausfall
-E71410	Botschaft (0x2D6, Status Ventil Klimakompressor): Ausfall
-E71411	Botschaft (0x2CF, Status Zusatzwasserpumpe): Ausfall
-E71412	Signal (0x12F) ungultig empfangen: Status_Fahrzeug_Zustand
-E71413	Botschaft (0x0A5, Drehmoment Kurbelwelle): Ausfall
-E71414	Botschaft (0x1A1, Geschwindigkeit Fahrzeug): Ausfall
-E71415	Botschaft (0x3FB, Daten Antriebsstrang 1): Ausfall
-E71416	Botschaft (0x1B9, Warmemanagement Motorsteuerung): Ausfall
-E71417	Signal (0x2CA) ungultig empfangen: Temperatur_Aussen
-E71418	Signal (0x202) ungultig empfangen: Steuerung_Beleuchtung_Schalter
-E71419	Signal (0x3F9) ungultig empfangen: Status_Antrieb_Fahrzeug
-E7141A	Signal (0x3F9) ungultig empfangen: Temperatur_Motor_Antrieb
-E7141B	Signal (0x12F) ungultig empfangen: Status_Klemme
-E7141C	Signal (0x3D3) ungultig empfangen: Status_Solarsensor_BF
-E7141D	Signal (0x3D3) ungultig empfangen: Status_Solarsensor_FA
-E7141E	Signal (0x22A) ungultig empfangen: Status_Sitzheizung_BF
-E7141F	Botschaft (0x328, Relativzeit): Ausfall
-E71420	Signal (0x2D2) ungultig empfangen: Daten_Drucksensor_Kaltekreislauf
-E71421	Signal (0x232) ungultig empfangen: Status_Sitzheizung_FA
-E71422	Botschaft (0x3B5, Status Wasserventil): Ausfall
-E71423	Signal (0x2D1) ungultig empfangen: Daten_Beschlag_Scheibe_V
-E71424	Botschaft (0x1FE, Crash): Ausfall
-E71427	Signal (0x2D3) ungultig empfangen: Daten_Schichtung_Fond_Klima
-E71429	Signal (0x2D0) ungultig empfangen: Daten_Sensor_AUC
-E7142C	Signal (0x2D6) ungultig empfangen: Status_Klima_Kompressor_Kupplung
-E7142D	Signal (0x2CF) ungultig empfangen: Status_Zusatzwasserpumpe
-E71431	Signal (0x0A5) ungultig empfangen: Ist_Drehzahl_Motor_Kurbelwelle
-E71432	Signal (0x1A1) ungultig empfangen: Geschwindigkeit_Fahrzeug_Schwerpunkt
-E71433	Signal (0x393) ungultig empfangen: Ziel_LCD_Leuchtdichte
-E71434	Signal (0x393) ungultig empfangen: Dampfung_LCD_Leuchtdichte
-E71435	Signal (0x3B3) ungultig empfangen: Steuerung_Leistung_Verbraucher
-E71436	Signal (0x3B3) ungultig empfangen: Steuerung_Standverbraucher
-E71437	Signal (0x3B3) ungultig empfangen: Steuerung_Leistung_Sonderverbraucher
-E71438	Signal (0x1B9) ungultig empfangen: Begrenzung_Drehmoment_Kurbelwelle_Klimakompressor
-E71439	Botschaft (0x3A0, Fahrzeugzustand): Ausfall
-E71442	Signal (0x330) ungultig empfangen: Wegstrecke_Kilometer
-E71443	Signal (0x330) ungultig empfangen: Reichweite
-E71444	Signal (0x328) ungultig empfangen: Zeit_Sekunde_Zahler_Relativ
-E71445	Signal (0x328) ungultig empfangen: Zeit_Tag_Zahler_Absolut
-E71446	Signal (0x1FE) ungultig empfangen: Steuerung_Crash_Standheizung
-E71447	Signal (0x3FB) ungultig empfangen: Luftdruck_Motor_Antrieb
-E71448	Signal (0x3FB) ungultig empfangen: Status_Schubabschaltung_Antrieb
-E71449	Botschaft (0x23A, Status Funkschluessel): Ausfall
-E7144A	Signal (0x380) ungultig empfangen: Nummer_Fahrgestell
-E7144C	Botschaft (0x226, Regensensor-Wischergeschwindigkeit): Ausfall
-E7144D	Signal (0x226) ungultig empfangen: Intensitat_Regen
-E7144E	Signal (0x2F7) ungultig empfangen: Einheit_Temperatur
-E7144F	Botschaft (0x3BE, Nachlaufzeit Stromversorgung): Ausfall
-E71450	Botschaft (0x2FC, ZV und Klappenzustand): Ausfall
-E71451	Signal (0x3BE) ungultig empfangen: Nachlaufzeit_Stromversorgung
-E71452	Signal (0x2FC) ungultig empfangen: Status_Zentralverriegelung
+E70BFF	Dummy fault memory entry in network error area for test purposes only
+E70C19	LIN bus: mixed air motor: not responding
+E70C1A	LIN bus: rear ventilation flap motor: not responding
+E70C1B	LIN bus: central drive motor: not responding
+E70C1C	LIN bus: mixed air motor right: not responding
+E70C1D	LIN bus: mixed air motor left: not responding
+E70C1E	LIN bus: defrost motor: not responding
+E70C1F	LIN bus: ventilation motor: not responding
+E70C23	LIN bus: footwell motor: not responding
+E70C27	LIN bus: stratification motor: not responding
+E70C2B	LIN bus: fresh air/ram pressure motor: not responding
+E70C2C	LIN bus: audio control panel: not responding
+E70C2E	LIN bus: PTC module: not responding
+E71400	Message (0x2CA, outside temperature): failure
+E71401	Message (0x202, dimming): failure
+E71402	Message (0x3F9, data drivetrain 2): failure
+E71403	Message (0x330, mileage/range): failure
+E71404	Message (0x12F, terminals): failure
+E71405	Message (0x393, LCD brightness control): failure
+E71406	Message (0x3B3, power management consumer control): failure
+E71407	Message (0x3D3, status solar sensor): failure
+E71408	Message (0x22A, status BFS): failure
+E71409	Message (0x2D2, status pressure refrigerant circuit): failure
+E7140A	Message (0x232, status FAS): failure
+E7140B	Message (0x2D1, status windshield condensation front): failure
+E7140C	Message (0x2F7, units): failure
+E7140D	Message (0x2D3, status stratification rear): failure
+E7140E	Message (0x2D0, status sensor AUC): failure
+E7140F	Message (0x380, VIN): failure
+E71410	Message (0x2D6, status A/C compressor valve): failure
+E71411	Message (0x2CF, status auxiliary water pump): failure
+E71412	Signal (0x12F) received invalid: Status_Fahrzeug_Zustand
+E71413	Message (0x0A5, torque crankshaft): failure
+E71414	Message (0x1A1, vehicle speed): failure
+E71415	Message (0x3FB, data drivetrain 1): failure
+E71416	Message (0x1B9, heat management engine control): failure
+E71417	Signal (0x2CA) received invalid: Temperatur_Aussen
+E71418	Signal (0x202) received invalid: Steuerung_Beleuchtung_Schalter
+E71419	Signal (0x3F9) received invalid: Status_Antrieb_Fahrzeug
+E7141A	Signal (0x3F9) received invalid: Temperatur_Motor_Antrieb
+E7141B	Signal (0x12F) received invalid: Status_Klemme
+E7141C	Signal (0x3D3) received invalid: Status_Solarsensor_BF
+E7141D	Signal (0x3D3) received invalid: Status_Solarsensor_FA
+E7141E	Signal (0x22A) received invalid: Status_Sitzheizung_BF
+E7141F	Message (0x328, relative time): failure
+E71420	Signal (0x2D2) received invalid: Daten_Drucksensor_Kaltekreislauf
+E71421	Signal (0x232) received invalid: Status_Sitzheizung_FA
+E71422	Message (0x3B5, status water valve): failure
+E71423	Signal (0x2D1) received invalid: Daten_Beschlag_Scheibe_V
+E71424	Message (0x1FE, crash): failure
+E71427	Signal (0x2D3) received invalid: Daten_Schichtung_Fond_Klima
+E71429	Signal (0x2D0) received invalid: Daten_Sensor_AUC
+E7142C	Signal (0x2D6) received invalid: Status_Klima_Kompressor_Kupplung
+E7142D	Signal (0x2CF) received invalid: Status_Zusatzwasserpumpe
+E71431	Signal (0x0A5) received invalid: Ist_Drehzahl_Motor_Kurbelwelle
+E71432	Signal (0x1A1) received invalid: Geschwindigkeit_Fahrzeug_Schwerpunkt
+E71433	Signal (0x393) received invalid: Ziel_LCD_Leuchtdichte
+E71434	Signal (0x393) received invalid: Dampfung_LCD_Leuchtdichte
+E71435	Signal (0x3B3) received invalid: Steuerung_Leistung_Verbraucher
+E71436	Signal (0x3B3) received invalid: Steuerung_Standverbraucher
+E71437	Signal (0x3B3) received invalid: Steuerung_Leistung_Sonderverbraucher
+E71438	Signal (0x1B9) received invalid: Begrenzung_Drehmoment_Kurbelwelle_Klimakompressor
+E71439	Message (0x3A0, vehicle status): failure
+E71442	Signal (0x330) received invalid: Wegstrecke_Kilometer
+E71443	Signal (0x330) received invalid: range
+E71444	Signal (0x328) received invalid: Zeit_Sekunde_Zahler_Relativ
+E71445	Signal (0x328) received invalid: Zeit_Tag_Zahler_Absolut
+E71446	Signal (0x1FE) received invalid: Steuerung_Crash_Standheizung
+E71447	Signal (0x3FB) received invalid: Luftdruck_Motor_Antrieb
+E71448	Signal (0x3FB) received invalid: Status_Schubabschaltung_Antrieb
+E71449	Message (0x23A, status radio key): failure
+E7144A	Signal (0x380) received invalid: Nummer_Fahrgestell
+E7144C	Message (0x226, rain sensor wiper speed): failure
+E7144D	Signal (0x226) received invalid: Intensitat_Regen
+E7144E	Signal (0x2F7) received invalid: Einheit_Temperatur
+E7144F	Message (0x3BE, power supply after-run time): failure
+E71450	Message (0x2FC, ZV and flap status): failure
+E71451	Signal (0x3BE) received invalid: Nachlaufzeit_Stromversorgung
+E71452	Signal (0x2FC) received invalid: Status_Zentralverriegelung
 E71453	Reserve
-E71454	Signal (0x3A0) ungultig empfangen: Status_Sperre_Fehlerspeicher_FZM
-E71455	Botschaft (0x314, Status Fahrlicht): Ausfall
-E71456	Signal (0x314) ungultig empfangen: Status_Fahrlicht_Grund
-E71457	Botschaft (0x2A6, Bedienung Wischertaster): Ausfall
-E71458	Signal (0x2A6) ungultig empfangen: Bedienung_Wischertaster
-E71459	K-CAN Botschaft (SU_SW_DRDY_2, 0x3E6, FA): Timeout
-E71460	K-CAN Botschaft (SU_SW_DRDY_2, 0x3E6, FA): AVL_MOD_SW_DRDY_INTR invalid signal
-E71461	Signal (0x2D1) ungultig empfangen: Daten_Beschlag_Scheibe_V
-FFFFFF	unbekannter Fehlerort
+E71454	Signal (0x3A0) received invalid: Status_Sperre_Fehlerspeicher_FZM
+E71455	Message (0x314, status driving light): failure
+E71456	Signal (0x314) received invalid: Status_Fahrlicht_Grund
+E71457	Message (0x2A6, wiper button operation): failure
+E71458	Signal (0x2A6) received invalid: Bedienung_Wischertaster
+E71459	K-CAN message (SU_SW_DRDY_2, 0x3E6, FA): Timeout
+E71460	K-CAN message (SU_SW_DRDY_2, 0x3E6, FA): AVL_MOD_SW_DRDY_INTR invalid signal
+E71461	Signal (0x2D1) received invalid: Daten_Beschlag_Scheibe_V
+FFFFFF	unknown fault location

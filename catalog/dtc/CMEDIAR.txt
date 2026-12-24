@@ -1,32 +1,32 @@
-000236	Energiesparmode aktiv
-00A369	Flash Speicher Fehler
-00A36A	INIC PCode Fehler
-00A36B	DRM Chip Fehler
-00A36C	USB Chip Fehler
-00A36D	Ethernet Chip Fehler
-00A36E	FPGA Fehler
-00A36F	BlueCore Chip Fehler
-00A371	KISU: Deinstallation nach mehrfachem Reset
+000236	Energy saving mode active
+00A369	Flash memory error
+00A36A	INIC PCode error
+00A36B	DRM chip error
+00A36C	USB chip error
+00A36D	Ethernet chip error
+00A36E	FPGA error
+00A36F	BlueCore chip error
+00A371	KISU: uninstallation after multiple reset
 00A8EC	Hardware Reset
-00A8ED	Mikrofon 1: Kurzschluss nach Plus
-00A8EE	Mikrofon 1: Kurzschluss nach Masse
-00A8EF	Mikrofon 1: Unterbrechung
-00A8F3	Bluetooth-Antenne: Kurzschluss nach Plus
-00A8F4	Bluetooth-Antenne: Unterbrechung
-00A8F5	AUX-Verbindung rechts: Kurzschluss nach Plus
-00A8F6	AUX-Verbindung rechts: Kurzschluss nach Masse
-00A8F7	AUX-Verbindung links: Kurzschluss nach Plus
-00A8F8	AUX-Verbindung links: Kurzschluss nach Masse
-00A8F9	Software Reset: Uberwachungsschaltung hat Reset ausgelost
-00A8FA	Uberspannung
-00A8FB	ungultige Bluetoothadresse
-00A900	USB-Anschluss: Abschaltung wegen Uberlastung
-00A901	Snap-in-Adapter (USB-Anschluss): Abschaltung wegen Uberlastung
-00ACC8	KISU: Speicher oder Filesystem defekt
-00ACC9	KISU: Inkonsistenter System Status
-00ACD7	Unspezifierter Systemdefekt oder inkonsistenter Systemstatus
-00D68E	Obwohl Shutdown (Execute) geschickt wurde, ging das Licht nicht aus
-00D690	MOST: Ringbruch
-00D691	Lange und/oder haufige Unlocks
-00D692	Sender- Empfangerbaustein (FOT): Temperatur ubersteigt kritische Schwelle
-00FFFF	unbekannter Fehlerort
+00A8ED	Microphone 1: short circuit to B+
+00A8EE	Microphone 1: short circuit to ground
+00A8EF	Microphone 1: open circuit
+00A8F3	Bluetooth antenna: short circuit to B+
+00A8F4	Bluetooth antenna: open circuit
+00A8F5	AUX connection right: short circuit to B+
+00A8F6	AUX connection right: short circuit to ground
+00A8F7	AUX connection left: short circuit to B+
+00A8F8	AUX connection left: short circuit to ground
+00A8F9	Software reset: monitoring circuit has triggered reset
+00A8FA	Overvoltage
+00A8FB	invalid Bluetooth address
+00A900	USB port: shutdown due to overload
+00A901	Snap-in adapter (USB port): shutdown due to overload
+00ACC8	KISU: memory or file system defective
+00ACC9	KISU: inconsistent system status
+00ACD7	Unspecified system defect or inconsistent system status
+00D68E	Although shutdown (Execute) was sent, the light did not go out
+00D690	MOST: ring break
+00D691	Long and/or frequent unlocks
+00D692	Transmitter/receiver module (FOT): temperature exceeds critical threshold
+00FFFF	unknown fault location

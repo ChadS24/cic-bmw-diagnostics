@@ -1,191 +1,191 @@
-027800	Energiesparmode aktiv
-02FF78	Dummy-Fehlerspeichereintrag im Komponentenfehlerbereich nur fur Testzwecke
-801180	Motor Entfrostung oder Zentralantrieb: Intitialisierungsfehler
-801181	Motor Entfrostung oder Zentralantrieb: interner Motorfehler
-801182	Motor Entfrostung oder Zentralantrieb: Blockierung
-801186	Motor Mischluft oder Mischluft links: Initialisierungsfehler
-801187	Motor Mischluft oder Mischluft links: interner Motorfehler
-801188	Motor Mischluft oder Mischluft links: Blockierung
-801189	Motor Mischluft rechts: Intitialisierungsfehler
-80118A	Motor Mischluft rechts: interner Motorfehler
-80118B	Motor Mischluft rechts: Blockierung
-80118F	Motor Beluftung-Fussraum links: Intitialisierungsfehler
-801190	Motor Beluftung-Fussraum links: interner Motorfehler
-801191	Motor Beluftung-Fussraum links: Blockierung
-801192	Motor Beluftung-Fussraum rechts: Intitialisierungsfehler
-801193	Motor Beluftung-Fussraum rechts: interner Motorfehler
-801194	Motor Beluftung-Fussraum rechts: Blockierung
-80119B	Motor Schichtung vorn links: Intitialisierungsfehler
-80119C	Motor Schichtung vorn links: interner Motorfehler
-80119D	Motor Schichtung vorn links: Blockierung
-80119E	Motor Schichtung vorn rechts: Intitialisierungsfehler
-80119F	Motor Schichtung vorn rechts: interner Motorfehler
-8011A0	Motor Schichtung vorn rechts: Blockierung
-8011A1	Motor Temperatur-Luftmenge hinten: Intitialisierungsfehler
-8011A2	Motor Temperatur-Luftmenge hinten: interner Motorfehler
-8011A3	Motor Temperatur-Luftmenge hinten: Blockierung
-8011AA	Motor Umluft: Intitialisierungsfehler
-8011AB	Motor Umluft: interner Motorfehler
-8011AC	Motor Umluft: Blockierung
-8011AF	Verdampfertemperatursensor: Kurzschluss nach Plus oder Unterbrechung
-8011B0	Verdampfertemperatursensor: Kurzschluss nach Minus
-8011B1	Fussraumtemperatursensor oder Fussraumtemperatursensor links: Kurzschluss nach Plus oder Unterbrechung
-8011B2	Fussraumtemperatursensor oder Fussraumtemperatursensor links: Kurzschluss nach Minus
-8011B3	Fussraumtemperatursensor rechts: Kurzschluss nach Plus oder Unterbrechung
-8011B4	Fussraumtemperatursensor rechts: Kurzschluss nach Minus
-8011B5	Beluftungstemperatursensor oder Beluftungstemperatursensor links: Kurzschluss nach Plus oder Unterbrechung
-8011B6	Beluftungstemperatursensor oder Beluftungstemperatursensor links: Kurzschluss nach Minus
-8011B7	Beluftungstemperatursensor rechts: Kurzschluss nach Plus oder Unterbrechung
-8011B8	Beluftungstemperatursensor rechts: Kurzschluss nach Minus
-8011B9	Schichtungspotentiometer: Kurzschluss nach Plus oder Unterbrechung
-8011BA	Schichtungspotentiometer: Kurzschluss nach Minus
-8011C1	Externes FBM- und Audiobedienfeld: Tastenklemmer erkannt
-8011C4	Externes FBM- und Audiobedienfeld: Internen Elektronikfehler erkannt
-8011C6	Externes Klimabedienfeld: Tastenklemmer erkannt
-8011C9	Externes Klimabedienfeld: Innentemperatursensor defekt
-8011CA	Externes Klimabedienfeld: Internen Elektronikfehler erkannt
-8011CB	Externes Klimabedienfeld: Unter- oder Uberspannung erkannt
-8011F6	PTC-Modul: Kurzschluss oder Unterbrechung im Heizstrang
-8011F7	PTC-Modul: Kommunikationsfehler
-8011F8	PTC-Modul: Ubertemperatur
-8011F9	PTC-Modul: Reduzierung Heizleistung wegen Powermanagement
-8011FA	PTC-Modul: Unter- oder Uberspannung
-801204	Geblaseendstufe: Kurzschluss oder blockiert
-801205	Geblaseendstufe: Ubertemperaturbegrenzung aktiv
-801206	Geblaseendstufe: Unter- oder Uberspannung erkannt
-801207	Geblaseendstufe: Unterbrechung zum Motor
-801208	Geblaseendstufe: Strombegrenzung aktiv
-801209	Geblaseendstufe: Kommunkationsfehler
-80120A	Autoadressierung (LIN): Autoadressierung fehlgeschlagen
-80120D	Unterspannung erkannt
-80120E	Uberspannung erkannt
-80120F	Keine Kommunikation uber AC_LIN1 moglich
-801218	eKMV: Abschaltung wegen Uber- oder Unterspannung HV-Versorgung
-801219	eKMV: Ubertemperatur Inverter
-801222	Kompressor: Abschaltung wegen fehlender DME-Freigabe
-801223	Kompressor: Abschaltung wegen funktionsbedingter Randbedingungen
-801224	Kompressor: Abschaltung wegen Uberdruck im Kaltemittelkreislauf
-801225	Kompressor: Abschaltung wegen Unterdruck im Kaltemittelkreislauf
-801228	Powermanagement: Reduzierung Geblaseleistung
-80122D	Kulisse Zentralantrieb: Nockenerkennung unplausibel
-80122E	Mikroschalter Zentralantrieb: Schaltzustand unplausibel
-80122F	Falsche Audiobedienteilvariante verbaut
-801230	Codierung: Fehler bei Codierung aufgetreten
-801231	Codierung: Codierung passt nicht zum Fahrzeug
-801232	Codierung: Unplausible Daten wahrend Transaktion
-801233	Codierung: Steuergerat ist nicht codiert
-801234	Codierung: Signatur fur Daten ungultig
-801235	Mischverbau
-801236	Mikrofilter: Kurzschluss nach Plus oder Unterbrechung
-801237	Heckscheibenheizung: Reduzierung HHS leistung wegen Powermanagement
-80124D	eKMV: Abschaltung wegen Fehler im Kaltemittelabsperrventil Klima
-80124E	eKMV: Abschaltung wegen Fehler im Kaltemittelabsperrventil Hochvoltspeicher
-801251	eKMV: Abschaltung wegen Anlaufprobleme
-801252	eKMV: interner Komponentenfehler
-801253	eKMV: Leistungsreduzierung vom Klimabetrieb durch Powermanagement
-801254	eKMV: Leistungsreduzierung der Standklimatisierung durch Powermanagement
-E7040B	K-CAN Physikalischer Busfehler
+027800	Energy saving mode active
+02FF78	Dummy fault memory entry in component error area for test purposes only
+801180	Motor defrosting or central drive: initialization error
+801181	Motor defrosting or central drive: internal motor error
+801182	Motor defrosting or central drive: blockage
+801186	Motor blend air or blend air left: initialization error
+801187	Motor blend air or blend air left: internal motor error
+801188	Motor blend air or blend air left: blockage
+801189	Motor blend air right: initialization error
+80118A	Motor blend air right: internal motor error
+80118B	Motor blend air right: blockage
+80118F	Motor footwell ventilation left: initialization error
+801190	Motor footwell ventilation left: internal motor error
+801191	Motor footwell ventilation left: blockage
+801192	Motor footwell ventilation right: initialization error
+801193	Motor footwell ventilation right: internal motor error
+801194	Motor footwell ventilation right: blockage
+80119B	Motor stratification front left: initialization error
+80119C	Motor stratification front left: internal motor error
+80119D	Motor stratification front left: blockage
+80119E	Motor stratification front right: initialization error
+80119F	Motor stratification front right: internal motor error
+8011A0	Motor stratification front right: blockage
+8011A1	Motor temperature/air volume rear: initialization error
+8011A2	Motor temperature/air volume rear: internal motor error
+8011A3	Motor temperature/air volume rear: blockage
+8011AA	Motor recirculated air: initialization error
+8011AB	Motor recirculated air: internal motor error
+8011AC	Motor recirculated air: blockage
+8011AF	Evaporator temperature sensor: short circuit to B+ or open circuit
+8011B0	Evaporator temperature sensor: short circuit to ground
+8011B1	Footwell temperature sensor or footwell temperature sensor left: short circuit to B+ or open circuit
+8011B2	Footwell temperature sensor or footwell temperature sensor left: short circuit to ground
+8011B3	Footwell temperature sensor right: short circuit to B+ or open circuit
+8011B4	Footwell temperature sensor right: short circuit to ground
+8011B5	Ventilation temperature sensor or ventilation temperature sensor left: short circuit to B+ or open circuit
+8011B6	Ventilation temperature sensor or ventilation temperature sensor left: short circuit to ground
+8011B7	Ventilation temperature sensor right: short circuit to B+ or open circuit
+8011B8	Ventilation temperature sensor right: short circuit to ground
+8011B9	Stratification potentiometer: short circuit to B+ or open circuit
+8011BA	Stratification potentiometer: short circuit to ground
+8011C1	External FBM and audio control panel: stuck button detected
+8011C4	External FBM and audio control panel: internal electronics error detected
+8011C6	External climate control panel: stuck button detected
+8011C9	External climate control panel: interior temperature sensor defective
+8011CA	External climate control panel: internal electronics error detected
+8011CB	External climate control panel: undervoltage or overvoltage detected
+8011F6	PTC module: short circuit or open circuit in heating string
+8011F7	PTC module: communication error
+8011F8	PTC module: overtemperature
+8011F9	PTC module: heating output reduction due to power management
+8011FA	PTC module: under- or overvoltage
+801204	Blower output stage: short circuit or blocked
+801205	Blower output stage: overtemperature limitation active
+801206	Blower output stage: undervoltage or overvoltage detected
+801207	Blower output stage: interruption to motor
+801208	Blower output stage: current limitation active
+801209	Blower output stage: communication error
+80120A	Auto-addressing (LIN): auto-addressing failed
+80120D	Undervoltage detected
+80120E	Overvoltage detected
+80120F	No communication possible via AC_LIN1
+801218	eKMV: shutdown due to overvoltage or undervoltage HV supply
+801219	eKMV: overtemperature inverter
+801222	Compressor: shutdown due to missing DME release
+801223	Compressor: shutdown due to function-related boundary conditions
+801224	Compressor: shutdown due to overpressure in refrigerant circuit
+801225	Compressor: shutdown due to underpressure in refrigerant circuit
+801228	Power management: blower output reduction
+80122D	Gate central drive: cam detection implausible
+80122E	Microswitch central drive: switching state implausible
+80122F	Wrong audio control panel variant installed
+801230	Coding: error occurred during coding
+801231	Coding: coding does not match the vehicle
+801232	Coding: implausible data during transaction
+801233	Coding: control unit is not coded
+801234	Coding: signature for data invalid
+801235	Mixed installation
+801236	Microfilter: short circuit to B+ or open circuit
+801237	Rear window heating: reduction of HHS power due to power management
+80124D	eKMV: shutdown due to fault in refrigerant shut-off valve air conditioning
+80124E	eKMV: shutdown due to fault in refrigerant shut-off valve high-voltage battery
+801251	eKMV: shutdown due to start-up problems
+801252	eKMV: internal component error
+801253	eKMV: power reduction of air conditioning mode by power management
+801254	eKMV: power reduction of stationary air conditioning by power management
+E7040B	K-CAN physical bus error
 E70414	K-CAN Control Module Bus OFF
-E70BFF	Dummy-Fehlerspeichereintrag im Netzwerkfehlerbereich nur fuer Testzwecke
-E70C1E	AC-LIN: Motor Entfrostung oder Zentralantrieb antwortet nicht
-E70C20	AC-LIN: Motor Mischluft oder Mischluft links: antwortet nicht
-E70C21	AC-LIN: Motor Mischluft rechts antwortet nicht
-E70C23	AC-LIN: Motor Beluftung-Fussraum links antwortet nicht
-E70C24	AC-LIN: Motor Beluftung-Fussraum rechts antwortet nicht
-E70C27	AC-LIN: Motor Schichtung vorn links antwortet nicht
-E70C28	AC-LIN: Motor Schichtung vorn rechts antwortet nicht
-E70C29	AC-LIN: Motor Temperatur-Luftmenge hinten antwortet nicht
-E70C2B	AC-LIN: Motor Frischluft-Umluft-Staudruck antwortet nicht
-E70C2C	AC-LIN: Motor Umluft antwortet nicht
-E70C2D	AC-LIN: Geblaseendstufe antwortet nicht
-E70C30	AC-LIN: eKMV antwortet nicht
-E70C31	AC-LIN: PTC-Modul antwortet nicht
-E70C32	K-LIN: Klimabedienteil antwortet nicht
-E70C33	K-LIN: Audiobedienteil antwortet nicht
-E70C34	K-LIN: Audiobedienteil LIN Bus Kommunikation gestort (CRC, KOM-Error)
-E70C35	K-LIN: Klimabedienteill LIN Bus Kommunikation gestort (CRC, KOM-Error)
+E70BFF	Dummy fault memory entry in network error area for test purposes only
+E70C1E	AC-LIN: defrost motor or central drive not responding
+E70C20	AC-LIN: mixed air motor or mixed air left: not responding
+E70C21	AC-LIN: mixed air motor right not responding
+E70C23	AC-LIN: ventilation/footwell motor left not responding
+E70C24	AC-LIN: ventilation/footwell motor right not responding
+E70C27	AC-LIN: stratification motor front left not responding
+E70C28	AC-LIN: stratification motor front right not responding
+E70C29	AC-LIN: temperature/air volume motor rear not responding
+E70C2B	AC-LIN: fresh air/recirculation/ram pressure motor not responding
+E70C2C	AC-LIN: recirculation motor not responding
+E70C2D	AC-LIN: blower output stage not responding
+E70C30	AC-LIN: eKMV not responding
+E70C31	AC-LIN: PTC module not responding
+E70C32	K-LIN: air conditioning control panel not responding
+E70C33	K-LIN: audio control panel not responding
+E70C34	K-LIN: audio control panel LIN bus communication faulty (CRC, COM error)
+E70C35	K-LIN: air conditioning control panel LIN bus communication faulty (CRC, COM error)
 E70C36	AC-LIN power supply: short circuit to Ground
-E70C37	AC-LIN power supply: short circuit to Ubatt or open corcuit
-E70C38	eKMV: Abschaltung wegen LIN-Kommunikationsfehler
-E71401	K-CAN Botschaft (A_TEMP, 0x2CA, FA): TEMP_EX invalid signal
-E71402	K-CAN Botschaft (A_TEMP, 0x2CA, FA): TEMP_EX_UNFILT invalid signal
-E71403	K-CAN Botschaft (BEDIENUNG_KLIMA_SH, 0x1DA, FA): OP_HTCL_RMAC invalid signal
-E71404	K-CAN Botschaft (BEDIENUNG_KLIMA_SH, 0x2A2, FA): OP_IVNT invalid signal
-E71405	K-CAN Botschaft (BEDIENUNG_KLIMA_SH, 0x2A2, FA): OP_PFN_AMOD invalid signal
-E71406	K-CAN Botschaft (DT_PT_2 , 0x3F9, FA): Timeout
-E71407	K-CAN Botschaft (DT_PT_2 , 0x3F9, FA): ST_DRV_VEH invalid signal
-E71408	K-CAN Botschaft (DT_PT_2 , 0x3F9, FA): TEMP_ENG_DRV invalid signal
-E7140C	K-CAN Botschaft (DIMMUNG, 0x202, FA): Timeout
-E7140D	K-CAN Botschaft (DIMMUNG, 0x202, FA), CTR_ILUM_SW invalid signal
-E7140E	K-CAN Botschaft (TORQ_CRSH_1, 0xA5, FA): Timeout
-E71410	K-CAN Botschaft (TORQ_CRSH_1, 0xA5, FA): AVL_RPM_ENG_CRSH invalid value
-E71411	K-CAN Botschaft (EINHEITEN, 0x2F7, FA): Timeout
-E71412	K-CAN Botschaft (EINHEITEN, 0x2F7, FA): UN_TEMP invalid value
-E71414	K-CAN Botschaft (A_TEMP, 0x2CA, FA): Timeout
-E71415	K-CAN Botschaft (FAHRZEUGTYP, 0x388, FA): TYP_STE invalid value
-E71416	K-CAN Botschaft (FZZSTD, 0x3A0, FA): Timeout
-E71418	K-CAN Botschaft (FZZSTD, 0x3A0, FA): ST_ILK_ERRM_FZM invalid signal
-E71419	K-CAN Botschaft (V_VEH, 0x1A1, FA): Timeout
-E7141A	K-CAN Botschaft (V_VEH, 0x1A1, FA): V_VEH_COG invalid signal
-E7141E	K-CAN Botschaft (KLEMMEN, 0x12F, FA): Timeout
-E7141F	K-CAN Botschaft (KLEMMEN, 0x12F, FA): ST_KL invalid signal
-E71420	K-CAN Botschaft (KLEMMEN, 0x12F, FA): ALIV_COU_KL invalid signal
-E71421	K-CAN Botschaft (LCD_BRIG_CLCTR, 0x393, FA): Timeout
-E71422	K-CAN Botschaft (LCD_BRIG_CLCTR, 0x393, FA): DSTN_LCD_LUM invalid signal
-E71423	K-CAN Botschaft (LCD_BRIG_CLCTR, 0x393, FA): DMPNG_LCD_LUM invalid signal
-E7142B	K-CAN Botschaft (POWERMGMT_CTR_COS, 0x3B3, FA): Timeout
-E7142C	K-CAN Botschaft (POWERMGMT_CTR_COS, 0x3B3, FA): SLCTN_SPCOS invalid value
-E7142D	K-CAN Botschaft (POWERMGMT_CTR_COS, 0x3B3, FA): CTR_PWR_SPCOS invalid value
-E7142E	K-CAN Botschaft (POWERMGMT_CTR_COS, 0x3B3, FA): CTR_PWR_COS invalid value
-E7142F	K-CAN Botschaft (POWERMGMT_CTR_COS, 0x3B3, FA): CTR_PCOS invalid value
-E71430	K-CAN Botschaft (STAT_FOG_UP_FRONT, 0x2D1, FA): Timeout
-E71431	K-CAN Botschaft (STAT_FOG_UP_FRONT, 0x2D1, FA): DT_FOG_WDW_FT invalid value
-E71432	K-CAN Botschaft (STAT_FOG_UP_FRONT, 0x2D1, FA): DT_TEMP_WDW_FT invalid value
-E71433	K-CAN Botschaft (STAT_BFS, 0x22A, FA): Timeout
-E71434	K-CAN Botschaft (STAT_BFS, 0x22A, FA): ST_SHTR_PS invalid signal
-E71435	K-CAN Botschaft (ST_CABRF, 0x342, FA): Timeout
-E71436	K-CAN Botschaft (ST_CABRF, 0x342, FA): ST_PO_CABRF invalid signal
-E71437	K-CAN Botschaft (ST_CABRF, 0x342, FA): ST_PO_CABRF_RETRF invalid signal
-E71438	K-CAN Botschaft (STAT_DRUCK_KAELTE, 0x2D2, FA): Timeout
-E71439	K-CAN Botschaft (STAT_DRUCK_KAELTE, 0x2D2, FA): DT_PSEN_RFCI invalid signal
-E7143A	K-CAN Botschaft (STAT_FAS, 0x232, FA): Timeout
-E7143B	K-CAN Botschaft (STAT_FAS, 0x232, FA): ST_SHTR_DR invalid signal
-E7143C	K-CAN Botschaft (ST_HVSTO_1, 0x1FA, FA): Timeout
-E7143D	K-CAN Botschaft (ST_HVSTO_1, 0x1FA, FA): RQ_COOL_HVSTO invalid signal
-E7143E	K-CAN Botschaft (ST_HVSTO_1, 0x1FA, FA): ST_VA_COOL_HVSTO invalid signal
-E7143F	K-CAN Botschaft (ST_HVSTO_1, 0x1FA, FA): ST_CSOV_HVSTO invalid signal
-E71440	K-CAN Botschaft (ST_HVSTO_1, 0x1FA, FA): AVL_TEMP_HVSTO invalid signal
-E71441	K-CAN Botschaft (ST_HVSTO_1, 0x1FA, FA): AVL_TEMP_HTEX_HVSTO invalid signal
-E71442	K-CAN Botschaft (STAT_ENG_STA_AUTO, 0x30B, FA): Timeout
-E71443	K-CAN Botschaft (STAT_ENG_STA_AUTO, 0x30B, FA): ST_FN_MSA invalid signal
-E71444	K-CAN Botschaft (STAT_SCHICHTUNG_FOND, 0x2D3, FA): Timeout
-E71445	K-CAN Botschaft (STAT_SCHICHTUNG_FOND, 0x2D3, FA): DT_STRA_RC_AIC invalid signal
-E71447	K-CAN Botschaft (STAT_SENSOR_AUC, 0x2D0, FA): Timeout
-E71448	K-CAN Botschaft (STAT_SENSOR_AUC, 0x2D0, FA): DT_SEN_AUC invalid signal
-E71449	K-CAN Botschaft (ST_SOLS, 0x3D3, FA): Timeout
-E7144A	K-CAN Botschaft (ST_SOLS, 0x3D3, FA): ST_SOLS_DR invalid signal
-E7144B	K-CAN Botschaft (ST_SOLS, 0x3D3, FA): ST_SOLS_PS invalid signal
-E7144C	K-CAN Botschaft (ST_VA_HVBTC, 0x389, FA): Timeout
-E7144D	K-CAN Botschaft (ST_VA_HVBTC, 0x389, FA): ST_CSOV_AIC signal invalid
-E7144E	K-CAN Botschaft (STAT_Ventil_Klima, 0x2D6, FA): Timeout
-E7144F	K-CAN Botschaft (STAT_Ventil_Klima, 0x2D6, FA): ST_AIC_CMPR_CLT invalid signal
-E71451	K-CAN Botschaft (DT_PT_1 , 0x3FB, FA): Timeout
-E71452	K-CAN Botschaft (CTR_ACCM, 0x38C, FA): Timeout
-E71453	K-CAN Botschaft (CTR_ACCM, 0x38C, FA): RLS_ACCM invalid signal
-E71454	K-CAN Botschaft (CTR_ACCM, 0x38C, FA): PWR_ACCM_MAX invalid signal
-E71455	K-CAN Botschaft (DT_PT_1, 0x3FB, FA): ST_INFS_DRV invalid signal
-E71456	K-CAN Botschaft (CTR_SFYC_1, 0x280, FA): CTR_AL_SFYC invalid signal
-E71457	K-CAN Botschaft (CTR_SFYC_1, 0x280, FA): CTR_OP_AIC_SFYC invalid signal
-E71458	K-CAN Botschaft (HT_MGT_ENG_CTR, 0x1B9, FA): Timeout
-E71459	K-CAN Botschaft (HT_MGT_ENG_CTR, 0x1B9, FA): LIM_TORQ_CRSH_ACCM invalid signal
-E7145A	K-CAN Botschaft (HT_MGT_ENG_CTR, 0x1B9, FA): RQ_HTFL_DME invalid signal
-E7145B	K-CAN Botschaft (STAT_ZV_KLAPPEN, 0x2FC, FA): Timeout
-E7145C	K-CAN Botschaft (STAT_ZV_KLAPPEN, 0x2FC, FA): ST_CLSY
-E71465	K-CAN Botschaft (SU_SW_DRDY_2, 0x3E6, FA): Timeout
-E71466	K-CAN Botschaft (SU_SW_DRDY_2, 0x3E6, FA): AVL_MOD_SW_DRDY_INTR invalid signal
-E71467	K-CAN Botschaft (FLLUPT_KLEMME_30G_F, 0x3AC, FA): Timeout
-E71468	K-CAN Botschaft (FLLUPT_KLEMME_30G_F, 0x3AC, FA): FLLUPT_KL_30_ERCTR invalid signal
-E71469	K-CAN Botschaft (FLLUPT_GPWSUP, 0x3BE, FA): Timeout
-E7146A	K-CAN Botschaft (FLLUPT_KLEMME_30G_F, 0x3BE, FA): FLLUPT_GPWSUP invalid signal
-E7146F	K-CAN Botschaft (STAT_FUNKSCHLUESSEL, 0x23A,FA): OP_KEY_BUT_SPFN invalid signal
-FFFFFF	unbekannter Fehlerort
+E70C37	AC-LIN power supply: short circuit to B+ or open circuit
+E70C38	eKMV: shutdown due to LIN communication error
+E71401	K-CAN message (A_TEMP, 0x2CA, FA): TEMP_EX invalid signal
+E71402	K-CAN message (A_TEMP, 0x2CA, FA): TEMP_EX_UNFILT invalid signal
+E71403	K-CAN message (BEDIENUNG_KLIMA_SH, 0x1DA, FA): OP_HTCL_RMAC invalid signal
+E71404	K-CAN message (BEDIENUNG_KLIMA_SH, 0x2A2, FA): OP_IVNT invalid signal
+E71405	K-CAN message (BEDIENUNG_KLIMA_SH, 0x2A2, FA): OP_PFN_AMOD invalid signal
+E71406	K-CAN message (DT_PT_2 , 0x3F9, FA): Timeout
+E71407	K-CAN message (DT_PT_2 , 0x3F9, FA): ST_DRV_VEH invalid signal
+E71408	K-CAN message (DT_PT_2 , 0x3F9, FA): TEMP_ENG_DRV invalid signal
+E7140C	K-CAN message (DIMMUNG, 0x202, FA): Timeout
+E7140D	K-CAN message (DIMMUNG, 0x202, FA), CTR_ILUM_SW invalid signal
+E7140E	K-CAN message (TORQ_CRSH_1, 0xA5, FA): Timeout
+E71410	K-CAN message (TORQ_CRSH_1, 0xA5, FA): AVL_RPM_ENG_CRSH invalid value
+E71411	K-CAN message (EINHEITEN, 0x2F7, FA): Timeout
+E71412	K-CAN message (EINHEITEN, 0x2F7, FA): UN_TEMP invalid value
+E71414	K-CAN message (A_TEMP, 0x2CA, FA): Timeout
+E71415	K-CAN message (FAHRZEUGTYP, 0x388, FA): TYP_STE invalid value
+E71416	K-CAN message (FZZSTD, 0x3A0, FA): Timeout
+E71418	K-CAN message (FZZSTD, 0x3A0, FA): ST_ILK_ERRM_FZM invalid signal
+E71419	K-CAN message (V_VEH, 0x1A1, FA): Timeout
+E7141A	K-CAN message (V_VEH, 0x1A1, FA): V_VEH_COG invalid signal
+E7141E	K-CAN message (KLEMMEN, 0x12F, FA): Timeout
+E7141F	K-CAN message (KLEMMEN, 0x12F, FA): ST_KL invalid signal
+E71420	K-CAN message (KLEMMEN, 0x12F, FA): ALIV_COU_KL invalid signal
+E71421	K-CAN message (LCD_BRIG_CLCTR, 0x393, FA): Timeout
+E71422	K-CAN message (LCD_BRIG_CLCTR, 0x393, FA): DSTN_LCD_LUM invalid signal
+E71423	K-CAN message (LCD_BRIG_CLCTR, 0x393, FA): DMPNG_LCD_LUM invalid signal
+E7142B	K-CAN message (POWERMGMT_CTR_COS, 0x3B3, FA): Timeout
+E7142C	K-CAN message (POWERMGMT_CTR_COS, 0x3B3, FA): SLCTN_SPCOS invalid value
+E7142D	K-CAN message (POWERMGMT_CTR_COS, 0x3B3, FA): CTR_PWR_SPCOS invalid value
+E7142E	K-CAN message (POWERMGMT_CTR_COS, 0x3B3, FA): CTR_PWR_COS invalid value
+E7142F	K-CAN message (POWERMGMT_CTR_COS, 0x3B3, FA): CTR_PCOS invalid value
+E71430	K-CAN message (STAT_FOG_UP_FRONT, 0x2D1, FA): Timeout
+E71431	K-CAN message (STAT_FOG_UP_FRONT, 0x2D1, FA): DT_FOG_WDW_FT invalid value
+E71432	K-CAN message (STAT_FOG_UP_FRONT, 0x2D1, FA): DT_TEMP_WDW_FT invalid value
+E71433	K-CAN message (STAT_BFS, 0x22A, FA): Timeout
+E71434	K-CAN message (STAT_BFS, 0x22A, FA): ST_SHTR_PS invalid signal
+E71435	K-CAN message (ST_CABRF, 0x342, FA): Timeout
+E71436	K-CAN message (ST_CABRF, 0x342, FA): ST_PO_CABRF invalid signal
+E71437	K-CAN message (ST_CABRF, 0x342, FA): ST_PO_CABRF_RETRF invalid signal
+E71438	K-CAN message (STAT_DRUCK_KAELTE, 0x2D2, FA): Timeout
+E71439	K-CAN message (STAT_DRUCK_KAELTE, 0x2D2, FA): DT_PSEN_RFCI invalid signal
+E7143A	K-CAN message (STAT_FAS, 0x232, FA): Timeout
+E7143B	K-CAN message (STAT_FAS, 0x232, FA): ST_SHTR_DR invalid signal
+E7143C	K-CAN message (ST_HVSTO_1, 0x1FA, FA): Timeout
+E7143D	K-CAN message (ST_HVSTO_1, 0x1FA, FA): RQ_COOL_HVSTO invalid signal
+E7143E	K-CAN message (ST_HVSTO_1, 0x1FA, FA): ST_VA_COOL_HVSTO invalid signal
+E7143F	K-CAN message (ST_HVSTO_1, 0x1FA, FA): ST_CSOV_HVSTO invalid signal
+E71440	K-CAN message (ST_HVSTO_1, 0x1FA, FA): AVL_TEMP_HVSTO invalid signal
+E71441	K-CAN message (ST_HVSTO_1, 0x1FA, FA): AVL_TEMP_HTEX_HVSTO invalid signal
+E71442	K-CAN message (STAT_ENG_STA_AUTO, 0x30B, FA): Timeout
+E71443	K-CAN message (STAT_ENG_STA_AUTO, 0x30B, FA): ST_FN_MSA invalid signal
+E71444	K-CAN message (STAT_SCHICHTUNG_FOND, 0x2D3, FA): Timeout
+E71445	K-CAN message (STAT_SCHICHTUNG_FOND, 0x2D3, FA): DT_STRA_RC_AIC invalid signal
+E71447	K-CAN message (STAT_SENSOR_AUC, 0x2D0, FA): Timeout
+E71448	K-CAN message (STAT_SENSOR_AUC, 0x2D0, FA): DT_SEN_AUC invalid signal
+E71449	K-CAN message (ST_SOLS, 0x3D3, FA): Timeout
+E7144A	K-CAN message (ST_SOLS, 0x3D3, FA): ST_SOLS_DR invalid signal
+E7144B	K-CAN message (ST_SOLS, 0x3D3, FA): ST_SOLS_PS invalid signal
+E7144C	K-CAN message (ST_VA_HVBTC, 0x389, FA): Timeout
+E7144D	K-CAN message (ST_VA_HVBTC, 0x389, FA): ST_CSOV_AIC signal invalid
+E7144E	K-CAN message (STAT_Ventil_Klima, 0x2D6, FA): Timeout
+E7144F	K-CAN message (STAT_Ventil_Klima, 0x2D6, FA): ST_AIC_CMPR_CLT invalid signal
+E71451	K-CAN message (DT_PT_1 , 0x3FB, FA): Timeout
+E71452	K-CAN message (CTR_ACCM, 0x38C, FA): Timeout
+E71453	K-CAN message (CTR_ACCM, 0x38C, FA): RLS_ACCM invalid signal
+E71454	K-CAN message (CTR_ACCM, 0x38C, FA): PWR_ACCM_MAX invalid signal
+E71455	K-CAN message (DT_PT_1, 0x3FB, FA): ST_INFS_DRV invalid signal
+E71456	K-CAN message (CTR_SFYC_1, 0x280, FA): CTR_AL_SFYC invalid signal
+E71457	K-CAN message (CTR_SFYC_1, 0x280, FA): CTR_OP_AIC_SFYC invalid signal
+E71458	K-CAN message (HT_MGT_ENG_CTR, 0x1B9, FA): Timeout
+E71459	K-CAN message (HT_MGT_ENG_CTR, 0x1B9, FA): LIM_TORQ_CRSH_ACCM invalid signal
+E7145A	K-CAN message (HT_MGT_ENG_CTR, 0x1B9, FA): RQ_HTFL_DME invalid signal
+E7145B	K-CAN message (STAT_ZV_KLAPPEN, 0x2FC, FA): Timeout
+E7145C	K-CAN message (STAT_ZV_KLAPPEN, 0x2FC, FA): ST_CLSY
+E71465	K-CAN message (SU_SW_DRDY_2, 0x3E6, FA): Timeout
+E71466	K-CAN message (SU_SW_DRDY_2, 0x3E6, FA): AVL_MOD_SW_DRDY_INTR invalid signal
+E71467	K-CAN message (FLLUPT_KLEMME_30G_F, 0x3AC, FA): Timeout
+E71468	K-CAN message (FLLUPT_KLEMME_30G_F, 0x3AC, FA): FLLUPT_KL_30_ERCTR invalid signal
+E71469	K-CAN message (FLLUPT_GPWSUP, 0x3BE, FA): Timeout
+E7146A	K-CAN message (FLLUPT_KLEMME_30G_F, 0x3BE, FA): FLLUPT_GPWSUP invalid signal
+E7146F	K-CAN message (STAT_FUNKSCHLUESSEL, 0x23A,FA): OP_KEY_BUT_SPFN invalid signal
+FFFFFF	unknown fault location

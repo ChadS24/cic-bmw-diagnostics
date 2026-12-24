@@ -21,11 +21,11 @@
 009CBC	Communication with StepperEngineBox left disturbed
 009CBD	Communication with StepperEngineBox rigth disturbed
 009CBE	Attention: Electronic at the left headlights (SMC) reports an Error
-009CBF	Attention: Electronic at the rigth headlights (SMC) reports an Error
+009CBF	Attention: electronics on right headlight (SMC) reports an error
 009CC0	Comparison vehicle identification number ALC with SMC at the left is different
 009CC1	Comparison vehicle identification number ALC with SMC at the rigth is different
 009CC2	Hardware line to SZL missing
-009CC3	Battery deep discharched
+009CC3	Battery deeply discharged
 009CC4	inconsistency: Software version and coding index
 00E504	CAN-Low, physical fault
 00E505	CAN-High, short-circuit VB
@@ -37,9 +37,9 @@
 00E515	Telegram Status-AHM Timeout
 00E516	Telegram handling of steering column Timeout
 00E517	Telegram Status DSC Timeout
-00E518	Telegram Status driving ligth Timeout
+00E518	Telegram status driving light timeout
 00E519	Telegram speed invalid
-00E51A	Telegram Gierrate Timeout or invalid
-00E51B	Telegram Clamp status Timeout or invalid
+00E51A	Telegram yaw rate timeout or invalid
+00E51B	Telegram Terminal status Timeout or invalid
 00E51C	Telegram high beam assistant Timeout
 00FFFF	Unknown error location

@@ -1,36 +1,36 @@
-027500	Energiesparmode aktiv
-02FF75	Test-DTC Appl fur Diagnosemaster
-803703	Hardware Fehler: LED-Kette Defect
-803704	Hardware Fehler: Spannungsversorgung von Hintergrundbeleuchtung defekt
-803705	Hardware Fehler: Spannungsversorgung von 3,3V defect
-803706	Hardwarefehler: Temperatursensor fur TFT Display defekt
-803707	Hardwarefehler: Temperatursensor fur Hintergrundbeleuchtung defekt
-803708	Hardwarefehler: Temperatursensor fur Haupt-PCB defekt
-80370A	Hardware Fehler: Sensor fur Umgebungshelligkeit ist defekt
-80370B	Hardware Fehler: Bordnetzspannungsmesspfad ist defekt.
-803731	Ubertemperatur an Haupt-PCB erkannt
-803732	Ubertemperatur an der TFT display erkannt
-803733	Ubertemperatur an der Hintergrundbeleuchtung erkannt
-803734	PWM Reduktion auf Grund Ubertemperatur
-80374A	Codierung: Steuergerat nicht codiert
-80374B	Codierung: Fehler bei Codierung aufgetreten
-80374C	Codierung: Signatur fur Daten ungultig
-80374D	Codierung: Codierung passt nicht zum Fahrzeug
-80374E	Codierung: Unplausible Daten wahrend Transaktion
-803751	Videoverbindung: V-SYNC fehlt
-803752	Videoverbindung: LVDS-Lock fehlt
-803755	Videoverbindung: Anzahl der Zeilen nicht in Ordnung
-803770	Unterspannung erkannt
-803771	Uberspannung erkannt
+027500	Energy saving mode active
+02FF75	Test DTC Appl for diagnosis master
+803703	Hardware error: LED chain defect
+803704	Hardware error: power supply of backlighting defective
+803705	Hardware error: power supply of 3,3V defect
+803706	Hardware error: temperature sensor for TFT display defective
+803707	Hardware error: temperature sensor for backlighting defective
+803708	Hardware error: temperature sensor for main PCB defective
+80370A	Hardware error: sensor for ambient brightness is defective
+80370B	Hardware error: vehicle electrical system voltage measurement path is defective.
+803731	Overtemperature at main PCB detected
+803732	Overtemperature at TFT display detected
+803733	Overtemperature at backlighting detected
+803734	PWM reduction due to overtemperature
+80374A	Coding: control unit not coded
+80374B	Coding: error occurred during coding
+80374C	Coding: signature for data invalid
+80374D	Coding: coding does not match the vehicle
+80374E	Coding: implausible data during transaction
+803751	Video connection: V-SYNC missing
+803752	Video connection: LVDS lock missing
+803755	Video connection: number of lines not OK
+803770	Undervoltage detected
+803771	Overvoltage detected
 E6440B	K-CAN Bus
 E64414	K-CAN Control Module Bus OFF
-E64BFF	Test-DTC Com fur Diagnosemaster
-E65402	Botschaft (0x328, Relativzeit): Ausfall
-E65415	Botschaft (0x2CC, CTR_Monitor_Fond): Ausfall
-E65416	Botschaft (0x3A0, Fahrzeugzustand): Ausfall
-E65418	Botschaft (0x12F, KLEMME): Ausfall
-E65420	Botschaft (0x393, LCD_BRIG_CLCTR): Ausfall
-E66C03	Signal (0x393) DSTN_LCD_LUM: ungultig
-E66C04	Signal (0x393) DMPNG_LCD_LUM: ungultig
-E66C05	Signal (0x12F) ST_KL: ungultig
-FFFFFF	unbekannter Fehlerort
+E64BFF	Test DTC Com for diagnosis master
+E65402	Message (0x328, relative time): failure
+E65415	Message (0x2CC, CTR_Monitor_Fond): failure
+E65416	Message (0x3A0, vehicle status): failure
+E65418	Message (0x12F, KLEMME): failure
+E65420	Message (0x393, LCD_BRIG_CLCTR): failure
+E66C03	Signal (0x393) DSTN_LCD_LUM: invalid
+E66C04	Signal (0x393) DMPNG_LCD_LUM: invalid
+E66C05	Signal (0x12F) ST_KL: invalid
+FFFFFF	unknown fault location

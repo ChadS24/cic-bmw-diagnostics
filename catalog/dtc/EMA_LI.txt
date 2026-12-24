@@ -1,113 +1,113 @@
-024D00	Energiesparmode aktiv
+024D00	Energy saving mode active
 02FF4D	DM_DUMMY_APL
-481700	Interner Fehler
-481703	Software Fehler
+481700	Internal error
+481703	Software error
 48170B	CODING_EVENT_NOT_CODED
 48170C	CODING_EVENT_TRANSACTION_FAILED
 48170D	CODING_EVENT_SIGNATURE_ERROR
 48170E	CODING_EVENT_WRONG_VEHICLE
 48170F	CODING_EVENT_INVALID_DATA
 481710	CSM_E_ERROR_EVENT
-481714	Maximale Anzahl Aktivierungen Pre-Crash erreicht
-481715	Maximale Anzahl Aktivierungen Gurtlose-entfernen erreicht
-481719	Retraktor-Motor blockiert
-48171A	Retraktor-Kupplung gebrochen
-481720	Retraktor-Motor nicht angeschlossen
-481721	Leitung 6 (Hallsensor Motor) Kurzschluss nach U_Batt
-481722	Leitung 6 (Hallsensor Motor) Kurzschluss nach Masse
-481723	Leitung 6 (Hallsensor Motor) Unterbrechung
-481724	Hallsensor Motor - unplausible Signal-Sequenz
-481725	Leitung 6 (Hallsensor Motor) unplausibler Messwert
-481726	Leitungen 8 oder 9 (Motor) Kurzschluss nach U_Batt
-481727	Leitungen 8 oder 9 (Motor) Kurzschluss nach Masse
-48172B	Leitung 3 (Hallsensor Gurt,Versorgung) Unterbrechung
-48172C	Leitung 2 (Hallsensor Gurt,Masse) Unterbrechung
-48172D	Leitungen 2 oder 3 (Hallsensor Gurt) Kurzschluss nach U_Batt
-48172E	Leitungen 2 oder 3 (Hallsensor Gurt) Kurzschluss nach Masse
-48172F	Leitung 4 (Hallsensor Gurtband,Geschwindigkeit) Unterbrechung
-481730	Leitung 4 (Hallsensor Gurtband,Geschwindigkeit) Kurzschluss nach U_Batt
-481731	Leitung 4 (Hallsensor Gurtband,Geschwindigkeit) Kurzschluss nach Masse
-481732	Leitung 4 (Hallsensor Gurtband,Geschwindigkeit) unplausible Signal-Sequenz
-481733	Leitung 5 (Hallsensor Gurtband,Richtung) Unterbrechung
-481734	Leitung 5 (Hallsensor Gurtband,Richtung) Kurzschluss nach U_Batt
-481735	Leitung 5 (Hallsensor Gurtband,Richtung) Kurzschluss nach Masse
-481736	Hallsensor Gurtband - unplausible Signal-Sequenz
-481737	Interne Sensor-Versorgung fehlerhaft
+481714	Maximum number of activations of Pre-Crash reached
+481715	Maximum number of activations of belt slack removal reached
+481719	Retractor motor blocked
+48171A	Retractor clutch broken
+481720	Retractor motor not connected
+481721	Line 6 (Hall sensor motor) short circuit to U_Batt
+481722	Line 6 (Hall sensor motor) short circuit to ground
+481723	Line 6 (Hall sensor motor) open circuit
+481724	Hall sensor motor - implausible signal sequence
+481725	Line 6 (Hall sensor motor) implausible measured value
+481726	Lines 8 or 9 (motor) short circuit to U_Batt
+481727	Lines 8 or 9 (motor) short circuit to ground
+48172B	Line 3 (Hall sensor belt, supply) open circuit
+48172C	Line 2 (Hall sensor belt, ground) open circuit
+48172D	Lines 2 or 3 (Hall sensor belt) short circuit to U_Batt
+48172E	Lines 2 or 3 (Hall sensor belt) short circuit to ground
+48172F	Line 4 (Hall sensor belt webbing, speed) open circuit
+481730	Line 4 (Hall sensor belt webbing, speed) short circuit to U_Batt
+481731	Line 4 (Hall sensor belt webbing, speed) short circuit to ground
+481732	Line 4 (Hall sensor belt webbing, speed) implausible signal sequence
+481733	Line 5 (Hall sensor belt webbing, direction) open circuit
+481734	Line 5 (Hall sensor belt webbing, direction) short circuit to U_Batt
+481735	Line 5 (Hall sensor belt webbing, direction) short circuit to ground
+481736	Hall sensor belt strap - implausible signal sequence
+481737	Internal sensor supply faulty
 DC440A	FA-CAN : Control Module Bus OFF
 DC4BFF	DM_DUMMY_NW
-DC5400	Botschaft PreCrash Erkennung (PCSH_RCOG, ID 0x104) : Timeout
-DC5401	Botschaft PreCrash Erkennung (PCSH_RCOG, ID 0x104) Signal Prufsumme (CRC_PCSH_RCOG) : Fehler
-DC5402	Botschaft PreCrash Erkennung (PCSH_RCOG, ID 0x104) Signal Alive Zahler (ALIV_PCSH_RCOG) : Ungultig
-DC5403	Botschaft PreCrash Erkennung (PCSH_RCOG, ID 0x104) Signal Alive Zahler (ALIV_PCSH_RCOG) : Fehler
-DC5405	Botschaft PreCrash Erkennung (PCSH_RCOG, ID 0x104) Signal Qualifier (QU_FN_PCSH_RCOG) : Ungultig
-DC5406	Botschaft PreCrash Erkennung (PCSH_RCOG, ID 0x104) Signal Zeit bis Kollision (T_COLI_PRD) : Ungultig
-DC5410	Botschaft Gierrate (VYAW_VEH, 0x19F) : Timeout
-DC5411	Botschaft Gierrate (VYAW_VEH, 0x19F) Signal Prufsumme (CRC_VYAW_VEH) : Fehler
-DC5412	Botschaft Gierrate (VYAW_VEH, 0x19F) Signal Alive Zahler (ALIV_VYAW_VEH) : Ungultig
-DC5413	Botschaft Gierrate (VYAW_VEH, 0x19F) Signal Alive Zahler (ALIV_VYAW_VEH) : Fehler
-DC5414	Botschaft Gierrate (VYAW_VEH, 0x19F) Signal Gierrate (VYAW_VEH) : Ungultig
-DC5416	Botschaft Gierrate (VYAW_VEH, 0x19F) Signal Qualifier (QU_VYAW_VEH) : Ungultig
-DC5420	Botschaft Langsbeschleunigung Schwerpunkt (ACLNX_MASSCNTR, ID 0x199) : Timeout
-DC5421	Botschaft Langsbeschleunigung Schwerpunkt (ACLNX_MASSCNTR, ID 0x199) Signal Prufsumme (CRC_ACLNX_COG) : Fehler
-DC5422	Botschaft Langsbeschleunigung Schwerpunkt (ACLNX_MASSCNTR, ID 0x199) Signal Alive Zahler (ALIV_ACLNX_COG) : Ungultig
-DC5423	Botschaft Langsbeschleunigung Schwerpunkt (ACLNX_MASSCNTR, ID 0x199) Signal Alive Zahler (ALIV_ACLNX_COG) : Fehler
-DC5424	Botschaft Langsbeschleunigung Schwerpunkt (ACLNX_MASSCNTR, ID 0x199) Signal Langsbeschleunigung Schwerpunkt (ACLNX_COG): Ungultig
-DC5426	Botschaft Langsbeschleunigung Schwerpunkt (ACLNX_MASSCNTR, ID 0x199) Signal Qualifier (QU_ACLNX_COG) : Ungultig
-DC5430	Botschaft Querbeschleunigung Schwerpunkt (ACLNY_MASSCNTR, ID 0x19A) : Timeout
-DC5431	Botschaft Querbeschleunigung Schwerpunkt (ACLNY_MASSCNTR, ID 0x19A) Signal Prufsumme (CRC_ACLNY_COG) : Fehler
-DC5432	Botschaft Querbeschleunigung Schwerpunkt (ACLNY_MASSCNTR, ID 0x19A) Signal Alive Zahler (ALIV_ACLNY_COG) : Ungultig
-DC5433	Botschaft Querbeschleunigung Schwerpunkt (ACLNY_MASSCNTR, ID 0x19A) Signal Alive Zahler (ALIV_ACLNY_COG) : Fehler
-DC5434	Botschaft Querbeschleunigung Schwerpunkt (ACLNY_MASSCNTR, ID 0x19A) Signal Querbeschleunigung Schwerpunkt (ACLNY_COG): Ungultig
-DC5436	Botschaft Querbeschleunigung Schwerpunkt (ACLNY_MASSCNTR, ID 0x19A) Signal Qualifier (QU_ACLNY_COG) : Ungultig
-DC5440	Botschaft Fahrzeuggeschwindigkeit (V_VEH, ID 0x1A1) : Timeout
-DC5441	Botschaft Fahrzeuggeschwindigkeit (V_VEH, ID 0x1A1) Signal Prufsumme (CRC_V_VEH) : Fehler
-DC5442	Botschaft Fahrzeuggeschwindigkeit (V_VEH, ID 0x1A1) Signal Alive Zahler (ALIV_V_VEH) : Ungultig
-DC5443	Botschaft Fahrzeuggeschwindigkeit (V_VEH, ID 0x1A1) Signal Alive Zahler (ALIV_V_VEH) : Fehler
-DC5445	Botschaft Fahrzeuggeschwindigkeit (V_VEH, ID 0x1A1) Signal Fahrzeuggeschwindigkeit (V_VEH_COG) : Ungultig
-DC5446	Botschaft Fahrzeuggeschwindigkeit (V_VEH, ID 0x1A1) Signal Qualifier (QU_V_VEH_COG) : Ungultig
-DC5450	Botschaft Lenkwinkel Vorderachse effektiv (STEA_FTAX_EFFV, ID 0x302) : Timeout
-DC5451	Botschaft Lenkwinkel Vorderachse effektiv (STEA_FTAX_EFFV, ID 0x302) Signal Prufsumme (CRC_STEA_FTAX_EFFV) : Fehler
-DC5452	Botschaft Lenkwinkel Vorderachse effektiv (STEA_FTAX_EFFV, ID 0x302) Signal Alive Zahler (ALIV_STEA_FTAX_EFFV) : Ungultig
-DC5453	Botschaft Lenkwinkel Vorderachse effektiv (STEA_FTAX_EFFV, ID 0x302) Signal Alive Zahler (ALIV_STEA_FTAX_EFFV) : Fehler
-DC5454	Botschaft Lenkwinkel Vorderachse effektiv (STEA_FTAX_EFFV, ID 0x302) Signal Lenkwinkel Vorderachse effektiv (STEA_FTAX_EFFV) : Ungultig
-DC5455	Botschaft Lenkwinkel Vorderachse effektiv (STEA_FTAX_EFFV, ID 0x302) Signal Qualifier (QU_STEA_FTAX_EFFV) : Ungultig
-DC5460	Botschaft Bremsmoment (AVL_BRTORQ_SUM, ID 0xEF) : Timeout
-DC5461	Botschaft Bremsmoment (AVL_BRTORQ_SUM, ID 0xEF) Signal Prufsumme (CRC_AVL_BRTORQ_SUM) : Fehler
-DC5462	Botschaft Bremsmoment (AVL_BRTORQ_SUM, ID 0xEF) Signal Alive Zahler (ALIV_AVL_BRTORQ_SUM) : Ungultig
-DC5463	Botschaft Bremsmoment (AVL_BRTORQ_SUM, ID 0xEF) Signal Alive Zahler (ALIV_AVL_BRTORQ_SUM) : Fehler
-DC5465	Botschaft Bremsmoment (AVL_BRTORQ_SUM, ID 0xEF) Signal Summen-Bremsmoment (AVL_BRTORQ_SUM) : Ungultig
-DC5466	Botschaft Bremsmoment (AVL_BRTORQ_SUM, ID 0xEF) Signal Qualifier Summen-Bremsmoment (QU_AVL_BRTORQ_SUM) : Ungultig
-DC5468	Botschaft Bremsmoment (AVL_BRTORQ_SUM, ID 0xEF) Signal Summen-Bremsmoment Fahrerwunsch (AVL_BRTORQ_SUM_DVCH) : Ungultig
-DC5469	Botschaft Bremsmoment (AVL_BRTORQ_SUM, ID 0xEF) Signal Qualifier Summen-Bremsmoment Fahrerwunsch (QU_AVL_BRTORQ_SUM_DVCH) : Ungultig
-DC5470	Botschaft Winkel Fahrpedal (ANG_ACPD, ID 0xD9) : Timeout
-DC5471	Botschaft Winkel Fahrpedal (ANG_ACPD, ID 0xD9) Signal Prufsumme (CRC_ANG_ACPD) : Fehler
-DC5472	Botschaft Winkel Fahrpedal (ANG_ACPD, ID 0xD9) Signal Alive Zahler (ALIV_ANG_ACPD) : Ungultig
-DC5473	Botschaft Winkel Fahrpedal (ANG_ACPD, ID 0xD9) Signal Alive Zahler (ALIV_ANG_ACPD) : Fehler
-DC5475	Botschaft Winkel Fahrpedal (ANG_ACPD, ID 0xD9) Signal Winkel Fahrpedal (AVL_ANG_ACPD) : Ungultig
-DC5476	Botschaft Winkel Fahrpedal (ANG_ACPD, ID 0xD9) Signal Qualifier Winkel Fahrpedal (QU_AVL_ANG_ACPD) : Ungultig
-DC5480	Botschaft Klemmen (ID 0x12F) : Timeout
-DC5481	Botschaft Klemmen (ID 0x12F) Signal Prufsumme (CRC_KL CRC) : Fehler
-DC5482	Botschaft Klemmen (ID 0x12F) Signal Alive Zahler (ALIV_COU_KL) : Ungultig
-DC5483	Botschaft Klemmen (ID 0x12F) Signal Alive Zahler (ALIV_COU_KL) : Fehler
-DC5484	Botschaft Klemmen (ID 0x12F) Signal Fahrzeugzustand (ST_VEH_CON) : Ungultig
-DC5485	Botschaft Klemmen (ID 0x12F) Signal Status Klemmen (ST_KL) : Ungultig
-DC5490	Botschaft Gurtstatus/Sitzbelegung (ST_BLT_CT_SOCCU, ID 0x297) : Timeout
-DC5491	Botschaft Gurtstatus/Sitzbelegung (ST_BLT_CT_SOCCU, ID 0x297) Signal Gurtstatus Fahrer (SW_BLTB_SW_DR) : Ungultig
-DC5492	Botschaft Gurtstatus/Sitzbelegung (ST_BLT_CT_SOCCU, ID 0x297) Signal Gurtstatus Beifahrer (SW_BLTB_SW_PS) : Ungultig
-DC54A0	Botschaft Turkontakte/Klappen/Zentralverriegelung (STAT_ZV_KLAPPEN, ID 0x2FC) : Timeout
-DC54A1	Botschaft Turkontakte/Klappen/Zentralverriegelung (STAT_ZV_KLAPPEN, ID 0x2FC) Signal Turkontakt Fahrer (ST_DSW_DRD) : Ungultig
-DC54A2	Botschaft Turkontakte/Klappen/Zentralverriegelung (STAT_ZV_KLAPPEN, ID 0x2FC) Signal Turkontakt Beifahrer (ST_DSW_PSD) : Ungultig
-DC54B1	Botschaft CRASH (ID 0x1FE) Signal Uberschreitung Beschleunigungsschwelle (ST_EXCE_THRV_ACLN) : Ungultig
-DC54B2	Botschaft CRASH (ID 0x1FE) Signal Anzahl ausgeloste Zundpillen (QUAN_TRG_SQBS) : Ungultig
-DC54C0	Botschaft Fahrzeugzustand (FZZSTD, ID 0x3A0) : Timeout
-DC54C2	Botschaft Fahrzeugzustand (FZZSTD, ID 0x3A0) Signal Status Energieversorgung (ST_ENERG_FZM) : Ungultig
-DC54C3	Botschaft Fahrzeugzustand (FZZSTD, ID 0x3A0) Signal Sperre Fehlerspeicher (ST_ILK_ERRM_FZM) : Ungultig
-DC54D0	Botschaft Relativzeit (ID 0x328) : Timeout
-DC54D1	Botschaft Relativzeit (ID 0x328) Signal Sekundenzahler relativ (T_SEC_COU_REL) : Ungultig
-DC54F0	Botschaft Kilometerstand (ID 0x330) : Timeout
-DC54F1	Botschaft Kilometerstand (ID 0x330) Signal Kilometerstand (MILE_KM) : Ungultig
-DC5500	Botschaft Aussentemperatur (A_TEMP, ID 0x2CA) : Timeout
-DC5501	Botschaft Aussentemperatur (A_TEMP, ID 0x2CA) Signal Aussentemperatur (TEMP_EX) : Ungultig
-DC5511	Botschaft Status Stabilisierung DSC (ST_STAB_DSC, ID 0x173) : Signal Prufsumme (CRC_ST_STAB_DSC) : Fehler
-DC5513	Botschaft Status Stabilisierung DSC (ST_STAB_DSC, ID 0x173) : Signal Alive Zahler (ALIV_ST_STAB_DSC) : Fehler
-FFFFFF	unbekannter Fehlerort
+DC5400	Message PreCrash detection (PCSH_RCOG, ID 0x104) : timeout
+DC5401	Message PreCrash detection (PCSH_RCOG, ID 0x104) signal checksum (CRC_PCSH_RCOG) : error
+DC5402	Message PreCrash detection (PCSH_RCOG, ID 0x104) signal alive counter (ALIV_PCSH_RCOG) : invalid
+DC5403	Message PreCrash detection (PCSH_RCOG, ID 0x104) signal alive counter (ALIV_PCSH_RCOG) : error
+DC5405	Message PreCrash detection (PCSH_RCOG, ID 0x104) signal qualifier (QU_FN_PCSH_RCOG) : invalid
+DC5406	Message PreCrash detection (PCSH_RCOG, ID 0x104) signal time to collision (T_COLI_PRD) : invalid
+DC5410	Message yaw rate (VYAW_VEH, 0x19F) : timeout
+DC5411	Message yaw rate (VYAW_VEH, 0x19F) signal checksum (CRC_VYAW_VEH) : error
+DC5412	Message yaw rate (VYAW_VEH, 0x19F) signal alive counter (ALIV_VYAW_VEH) : invalid
+DC5413	Message yaw rate (VYAW_VEH, 0x19F) signal alive counter (ALIV_VYAW_VEH) : error
+DC5414	Message yaw rate (VYAW_VEH, 0x19F) signal yaw rate (VYAW_VEH) : invalid
+DC5416	Message yaw rate (VYAW_VEH, 0x19F) signal qualifier (QU_VYAW_VEH) : invalid
+DC5420	Message longitudinal acceleration center of gravity (ACLNX_MASSCNTR, ID 0x199) : timeout
+DC5421	Message longitudinal acceleration center of gravity (ACLNX_MASSCNTR, ID 0x199) signal checksum (CRC_ACLNX_COG) : error
+DC5422	Message longitudinal acceleration center of gravity (ACLNX_MASSCNTR, ID 0x199) signal alive counter (ALIV_ACLNX_COG) : invalid
+DC5423	Message longitudinal acceleration center of gravity (ACLNX_MASSCNTR, ID 0x199) signal alive counter (ALIV_ACLNX_COG) : error
+DC5424	Message longitudinal acceleration center of gravity (ACLNX_MASSCNTR, ID 0x199) signal longitudinal acceleration center of gravity (ACLNX_COG): invalid
+DC5426	Message longitudinal acceleration center of gravity (ACLNX_MASSCNTR, ID 0x199) signal qualifier (QU_ACLNX_COG) : invalid
+DC5430	Message lateral acceleration center of gravity (ACLNY_MASSCNTR, ID 0x19A) : timeout
+DC5431	Message lateral acceleration center of gravity (ACLNY_MASSCNTR, ID 0x19A) signal checksum (CRC_ACLNY_COG) : error
+DC5432	Message lateral acceleration center of gravity (ACLNY_MASSCNTR, ID 0x19A) signal alive counter (ALIV_ACLNY_COG) : invalid
+DC5433	Message lateral acceleration center of gravity (ACLNY_MASSCNTR, ID 0x19A) signal alive counter (ALIV_ACLNY_COG) : error
+DC5434	Message lateral acceleration center of gravity (ACLNY_MASSCNTR, ID 0x19A) signal lateral acceleration center of gravity (ACLNY_COG): invalid
+DC5436	Message lateral acceleration center of gravity (ACLNY_MASSCNTR, ID 0x19A) signal qualifier (QU_ACLNY_COG) : invalid
+DC5440	Message vehicle speed (V_VEH, ID 0x1A1) : timeout
+DC5441	Message vehicle speed (V_VEH, ID 0x1A1) signal checksum (CRC_V_VEH) : error
+DC5442	Message vehicle speed (V_VEH, ID 0x1A1) signal alive counter (ALIV_V_VEH) : invalid
+DC5443	Message vehicle speed (V_VEH, ID 0x1A1) signal alive counter (ALIV_V_VEH) : error
+DC5445	Message vehicle speed (V_VEH, ID 0x1A1) signal vehicle speed (V_VEH_COG) : invalid
+DC5446	Message vehicle speed (V_VEH, ID 0x1A1) signal qualifier (QU_V_VEH_COG) : invalid
+DC5450	Message effective front axle steering angle (STEA_FTAX_EFFV, ID 0x302) : timeout
+DC5451	Message effective front axle steering angle (STEA_FTAX_EFFV, ID 0x302) signal checksum (CRC_STEA_FTAX_EFFV) : error
+DC5452	Message effective front axle steering angle (STEA_FTAX_EFFV, ID 0x302) signal alive counter (ALIV_STEA_FTAX_EFFV) : invalid
+DC5453	Message effective front axle steering angle (STEA_FTAX_EFFV, ID 0x302) signal alive counter (ALIV_STEA_FTAX_EFFV) : error
+DC5454	Message effective front axle steering angle (STEA_FTAX_EFFV, ID 0x302) signal effective front axle steering angle (STEA_FTAX_EFFV) : invalid
+DC5455	Message effective front axle steering angle (STEA_FTAX_EFFV, ID 0x302) signal qualifier (QU_STEA_FTAX_EFFV) : invalid
+DC5460	Message braking torque (AVL_BRTORQ_SUM, ID 0xEF) : timeout
+DC5461	Message braking torque (AVL_BRTORQ_SUM, ID 0xEF) signal checksum (CRC_AVL_BRTORQ_SUM) : error
+DC5462	Message braking torque (AVL_BRTORQ_SUM, ID 0xEF) signal alive counter (ALIV_AVL_BRTORQ_SUM) : invalid
+DC5463	Message braking torque (AVL_BRTORQ_SUM, ID 0xEF) signal alive counter (ALIV_AVL_BRTORQ_SUM) : error
+DC5465	Message braking torque (AVL_BRTORQ_SUM, ID 0xEF) signal total braking torque (AVL_BRTORQ_SUM) : invalid
+DC5466	Message braking torque (AVL_BRTORQ_SUM, ID 0xEF) signal qualifier total braking torque (QU_AVL_BRTORQ_SUM) : invalid
+DC5468	Message braking torque (AVL_BRTORQ_SUM, ID 0xEF) signal total braking torque driver demand (AVL_BRTORQ_SUM_DVCH) : invalid
+DC5469	Message braking torque (AVL_BRTORQ_SUM, ID 0xEF) signal qualifier total braking torque driver demand (QU_AVL_BRTORQ_SUM_DVCH) : invalid
+DC5470	Message accelerator pedal angle (ANG_ACPD, ID 0xD9) : timeout
+DC5471	Message accelerator pedal angle (ANG_ACPD, ID 0xD9) signal checksum (CRC_ANG_ACPD) : error
+DC5472	Message accelerator pedal angle (ANG_ACPD, ID 0xD9) signal alive counter (ALIV_ANG_ACPD) : invalid
+DC5473	Message accelerator pedal angle (ANG_ACPD, ID 0xD9) signal alive counter (ALIV_ANG_ACPD) : error
+DC5475	Message accelerator pedal angle (ANG_ACPD, ID 0xD9) signal accelerator pedal angle (AVL_ANG_ACPD) : invalid
+DC5476	Message accelerator pedal angle (ANG_ACPD, ID 0xD9) signal qualifier accelerator pedal angle (QU_AVL_ANG_ACPD) : invalid
+DC5480	Message terminals (ID 0x12F) : timeout
+DC5481	Message terminals (ID 0x12F) signal checksum (CRC_KL CRC) : error
+DC5482	Message terminals (ID 0x12F) signal alive counter (ALIV_COU_KL) : invalid
+DC5483	Message terminals (ID 0x12F) signal alive counter (ALIV_COU_KL) : error
+DC5484	Message terminals (ID 0x12F) signal vehicle condition (ST_VEH_CON) : invalid
+DC5485	Message terminals (ID 0x12F) signal status terminals (ST_KL) : invalid
+DC5490	Message belt status/seat occupancy (ST_BLT_CT_SOCCU, ID 0x297) : timeout
+DC5491	Message belt status/seat occupancy (ST_BLT_CT_SOCCU, ID 0x297) signal belt status driver (SW_BLTB_SW_DR) : invalid
+DC5492	Message belt status/seat occupancy (ST_BLT_CT_SOCCU, ID 0x297) signal belt status passenger (SW_BLTB_SW_PS) : invalid
+DC54A0	Message door contacts/flaps/central locking (STAT_ZV_KLAPPEN, ID 0x2FC) : timeout
+DC54A1	Message door contacts/flaps/central locking (STAT_ZV_KLAPPEN, ID 0x2FC) signal door contact driver (ST_DSW_DRD) : invalid
+DC54A2	Message door contacts/flaps/central locking (STAT_ZV_KLAPPEN, ID 0x2FC) signal door contact passenger (ST_DSW_PSD) : invalid
+DC54B1	Message CRASH (ID 0x1FE) signal acceleration threshold exceeded (ST_EXCE_THRV_ACLN) : invalid
+DC54B2	Message CRASH (ID 0x1FE) signal number of triggered squibs (QUAN_TRG_SQBS) : invalid
+DC54C0	Message vehicle condition (FZZSTD, ID 0x3A0) : timeout
+DC54C2	Message vehicle condition (FZZSTD, ID 0x3A0) signal status power supply (ST_ENERG_FZM) : invalid
+DC54C3	Message vehicle condition (FZZSTD, ID 0x3A0) signal fault memory lock (ST_ILK_ERRM_FZM) : invalid
+DC54D0	Message relative time (ID 0x328) : timeout
+DC54D1	Message relative time (ID 0x328) signal relative seconds counter (T_SEC_COU_REL) : invalid
+DC54F0	Message mileage (ID 0x330) : timeout
+DC54F1	Message mileage (ID 0x330) signal mileage (MILE_KM) : invalid
+DC5500	Message outside temperature (A_TEMP, ID 0x2CA) : timeout
+DC5501	Message outside temperature (A_TEMP, ID 0x2CA) signal outside temperature (TEMP_EX) : invalid
+DC5511	Message status stabilization DSC (ST_STAB_DSC, ID 0x173) : signal checksum (CRC_ST_STAB_DSC) : error
+DC5513	Message status stabilization DSC (ST_STAB_DSC, ID 0x173) : signal alive counter (ALIV_ST_STAB_DSC) : error
+FFFFFF	unknown fault location

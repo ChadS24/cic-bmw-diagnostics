@@ -8,18 +8,18 @@
 009CAF	Light switch position 1 defective
 009CB0	Light switch position 2 faulty
 009CB1	Dimmer potentiometer defective
-009CB2	LWR Poti defective
-009CB3	Sensor height stand defective front
+009CB2	LWR potentiometer defective
+009CB3	Sensor ride height defective front
 009CB4	Sensor height level, rear defective
 009CB5	deeply discharged battery
-009CB6	LWR coils demolition
+009CB6	LWR coils open circuit
 009CB7	LWR driver error
 009CB8	Deep discharge protection of the battery: Switch off parking light
 009CB9	Deep discharge protection of the battery: Switch off parking light
 009CBA	Communication disturbed with LIN panel
 009CBB	Short circuit fault
-009CBC	Short or open front Tuerkontakte
-009CBD	Short or open Tuerkontakte back
+009CBC	Short or open front door contacts
+009CBD	Short or open door contacts back
 009CBE	Panel error
 009CBF	disturbed communication with StepperMotorBox left
 009CC0	Communication with StepperMotorBox disturbed right
@@ -29,19 +29,19 @@
 009CC4	Communication with mirror passenger side disturbed
 009CC5	Mirrors Heated driver's side defect
 009CC6	Heated side mirrors passenger side defective
-009CC7	Hall sensor defective FH Fahrertuer
-009CC8	Hall sensor defective FH Beifahrertuer
-009CC9	Time windows FH-Fahrertuer disturbed
-009CCA	Time windows FH-Beifahrertuer disturbed
-009CCB	Relay FH-Fahrertuer defective
-009CCC	Relay FH-Beifahrertuer defective
+009CC7	Hall sensor defective FH driver door
+009CC8	Hall sensor defective FH passenger door
+009CC9	Time windows window lifter driver door disturbed
+009CCA	Time windows window lifter passenger door disturbed
+009CCB	Relay FH driver door defective
+009CCC	Relay FH passenger door defective
 009CCD	Drive mirror defective driver's side
 009CCE	Drive passenger side mirror broken
 009CCF	Drive folded in mirror driver side defect
 009CD0	Drive folded in mirror passenger side defective
 009CD1	Compare VIN ALC different with SMC left
 009CD2	Compare VIN ALC different with SMC right
-009CD3	Unkonsistenz: Software version and Codierindex
+009CD3	Inconsistency: Software version and coding index
 009CD4	Communication disturbed with belt feeder driver's side
 009CD5	Communication disturbed with belt feeder passenger side
 009CD6	Motor belt feeder driver's side defective
@@ -53,10 +53,10 @@
 009CDC	PL3 - FH driver not connected motor or broken connection
 009CDD	PL3 - FH-passenger motor not connected or connection interrupted
 009CDE	Daytime running lights lock active
-009CDF	physical Hall sensor defective FH-1 Fahrertuer
-009CE0	physical Hall sensor defective 2 FH-Fahrertuer
-009CE1	physical Hall sensor defective FH-1 Beifahrertuer
-009CE2	physical Hall sensor defective 2 FH-Beifahrertuer
+009CDF	physical Hall sensor defective FH-1 driver door
+009CE0	physical Hall sensor defective 2 FH driver door
+009CE1	physical Hall sensor defective FH-1 passenger door
+009CE2	physical Hall sensor defective 2 FH passenger door
 00A8A8	Defective main beam or cornering left
 00A8A9	High beam and cornering broken right
 00A8AA	faulty low beam left
@@ -80,14 +80,14 @@
 00A8BC	Bottom right 2, R56: side marker light, right front, left rear defective, E84: Defective tail light / brake light right
 00A8BD	Defective plate light
 00A8BE	Interior lighting is defective
-00A8BF	Rear fog light, US: Break-force display left defective
-00A8C0	Rear fog light, US: Break-force display right defective
-00A8C1	Rueckfahrlicht left defective
-00A8C2	Rueckfahrlicht right defective
-00A8C3	Break-force display, left, E92 / E93 or US: 2.Bremslicht left defective, E84: Defective bottom left
-00A8C4	Break-force display right, E92 / E93 or US: 2.Bremslicht right defective, E84: Defective tail light right
+00A8BF	Rear fog light, US: Brake-force display left defective
+00A8C0	Rear fog light, US: Brake-force display right defective
+00A8C1	Reversing light left defective
+00A8C2	Reversing light right defective
+00A8C3	Brake-force display, left, E92 / E93 or US: 2nd brake light left defective, E84: Defective bottom left
+00A8C4	Brake-force display right, E92 / E93 or US: 2nd brake light right defective, E84: Defective tail light right
 00A8C5	Daytime running lights left defective
-00A8C6	Daytime running right defective
+00A8C6	Daytime running lights right defective
 00A8C7	Terminal 58g defective
 00A8C8	Additional turn signal indicator left defective
 00A8C9	Additional turn signal indicator right defective
@@ -105,8 +105,8 @@
 00A8DA	Steering wheel electronics (LRE), heated steering wheel: undervoltage
 00A8DB	Steering wheel electronics (LRE), heated steering wheel: overvoltage
 00A8DC	Steering wheel electronics (LRE), steering wheel heating load: internal error
-00AD08	LED Head Light Module (LHM) left: Error control units Intern
-00AD09	LED Head Light Module (LHM) right: error control devices Intern
+00AD08	LED Head Light Module (LHM) left: Error control unit internal
+00AD09	LED Head Light Module (LHM) right: error control unit internal
 00AD0A	LED Head Light Module (LHM) left: defect LED low beam
 00AD0B	LED Head Light Module (LHM) right: LED low beam defect
 00AD0C	LED Head Light Module (LHM) left: defect LED High beam
@@ -127,8 +127,8 @@
 00AD1B	LED Head Light Module (LHM) right: undervoltage LHM right
 00AD1C	LED Head Light Module (LHM). Left: errors Cl 30b on the left LHM
 00AD1D	LED Head Light Module (LHM). Right: errors Cl 30b at LHM right
-00AD1E	Timeout LINStatusbotschaft LED main light module (LHM) left
-00AD1F	Timeout LINStatusbotschaft LED Head Light Module (LHM) right
+00AD1E	Timeout LIN status message LED main light module (LHM) left
+00AD1F	Timeout LIN status message LED Head Light Module (LHM) right
 00AD20	LED main light module (LHM) left: overvoltage left LHM
 00AD21	LED Head Light Module (LHM) left: Surge LHM right
 00E584	Bus line fault K-CAN

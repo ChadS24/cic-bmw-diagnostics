@@ -1,36 +1,36 @@
-00652C	FDLM: Kurzschluss-Erkennung eine/beide Versorgungsleitung(en) gegen Ubatt
-00652D	FDLM: Unterbrechungs-Erkennung Lastkreis
-00652E	FTIV: Kurzschluss-Erkennung eine/beide Versorgungsleitung(en) gegen Ubatt
-00652F	FTIV: Unterbrechungs-Erkennung Lastkreis oder Kurzschluss-Erkennung Low-Side-Versorgungsleitung gegen GND
-006530	FRQK: Kurzschluss-Erkennung eine/beide Versorgungsleitung(en) gegen Ubatt
-006531	FRQK: Unterbrechung Signalkreis
-006532	FDLS: Kurzschluss-Erkennung Signalkreis oder Kurzschluss-Erkennung Signalleitung gegen Ubatt
-006533	FDLS: Unterbrechung Signalkreis oder Kurzschluss-Erkennung Signalleitung gegen GND
-006534	PT-S: LIN-P-Signal in unzul. Signalbereich (Errorbit)
-006535	PT-S: LIN-Clusterversorgung Kurzschluss-Erkennung High Side gegen Ubatt
-006536	PT-S: LIN-Clusterversorgung Kurzschluss-Erkennung HighSide Ltg. gegen GND
-006537	PT-S: Timeout LIN Kommunikation
-006538	ECU: CRC Fehler Codierdaten
-006539	FDLM: Kurzschluss-Erkennung eine/beide Versorgungsleitung(en) gegen GND
-00653C	FTIV: Kurzschluss-Erkennung High-Side-Versorgungsleitung gegen GND
-00653D	FDLS: Kurzschluss-Erkennung positive Versorgungsleitung gegen Ubatt
-00653E	FDLS: Kurzschluss-Erkennung positive Versorgungsleitung gegen GND
-006540	FNCT: Feststellung schlagartiger Druckabfall
-006541	FRQK: Taster-Betankungsanforderung klemmt
-006542	FNCT: kein Tank-Druckabbau nach Ventilloffnung moglich
-006543	FNCT: Plausibilisierung Tankklappenstatus fehlgeschlagen
-006544	FRQK: Taster-Betatigungsstatus unbestimmt
-006550	FDLS: Signalwert out of range
-006551	FRQK: Kurzschluss-Erkennung Signalkreis oder Kurzschluss-Erkennung High-Side-Versorgungsleitung gegen GND
-006552	FRQK: Signalwert out of range
-006553	PT-S: Maximaler Versorgungs-Strom uberschritten
-006557	PT-S: Typ bzw. Ausfuhrung entspricht nicht der Sollvorgabe
-006560	FNCT: Tanksystem gestort
-006561	FNCT: Tanksystem gestort (Notbetankung)
-006566	PT-S: LIN Formatfehler
-006567	PT-S: LIN-T-Signal in unzul. Signalbereich (Errorbit)
-00656A	FTIV: Kurzschluss Lastkreis
-00656B	FDLM: Kurzschluss Lastkreis
-00D047	CAN: Bus Off Fehler
-00D054	CAN: timout - Uberwachung CAN - Signal
-00FFFF	unbekannter Fehlerort
+00652C	FDLM: short circuit detection one/both supply line(s) to Ubatt
+00652D	FDLM: open circuit detection load circuit
+00652E	FTIV: short circuit detection one/both supply line(s) to Ubatt
+00652F	FTIV: open circuit detection load circuit or short circuit detection low-side supply line to GND
+006530	FRQK: short circuit detection one/both supply line(s) to Ubatt
+006531	FRQK: open circuit signal circuit
+006532	FDLS: short circuit detection signal circuit or short circuit detection signal line to Ubatt
+006533	FDLS: open circuit signal circuit or short circuit detection signal line to GND
+006534	PT-S: LIN P signal in impermissible signal range (error bit)
+006535	PT-S: LIN cluster supply short circuit detection high side to Ubatt
+006536	PT-S: LIN cluster supply short circuit detection high-side line to GND
+006537	PT-S: timeout LIN communication
+006538	ECU: CRC error coding data
+006539	FDLM: short circuit detection one/both supply line(s) to GND
+00653C	FTIV: short circuit detection high-side supply line to GND
+00653D	FDLS: short circuit detection positive supply line to Ubatt
+00653E	FDLS: short circuit detection positive supply line to GND
+006540	FNCT: sudden pressure drop detected
+006541	FRQK: refuelling request button stuck
+006542	FNCT: no tank pressure reduction possible after valve opening
+006543	FNCT: plausibility check of fuel filler flap status failed
+006544	FRQK: button actuation status undefined
+006550	FDLS: signal value out of range
+006551	FRQK: short circuit detection signal circuit or short circuit detection high-side supply line to GND
+006552	FRQK: signal value out of range
+006553	PT-S: maximum supply current exceeded
+006557	PT-S: type or version does not match the specification
+006560	FNCT: tank system faulty
+006561	FNCT: tank system faulty (emergency refuelling)
+006566	PT-S: LIN format error
+006567	PT-S: LIN T signal in impermissible signal range (error bit)
+00656A	FTIV: short circuit load circuit
+00656B	FDLM: short circuit load circuit
+00D047	CAN: bus off error
+00D054	CAN: timeout - monitoring CAN - signal
+00FFFF	unknown fault location

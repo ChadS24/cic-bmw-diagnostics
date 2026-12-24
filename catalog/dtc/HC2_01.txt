@@ -1,108 +1,108 @@
-020800	Energiesparmode - aktiv
-02FF08	Diagnosemaster - Dummy Application DTC
-481C80	Codierung - Steuergeraet nicht codiert
-481C81	Funktionsfehler - Master - Temporare Blindheit
-481C82	Funktionsfehler - Master - Kalibrierfehler
-481C83	Funktionsfehler - Slave - Temporare Blindheit
-481C84	Funktionsfehler - Slave - Kalibrierfehler
-481C85	Flashen - Inkompatible Softwareversion
-481C86	Codierpruefstempel - Master nicht geschrieben
-481C87	Codierpruefstempel - Master falsch
-481C88	Spannungsversorgung Fahrzeug am HC2 - Globale Uberspannung
-481C89	Spannungsversorgung Fahrzeug am HC2 - Globale Unterspannung
-481C8A	Interne Fehler - Master - Fehler RAM Prozessor 1
-481C8B	Interne Fehler - Master - Fehler ROM Prozessor 1
-481C8C	Interne Fehler - Master - Fehler EEPROM Prozessor 1
-481C8D	Interne Fehler - Master - Fehler A/D-Wandler
-481C8E	Interne Fehler - Master - Fehler RAM Prozessor 2
-481C8F	Interne Fehler - Master - Fehler externer RAM Prozessor 2
-481C90	Interne Fehler - Master - Fehler ROM Prozessor 2
-481C91	Interne Fehler - Master - Elektrischer Fehler Prozessor 2
-481C92	Interne Fehler - Master - Fehlfunktion Prozessor 2
-481C93	Interne Fehler - Master - Fehler Kommunikationsprozessor
-481C94	Interne Fehler - Slave - Fehler RAM
-481C95	Interne Fehler - Slave - Fehler ROM
-481C96	Interne Fehler - Slave - Fehler EEPROM
-481C97	Interne Fehler - Slave - Fehler A/D-Wandler
-481C98	Interne Fehler - Slave - Fehler externer RAM
-481C99	Interne Fehler - Slave - Elektrischer Fehler
-481C9A	Interne Fehler - Slave - Fehlfunktion
-481C9B	Codierpruefstempel - Slave nicht geschrieben
-481C9C	Codierpruefstempel - Slave falsch
-481C9D	Funktionsfehler - Gute - Geschwindigkeit Fahrzeug
-481C9E	Funktionsfehler - Gute - Giergeschwindigkeit Fahrzeug
-481C9F	Spannungsversorgung HC2 - Lokale Uberspannung
-481CA0	Spannungsversorgung HC2 - Lokale Unterspannung
-481CA1	Funktionsfehler - Kommunikation - Master-Slave unterbrochen
-481CAF	Interne Fehler - Master - Fehler FlexRay-Tranceiver
-481CB1	Interne Fehler - Master - Kanalausfall
-481CB2	Interne Fehler - Slave - Kanalausfall
-CB041F	Busfehler (Flexray) - Physikalischer Bus Fehler
-CB0420	Busfehler (Flexray) - Controller Fehler
-CB0472	Busfehler (Private CAN) - Bus OFF
-CB0BFF	Diagnosemaster - Dummy Network DTC
-CB1428	Botschaftsfehler (Aussentemperatur, ID: A_TEMP) Sender: Kombi, Kombi_Basis - Timeout
-CB142C	Signalfehler (Aussentemperatur, ID: A_TEMP) Sender: Kombi, Kombi_Basis - Ungultig
-CB144E	Signalfehler (Fahrgestellnummer, ID: FAHRGESTELLNUMMER) Sender: CAS, FEM, ICM-QL - Ungultig
-CB1482	Botschaftsfehler (Fahrgestellnummer, ID: FAHRGESTELLNUMMER) Sender: CAS, FEM, ICM-QL - Timeout
-CB14AC	Botschaftsfehler (Fahrzeugzustand, ID: FZZSTD) Sender: FEM, JBBF - Timeout
-CB14B2	Signalfehler (Fahrzeugzustand, ID: FZZSTD) Sender: FEM, JBBF - Ungultig
-CB14B3	Signalfehler (Fahrzeugzustand, ID: FZZSTD) Sender: FEM, JBBF - Undefiniert
-CB14B8	Botschaftsfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Timeout
-CB14B9	Botschaftsfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Checksumme
-CB14BA	Botschaftsfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Alive
-CB14BE	Signalfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Ungultig
-CB14BF	Signalfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Undefiniert
-CB14C2	Botschaftsfehler (Giergeschwindigkeit Fahrzeug, ID: VYAW_VEH) Sender: ICM_QL - Timeout
-CB14C3	Botschaftsfehler (Giergeschwindigkeit Fahrzeug, ID: VYAW_VEH) Sender: ICM_QL - Checksumme
-CB14C4	Botschaftsfehler (Giergeschwindigkeit Fahrzeug, ID: VYAW_VEH) Sender: ICM_QL - Alive
-CB14C8	Signalfehler (Giergeschwindigkeit Fahrzeug, ID: VYAW_VEH) Sender: ICM_QL - Ungultig
-CB14C9	Signalfehler (Giergeschwindigkeit Fahrzeug, ID: VYAW_VEH) Sender: ICM_QL - Undefiniert
-CB14F2	Botschaftsfehler (Kilometerstand/Reichweite, ID: KILOMETERSTAND) Sender: Kombi, Kombi_Basis - Timeout
-CB14F6	Signalfehler (Kilometerstand/Reichweite, ID: KILOMETERSTAND) Sender: Kombi, Kombi_Basis - Ungultig
-CB14F8	Botschaftsfehler (Klemmen, ID: KLEMMEN) Sender: CAS, FEM - Timeout
-CB14F9	Botschaftsfehler (Klemmen, ID: KLEMMEN) Sender: CAS, FEM - Checksumme
-CB14FA	Botschaftsfehler (Klemmen, ID: KLEMMEN) Sender: CAS, FEM - Alive
-CB14FC	Signalfehler (Klemmen, ID: KLEMMEN) Sender: CAS, FEM - Ungultig
-CB14FD	Signalfehler (Klemmen, ID: KLEMMEN) Sender: CAS, FEM - Undefiniert
-CB151C	Signalfehler (Langsbeschleunigung Schwerpunkt, ID: ACLNX_MASSCNTR) Sender: ICM_QL - Ungultig
-CB151D	Signalfehler (Langsbeschleunigung Schwerpunkt, ID: ACLNX_MASSCNTR) Sender: ICM_QL - Undefiniert
-CB1542	Botschaftsfehler (Querbeschleunigung Schwerpunkt, ID: ACLNY_MASSCNTR) Sender: ICM_QL - Timeout
-CB1543	Botschaftsfehler (Querbeschleunigung Schwerpunkt, ID: ACLNY_MASSCNTR) Sender: ICM_QL - Checksumme
-CB1544	Botschaftsfehler (Querbeschleunigung Schwerpunkt, ID: ACLNY_MASSCNTR) Sender: ICM_QL - Alive
-CB1548	Signalfehler (Querbeschleunigung Schwerpunkt, ID: ACLNY_MASSCNTR) Sender: ICM_QL - Ungultig
-CB1549	Signalfehler (Querbeschleunigung Schwerpunkt, ID: ACLNY_MASSCNTR) Sender: ICM_QL - Undefiniert
-CB158C	Botschaftsfehler (Relativzeit, ID: RELATIVZEIT) Sender: Kombi, Kombi_Basis - Timeout
-CB1590	Signalfehler (Relativzeit, ID: RELATIVZEIT) Sender: Kombi, Kombi_Basis - Ungultig
-CB1591	Signalfehler (Relativzeit, ID: RELATIVZEIT) Sender: Kombi, Kombi_Basis - Undefiniert
-CB15A0	Botschaftsfehler (Status Anhanger, ID: STAT_ANHAENGER) Sender: AHM - Timeout
-CB15A4	Signalfehler (Status Anhanger, ID: STAT_ANHAENGER) Sender: AHM - Ungultig
-CB15A5	Signalfehler (Status Anhanger, ID: STAT_ANHAENGER) Sender: AHM - Undefiniert
-CB1612	Botschaftsfehler (Steuerung Sensor Radar Heck, ID: CTR_SENS_RADA_REAR) Sender: ICM_QL - Timeout
-CB1613	Botschaftsfehler (Steuerung Sensor Radar Heck, ID: CTR_SENS_RADA_REAR) Sender: ICM_QL - Checksumme
-CB1614	Botschaftsfehler (Steuerung Sensor Radar Heck, ID: CTR_SENS_RADA_REAR) Sender: ICM_QL - Alive
-CB1618	Signalfehler (Steuerung Sensor Radar Heck, ID: CTR_SENS_RADA_REAR) Sender: ICM_QL - Ungultig
-CB1619	Signalfehler (Steuerung Sensor Radar Heck, ID: CTR_SENS_RADA_REAR) Sender: ICM_QL - Undefiniert
-CB16A0	Botschaftsfehler (Private CAN Testnachricht, ID: ) Sender: - Timeout
-CB16DC	Botschaftsfehler (Status Anzeige Fahrdynamik, ID: ST_DISP_DRDY) Sender: Kombi, Kombi_Basis - Timeout
-CB16DD	Botschaftsfehler (Status Anzeige Fahrdynamik, ID: ST_DISP_DRDY) Sender: Kombi, Kombi_Basis - Checksumme
-CB16DE	Botschaftsfehler (Status Anzeige Fahrdynamik, ID: ST_DISP_DRDY) Sender: Kombi, Kombi_Basis - Alive
-CB16E1	Signalfehler (Status Anzeige Fahrdynamik, ID: ST_DISP_DRDY) Sender: Kombi, Kombi_Basis - Ungultig
-CB16E2	Signalfehler (Status Anzeige Fahrdynamik, ID: ST_DISP_DRDY) Sender: Kombi, Kombi_Basis - Undefiniert
-CB1744	Botschaftsfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME1 - Timeout
-CB1745	Botschaftsfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME1 - Checksumme
-CB1746	Botschaftsfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME1 - Alive
-CB19AB	Signalfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME1 - Ungultig
-CB1A3E	Signalfehler (Geschwindigkeit Fahrzeug, ID: V_VEH) Sender: ICM_QL - Qualifier
-CB1A3F	Signalfehler (Giergeschwindigkeit Fahrzeug, ID: VYAW_VEH) Sender: ICM_QL - Qualifier
-CB1A57	Signalfehler (Langsbeschleunigung Schwerpunkt, ID: ACLNX_MASSCNTR) Sender: ICM_QL - Qualifier
-CB1A62	Signalfehler (Querbeschleunigung Schwerpunkt, ID: ACLNY_MASSCNTR) Sender: ICM_QL - Qualifier
-CB1B2C	Botschaftsfehler (Langsbeschleunigung Schwerpunkt, ID: ACLNX_MASSCNTR) Sender: ICM_QL - Timeout
-CB1B2E	Botschaftsfehler (Langsbeschleunigung Schwerpunkt, ID: ACLNX_MASSCNTR) Sender: ICM_QL - Checksumme
-CB1B2F	Botschaftsfehler (Langsbeschleunigung Schwerpunkt, ID: ACLNX_MASSCNTR) Sender: ICM_QL - Alive
-CB2C05	Signalfehler (Aussentemperatur, ID: A_TEMP) Sender: Kombi, Kombi_Basis - Undefiniert
-CB2C0D	Signalfehler (Daten Antriebsstrang 2, ID: DT_PT_2) Sender: DME1 - Undefiniert
-CB2C1A	Signalfehler (Fahrgestellnummer, ID: FAHRGESTELLNUMMER) Sender: CAS, FEM - Undefiniert
-CB2C2A	Signalfehler (Kilometerstand/Reichweite, ID: KILOMETERSTAND) Sender: Kombi, Kombi_Basis - Undefiniert
-CB2C60	Signalfehler (Status Anzeige Fahrdynamik, ID: ST_DISP_DRDY) Sender: Kombi, Kombi_Basis - Qualifier
-FFFFFF	unbekannter Fehlerort
+020800	Energy saving mode - active
+02FF08	Diagnostic master - dummy application DTC
+481C80	Coding - control unit not coded
+481C81	Function error - master - temporary blindness
+481C82	Function error - master - calibration error
+481C83	Function error - slave - temporary blindness
+481C84	Function error - slave - calibration error
+481C85	Flashing - incompatible software version
+481C86	Coding check stamp - master not written
+481C87	Coding check stamp - master wrong
+481C88	Vehicle power supply at HC2 - global overvoltage
+481C89	Vehicle power supply at HC2 - global undervoltage
+481C8A	Internal errors - master - RAM error processor 1
+481C8B	Internal errors - master - ROM error processor 1
+481C8C	Internal errors - master - EEPROM error processor 1
+481C8D	Internal errors - master - A/D converter error
+481C8E	Internal errors - master - RAM error processor 2
+481C8F	Internal errors - master - external RAM error processor 2
+481C90	Internal errors - master - ROM error processor 2
+481C91	Internal errors - master - electrical error processor 2
+481C92	Internal errors - master - malfunction processor 2
+481C93	Internal errors - master - communication processor error
+481C94	Internal errors - slave - RAM error
+481C95	Internal errors - slave - ROM error
+481C96	Internal errors - slave - EEPROM error
+481C97	Internal errors - slave - A/D converter error
+481C98	Internal errors - slave - external RAM error
+481C99	Internal errors - slave - electrical error
+481C9A	Internal errors - slave - malfunction
+481C9B	Coding check stamp - slave not written
+481C9C	Coding check stamp - slave wrong
+481C9D	Function error - quality - vehicle speed
+481C9E	Function error - quality - vehicle yaw rate
+481C9F	Power supply HC2 - local overvoltage
+481CA0	Power supply HC2 - local undervoltage
+481CA1	Function error - communication - master-slave interrupted
+481CAF	Internal errors - master - FlexRay transceiver error
+481CB1	Internal errors - master - channel failure
+481CB2	Internal errors - slave - channel failure
+CB041F	Bus error (Flexray) - physical bus error
+CB0420	Bus error (Flexray) - controller error
+CB0472	Bus error (private CAN) - Bus OFF
+CB0BFF	Diagnostic master - dummy network DTC
+CB1428	Message error (outside temperature, ID: A_TEMP) transmitter: Kombi, Kombi_Basis - Timeout
+CB142C	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, Kombi_Basis - Invalid
+CB144E	Signal error (vehicle identification number, ID: FAHRGESTELLNUMMER) Transmitter: CAS, FEM, ICM-QL - Invalid
+CB1482	Message error (vehicle identification number, ID: FAHRGESTELLNUMMER) transmitter: CAS, FEM, ICM-QL - Timeout
+CB14AC	Message error (vehicle condition, ID: FZZSTD) transmitter: FEM, JBBF - Timeout
+CB14B2	Signal error (vehicle condition, ID: FZZSTD) Transmitter: FEM, JBBF - Invalid
+CB14B3	Signal error (vehicle condition, ID: FZZSTD) Transmitter: FEM, JBBF - Undefined
+CB14B8	Message error (vehicle speed, ID: V_VEH) transmitter: ICM_QL - Timeout
+CB14B9	Message error (vehicle speed, ID: V_VEH) transmitter: ICM_QL - checksum
+CB14BA	Message error (vehicle speed, ID: V_VEH) transmitter: ICM_QL - Alive
+CB14BE	Signal error (vehicle speed, ID: V_VEH) Transmitter: ICM_QL - Invalid
+CB14BF	Signal error (vehicle speed, ID: V_VEH) Transmitter: ICM_QL - Undefined
+CB14C2	Message error (vehicle yaw rate, ID: VYAW_VEH) transmitter: ICM_QL - Timeout
+CB14C3	Message error (vehicle yaw rate, ID: VYAW_VEH) transmitter: ICM_QL - checksum
+CB14C4	Message error (vehicle yaw rate, ID: VYAW_VEH) transmitter: ICM_QL - Alive
+CB14C8	Signal error (vehicle yaw rate, ID: VYAW_VEH) Transmitter: ICM_QL - Invalid
+CB14C9	Signal error (vehicle yaw rate, ID: VYAW_VEH) Transmitter: ICM_QL - Undefined
+CB14F2	Message error (mileage/range, ID: KILOMETERSTAND) transmitter: Kombi, Kombi_Basis - Timeout
+CB14F6	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, Kombi_Basis - Invalid
+CB14F8	Message error (terminals, ID: KLEMMEN) transmitter: CAS, FEM - Timeout
+CB14F9	Message error (terminals, ID: KLEMMEN) transmitter: CAS, FEM - checksum
+CB14FA	Message error (terminals, ID: KLEMMEN) transmitter: CAS, FEM - Alive
+CB14FC	Signal error (terminals, ID: KLEMMEN) Transmitter: CAS, FEM - Invalid
+CB14FD	Signal error (terminals, ID: KLEMMEN) Transmitter: CAS, FEM - Undefined
+CB151C	Signal error (longitudinal acceleration center of gravity, ID: ACLNX_MASSCNTR) Transmitter: ICM_QL - Invalid
+CB151D	Signal error (longitudinal acceleration center of gravity, ID: ACLNX_MASSCNTR) Transmitter: ICM_QL - Undefined
+CB1542	Message error (lateral acceleration center of gravity, ID: ACLNY_MASSCNTR) transmitter: ICM_QL - Timeout
+CB1543	Message error (lateral acceleration center of gravity, ID: ACLNY_MASSCNTR) transmitter: ICM_QL - checksum
+CB1544	Message error (lateral acceleration center of gravity, ID: ACLNY_MASSCNTR) transmitter: ICM_QL - Alive
+CB1548	Signal error (lateral acceleration center of gravity, ID: ACLNY_MASSCNTR) Transmitter: ICM_QL - Invalid
+CB1549	Signal error (lateral acceleration center of gravity, ID: ACLNY_MASSCNTR) Transmitter: ICM_QL - Undefined
+CB158C	Message error (relative time, ID: RELATIVZEIT) transmitter: Kombi, Kombi_Basis - Timeout
+CB1590	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, Kombi_Basis - Invalid
+CB1591	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, Kombi_Basis - Undefined
+CB15A0	Message error (status trailer, ID: STAT_ANHAENGER) transmitter: AHM - Timeout
+CB15A4	Signal error (status trailer, ID: STAT_ANHAENGER) Transmitter: AHM - Invalid
+CB15A5	Signal error (status trailer, ID: STAT_ANHAENGER) Transmitter: AHM - Undefined
+CB1612	Message error (control sensor radar rear, ID: CTR_SENS_RADA_REAR) transmitter: ICM_QL - Timeout
+CB1613	Message error (control sensor radar rear, ID: CTR_SENS_RADA_REAR) transmitter: ICM_QL - checksum
+CB1614	Message error (control sensor radar rear, ID: CTR_SENS_RADA_REAR) transmitter: ICM_QL - Alive
+CB1618	Signal error (control rear radar sensor, ID: CTR_SENS_RADA_REAR) Transmitter: ICM_QL - Invalid
+CB1619	Signal error (control rear radar sensor, ID: CTR_SENS_RADA_REAR) Transmitter: ICM_QL - Undefined
+CB16A0	Message error (private CAN test message, ID: ) transmitter: - Timeout
+CB16DC	Message error (status display driving dynamics, ID: ST_DISP_DRDY) transmitter: Kombi, Kombi_Basis - Timeout
+CB16DD	Message error (status display driving dynamics, ID: ST_DISP_DRDY) transmitter: Kombi, Kombi_Basis - checksum
+CB16DE	Message error (status display driving dynamics, ID: ST_DISP_DRDY) transmitter: Kombi, Kombi_Basis - Alive
+CB16E1	Signal error (status display driving dynamics, ID: ST_DISP_DRDY) Transmitter: Kombi, Kombi_Basis - Invalid
+CB16E2	Signal error (status display driving dynamics, ID: ST_DISP_DRDY) Transmitter: Kombi, Kombi_Basis - Undefined
+CB1744	Message error (data drivetrain 2, ID: DT_PT_2) transmitter: DME1 - Timeout
+CB1745	Message error (data drivetrain 2, ID: DT_PT_2) transmitter: DME1 - checksum
+CB1746	Message error (data drivetrain 2, ID: DT_PT_2) transmitter: DME1 - Alive
+CB19AB	Signal error (data drivetrain 2, ID: DT_PT_2) Transmitter: DME1 - Invalid
+CB1A3E	Signal error (vehicle speed, ID: V_VEH) Transmitter: ICM_QL - Qualifier
+CB1A3F	Signal error (vehicle yaw rate, ID: VYAW_VEH) Transmitter: ICM_QL - Qualifier
+CB1A57	Signal error (longitudinal acceleration center of gravity, ID: ACLNX_MASSCNTR) Transmitter: ICM_QL - Qualifier
+CB1A62	Signal error (lateral acceleration center of gravity, ID: ACLNY_MASSCNTR) Transmitter: ICM_QL - Qualifier
+CB1B2C	Message error (longitudinal acceleration center of gravity, ID: ACLNX_MASSCNTR) transmitter: ICM_QL - Timeout
+CB1B2E	Message error (longitudinal acceleration center of gravity, ID: ACLNX_MASSCNTR) transmitter: ICM_QL - checksum
+CB1B2F	Message error (longitudinal acceleration center of gravity, ID: ACLNX_MASSCNTR) transmitter: ICM_QL - Alive
+CB2C05	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, Kombi_Basis - Undefined
+CB2C0D	Signal error (data drivetrain 2, ID: DT_PT_2) Transmitter: DME1 - Undefined
+CB2C1A	Signal error (vehicle identification number, ID: FAHRGESTELLNUMMER) Transmitter: CAS, FEM - Undefined
+CB2C2A	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, Kombi_Basis - Undefined
+CB2C60	Signal error (status display driving dynamics, ID: ST_DISP_DRDY) Transmitter: Kombi, Kombi_Basis - Qualifier
+FFFFFF	unknown fault location

@@ -1,60 +1,60 @@
-022B00	Energiesparmode aktiv
+022B00	Energy saving mode active
 02FF2B	DM Test Application
-480380	Hardwarefehler Steuergerat
-480381	Uberwachung
-480382	Fahrgestellnummervergleich
-480383	Unterspannung Klemme 15n oder 30 (< 9 V)
-480384	Uberspannung Klemme 15n oder 30 (> 15 V)
-480385	Motorblockade
-480386	Codierdatenfehler
-480387	Motorpositionssensor
-480388	Motorspannung, Motorstrom
-480389	Motorposition
-48038A	unbekannter Fehlerort
-48038B	Selbsthemmungsuberwachung
-48038C	Kombinierte Lage- und Drehzahluberwachnung
-48038D	Spurstangenlagesensor
-48038E	Diversitares Rechnen
-48038F	Flashfehler
-480390	Betriebsystem
-480391	Klemme 30
-480393	Motorposition initialisieren
-480394	Aufstartverzogerung
-480395	Unterspannung Klemme 15n (< 9 V)
-480396	Unterspannung Klemme 30 (< 9 V)
-480397	Uberspannung Klemme 15n (> 15 V)
-480398	Uberspannung Klemme 30 (> 15 V)
-480399	Elmosfehler
-48039A	Softwarefehler
-48039B	Taskuberwachungsfehler
-48039C	Endstufenubertemperatur
-48039D	Zwischenkreisfehler
-48039E	Endstufenfehler
-48039F	AD-Wandlerfehler
-4803A0	Selbsthemmung zu gering
-4803A2	Uberlastschutz
-4803A3	Spurstangenlagesensor
-4803A4	Spurstangenlagesensor
-4803A5	Entfall Freigabe Auslenkung durch ICM
-4803A6	Auslenkung abgebrochen mit Fehler
-D3C41F	Flexray physikalischer Busfehler
-D3C420	Flexray Controllerfehler
+480380	Hardware error control unit
+480381	Monitoring
+480382	Vehicle identification number comparison
+480383	Undervoltage terminal 15n or 30 (< 9 V)
+480384	Overvoltage terminal 15n or 30 (> 15 V)
+480385	Motor blockage
+480386	Coding data error
+480387	Motor position sensor
+480388	Motor voltage, motor current
+480389	Motor position
+48038A	unknown fault location
+48038B	Self-locking monitoring
+48038C	Combined position and speed monitoring
+48038D	Tie rod position sensor
+48038E	Diverse computing
+48038F	Flash error
+480390	Operating system
+480391	Terminal 30
+480393	Initialize motor position
+480394	Start-up delay
+480395	Undervoltage terminal 15n (< 9 V)
+480396	Undervoltage terminal 30 (< 9 V)
+480397	Overvoltage terminal 15n (> 15 V)
+480398	Overvoltage terminal 30 (> 15 V)
+480399	Elmos error
+48039A	Software error
+48039B	Task monitoring error
+48039C	Output stage overtemperature
+48039D	DC link error
+48039E	Output stage error
+48039F	A/D converter error
+4803A0	Self-locking too low
+4803A2	Overload protection
+4803A3	Tie rod position sensor
+4803A4	Tie rod position sensor
+4803A5	Release of deflection by ICM omitted
+4803A6	Deflection aborted with error
+D3C41F	FlexRay physical bus error
+D3C420	FlexRay controller error
 D3CBFF	DM Test Network
-D3D400	Kommunikation Zeituberschreitung
-D3D401	Botschaft (Sollwinkel von ICM-QL) Fehler
-D3D402	Botschaft (Klemmen von CAS) Fehler
-D3D403	Botschaft (Fahrgestellnummer von CAS) Fehler
-D3D404	Botschaft (Langsbeschleunigung Schwerpunkt von ICM-QL) Fehler
-D3D405	Botschaft (Vertikalbeschleunigung Schwerpunkt von ICM_QL) Fehler
-D3D406	Botschaft (Ist Lenkwinkel Vorderachse von ICM-QL) Fehler
-D3D407	Botschaft (Geschwindigkeit Fahrzeug von ICM-QL) Fehler
-D3D408	Botschaft (Hohenstand Fahrzeug von ICM-QL) Fehler
-D3D409	Botschaft (ZV und Klappenzustand von CAS) Fehler
-D3D40A	Botschaft (Ist Bremsmoment Summe von DSC) Fehler
-D3D40B	Botschaft (Status Stabilisierung DSC von DSC) Fehler
-D3D40C	Botschaft (Ist Drehzahl Rad von DSC) Fehler
-D3D40D	Botschaft (Radmoment Antrieb 1 von DME1) Fehler
-D3D40E	Botschaft (Ist Anzahl Geberflanken Rad von DSC) Fehler
-D3D40F	Botschaft (Drehmoment Kurbelwelle 1 von DME1) Fehler
-D3D410	Winkelfehler ICM
-FFFFFF	unbekannter Fehlerort
+D3D400	Communication timeout
+D3D401	Message (setpoint angle from ICM-QL) error
+D3D402	Message (terminals from CAS) error
+D3D403	Message (vehicle identification number from CAS) error
+D3D404	Message (longitudinal acceleration center of gravity from ICM-QL) error
+D3D405	Message (vertical acceleration center of gravity from ICM_QL) error
+D3D406	Message (actual front axle steering angle from ICM-QL) error
+D3D407	Message (vehicle speed from ICM-QL) error
+D3D408	Message (vehicle ride height from ICM-QL) error
+D3D409	Message (central locking and flap status from CAS) error
+D3D40A	Message (actual total braking torque from DSC) error
+D3D40B	Message (status stabilization DSC from DSC) error
+D3D40C	Message (actual wheel speed from DSC) error
+D3D40D	Message (wheel torque drive 1 from DME1) error
+D3D40E	Message (actual number of wheel sensor edges from DSC) error
+D3D40F	Message (crankshaft torque 1 from DME1) error
+D3D410	Angle error ICM
+FFFFFF	unknown fault location

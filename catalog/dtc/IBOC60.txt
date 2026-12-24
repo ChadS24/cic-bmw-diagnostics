@@ -3,8 +3,8 @@
 00A52A	Error_DSP_Fault.
 00A52B	Error_Antenna_Fault.
 00A52E	Error_Oasis_Chip_Interrupt_Malfunction.
-00DDCE	Obwohl Shutdown(Execute) geschickt wurde ging das Licht nicht aus. (Error_Light_Not_Off).
-00DDD0	Ringbruchdiagnose wurde durchgefuehrt (Error_Ring_Diagnose).
-00DDD1	Lange und/oder haeufige Unlocks (Error_Unlock_Long).
-00DDD2	Ein Device hat sich wegen Uebertemperatur abgeschaltet (Error_Temp_Shutdown).
+00DDCE	Although shutdown(Execute) was sent the light did not go out. (Error_Light_Not_Off).
+00DDD0	Ring break diagnosis was performed (Error_Ring_Diagnose).
+00DDD1	Long and/or frequent unlocks (Error_Unlock_Long).
+00DDD2	A device has switched off due to overtemperature (Error_Temp_Shutdown).
 00FFFF	Unknown error location

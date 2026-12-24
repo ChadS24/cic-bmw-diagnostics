@@ -1,14 +1,14 @@
-009312	Energiesparmode aktiv
+009312	Energy saving mode active
 009313	TEMPERATURFUEHLER_LCD
 009315	GWSZ_FEHLER_CAS_ODER_KOMBI
 009316	GWSZ_FEHLER_EEPROM
-009317	EEPROM: Fehler Codierdaten BMW
-009319	Fehler Signal Tank Rohdaten_Fuellstand_Links
-00931A	Fehler Signal Tank Rohdaten_Fuellstand_Rechts
+009317	EEPROM: error coding data BMW
+009319	Error signal tank Rohdaten_Fuellstand_Links
+00931A	Error signal tank Rohdaten_Fuellstand_Rechts
 00931B	AUSSENTEMPERATURSENSOR
-00931C	Kurzschluss Display-Heizung
-00931D	BORDNETZSPANNUNG, UEBERSPANNUNG ODER UNTERSPANNUNG
-00931E	EEPROM: Fehler Codierdaten Lieferant
+00931C	Short circuit display heating
+00931D	VEHICLE ELECTRICAL SYSTEM VOLTAGE, OVERVOLTAGE OR UNDERVOLTAGE
+00931E	EEPROM: error coding data supplier
 00A3A8	CAN_NO ID
 00A3A9	CAN_ID_1EE_ERROR_Ausfall_Botschaft_LSS
 00A3AA	CAN_ID_1D2_ERROR_Botschaft_Getriebedaten
@@ -32,21 +32,21 @@
 00A3C3	RDC_AUSFALL_NETZWERKMANAGMENT
 00A3C7	Luftfeder_AUSFALL_NETZWERKMANAGMENT
 00A548	ID_Ausfall 1FCh AFS
-00A549	ID_Ausfall 315h Fahrzeugmodus
-00A54A	Checksummenfehler Antwort CAS auf CAN-Anfrage ID 394h
-00A54B	ID_Ausfall oder Alive EPS
-00A54C	ID_Ausfall Rohdaten Fuellstand Tank
-00A54D	ID_Ausfall oder Alive EKP
-00A54E	ID_Ausfall oder Alive Sitzlehnenverriegelung Fahrer
-00A54F	ID_Ausfall oder Alive Sitzlehnenverriegelung Beifahrer
-00A550	ID_Ausfall 1A0h Geschwindigkeit
-00A551	ID_Ausfall 0x34F Kontakt Handbremse
-00A553	CBS-EEPROM-Lesefehler
-00A554	Alive Telefon
-00A555	Sitzbelegung Gurtkontakte
-00A556	Ausfall HDC-Anzeige
-00A557	Debuginfo Kombi
-00A559	KL30g_f Abschaltung
+00A549	ID_Ausfall 315h vehicle mode
+00A54A	Checksum error response CAS to CAN request ID 394h
+00A54B	ID_Ausfall or alive EPS
+00A54C	ID_Ausfall raw data tank fill level
+00A54D	ID_Ausfall or alive EKP
+00A54E	ID_Ausfall or alive backrest lock driver
+00A54F	ID_Ausfall or alive backrest lock passenger
+00A550	ID_Ausfall 1A0h speed
+00A551	ID_Ausfall 0x34F contact handbrake
+00A553	CBS EEPROM read error
+00A554	Alive telephone
+00A555	Seat occupancy belt contacts
+00A556	Failure HDC display
+00A557	Debug info instrument cluster
+00A559	KL30g_f shutdown
 00E104	CAN LOW ERROR
 00E105	CAN HIGH ERROR
 00E106	GROUND SHIFT ERROR
@@ -59,4 +59,4 @@
 00E141	CAN unplausibles_Signal_gesendet
 00E142	CAN Telegramm_Timeout_senden
 00E143	CAN Fehler_Senden_NM-Botschaft
-00FFFF	unbekannter Fehlerort
+00FFFF	unknown fault location

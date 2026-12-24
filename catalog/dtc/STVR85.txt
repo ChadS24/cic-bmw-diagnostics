@@ -24,54 +24,54 @@
 0096BF	Time out ID 71H (SIM)
 0096C0	Coding data Checksum error
 0096C1	Stack Overflow
-0096C2	Pre-Drive-Check_3 : to few telegrams
+0096C2	Pre-Drive-Check_3 : too few telegrams
 0096C3	Pre-Drive-Check_3 : Data error in telegrams
 0096C4	Pre-Drive-Check_3 : Transfer error
-0096C5	unplausible crash severity
-0096C6	Short cut or Interruption H/L-Side-Switch detonation circuit1 (E85: not used)
-0096C7	Short cut detonation circuit1 (E85: not used) to Ground
-0096C8	Short cut detonation circuit1 (E85: not used) to Plus
-0096C9	Resistor detonation pill detonation circuit1 (E85: not used) to few
-0096CA	Resistor detonation pill detonation circuit1 (E85: not used) to big
+0096C5	implausible crash severity
+0096C6	Short circuit or Interruption H/L-Side-Switch detonation circuit1 (E85: not used)
+0096C7	Short circuit detonation circuit1 (E85: not used) to Ground
+0096C8	Short circuit detonation circuit1 (E85: not used) to Plus
+0096C9	Resistor detonation pill detonation circuit1 (E85: not used) too low
+0096CA	Resistor detonation pill detonation circuit1 (E85: not used) too large
 0096CB	Resistor detonation pill detonation circuit1 (E85: not used) not measured
-0096CC	Interruption detonation circuit1 (E85: not used)
-0096CD	Voltage detonation circuit1 (E85: not used) n.i.O.
-0096CE	Detonation capacity detonation circuit1 (E85: not used) n.i.O.
-0096CF	Coding/Configuration detonation circuit1 (E85: not used) dissonant
-0096D0	Interruption Discharge circuit detonation circuit1 (E85: not used)
-0096D1	Short cut or Interruption H/L-Side-Switch detonation circuit2 (E85: not used)
-0096D2	Short cut detonation circuit2 (E85: not used) to Ground
-0096D3	Short cut detonation circuit2 (E85: not used) to Plus
-0096D4	Resistor detonation pill detonation circuit2 (E85: not used) to few
-0096D5	Resistor detonation pill detonation circuit2 (E85: not used) to big
+0096CC	Interruption firing circuit1 (E85: not used)
+0096CD	Voltage detonation circuit1 (E85: not used) not OK
+0096CE	Detonation capacity detonation circuit1 (E85: not used) not OK
+0096CF	Coding/Configuration firing circuit1 (E85: not used) inconsistent
+0096D0	Interruption Discharge circuit firing circuit1 (E85: not used)
+0096D1	Short circuit or Interruption H/L-Side-Switch detonation circuit2 (E85: not used)
+0096D2	Short circuit detonation circuit2 (E85: not used) to Ground
+0096D3	Short circuit detonation circuit2 (E85: not used) to Plus
+0096D4	Resistor detonation pill detonation circuit2 (E85: not used) too low
+0096D5	Resistor detonation pill detonation circuit2 (E85: not used) too large
 0096D6	Resistor detonation pill detonation circuit2 (E85: not used) not measured
-0096D7	Interruption detonation circuit2 (E85: not used)
-0096D8	Voltage detonation circuit2 (E85: not used) n.i.O.
-0096D9	Detonation capacity detonation circuit2 (E85: not used) n.i.O.
-0096DA	Coding/Configuration detonation circuit2 (E85: not used) dissonant
-0096DB	Interruption Discharge circuit detonation circuit2 (E85: not used)
+0096D7	Interruption firing circuit2 (E85: not used)
+0096D8	Voltage detonation circuit2 (E85: not used) not OK
+0096D9	Detonation capacity detonation circuit2 (E85: not used) not OK
+0096DA	Coding/Configuration firing circuit2 (E85: not used) inconsistent
+0096DB	Interruption Discharge circuit firing circuit2 (E85: not used)
 0096DD	Error in alarm path
 0096DE	Algorithm-parameter inconsistent
 0096DF	EAM-parameter inconsistent
 0096E0	Detonation activated
 0096E1	pressure sensor parity error
 0096E2	pressure sensor SRDY-clock error
-0096E3	pressure sensor Data area Inital oscillating error
+0096E3	pressure sensor data area initial oscillation error
 0096E4	pressure sensor EEPROM inconsistent
 0096E5	pressure sensor self check Time out
 0096E6	pressure sensor filter error
 0096E7	COP-Watchdog faulty
-0096F2	pressure sensor Data area unplausibel
-0096F3	pressure sensor pressure delta unplausibel
+0096F2	pressure sensor Data area implausible
+0096F3	pressure sensor pressure delta implausible
 0096F4	pressure sensor Error at check 1
 0096F5	pressure sensor Error at array-check
 0096F6	pressure sensor Error SIORX overrun
 0096F7	Energy saving mode active
 0096F8	Communcation with Detonation-Ic failed
-0096F9	Short cut or Interruption Low-Side-Switch ZK1
-0096FA	Short cut or Interruption High-Side-Switch ZK1
-0096FB	Short cut or Interruption Low-Side-Switch ZK2
-0096FC	Short cut or Interruption High-Side-Switch ZK2
+0096F9	Short circuit or Interruption Low-Side-Switch ZK1
+0096FA	Short circuit or Interruption High-Side-Switch ZK1
+0096FB	Short circuit or Interruption Low-Side-Switch ZK2
+0096FC	Short circuit or Interruption High-Side-Switch ZK2
 0096FD	Voltage control ASE below lower limiting value
 0096FE	Voltage control ASE upper limiting value exceeded
 0096FF	Coding not complete
