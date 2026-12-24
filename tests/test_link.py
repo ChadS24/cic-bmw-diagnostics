@@ -42,9 +42,18 @@ class Car:
     def __init__(self, fault):
         self.fault, self.requests, self.sessions, self.dropped, self.sent = fault, 0, 0, 0, []
         self.s = socket.socket()
+        self.s.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)   # server-closed clients leave TIME_WAIT on 10200
         self.s.bind(('127.0.0.1', 10200))
         self.s.listen(8)
         threading.Thread(target=self.accept, daemon=True).start()
+
+    def close(self):
+        # Linux: close() alone does not wake the accept() thread, which keeps the port bound; shutdown() does.
+        try:
+            self.s.shutdown(socket.SHUT_RDWR)
+        except OSError:
+            pass                                        # Windows: ENOTCONN on a listening socket; close() suffices there
+        self.s.close()
 
     def accept(self):
         try:
@@ -123,7 +132,7 @@ def main():
         car = Car(fault)
         out = subprocess.run([str(exe)], cwd=ROOT, env=env, capture_output=True, text=True, encoding='utf-8',
                              errors='replace', timeout=200).stdout
-        car.s.close()
+        car.close()
         rows = [l[4:] for l in out.splitlines() if l.startswith('ROW (')]
         unread = [l for l in rows if l.startswith('(?)')]
         ok = len(rows) == len(UNITS) and len(unread) == (1 if fault == 'most' else 0)
