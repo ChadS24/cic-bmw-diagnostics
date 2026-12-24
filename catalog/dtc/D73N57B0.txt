@@ -624,7 +624,7 @@
 004A71	DDE control unit internal (IVPSplyStopDCDC_0)
 004A72	Engine speed limitation with vehicle stationary
 004A74	Message (ST_GSG_LIN, 0x18, LIN)
-004A79	Message (Fehler_Status_GSG_LIN, 0x17, LIN)
+004A79	Message (GSG error status LIN, 0x17, LIN)
 004A7A	Belt-driven starter generator (Layer_SGRTEMP)
 004A7B	Belt-driven starter generator (Layer_SGRSTABB)
 004A7D	Torque monitoring DCC
@@ -957,8 +957,8 @@
 004CAA	Generator (Layer_GENEL)
 004CAE	Exhaust gas recirculation actuator position sensor, signal
 004CAF	DDE control unit internal (EngICO)
-004CB0	Message (Status_Klemmenanforderung, 0x365)
-004CB1	Message (Status_Klemmenanforderung, 0x365)
+004CB0	Message (terminal request status, 0x365)
+004CB1	Message (terminal request status, 0x365)
 004CB4	Enable line to CAS, activation
 004CB7	Clutch switch, plausibility
 004CB8	Message (ANZEIGE_GETRIEBE, 0x1D2)

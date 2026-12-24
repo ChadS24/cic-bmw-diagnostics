@@ -114,11 +114,11 @@
 48093D	Valves general - too many individual faults detected
 48093E	Valve relay - startup test: VR does not close during startup test
 48093F	Valve relay - activation information via SP interface shows no effect.
-480940	Valve relay - startup test: medium or high-resistance short circuit of Spannungsversorgung_VR or valve to ground
+480940	Valve relay - startup test: medium or high-resistance short circuit of VR power supply or valve to ground
 480941	Valve relay - startup test: closed
 480942	Valve relay - startup test: power supply VR too low
 480943	Valve relay - cyclic test: short circuit to Uz
-480944	Valve relay - cyclic test: medium or high-resistance short circuit of Spannungsversorgung_VR or the valve to ground
+480944	Valve relay - cyclic test: medium or high-resistance short circuit of VR power supply or the valve to ground
 480945	Inlet valve - front left - error during cyclic valve and relay test
 480946	Inlet valve - front left - general error
 480947	Inlet valve - front left - drift error: valve voltage defective
@@ -154,7 +154,7 @@
 480965	Local power supply - overvoltage
 480966	Wheel speed sensor - general - short circuit of a wheel speed sensor voltage line to UBatt
 480967	Local power supply - voltage peak on Uz
-480968	Control unit internal - Bosch - Ecu - measured Uz Versorgungsspannung_Klemme_15 too low (voltage divider error)
+480968	Control unit internal - Bosch - Ecu - measured Uz terminal 15 supply voltage too low (voltage divider error)
 480969	Control unit internal - Bosch - Ecu - start-up test: enable cannot be switched on
 48096A	Control unit internal - Bosch - Ecu - start-up test: enable cannot be switched off
 48096B	Control unit internal - Bosch - Ecu - System startup: synchronization timeout
@@ -163,9 +163,9 @@
 48096E	EMF - emergency released, hydraulic standstill functions cannot be activated
 480970	Control unit internal - Bosch - Ecu - Watchdog monitoring reports: data error occurred
 480971	Control unit internal - Bosch - Ecu - Watchdog monitoring reports: status not correct
-480972	Control unit internal - Bosch - Ecu - Plausibility of VASP-U_Bit in relation to Uz Versorgungsspannung_Klemme_15DS
+480972	Control unit internal - Bosch - Ecu - Plausibility of VASP-U_Bit in relation to Uz terminal 15DS supply voltage
 480973	Control unit internal - Bosch - Ecu - DePwm status: software/hardware configurations do not match (DF11i/s)
-480974	Control unit internal - Bosch - Ecu - Status_Raddrehzahlfuehlerausgang of SP interface does not match configuration
+480974	Control unit internal - Bosch - Ecu - wheel speed sensor output status of SP interface does not match configuration
 480977	Control unit internal - Bosch - Ecu - Serial processing interface message in algorithm server faulty
 480979	Control unit internal - Bosch - Ecu - ROM checksum test failed
 48097A	Control unit internal - Bosch - Ecu - RAM addressing test failed
@@ -398,8 +398,8 @@ D35424	Signal error (coach door speed limitation, ID: CODO_LIM_V) Transmitter: C
 D35425	Signal error (coach door speed limitation, ID: CODO_LIM_V) Transmitter: CDM - Undefined
 D35426	Signal error (request total brake torque, ID: RQ_BRTORQ_SUM) Transmitter: ICM_QL - Invalid
 D35427	Signal error (request total brake torque, ID: RQ_BRTORQ_SUM) Transmitter: ICM_QL - Undefined
-D35428	Message error (outside temperature, ID: A_TEMP) transmitter: Kombi, Kombi_Basis - Timeout
-D3542C	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, Kombi_Basis - Invalid
+D35428	Message error (outside temperature, ID: A_TEMP) transmitter: Kombi, instrument cluster base - Timeout
+D3542C	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, instrument cluster base - Invalid
 D3542E	Signal error (wheel torque drive 7, ID: WMOM_DRV_7) Transmitter: DME1 - Qualifier
 D35434	Signal error (request differential brake torque yaw moment distribution, ID: RQ_DIFF_BRTORQ_YMR) Transmitter: ICM_QL - Invalid
 D35435	Signal error (request differential brake torque yaw moment distribution, ID: RQ_DIFF_BRTORQ_YMR) Transmitter: ICM_QL - Undefined
@@ -421,17 +421,17 @@ D35454	Message error (data drivetrain 3, ID: DT_PT_3) transmitter: DME1 - Alive
 D35456	Signal error (data drivetrain 3, ID: DT_PT_3) Transmitter: DME1 - Invalid
 D35457	Signal error (data drivetrain 3, ID: DT_PT_3) Transmitter: DME1 - Undefined
 D3545D	Message error (data brake system engine control, ID: ) transmitter: DME - Timeout
-D3545E	Message error (services - condition based service reset, ID: BOS_RUECKSTELLUNG) transmitter: Kombi, Kombi_Basis - Timeout
+D3545E	Message error (services - condition based service reset, ID: BOS_RUECKSTELLUNG) transmitter: Kombi, instrument cluster base - Timeout
 D3545F	Message error (data brake system engine control, ID: ) transmitter: DME - checksum
 D35460	Message error (data brake system engine control, ID: ) transmitter: DME - Alive
 D35461	Signal error (data brake system engine control, ID: ) Transmitter: DME - Invalid
 D35462	Message error (request differential brake torque yaw moment distribution, ID: RQ_DIFF_BRTORQ_YMR) transmitter: ICM_QL - Timeout
 D35463	Signal error (data brake system engine control, ID: ) Transmitter: DME - Undefined
-D35466	Signal error (services - condition based service reset, ID: BOS_RUECKSTELLUNG) Transmitter: Kombi, Kombi_Basis - Invalid
-D35467	Signal error (services - condition based service reset, ID: BOS_RUECKSTELLUNG) Transmitter: Kombi, Kombi_Basis - Undefined
-D3546E	Message error (services - condition based service reset 2, ID: BOS_RUECKSTELLUNG_2) transmitter: Kombi, Kombi_Basis - Timeout
-D3546F	Signal error (services - condition based service reset 2, ID: BOS_RUECKSTELLUNG_2) Transmitter: Kombi, Kombi_Basis - Invalid
-D35470	Signal error (services - condition based service reset 2, ID: BOS_RUECKSTELLUNG_2) Transmitter: Kombi, Kombi_Basis - Undefined
+D35466	Signal error (services - condition based service reset, ID: BOS_RUECKSTELLUNG) Transmitter: Kombi, instrument cluster base - Invalid
+D35467	Signal error (services - condition based service reset, ID: BOS_RUECKSTELLUNG) Transmitter: Kombi, instrument cluster base - Undefined
+D3546E	Message error (services - condition based service reset 2, ID: BOS_RUECKSTELLUNG_2) transmitter: Kombi, instrument cluster base - Timeout
+D3546F	Signal error (services - condition based service reset 2, ID: BOS_RUECKSTELLUNG_2) Transmitter: Kombi, instrument cluster base - Invalid
+D35470	Signal error (services - condition based service reset 2, ID: BOS_RUECKSTELLUNG_2) Transmitter: Kombi, instrument cluster base - Undefined
 D35473	Message error (actual steering angle front axle reduced, ID: AVL_STEA_FTAX_RED) transmitter: - Timeout
 D35476	Signal error (crankshaft torque 1, ID: TORQ_CRSH_1) Transmitter: DME1 - Invalid
 D35477	Signal error (actual steering angle front axle reduced, ID: AVL_STEA_FTAX_RED) Transmitter: - Invalid
@@ -474,10 +474,10 @@ D354E9	Message error (actual steering angle front axle, ID: AVL_STEA_FTAX) trans
 D354EA	Message error (actual steering angle front axle, ID: AVL_STEA_FTAX) transmitter: ICM_QL - Alive
 D354EE	Signal error (actual steering angle front axle, ID: AVL_STEA_FTAX) Transmitter: ICM_QL - Invalid
 D354EF	Signal error (actual steering angle front axle, ID: AVL_STEA_FTAX) Transmitter: ICM_QL - Undefined
-D354F2	Message error (mileage/range, ID: KILOMETERSTAND) transmitter: Kombi, Kombi_Basis - Timeout
+D354F2	Message error (mileage/range, ID: KILOMETERSTAND) transmitter: Kombi, instrument cluster base - Timeout
 D354F3	Message error (status ZFM, ID: ST_ZFM) transmitter: ICM_QL - checksum
 D354F4	Message error (status ZFM, ID: ST_ZFM) transmitter: ICM_QL - Alive
-D354F6	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, Kombi_Basis - Invalid
+D354F6	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, instrument cluster base - Invalid
 D354F8	Message error (terminals, ID: KLEMMEN) transmitter: CAS, FEM - Timeout
 D354F9	Message error (terminals, ID: KLEMMEN) transmitter: CAS, FEM - checksum
 D354FA	Message error (terminals, ID: KLEMMEN) transmitter: CAS, FEM - Alive
@@ -489,7 +489,7 @@ D3550C	Message error (configuration driving dynamics switch, ID: SU_SW_DRDY) tra
 D35510	Signal error (configuration driving dynamics switch, ID: SU_SW_DRDY) Transmitter: ICM_QL - Invalid
 D35511	Signal error (configuration driving dynamics switch, ID: SU_SW_DRDY) Transmitter: ICM_QL - Undefined
 D35513	Message error (torque crankshaft 1, ID: TORQ_CRSH_1) transmitter: DME1 - Alive
-D3551A	Signal error (LCD brightness control, ID: LCD_BRIG_CLCTR) Transmitter: Kombi, Kombi_Basis - Invalid
+D3551A	Signal error (LCD brightness control, ID: LCD_BRIG_CLCTR) Transmitter: Kombi, instrument cluster base - Invalid
 D3551C	Signal error (longitudinal acceleration center of gravity, ID: ACLNX_MASSCNTR) Transmitter: ICM_QL - Invalid
 D3551D	Signal error (longitudinal acceleration center of gravity, ID: ACLNX_MASSCNTR) Transmitter: ICM_QL - Undefined
 D35528	Message error (vehicle mass/weight, ID: MASS_VEH) transmitter: ICM_QL - Timeout
@@ -527,9 +527,9 @@ D35585	Signal error (wheel torque drive 5, ID: WMOM_DRV_5) Transmitter: DME1 - U
 D35586	Message error (rain sensor wiper speed, ID: WISCHERGESCHWINDIGKEIT) transmitter: FEM, JBBF - Timeout
 D3558A	Signal error (rain sensor wiper speed, ID: WISCHERGESCHWINDIGKEIT) Transmitter: FEM, JBBF - Invalid
 D3558B	Signal error (rain sensor wiper speed, ID: WISCHERGESCHWINDIGKEIT) Transmitter: FEM, JBBF - Undefined
-D3558C	Message error (relative time, ID: RELATIVZEIT) transmitter: Kombi, Kombi_Basis - Timeout
-D35590	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, Kombi_Basis - Invalid
-D35591	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, Kombi_Basis - Undefined
+D3558C	Message error (relative time, ID: RELATIVZEIT) transmitter: Kombi, instrument cluster base - Timeout
+D35590	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, instrument cluster base - Invalid
+D35591	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, instrument cluster base - Undefined
 D35598	Message error (target share steering control, ID: TAR_QTA_CTR_STE) transmitter: ICM_QL - Timeout
 D35599	Message error (target share steering control, ID: TAR_QTA_CTR_STE) transmitter: ICM_QL - checksum
 D3559A	Message error (target share steering control, ID: TAR_QTA_CTR_STE) transmitter: ICM_QL - Alive
@@ -602,7 +602,7 @@ D35757	Message error (specification parameterization I-Brake/HDC, ID: SPEC_PRMSN
 D35758	Message error (specification parameterization I-Brake/HDC, ID: SPEC_PRMSN_IBRK_HDC) transmitter: ICM_QL - Alive
 D357E1	Signal error (request total brake torque, ID: RQ_BRTORQ_SUM) Transmitter: ICM_QL - Qualifier
 D357E2	Signal error (request differential brake torque yaw moment distribution, ID: RQ_DIFF_BRTORQ_YMR) Transmitter: ICM_QL - Qualifier
-D357EA	Message error (LCD brightness control, ID: LCD_BRIG_CLCTR) transmitter: Kombi, Kombi_Basis - Timeout
+D357EA	Message error (LCD brightness control, ID: LCD_BRIG_CLCTR) transmitter: Kombi, instrument cluster base - Timeout
 D358E1	Message error (torque crankshaft 1, ID: TORQ_CRSH_1) transmitter: DME1 - Timeout
 D358F8	Signal error (status distribution longitudinal torque front axle rear axle, ID: ST_REPAT_XTRQ_FTAX_BAX) Transmitter: LMV - Invalid
 D358F9	Signal error (status distribution longitudinal torque front axle rear axle, ID: ST_REPAT_XTRQ_FTAX_BAX) Transmitter: LMV - Undefined
@@ -675,19 +675,19 @@ D35B45	Message error (wheel torque drive 7, ID: WMOM_DRV_7) transmitter: DME1 - 
 D35B47	Signal error (wheel torque drive 7, ID: WMOM_DRV_7) Transmitter: DME1 - Invalid
 D35B48	Signal error (wheel torque drive 7, ID: WMOM_DRV_7) Transmitter: DME1 - Undefined
 D35C09	Message error (vehicle dynamics data estimated, ID: VEH_DYNMC_DT_ESTI) transmitter: ICM_QL - Timeout
-D35C0B	Message error (ride heights EHC, ID: Hoehenstand_EHC) transmitter: EHC - Timeout
+D35C0B	Message error (ride heights EHC, ID: EHC ride height) transmitter: EHC - Timeout
 D35C1B	Message error (status energy generation, ID: ST_ENERG_GEN) transmitter: DME1 - Timeout
-D35C34	Message error (ride heights EHC, ID: Hoehenstand_EHC) transmitter: EHC - checksum
-D35C35	Message error (ride heights EHC, ID: Hoehenstand_EHC) transmitter: EHC - Alive
-D36C05	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, Kombi_Basis - Undefined
+D35C34	Message error (ride heights EHC, ID: EHC ride height) transmitter: EHC - checksum
+D35C35	Message error (ride heights EHC, ID: EHC ride height) transmitter: EHC - Alive
+D36C05	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, instrument cluster base - Undefined
 D36C09	Signal error (wiper button operation, ID: BEDIENUNG_WISCHER) Transmitter: SZL_LWS - Undefined
 D36C0D	Signal error (data drivetrain 2, ID: DT_PT_2) Transmitter: DME1 - Undefined
 D36C19	Signal error (crankshaft torque 1, ID: TORQ_CRSH_1) Transmitter: DME1 - Undefined
 D36C1A	Signal error (vehicle identification number, ID: FAHRGESTELLNUMMER) Transmitter: CAS, FEM - Undefined
-D36C22	Signal error (ride heights EHC, ID: Hoehenstand_EHC) Transmitter: EHC - Invalid
-D36C23	Signal error (ride heights EHC, ID: Hoehenstand_EHC) Transmitter: EHC - Undefined
-D36C2A	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, Kombi_Basis - Undefined
-D36C2C	Signal error (LCD brightness control, ID: LCD_BRIG_CLCTR) Transmitter: Kombi, Kombi_Basis - Undefined
+D36C22	Signal error (ride heights EHC, ID: ride height EHC) Transmitter: EHC - Invalid
+D36C23	Signal error (ride heights EHC, ID: ride height EHC) Transmitter: EHC - Undefined
+D36C2A	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, instrument cluster base - Undefined
+D36C2C	Signal error (LCD brightness control, ID: LCD_BRIG_CLCTR) Transmitter: Kombi, instrument cluster base - Undefined
 D36C3A	Signal error (wheel torque drive 2, ID: WMOM_DRV_2) Transmitter: DME1 - Undefined
 D36C3B	Signal error (wheel torque drive 3, ID: WMOM_DRV_3) Transmitter: DME1 - Undefined
 D36C44	Signal error (status energy generation, ID: ST_ENERG_GEN) Transmitter: DME1 - Invalid

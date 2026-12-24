@@ -44,13 +44,13 @@ CCCBFF	Dummy fault memory entry in network error area for test purposes only
 CCD404	Message (setpoint lateral torque distribution rear axle, 67.0.2) missing, transmitter ICM_QL
 CCD405	Message (setpoint lateral torque distribution rear axle, 67.0.2) not current, transmitter ICM_QL
 CCD406	Message (setpoint lateral torque distribution rear axle, 67.0.2) checksum incorrect, transmitter ICM_QL
-CCD409	Message (actual wheel speed, 46.0.1) missing, transmitter DSC_Modul
+CCD409	Message (actual wheel speed, 46.0.1) missing, transmitter DSC module
 CCD40B	Message (terminals, 116.0.2) missing, transmitter BDC
 CCD40E	Message (terminals, 116.0.2) not current, transmitter BDC
 CCD40F	Message (terminals, 116.0.2) checksum incorrect, transmitter BDC
-CCD412	Message (actual wheel speed, 46.0.1) not current, transmitter DSC_Modul
-CCD413	Message (actual wheel speed, 46.0.1) checksum incorrect, transmitter DSC_Modul
-CCEC00	Signal (actual wheel speed, 46.0.1) invalid AVL_RPM_WHL_RRH, AVL_RPM_WHL_RLH,QU_AVL_RPM_WHL_RRH,QU_AVL_RPM_WHL_RLH,transmitter DSC_Modul
+CCD412	Message (actual wheel speed, 46.0.1) not current, transmitter DSC module
+CCD413	Message (actual wheel speed, 46.0.1) checksum incorrect, transmitter DSC module
+CCEC00	Signal (actual wheel speed, 46.0.1) invalid AVL_RPM_WHL_RRH, AVL_RPM_WHL_RLH,QU_AVL_RPM_WHL_RRH,QU_AVL_RPM_WHL_RLH,transmitter DSC module
 CCEC01	Signal (setpoint lateral torque distribution rear axle, 67.0.2)invalid TAR_LTRQD_BAX, QU_TAR_LTRQD_BAX, transmitter ICM_QL
 CCEC02	Signal (terminals, 46.0.1) invalid ST_VEH_CON, transmitter BDC
 FFFFFF	unknown fault location

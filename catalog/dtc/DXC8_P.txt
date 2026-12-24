@@ -195,8 +195,8 @@
 005E52	- wheel speed sensor front right: noise monitor (Noise Monitor) - OK check required.
 005E53	- Info: Hydraulic Fading Control: HFC is active for more than 500 ms and temperature of the brake discs is over the limit 550 degrees
 005E54	- Info: Hydraulic Fading Control: HFC is active and temperature of the brake discs is over the limit 700 degrees
-005E55	- CAN-Error: message LDM_Anforderung_Radmoment_Sollwert invalid.
-005E56	- CAN-Error: message G237LDM_Anforderung_Radmoment_Sollwertverteilung (front/rear) invalid.
+005E55	- CAN-Error: message LDM wheel torque setpoint request invalid.
+005E56	- CAN-Error: message G237 LDM wheel torque setpoint distribution request (front/rear) invalid.
 005E57	- wheel speed sensor front right: missing impulse ring wheel FR - OK check required.
 005E58	- wheel speed sensor front right: wheel slip check wheel FR - OK check required.
 005E59	- wheel speed sensor front right: drive off fault wheel FR (RDF signal value invalid) - OK check required.
@@ -239,7 +239,7 @@
 005E80	- valve (USV1): Non-classifiable error.
 005E81	- valve (USV2): ground short circuit recognized.
 005E82	- valve (USV2): Non-classifiable error.
-005E83	- PT-Can: message Netzwerkmanagement_DSC (ID 0x5A9) could not be sent (sent by DSC ECU).
+005E83	- PT-Can: message DSC network management (ID 0x5A9) could not be sent (sent by DSC ECU).
 005E84	- PT-Can: message BOS_MELDUNG_DSC (ID 0x5A9, brake pad wear) could not be sent (sent by DSC ECU).
 005E85	- CAN-Error: message YAW_REQUEST (ID 0xC5) not sent!
 005E86	- internal pressure sensor Mc1: error in voltage supply (circuit 1).
@@ -311,7 +311,7 @@
 005ECB	- steering angle sensor: Signal STWA_TOP_COMP in F-CAN message STEERING ANGLE_TOP (ID c8h) invalid.
 005ECC	- Hill Descent Control: MASK/CCC sends Operation_HDC=invalid. (PT-CAN, use_chassis ID 398h, Signal OP_HDC).
 005ECD	- Hill Descent Control: MASK/CCC sends Signal=invalid. (PT-CAN, use_special function ID 228h, Signal ID_SPFN).
-005ECE	- Hill Descent Control: SZL sends Signal_Checksumme or Signal_Alive=invalid. (use_speed control ID 194h, Signal CHKSM_CCTR, ALIV_CCTR).
+005ECE	- Hill Descent Control: SZL sends signal checksum or Signal_Alive=invalid. (use_speed control ID 194h, Signal CHKSM_CCTR, ALIV_CCTR).
 005ECF	- Hill Descent Control: SZL sends Signal_OpPUshButtonAcc=invalid. (use_speed control ID 194h, Signal OpPushButtonACC).
 005ED0	- Hill Descent Control: SZL sends Signal_OpGapcAcc=invalid. (use_speed control ID 194h, Signal OpGapcAcc).
 005ED1	- Hill Descent Control: SZL sends Signal_OpModChoCcca=invalid. (use_speed control ID 194h, Signal OpModChoCcca).
@@ -400,7 +400,7 @@
 005F2C	- variant code: EEPROM content invalid.
 005F2D	- DSC-Acc-interface (ECD): ACC sends checksum of received ACC message is incorrect (PT-CAN, ID 0xAD, Signal CHKSM_DCRN_BRP_ACC).
 005F2E	- EGS-Error: EGS sends EGS_not_alive OR checksum invalid (PT-CAN, ID 0xBA, Signal ALIV_GRB, CHKSM_GRB).
-005F2F	- EGS-Error: EGS sends gearbox_status=invalid OR gear shift lever=invalid OR gearbox_negativelift=invalid (PT-CAN, ID 0xBA, Signal RPM_GRB_NEGL, ST_GRLV_ACV, ST_GR_GRB).
+005F2F	- EGS-Error: EGS sends gearbox_status=invalid OR gear shift lever=invalid OR gearbox negative lift=invalid (PT-CAN, ID 0xBA, Signal RPM_GRB_NEGL, ST_GRLV_ACV, ST_GR_GRB).
 005F30	- DME-Error: DME sends engine speed=invalid.
 005F31	- DME-Error: DME sends medium_effective torque=invalid.
 005F32	- DME-Error: DME sends unprocessed_gas pedal=invalid.
@@ -415,7 +415,7 @@
 005F3C	- is executing the torque request not satisfactorily
 005F3D	- clutch gearbox-ECU: VG-Clutch does not transmit drive torque to front axle. Target values not executed- ALL-WHEEL DRIVE LOSS.
 005F3E	- clutch gearbox-ECU: message ST_WEAR_DISK (ID 0x376h): Signal_disk sends error code.
-005F3F	- clutch gearbox-ECU: message ST_WEAR_DISK (ID 0x376h): signal_Kette sends error code.
+005F3F	- clutch gearbox-ECU: message ST_WEAR_DISK (ID 0x376h): chain signal sends error code.
 005F41	- Info: clutch gearbox-ECU: emergency controlling of the clutch is active. VG is taking over clutch control.
 005F44	- clutch: clutch pedal never activated.
 005F45	- brake fluid level too low.

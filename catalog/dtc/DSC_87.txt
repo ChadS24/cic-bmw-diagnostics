@@ -3,7 +3,7 @@
 005D90	- Wheel speed sensor electrically defective front left.
 005D91	- Wheel speed sensor front left extrapolation.
 005D92	- Wheel speed sensor pulse wheel front left periodic monitoring.
-005D93	- Wheel speed sensor front left detecting starting v_Vergleich.
+005D93	- Wheel speed sensor front left detecting starting v comparison.
 005D94	- Wheel speed sensor front left long-term monitoring.
 005D95	- Wheel speed sensor front left check for duplicate pulse wheel frequency.
 005D96	- rotation detection front left.
@@ -17,7 +17,7 @@
 005DA0	- Wheel speed sensor front right electrically defective.
 005DA1	- Wheel speed sensor front right extrapolation.
 005DA2	- Wheel speed sensor pulse wheel front right periodic monitoring.
-005DA3	- Wheel speed sensor front right detecting starting v_Vergleich.
+005DA3	- Wheel speed sensor front right detecting starting v comparison.
 005DA4	- Wheel speed sensor front right long-term monitoring.
 005DA5	- Wheel speed sensor front right check for duplicate pulse wheel frequency.
 005DA6	- rotation detection front right.
@@ -31,7 +31,7 @@
 005DB0	- Wheel speed sensor rear electrically defective left.
 005DB1	- Wheel speed sensor rear left extrapolation.
 005DB2	- Wheel speed sensor pulse wheel rear left periodic monitoring.
-005DB3	- Wheel speed sensor rear left detecting starting v_Vergleich.
+005DB3	- Wheel speed sensor rear left detecting starting v comparison.
 005DB4	- Wheel speed sensor rear left long-term monitoring.
 005DB5	- Wheel speed sensor rear left check for duplicate pulse wheel frequency.
 005DB6	- rotation detection, rear left.
@@ -44,7 +44,7 @@
 005DC0	- Wheel speed sensor right rear electrically defective.
 005DC1	- Wheel speed sensor rear right extrapolation.
 005DC2	- Wheel speed sensor pulse wheel rear right periodic monitoring.
-005DC3	- Wheel speed sensor right rear detecting starting v_Vergleich.
+005DC3	- Wheel speed sensor right rear detecting starting v comparison.
 005DC4	- Wheel speed sensor rear right long-term monitoring.
 005DC5	- Wheel speed sensor rear right check for duplicate pulse wheel frequency.
 005DC6	- rotation detection right rear.
@@ -144,10 +144,10 @@
 005E62	- PT-CAN gear1 signal failure
 005E63	- PT-CAN Instr_Cluster3 signal failure
 005E64	- PT-CAN Instr_Cluster3 plausibility err_1
-005E65	- PT-CAN Instr_Cluster3 plausibility Fehler_2
+005E65	- PT-CAN Instr_Cluster3 plausibility error 2
 005E66	- F-CAN Engine4 signal failure
 005E67	- PT-CAN DCC signal err_1
-005E68	- PT-CAN DCC signal Fehler_2
+005E68	- PT-CAN DCC signal error 2
 005E70	- Info: implausible sensor signals resulting from driving with DSC set to passive; RPA and other additional functions are shut down
 005EFB	- ELUP / vacuum system: Leakage vacuum system
 005EFE	defective vacuum sensor: ELUP / vacuum system - 5EFE
@@ -166,7 +166,7 @@
 0094BB	- F-CAN SZL steering angle sensor: Sensor error - LWS_VglAbwurf error in the sub steering angle.
 0094BC	- F-CAN SZL steering angle sensor: Sensor error - LWS_CRCFehlInCDB error in EEPROM data.
 0094BD	- F-CAN SZL steering angle sensor: Sensor error - Info: undervoltage, LWS_CRCRamSave error in the RAM area
-0094BE	- F-CAN SZL steering angle sensor: Sensor error - LWS_Winkelpraediktion code disk is defective.
+0094BE	- F-CAN SZL steering angle sensor: Sensor error - LWS angle prediction code disk is defective.
 0094BF	- F-CAN SZL steering angle sensor: Sensor fault - defective LWS_TimeoutSubCom connection to the SUB.
 0094C0	- F-CAN SZL steering angle sensor: Sensor error - LWS_BelTimeout terminal 30 start time is too long.
 0094C1	- F-CAN SZL steering angle sensor: sensor error - Communication error LWS_TimeoutSub Sub.
@@ -206,29 +206,29 @@
 00D355	- PT-CAN DME / DDE_2 - Torque 2 message 169 missing
 00D356	- PT-CAN DME / DDE_3 - Torque 3 message 170 missing
 00D357	- PT-CAN transmission 1 - Transmission data message 186 missing
-00D358	- PT-CAN Instrumentcluster_1 - outside temperature / relative time message 784 missing
-00D359	- PT-CAN Instrumentcluster_2 - missing mileage message 816
+00D358	- PT-CAN instrument cluster 1 - outside temperature / relative time message 784 missing
+00D359	- PT-CAN instrument cluster 2 - missing mileage message 816
 00D35A	- PT-CAN Gateway_1 - terminal status message 304 missing
 00D35B	D35 B - PT-CAN LDM Error - message 213: request wheel torque brake, ANF_RADMOM_BREMSE (ID 0xD5)
 00D35C	- PT-CAN ACC_2.
 00D35D	- PT-CAN ACC Long timeout message 419 missing
-00D360	- PT-CAN Motronic_4 plausibility
+00D360	- PT-CAN Motronic 4 plausibility
 00D361	- missing PT-CAN VIN timeout message 896
-00D362	- PT-CAN Motronic_5
+00D362	- PT-CAN Motronic 5
 00D363	- PT-CAN Instrument_cluster_3
 00D364	- PT-CAN Operator_Key_Tempo
 00D365	- PT-CAN message air suspension failure
 00D368	- ELUP / vacuum system: PT_CAN message 8Dh STAT_ELUP invalid
 00D36E	- PT-CAN message 310h A_TEMP_RELATIVZEIT missing or invalid, tire temperature model RPA + can not be calculated
-00D370	- F-CAN Sensorcluster_1 message 205 missing
-00D371	- missing F-CAN message Sensorcluster_2 209
-00D372	- F-CAN Sensorcluster_3 message 212 missing
+00D370	- F-CAN sensor cluster 1 message 205 missing
+00D371	- missing F-CAN message sensor cluster 2 209
+00D372	- F-CAN sensor cluster 3 message 212 missing
 00D373	- F-CAN SWA-top sensor message 200 or 201 missing
 00D374	- F-CAN SWA raw sensor message 195 missing
 00D375	- F-CAN AFS - exchange AFS DSC message 118 missing
 00D376	- F-CAN AFS message 11F missing
-00D377	matches - PT_CAN_Timeout message 740 (Status_Anhaenger) is missing
-00D378	- PT_CAN_Timeout message 944 (Status_Gang_Rueckwaerts) is missing
+00D377	matches - PT_CAN_Timeout message 740 (trailer status) is missing
+00D378	- PT_CAN_Timeout message 944 (reverse gear status) is missing
 00D379	- missing PT_CAN message 776 Status MSA
 00F14A	- End-Test brake light switch error.
 00FFFF	unknown fault

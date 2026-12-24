@@ -19,8 +19,8 @@ E31400	Message (0x202, dimming): failure
 E31401	Message (0x3A0, vehicle status): failure
 E31402	Message (0x330,mileage/range): failure
 E31403	Message (0x12F,terminals): failure
-E32407	Signal (0x202) received invalid: Steuerung_Beleuchtung_Schalter
-E32408	Signal (0x330) received invalid: Wegstrecke_Kilometer
-E32409	Signal (0x12F) received invalid: Status_Fahrzeug_Zustand
-E3240A	Signal (0x12F) received invalid: Status_Klemme
+E32407	Signal (0x202) received invalid: lighting switch control
+E32408	Signal (0x330) received invalid: distance in kilometers
+E32409	Signal (0x12F) received invalid: vehicle state status
+E3240A	Signal (0x12F) received invalid: terminal status
 FFFFFF	unknown fault location

@@ -81,7 +81,7 @@
 00C593	Not enough memory to external storage device
 00C594	Error writing to external storage device
 00C595	Error reading from the external storage medium
-00C597	The telegram Status_Funkschlussel from the CAS control unit does not contain the information requested by the Head Unit Profile number
+00C597	The telegram remote key status from the CAS control unit does not contain the information requested by the Head Unit Profile number
 00C598	A built-PIA function has not answered the question of its set
 00C599	A PIA function, which was not found in the configuration request, sent a set
 00C59A	A built-PIA function has not confirmed the setting of its set value
@@ -127,5 +127,5 @@
 00E1E8	Signal Mileage: implausible
 00E1E9	Failure of the front screen,
 00E1EA	PDC signal: implausible
-00E1EB	The head unit has not received the telegram Status_Funkschlussel from the CAS control unit
+00E1EB	The head unit has not received the telegram remote key status from the CAS control unit
 00FFFF	unknown fault

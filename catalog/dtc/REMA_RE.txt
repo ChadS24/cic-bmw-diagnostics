@@ -14,134 +14,134 @@ DC840A	FA-CAN Control Module Bus OFF
 DC8BFF	Dummy fault memory entry in network error area for test purposes only
 DC9400	Message (0x104, PreCrash detection): failure
 DC9401	Message (0x104, PreCrash detection): checksum error
-DC9402	Signal (0x104) received invalid: Alive_PreCrash_Erkennung
+DC9402	Signal (0x104) received invalid: PreCrash detection alive
 DC9403	Message (0x104, PreCrash detection): alive counter error
-DC9404	Signal (0x104) received invalid: Ist_Verzogerung_I-Brake
-DC9405	Signal (0x104) received invalid: Qualifier_Funktion_PreCrash_Erkennung
-DC9406	Signal (0x104) received invalid: Zeit_Kollision_Voraussage
-DC9407	Signal (0x104) received invalid: Annaherungsgeschwindigkeit_PreCrash
+DC9404	Signal (0x104) received invalid: actual I-Brake deceleration
+DC9405	Signal (0x104) received invalid: PreCrash detection function qualifier
+DC9406	Signal (0x104) received invalid: predicted time to collision
+DC9407	Signal (0x104) received invalid: PreCrash approach speed
 DC9410	Message (0x19F, vehicle yaw rate): failure
 DC9411	Message (0x19F, vehicle yaw rate): checksum error
-DC9412	Signal (0x19F) received invalid: Alive_Giergeschwindigkeit_Fahrzeug
+DC9412	Signal (0x19F) received invalid: vehicle yaw rate alive
 DC9413	Message (0x19F, vehicle yaw rate): alive counter error
-DC9414	Signal (0x19F) received invalid: Giergeschwindigkeit_Fahrzeug
-DC9416	Signal (0x19F) received invalid: Qualifier_Giergeschwindigkeit_Fahrzeug
+DC9414	Signal (0x19F) received invalid: vehicle yaw rate
+DC9416	Signal (0x19F) received invalid: vehicle yaw rate qualifier
 DC9420	Message (0x199, longitudinal acceleration center of gravity): failure
 DC9421	Message (0x199, longitudinal acceleration center of gravity): checksum error
-DC9422	Signal (0x199) received invalid: Alive_Langsbeschleunigung_Schwerpunkt
+DC9422	Signal (0x199) received invalid: longitudinal acceleration at center of gravity alive
 DC9423	Message (0x199, longitudinal acceleration center of gravity): alive counter error
-DC9424	Signal (0x199) received invalid: Langsbeschleunigung_Schwerpunkt
-DC9426	Signal (0x199) received invalid: Qualifier_Langsbeschleunigung_Schwerpunkt
+DC9424	Signal (0x199) received invalid: longitudinal acceleration at center of gravity
+DC9426	Signal (0x199) received invalid: longitudinal acceleration at center of gravity qualifier
 DC9430	Message (0x19A, lateral acceleration center of gravity): failure
 DC9431	Message (0x19A, lateral acceleration center of gravity): checksum error
-DC9432	Signal (0x19A) received invalid: Alive_Querbeschleunigung_Schwerpunkt
+DC9432	Signal (0x19A) received invalid: lateral acceleration at center of gravity alive
 DC9433	Message (0x19A, lateral acceleration center of gravity): alive counter error
-DC9434	Signal (0x19A) received invalid: Querbeschleunigung_Schwerpunkt
-DC9436	Signal (0x19A) received invalid: Qualifier_Querbeschleunigung_Schwerpunkt
+DC9434	Signal (0x19A) received invalid: lateral acceleration at center of gravity
+DC9436	Signal (0x19A) received invalid: lateral acceleration at center of gravity qualifier
 DC9440	Message (0x1A1, vehicle speed): failure
 DC9441	Message (0x1A1, vehicle speed): checksum error
-DC9442	Signal (0x1A1) received invalid: Alive_Geschwindigkeit_Fahrzeug
+DC9442	Signal (0x1A1) received invalid: vehicle speed alive
 DC9443	Message (0x1A1, vehicle speed): alive counter error
-DC9445	Signal (0x1A1) received invalid: Geschwindigkeit_Fahrzeug_Schwerpunkt
-DC9446	Signal (0x1A1) received invalid: Qualifier_Geschwindigkeit_Fahrzeug_Schwerpunkt
-DC9447	Signal (0x1A1) received invalid: Fahrzustand_Fahrzeug
+DC9445	Signal (0x1A1) received invalid: vehicle speed at center of gravity
+DC9446	Signal (0x1A1) received invalid: vehicle speed at center of gravity qualifier
+DC9447	Signal (0x1A1) received invalid: vehicle driving state
 DC9450	Message (0x302, effective steering angle front axle): failure
 DC9451	Message (0x302, effective steering angle front axle): checksum error
-DC9452	Signal (0x302) received invalid: Alive_Lenkwinkel_Vorderachse_effektiv
+DC9452	Signal (0x302) received invalid: effective front axle steering angle alive
 DC9453	Message (0x302, effective steering angle front axle): alive counter error
-DC9454	Signal (0x302) received invalid: Lenkwinkel_Vorderachse_effektiv
-DC9455	Signal (0x302) received invalid: Qualifier_Lenkwinkel_Vorderachse_effektiv
+DC9454	Signal (0x302) received invalid: effective front axle steering angle
+DC9455	Signal (0x302) received invalid: effective front axle steering angle qualifier
 DC9460	Message (0xEF, actual total braking torque): failure
 DC9461	Message (0xEF, actual total braking torque): checksum error
-DC9462	Signal (0xEF) received invalid: Alive_Ist_Bremsmoment_Summe
+DC9462	Signal (0xEF) received invalid: actual total brake torque alive
 DC9463	Message (0xEF, actual total braking torque): alive counter error
-DC9464	Signal (0xEF) received invalid: Ist_Bremsmoment_Summe
-DC9465	Signal (0xEF) received invalid: Qualifier_Ist_Bremsmoment_Summe
-DC9468	Signal (0xEF) received invalid: Ist_Bremsmoment_Summe_Fahrerwunsch
-DC9469	Signal (0xEF) received invalid: Qualifier_Ist_Bremsmoment_Summe_Fahrerwunsch
+DC9464	Signal (0xEF) received invalid: actual total brake torque
+DC9465	Signal (0xEF) received invalid: actual total brake torque qualifier
+DC9468	Signal (0xEF) received invalid: actual total brake torque driver request
+DC9469	Signal (0xEF) received invalid: actual total brake torque driver request qualifier
 DC9470	Message (0xD9, accelerator pedal angle): failure
 DC9471	Message (0xD9, accelerator pedal angle): checksum error
-DC9472	Signal (0xD9) received invalid: Alive_Winkel_Fahrpedal
+DC9472	Signal (0xD9) received invalid: accelerator pedal angle alive
 DC9473	Message (0xD9, accelerator pedal angle): alive counter error
-DC9475	Signal (0xD9) received invalid: Ist_Winkel_Fahrpedal
-DC9476	Signal (0xD9) received invalid: Qualifier_Ist_Winkel_Fahrpedal
-DC9477	Signal (0xD9) received invalid: Ist_Winkel_Fahrpedal_Virtuell
-DC9478	Signal (0xD9) received invalid: Gradient_Ist_Winkel_Fahrpedal
+DC9475	Signal (0xD9) received invalid: actual accelerator pedal angle
+DC9476	Signal (0xD9) received invalid: actual accelerator pedal angle qualifier
+DC9477	Signal (0xD9) received invalid: virtual actual accelerator pedal angle
+DC9478	Signal (0xD9) received invalid: actual accelerator pedal angle gradient
 DC9480	Message (0x12F, terminals): failure
 DC9481	Message (0x12F, terminals): checksum error
-DC9482	Signal (0x12F) received invalid: Alive_Zahler_Klemme
+DC9482	Signal (0x12F) received invalid: terminal alive counter
 DC9483	Message (0x12F, terminals): alive counter error
-DC9484	Signal (0x12F) received invalid: Status_Fahrzeug_Zustand
-DC9485	Signal (0x12F) received invalid: Status_Klemme
-DC9486	Signal (0x12F) received invalid: Steuerung_Motor_Stop
-DC9487	Signal (0x12F) received invalid: Status_Startbedingung_Kraftschluss
+DC9484	Signal (0x12F) received invalid: vehicle state status
+DC9485	Signal (0x12F) received invalid: terminal status
+DC9486	Signal (0x12F) received invalid: engine stop control
+DC9487	Signal (0x12F) received invalid: frictional connection start condition status
 DC9488	Signal (0x12F) received invalid: Status_Start-Stop-Taster
 DC9490	Message (0x297, status belt contact seat occupancy): failure
-DC9491	Signal (0x297) received invalid: Status_Gurtschloss_Schalter_FA
-DC9492	Signal (0x297) received invalid: Status_Gurtschloss_Schalter_BF
+DC9491	Signal (0x297) received invalid: driver seat belt buckle switch status
+DC9492	Signal (0x297) received invalid: passenger seat belt buckle switch status
 DC9493	Message (0x297, status belt contact seat occupancy): alive counter error
 DC9494	Message (0x297, status belt contact seat occupancy): checksum error
-DC949F	Signal (0x297) received invalid: Alive_Zahler_Status_Gurt_Kontakt_Sitzbelegung
+DC949F	Signal (0x297) received invalid: belt contact seat occupancy status alive counter
 DC94B0	Message (0x1FE, crash): failure
-DC94B1	Signal (0x1FE) received invalid: Status_Uberschreitung_Schwellwert_Beschleunigung
-DC94B2	Signal (0x1FE) received invalid: Anzahl_Ausgeloste_Zundpillen
-DC94C2	Signal (0x3A0) received invalid: Status_Energie_FZM
-DC94C3	Signal (0x3A0) received invalid: Status_Sperre_Fehlerspeicher_FZM
+DC94B1	Signal (0x1FE) received invalid: acceleration threshold exceeded status
+DC94B2	Signal (0x1FE) received invalid: number of triggered squibs
+DC94C2	Signal (0x3A0) received invalid: FZM energy status
+DC94C3	Signal (0x3A0) received invalid: FZM fault memory lock status
 DC94D0	Message (0x328, relative time): failure
-DC94D1	Signal (0x328) received invalid: Zeit_Sekunde_Zahler_Relativ
+DC94D1	Signal (0x328) received invalid: relative time seconds counter
 DC94E0	Message (0x18D, vehicle dynamics data estimated): failure
-DC94E1	Signal (0x18D) received invalid: Schwimmwinkel_Geschatzt
-DC94E2	Signal (0x18D) received invalid: Qualifier_Fahrzeug_Dynamik_Daten_Geschatzt
-DC94E3	Signal (0x18D) received invalid: Schwimmwinkel_Geschatzt_Fehler_Amplitude
-DC94E4	Signal (0x18D) received invalid: Schwimmwinkelgeschwindigkeit_Geschatzt
-DC94E5	Signal (0x18D) received invalid: Quergeschwindigkeit_Geschatzt_Fehler_Amplitude
-DC94E6	Signal (0x18D) received invalid: Schwimmwinkelgeschwindigkeit_Geschatzt_Fehler_Amplitude
-DC94E7	Signal (0x18D) received invalid: Quergeschwindigkeit_Geschatzt
+DC94E1	Signal (0x18D) received invalid: estimated side slip angle
+DC94E2	Signal (0x18D) received invalid: estimated vehicle dynamics data qualifier
+DC94E3	Signal (0x18D) received invalid: estimated side slip angle error amplitude
+DC94E4	Signal (0x18D) received invalid: estimated side slip angle rate
+DC94E5	Signal (0x18D) received invalid: estimated lateral velocity error amplitude
+DC94E6	Signal (0x18D) received invalid: estimated side slip angle rate error amplitude
+DC94E7	Signal (0x18D) received invalid: estimated lateral velocity
 DC94F0	Message (0x330, mileage/range): failure
-DC94F1	Signal (0x330) received invalid: Wegstrecke_Kilometer
+DC94F1	Signal (0x330) received invalid: distance in kilometers
 DC9500	Message (0x2CA, outside temperature): failure
-DC9501	Signal (0x2CA) received invalid: Temperatur_Aussen
+DC9501	Signal (0x2CA) received invalid: outside temperature
 DC9530	Message (0x97, status precrash master): failure
 DC9531	Message (0x97, status precrash master): checksum error
 DC9532	Signal (0x97) received invalid: Alive_Status_PreCrash_Master
 DC9533	Message (0x97, status precrash master): alive counter error
-DC9534	Signal (0x97) received invalid: Status_Objekt_Typ_PreCrash_Master
-DC9535	Signal (0x97) received invalid: Status_Position_Objekt_PreCrash_Master
-DC9536	Signal (0x97) received invalid: Status_Winkel_Objekt_PreCrash_Master
-DC9537	Signal (0x97) received invalid: Status_Annaherungsgeschwindigkeit_Objekt_PreCrash_Master
-DC9538	Signal (0x97) received invalid: Steuerung_Funktion_PreCrash
-DC9539	Signal (0x97) received invalid: Vorgabe_Kraft_Kennlinie_Gurt_PreCrash
+DC9534	Signal (0x97) received invalid: PreCrash master object type status
+DC9535	Signal (0x97) received invalid: PreCrash master object position status
+DC9536	Signal (0x97) received invalid: PreCrash master object angle status
+DC9537	Signal (0x97) received invalid: PreCrash master object approach speed status
+DC9538	Signal (0x97) received invalid: PreCrash function control
+DC9539	Signal (0x97) received invalid: PreCrash belt force characteristic specification
 DC9540	Message (0x98, status precrash sensor): failure
 DC9541	Message (0x98, status precrash sensor): checksum error
 DC9542	Signal (0x98) received invalid: Alive_Status_PreCrash_Sensor
 DC9543	Message (0x98, status precrash sensor): alive counter error
-DC9544	Signal (0x98) received invalid: Status_Objekt_Typ_PreCrash_Sensor
-DC9545	Signal (0x98) received invalid: Status_Position_Objekt_PreCrash_Sensor
-DC9546	Signal (0x98) received invalid: Status_Winkel_Objekt_PreCrash_Sensor
-DC9547	Signal (0x98) received invalid: Status_Annaherungsgeschwindigkeit_Objekt_PreCrash_Sensor
-DC9548	Signal (0x98) received invalid: Status_Aufprallzeit_Objekt_PreCrash_Sensor
-DC9549	Signal (0x98) received invalid: Qualifier_Funktion_PreCrash
+DC9544	Signal (0x98) received invalid: PreCrash sensor object type status
+DC9545	Signal (0x98) received invalid: PreCrash sensor object position status
+DC9546	Signal (0x98) received invalid: PreCrash sensor object angle status
+DC9547	Signal (0x98) received invalid: PreCrash sensor object approach speed status
+DC9548	Signal (0x98) received invalid: PreCrash sensor object impact time status
+DC9549	Signal (0x98) received invalid: PreCrash function qualifier
 DC9550	Message (0x19B, crash control): failure
 DC9551	Message (0x19B, crash control): checksum error
-DC9552	Signal (0x19B) received invalid: Alive_Steuerung_Crash
+DC9552	Signal (0x19B) received invalid: crash control alive
 DC9553	Message (0x19B, crash control): alive counter error
-DC9554	Signal (0x19B) received invalid: Status_Uberschreitung_Beschleunigung_Schwellwert
-DC9555	Signal (0x19B) received invalid: Steuerung_PreCrash_Master
+DC9554	Signal (0x19B) received invalid: acceleration threshold exceeded status
+DC9555	Signal (0x19B) received invalid: PreCrash master control
 DC9570	Message (0x23F, status parameterization I-Brake): failure
-DC9571	Signal (0x23F) received invalid: Alive_Status_Parametrisierung_I-Brake
+DC9571	Signal (0x23F) received invalid: I-Brake parameterization status alive
 DC9573	Message (0x23F, status parameterization I-Brake): alive counter error
-DC9574	Signal (0x23F) received invalid: Qualifier_Service_Vorbefullung_Bremse
-DC9575	Signal (0x23F) received invalid: Qualifier_Service_Parametrisierung_DBC
-DC957F	Signal (0x3A7) received invalid: Alive_Konfiguration_Schalter_Fahrdynamik
-DC9580	Message (0x3A7, Anforderung_Konfiguration_Schalter_Fahrdynamik): failure
-DC9581	Message (0x3A7, Anforderung_Konfiguration_Schalter_Fahrdynamik): checksum error
-DC9583	Message (0x3A7, Anforderung_Konfiguration_Schalter_Fahrdynamik): alive counter error
-DC9584	Signal (0x3A7) received invalid: Anforderung_Konfiguration_Schalter_Fahrdynamik
-DC958F	Signal (0x3F9) received invalid: Alive_Zahler_Daten_Antriebsstrang_2
-DC9590	Message (0x3B0, Status_Gang_Ruckwarts): failure
-DC9594	Signal (0x3B0) received invalid: Status_Gang_Ruckwarts
+DC9574	Signal (0x23F) received invalid: service brake prefill qualifier
+DC9575	Signal (0x23F) received invalid: DBC parameterization service qualifier
+DC957F	Signal (0x3A7) received invalid: driving dynamics switch configuration alive
+DC9580	Message (0x3A7, driving dynamics switch configuration request): failure
+DC9581	Message (0x3A7, driving dynamics switch configuration request): checksum error
+DC9583	Message (0x3A7, driving dynamics switch configuration request): alive counter error
+DC9584	Signal (0x3A7) received invalid: driving dynamics switch configuration request
+DC958F	Signal (0x3F9) received invalid: powertrain data 2 alive counter
+DC9590	Message (0x3B0, reverse gear status): failure
+DC9594	Signal (0x3B0) received invalid: reverse gear status
 DC95A0	Message (0x3F9, data drivetrain 2): failure
-DC95A1	Message (0x3F9, daten_Antriebsstrang_2): checksum error
-DC95A3	Message (0x3F9, Daten_Antriebsstrang_2): alive counter error
-DC95A4	Signal (0x3F9) received invalid: Status_Gangwahl_Antrieb
+DC95A1	Message (0x3F9, powertrain data 2): checksum error
+DC95A3	Message (0x3F9, powertrain data 2): alive counter error
+DC95A4	Signal (0x3F9) received invalid: drive gear selection status
 FFFFFF	unknown fault location

@@ -693,8 +693,8 @@ D01B0C	Message error (display Check Control driving dynamics 04, ID: DISP_CC_DRD
 D01B0E	Signal error (display Check Control driving dynamics 04, ID: DISP_CC_DRDY_04) - Invalid
 D01B11	Signal error (operation individualization switch driving dynamics, ID: OP_IDVL_SW_DRDY) - Invalid
 D01B14	Signal error (operation snow chain switch, ID: OP_SW_SNC) - Invalid
-D01B15	Message error (services - PIA_Dienst, ID: PIA_SVC) - Timeout
-D01B17	Signal error (services - PIA_Dienst, ID: PIA_SVC) - Invalid
+D01B15	Message error (services - PIA service, ID: PIA_SVC) - Timeout
+D01B17	Signal error (services - PIA service, ID: PIA_SVC) - Invalid
 D01B26	Message error (actual position EPS, ID: AVL_PO_EPS) - Timeout
 D01B27	Message error (actual position EPS, ID: AVL_PO_EPS) - checksum
 D01B28	Message error (actual position EPS, ID: AVL_PO_EPS) - Alive
@@ -762,7 +762,7 @@ D02C0F	Signal error (data lane detection 2, ID: DT_LNDT_2) - Invalid
 D02C10	Signal error (data lane detection 2, ID: DT_LNDT_2) - Undefined
 D02C11	Signal error (data lane detection 3, ID: DT_LNDT_3) - Invalid
 D02C12	Signal error (data lane detection 3, ID: DT_LNDT_3) - Undefined
-D02C17	Signal error (services - PIA_Dienst, ID: PIA_SVC) - Undefined
+D02C17	Signal error (services - PIA service, ID: PIA_SVC) - Undefined
 D02C18	Signal error (dimming, ID: DIMMUNG) - Undefined
 D02C19	Signal error (crankshaft torque 1, ID: TORQ_CRSH_1) - Undefined
 D02C1A	Signal error (vehicle identification number, ID: FAHRGESTELLNUMMER) - Undefined

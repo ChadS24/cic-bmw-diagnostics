@@ -20,27 +20,27 @@ E2D401	Message (0x3A0, vehicle status): failure
 E2D402	Message (0x330,mileage/range): failure
 E2D403	Message (0x12F,terminals): failure
 E2D404	Message (0x3C, CON_VEH): failure (transmitter ZGW not transmitting)
-E2EC07	Signal (0x202) received invalid: Steuerung_Beleuchtung_Schalter
-E2EC08	Signal (0x330) received invalid: Wegstrecke_Kilometer
-E2EC09	Signal (0x12F) received invalid: Status_Fahrzeug_Zustand
-E2EC0A	Signal (0x12F) received invalid: Status_Klemme
-E2EC0B	Signal (0x273) received invalid: Sender_Konfiguration_Profil_Drehgeber_Front_Infotainment
-E2EC0C	Signal (0x273) received invalid: Option_Konfiguration_Profil_Drehgeber_Front_Infotainment
-E2EC0D	Signal (0x273) received invalid: Empfanger_Konfiguration_Profil_Drehgeber_Front_Infotainment
-E2EC0E	Signal (0x273) received invalid: Handle_Konfiguration_Profil_Drehgeber_Front_Infotainment
-E2EC0F	Signal (0x273) received invalid: Maximal_Anzahl_Raste_Profil_Drehgeber_Front_Infotainment
-E2EC11	Signal (0x273) received invalid: Start_Position_Profil_Drehgeber_Front_Infotainment
-E2EC13	Signal (0x273) received invalid: Sensorverbund_Konfiguration_Profil_Drehgeber_Front_Infotainment
-E2EC15	Signal (0x580,ID2 = 152) received invalid: Sender_Setzen_Teilnehmer_Bedienelement
-E2EC16	Signal (0x580,ID2 = 152) received invalid: Empfanger_Setzen_Teilnehmer_Bedienelement
-E2EC17	Signal (0x580,ID2 = 152) received invalid: Teilnehmer_Setzen_Teilnehmer_Bedienelement
-E2EC18	Signal (0x580,ID2 = 152) received invalid: Sensorverbund_Setzen_Teilnehmer_Bedienelement
-E2EC19	Signal (0x580,ID2 = 152) received invalid: Sensor_Setzen_Teilnehmer_Bedienelement
-E2EC1E	Signal (0x580,ID2 = 156) received invalid: Sender_Konfiguration_Profil_Drehgeber_Anwender
-E2EC1F	Signal (0x580,ID2 = 156) received invalid: Option_Konfiguration_Profil_Drehgeber_Anwender
-E2EC20	Signal (0x580,ID2 = 156) received invalid: Empfanger_Konfiguration_Profil_Drehgeber_Anwender
-E2EC21	Signal (0x580,ID2 = 156) received invalid: Sensorverbund_Konfiguration_Profil_Drehgeber_Anwender
-E2EC22	Signal (0x580,ID2 = 156) received invalid: Start_Position_Profil_Drehgeber_Anwender
-E2EC23	Signal (0x580,ID2 = 156) received invalid: Handle_Konfiguration_Profil_Drehgeber_Anwender
-E2EC24	Signal (0x580,ID2 = 152) received invalid: Handle_Setzen_Teilnehmer_Bedienelement
+E2EC07	Signal (0x202) received invalid: lighting switch control
+E2EC08	Signal (0x330) received invalid: distance in kilometers
+E2EC09	Signal (0x12F) received invalid: vehicle state status
+E2EC0A	Signal (0x12F) received invalid: terminal status
+E2EC0B	Signal (0x273) received invalid: front infotainment rotary encoder profile sender configuration
+E2EC0C	Signal (0x273) received invalid: front infotainment rotary encoder profile option configuration
+E2EC0D	Signal (0x273) received invalid: front infotainment rotary encoder profile receiver configuration
+E2EC0E	Signal (0x273) received invalid: front infotainment rotary encoder profile handle configuration
+E2EC0F	Signal (0x273) received invalid: front infotainment rotary encoder profile maximum number of detents
+E2EC11	Signal (0x273) received invalid: front infotainment rotary encoder profile start position
+E2EC13	Signal (0x273) received invalid: front infotainment rotary encoder profile sensor network configuration
+E2EC15	Signal (0x580,ID2 = 152) received invalid: control element set node sender
+E2EC16	Signal (0x580,ID2 = 152) received invalid: control element set node receiver
+E2EC17	Signal (0x580,ID2 = 152) received invalid: control element set node node
+E2EC18	Signal (0x580,ID2 = 152) received invalid: control element set node sensor network
+E2EC19	Signal (0x580,ID2 = 152) received invalid: control element set node sensor
+E2EC1E	Signal (0x580,ID2 = 156) received invalid: user rotary encoder profile sender configuration
+E2EC1F	Signal (0x580,ID2 = 156) received invalid: user rotary encoder profile option configuration
+E2EC20	Signal (0x580,ID2 = 156) received invalid: user rotary encoder profile receiver configuration
+E2EC21	Signal (0x580,ID2 = 156) received invalid: user rotary encoder profile sensor network configuration
+E2EC22	Signal (0x580,ID2 = 156) received invalid: user rotary encoder profile start position
+E2EC23	Signal (0x580,ID2 = 156) received invalid: user rotary encoder profile handle configuration
+E2EC24	Signal (0x580,ID2 = 152) received invalid: control element set node handle
 FFFFFF	unknown fault location

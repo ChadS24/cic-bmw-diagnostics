@@ -41,8 +41,8 @@ CB041F	Bus error (Flexray) - physical bus error
 CB0420	Bus error (Flexray) - controller error
 CB0472	Bus error (private CAN) - Bus OFF
 CB0BFF	Diagnostic master - dummy network DTC
-CB1428	Message error (outside temperature, ID: A_TEMP) transmitter: Kombi, Kombi_Basis - Timeout
-CB142C	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, Kombi_Basis - Invalid
+CB1428	Message error (outside temperature, ID: A_TEMP) transmitter: Kombi, instrument cluster base - Timeout
+CB142C	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, instrument cluster base - Invalid
 CB144E	Signal error (vehicle identification number, ID: FAHRGESTELLNUMMER) Transmitter: CAS, FEM, ICM-QL - Invalid
 CB1482	Message error (vehicle identification number, ID: FAHRGESTELLNUMMER) transmitter: CAS, FEM, ICM-QL - Timeout
 CB14AC	Message error (vehicle condition, ID: FZZSTD) transmitter: FEM, JBBF - Timeout
@@ -58,8 +58,8 @@ CB14C3	Message error (vehicle yaw rate, ID: VYAW_VEH) transmitter: ICM_QL - chec
 CB14C4	Message error (vehicle yaw rate, ID: VYAW_VEH) transmitter: ICM_QL - Alive
 CB14C8	Signal error (vehicle yaw rate, ID: VYAW_VEH) Transmitter: ICM_QL - Invalid
 CB14C9	Signal error (vehicle yaw rate, ID: VYAW_VEH) Transmitter: ICM_QL - Undefined
-CB14F2	Message error (mileage/range, ID: KILOMETERSTAND) transmitter: Kombi, Kombi_Basis - Timeout
-CB14F6	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, Kombi_Basis - Invalid
+CB14F2	Message error (mileage/range, ID: KILOMETERSTAND) transmitter: Kombi, instrument cluster base - Timeout
+CB14F6	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, instrument cluster base - Invalid
 CB14F8	Message error (terminals, ID: KLEMMEN) transmitter: CAS, FEM - Timeout
 CB14F9	Message error (terminals, ID: KLEMMEN) transmitter: CAS, FEM - checksum
 CB14FA	Message error (terminals, ID: KLEMMEN) transmitter: CAS, FEM - Alive
@@ -72,9 +72,9 @@ CB1543	Message error (lateral acceleration center of gravity, ID: ACLNY_MASSCNTR
 CB1544	Message error (lateral acceleration center of gravity, ID: ACLNY_MASSCNTR) transmitter: ICM_QL - Alive
 CB1548	Signal error (lateral acceleration center of gravity, ID: ACLNY_MASSCNTR) Transmitter: ICM_QL - Invalid
 CB1549	Signal error (lateral acceleration center of gravity, ID: ACLNY_MASSCNTR) Transmitter: ICM_QL - Undefined
-CB158C	Message error (relative time, ID: RELATIVZEIT) transmitter: Kombi, Kombi_Basis - Timeout
-CB1590	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, Kombi_Basis - Invalid
-CB1591	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, Kombi_Basis - Undefined
+CB158C	Message error (relative time, ID: RELATIVZEIT) transmitter: Kombi, instrument cluster base - Timeout
+CB1590	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, instrument cluster base - Invalid
+CB1591	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, instrument cluster base - Undefined
 CB15A0	Message error (status trailer, ID: STAT_ANHAENGER) transmitter: AHM - Timeout
 CB15A4	Signal error (status trailer, ID: STAT_ANHAENGER) Transmitter: AHM - Invalid
 CB15A5	Signal error (status trailer, ID: STAT_ANHAENGER) Transmitter: AHM - Undefined
@@ -84,11 +84,11 @@ CB1614	Message error (control sensor radar rear, ID: CTR_SENS_RADA_REAR) transmi
 CB1618	Signal error (control rear radar sensor, ID: CTR_SENS_RADA_REAR) Transmitter: ICM_QL - Invalid
 CB1619	Signal error (control rear radar sensor, ID: CTR_SENS_RADA_REAR) Transmitter: ICM_QL - Undefined
 CB16A0	Message error (private CAN test message, ID: ) transmitter: - Timeout
-CB16DC	Message error (status display driving dynamics, ID: ST_DISP_DRDY) transmitter: Kombi, Kombi_Basis - Timeout
-CB16DD	Message error (status display driving dynamics, ID: ST_DISP_DRDY) transmitter: Kombi, Kombi_Basis - checksum
-CB16DE	Message error (status display driving dynamics, ID: ST_DISP_DRDY) transmitter: Kombi, Kombi_Basis - Alive
-CB16E1	Signal error (status display driving dynamics, ID: ST_DISP_DRDY) Transmitter: Kombi, Kombi_Basis - Invalid
-CB16E2	Signal error (status display driving dynamics, ID: ST_DISP_DRDY) Transmitter: Kombi, Kombi_Basis - Undefined
+CB16DC	Message error (status display driving dynamics, ID: ST_DISP_DRDY) transmitter: Kombi, instrument cluster base - Timeout
+CB16DD	Message error (status display driving dynamics, ID: ST_DISP_DRDY) transmitter: Kombi, instrument cluster base - checksum
+CB16DE	Message error (status display driving dynamics, ID: ST_DISP_DRDY) transmitter: Kombi, instrument cluster base - Alive
+CB16E1	Signal error (status display driving dynamics, ID: ST_DISP_DRDY) Transmitter: Kombi, instrument cluster base - Invalid
+CB16E2	Signal error (status display driving dynamics, ID: ST_DISP_DRDY) Transmitter: Kombi, instrument cluster base - Undefined
 CB1744	Message error (data drivetrain 2, ID: DT_PT_2) transmitter: DME1 - Timeout
 CB1745	Message error (data drivetrain 2, ID: DT_PT_2) transmitter: DME1 - checksum
 CB1746	Message error (data drivetrain 2, ID: DT_PT_2) transmitter: DME1 - Alive
@@ -100,9 +100,9 @@ CB1A62	Signal error (lateral acceleration center of gravity, ID: ACLNY_MASSCNTR)
 CB1B2C	Message error (longitudinal acceleration center of gravity, ID: ACLNX_MASSCNTR) transmitter: ICM_QL - Timeout
 CB1B2E	Message error (longitudinal acceleration center of gravity, ID: ACLNX_MASSCNTR) transmitter: ICM_QL - checksum
 CB1B2F	Message error (longitudinal acceleration center of gravity, ID: ACLNX_MASSCNTR) transmitter: ICM_QL - Alive
-CB2C05	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, Kombi_Basis - Undefined
+CB2C05	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, instrument cluster base - Undefined
 CB2C0D	Signal error (data drivetrain 2, ID: DT_PT_2) Transmitter: DME1 - Undefined
 CB2C1A	Signal error (vehicle identification number, ID: FAHRGESTELLNUMMER) Transmitter: CAS, FEM - Undefined
-CB2C2A	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, Kombi_Basis - Undefined
-CB2C60	Signal error (status display driving dynamics, ID: ST_DISP_DRDY) Transmitter: Kombi, Kombi_Basis - Qualifier
+CB2C2A	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, instrument cluster base - Undefined
+CB2C60	Signal error (status display driving dynamics, ID: ST_DISP_DRDY) Transmitter: Kombi, instrument cluster base - Qualifier
 FFFFFF	unknown fault location

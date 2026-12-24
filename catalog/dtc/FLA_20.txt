@@ -32,16 +32,16 @@ E0D40C	Message (0x328 , relative time): failure
 E0D40D	Message (0x36A, status high beam assistant): failure
 E0D40E	Message (0x3b0 , status reverse gear): failure
 E0D40F	Message (0x12F, terminals) failure
-E0D410	Message (0x96, Status_Stufenloser_Fernlichtassistent): failure
+E0D410	Message (0x96, adaptive high beam assistant status): failure
 E0EC00	Signal (0x1ee) received invalid: operation steering column stalk button
 E0EC01	Signal (0x3f9) received invalid: status gear selection drive
 E0EC02	Signal (0x380) received invalid: vehicle identification number
-E0EC03	Signal (0x1a1) received invalid: vehicle driving state, Geschwindigkeit_Fahrzeug_Schwerpunkt
+E0EC03	Signal (0x1a1) received invalid: vehicle driving state, vehicle speed at center of gravity
 E0EC05	Signal (0x19f) received invalid: vehicle yaw rate
 E0EC06	Signal (0x21A) received invalid: status low beam
 E0EC07	Signal (0x330) received invalid: distance kilometers
 E0EC08	Signal (0x3b0) received invalid: status reverse gear
-E0EC09	Signal (0x12F) received invalid: status Fahrzeug_Zustand, status terminal 15N
+E0EC09	Signal (0x12F) received invalid: status vehicle state, status terminal 15N
 E0EC0C	Signal (0x328) received invalid: time second counter relative
 E0EC0D	Signal (0x36A) received invalid: display high beam assistant, request operation high beam assistant
 E0EC0E	Signal (0x96) received invalid: one of the signals position light-dark cut-off invalid

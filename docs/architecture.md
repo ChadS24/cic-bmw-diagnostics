@@ -49,8 +49,9 @@ Many PRG texts are German, even in the English PRG set, and part of BMW's Englis
 `tools/de_en.tsv` maps each such text, exactly as the generators write it, to its English text (source<TAB>English):
 German texts translated, wrong English corrected. Both generators apply it; texts without an entry stay as they are,
 and `catalog.json` counts the fault texts it changed in `translated`. `english` counts the fault tables read from
-the English PRG set, whatever language their texts are in. Signal and message names (with underscores or in capitals)
-are kept as BMW writes them, German included, so they can still be looked up.
+the English PRG set, whatever language their texts are in. German signal names in fault texts are written as plain
+English words, as BMW's English entries do (`Status_Bremsung_Fahrer` -> driver braking status); the message ID next
+to them stays. Names that are not German words (`DFC_...`, `ST_TYR`) and capitalized message IDs stay as BMW writes them.
 
 ```powershell
 python tools/bmw_catalog.py C:/EDIABAS/Ecu C:/EDIABAS/EnglishEcu catalog

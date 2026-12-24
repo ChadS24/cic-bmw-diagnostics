@@ -1156,7 +1156,7 @@
 28B400	Message (DT_RD_IBS_LIN, 0xF, LIN): message from IBS (intelligent battery sensor) failed
 28B500	Message (ERR_ST_IBS_LIN, 0xB, LIN): message from IBS (intelligent battery sensor) failed
 28B600	Message (SFY_STOR_RSACC_IBS_LIN, 0x10, LIN): message from IBS (intelligent battery sensor) failed
-28B700	Message (Status_Messung_IBS_LIN, 0x11, LIN): message from IBS (intelligent battery sensor) failed
+28B700	Message (IBS measurement status LIN, 0x11, LIN): message from IBS (intelligent battery sensor) failed
 28B800	Message (VL_IBS_LIN, 0x9, LIN): message from IBS (intelligent battery sensor) failed
 28B900	Intelligent battery sensor, diagnosis feedback: node error active
 28BA00	Intelligent battery sensor, diagnosis feedback: node error status change
@@ -1812,10 +1812,10 @@ CD94EA	Message (AVL_STEA_FTAX, 57.1.2, FX): message from ICM_QL failed
 CD94EB	Message (SLRDI_GLB_FZM, 0x3A5, FA): signal(s) in message not valid
 CD94EC	Message (DT_DISP_GRDT, 0x3FD, FA): signal(s) in message not valid
 CD94ED	Message (DT_DISP_GRDT, 0x3FD, FA): message from transmission control unit failed
-CD94EE	Message (AVL_RPM_WHL, 46.1.2, FX): signal quality Ist_Drehzahl_Rad_VL insufficient
-CD94EF	Message (AVL_RPM_WHL, 46.1.2, FX): signal quality Ist_Drehzahl_Rad_VR insufficient
-CD94F0	Message (AVL_RPM_WHL, 46.1.2, FX): signal quality Ist_Drehzahl_Rad_HL insufficient
-CD94F1	Message (AVL_RPM_WHL, 46.1.2, FX): signal quality Ist_Drehzahl_Rad_HR insufficient
+CD94EE	Message (AVL_RPM_WHL, 46.1.2, FX): signal quality actual wheel speed VL insufficient
+CD94EF	Message (AVL_RPM_WHL, 46.1.2, FX): signal quality actual wheel speed VR insufficient
+CD94F0	Message (AVL_RPM_WHL, 46.1.2, FX): signal quality actual wheel speed HL insufficient
+CD94F1	Message (AVL_RPM_WHL, 46.1.2, FX): signal quality actual wheel speed HR insufficient
 CD94F7	NOx sensor after DeNOx catalytic converter, plausibility: wrong sensor installed
 CD94F8	NOx sensor before DeNOx catalytic converter, plausibility: wrong sensor installed
 CD94FC	Message (ST_BLT_CT_SOCCU, 0x297, FA): error in message (checksum error)
@@ -1862,8 +1862,8 @@ CD9527	Message (ST_REPAT_XTRQ_FTAX_BAX, 19.3.4, FX): error in message (checksum 
 CD9528	Message (ST_REPAT_XTRQ_FTAX_BAX, 19.3.4, FX): message from transmitting control unit not current (alive counter)
 CD9529	Message (ST_REPAT_XTRQ_FTAX_BAX, 19.3.4, FX): signal(s) in message not valid
 CD952A	Message (ST_REPAT_XTRQ_FTAX_BAX, 19.3.4, FX): message from LMV (longitudinal torque distribution) failed
-CD952B	Message (ST_REPAT_XTRQ_FTAX_BAX, 19.3.4, FX): signal quality Ist_Verteilung_Langsmoment_Vorderachse_Hinterachse insufficient
-CD952C	Message (RQ_WMOM_PT_SUM_STAB_TAR_REPAT_XTRQ_FTAX_BAX, 43.1.4, FX): signal quality Soll_Verteilung_Langsmoment_Vorderachse_Hinterachse_Stellglied insufficient
+CD952B	Message (ST_REPAT_XTRQ_FTAX_BAX, 19.3.4, FX): signal quality actual front/rear axle longitudinal torque distribution insufficient
+CD952C	Message (RQ_WMOM_PT_SUM_STAB_TAR_REPAT_XTRQ_FTAX_BAX, 43.1.4, FX): signal quality setpoint front/rear axle longitudinal torque distribution actuator insufficient
 CD953E	Message (STAT_EKP, 0x335, FA): signal(s) in message not valid
 CD953F	Message (STAT_EKP, 0x335, FA): message from EKP failed
 FFFFFF	unknown fault location

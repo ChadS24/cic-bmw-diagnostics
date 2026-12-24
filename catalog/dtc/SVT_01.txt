@@ -21,8 +21,8 @@
 482D13	EVV controller - current implausible during operation
 CC840A	FA-CAN: Control Module Bus OFF
 CC8BFF	Diagnostic master - dummy network DTC
-CC9428	Message error (outside temperature, ID: A_TEMP) transmitter: Kombi, Kombi_Basis - Timeout
-CC942C	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, Kombi_Basis - Invalid
+CC9428	Message error (outside temperature, ID: A_TEMP) transmitter: Kombi, instrument cluster base - Timeout
+CC942C	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, instrument cluster base - Invalid
 CC9449	Message error (target current normalized Servotronic ECO, ID: TAR_I_SVT_ECO) transmitter: ICM_QL/DME - Timeout
 CC9465	Message error (target current normalized Servotronic ECO, ID: TAR_I_SVT_ECO) transmitter: ICM_QL/DME - Alive
 CC9468	Signal error (target current normalized Servotronic ECO, ID: TAR_I_SVT_ECO) Transmitter: ICM_QL/DME - Invalid
@@ -33,17 +33,17 @@ CC94B3	Signal error (vehicle condition, ID: FZZSTD) Transmitter: FEM, JBBF - Und
 CC94B8	Message error (vehicle speed, ID: V_VEH) transmitter: ICM_QL - Timeout
 CC94BE	Signal error (vehicle speed, ID: V_VEH) Transmitter: ICM_QL - Invalid
 CC94BF	Signal error (vehicle speed, ID: V_VEH) Transmitter: ICM_QL - Undefined
-CC94F2	Message error (mileage/range, ID: KILOMETERSTAND) transmitter: Kombi, Kombi_Basis - Timeout
-CC94F6	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, Kombi_Basis - Invalid
+CC94F2	Message error (mileage/range, ID: KILOMETERSTAND) transmitter: Kombi, instrument cluster base - Timeout
+CC94F6	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, instrument cluster base - Invalid
 CC94F8	Message error (terminals, ID: KLEMMEN) transmitter: CAS, FEM - Timeout
 CC94FC	Signal error (terminals, ID: KLEMMEN) Transmitter: CAS, FEM - Invalid
 CC94FD	Signal error (terminals, ID: KLEMMEN) Transmitter: CAS, FEM - Undefined
-CC958C	Message error (relative time, ID: RELATIVZEIT) transmitter: Kombi, Kombi_Basis - Timeout
-CC9590	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, Kombi_Basis - Invalid
-CC9591	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, Kombi_Basis - Undefined
+CC958C	Message error (relative time, ID: RELATIVZEIT) transmitter: Kombi, instrument cluster base - Timeout
+CC9590	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, instrument cluster base - Invalid
+CC9591	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, instrument cluster base - Undefined
 CC9744	Message error (data drivetrain 2, ID: DT_PT_2) transmitter: DME1 - Timeout
 CC99AB	Signal error (data drivetrain 2, ID: DT_PT_2) Transmitter: DME1 - Invalid
-CCAC05	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, Kombi_Basis - Undefined
+CCAC05	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, instrument cluster base - Undefined
 CCAC0D	Signal error (data drivetrain 2, ID: DT_PT_2) Transmitter: DME1 - Undefined
-CCAC2A	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, Kombi_Basis - Undefined
+CCAC2A	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, instrument cluster base - Undefined
 FFFFFF	unknown fault location

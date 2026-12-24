@@ -251,7 +251,7 @@ E11518	Message (control display M systems, 0x0DE) missing, receiver KOMBI, trans
 E11542	Message (operation HUD button, 0x28B) missing, receiver KOMBI, transmitter BDC
 E11545	Message (request air conditioning 1, 0x200) missing, receiver KOMBI, transmitter IHKA
 E11546	Message (wheel torque drive 1, 0x8F) missing, receiver KOMBI, transmitter DME1
-E11556	Message (actual wheel speed unprotected, 0x254) missing, receiver KOMBI, transmitter DSC_Modul
+E11556	Message (actual wheel speed unprotected, 0x254) missing, receiver KOMBI, transmitter DSC module
 E11558	Message (display drive power, 0x2AE) missing, receiver KOMBI, transmitter DME1
 E11559	Message (control display M systems, 0x0DE) not current, receiver KOMBI, transmitter DME
 E11577	Message condition based service, message from CBS participant (DPF) has failed
@@ -331,7 +331,7 @@ E12C62	Interface DME (control shift lights, 0x0DF): signal invalid
 E12C68	Interface BDC (operation button HUD, 0x28B): signal invalid
 E12C70	Interface IHKA (request air conditioning 1, 0x200): signal invalid
 E12C71	Interface DME1 (wheel torque drive 1, 0x8F): signal invalid
-E12C75	Interface DSC_Modul (actual wheel speed unsecured, 0x254): signal invalid
+E12C75	Interface DSC module (actual wheel speed unsecured, 0x254): signal invalid
 E12C77	Interface DME1 (display power drive, 0x2AE): signal invalid
 E12C97	Message condition based service, message from CBS participant (DPF): signal invalid
 FFFFFF	unknown fault location

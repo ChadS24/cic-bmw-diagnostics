@@ -127,21 +127,21 @@
 D94514	B2-CAN Control Module Bus OFF
 D94BFF	Dummy fault memory entry in network error area for test purposes only
 D95400	Message (flashing): timeout
-D95401	Message (Steuerung_Licht_aussen 2): timeout
-D95402	Message (Steuerung_Licht_aussen): timeout
-D96C00	Signal (Status_Blinken): invalid
-D96C01	Signal (Alive_Steuerung_Licht_Aussen_2): invalid
-D96C02	Signal (CRC_Steuerung_Licht_Aussen_2): invalid
-D96C05	Signal (Steuerung_Lichtverteilung_Fahrlicht_links): invalid
-D96C06	Signal (Steuerung_Modus_Funktion_Sonderblinken): invalid
-D96C07	Signal (Steuerung_Phase_Funktion_Sonderblinken): invalid
-D96C08	Signal (Steuerung_Funktion_Begrussungslicht): invalid
-D96C09	Signal (Steuerung_Funktion_Heimleuchten): invalid
-D96C0A	Signal (Steuerung_Funktion_Parklicht): invalid
-D96C0B	Signal (Steuerung_Funktion_Remote-Light): invalid
-D96C0C	Signal (Steuerung_Funktion_Standlicht): invalid
-D96C0D	Signal (Steuerung_Funktion_Tagfahrlicht): invalid
-D96C0E	Signal (Steuerung_Helligkeitswert_Licht_Aussen): invalid
-D96C0F	Signal (Status_Blinken_STOP): invalid
-D96C10	Signal (Takt_Blinken): invalid
+D95401	Message (exterior light control 2): timeout
+D95402	Message (exterior light control): timeout
+D96C00	Signal (turn signal status): invalid
+D96C01	Signal (alive exterior light control 2): invalid
+D96C02	Signal (CRC exterior light control 2): invalid
+D96C05	Signal (driving light distribution control left): invalid
+D96C06	Signal (special flashing function mode control): invalid
+D96C07	Signal (special flashing function phase control): invalid
+D96C08	Signal (welcome light function control): invalid
+D96C09	Signal (follow-me-home function control): invalid
+D96C0A	Signal (parking light function control): invalid
+D96C0B	Signal (remote light function control): invalid
+D96C0C	Signal (side light function control): invalid
+D96C0D	Signal (daytime running light function control): invalid
+D96C0E	Signal (exterior light brightness value control): invalid
+D96C0F	Signal (turn signal status STOP): invalid
+D96C10	Signal (turn signal clock): invalid
 FFFFFF	unknown fault location

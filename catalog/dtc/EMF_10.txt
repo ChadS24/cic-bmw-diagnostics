@@ -118,8 +118,8 @@ D38BFF	Diagnostic master - dummy network DTC --- (test diagnostic master)
 D39418	Message error (status door sensors verified, ID:STAT_DS_VRFD) transmitter: FRMFA - Timeout
 D39419	Message error (status door sensors verified, ID:STAT_DS_VRFD) transmitter: FRMFA - checksum
 D3941A	Message error (status door sensors verified, ID:STAT_DS_VRFD) transmitter: FRMFA - Alive
-D39428	Message error (outside temperature, ID: A_TEMP) transmitter: Kombi, Kombi_Basis - Timeout
-D3942C	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, Kombi_Basis - Invalid
+D39428	Message error (outside temperature, ID: A_TEMP) transmitter: Kombi, instrument cluster base - Timeout
+D3942C	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, instrument cluster base - Invalid
 D39445	Message error (status belt contact seat occupancy, ID: ST_BLT_CT_SOCCU) transmitter: ACSM - checksum
 D3944E	Signal error (vehicle identification number, ID: FAHRGESTELLNUMMER) Transmitter: CAS, FEM - Invalid
 D39482	Message error (vehicle identification number, ID: FAHRGESTELLNUMMER) transmitter: CAS, FEM - Timeout
@@ -132,14 +132,14 @@ D394B9	Message error (vehicle speed, ID: V_VEH) transmitter: ICM_QL - checksum
 D394BA	Message error (vehicle speed, ID: V_VEH) transmitter: ICM_QL - Alive
 D394BE	Signal error (vehicle speed, ID: V_VEH) Transmitter: ICM_QL - Invalid
 D394BF	Signal error (vehicle speed, ID: V_VEH) Transmitter: ICM_QL - Undefined
-D394F2	Message error (mileage/range, ID: KILOMETERSTAND) transmitter: Kombi, Kombi_Basis - Timeout
-D394F6	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, Kombi_Basis - Invalid
+D394F2	Message error (mileage/range, ID: KILOMETERSTAND) transmitter: Kombi, instrument cluster base - Timeout
+D394F6	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, instrument cluster base - Invalid
 D394F8	Message error (terminals, ID: KLEMMEN) transmitter: CAS, FEM - Timeout
 D394F9	Message error (terminals, ID: KLEMMEN) transmitter: CAS, FEM - checksum
 D394FA	Message error (terminals, ID: KLEMMEN) transmitter: CAS, FEM - Alive
 D394FC	Signal error (terminals, ID: KLEMMEN) Transmitter: CAS, FEM - Invalid
 D394FD	Signal error (terminals, ID: KLEMMEN) Transmitter: CAS, FEM - Undefined
-D3951A	Signal error (LCD brightness control, ID: LCD_BRIG_CLCTR) Transmitter: Kombi, Kombi_Basis - Invalid
+D3951A	Signal error (LCD brightness control, ID: LCD_BRIG_CLCTR) Transmitter: Kombi, instrument cluster base - Invalid
 D3951C	Signal error (longitudinal acceleration center of gravity, ID:ACLNX_MASSCNTR) Transmitter: ICM_QL - Invalid
 D3951D	Signal error (longitudinal acceleration center of gravity, ID:ACLNX_MASSCNTR) Transmitter: ICM_QL - Undefined
 D39528	Reserve - Reserve
@@ -160,14 +160,14 @@ D39572	Message error (wheel torque drive 4, ID: WMOM_DRV_4) transmitter: DME1 - 
 D39577	Signal error (wheel torque drive 4, ID: WMOM_DRV_4) Transmitter: DME1 - Qualifier
 D3957A	Signal error (wheel torque drive 4, ID: WMOM_DRV_4) Transmitter: DME1 - Invalid
 D3957B	Signal error (wheel torque drive 4, ID: WMOM_DRV_4) Transmitter: DME1 - Undefined
-D3958C	Message error (relative time, ID: RELATIVZEIT) transmitter: Kombi, Kombi_Basis - Timeout
-D39590	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, Kombi_Basis - Invalid
-D39591	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, Kombi_Basis - Undefined
-D395BC	Message error (status stabilization DSC, ID: ST_STAB_DSC) transmitter: DSC_Modul - Timeout
-D395BD	Message error (status stabilization DSC, ID: ST_STAB_DSC) transmitter: DSC_Modul - checksum
-D395BE	Message error (status stabilization DSC, ID: ST_STAB_DSC) transmitter: DSC_Modul - Alive
-D395C2	Signal error (status stabilization DSC, ID: ST_STAB_DSC) Transmitter: DSC_Modul - Invalid
-D395C3	Signal error (status stabilization DSC, ID: ST_STAB_DSC) Transmitter: DSC_Modul - Undefined
+D3958C	Message error (relative time, ID: RELATIVZEIT) transmitter: Kombi, instrument cluster base - Timeout
+D39590	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, instrument cluster base - Invalid
+D39591	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, instrument cluster base - Undefined
+D395BC	Message error (status stabilization DSC, ID: ST_STAB_DSC) transmitter: DSC module - Timeout
+D395BD	Message error (status stabilization DSC, ID: ST_STAB_DSC) transmitter: DSC module - checksum
+D395BE	Message error (status stabilization DSC, ID: ST_STAB_DSC) transmitter: DSC module - Alive
+D395C2	Signal error (status stabilization DSC, ID: ST_STAB_DSC) Transmitter: DSC module - Invalid
+D395C3	Signal error (status stabilization DSC, ID: ST_STAB_DSC) Transmitter: DSC module - Undefined
 D39646	Message error (accelerator pedal angle, ID: ANG_ACPD) transmitter: DME1 - Timeout
 D39647	Message error (accelerator pedal angle, ID: ANG_ACPD) transmitter: DME1 - checksum
 D39648	Message error (accelerator pedal angle, ID: ANG_ACPD) transmitter: DME1 - Alive
@@ -184,7 +184,7 @@ D39745	Message error (data drivetrain 2, ID: DT_PT_2) transmitter: DME1 - checks
 D39746	Message error (data drivetrain 2, ID: DT_PT_2) transmitter: DME1 - Alive
 D39751	Message error (wheel torque drive 1, ID: WMOM_DRV_1) transmitter: DME1 - checksum
 D39752	Message error (wheel torque drive 1, ID: WMOM_DRV_1) transmitter: DME1 - Alive
-D397EA	Message error (LCD brightness control, ID: LCD_BRIG_CLCTR) transmitter: Kombi, Kombi_Basis - Timeout
+D397EA	Message error (LCD brightness control, ID: LCD_BRIG_CLCTR) transmitter: Kombi, instrument cluster base - Timeout
 D399AB	Signal error (data drivetrain 2, ID: DT_PT_2) Transmitter: DME1 - Invalid
 D39A3E	Signal error (vehicle speed, ID: V_VEH) Transmitter: ICM_QL - Qualifier
 D39A57	Signal error (longitudinal acceleration center of gravity, ID:ACLNX_MASSCNTR) Transmitter: ICM_QL - Qualifier
@@ -192,26 +192,26 @@ D39A61	Signal error (road gradient, ID: TLT_RW) Transmitter: ICM_QL - Qualifier
 D39B2C	Message error (longitudinal acceleration center of gravity, ID:ACLNX_MASSCNTR) transmitter: ICM_QL - Timeout
 D39B2E	Message error (longitudinal acceleration center of gravity, ID:ACLNX_MASSCNTR) transmitter: ICM_QL - checksum
 D39B2F	Message error (longitudinal acceleration center of gravity, ID:ACLNX_MASSCNTR) transmitter: ICM_QL - Alive
-D39B57	Message error (status hydraulic function, ID: ST_HYDFN) transmitter: DSC_Modul - Timeout
-D39B58	Message error (status hydraulic function, ID: ST_HYDFN) transmitter: DSC_Modul - checksum
-D39B59	Message error (status hydraulic function, ID: ST_HYDFN) transmitter: DSC_Modul - Alive
-D39B5B	Signal error (status hydraulic function, ID: ST_HYDFN) Transmitter: DSC_Modul - Invalid
-D39B5C	Signal error (status hydraulic function, ID: ST_HYDFN) Transmitter: DSC_Modul - Undefined
-D39B68	Message error (Temperatur_Bremse, ID: TEMP_BRK) transmitter: DSC_Modul - Timeout
-D39B69	Message error (Temperatur_Bremse, ID: TEMP_BRK) transmitter: DSC_Modul - checksum
-D39B6A	Message error (Temperatur_Bremse, ID: TEMP_BRK) transmitter: DSC_Modul - Alive
-D39B6C	Signal error (Temperatur_Bremse, ID: TEMP_BRK) Transmitter: DSC_Modul - Invalid
-D39B6D	Signal error (Temperatur_Bremse, ID: TEMP_BRK) Transmitter: DSC_Modul - Undefined
-D3AC05	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, Kombi_Basis - Undefined
+D39B57	Message error (status hydraulic function, ID: ST_HYDFN) transmitter: DSC module - Timeout
+D39B58	Message error (status hydraulic function, ID: ST_HYDFN) transmitter: DSC module - checksum
+D39B59	Message error (status hydraulic function, ID: ST_HYDFN) transmitter: DSC module - Alive
+D39B5B	Signal error (status hydraulic function, ID: ST_HYDFN) Transmitter: DSC module - Invalid
+D39B5C	Signal error (status hydraulic function, ID: ST_HYDFN) Transmitter: DSC module - Undefined
+D39B68	Message error (brake temperature, ID: TEMP_BRK) transmitter: DSC module - Timeout
+D39B69	Message error (brake temperature, ID: TEMP_BRK) transmitter: DSC module - checksum
+D39B6A	Message error (brake temperature, ID: TEMP_BRK) transmitter: DSC module - Alive
+D39B6C	Signal error (brake temperature, ID: TEMP_BRK) Transmitter: DSC module - Invalid
+D39B6D	Signal error (brake temperature, ID: TEMP_BRK) Transmitter: DSC module - Undefined
+D3AC05	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, instrument cluster base - Undefined
 D3AC0D	Signal error (data drivetrain 2, ID: DT_PT_2) Transmitter: DME1 - Undefined
 D3AC1A	Signal error (vehicle identification number, ID: FAHRGESTELLNUMMER) Transmitter: CAS, FEM - Undefined
-D3AC2A	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, Kombi_Basis - Undefined
-D3AC2C	Signal error (LCD brightness control, ID: LCD_BRIG_CLCTR) Transmitter: Kombi, Kombi_Basis - Undefined
+D3AC2A	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, instrument cluster base - Undefined
+D3AC2C	Signal error (LCD brightness control, ID: LCD_BRIG_CLCTR) Transmitter: Kombi, instrument cluster base - Undefined
 D3AC2E	Signal error (after-run time terminal 30 fault-controlled, ID: FLLUPT_KLEMME_30G_F) Transmitter: FEM, JBBF - Invalid
 D3AC2F	Signal error (after-run time terminal 30 fault-controlled, ID: FLLUPT_KLEMME_30G_F) Transmitter: FEM, JBBF - Undefined
 D3AC30	Signal error (after-run time power supply, ID: FLLUPT_GPWSUP) Transmitter: CAS, FEM - Undefined
 D3AC81	Signal error (status door sensors verified, ID:STAT_DS_VRFD) Transmitter: FRMFA - Invalid
-D3AC8D	Signal error (status hydraulic function, ID: ST_HYDFN) Transmitter: DSC_Modul - Qualifier
+D3AC8D	Signal error (status hydraulic function, ID: ST_HYDFN) Transmitter: DSC module - Qualifier
 D3AD01	Signal error (accelerator pedal angle, ID: ANG_ACPD) Transmitter: DME1 - Qualifier
 D3AD58	Signal error (wheel torque drive 1, ID: WMOM_DRV_1) Transmitter: DME1 - Qualifier
 FFFFFF	unknown fault location

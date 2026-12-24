@@ -263,101 +263,101 @@ D75590	Message (41.3.4, wheel torque drive 1): not received
 D75591	Message (41.3.4, wheel torque drive 1): failed
 D75592	Message (41.3.4, wheel torque drive 1): alive error
 D75593	Message (41.3.4, wheel torque drive 1): CRC error
-D76C00	Signal (55.3.4, Geschwindigkeit_Fahrzeug_Schwerpunkt): value invalid
-D76C01	Signal (55.3.4, Geschwindigkeit_Fahrzeug_Schwerpunkt): qualifier invalid
-D76C02	Signal (55.3.4, Geschwindigkeit_Fahrzeug_Schwerpunkt): qualifier faulty
-D76C03	Signal (55.3.4, Fahrzustand_Fahrzeug): value invalid
-D76C10	Signal (40.1.4, Ist_Drehzahl_Motor_Kurbelwelle): value invalid
-D76C11	Signal (40.1.4, Ist_Drehzahl_Motor_Kurbelwelle): qualifier invalid
-D76C12	Signal (40.1.4, Ist_Drehzahl_Motor_Kurbelwelle): qualifier faulty
-D76C20	Signal (39.1.2, Soll_Lenkwinkel_HA_Steuerung_Teilwert): value invalid
-D76C21	Signal (39.1.2, Soll_Lenkwinkel_HA_Steuerung_Teilwert): qualifier invalid
-D76C22	Signal (39.1.2, Soll_Lenkwinkel_HA_Steuerung_Teilwert): qualifier faulty
-D76C30	Signal (39.1.2, Soll_Lenkwinkel_VA_Steuerung_Teilwert): value invalid
-D76C31	Signal (39.1.2, Soll_Lenkwinkel_VA_Steuerung_Teilwert): qualifier invalid
-D76C32	Signal (39.1.2, Soll_Lenkwinkel_VA_Steuerung_Teilwert): qualifier faulty
-D76C40	Signal (55.0.2, Querbeschleunigung_Schwerpunkt): value invalid
-D76C41	Signal (55.0.2, Querbeschleunigung_Schwerpunkt): qualifier invalid
-D76C42	Signal (55.0.2, Querbeschleunigung_Schwerpunkt): qualifier faulty
-D76C43	Signal (55.0.2, Querbeschleunigung_Schwerpunkt): error amplitude invalid
-D76C50	Signal (272.4.8, Anforderung_Konfiguration_Schalter_Fahrdynamik): value invalid
-D76C60	Signal (116.0.2, Status_Klemme): value invalid
-D76C61	Signal (116.0.2, Status_Klemme_15n): value invalid
-D76C70	Signal (252.1.4, Temperatur_Aussen): value invalid
-D76C80	Signal (230.0.2, Temperatur_Motor_Antrieb): value invalid
-D76C90	Signal (18.0.1, Wankgeschwindigkeit_Fahrzeug_Rohdaten): value invalid
-D76C91	Signal (18.0.1, Wankgeschwindigkeit_Fahrzeug_Rohdaten): qualifier invalid
-D76C92	Signal (18.0.1, Wankgeschwindigkeit_Fahrzeug_Rohdaten): qualifier faulty
-D76CA0	Signal (276.4.8, Wegstrecke_Kilometer): value invalid
-D76CB0	Signal (39.1.2, Anforderung_Anderung_Verteilung_Wankmoment): value invalid
-D76CB1	Signal (39.1.2, Anforderung_Anderung_Verteilung_Wankmoment): qualifier invalid
-D76CB2	Signal (39.1.2, Anforderung_Anderung_Verteilung_Wankmoment): qualifier faulty
-D76CC0	Signal (109.0.2, Charakteristische_Geschwindigkeit): value invalid
-D76CC1	Signal (109.0.2, Charakteristische_Geschwindigkeit): qualifier invalid
-D76CC2	Signal (109.0.2, Charakteristische_Geschwindigkeit): qualifier faulty
-D76CC3	Signal (109.0.2, Charakteristische_Geschwindigkeit): error amplitude invalid
-D76CD0	Signal (3.0.1, Beschleunigung_Rad_VL): value invalid
-D76CD1	Signal (3.0.1, Beschleunigung_Rad_VL): qualifier invalid
-D76CD2	Signal (3.0.1, Beschleunigung_Rad_VL): qualifier faulty
-D76CE0	Signal (4.0.1, Beschleunigung_Rad_VR): value invalid
-D76CE1	Signal (4.0.1, Beschleunigung_Rad_VR): qualifier invalid
-D76CE2	Signal (4.0.1, Beschleunigung_Rad_VR): qualifier faulty
-D76CF0	Signal (1.0.1, Beschleunigung_Rad_HL): value invalid
-D76CF1	Signal (1.0.1, Beschleunigung_Rad_HL): qualifier invalid
-D76CF2	Signal (1.0.1, Beschleunigung_Rad_HL): qualifier faulty
-D76D00	Signal (2.0.1, Beschleunigung_Rad_HR): value invalid
-D76D01	Signal (2.0.1, Beschleunigung_Rad_HR): qualifier invalid
-D76D02	Signal (2.0.1, Beschleunigung_Rad_HR): qualifier faulty
-D76D10	Signal (7.0.1, Hohenstand_Fahrzeug_VL): value invalid
-D76D11	Signal (7.0.1, Hohenstand_Fahrzeug_VL): qualifier invalid
-D76D12	Signal (7.0.1, Hohenstand_Fahrzeug_VL): qualifier faulty
-D76D13	Signal (7.0.1, Hohenstand_Fahrzeug_VR): value invalid
-D76D14	Signal (7.0.1, Hohenstand_Fahrzeug_VR): qualifier invalid
-D76D15	Signal (7.0.1, Hohenstand_Fahrzeug_VR): qualifier faulty
-D76D16	Signal (7.0.1, Hohenstand_Fahrzeug_HL): value invalid
-D76D17	Signal (7.0.1, Hohenstand_Fahrzeug_HL): qualifier invalid
-D76D18	Signal (7.0.1, Hohenstand_Fahrzeug_HL): qualifier faulty
-D76D19	Signal (7.0.1, Hohenstand_Fahrzeug_HR): value invalid
-D76D1A	Signal (7.0.1, Hohenstand_Fahrzeug_HR): qualifier invalid
-D76D1B	Signal (7.0.1, Hohenstand_Fahrzeug_HR): qualifier faulty
+D76C00	Signal (55.3.4, vehicle speed at center of gravity): value invalid
+D76C01	Signal (55.3.4, vehicle speed at center of gravity): qualifier invalid
+D76C02	Signal (55.3.4, vehicle speed at center of gravity): qualifier faulty
+D76C03	Signal (55.3.4, vehicle driving condition): value invalid
+D76C10	Signal (40.1.4, actual engine crankshaft speed): value invalid
+D76C11	Signal (40.1.4, actual engine crankshaft speed): qualifier invalid
+D76C12	Signal (40.1.4, actual engine crankshaft speed): qualifier faulty
+D76C20	Signal (39.1.2, setpoint rear axle steering angle control partial value): value invalid
+D76C21	Signal (39.1.2, setpoint rear axle steering angle control partial value): qualifier invalid
+D76C22	Signal (39.1.2, setpoint rear axle steering angle control partial value): qualifier faulty
+D76C30	Signal (39.1.2, setpoint front axle steering angle control partial value): value invalid
+D76C31	Signal (39.1.2, setpoint front axle steering angle control partial value): qualifier invalid
+D76C32	Signal (39.1.2, setpoint front axle steering angle control partial value): qualifier faulty
+D76C40	Signal (55.0.2, lateral acceleration at center of gravity): value invalid
+D76C41	Signal (55.0.2, lateral acceleration at center of gravity): qualifier invalid
+D76C42	Signal (55.0.2, lateral acceleration at center of gravity): qualifier faulty
+D76C43	Signal (55.0.2, lateral acceleration at center of gravity): error amplitude invalid
+D76C50	Signal (272.4.8, driving dynamics switch configuration request): value invalid
+D76C60	Signal (116.0.2, terminal status): value invalid
+D76C61	Signal (116.0.2, terminal 15n status): value invalid
+D76C70	Signal (252.1.4, outside temperature): value invalid
+D76C80	Signal (230.0.2, drive engine temperature): value invalid
+D76C90	Signal (18.0.1, vehicle roll rate raw data): value invalid
+D76C91	Signal (18.0.1, vehicle roll rate raw data): qualifier invalid
+D76C92	Signal (18.0.1, vehicle roll rate raw data): qualifier faulty
+D76CA0	Signal (276.4.8, distance kilometers): value invalid
+D76CB0	Signal (39.1.2, roll moment distribution change request): value invalid
+D76CB1	Signal (39.1.2, roll moment distribution change request): qualifier invalid
+D76CB2	Signal (39.1.2, roll moment distribution change request): qualifier faulty
+D76CC0	Signal (109.0.2, characteristic speed): value invalid
+D76CC1	Signal (109.0.2, characteristic speed): qualifier invalid
+D76CC2	Signal (109.0.2, characteristic speed): qualifier faulty
+D76CC3	Signal (109.0.2, characteristic speed): error amplitude invalid
+D76CD0	Signal (3.0.1, wheel acceleration VL): value invalid
+D76CD1	Signal (3.0.1, wheel acceleration VL): qualifier invalid
+D76CD2	Signal (3.0.1, wheel acceleration VL): qualifier faulty
+D76CE0	Signal (4.0.1, wheel acceleration VR): value invalid
+D76CE1	Signal (4.0.1, wheel acceleration VR): qualifier invalid
+D76CE2	Signal (4.0.1, wheel acceleration VR): qualifier faulty
+D76CF0	Signal (1.0.1, wheel acceleration HL): value invalid
+D76CF1	Signal (1.0.1, wheel acceleration HL): qualifier invalid
+D76CF2	Signal (1.0.1, wheel acceleration HL): qualifier faulty
+D76D00	Signal (2.0.1, wheel acceleration HR): value invalid
+D76D01	Signal (2.0.1, wheel acceleration HR): qualifier invalid
+D76D02	Signal (2.0.1, wheel acceleration HR): qualifier faulty
+D76D10	Signal (7.0.1, vehicle ride height VL): value invalid
+D76D11	Signal (7.0.1, vehicle ride height VL): qualifier invalid
+D76D12	Signal (7.0.1, vehicle ride height VL): qualifier faulty
+D76D13	Signal (7.0.1, vehicle ride height VR): value invalid
+D76D14	Signal (7.0.1, vehicle ride height VR): qualifier invalid
+D76D15	Signal (7.0.1, vehicle ride height VR): qualifier faulty
+D76D16	Signal (7.0.1, vehicle ride height HL): value invalid
+D76D17	Signal (7.0.1, vehicle ride height HL): qualifier invalid
+D76D18	Signal (7.0.1, vehicle ride height HL): qualifier faulty
+D76D19	Signal (7.0.1, vehicle ride height HR): value invalid
+D76D1A	Signal (7.0.1, vehicle ride height HR): qualifier invalid
+D76D1B	Signal (7.0.1, vehicle ride height HR): qualifier faulty
 D76D30	Signal (55.0.2, longitudinal acceleration center of gravity): value invalid
 D76D31	Signal (55.0.2, longitudinal acceleration center of gravity): qualifier invalid
 D76D32	Signal (55.0.2, longitudinal acceleration center of gravity): qualifier faulty
-D76D40	Signal (3.0.1, Funktion_Radknoten_VL): qualifier invalid
-D76D41	Signal (3.0.1, Funktion_Radknoten_VL): qualifier faulty
-D76D50	Signal (4.0.1, Funktion_Radknoten_VR): qualifier invalid
-D76D51	Signal (4.0.1, Funktion_Radknoten_VR): qualifier faulty
-D76D60	Signal (1.0.1, Funktion_Radknoten_HL): qualifier invalid
-D76D61	Signal (1.0.1, Funktion_Radknoten_HL): qualifier faulty
-D76D70	Signal (2.0.1, Funktion_Radknoten_HR): qualifier invalid
-D76D71	Signal (2.0.1, Funktion_Radknoten_HR): qualifier faulty
-D76D80	Signal (47.1.2, Funktion_FDR): qualifier invalid
-D76D81	Signal (47.1.2, Funktion_FDR): qualifier faulty
-D76D90	Signal (47.1.2, Funktion_ABS): qualifier invalid
-D76D91	Signal (47.1.2, Funktion_ABS): qualifier faulty
-D76DA0	Signal (47.1.2, Funktion_ASC): qualifier invalid
-D76DA1	Signal (47.1.2, Funktion_ASC): qualifier faulty
-D76DB0	Signal (43.3.4, Ist_Bremsmoment_Summe): value invalid
-D76DB1	Signal (43.3.4, Ist_Bremsmoment_Summe): qualifier invalid
-D76DB2	Signal (43.3.4, Ist_Bremsmoment_Summe): qualifier faulty
-D76DC0	Signal (40.3.4, Soll_Radmoment_Antriebsstrang_Summe_Koordiniert): value invalid
-D76DD0	Signal (259.3.4, Funktion_LCS): qualifier invalid
-D76DD1	Signal (259.3.4, Funktion_LCS): qualifier faulty
-D76DE0	Signal (56.0.2, Giergeschwindigkeit_Fahrzeug): value invalid
-D76DE1	Signal (56.0.2, Giergeschwindigkeit_Fahrzeug): qualifier invalid
-D76DE2	Signal (56.0.2, Giergeschwindigkeit_Fahrzeug): qualifier faulty
-D76DF0	Signal (63.1.4, Soll_Bremsmoment_Summe_Koordiniert): value invalid
-D76DF2	Signal (63.1.4, Soll_Bremsmoment_Summe_Koordiniert): qualifier faulty
-D76E00	Signal (230.0.2, Status_Antrieb_Fahrzeug): value invalid
-D76E10	Signal (230.0.2, Status_Gangwahl_Antrieb): value invalid
-D76E20	Signal (46.0.1, Ist_Drehzahl_Rad_HL): value invalid
-D76E21	Signal (46.0.1, Ist_Drehzahl_Rad_HL): qualifier invalid
-D76E22	Signal (46.0.1, Ist_Drehzahl_Rad_HL): qualifier faulty
-D76E30	Signal (46.0.1, Ist_Drehzahl_Rad_HR): value invalid
-D76E31	Signal (46.0.1, Ist_Drehzahl_Rad_HR): qualifier invalid
-D76E32	Signal (46.0.1, Ist_Drehzahl_Rad_HR): qualifier faulty
-D76F01	Signal (41.3.4, Ist_Radmoment_Antriebsstrang_Summe): qualifier invalid
-D76F02	Signal (41.3.4, Ist_Radmoment_Antriebsstrang_Summe): qualifier faulty
+D76D40	Signal (3.0.1, wheel node function VL): qualifier invalid
+D76D41	Signal (3.0.1, wheel node function VL): qualifier faulty
+D76D50	Signal (4.0.1, wheel node function VR): qualifier invalid
+D76D51	Signal (4.0.1, wheel node function VR): qualifier faulty
+D76D60	Signal (1.0.1, wheel node function HL): qualifier invalid
+D76D61	Signal (1.0.1, wheel node function HL): qualifier faulty
+D76D70	Signal (2.0.1, wheel node function HR): qualifier invalid
+D76D71	Signal (2.0.1, wheel node function HR): qualifier faulty
+D76D80	Signal (47.1.2, FDR function): qualifier invalid
+D76D81	Signal (47.1.2, FDR function): qualifier faulty
+D76D90	Signal (47.1.2, ABS function): qualifier invalid
+D76D91	Signal (47.1.2, ABS function): qualifier faulty
+D76DA0	Signal (47.1.2, ASC function): qualifier invalid
+D76DA1	Signal (47.1.2, ASC function): qualifier faulty
+D76DB0	Signal (43.3.4, actual brake torque sum): value invalid
+D76DB1	Signal (43.3.4, actual brake torque sum): qualifier invalid
+D76DB2	Signal (43.3.4, actual brake torque sum): qualifier faulty
+D76DC0	Signal (40.3.4, setpoint drivetrain wheel torque sum coordinated): value invalid
+D76DD0	Signal (259.3.4, LCS function): qualifier invalid
+D76DD1	Signal (259.3.4, LCS function): qualifier faulty
+D76DE0	Signal (56.0.2, vehicle yaw rate): value invalid
+D76DE1	Signal (56.0.2, vehicle yaw rate): qualifier invalid
+D76DE2	Signal (56.0.2, vehicle yaw rate): qualifier faulty
+D76DF0	Signal (63.1.4, setpoint brake torque sum coordinated): value invalid
+D76DF2	Signal (63.1.4, setpoint brake torque sum coordinated): qualifier faulty
+D76E00	Signal (230.0.2, vehicle drive status): value invalid
+D76E10	Signal (230.0.2, drive gear selection status): value invalid
+D76E20	Signal (46.0.1, actual wheel speed HL): value invalid
+D76E21	Signal (46.0.1, actual wheel speed HL): qualifier invalid
+D76E22	Signal (46.0.1, actual wheel speed HL): qualifier faulty
+D76E30	Signal (46.0.1, actual wheel speed HR): value invalid
+D76E31	Signal (46.0.1, actual wheel speed HR): qualifier invalid
+D76E32	Signal (46.0.1, actual wheel speed HR): qualifier faulty
+D76F01	Signal (41.3.4, actual drivetrain wheel torque sum): qualifier invalid
+D76F02	Signal (41.3.4, actual drivetrain wheel torque sum): qualifier faulty
 D76F10	Message (72.1.2, specification damper share passive): not received
 D76F11	Message (72.1.2, specification damper share passive): failed
 D76F12	Message (72.1.2, specification damper share passive): alive error

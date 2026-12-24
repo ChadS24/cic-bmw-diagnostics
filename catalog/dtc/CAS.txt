@@ -3,37 +3,37 @@
 00A0AA	BSW_REGISTER_FEHLER
 00A0AB	BSW_ProgFlash_CRC_FEHLER
 00A0AC	BSW_SG_FEHLER_COP_CM_TRAP
-00A0AD	EEPROM_Schreibe_Fehler
+00A0AD	EEPROM write error
 00A0AE	Energy-saving mode active
 00A0AF	FEHLER_EXTERNAL_WATCHDOG
-00A0B0	SG_Eingang_Bremslicht
-00A0B1	SG_Eingang_P_N
-00A0B2	Fehler_CAS_Versorgung
-00A0B3	Fehler_Ansteurung_Anlasser_KL50
-00A0B4	Fehler_Motorstart_Anlasserbetrieb
-00A0B5	Signalerkennung_Geschwindigkeit_Fehler
-00A0B6	Interlock_PLOCK_Fehler
-00A0B8	Hallsensor_RAST_KS
-00A0B9	Hallsensor_EJECT_KS
-00A0BA	Hallsensor_SSTA_KS
-00A0BB	Hallsensor_SSTB_KS
+00A0B0	Control unit input brake light
+00A0B1	Control unit input P/N
+00A0B2	Error CAS supply
+00A0B3	Error activation starter terminal 50
+00A0B4	Error engine start starter operation
+00A0B5	Speed signal detection error
+00A0B6	Interlock PLOCK error
+00A0B8	Hall sensor RAST KS
+00A0B9	Hall sensor EJECT KS
+00A0BA	Hall sensor SSTA KS
+00A0BB	Hall sensor SSTB KS
 00A0BC	Hubmagnet_AZSP
-00A0BD	Treiber_KL15_WUP_KS
-00A0BE	Treiber_KL15_1_FZG_KS
-00A0BF	Treiber_KL15_2_FZG_KS
-00A0C0	Treiber_KL15_3_FZG_KS
-00A0C1	Treiber_KL50L_KS
-00A0C2	Treiber_KL50RS_KS
-00A0C3	Treiber_KL15_WUP_RS_KS
-00A0C4	Treiber_KL15_4_FZG_KS
-00A0C5	MFS_Signal_fehlt
-00A0C6	Treiber_KLR_KS
-00A0C7	Treiber_KLR_MRS_KS
-00A0C8	Komfort_Schliesszylinder_FAT
-00A0CC	Komfort_FBD
-00A0CF	Komfort_Tueraussengriff
-00A0E0	Centerlock_Taster_Verriegeln
-00A0E1	Centerlock_Taster_Entriegeln
+00A0BD	Terminal 15 WUP driver KS
+00A0BE	Terminal 15 driver 1 FZG KS
+00A0BF	Terminal 15 driver 2 FZG KS
+00A0C0	Terminal 15 driver 3 FZG KS
+00A0C1	Terminal 50L driver KS
+00A0C2	Terminal 50RS driver KS
+00A0C3	Terminal 15 WUP RS driver KS
+00A0C4	Terminal 15 driver 4 FZG KS
+00A0C5	MFS signal missing
+00A0C6	Terminal R driver KS
+00A0C7	Terminal R MRS driver KS
+00A0C8	Comfort lock cylinder FAT
+00A0CC	Comfort FBD
+00A0CF	Comfort outer door handle
+00A0E0	Centerlock button lock
+00A0E1	Centerlock button unlock
 00A0E2	DUMMY_1
 00A0E3	DUMMY_2
 00A0E4	DUMMY_3
@@ -48,11 +48,11 @@
 00A0ED	DUMMY_C
 00A0EE	DUMMY_D
 00A0EF	DUMMY_E
-00A0F0	Fehler_Basestation_Antenne
-00A0F1	Fehler_TRSP_Page3
-00A0F2	Fehler_Typ_Nachschluessel
-00A0F3	Fehler_TRSP_Cryptodaten
-00A0F4	Fehler_TRSP_Authentisierung
+00A0F0	Error base station antenna
+00A0F1	Error TRSP page 3
+00A0F2	Error type duplicate key
+00A0F3	Error TRSP crypto data
+00A0F4	Error TRSP authentication
 00A0F5	DUMMY_G
 00A0F6	DUMMY_H
 00A0F7	DUMMY_I
@@ -66,64 +66,64 @@
 00A0FF	DUMMY_Q
 00A100	DME_Lost
 00A101	EWS4_EEPROM_CRC_FEHLER
-00A102	EWS4_Manipulationsschutz
-00A103	EWS4_CAS_Bus_Fehler
-00A104	EWS4_FSC_SecretKey_Speicher_Fehler
+00A102	EWS4 tamper protection
+00A103	EWS4 CAS bus error
+00A104	EWS4 FSC secret key memory error
 00A105	EWS4_FSC_FEHLER
 00A106	EWS4_Random_FEHLER
-00A107	EWS4_CAN_Frame_Fehler
-00A108	EWS4_CAN_Telegrammsyntax_Fehler
-00A109	EWS4_Telegrammtyp_Fehler
-00A10A	EWS4_Timing_Chall_Resp_Fehler
+00A107	EWS4 CAN frame error
+00A108	EWS4 CAN telegram syntax error
+00A109	EWS4 telegram type error
+00A10A	EWS4 timing challenge response error
 00A10B	EWS4_CalcTo_FEHLER
 00A10C	EWS4_ZUSTAND_FEHLER
-00A110	ELV_SW_CAS_Fehler_1
-00A111	ELV_HW_CAS_Fehler_1
-00A112	ELV_SG_HW_Lenkschloss_Fehler
-00A113	ELV_SG_Sensor_Fehler
-00A114	ELV_SG_Kommunikations_Fehler
-00A115	ELV_SG_Ablauf_Fehler_1
-00A116	ELV_SG_Abbruch_Fehler
-00A117	ASW_SW_CAS_Fehler_2
-00A118	ASW_Signalerkennung_Geschwindigkeit_Fehler
-00A119	ELV_HW_CAS_Fehler_3
-00A11A	ELV_Hsd_Fehler
-00A11B	ELV_Lsd_Fehler
+00A110	ELV SW CAS error 1
+00A111	ELV HW CAS error 1
+00A112	ELV SG HW steering lock error
+00A113	ELV SG sensor error
+00A114	ELV SG communication error
+00A115	ELV SG sequence error 1
+00A116	ELV SG abort error
+00A117	ASW SW CAS error 2
+00A118	ASW speed signal detection error
+00A119	ELV HW CAS error 3
+00A11A	ELV Hsd error
+00A11B	ELV Lsd error
 00A11C	FLAG_NOT_ALLOWED
-00A11D	ASW_KL30_Fehler
-00A11E	ELV_P_Sternpunkt_Fehler
-00A11F	ELV_M_Sternpunkt_Fehler
-00A120	KL30g_Kurzschluss
-00A121	Treiber_LED_KS
-00A122	Treiber_VCC12_KS
-00A123	Treiber_VCC34_KS
-00A124	Fehler_Klemmenstate
-00A125	Fehler_MSA_Request
-00A126	Unplausibilitaet_ACK_KL15_Off
-00A127	Fehler_ACK_KL15_Off_vor_Request
-00A128	KL15_Automatisches_Abschaltung_wegen_OSFG
-00D904	K_CAN_Leitungsfehler
+00A11D	ASW terminal 30 error
+00A11E	ELV P star point error
+00A11F	ELV M star point error
+00A120	Terminal 30g short circuit
+00A121	LED driver KS
+00A122	VCC12 driver KS
+00A123	VCC34 driver KS
+00A124	Error terminal state
+00A125	Error MSA request
+00A126	Implausibility ACK terminal 15 off
+00A127	Error ACK terminal 15 off before request
+00A128	Terminal 15 automatic shutdown due to OSFG
+00D904	K-CAN line error
 00D905	K_CAN_HIGH
 00D906	Ground Shift
 00D907	BUS_OFF
 00D90C	CAN_ENG_FEHLER
 00D90D	CAN_FEHLER_2LEITUNGEN
-00D93C	Fehlerwert_erhalten
-00D93D	Unplausibles_Signal
-00D93E	Telegramm_Timeout_beim_Emfang
-00D93F	Fehler_beim_Emfang_NM_Botschaft
-00D940	Fehlerwert_gesendet
-00D941	Unplausibles_Signal1
-00D942	Telegramm_Timeout_beim_Senden
+00D93C	Error value received
+00D93D	Implausible signal
+00D93E	Telegram timeout on receive
+00D93F	Error receiving NM message
+00D940	Error value sent
+00D941	Implausible signal 1
+00D942	Telegram timeout on send
 00E904	K_CAN_LOW_PER
 00E905	K_CAN_HIGH_PER
 00E906	GroundShift_PER
-00E93C	Fehlerwert_erhalten_PER
-00E93D	Unplausibles_Signal_PER
-00E93E	Telegramm_Timeout_beim_Emfang_PER
-00E93F	Fehler_beim_Emfang_NM_Botschaft_PER
-00E940	Fehlerwert_gesendet_PER
-00E941	Unplausibles_Signal1_PER
-00E942	Telegramm_Timeout_beim_Senden_PER
-00E943	Fehler_beim_Senden_NM_Botschaft_PER
+00E93C	Error value received PER
+00E93D	Implausible signal PER
+00E93E	Telegram timeout on receive PER
+00E93F	Error receiving NM message PER
+00E940	Error value sent PER
+00E941	Implausible signal 1 PER
+00E942	Telegram timeout on send PER
+00E943	Error sending NM message PER
 00FFFF	unknown fault

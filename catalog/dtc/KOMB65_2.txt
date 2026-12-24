@@ -16,27 +16,27 @@
 00931E	EEPROM: CHECKSUM ERROR CODING DATA VDO
 009327	ZGM_ALIVE_ERROR
 00A3A8	CAN_NO_ID_ERROR
-00A3A9	CAN_ID_1EE_ERROR_Ausfall_Botschaft_LSS
-00A3AA	CAN_ID_1D2_ERROR_Ausfall_Botschaft_Getriebedaten
-00A3AB	CAN_ID_190_ERROR_Ausfall_Botschaft_Anzeige_ACC
-00A3AC	CAN_ID_1A6_ERROR_Ausfall_Botschaft_Wegstrecke
-00A3AD	CAN_ID_1D0_ERROR_Ausfall_Botschaft_Motordaten
-00A3AE	CAN_ID_0AA_ERROR_Ausfall_Botschaft_Drehmoment3
-00A3AF	CAN_ID_200_ERROR_Ausfall_Botschaft_Regelgeschw_Stufentempomat
-00A3B0	CAN_ID_202_ERROR_Ausfall_Botschaft_Dimmung
-00A3B1	CAN_ID_1F6_ERROR_Ausfall_Botschaft_Blinken
-00A3B2	CAN_ID_130_ERROR_Ausfall_Botschaft_Klemmenstatus
-00A3B3	CAN_ID_0BE_ERROR_Ausfall_Botschaft_ARS_SSY_Alive_Zaehler
-00A3B4	CAN_ID_21A_ERROR_Ausfall_Botschaft_Lampenzustand
-00A3B5	CAN_ID_3B4_ERROR_Ausfall_Botschaft_Powermanagement
-00A3B6	CAN_ID_394_ERROR_Ausfall_Botschaft_RDA_Anfrage_Datenablage
-00A3B7	CAN_ID_2E4_ERROR_Ausfall_Botschaft_Status_Anhaenger
-00A3B8	CAN_ID_326_ERROR_Ausfall_Botschaft_Status_Daempferprogramm
-00A3B9	CAN_ID_19E_ERROR_Ausfall_Botschaft_Status_DSC
-00A3BA	CAN_ID_0AE_ERROR_Ausfall_Botschaft_Alive_EMF
-00A3BB	CAN_ID_2FC_ERROR_Ausfall_Botschaft_ZV_Klappenzustand
+00A3A9	CAN ID 1EE error: message failure LSS
+00A3AA	CAN ID 1D2 error: message failure transmission data
+00A3AB	CAN ID 190 error: message failure ACC display
+00A3AC	CAN ID 1A6 error: message failure distance
+00A3AD	CAN ID 1D0 error: message failure engine data
+00A3AE	CAN ID 0AA error: message failure torque 3
+00A3AF	CAN ID 200 error: message failure stepped cruise control set speed
+00A3B0	CAN ID 202 error: message failure dimming
+00A3B1	CAN ID 1F6 error: message failure turn signal
+00A3B2	CAN ID 130 error: message failure terminal status
+00A3B3	CAN ID 0BE error: message failure ARS SSY alive counter
+00A3B4	CAN ID 21A error: message failure lamp status
+00A3B5	CAN ID 3B4 error: message failure power management
+00A3B6	CAN ID 394 error: message failure RDA data storage request
+00A3B7	CAN ID 2E4 error: message failure trailer status
+00A3B8	CAN ID 326 error: message failure damper program status
+00A3B9	CAN ID 19E error: message failure DSC status
+00A3BA	CAN ID 0AE error: message failure EMF alive
+00A3BB	CAN ID 2FC error: message failure ZV flap status
 00A3BC	NO_ANSWER_TO_REQUEST (580h+60h)
-00A3BD	CAN_ID_0C0_ERROR_Ausfall_Botschaft_Alive_ZGM
+00A3BD	CAN ID 0C0 error: message failure ZGM alive
 00A3BE	CAS_ALIVE_ERROR
 00A3BF	CIM_ALIVE_ERROR
 00A3C0	AHM_ALIVE_ERROR
@@ -47,9 +47,9 @@
 00A3C5	SECURITY2_ALIVE_ERROR
 00A3C6	WISCHERMODUL_ALIVE_ERROR
 00A3C7	LUFTFEDER_ALIVE_ERROR
-00A548	CAN_ID_1A0_ERROR_Ausfall_Botschaft_Geschwindigkeit
-00A54A	CAN_ID_5C0_ERROR_CAS_Checksumme_Wegstrecke
-00A54C	CAN_ID_2FF_ERROR_Ausfall_Botschaft_CleanEnergy
+00A548	CAN ID 1A0 error: message failure speed
+00A54A	CAN ID 5C0 error: CAS distance checksum
+00A54C	CAN ID 2FF error: message failure CleanEnergy
 00E104	CAN LOW ERROR
 00E105	CAN HIGH ERROR
 00E106	GROUND SHIFT ERROR

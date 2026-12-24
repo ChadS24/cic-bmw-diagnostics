@@ -252,25 +252,25 @@ CF1533	Message group error 2 (medium severity) for (EGS_EL, A-CAN/FA-CAN) from (
 CF1541	Message group error 3 (low severity) for (EGS_EL, A-CAN/FA-CAN) from (DMEx, A-CAN/FA-CAN) missing
 CF1542	Message group error 3 (low severity) for (EGS_EL, A-CAN/FA-CAN) from (DMEx, A-CAN/FA-CAN) not current
 CF1543	Message group error 3 (low severity) for (EGS_EL, A-CAN/FA-CAN) from (DMEx, A-CAN/FA-CAN) checksum incorrect
-CF1601	Message (actual wheel speed unprotected, 254) for (EGS_EL, FA-CAN) from (DSC_Modul, FA-CAN) missing
-CF1611	Message (status stabilization DSC, 173) for (EGS_EL, FA-CAN) from (DSC_Modul, FA-CAN) missing
-CF1612	Message (status stabilization DSC, 173) for (EGS_EL, FA-CAN) from (DSC_Modul, FA-CAN) not current
-CF1613	Message (status stabilization DSC, 173) for (EGS_EL, FA-CAN) from (DSC_Modul, FA-CAN) checksum incorrect
-CF1621	Message (actual total braking torque, EF) for (EGS_EL, FA-CAN) from (DSC_Modul, FA-CAN) missing
-CF1622	Message (actual total braking torque, EF) for (EGS_EL, FA-CAN) from (DSC_Modul, FA-CAN) not current
-CF1623	Message (actual total braking torque, EF) for (EGS_EL, FA-CAN) from (DSC_Modul, FA-CAN) checksum incorrect
-CF1641	Message (status vehicle standstill, 2ED) for (EGS_EL, FA-CAN) from (DSC_Modul, FA-CAN) missing
-CF1642	Message (status vehicle standstill, 2ED) for (EGS_EL, FA-CAN) from (DSC_Modul, FA-CAN) not current
-CF1643	Message (status vehicle standstill, 2ED) for (EGS_EL, FA-CAN) from (DSC_Modul, FA-CAN) checksum incorrect
-CF16B1	Message group error 1 (high severity) for (EGS_EL, FA-CAN) from (DSC_Modul, FA-CAN) missing
-CF16B2	Message group error 1 (high severity) for (EGS_EL, FA-CAN) from (DSC_Modul, FA-CAN) not current
-CF16B3	Message group error 1 (high severity) for (EGS_EL, FA-CAN) from (DSC_Modul, FA-CAN) checksum incorrect
-CF16C1	Message group error 2 (medium severity) for (EGS_EL, FA-CAN) from (DSC_Modul, FA-CAN) missing
-CF16C2	Message group error 2 (medium severity) for (EGS_EL, FA-CAN) from (DSC_Modul, FA-CAN) not current
-CF16C3	Message group error 2 (medium severity) for (EGS_EL, FA-CAN) from (DSC_Modul, FA-CAN) checksum incorrect
-CF16D1	Message group error 3 (low severity) for (EGS_EL, FA-CAN) from (DSC_Modul, FA-CAN) missing
-CF16D2	Message group error 3 (low severity) for (EGS_EL, FA-CAN) from (DSC_Modul, FA-CAN) not current
-CF16D3	Message group error 3 (low severity) for (EGS_EL, FA-CAN) from (DSC_Modul, FA-CAN) checksum incorrect
+CF1601	Message (actual wheel speed unprotected, 254) for (EGS_EL, FA-CAN) from (DSC module, FA-CAN) missing
+CF1611	Message (status stabilization DSC, 173) for (EGS_EL, FA-CAN) from (DSC module, FA-CAN) missing
+CF1612	Message (status stabilization DSC, 173) for (EGS_EL, FA-CAN) from (DSC module, FA-CAN) not current
+CF1613	Message (status stabilization DSC, 173) for (EGS_EL, FA-CAN) from (DSC module, FA-CAN) checksum incorrect
+CF1621	Message (actual total braking torque, EF) for (EGS_EL, FA-CAN) from (DSC module, FA-CAN) missing
+CF1622	Message (actual total braking torque, EF) for (EGS_EL, FA-CAN) from (DSC module, FA-CAN) not current
+CF1623	Message (actual total braking torque, EF) for (EGS_EL, FA-CAN) from (DSC module, FA-CAN) checksum incorrect
+CF1641	Message (status vehicle standstill, 2ED) for (EGS_EL, FA-CAN) from (DSC module, FA-CAN) missing
+CF1642	Message (status vehicle standstill, 2ED) for (EGS_EL, FA-CAN) from (DSC module, FA-CAN) not current
+CF1643	Message (status vehicle standstill, 2ED) for (EGS_EL, FA-CAN) from (DSC module, FA-CAN) checksum incorrect
+CF16B1	Message group error 1 (high severity) for (EGS_EL, FA-CAN) from (DSC module, FA-CAN) missing
+CF16B2	Message group error 1 (high severity) for (EGS_EL, FA-CAN) from (DSC module, FA-CAN) not current
+CF16B3	Message group error 1 (high severity) for (EGS_EL, FA-CAN) from (DSC module, FA-CAN) checksum incorrect
+CF16C1	Message group error 2 (medium severity) for (EGS_EL, FA-CAN) from (DSC module, FA-CAN) missing
+CF16C2	Message group error 2 (medium severity) for (EGS_EL, FA-CAN) from (DSC module, FA-CAN) not current
+CF16C3	Message group error 2 (medium severity) for (EGS_EL, FA-CAN) from (DSC module, FA-CAN) checksum incorrect
+CF16D1	Message group error 3 (low severity) for (EGS_EL, FA-CAN) from (DSC module, FA-CAN) missing
+CF16D2	Message group error 3 (low severity) for (EGS_EL, FA-CAN) from (DSC module, FA-CAN) not current
+CF16D3	Message group error 3 (low severity) for (EGS_EL, FA-CAN) from (DSC module, FA-CAN) checksum incorrect
 CF1701	Message (all) for (EGS_EL, A-CAN/FA-CAN) from (GWS, A-CAN/FA-CAN) missing
 CF17A1	Message (status gear selector switch, 197) for (EGS_EL, A-CAN) from (GWS, A-CAN) missing
 CF17A2	Message (status gear selector switch, 197) for (EGS_EL, A-CAN) from (GWS, A-CAN) not current

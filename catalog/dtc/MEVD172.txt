@@ -557,10 +557,10 @@
 1D2402	0x1D2402 Map thermostat, activation: short circuit to ground
 1D2404	0x1D2404 Map thermostat, activation: open circuit
 1D3701	0x1D3701 Power management, battery: engine speed increase due to low state of charge
-1D3901	0x1D3901 EGS, signal monitoring (Drehzahl_Getriebestrang_Turbine): signal failure or invalid signal content
-1D3A01	0x1D3A01 EGS, signal monitoring (Drehzahl_Getriebestrang_Abtrieb): signal failure or invalid signal content
-1D3B01	0x1D3B01 EGS, signal monitoring (Status_Gangwahl_Antrieb): signal failure or invalid signal content
-1D3C01	0x1D3C01 EGS, signal monitoring (Status_Schaltung_Aktiv_Getriebe): signal failure or invalid signal content
+1D3901	0x1D3901 EGS, signal monitoring (transmission turbine speed): signal failure or invalid signal content
+1D3A01	0x1D3A01 EGS, signal monitoring (transmission output speed): signal failure or invalid signal content
+1D3B01	0x1D3B01 EGS, signal monitoring (drive gear selection status): signal failure or invalid signal content
+1D3C01	0x1D3C01 EGS, signal monitoring (transmission shift active status): signal failure or invalid signal content
 1E0001	0x1E0001 Idle control: engine speed too high
 1E0002	0x1E0002 Idle control: engine speed too low
 1E0101	0x1E0101 Idle control, cold start: engine speed too high
@@ -725,7 +725,7 @@
 219001	0x219001 Active engine mount, electrical: short circuit to B+
 219002	0x219002 Active engine mount, electrical: short circuit to ground
 219004	0x219004 Active engine mount, electrical: open circuit
-21A210	0x21A210 Jump-start terminal, signal monitoring (Status_Welligkeit_FSSP): signal content invalid
+21A210	0x21A210 Jump-start terminal, signal monitoring (FSSP ripple status): signal content invalid
 231501	0x231501 Fault memory entry: transmit buffer full
 231502	0x231502 Fault memory entry: sending failed
 231802	0x231802 CAN, message (transmission control unit status, 0x39A) during undervoltage: communication error on A-CAN

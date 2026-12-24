@@ -208,7 +208,7 @@
 CF840A	EME, CAN: FA-CAN was disconnected
 CF8486	EME, CAN: A-CAN was disconnected
 CF8490	EME, CAN: H-CAN was disconnected
-CF8500	Message (Winkel_Fahrpedal, FA-CAN, 0x0D9): message sequence counter faulty
+CF8500	Message (accelerator pedal angle, FA-CAN, 0x0D9): message sequence counter faulty
 CF8501	Message (diagnosis OBD hybrid 1, FA-CAN, 0x416): message sequence counter faulty
 CF8504	Message (data drivetrain 2, FA-CAN, 0x3F9): message sequence counter faulty
 CF8505	Message (request torque drive hybrid, A-CAN, 0x0FF): message sequence counter faulty
@@ -219,7 +219,7 @@ CF850B	Message (charge high-voltage battery, A-CAN, 0x404): message sequence cou
 CF850D	Message (status engine start auto, FA-CAN, 0x30B): message sequence counter faulty
 CF850E	Message (request torque driver demand hybrid, H-CAN, 0x10D): message sequence counter faulty
 CF850F	Message (data display gear train, A-CAN, 0x3FD): message sequence counter faulty
-CF8600	Message (Winkel_Fahrpedal, FA-CAN, 0x0D9): CRC of user data faulty
+CF8600	Message (accelerator pedal angle, FA-CAN, 0x0D9): CRC of user data faulty
 CF8603	Message (request torque drive hybrid, A-CAN, 0x0FF): CRC of user data faulty
 CF8604	Message (crankshaft torque 1, FA-CAN, 0x0A5): CRC of user data faulty
 CF8605	Message (crankshaft torque hybrid, H-CAN, 0x10E): CRC of user data faulty
@@ -230,7 +230,7 @@ CF860B	Message (status engine start auto, FA-CAN, 0x30B): CRC of user data fault
 CF860C	Message (request torque driver demand hybrid, H-CAN, 0x10D): CRC of user data faulty
 CF860D	Message (data display gear train, A-CAN, , 0x3FD): CRC of user data faulty
 CF8700	Message (outside temperature, FA-CAN, 0x2CA): failure
-CF8701	Message (Winkel_Fahrpedal, FA-CAN, 0x0D9): failure
+CF8701	Message (accelerator pedal angle, FA-CAN, 0x0D9): failure
 CF8702	Message (actual wheel speed unprotected, FA-CAN, 0x254): failure
 CF8703	Message (vehicle electrical system voltage value, FA-CAN, 0x281): failure
 CF8704	Message (control electric drive cooling, A-CAN, 0x340): failure

@@ -624,8 +624,8 @@
 004CA9	Exhaust gas recirculation actuator position sensor, signal
 004CAE	Exhaust gas recirculation actuator position sensor, signal
 004CAF	DDE control unit internal (EngICO)
-004CB0	Message (Status_Klemmenanforderung, 0x365)
-004CB1	Message (Status_Klemmenanforderung, 0x365)
+004CB0	Message (terminal request status, 0x365)
+004CB1	Message (terminal request status, 0x365)
 004CB4	MSA start enable line to CAS, activation
 004CB7	Clutch switch, plausibility
 004CB8	Message (ANZEIGE_GETRIEBE, 0x1D2)

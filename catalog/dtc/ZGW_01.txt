@@ -14,10 +14,10 @@
 801C13	Request reset terminal 30F sleep
 801C14	Request shutdown terminal 30F sleep
 801C15	Faulty sleep at 30B
-801C16	Faulty sleep in state Standfunktionen_Kunden_nicht_im_Fzg
-801C17	Faulty sleep in state Parken_BN_iO
-801C18	Request state Parken_BN_niO sleep inhibitor
-801C19	Faulty sleep in state Parken_BN_niO
+801C16	Faulty sleep in state standstill functions customer not in vehicle
+801C17	Faulty sleep in state parking electrical system OK
+801C18	Request state parking BN not OK sleep inhibitor
+801C19	Faulty sleep in state parking electrical system not OK
 801C20	Central fault memory full
 801C21	Software error in diagnosis master module
 801C22	Loss of persistently stored data of the central fault memory(CRC error)
@@ -73,6 +73,6 @@ CD0604	Ethernet Unexpected Link Up
 CD0BFF	Primary network dummy DTC
 CD1400	No fault memory lock received
 CD1410	No system time received
-CD1411	Signal Status_Antrieb_Fahrzeug from 0x3F9: failure or invalid
-CD1412	Signal Nachlaufzeit_Stromversogung from 0x3BE: failure or invalid
+CD1411	Signal vehicle drive status from 0x3F9: failure or invalid
+CD1412	Signal power supply run-on time from 0x3BE: failure or invalid
 FFFFFF	unknown fault location

@@ -615,10 +615,10 @@ D91CE4	CAN message, vehicle ride height filtered (HGLV_VEH_FILT): timeout
 D91CEC	CAN message, status central locking door lock (ST_CLSY_DO_LA): timeout
 D91D8A	CAN message, control steering wheel vibration (CTR_VIB_STW): timeout
 D91D8B	CAN message, EWS information DME1-DDE1 (EWS_INFO_DME1_DDE1): timeout or invalid content
-D91DE0	CAN message, status exterior light Frontelektronik_1 left (ST_LP_EX_FE_1_LH): timeout
-D91DE6	CAN message, status exterior light Frontelektronik_1 right (ST_LP_EX_FE_1_RH): timeout
-D91DFB	CAN message, status exterior light Frontelektronik_2 left (ST_LP_EX_FE_2_LH): timeout
-D91DFD	CAN message, status exterior light Frontelektronik_2 right (ST_LP_EX_FE_2_RH): timeout
+D91DE0	CAN message, status exterior light front electronics 1 left (ST_LP_EX_FE_1_LH): timeout
+D91DE6	CAN message, status exterior light front electronics 1 right (ST_LP_EX_FE_1_RH): timeout
+D91DFB	CAN message, status exterior light front electronics 2 left (ST_LP_EX_FE_2_LH): timeout
+D91DFD	CAN message, status exterior light front electronics 2 right (ST_LP_EX_FE_2_RH): timeout
 D91E2A	CAN message, status BFS (STAT_BFS): timeout
 D91E32	CAN message, status FAS (STAT_FAS): timeout
 D91E42	CAN message, status air conditioning front (STAT_KLIMA_FRONT): timeout

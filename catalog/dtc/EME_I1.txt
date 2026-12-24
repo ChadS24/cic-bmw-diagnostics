@@ -36,12 +36,12 @@
 21EA29	FUSI, longitudinal dynamics: quadrant plausibility check
 21EA60	DCDC, measured value check, fatal error in measured value acquisition U_LV
 21EA61	DCDC, measured value check, fatal error in measured value acquisition I_LV
-21EA62	DCDC, measured value check, error in Messwerterfassung_Notlauf possible
+21EA62	DCDC, measured value check, error in emergency mode measured value acquisition possible
 21EA6B	DCDC, ProtectionHandler, current on LV side too high
 21EA6E	DCDC, ProtectionHandler, voltage on LV side too high
 21EA71	DCDC, monitoring, voltage on HV side too high
 21EA72	DCDC, monitoring, voltage on HV side too low
-21EA76	DCDC, monitoring, error Masseanbindung_Notlauf
+21EA76	DCDC, monitoring, error emergency mode ground connection
 21EA77	High-voltage safety manager, HW AKS active, requester: crash terminal 30C
 21EA78	High-voltage safety manager, HW AKS active, requester: CY320 MC0
 21EA79	High-voltage safety manager, HW AKS active, requester: CY320 MC2

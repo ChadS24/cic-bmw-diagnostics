@@ -609,10 +609,10 @@
 1D3650	0x1D3650 Rear axle differential, plausibility: ratio implausible
 1D3701	0x1D3701 Power management, battery: engine speed increase due to low state of charge
 1D3810	0x1D3810 Clutch switch: positions implausible relative to each other
-1D3901	0x1D3901 EGS, signal monitoring (Drehzahl_Getriebestrang_Turbine): signal failure or invalid signal content
-1D3A01	0x1D3A01 EGS, signal monitoring (Drehzahl_Getriebestrang_Abtrieb): signal failure or invalid signal content
-1D3B01	0x1D3B01 EGS, signal monitoring (Status_Gangwahl_Antrieb): signal failure or invalid signal content
-1D3C01	0x1D3C01 EGS, signal monitoring (Status_Schaltung_Aktiv_Getriebe): signal failure or invalid signal content
+1D3901	0x1D3901 EGS, signal monitoring (transmission turbine speed): signal failure or invalid signal content
+1D3A01	0x1D3A01 EGS, signal monitoring (transmission output speed): signal failure or invalid signal content
+1D3B01	0x1D3B01 EGS, signal monitoring (drive gear selection status): signal failure or invalid signal content
+1D3C01	0x1D3C01 EGS, signal monitoring (transmission shift active status): signal failure or invalid signal content
 1D3F01	0x1D3F01 Transmission oil temperature at converter outlet: overtemperature with possible damage to transmission oil cooler lines detected
 1D4001	0x1D4001 Transmission oil temperature at converter outlet: overtemperature with damage to transmission oil detected
 1D4101	0x1D4101 EGS: electrical emergency mode active
@@ -820,7 +820,7 @@
 21A120	0x21A120 Emergency mode manager: request electrical emergency mode from EGS
 21A121	0x21A121 Emergency mode manager: request neutral shift from EGS
 21A122	0x21A122 Emergency mode manager: request deactivation of start-assist device from electric machine control unit
-21A210	0x21A210 Jump-start terminal, signal monitoring (Status_Welligkeit_FSSP): signal content invalid
+21A210	0x21A210 Jump-start terminal, signal monitoring (FSSP ripple status): signal content invalid
 21A411	0x21A411 Breakdown data memory, measured value: address invalid
 21A412	0x21A412 Breakdown data memory: application parameter invalid
 21A413	0x21A413 Breakdown data memory: application changed during runtime

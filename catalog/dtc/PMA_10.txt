@@ -16,8 +16,8 @@
 481E16	Power supply local overvoltage
 481E17	Sensor pins - voltage sensor left - short circuit to UBat (KL30)
 481E18	Sensor pins - voltage sensor left - short circuit to ground (KL31)
-481E19	Reserve_Vorhalt
-481E1A	Reserve_Vorhalt
+481E19	Reserve stored value
+481E1A	Reserve stored value
 481E1B	Sensor left - supply - undervoltage from control unit
 481E1D	Sensor left - sensor internal - flash error
 481E1E	Sensor left - sensor internal - HW/SW incompatibility
@@ -25,7 +25,7 @@
 481E20	Sensor left - general - misalignment detected
 481E21	Sensor pins - voltage sensor right - short circuit to UBat (KL30)
 481E22	Sensor pins - voltage sensor right - short circuit to ground (KL31)
-481E23	Reserve_Vorhalt
+481E23	Reserve stored value
 481E24	Sensor pins - right or left - short circuit to ground
 481E25	Sensor right - supply - undervoltage or overvoltage
 481E26	Sensor pins - right or left - short circuit to UBatt
@@ -35,40 +35,40 @@
 481E2A	Sensor left - general - overtemperature
 481E2B	Sensor right - general - invalid data responses
 481E2C	Sensor left - supply - undervoltage or overvoltage
-481E2D	Reserve_Vorhalt
-481E2E	Reserve_Vorhalt
+481E2D	Reserve stored value
+481E2E	Reserve stored value
 481E2F	Sensor right - sensor internal - error handling LIN
 481E30	Sensor left - general - blindness - installation error
 481E31	Coding - transaction failed
 481E32	Coding - signature faulty
 481E33	Coding - wrong vehicle
-481E3A	Reserve_Vorhalt
+481E3A	Reserve stored value
 481E3B	Sensor left - supply - overvoltage from control unit
-481E3C	Reserve_Vorhalt
+481E3C	Reserve stored value
 481E3D	Sensor right - supply - undervoltage from control unit
 481E3E	Sensor right - supply - overvoltage from control unit
 481E3F	Sensor right - general - misalignment detected
 481E40	Sensor right - general - overtemperature
-481E41	Reserve_Vorhalt
-481E42	Reserve_Vorhalt
+481E41	Reserve stored value
+481E42	Reserve stored value
 481E43	Sensor left - sensor internal - error handling LIN
 481E44	Sensor right - general - blindness - installation error
 481E45	PMA function error - max parking speed exceeded
-481E46	Reserve_Vorhalt
+481E46	Reserve stored value
 481E49	Control unit internal - RAM faulty
 481E4A	Sensor left - sensor internal - signal path faulty
 481E4B	Sensor right - sensor internal - signal path faulty
 481E4C	Sensor left - general - invalid data responses
-481E52	Reserve_Vorhalt
-481E53	Reserve_Vorhalt
-481E54	Reserve_Vorhalt
-481E55	Reserve_Vorhalt
-481E56	Reserve_Vorhalt
-481E57	Reserve_Vorhalt
-481E58	Reserve_Vorhalt
-481E59	Reserve_Vorhalt
-481E5A	Reserve_Vorhalt
-481E5B	Reserve_Vorhalt
+481E52	Reserve stored value
+481E53	Reserve stored value
+481E54	Reserve stored value
+481E55	Reserve stored value
+481E56	Reserve stored value
+481E57	Reserve stored value
+481E58	Reserve stored value
+481E59	Reserve stored value
+481E5A	Reserve stored value
+481E5B	Reserve stored value
 481E7D	Control unit internal - ROM faulty
 481E7E	Sensor right - sensor internal parameter set invalid - default values
 481E7F	Sensor left - sensor internal parameter set invalid - default values

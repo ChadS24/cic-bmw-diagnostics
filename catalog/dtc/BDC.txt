@@ -704,9 +704,9 @@
 8048A0	Rear wiper: short circuit to ground
 8048A1	Rear wiper, short circuit to B+ or open circuit
 8048A3	Rear wiper defective or wiper reset contact does not switch on (rear wiper blocked)
-8048A4	Heckwischer_2: relay defective
-8048A5	Heckwischer_2: short circuit to B+ or relay contact welded
-8048A6	Heckwischer_2: short circuit to ground or fuse defective
+8048A4	Rear wiper 2: relay defective
+8048A5	Rear wiper 2: short circuit to B+ or relay contact welded
+8048A6	Rear wiper 2: short circuit to ground or fuse defective
 8048D2	Seat heating switch center console rear left (LIN): EEPROM error
 8048D4	Seat heating switch center console rear left (LIN): PWM overload
 8048D5	Seat heating switch center console rear left (LIN): button stuck
@@ -931,10 +931,10 @@ D91C89	CAN message, status monitoring functional safety (ST_MONI_FSFY ): timeout
 D91C93	CAN message, IPC gateway (IPC_GW): timeout
 D91CE4	CAN message, vehicle ride height filtered (HGLV_VEH_FILT): timeout
 D91D8A	CAN message, control steering wheel vibration (CTR_VIB_STW): timeout
-D91DE0	CAN message, status exterior light Frontelektronik_1 left (ST_LP_EX_FE_1_LH): timeout
-D91DE6	CAN message, status exterior light Frontelektronik_1 right (ST_LP_EX_FE_1_RH): timeout
-D91DFB	CAN message, status exterior light Frontelektronik_2 left (ST_LP_EX_FE_2_LH): timeout
-D91DFD	CAN message, status exterior light Frontelektronik_2 right (ST_LP_EX_FE_2_RH): timeout
+D91DE0	CAN message, status exterior light front electronics 1 left (ST_LP_EX_FE_1_LH): timeout
+D91DE6	CAN message, status exterior light front electronics 1 right (ST_LP_EX_FE_1_RH): timeout
+D91DFB	CAN message, status exterior light front electronics 2 left (ST_LP_EX_FE_2_LH): timeout
+D91DFD	CAN message, status exterior light front electronics 2 right (ST_LP_EX_FE_2_RH): timeout
 D91E2A	CAN message, status BFS (STAT_BFS): timeout
 D91E31	CAN message, status Gentleman FAS (STAT_GENT_FAS): timeout
 D91E32	CAN message, status FAS (STAT_FAS): timeout

@@ -145,7 +145,7 @@
 80523A	Inhibit information for remaining range calculation from DME1 (DFC_FIdRdcAgMlgRmn)
 80523B	Inhibit information for AdBlue consumption deviation from DME1 (DFC_FIdSCRCtlDvtRgntCons)
 80523C	Inhibit information for active tank level from DME1 (DFC_FIdSCRCtlEmptTnk)
-80523D	Inhibit information for NOx_Emissionen from DME1 (DFC_FIdSCRCtlHINOXEmi)
+80523D	Inhibit information for NOx emissions from DME1 (DFC_FIdSCRCtlHINOXEmi)
 80523E	Inhibit information for fault healing inducement from DME1 (DFC_FIdSCRCtlHealRls)
 80523F	Inhibit information for tested FID fault healing inducement from DME1 (DFC_FIdSCRCtlHealRlsTst)
 805240	Inhibit information for regeneration SCR system from DME1 (DFC_FIdSCRCtlIncorRgnt)
@@ -217,7 +217,7 @@ CBD41F	Message (terminals, 0x12F, DFC_ComENGSDLC) signal missing
 CBD420	Message (mileage, 0x330, DFC_ComENGTTO) missing receiver SCR, transmitter instrument cluster
 CBD421	Message (mileage, 0x330, DFC_ComENGTDLC) signal invalid
 CBD422	Message (relative time, 0x328, DFC_ComCtrSecInt) missing receiver SCR, transmitter instrument cluster
-CBEC00	Signal (Luftdruck_Motor_Antrieb in message 0x3FB; DFC_EnvPSig) is not received
+CBEC00	Signal (drive engine air pressure in message 0x3FB; DFC_EnvPSig) is not received
 CBEC01	Signal (TEMP_EX in message 0x2CA; DFC_EnvTSig) is not received
 CBEC03	Signal error terminal 15 (DFC_T15Sig)
 FFFFFF	unknown fault location

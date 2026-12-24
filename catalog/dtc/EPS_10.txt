@@ -47,8 +47,8 @@ D50420	Bus error (Flexray) - controller error
 D50BFF	Diagnostic master - dummy network DTC
 D51414	Message error (vehicle electrical system voltage, ID: U_BN) transmitter: DME1 - Timeout
 D51415	Message error (vehicle electrical system voltage, ID: U_BN) transmitter: DME1 - Alive
-D51428	Message error (outside temperature, ID: A_TEMP) transmitter: Kombi, Kombi_Basis - Timeout
-D5142C	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, Kombi_Basis - Invalid
+D51428	Message error (outside temperature, ID: A_TEMP) transmitter: Kombi, instrument cluster base - Timeout
+D5142C	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, instrument cluster base - Invalid
 D5144E	Signal error (vehicle identification number, ID: FAHRGESTELLNUMMER) Transmitter: CAS, FEM - Invalid
 D5144F	Message error (distance message PDC rear, ID: GAP_PDC_RS) transmitter: PDC - Timeout
 D51450	Signal error (flashing, ID: BLINKEN) Transmitter: FEM, FRMFA - Invalid
@@ -77,8 +77,8 @@ D514E8	Message error (actual steering angle front axle, ID: AVL_STEA_FTAX) trans
 D514EA	Message error (actual steering angle front axle, ID: AVL_STEA_FTAX) transmitter: ICM_QL - Alive
 D514EE	Signal error (actual steering angle front axle, ID: AVL_STEA_FTAX) Transmitter: ICM_QL - Invalid
 D514EF	Signal error (actual steering angle front axle, ID: AVL_STEA_FTAX) Transmitter: ICM_QL - Undefined
-D514F2	Message error (mileage/range, ID: KILOMETERSTAND) transmitter: Kombi, Kombi_Basis - Timeout
-D514F6	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, Kombi_Basis - Invalid
+D514F2	Message error (mileage/range, ID: KILOMETERSTAND) transmitter: Kombi, instrument cluster base - Timeout
+D514F6	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, instrument cluster base - Invalid
 D514F8	Message error (terminals, ID: KLEMMEN) transmitter: CAS, FEM - Timeout
 D514FA	Message error (terminals, ID: KLEMMEN) transmitter: CAS, FEM - Alive
 D514FC	Signal error (terminals, ID: KLEMMEN) Transmitter: CAS, FEM - Invalid
@@ -109,14 +109,14 @@ D5157A	Signal error (wheel torque drive 4, ID: WMOM_DRV_4) Transmitter: DME1 - I
 D5157B	Signal error (wheel torque drive 4, ID: WMOM_DRV_4) Transmitter: DME1 - Undefined
 D51586	Message error (rain sensor wiper speed, ID: WISCHERGESCHWINDIGKEIT) transmitter: FEM, JBBF - Timeout
 D5158A	Signal error (rain sensor wiper speed, ID: WISCHERGESCHWINDIGKEIT) Transmitter: FEM, JBBF - Invalid
-D5158C	Message error (relative time, ID: RELATIVZEIT) transmitter: Kombi, Kombi_Basis - Timeout
+D5158C	Message error (relative time, ID: RELATIVZEIT) transmitter: Kombi, instrument cluster base - Timeout
 D5158E	Signal error (distance message PDC rear, ID: GAP_PDC_RS) Transmitter: PDC - Invalid
-D51590	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, Kombi_Basis - Invalid
-D51591	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, Kombi_Basis - Undefined
-D515BC	Message error (status stabilization DSC, ID: ST_STAB_DSC) transmitter: DSC_Modul - Timeout
-D515BE	Message error (status stabilization DSC, ID: ST_STAB_DSC) transmitter: DSC_Modul - Alive
-D515C2	Signal error (status stabilization DSC, ID: ST_STAB_DSC) Transmitter: DSC_Modul - Invalid
-D515C3	Signal error (status stabilization DSC, ID: ST_STAB_DSC) Transmitter: DSC_Modul - Undefined
+D51590	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, instrument cluster base - Invalid
+D51591	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, instrument cluster base - Undefined
+D515BC	Message error (status stabilization DSC, ID: ST_STAB_DSC) transmitter: DSC module - Timeout
+D515BE	Message error (status stabilization DSC, ID: ST_STAB_DSC) transmitter: DSC module - Alive
+D515C2	Signal error (status stabilization DSC, ID: ST_STAB_DSC) Transmitter: DSC module - Invalid
+D515C3	Signal error (status stabilization DSC, ID: ST_STAB_DSC) Transmitter: DSC module - Undefined
 D51646	Message error (accelerator pedal angle, ID: ANG_ACPD) transmitter: DME1 - Timeout
 D51648	Message error (accelerator pedal angle, ID: ANG_ACPD) transmitter: DME1 - Alive
 D5164C	Signal error (accelerator pedal angle, ID: ANG_ACPD) Transmitter: DME1 - Invalid
@@ -126,10 +126,10 @@ D516A7	Message error (distance message PDC front, ID: GAP_PDC_FS) transmitter: P
 D516AB	Signal error (distance message PDC front, ID: GAP_PDC_FS) Transmitter: PDC - Invalid
 D51744	Message error (data drivetrain 2, ID: DT_PT_2) transmitter: DME1 - Timeout
 D51746	Message error (data drivetrain 2, ID: DT_PT_2) transmitter: DME1 - Alive
-D517AB	Message error (actual brake torque wheel, ID: AVL_BRTORQ_WHL) transmitter: DSC_Modul - Timeout
-D517AD	Message error (actual brake torque wheel, ID: AVL_BRTORQ_WHL) transmitter: DSC_Modul - Alive
-D517AF	Signal error (actual brake torque wheel, ID: AVL_BRTORQ_WHL) Transmitter: DSC_Modul - Invalid
-D517B0	Signal error (actual brake torque wheel, ID: AVL_BRTORQ_WHL) Transmitter: DSC_Modul - Undefined
+D517AB	Message error (actual brake torque wheel, ID: AVL_BRTORQ_WHL) transmitter: DSC module - Timeout
+D517AD	Message error (actual brake torque wheel, ID: AVL_BRTORQ_WHL) transmitter: DSC module - Alive
+D517AF	Signal error (actual brake torque wheel, ID: AVL_BRTORQ_WHL) Transmitter: DSC module - Invalid
+D517B0	Signal error (actual brake torque wheel, ID: AVL_BRTORQ_WHL) Transmitter: DSC module - Undefined
 D518DC	Message error (status function PDC, ID: ST_FN_PDC) transmitter: PDC - Timeout
 D518DE	Message error (status function PDC, ID: ST_FN_PDC) transmitter: PDC - Alive
 D518E1	Message error (torque crankshaft 1, ID: TORQ_CRSH_1) transmitter: DME1 - Timeout
@@ -157,12 +157,12 @@ D51C1F	Message error (specification electrical power, ID: SPEC_PWR_EL) transmitt
 D51C20	Message error (target steering torque driver actuator, ID: TAR_STMOM_DV_ACT) transmitter: ICM_QL - Timeout
 D51C21	Message error (target steering torque driver actuator, ID: TAR_STMOM_DV_ACT) transmitter: ICM_QL - checksum
 D51C22	Message error (target steering torque driver actuator, ID: TAR_STMOM_DV_ACT) transmitter: ICM_QL - Alive
-D52C05	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, Kombi_Basis - Undefined
+D52C05	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, instrument cluster base - Undefined
 D52C0A	Signal error (flashing, ID: BLINKEN) Transmitter: FEM, FRMFA - Undefined
 D52C0D	Signal error (data drivetrain 2, ID: DT_PT_2) Transmitter: DME1 - Undefined
 D52C19	Signal error (crankshaft torque 1, ID: TORQ_CRSH_1) Transmitter: DME1 - Undefined
 D52C1B	Signal error (vehicle adaptation, ID: VEH_ADPT) Transmitter: ICM_QL - Undefined
-D52C2A	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, Kombi_Basis - Undefined
+D52C2A	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, instrument cluster base - Undefined
 D52C3D	Signal error (target share steering torque driver, ID: TAR_QTA_STRMOM_DV) Transmitter: ICM_QL - Invalid
 D52C3E	Signal error (target share steering torque driver, ID: TAR_QTA_STRMOM_DV) Transmitter: ICM_QL - Undefined
 D52C3F	Signal error (target steering torque driver actuator, ID: TAR_STMOM_DV_ACT) Transmitter: ICM_QL - Invalid
@@ -177,13 +177,13 @@ D52C53	Signal error (status parking assistant, ID: ST_PMA) Transmitter: PMA - Un
 D52C5C	Signal error (specification electrical power, ID: SPEC_PWR_EL) Transmitter: DME1 - Invalid
 D52C5D	Signal error (specification electrical power, ID: SPEC_PWR_EL) Transmitter: DME1 - Undefined
 D52C63	Signal error (vehicle adaptation, ID: VEH_ADPT) Transmitter: ICM_QL - Qualifier
-D52C67	Signal error (status stabilization DSC, ID: ST_STAB_DSC) Transmitter: DSC_Modul - Qualifier
+D52C67	Signal error (status stabilization DSC, ID: ST_STAB_DSC) Transmitter: DSC module - Qualifier
 D52C78	Signal error (target share steering torque driver, ID: TAR_QTA_STRMOM_DV) Transmitter: ICM_QL - Qualifier
 D52C79	Signal error (vehicle electrical system voltage, ID: U_BN) Transmitter: DME1 - Invalid
 D52C7A	Signal error (vehicle electrical system voltage, ID: U_BN) Transmitter: DME1 - Undefined
 D52C83	Signal error (target steering torque driver actuator, ID: TAR_STMOM_DV_ACT) Transmitter: ICM_QL - Qualifier
 D52D01	Signal error (accelerator pedal angle, ID: ANG_ACPD) Transmitter: DME1 - Qualifier
-D52D03	Signal error (actual brake torque wheel, ID: AVL_BRTORQ_WHL) Transmitter: DSC_Modul - Qualifier
+D52D03	Signal error (actual brake torque wheel, ID: AVL_BRTORQ_WHL) Transmitter: DSC module - Qualifier
 D52D06	Signal error (actual steering angle driver, ID: AVL_STEA_DV) Transmitter: ICM_QL, SZL_LWS - Qualifier
 D52D54	Signal error (crankshaft torque 1, ID: TORQ_CRSH_1) Transmitter: DME1 - Qualifier
 FFFFFF	unknown fault location

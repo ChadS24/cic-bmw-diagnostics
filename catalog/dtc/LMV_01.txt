@@ -1,4 +1,4 @@
-021900	Energiesparmode_aktiv
+021900	Energy saving mode active
 021908	Coding: control unit is not coded
 021909	Coding: error occurred during coding data transaction
 02190A	Coding: signature of the coding data invalid
@@ -50,12 +50,12 @@ CF4BFF	DM_TEST_COM
 CF5401	Message (setpoint torque, 43.1.4) missing, receiver LMV (A-FlexRay), transmitter DSC (A-FlexRay)
 CF5408	Message (mileage, 276.4.8) missing, receiver LMV (A-FlexRay), transmitter instrument cluster (FA-CAN)
 CF5409	Message (terminals, 116.0.2) missing, receiver LMV (A-FlexRay), transmitter CAS (Body-CAN)
-CF5412	Message (Geschwindigkeit_Fahrgzeug, 55.3.4) missing, receiver LMV (A-FlexRay), transmitter ICM_QL (A-FlexRay)
+CF5412	Message (vehicle speed, 55.3.4) missing, receiver LMV (A-FlexRay), transmitter ICM_QL (A-FlexRay)
 CF5440	Message (setpoint torque, 43.1.4) faulty, receiver LMV (A-FlexRay), transmitter DSC (A-FlexRay)
 CF5449	Message (terminals, 116.0.2) faulty, receiver LMV (A-FlexRay), transmitter CAS (Body-CAN)
-CF5453	Message (Geschwindigkeit_Fahrzeug, 55.3.4) faulty, receiver LMV (A-FlexRay), transmitter ICM_QL (A-FlexRay)
+CF5453	Message (vehicle speed, 55.3.4) faulty, receiver LMV (A-FlexRay), transmitter ICM_QL (A-FlexRay)
 CF5480	Interface DSC (torque setpoint specification, 43.1.4): signal invalid
 CF5488	Interface instrument cluster (mileage, 276.4.8): signal invalid
 CF5489	Interface CAS (terminals, 116.0.2): signal invalid
-CF5493	Interface ICM_QL(Geschwindigkeit_Fahrzeug, 55.3.4) signal invalid
+CF5493	Interface ICM_QL(vehicle speed, 55.3.4) signal invalid
 FFFFFF	unknown fault location

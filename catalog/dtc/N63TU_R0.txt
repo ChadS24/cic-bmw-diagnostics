@@ -929,9 +929,9 @@
 1D3808	0x1D3808 Clutch switch, plausibility: signal implausible
 1D3810	0x1D3810 Clutch switch: positions implausible relative to each other
 1D3901	0x1D3901 EGS, signal monitoring (turbine speed): invalid signal content
-1D3A01	0x1D3A01 EGS, signal monitoring (Drehzahl_Getriebestrang_Abtrieb): signal failure or invalid signal content
+1D3A01	0x1D3A01 EGS, signal monitoring (transmission output speed): signal failure or invalid signal content
 1D3B01	0x1D3B01 EGS, signal monitoring (gear information): invalid signal content
-1D3C01	0x1D3C01 EGS, signal monitoring (Status_Schaltung_Aktiv_Getriebe): signal failure or invalid signal content
+1D3C01	0x1D3C01 EGS, signal monitoring (transmission shift active status): signal failure or invalid signal content
 1D3D01	0x1D3D01 Transmission oil temperature sensor, plausibility: signal stuck
 1D3D11	0x1D3D11 Transmission oil temperature sensor, plausibility, coupling: signal stuck
 1D3F01	0x1D3F01 Transmission oil temperature at converter outlet: overtemperature with possible damage to transmission oil cooler lines detected
@@ -1114,7 +1114,7 @@
 218402	0x218402 Start voltage converter/starter-generator, activation: short circuit to ground
 218404	0x218404 Start voltage converter/starter-generator, activation: open circuit
 21A001	0x21A001 Assembly mode: active
-21A210	0x21A210 Jump-start terminal, signal monitoring (Status_Welligkeit_FSSP): signal content invalid
+21A210	0x21A210 Jump-start terminal, signal monitoring (FSSP ripple status): signal content invalid
 21A310	0x21A310 Emergency mode 1: collective fault for DME coupling
 21A311	0x21A311 Emergency mode 1, slave: collective fault for DME coupling
 21A320	0x21A320 Emergency mode 1, coupling from slave: collective fault

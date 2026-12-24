@@ -22,38 +22,38 @@ E31401	Message (0x3A0, vehicle status): failure
 E31402	Message (0x330,mileage/range): failure
 E31403	Message (0x12F,terminals): failure
 E31404	Message (0x3C, CON_VEH): failure (transmitter ZGW not transmitting)
-E31405	Message (0x393,LCD_Helligkeit_Regelung): failure
-E32407	Signal (0x202) received invalid: Steuerung_Beleuchtung_Schalter
-E32408	Signal (0x330) received invalid: Wegstrecke_Kilometer
-E32409	Signal (0x12F) received invalid: Status_Fahrzeug_Zustand
-E3240A	Signal (0x12F) received invalid: Status_Klemme
-E3240B	Signal (0x271) received invalid: Sender_Konfiguration_Profil_Drehgeber_Fond_Infotainment
-E3240C	Signal (0x271) received invalid: Option_Konfiguration_Profil_Drehgeber_Fond_Infotainment
-E3240D	Signal (0x271) received invalid: Empfanger_Konfiguration_Profil_Drehgeber_Fond_Infotainment
-E3240E	Signal (0x271) received invalid: Handle_Konfiguration_Profil_Drehgeber_Fond_Infotainment
-E3240F	Signal (0x271) received invalid: Maximal_Anzahl_Raste_Profil_Drehgeber_Fond_Infotainment
-E32411	Signal (0x271) received invalid: Start_Position_Profil_Drehgeber_Fond_Infotainment
-E32413	Signal (0x271) received invalid: Sensorverbund_Konfiguration_Profil_Drehgeber_Fond_Infotainment
-E32414	Signal (0x580,ID2 = 152) received invalid: Sender_Setzen_Teilnehmer_Bedienelement
-E32415	Signal (0x580,ID2 = 152) received invalid: Empfanger_Setzen_Teilnehmer_Bedienelement
-E32416	Signal (0x580,ID2 = 152) received invalid: Teilnehmer_Setzen_Teilnehmer_Bedienelement
-E32417	Signal (0x580,ID2 = 152) received invalid: Sensorverbund_Setzen_Teilnehmer_Bedienelement
-E32418	Signal (0x580,ID2 = 152) received invalid: Sensor_Setzen_Teilnehmer_Bedienelement
-E32419	Signal (0x393) received invalid: Ziel_LCD_Leuchtdichte
-E3241A	Signal (0x393) received invalid: Dampfung_LCD_Leuchtdichte
-E3241B	Signal(0x268) received as invalid: Sender_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
-E3241C	Signal(0x268) received as invalid: Empfanger_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
-E3241D	Signal(0x268) received as invalid: Sensorverbund_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
-E3241E	Signal(0x268) received as invalid: Anzeige_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
-E3241F	Signal(0x268) received as invalid: Typ_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
-E32420	Signal(0x268) received as invalid: Zeit_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
-E32421	Signal(0x268) received as invalid: Einschaltzeit_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
-E32422	Signal(0x268) received as invalid: Ausschaltzeit_Konfiguration_Anzeige_Bedienelement_Fond_Infotainment
-E32423	Signal (0x580,ID2 = 156) received invalid: Sender_Konfiguration_Profil_Drehgeber_Anwender
-E32424	Signal (0x580,ID2 = 156) received invalid: Option_Konfiguration_Profil_Drehgeber_Anwender
-E32425	Signal (0x580,ID2 = 156) received invalid: Empfanger_Konfiguration_Profil_Drehgeber_Anwender
-E32426	Signal (0x580,ID2 = 156) received invalid: Sensorverbund_Konfiguration_Profil_Drehgeber_Anwender
-E32427	Signal (0x580,ID2 = 156) received invalid: Start_Position_Profil_Drehgeber_Anwender
-E32428	Signal (0x580,ID2 = 156) received invalid: Handle_Konfiguration_Profil_Drehgeber_Anwender
-E32429	Signal (0x580,ID2 = 152) received invalid: Handle_Setzen_Teilnehmer_Bedienelement
+E31405	Message (0x393,LCD brightness control): failure
+E32407	Signal (0x202) received invalid: lighting switch control
+E32408	Signal (0x330) received invalid: distance in kilometers
+E32409	Signal (0x12F) received invalid: vehicle state status
+E3240A	Signal (0x12F) received invalid: terminal status
+E3240B	Signal (0x271) received invalid: rear infotainment rotary encoder profile sender configuration
+E3240C	Signal (0x271) received invalid: rear infotainment rotary encoder profile option configuration
+E3240D	Signal (0x271) received invalid: rear infotainment rotary encoder profile receiver configuration
+E3240E	Signal (0x271) received invalid: rear infotainment rotary encoder profile handle configuration
+E3240F	Signal (0x271) received invalid: rear infotainment rotary encoder profile maximum number of detents
+E32411	Signal (0x271) received invalid: rear infotainment rotary encoder profile start position
+E32413	Signal (0x271) received invalid: rear infotainment rotary encoder profile sensor network configuration
+E32414	Signal (0x580,ID2 = 152) received invalid: control element set node sender
+E32415	Signal (0x580,ID2 = 152) received invalid: control element set node receiver
+E32416	Signal (0x580,ID2 = 152) received invalid: control element set node node
+E32417	Signal (0x580,ID2 = 152) received invalid: control element set node sensor network
+E32418	Signal (0x580,ID2 = 152) received invalid: control element set node sensor
+E32419	Signal (0x393) received invalid: target LCD luminance
+E3241A	Signal (0x393) received invalid: LCD luminance damping
+E3241B	Signal(0x268) received as invalid: rear infotainment display control element configuration transmitter
+E3241C	Signal(0x268) received as invalid: rear infotainment display control element configuration receiver
+E3241D	Signal(0x268) received as invalid: rear infotainment display control element configuration sensor network
+E3241E	Signal(0x268) received as invalid: rear infotainment display control element configuration display
+E3241F	Signal(0x268) received as invalid: rear infotainment display control element configuration type
+E32420	Signal(0x268) received as invalid: rear infotainment display control element configuration time
+E32421	Signal(0x268) received as invalid: rear infotainment display control element configuration switch-on time
+E32422	Signal(0x268) received as invalid: rear infotainment display control element configuration switch-off time
+E32423	Signal (0x580,ID2 = 156) received invalid: user rotary encoder profile sender configuration
+E32424	Signal (0x580,ID2 = 156) received invalid: user rotary encoder profile option configuration
+E32425	Signal (0x580,ID2 = 156) received invalid: user rotary encoder profile receiver configuration
+E32426	Signal (0x580,ID2 = 156) received invalid: user rotary encoder profile sensor network configuration
+E32427	Signal (0x580,ID2 = 156) received invalid: user rotary encoder profile start position
+E32428	Signal (0x580,ID2 = 156) received invalid: user rotary encoder profile handle configuration
+E32429	Signal (0x580,ID2 = 152) received invalid: control element set node handle
 FFFFFF	unknown fault location

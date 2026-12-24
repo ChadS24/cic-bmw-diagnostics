@@ -685,7 +685,7 @@
 003B99	0x3B99 engine cooling system: communication with the coolant pump is missing
 003B9A	0x3B9A engine cooling system: Communication faulty coolant pump
 003B9B	0x3B9B LIN, message (status generator LIN, 0x15). is missing
-003B9C	0x3B9C LIN, message (Status_Wasserpumpe_LIN, 0x25): missing
+003B9C	0x3B9C LIN, message (LIN water pump status, 0x25): missing
 003B9D	0x3B9D LIN node alternator, communication: malfunction
 003BC4	0x3BC4 PT-CAN, message (status ARS module 0x1AC): alive check
 003BC5	0x3BC5 PT-CAN, message (status ARS module 0x1AC): missing

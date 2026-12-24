@@ -1541,24 +1541,24 @@
 2C6B00	Exhaust gas recirculation valve, plausibility: first learned offset value outside valid range
 2C6C00	CC message (ID 400): engine oil level too high
 2C6D00	Air mass meter, diagnostic feedback: internal error
-2C6E00	Wheel speed sensor front left, signal: short circuit to ground (reported by DSC_Modul)
-2C6F00	Wheel speed sensor front right, signal: short circuit to ground (reported by DSC_Modul)
-2C7000	Wheel speed sensor rear left, signal: short circuit to ground (reported by DSC_Modul)
-2C7100	Wheel speed sensor rear right, signal: short circuit to ground (reported by DSC_Modul)
-2C7200	Wheel speed sensor front left, signal: short circuit to B+ (reported by DSC_Modul)
-2C7300	Wheel speed sensor front right, signal: short circuit to B+ (reported by DSC_Modul)
-2C7400	Wheel speed sensor rear left, signal: short circuit to B+ (reported by DSC_Modul)
-2C7500	Wheel speed sensor rear right, signal: short circuit to B+ (reported by DSC_Modul)
-2C7600	Wheel speed sensor front left, signal: open circuit (reported by DSC_Modul)
-2C7700	Wheel speed sensor front right, signal: open circuit (reported by DSC_Modul)
-2C7800	Wheel speed sensor rear left, signal: open circuit (reported by DSC_Modul)
-2C7900	Wheel speed sensor rear right, signal: open circuit (reported by DSC_Modul)
+2C6E00	Wheel speed sensor front left, signal: short circuit to ground (reported by DSC module)
+2C6F00	Wheel speed sensor front right, signal: short circuit to ground (reported by DSC module)
+2C7000	Wheel speed sensor rear left, signal: short circuit to ground (reported by DSC module)
+2C7100	Wheel speed sensor rear right, signal: short circuit to ground (reported by DSC module)
+2C7200	Wheel speed sensor front left, signal: short circuit to B+ (reported by DSC module)
+2C7300	Wheel speed sensor front right, signal: short circuit to B+ (reported by DSC module)
+2C7400	Wheel speed sensor rear left, signal: short circuit to B+ (reported by DSC module)
+2C7500	Wheel speed sensor rear right, signal: short circuit to B+ (reported by DSC module)
+2C7600	Wheel speed sensor front left, signal: open circuit (reported by DSC module)
+2C7700	Wheel speed sensor front right, signal: open circuit (reported by DSC module)
+2C7800	Wheel speed sensor rear left, signal: open circuit (reported by DSC module)
+2C7900	Wheel speed sensor rear right, signal: open circuit (reported by DSC module)
 2C7A00	SCR control unit, interlock information for DDE: transmission substitute reaction 0
 2C7B00	SCR control unit, interlock information for DDE: transmission substitute reaction 1
 2C7C00	SCR control unit, interlock information for DDE: transmission substitute reaction 2
 2C7D00	SCR control unit, interlock information for DDE: transmission substitute reaction 3
 2C7E00	SCR control unit, interlock information for DDE: transmission substitute reaction 4
-2C7F00	DDE control unit internal (MoXTrqAct): FlexRay transmit signal Ist_Drehmoment_Kurbelwelle (AVL_TORQ_CRSH) incorrectly calculated
+2C7F00	DDE control unit internal (MoXTrqAct): FlexRay transmit signal actual crankshaft torque (AVL_TORQ_CRSH) incorrectly calculated
 2C8000	DFC_Layer_AEPHYSYSNIO: -
 2C8100	DFC_Layer_AEPHYUSPG: -
 2C8200	DFC_Layer_CCM_AUTEST_NOK: -
@@ -1725,10 +1725,10 @@ CD94EA	Message (AVL_STEA_FTAX, 57.1.2, FX): message from ICM_QL failed
 CD94EB	Message (SLRDI_GLB_FZM, 0x3A5, FA): signal(s) in message not valid
 CD94EC	Message (DT_DISP_GRDT, 0x3FD, FA): signal(s) in message not valid
 CD94ED	Message (DT_DISP_GRDT, 0x3FD, FA): message from transmission control unit failed
-CD94EE	Message (AVL_RPM_WHL, 46.1.2, FX): signal quality Ist_Drehzahl_Rad_VL insufficient
-CD94EF	Message (AVL_RPM_WHL, 46.1.2, FX): signal quality Ist_Drehzahl_Rad_VR insufficient
-CD94F0	Message (AVL_RPM_WHL, 46.1.2, FX): signal quality Ist_Drehzahl_Rad_HL insufficient
-CD94F1	Message (AVL_RPM_WHL, 46.1.2, FX): signal quality Ist_Drehzahl_Rad_HR insufficient
+CD94EE	Message (AVL_RPM_WHL, 46.1.2, FX): signal quality actual wheel speed VL insufficient
+CD94EF	Message (AVL_RPM_WHL, 46.1.2, FX): signal quality actual wheel speed VR insufficient
+CD94F0	Message (AVL_RPM_WHL, 46.1.2, FX): signal quality actual wheel speed HL insufficient
+CD94F1	Message (AVL_RPM_WHL, 46.1.2, FX): signal quality actual wheel speed HR insufficient
 CD94FC	Message (ST_BLT_CT_SOCCU, 0x297, FA): error in message (checksum error)
 CD94FD	Message (ST_BLT_CT_SOCCU, 0x297, FA): message from transmitting control unit not current (alive counter)
 CD9509	Message (RQ_TORQ_CRSH_GRB_2, 0xA0, A): error in message (checksum error)
@@ -1762,8 +1762,8 @@ CD9527	Message (ST_REPAT_XTRQ_FTAX_BAX, 19.3.4, FX): error in message (checksum 
 CD9528	Message (ST_REPAT_XTRQ_FTAX_BAX, 19.3.4, FX): message from transmitting control unit not current (alive counter)
 CD9529	Message (ST_REPAT_XTRQ_FTAX_BAX, 19.3.4, FX): signal(s) in message not valid
 CD952A	Message (ST_REPAT_XTRQ_FTAX_BAX, 19.3.4, FX): message from LMV (longitudinal torque distribution) failed
-CD952B	Message (ST_REPAT_XTRQ_FTAX_BAX, 19.3.4, FX): signal quality Ist_Verteilung_Langsmoment_Vorderachse_Hinterachse insufficient
-CD952C	Message (RQ_WMOM_PT_SUM_STAB_TAR_REPAT_XTRQ_FTAX_BAX, 43.1.4, FX): signal quality Soll_Verteilung_Langsmoment_Vorderachse_Hinterachse_Stellglied insufficient
+CD952B	Message (ST_REPAT_XTRQ_FTAX_BAX, 19.3.4, FX): signal quality actual front/rear axle longitudinal torque distribution insufficient
+CD952C	Message (RQ_WMOM_PT_SUM_STAB_TAR_REPAT_XTRQ_FTAX_BAX, 43.1.4, FX): signal quality setpoint front/rear axle longitudinal torque distribution actuator insufficient
 CD952D	Message (SU_SW_DRDY_SU_SW_DRDY_2, 272.4.8, FX): signal(s) in message not valid
 CD952E	Message (AVL_STMOM_DV_ACT_AVL_FORC_GRD, 49.0.2, FX): signal(s) in message not valid
 CD952F	Message (AVL_STMOM_DV_ACT_AVL_FORC_GRD, 49.0.2, FX): message from EPS failed
