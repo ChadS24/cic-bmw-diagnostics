@@ -29,38 +29,38 @@ E04BFF	Dummy fault memory entry in network error area for test purposes only
 E04C00	SF-CAN Control Module Bus OFF
 E04C01	Message (70Ah, system time SF-CAN): failure
 E04C02	Signal (70Ah): received invalid SF-CAN: system time SF-CAN
-E06C00	Signal (173h): received invalid: Alive_Status_Stabilisierung, Status_Bremsung_Fahrer
-E06C01	Signal (19Fh): received invalid: Giergeschwindigkeit_Fahrzeug
-E06C02	Signal (1A1h): received invalid or qualifier reports error: Geschwindigkeit_Farhzeug_Schwerpunkt, Fahrzustand_Fahrzeug
-E06C03	Signal (1EEh): received invalid: Bedienung_Lenkstocktaster
-E06C04	Signal (2A6h): received invalid: Bedienung_Wischertaster, Bedienung_Wischerpotentiometer
-E06C05	Signal (2CAh): received invalid: Temperatur_Aussen
-E06C07	Signal (301h): received invalid: Ist_Lenkwinkel_Fahrer, Ist_Lenkwinkelgeschwindigkeit_Fahrer
-E06C08	Signal (330h): received invalid: Wegstrecke_Kilometer
-E06C0B	Signal (34Eh): received invalid: Status_Betriebszeit_Navigation, Status_Version_Protokoll_Navigation, Status_Version_HW_Navigation, Status_Version_HW_Navigation_Hersteller, Status_Version_Karte_Navigation, Status_Version_Karte_Navigation_Hersteller, Status_Landercodierung_Navigation
+E06C00	Signal (173h): received invalid: stabilization status alive, driver braking status
+E06C01	Signal (19Fh): received invalid: vehicle yaw rate
+E06C02	Signal (1A1h): received invalid or qualifier reports error: vehicle speed at center of gravity, vehicle driving condition
+E06C03	Signal (1EEh): received invalid: steering column stalk operation
+E06C04	Signal (2A6h): received invalid: wiper button operation, wiper potentiometer operation
+E06C05	Signal (2CAh): received invalid: outside temperature
+E06C07	Signal (301h): received invalid: actual driver steering angle, actual driver steering angle rate
+E06C08	Signal (330h): received invalid: distance kilometers
+E06C0B	Signal (34Eh): received invalid: navigation operating time status, navigation protocol version status, navigation HW version status, navigation HW manufacturer version status, navigation map version status, navigation map manufacturer version status, navigation country coding status
 E06C0C	Interface DSC (actual brake torque sum, 0xEF) signal invalid
-E06C0E	Signal (2F8h) invalid: Anzeige_Stunde, Anzeige_Minute, Anzeige_Sekunde, Anzeige_Datum_Tag, Anzeige_Datum_Wochentag, Anzeige_Datum_Monat, Anzeige_Datum_Jahr, Status_Anzeige_Uhrzeit_Datum
-E06C0F	Signal (36Ah): received invalid: Anzeige_Fernlicht_Assisten, Anforderung_Bedienung_Fernlicht_Assistent
-E06C12	27Ah: Status_Anzahl_Pakete,Zahler_Nav-Graph_Sync,CRC16_Nav-Graph_Sync,Modus_Ubertragung_Nav-Graph_Sync,Zusatzinformation_Nav-Graph_Sync,Index_Segment_Loschen_Nav/Steuerung_Loschen_Nav-Graph
-E06C14	Signal (1F6h): received invalid: Status_Blinken
-E06C15	Signal (380h): received invalid: Nummer_Fahrgestell_1-7
-E06C16	Signal (252h): received invalid: Position_Wischerblatt, Status_Wischer
-E06C17	Signal (2C5h): received invalid: Ist_Geschwindigkeit_Tacho, Qualifier_Ist_Geschwindigkeit_Tacho,
-E06C18	Signal (328h): received invalid: Zeit_Sekunde_Zahler_Relativ
-E06C1A	Signal (343h): received invalid: Status_Taster_Warnung_Fahrspurverlassen, Status_Funktionsbeleuchtung_Warnung_Fahrspurverlassen
-E06C1B	Signal (347h) or signal (346h): received invalid: Alive_Status_Koordination_Vibration_Lenkrad, Qualifier_Service_Koordination_Vibration_Lenkrad
+E06C0E	Signal (2F8h) invalid: display hour, display minute, display second, display date day, display date weekday, display date month, display date year, display time date status
+E06C0F	Signal (36Ah): received invalid: high beam assistant display, high beam assistant operation request
+E06C12	27Ah: packet count status,Nav-Graph sync counter,CRC16_Nav-Graph_Sync,Nav-Graph sync transmission mode,Nav-Graph sync additional info,delete Nav segment index/delete Nav-Graph control
+E06C14	Signal (1F6h): received invalid: turn signal status
+E06C15	Signal (380h): received invalid: vehicle identification number 1-7
+E06C16	Signal (252h): received invalid: wiper blade position, wiper status
+E06C17	Signal (2C5h): received invalid: actual speedometer speed, qualifier actual speedometer speed,
+E06C18	Signal (328h): received invalid: relative time second counter
+E06C1A	Signal (343h): received invalid: lane departure warning button status, lane departure warning function illumination status
+E06C1B	Signal (347h) or signal (346h): received invalid: steering wheel vibration coordination status alive, steering wheel vibration coordination service qualifier
 E06C32	Signal: (281h) received as invalid: Measured-Quantity_Voltage_14V
-E06C35	Signal (12Fh): received invalid: Status_Fahrzeug_Zustand, Status_Klemme, Status_Klemme_15n
-E06C37	Signal (199h): received invalid: Langsbeschleunigung_Schwerpunkt
-E06C3B	Signal (96h): received invalid: Position_Hell-Dunke-Grenze_Abblendlicht, Leuchtweite_Abblendlicht_FLA, Position_Hell-Dunkel-Grenze_Links_Fernlicht_FLA, Position_Hell_Dunkel-Grenze_Rechts_Fernlicht_FLA, Status_Position_Hell-Dunkel-Grenze_Fernlicht_FLA, Status_Leuchtweite_Abblendlicht_FLA
-E06C3C	Signal (31Eh): received invalid: Status_Taster_Bremsassistent, Status_Funttionsbeleuchtung_Bremsassistent
-E06C3D	Signal (D9h): received invalid: Ist_Winkel_Fahrpedal: Qualifier_Ist_Winkel_Fahrpedal, Ist_Winkel_Fahrpedal_Virtuell, Gradient_Ist_Winkel_Fahrpedal, Status_Schnittstelle_Fahrerassistenzsystem
-E06C3E	Signal (420h): received invalid: Qualifier_Soll_FAS_Bremsassistent_Warnschwelle
-E06C3F	Signal (302h): received invalid: Lenkwinkel_Vorderachse_effektiv, Qualifier_Lenkwinkel_Vorderachse_effektiv
-E06C40	Signal (19Ah): received invalid: Querbeschleunigung_Schwerpunkt, Qualifier_Querbeschleunigung_Schwerpunkt,
-E06C41	Signal (2F7h): received invalid: Einheit_Wegstrecke
-E06C43	Signal Status_Verfugbarkeit_Kette_Bremsung received invalid or brake chain not available
-E06C44	Signal Status_Verfugbarkeit_Kette_Warnung received invalid or warning chain not available
+E06C35	Signal (12Fh): received invalid: vehicle state status, terminal status, terminal 15n status
+E06C37	Signal (199h): received invalid: longitudinal acceleration at center of gravity
+E06C3B	Signal (96h): received invalid: low beam cut-off line position, low beam headlight range FLA, high beam left cut-off line position FLA, high beam right cut-off line position FLA, high beam cut-off line position status FLA, low beam headlight range status FLA
+E06C3C	Signal (31Eh): received invalid: brake assistant button status, brake assistant function illumination status
+E06C3D	Signal (D9h): received invalid: actual pedal angle: qualifier actual pedal angle, virtual actual pedal angle, actual pedal angle gradient, driver assistance system interface status
+E06C3E	Signal (420h): received invalid: qualifier setpoint FAS brake assistant warning threshold
+E06C3F	Signal (302h): received invalid: effective front axle steering angle, qualifier effective front axle steering angle
+E06C40	Signal (19Ah): received invalid: lateral acceleration at center of gravity, qualifier lateral acceleration at center of gravity,
+E06C41	Signal (2F7h): received invalid: distance unit
+E06C43	Signal brake chain availability status received invalid or brake chain not available
+E06C44	Signal warning chain availability status received invalid or warning chain not available
 E07C00	Message (19Fh, vehicle yaw rate): failure
 E07C01	Message (1A1h, vehicle speed): failure
 E07C02	Message (2C5h, status display driving dynamics): failure

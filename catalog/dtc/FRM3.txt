@@ -316,7 +316,7 @@ E58503	Telegram steering column adjustment operation timeout BEDIENUNG_LENKSAEUL
 E58504	Telegram control electrochromic dimming timeout CTR_EC_ABBLENDEN(646/286h)
 E58505	Telegram control high beam assistant timeout CTR_MAB_ASST (658 / 292h)
 E58506	Telegram status AHM timeout STAT_ANHAENGER(740/2E4h)
-E58507	Invalid CAN signal Geschwindigkeit_Fahrzeug_Schwerpunkt (V_VEH_COG)
+E58507	Invalid CAN signal vehicle speed at center of gravity (V_VEH_COG)
 E58508	Telegram status driving light timeout STAT_FAHRLICHT(788/314h)
 E58509	Telegram speed timeout V_VEH(417/1A1h)
 E5850A	Telegram yaw rate timeout VYAW_VEH(415/19Fh)
@@ -328,9 +328,9 @@ E5850F	Invalid telegram data drivetrain 2 DT_PT_2(1017/3F9h)
 E58510	Telegram data drivetrain 2 timeout DT_PT_2(1017/3F9h)
 E58511	Telegram power management consumer control timeout POWERMGMT_CTR_COS(947 / 3B3h)
 E58512	Telegram steering angle front axle effective timeout STEA_FTAX_EFFV(770/302h)
-E58513	Invalid CAN signal Lenkwinkel_Vorderachse_effektiv (STEA_FTAX_EFFV)
-E58514	Invalid CAN signal Giergeschwindigkeit_Fahrzeug (VYAW_VEH)
-E58515	Invalid CAN signals Hohenstand_Fahrzeug_gefiltert front / rear (HGLV_VEH_FILT_RLH, HGLV_VEH_FILT_RRH, HGLV_VEH_FILT_FLH, HGLV_VEH_FILT_FRH)
+E58513	Invalid CAN signal effective front axle steering angle (STEA_FTAX_EFFV)
+E58514	Invalid CAN signal vehicle yaw rate (VYAW_VEH)
+E58515	Invalid CAN signals filtered vehicle ride height front / rear (HGLV_VEH_FILT_RLH, HGLV_VEH_FILT_RRH, HGLV_VEH_FILT_FLH, HGLV_VEH_FILT_FRH)
 E58516	Precrash CRC error
 E58517	Telegram precrash timeout
 E58518	Telegram object data variable high beam assistant timeout (149/95h)
@@ -339,13 +339,13 @@ E58521	LED main light module (LHM2) right: timeout status message ST_LP_EX_FE_2_
 E58522	Headlight driver module (TMS3) left: timeout status message ST_LP_EX_FE_1_LH (1E0h)
 E58523	Headlight driver module (TMS3) right: timeout status message ST_LP_EX_FE_1_RH (1E0h)
 E58524	Telegram status NiVI timeout STA_NIVI(545/21Eh)
-E58526	Telegram Anzeige_LDM_2 timeout DISP_LDM_2(827/33Bh)
+E58526	Telegram display LDM 2 timeout DISP_LDM_2(827/33Bh)
 E58528	Telegram status lane departure warning system timeout ST_TLC(807/327h)
 E58530	Invalid signals LED main light module (LHM2) left: status message ST_LP_EX_FE_2_LH (1FBh)
 E58531	Invalid signals LED main light module (LHM2) right status message ST_LP_EX_FE_2_RH (1FDh)
 E58532	Invalid signals headlight driver module (TMS3) left: status message ST_LP_EX_FE_1_LH (1E0h)
 E58533	Invalid signals headlight driver module (TMS3) right: status message ST_LP_EX_FE_1_RH (1E6h)
-E58534	Telegram Anzeige_Fahrerasistenzsystem timeout DISP_DRASY(796/31Ch)
+E58534	Telegram driver assistance system display timeout DISP_DRASY(796/31Ch)
 E58BFF	DM_TEST_COM
 E58C3D	Outside mirror ( ASP): unexpected LIN slave
 E58C3E	K_LIN_1 Bus Error outside mirror left

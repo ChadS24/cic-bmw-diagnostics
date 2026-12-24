@@ -59,22 +59,22 @@ C98C01	K_LIN_11 message (ST_STW_LIN): alive counter error
 C98C02	K_LIN_11 message (ST_STW_LIN): failure
 C98C03	K_LIN_11 message (ERR_ST_LRE_LIN): failure
 C98C04	K_LIN_11 message (ST_LRE_LIN): failure
-C9AC00	K_LIN_11 signal Fehler_Status_Leistungsversorgung_Vibration_Lenkrad_LIN: actuator not connected
-C9AC01	K_LIN_11 signal Fehler_Status_Intern_Lenkrad_LIN: internal error MFL slave
-C9AC02	K_LIN_11 signal Fehler_Status_Ubertemperatur_Vibration_Lenkrad_LIN: overtemperature
-C9AC03	K_LIN_11 signal Fehler_Status_Uberstrom_Vibration_Lenkrad_LIN: overcurrent
-C9AC04	K_LIN_11 signal Fehler_Status_Spannung_Vibration_Lenkrad_LIN: supply voltage faulty
-C9AC05	K_LIN_11 signal Fehler_Status_Blockierung_Vibration_Lenkrad_LIN : actuator blocked
-C9AC06	K_LIN_11 signal Fehler_Status_Leistungsversorgung_Vibration_Lenkrad_LIN: actuator short circuit
-C9AC07	K_LIN_11 signal Fehler_Status_Intern_LRE_LIN: internal error
-C9AC08	K_LIN_11 signal Fehler_Status_Kurzschluss_Lenkradheizung_LIN: steering wheel heating short circuit
-C9AC09	K_LIN_11 signal Fehler_Status_Kontakt_NTC_Lenkradheizung_LIN: temperature sensor open circuit
-C9AC0A	K_LIN_11 signal Fehler_Status_Unterspannung_Lenkradheizung_LIN: undervoltage
-C9AC0B	K_LIN_11 signal Fehler_Status_Ueberspannung_Lenkradheizung_LIN: overvoltage
-C9AC0C	K_LIN_11 signal Fehler_Status_Last_Lenkradheizung_LIN: steering wheel heating open circuit
-C9AC0D	K_LIN_11 signal Fehler_Status_Lenkrad_LIN: MFL switch block left defective
-C9AC0E	K_LIN_11 signal Fehler_Status_Lenkrad_LIN: MFL switch block right defective
-C9AC0F	K_LIN_11 signal Fehler_Status_Lenkrad_LIN: MFL tip thumbwheel contradiction
-C9AC10	K_LIN_11 signal Fehler_Status_Lenkrad_LIN: MFL thumbwheel contradiction
-C9AC11	K_LIN_11 signal Fehler_Status_Lenkrad_LIN: MFL rocker contradiction
+C9AC00	K_LIN_11 signal steering wheel vibration power supply error status LIN: actuator not connected
+C9AC01	K_LIN_11 signal steering wheel internal error status LIN: internal error MFL slave
+C9AC02	K_LIN_11 signal steering wheel vibration overtemperature error status LIN: overtemperature
+C9AC03	K_LIN_11 signal steering wheel vibration overcurrent error status LIN: overcurrent
+C9AC04	K_LIN_11 signal steering wheel vibration voltage error status LIN: supply voltage faulty
+C9AC05	K_LIN_11 signal steering wheel vibration blocking error status LIN : actuator blocked
+C9AC06	K_LIN_11 signal steering wheel vibration power supply error status LIN: actuator short circuit
+C9AC07	K_LIN_11 signal LRE internal error status LIN: internal error
+C9AC08	K_LIN_11 signal steering wheel heating short circuit error status LIN: steering wheel heating short circuit
+C9AC09	K_LIN_11 signal steering wheel heating NTC contact error status LIN: temperature sensor open circuit
+C9AC0A	K_LIN_11 signal steering wheel heating undervoltage error status LIN: undervoltage
+C9AC0B	K_LIN_11 signal steering wheel heating overvoltage error status LIN: overvoltage
+C9AC0C	K_LIN_11 signal steering wheel heating load error status LIN: steering wheel heating open circuit
+C9AC0D	K_LIN_11 signal steering wheel error status LIN: MFL switch block left defective
+C9AC0E	K_LIN_11 signal steering wheel error status LIN: MFL switch block right defective
+C9AC0F	K_LIN_11 signal steering wheel error status LIN: MFL tip thumbwheel contradiction
+C9AC10	K_LIN_11 signal steering wheel error status LIN: MFL thumbwheel contradiction
+C9AC11	K_LIN_11 signal steering wheel error status LIN: MFL rocker contradiction
 FFFFFF	unknown fault location

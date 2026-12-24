@@ -29,10 +29,10 @@
 00A08A	TAGE1_Abic_no_reaction
 00A08B	TAGE1_Ubat_outside_of_ULF
 00A08C	TAGE1_Antennas defect
-00A08D	TAGE1_Timeout_Kap_Sensor
+00A08D	TAGE1 timeout capacitive sensor
 00A08E	TAGE1_Timeout_Dru_Sensor
-00A08F	TAGE1_Timeout_Zug_Sensor
-00A090	TAGE1_Spielschutz_active
+00A08F	TAGE1 timeout pull sensor
+00A090	TAGE1 play protection active
 00A091	TAGE1_Checksum_EEPROM
 00A092	TAGE1_Checksum_ROM
 00A093	TAGE1_Interrupt_unused
@@ -42,13 +42,13 @@
 00A097	TAGE1_WUP_no_answer
 00A098	TAGE2_Watchdog_Reset
 00A099	TAGE2_Watchdog_Timer
-00A09A	TAGE2_Abic_reagiert_nicht
+00A09A	TAGE2 Abic not responding
 00A09B	TAGE2_Ubat_outside_of_ULF
 00A09C	TAGE2_Antennas defect
-00A09D	TAGE2_Timeout_Kap_Sensor
+00A09D	TAGE2 timeout capacitive sensor
 00A09E	TAGE2_Timeout_Dru_Sensor
-00A09F	TAGE2_Timeout_Zug_Sensor
-00A0A0	TAGE2_Spielschutz_active
+00A09F	TAGE2 timeout pull sensor
+00A0A0	TAGE2 play protection active
 00A0A1	TAGE2_Checksum_EEPROM
 00A0A2	TAGE2_Checksum_ROM
 00A0A3	TAGE2_Interrupt_unused
@@ -61,10 +61,10 @@
 00A0AA	TAGE3_Abic_no_reaction
 00A0AB	TAGE3_Ubat_outside_of_ULF
 00A0AC	TAGE3_Antennas defect
-00A0AD	TAGE3_Timeout_Kap_Sensor
+00A0AD	TAGE3 timeout capacitive sensor
 00A0AE	TAGE3_Timeout_Dru_Sensor
-00A0AF	TAGE3_Timeout_Zug_Sensor
-00A0B0	TAGE3_Spielschutz_aktiv
+00A0AF	TAGE3 timeout pull sensor
+00A0B0	TAGE3 play protection active
 00A0B1	TAGE3_Checksum_EEPROM
 00A0B2	TAGE3_Checksum_ROM
 00A0B3	TAGE3_Interrupt_unused
@@ -75,12 +75,12 @@
 00A0B8	TAGE4_Watchdog_Reset
 00A0B9	TAGE4_Watchdog_Timer
 00A0BA	TAGE4_Abic_no_reaction
-00A0BB	TAGE4_Ubat_ausserhalb_ULF
+00A0BB	TAGE4 Ubat outside ULF
 00A0BC	TAGE4_Antennas defect
-00A0BD	TAGE4_Timeout_Kap_Sensor
+00A0BD	TAGE4 timeout capacitive sensor
 00A0BE	TAGE4_Timeout_Dru_Sensor
-00A0BF	TAGE4_Timeout_Zug_Sensor
-00A0C0	TAGE4_Spielschutz_active
+00A0BF	TAGE4 timeout pull sensor
+00A0C0	TAGE4 play protection active
 00A0C1	TAGE4_Checksum_EEPROM
 00A0C2	TAGE4_Checksum_ROM
 00A0C3	TAGE4_Interrupt_unused
@@ -94,10 +94,10 @@
 00D2C6	GroundShift
 00D2C7	CAN_Controller
 00D2FC	got_failure_value
-00D2FD	unplausible_signal
+00D2FD	implausible signal
 00D2FE	telegramm_timeout_when_receiving
 00D2FF	error_when_receiving_NM_message
 00D300	failure_value_sent
-00D301	unplausible_Signal1
+00D301	implausible signal 1
 00D302	telegramm_timeout_when_sending
 00FFFF	Unknown error location

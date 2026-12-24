@@ -79,7 +79,7 @@
 030413	K_LIN_11 message(ST_STW_LIN): alive counter error
 030414	K_LIN_11 message(ST_STW_LIN): checksum error
 030480	Steering wheel electronics (LRE), steering wheel heating load: internal error
-030481	Steering wheel electronics (LRE), steering wheel heating NTC_Kontakt: internal error
+030481	Steering wheel electronics (LRE), steering wheel heating NTC contact: internal error
 030482	Steering wheel electronics (LRE), steering wheel heating short circuit
 030483	Steering wheel electronics (LRE), steering wheel heating: internal error
 030484	Steering wheel electronics (LRE), steering wheel vibration: voltage outside valid range
@@ -123,9 +123,9 @@
 8020A0	Central locking, relay deadlock: short circuit to B+ or relay contacts welded
 8020A1	Central locking, relay selective locking driver: relay defective or fuse F03 open
 8020A2	Central locking, relay selective locking driver: short circuit to B+ or relay contacts welded
-8020A3	DC-DC-Wandler_2: open circuit or short circuit to B+
-8020A4	DC-DC-Wandler_2: overtemperature
-8020A5	DC-DC-Wandler_2: defect
+8020A3	DC-DC converter 2: open circuit or short circuit to B+
+8020A4	DC-DC converter 2: overtemperature
+8020A5	DC-DC converter 2: defect
 8020A7	Washer pump rear: open circuit or short circuit to B+
 8020A8	Washer pump rear: short circuit to ground
 8020A9	Rear sun blind: open circuit
@@ -166,9 +166,9 @@
 8020E6	Ignition on: starting capability at risk
 8020E7	Terminal 30B active: starting capability limit reached or terminal 30B active for a long time
 8020E8	Terminal 30F reset/shutdown
-8020E9	DC-DC-Wandler_1: open circuit or short circuit to B+
-8020EA	DC-DC-Wandler_1: overtemperature
-8020EB	DC-DC-Wandler_1: defect
+8020E9	DC-DC converter 1: open circuit or short circuit to B+
+8020EA	DC-DC converter 1: overtemperature
+8020EB	DC-DC converter 1: defect
 802102	Undervoltage detected
 802103	Overvoltage detected
 802104	Coding data: module not coded
@@ -356,7 +356,7 @@ C91408	ID2A6 wiper operation timeout
 C9140B	ID1E7 seat heating driver invalid
 C9140C	ID1E8 seat heating passenger invalid
 C9140D	ID12F terminals timeout
-C9140E	ID246 Kompressor_Kupplung_Ungletig
+C9140E	ID246 compressor clutch invalid
 C91414	ID2BF water valve invalid
 C91416	ID26E control FHSHD timeout
 C91417	ID2A0 control central locking timeout

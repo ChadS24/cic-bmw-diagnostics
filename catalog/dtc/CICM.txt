@@ -59,7 +59,7 @@ B7F870	Version of the porting file to be imported unknown
 B7F872	PIA software error
 B7F874	Error writing to external storage medium
 B7F875	Error reading from external storage medium
-B7F877	The telegram Status_Funkschlussel from the CAS control unit does not contain the profile number requested by the head unit
+B7F877	The telegram remote key status from the CAS control unit does not contain the profile number requested by the head unit
 B7F878	An installed PIA function has not answered the request for its setting value
 B7F879	A PIA function not found during the configuration request has sent a setting value
 B7F87A	An installed PIA function has not confirmed the setting of its setting value
@@ -135,5 +135,5 @@ E1CC07	External signal for vertical direction of travel: not present
 E1CC08	Signal mileage: implausible
 E1CC09	Failure of front screen
 E1CC0A	PDC signal: implausible
-E1CC0B	The head unit has not received the telegram Status_Funkschlussel from the CAS control unit
+E1CC0B	The head unit has not received the telegram remote key status from the CAS control unit
 FFFFFF	unknown fault location

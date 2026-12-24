@@ -104,37 +104,37 @@
 00AB4F	Power supply ultrasonic sensors rear: short circuit between plus and minus
 00E207	PT-CAN Control Module Bus OFF
 00E214	Message (130h, terminal status): failure
-00E215	Message (317h, Bedienung_Taster_Einparkhilfen): failure
+00E215	Message (317h, parking aid button operation): failure
 00E216	Message (330h, mileage/range): failure
 00E217	Message (310h, outside temperature/relative time): failure
 00E218	Message (379h, Status_Qualifier_Top-View): failure
 00E219	Message (37Ah, Status_Qualifier_Rear-View): failure
 00E21A	Message (BAh, transmission data): failure
-00E21B	Message (3B0h, Status_Gang_Ruckwarts): failure
+00E21B	Message (3B0h, reverse gear status): failure
 00E21C	Message (1A6h, distance traveled): failure
-00E21D	Message (2E4h, Status_Anhanger): failure
-00E21E	Message (1A0h, Geschwindigkeit_PT-CAN): failure
+00E21D	Message (2E4h, trailer status): failure
+00E21E	Message (1A0h, speed PT-CAN): failure
 00E21F	Message (379h, Status_Qualifier_Top-View): alive counter error
 00E220	Message (37Ah, Status_Qualifier_Rear-View): alive counter error
 00E221	Message (379h, Status_Qualifier_Top-View): checksum error
 00E222	Message (37Ah, Status_Qualifier_Rear-View): checksum error
-00E223	Signal (1A0h) received invalid: Status_Fahrzeug_Fahrzustand
-00E224	Signal (3AEh) received invalid: Anfrage_Aktivierung_Funktion_Parken
-00E225	Signal (330h) received invalid: Wegstrecke_Kilometer
+00E223	Signal (1A0h) received invalid: vehicle driving condition status
+00E224	Signal (3AEh) received invalid: parking function activation request
+00E225	Signal (330h) received invalid: distance kilometers
 00E226	Signal (1A6h) received invalid: distance
-00E227	Signal (317h) received invalid: Bedienung_Taster_PDC
-00E228	Signal (37Ah) received invalid: Qualifier_Funktion_Rear-View
-00E229	Signal (379h) received invalid: Qualifier_Funktion_Top-View
-00E22A	Signal (3B0h) received invalid: Status_Gang_Ruckwarts
-00E22B	Signal (BAh) received invalid: Status_Gang_Getriebe
-00E22C	Signal (130h) received invalid: Status_Klemme_15
-00E22D	Signal (2E4h) received invalid: Status_Anhanger
-00E22E	Signal (310h) received invalid: Temperatur_Aussen
-00E22F	Signal (1A0h) received invalid: Geschwindigkeit_Fahrzeug
-00E230	Signal (3A0h) received invalid: Status_Sperre_Fehlerspeicher_FZM
+00E227	Signal (317h) received invalid: PDC button operation
+00E228	Signal (37Ah) received invalid: Rear View function qualifier
+00E229	Signal (379h) received invalid: Top View function qualifier
+00E22A	Signal (3B0h) received invalid: reverse gear status
+00E22B	Signal (BAh) received invalid: transmission gear status
+00E22C	Signal (130h) received invalid: terminal 15 status
+00E22D	Signal (2E4h) received invalid: trailer status
+00E22E	Signal (310h) received invalid: outside temperature
+00E22F	Signal (1A0h) received invalid: vehicle speed
+00E230	Signal (3A0h) received invalid: FZM fault memory lock status
 00E231	Signal (379h) received invalid: Alive_Status_Qualifier_Top-View
 00E232	Signal (37Ah) received invalid: Alive_Status_Qualifier_Rear-View
-00E233	Signal (3AEh) received invalid: Anzeige_Menu
-00E234	Signal (38Ah) received invalid: Status_Anzeige_PDC_Akustisch
+00E233	Signal (3AEh) received invalid: display menu
+00E234	Signal (38Ah) received invalid: PDC acoustic display status
 00E235	Signal (2E4h) received invalid: Status_Position_AHV
 00FFFF	unknown fault location

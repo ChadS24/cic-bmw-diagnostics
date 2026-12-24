@@ -157,9 +157,9 @@
 00CF1B	Message group error 2 (impact when driving = possible) for (EGS_EL, PT-CAN) of (dmex, PT-CAN)
 00CF1C	Message group error 3 (impact when driving = no) for (EGS_EL, PT-CAN) of (dmex, PT-CAN)
 00CF20	Message (wheel speed PT-CAN, CEh) for (EGS_EL, PT-CAN) of (DSC, PT-CAN)
-00CF2A	Message Group error 1 (impact when driving = significantly) for (EGS_EL, PT-CAN) of (DSC_Modul, PT-CAN)
-00CF2B	Message Group Error 2 (impact when driving = possible) for (EGS_EL, PT-CAN) of (DSC_Modul, PT-CAN)
-00CF2C	Message Group error 3 (impact when driving = no) for (EGS_EL, PT-CAN) of (DSC_Modul, PT-CAN)
+00CF2A	Message Group error 1 (impact when driving = significantly) for (EGS_EL, PT-CAN) of (DSC module, PT-CAN)
+00CF2B	Message Group Error 2 (impact when driving = possible) for (EGS_EL, PT-CAN) of (DSC module, PT-CAN)
+00CF2C	Message Group error 3 (impact when driving = no) for (EGS_EL, PT-CAN) of (DSC module, PT-CAN)
 00CF31	Message (Operation gear selector 2, 198h) for (EGS_EL, PT-CAN) of (GWS, PT-CAN)
 00CF32	Message (Operation gear selector LIN, 2h) for (EGS_EL, PT-CAN) of (GWS, LIN)
 00CF35	interface GWS
@@ -177,5 +177,5 @@
 00CF66	Message (Operation gear selector, 192h) for (EGS_EL, PT-CAN) of (SSL, PT-CAN)
 00CF67	Message (SSL on K-Line) for (EGS_EL, PT-CAN) of (SSL, K-Line)
 00CF6E	Message (Status driver recognition, 2F1h) for (EGS_EL, PT-CAN) of (ACSM, PT-CAN)
-00CF70	Message (Bedienung_HDC, 0x31A) is faulty, receiver EGS_EL (PT-CAN), the transmitter IHKA (K CAN)
+00CF70	Message (HDC operation, 0x31A) is faulty, receiver EGS_EL (PT-CAN), the transmitter IHKA (K CAN)
 00FFFF	unknown fault

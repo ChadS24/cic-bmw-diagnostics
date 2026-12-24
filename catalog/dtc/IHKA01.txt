@@ -362,53 +362,53 @@ E71413	Message (0x0A5, torque crankshaft 1): failure
 E71414	Message (0x1A1, vehicle speed): failure
 E71415	Message (0x3FB, data drivetrain 1): failure
 E71416	Message (0x1B9, heat management engine control: failure
-E71417	Signal (Temperatur_Aussen in 0x2CA): received invalid
-E71418	Signal (Steuerung_Beleuchtung_Schalter in 0x202): received invalid
-E71419	Signal (Status_Antrieb_Fahrzeug in 0x3F9): received invalid
-E7141A	Signal (Temperatur_Motor_Antrieb in 0x3F9): received invalid
-E7141B	Signal (Status_Klemme in 0x12F): received invalid
-E7141C	Signal (Status_Solarsensor_BF in 0x3D3): received invalid
-E7141D	Signal (Status_Solarsensor_FA in 0x3D3): received invalid
-E7141E	Signal (Status_Sitzheizung_BF in 0x22A): received invalid
+E71417	Signal (outside temperature in 0x2CA): received invalid
+E71418	Signal (lighting switch control in 0x202): received invalid
+E71419	Signal (vehicle drive status in 0x3F9): received invalid
+E7141A	Signal (drive engine temperature in 0x3F9): received invalid
+E7141B	Signal (terminal status in 0x12F): received invalid
+E7141C	Signal (BF solar sensor status in 0x3D3): received invalid
+E7141D	Signal (FA solar sensor status in 0x3D3): received invalid
+E7141E	Signal (BF seat heating status in 0x22A): received invalid
 E7141F	Signal (Status_Sitzklima_BF in 0x22A): received invalid
-E71420	Signal (Daten_Drucksensor_Kaltekreislauf in 0x2D2): received invalid
-E71421	Signal (Status_Sitzheizung_FA in 0x232): received invalid
+E71420	Signal (refrigerant circuit pressure sensor data in 0x2D2): received invalid
+E71421	Signal (FA seat heating status in 0x232): received invalid
 E71422	Signal (Status_Sitzklima_FA in 0x232): received invalid
-E71423	Signal (Daten_Beschlag_Scheibe_V in 0x2D1): received invalid
+E71423	Signal (front window fogging data in 0x2D1): received invalid
 E71424	Signal (Status_AC_Fond in 0x23E): received invalid
-E71425	Signal (Bedienung_Schichtung_FAH in 0x23E): received invalid
-E71426	Signal (Bedienung_Schichtung_BFH in 0x23E): received invalid
-E71427	Signal (Daten_Schichtung_Fond_Klima in 0x2D3): received invalid
-E71428	Signal (Status_Schichtung_Fond_Klima in 0x2D3): received invalid
-E71429	Signal (Daten_Sensor_AUC in 0x2D0): received invalid
-E7142A	Signal (Temperatur_Soll_BFH in 0x3FA): received invalid
-E7142B	Signal (Temperatur_Soll_FAH in 0x3FA): received invalid
-E7142C	Signal (Status_Klima_Kompressor_Kupplung in 0x2D6): received invalid
-E7142D	Signal (Status_Zusatzwasserpumpe in 0x2CF): received invalid
-E7142E	Signal (Temperatur_Beluftung_FAH in 0x2C2): received invalid
-E7142F	Signal (Temperatur_Beluftung_BFH in 0x2C2): received invalid
-E71430	Signal (Temperatur_Innen_Fond in 0x2C2): received invalid
-E71431	Signal (Ist_Drehzahl_Motor_Kurbelwelle in 0x0A5): received invalid
-E71432	Signal (Geschwindigkeit_Fahrzeug_Schwerpunkt in 0x1A1): received invalid
-E71433	Signal (Ziel_LCD_Leuchtdichte in 0x393): received invalid
-E71434	Signal (Dampfung_LCD_Leuchtdichte in 0x393): received invalid
-E71435	Signal (Steuerung_Leistung_Verbraucher in 0x3B3): received invalid
-E71436	Signal (Steuerung_Standverbraucher in 0x3B3): received invalid
-E71437	Signal (Steuerung_Leistung_Sonderverbraucher in 0x3B3): received invalid
-E71438	Signal Status_Warmestrom_DME in 0x1B9): received invalid
+E71425	Signal (FAH stratification operation in 0x23E): received invalid
+E71426	Signal (BFH stratification operation in 0x23E): received invalid
+E71427	Signal (rear climate stratification data in 0x2D3): received invalid
+E71428	Signal (rear climate stratification status in 0x2D3): received invalid
+E71429	Signal (AUC sensor data in 0x2D0): received invalid
+E7142A	Signal (setpoint temperature BFH in 0x3FA): received invalid
+E7142B	Signal (setpoint temperature FAH in 0x3FA): received invalid
+E7142C	Signal (A/C compressor clutch status in 0x2D6): received invalid
+E7142D	Signal (auxiliary water pump status in 0x2CF): received invalid
+E7142E	Signal (FAH ventilation temperature in 0x2C2): received invalid
+E7142F	Signal (BFH ventilation temperature in 0x2C2): received invalid
+E71430	Signal (rear interior temperature in 0x2C2): received invalid
+E71431	Signal (actual engine crankshaft speed in 0x0A5): received invalid
+E71432	Signal (vehicle speed at center of gravity in 0x1A1): received invalid
+E71433	Signal (target LCD luminance in 0x393): received invalid
+E71434	Signal (LCD luminance dimming in 0x393): received invalid
+E71435	Signal (consumer power control in 0x3B3): received invalid
+E71436	Signal (stationary consumer control in 0x3B3): received invalid
+E71437	Signal (special consumer power control in 0x3B3): received invalid
+E71438	Signal DME heat flow status in 0x1B9): received invalid
 E71439	Message (0x3A0, vehicle status): failure
 E7143A	Message (0x38C, A/C compressor control): failure
-E7143B	Signal (Freigabe_Klimakompressor in 0x38C): received invalid
-E7143C	Signal (Leistung_Klimakompressor_Maximal in 0x38C): received invalid
+E7143B	Signal (A/C compressor enable in 0x38C): received invalid
+E7143C	Signal (A/C compressor maximum power in 0x38C): received invalid
 E7143D	Message (0x1FA, status high-voltage battery 1): failure
-E7143E	Signal (Ist_Temperatur_Warmetauscher_Hochvoltspeicher in 0x1FA): received invalid
-E7143F	Signal (Anforderung_Kuhlung_Hochvoltspeicher in 0x1FA): received invalid
+E7143E	Signal (actual high-voltage battery heat exchanger temperature in 0x1FA): received invalid
+E7143F	Signal (high-voltage battery cooling request in 0x1FA): received invalid
 E71440	Message (0x389, status valve high-voltage battery cooling): failure
-E71441	Signal (Status_Kalteabsperrventil_Klima in 0x389): received invalid
+E71441	Signal (A/C refrigerant shut-off valve status in 0x389): received invalid
 E71448	Message (0x30B, status engine start auto): failure
-E71449	Signal (Status_Funktion_MSA in 0x30B): received invalid
+E71449	Signal (MSA function status in 0x30B): received invalid
 E7144A	Message (0x1B2, status A/C refrigerant shut-off valves): failure
-E7144B	Signal (Status_Kalteabsperrventil_Front in 0x1B2): received invalid
-E7144C	Signal (Status_Kalteabsperrventil_Fond in 0x1B2): received invalid
-E7144D	Signal (Daten_Temperatur_Scheibe_V in 0x2D1): received invalid
+E7144B	Signal (front refrigerant shut-off valve status in 0x1B2): received invalid
+E7144C	Signal (rear refrigerant shut-off valve status in 0x1B2): received invalid
+E7144D	Signal (front window temperature data in 0x2D1): received invalid
 FFFFFF	unknown fault location

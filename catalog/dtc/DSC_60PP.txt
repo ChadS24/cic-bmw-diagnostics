@@ -2,11 +2,11 @@
 005D90	- Valve relay: VR open. Error caused by too many detected single valve errors - fuse defective ?
 005D91	- Valve relay: VR open. Relay does not close during startup test - fuse defective?
 005D92	- Valve relay: VR activation information via SP interface shows no effect.
-005D93	- Valve relay: medium or high-resistance short circuit of Spannungsversorgung_VR or valve to ground detected via startup test.
+005D93	- Valve relay: medium or high-resistance short circuit of VR power supply or valve to ground detected via startup test.
 005D94	- Valve relay: VR stuck in closed position. Relay does not switch off during startup test.
-005D95	- Valve relay: VR open, Spannungsversorgung_VR too low during startup test (compared with Uz Versorgungsspannung_Klemme_15); fuse defective?
-005D96	- Valve relay: short circuit to Uz Versorgungsspannung_Klemme_15 detected in cyclic valve relay test.
-005D97	- Valve relay: medium or high-resistance short circuit of Spannungsversorgung_VR or of valve to ground registered during cyclic valve relay test.
+005D95	- Valve relay: VR open, VR power supply too low during startup test (compared with Uz terminal 15 supply voltage); fuse defective?
+005D96	- Valve relay: short circuit to Uz terminal 15 supply voltage detected in cyclic valve relay test.
+005D97	- Valve relay: medium or high-resistance short circuit of VR power supply or of valve to ground registered during cyclic valve relay test.
 005D98	- Inlet valve (EV) front left: error during cyclic valve and relay test.
 005D99	- Inlet valve (EV) front left: general error.
 005D9A	- Yaw rate sensor: DRS sends signal DrsAX1=INIT status error. (DRS type MM 3.x).
@@ -57,12 +57,12 @@
 005DCB	- Valve HSV2: general error.
 005DCC	- Valve (HSV2): short circuit to ground detected.
 005DCD	- Valve (HSV2): unassignable error.
-005DCE	- Uz Versorgungsspannung_Klemme_15 error: slight undervoltage (voltage too low).
-005DCF	- Uz Versorgungsspannung_Klemme_15 error: severe undervoltage (voltage much too low).
-005DD0	- Uz Versorgungsspannung_Klemme_15 error: overvoltage (voltage too high).
-005DD1	- Uz Versorgungsspannung_Klemme_15 error: short circuit of a wheel speed sensor voltage line to B+. (Current flow through the ASPxx pin of the Drehzahlfuehler_Inputamplifiers).
-005DD2	- Uz Versorgungsspannung_Klemme_15 error: voltage spike on Uz.
-005DD3	- DSC-ECU: ECU internal: measured Uz Versorgungsspannung_Klemme_15 too low (voltage divider error).
+005DCE	- Uz terminal 15 supply voltage error: slight undervoltage (voltage too low).
+005DCF	- Uz terminal 15 supply voltage error: severe undervoltage (voltage much too low).
+005DD0	- Uz terminal 15 supply voltage error: overvoltage (voltage too high).
+005DD1	- Uz terminal 15 supply voltage error: short circuit of a wheel speed sensor voltage line to B+. (Current flow through the ASPxx pin of the speed sensor input amplifiers).
+005DD2	- Uz terminal 15 supply voltage error: voltage spike on Uz.
+005DD3	- DSC-ECU: ECU internal: measured Uz terminal 15 supply voltage too low (voltage divider error).
 005DD5	- DSC-ECU: ECU internal: enable line cannot be switched on (startup test enable high).
 005DD6	- DSC-ECU: ECU internal: enable line cannot be switched off (startup test enable low).
 005DD8	- DSC-ECU: ECU internal: system startup synchronization timeout occurred.
@@ -72,9 +72,9 @@
 005DDC	- DSC-ECU: ECU internal: HET SP interface sends error message not transmitted correctly.
 005DDE	- DSC-ECU: ECU internal: watchdog monitoring reports: data error occurred.
 005DDF	- DSC-ECU: ECU internal: watchdog monitoring reports: status not correct.
-005DE0	- DSC-ECU: ECU internal: plausibility of VASP-U_Bit in relation to Uz Versorgungsspannung_Klemme_15.
+005DE0	- DSC-ECU: ECU internal: plausibility of VASP-U_Bit in relation to Uz terminal 15 supply voltage.
 005DE2	- DSC-ECU: ECU internal: DePwm status: software/hardware configurations do not match (DF11i/s).
-005DE3	- DSC-ECU: ECU internal: Status_Raddrehzahlfuehlerausgang of SP interface does not match configuration.
+005DE3	- DSC-ECU: ECU internal: wheel speed sensor output status of SP interface does not match configuration.
 005DE5	- Outlet valve (AV) front left: short circuit to ground detected.
 005DE6	- Outlet valve (AV) front left: unassignable error.
 005DE8	- Transfer case ECU: clutch deactivated via diagnosis.
@@ -172,7 +172,7 @@
 005E52	- Wheel speed sensor front right: signal interference monitoring error (Noise Monitor) - OK check required after repair.
 005E53	- Info entry: Hydraulic Fading Control: HFC active for longer than 500ms and brake disc temp. above limit 600 degrees
 005E54	- Info entry: Hydraulic Fading Control: HFC is active and brake disc temperature above limit 700 degrees
-005E55	- CAN error: message LDM_Anforderung_Radmoment_Sollwert invalid
+005E55	- CAN error: message LDM wheel torque setpoint request invalid
 005E57	- Wheel speed sensor front right: missing tooth wheel VR - OK check required after repair.
 005E58	- Wheel speed sensor front right: wheel slip monitoring wheel VR - OK check required after fault rectified.
 005E59	- Wheel speed sensor front right: drive-off detection error wheel VR (RDF signal value invalid) - OK check required after repair.
@@ -249,11 +249,11 @@
 005EC5	- Steering angle sensor: CAN message counter reports error.
 005EC8	- Steering angle sensor: signal STWA_TOP=invalid received.
 005ECB	- Steering angle sensor: signal STWA_TOP_COMP in F-CAN message LENKRADWINKEL_OBEN (ID C9h) invalid.
-005ECC	- Hill Descent Control: MASK/CCC sends Operation_HDC=invalid. (PT-CAN, Bedienung_Fahrwerk ID 398h, signal OP_HDC).
-005ECD	- Hill Descent Control: MASK/CCC sends signal=invalid. (PT-CAN, Bedienung_Sonderfunktion ID 228h, signal ID_SPFN).
-005ECE	- Hill Descent Control: SZL sends Signal_Checksumme or Signal_Alive=invalid. (Bedienung_Tempomat ID 194h, signal CHKSM_CCTR, ALIV_CCTR).
-005ECF	- Hill Descent Control: SZL sends Signal_OpPUshButtonAcc=invalid. (Bedienung_Tempomat ID 194h, signal OpPushButtonACC).
-005ED0	- Hill Descent Control: SZL sends Signal_OpGapcAcc=invalid. (Bedienung_Tempomat ID 194h, signal OpGapcAcc).
+005ECC	- Hill Descent Control: MASK/CCC sends Operation_HDC=invalid. (PT-CAN, chassis operation ID 398h, signal OP_HDC).
+005ECD	- Hill Descent Control: MASK/CCC sends signal=invalid. (PT-CAN, special function operation ID 228h, signal ID_SPFN).
+005ECE	- Hill Descent Control: SZL sends signal checksum or Signal_Alive=invalid. (cruise control operation ID 194h, signal CHKSM_CCTR, ALIV_CCTR).
+005ECF	- Hill Descent Control: SZL sends Signal_OpPUshButtonAcc=invalid. (cruise control operation ID 194h, signal OpPushButtonACC).
+005ED0	- Hill Descent Control: SZL sends Signal_OpGapcAcc=invalid. (cruise control operation ID 194h, signal OpGapcAcc).
 005ED2	- Brake disc wiper: RLS sends invalid signals in message REGENSENSOR_WISCHERGESCHWINDIGKEIT (PT-CAN, ID 0x226).
 005ED3	- Brake disc wiper: SZL sends signal OP_WISW=invalid. (F-CAN, ID 0x2a6, signal OP_WISW)
 005ED4	- Implausible DSC control : implausibility in yaw rate control (FZR controlling).
@@ -280,7 +280,7 @@
 005F15	- Brake pad wear: plausibility error. Wear state of rear axle BBV sensor does not match calculated wear value or reset request.
 005F16	- DSC-ECU: ECU internal: wheel speed from main processor and coprocessor do not match
 005F17	- DSC-ECU: ECU error: high-end timer (HET) - error occurred
-005F18	- Variant coding: EEPROM configuration FZR: trailer stability logic (Anhaenger-Schlinger-Logik_Wert) in EEPROM invalid.
+005F18	- Variant coding: EEPROM configuration FZR: trailer stability logic (trailer sway logic value) in EEPROM invalid.
 005F1A	- Info entry: performance reduction active by DSC command.
 005F1B	- Info entry: performance reduction switched off by DSC command.
 005F1C	- Info entry: active brake intervention with overheated brake discs
@@ -289,7 +289,7 @@
 005F26	- ARS-ECU: ARS alive error (message ID 0x1AC, signal ALIV_COU_ARS)
 005F2B	- PT-Can: message ANZEIGE_HDC (ID 0x32D) could not be sent (sent by DSC control unit).
 005F2C	- Variant coding: EEPROM content not valid
-005F2F	- EGS error: EGS sends Getriebe_Status=invalid OR gear lever=invalid OR Getriebe_negativelift=invalid (PT-CAN, ID 0xBA, signal RPM_GRB_NEGL, ST_GRLV_ACV, ST_GR_GRB).
+005F2F	- EGS error: EGS sends gearbox status=invalid OR gear lever=invalid OR gearbox negative lift=invalid (PT-CAN, ID 0xBA, signal RPM_GRB_NEGL, ST_GRLV_ACV, ST_GR_GRB).
 005F34	- DME error: checksum or timeout error of message TORQUE_1.
 005F35	- DME error: checksum or timeout error of message TORQUE_2.
 005F36	- DME error: checksum or timeout error of message TORQUE_3.
@@ -297,19 +297,19 @@
 005F39	- Transfer case ECU: VG - clutch position unknown.
 005F3A	- Transfer case ECU: VG - clutch is in open position - rear-wheel drive!
 005F3B	- Info entry: transfer case ECU: VG ECU reports loss of actuating accuracy. Uncomfortable control. (PT-CAN, ID 0xBC, signal ST_TXU_Err)
-005F3E	- Transfer case ECU: message ST_WEAR_DISK (ID 0x376h): Signal_Lamelle sends error code.
+005F3E	- Transfer case ECU: message ST_WEAR_DISK (ID 0x376h): clutch plate signal sends error code.
 005F41	- Info entry: transfer case ECU: emergency control of transfer case clutch active. VG takes over clutch control).
 005F44	- Clutch: clutch switch never pressed
 005F45	- Brake fluid level too low
 005F46	- Clutch: clutch switch permanently pressed
 005F48	- Instrument cluster: instrument cluster sends time or temperature=invalid (PT-CAN, ID 0x310, signal TEMP_EX,T_SEC_COU_REL).
 005F49	- Instrument cluster: instrument cluster sends mileage invalid (PT-CAN, ID 0x330, signal MILE_KM)
-005F4A	- Instrument cluster: instrument cluster sends Bremsbelagverschleiss_vorne_oder_hinten=invalid.
-005F4B	- Instrument cluster: instrument cluster sends Status_Handbremslichtschalter=invalid (PT-CAN, ID 0x1B4, signal ST_IDLI_HABR).
+005F4A	- Instrument cluster: instrument cluster sends brake pad wear front or rear=invalid.
+005F4B	- Instrument cluster: instrument cluster sends handbrake light switch status=invalid (PT-CAN, ID 0x1B4, signal ST_IDLI_HABR).
 005F4F	- Valve (USV2): valve voltage defective (drift error) - wiring connection or output stage defective ?
 005F50	- Valves general: overtemperature error.
 005F51	- Hydraulic brake assistant: EEPROM entry invalid (HPS, HVV).
-005F52	- CCC/MASK error: CCC reports Bedienung_Reifendruckkontrolle invalid
+005F52	- CCC/MASK error: CCC reports tire pressure monitoring operation invalid
 005F53	- HFC: HFC active for longer than 500ms and brake disc temp. above limit.
 005F54	- HFC: HFC is active and brake disc temp. above limit.
 005F55	- LDM: signal WMOM_BRK_DIFF_TAR invalid.
@@ -319,13 +319,13 @@
 005F5F	- Hill start assistant: EEPROM entry invalid
 005F60	- Variant coding value does not match vehicle
 005F61	- AFS: AFS reports status invalid (message ID 0x1FC, signal ST_FN_AFS))
-005F6F	- DME error: DME sends Drehmoment_aktueller_Wert=invalid (PT-CAN, ID 0xA8, signal TORQ_AVL).
+005F6F	- DME error: DME sends current torque value=invalid (PT-CAN, ID 0xA8, signal TORQ_AVL).
 005F70	- DME error: DME sends clutch switch status=invalid (PT-CAN, ID 0xA8, signal ST_SW_CLT).
-005F71	- DME error: DME sends Drehmoment_aktuelles_Minimum=invalid (PT-CAN,ID 0xA9, signal TORQ_AVL_MIN).
-005F72	- DME error: DME sends Drehmoment_aktuelles_Maximum=invalid (PT-CAN,ID 0xA9, signal TORQ_AVL_MAX)
+005F71	- DME error: DME sends current minimum torque=invalid (PT-CAN,ID 0xA9, signal TORQ_AVL_MIN).
+005F72	- DME error: DME sends current maximum torque=invalid (PT-CAN,ID 0xA9, signal TORQ_AVL_MAX)
 005F73	- DME error: DME sends torque value=invalid (PT-CAN, ID 0xA9,signal TORQ_AVL_SPAR_POS).
 005F74	- DME error: DME sends accelerator pedal angle=invalid (PT-CAN, ID 0xAA, signal ANG_ACPD).
-005F75	- DME error: DME sends Drehmoment_Fahrer_Wahl=invalid (PT-CAN, ID 0xAA, signal TORQ_DVCH)
+005F75	- DME error: DME sends driver selected torque=invalid (PT-CAN, ID 0xAA, signal TORQ_DVCH)
 005F76	- DME error: DME sends engine speed value=invalid (PT-CAN ID 0x0AA, signal RPM_ENG).
 005F77	- DME error: DME sends torque value=invalid (PT-CAN, ID 0xA8, signal ST_RCPT_ENG_DSC).
 005F78	- DME error: DME sends engine status=invalid (PT-CAN, ID 0xA8, signal ST_RCPT_ENG_DSC).
@@ -390,7 +390,7 @@
 006DD7	- Transmission: signal ST_RSTA in CAN message GETRIEBEDATEN invalid.
 006DE7	- Error: signal SitzbelegungGurtschloss invalid.
 006DE8	- AFS error: message EXCH_AFS_DSC checksum or alive counter faulty.
-006DEC	- AFS error: signal RTR_PO_AVL in message Austausch_AFS_DSC (ID: 0x118) (transmitter AFS)
+006DEC	- AFS error: signal RTR_PO_AVL in message AFS DSC exchange (ID: 0x118) (transmitter AFS)
 006DF1	- Variant coding EEPROM configuration VHC invalid
 006DF2	- Transmission error: signal ST_MOD_GRB in CAN message transmission data implausible
 006DF3	- ECU internal: VAFS (Value Added Function Server) versions incompatible
@@ -463,8 +463,8 @@
 006E60	- CAN error: ECBA message wheel torque request brake invalid (ID 0x0D5)
 006E61	- EEPROM configuration of brake air flaps invalid
 006E62	- Error in monitoring path of brake air flaps
-006E63	- Error in Sensor_Ueberwachungspfad of brake air flap left
-006E64	- Error in Sensor_Ueberwachungspfad of brake air flap right
+006E63	- Error in sensor monitoring path of brake air flap left
+006E64	- Error in sensor monitoring path of brake air flap right
 006E65	- ACSM control unit reports driver's seat occupancy mat defective. Plausibility error.
 006E66	- ACSM control unit reports driver's seat occupancy mat defective. Communication fault
 006E67	- ACSM control unit reports driver's seat occupancy mat defective. Open circuit or short circuit seat mat.
@@ -473,11 +473,11 @@
 006E6A	- ACSM control unit reports driver's seat occupancy mat defective. Line to B+
 006E6B	- Invalid in signal CLAS_WGH_SEAT_DRV. ACSM control unit reports in signal ERR_MT_SEAT_DR (message SITZBELEGUNG_GURTKONTAGKTE, 0x2FA) no seat occupancy detection errors present.
 006E6C	- ACSM control unit: invalid in signal ERR_MT_SEAT_DR (message SITZBELEGUNG_GURTKONTAGE, 0x2FA).
-006E75	- Ldm LdmAnfRadmomBremseCtrTaoSsmInvalid LDM - message Steuerung_Uebernahme SSM invalid
+006E75	- Ldm LdmAnfRadmomBremseCtrTaoSsmInvalid LDM - message control takeover SSM invalid
 006E76	- ABP LdmAnfRadmomBremseCtrRducAiclBrsyInvalid LDM - message Cntr_RDUC_AICL_BRSY_ungueltig
 006E77	- ABA LdmAnfRadmomBremseDbcParmtrEnb DbcParmtrEnb signal invalid
 006E78	- ECU internal: software reset while valve relay off or EL off switches IG off/on
-006E79	- Uz Versorgungsspannung_Klemme_15 error: voltage too low for valve relay test.
+006E79	- Uz terminal 15 supply voltage error: voltage too low for valve relay test.
 006E7B	- DSC-ECU: ECU internal: VAFS processor: ADC self-test of VAFS controller
 006E80	- DCC: brake overheating during ECBA braking
 006E81	- Line error brake pad wear sensor front axle
@@ -493,8 +493,8 @@
 006F4B	- LDM error: alive error.
 006F50	- CAN message SITZBELEGUNG_GURTKONTAKTE (ID 0x2FA) not received or incorrect message length
 006F51	- CAN message/ air spring: message HOEHENSTAND_LUFTFEDER not received or incorrect message length
-006F53	- F-CAN: message Status_Teilsollwerte_AFS_DSC_2 (ID 0x120) incorrect message length (DLC) ][transmitter: AFS].
-006F54	- F-CAN: message Status_Teilsollwerte_AFS_DSC_2 (ID 0x120) alive counter incorrect. ][transmitter: AFS].
+006F53	- F-CAN: message AFS DSC partial setpoints status 2 (ID 0x120) incorrect message length (DLC) ][transmitter: AFS].
+006F54	- F-CAN: message AFS DSC partial setpoints status 2 (ID 0x120) alive counter incorrect. ][transmitter: AFS].
 006F56	- PT-CAN: message RADMOM_PT_1 (ID (0xB4) not received [transmitter: DME]
 006F57	- PT-CAN: message RADMOM_PT_2 (ID (0xAC) not received [transmitter: DME]
 006F63	- PT-CAN: message STAT_RDC (ID 0x31C) message not received or incorrect message length (transmitter RDC)

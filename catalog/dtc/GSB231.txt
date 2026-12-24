@@ -325,5 +325,5 @@ CF3501	Interface DSC: (status braking driver, 0x173) signal invalid
 CF3603	Interface DME/DDE (status availability coasting DME, 0x30B) signal invalid
 CF3801	Interface DME/DDE (request operating mode transmission train FAS, 0xA7) signal invalid
 CF3802	Interface DME/DDE (setpoint operating mode drivetrain transmission, 0xA7) signal invalid
-CF3851	Interface DME/DDE (Status_Antrieb_Fahrzeug, 3F9h - Status_Umsetzung_MSA_Motorstop, 30Bh) signal invalid
+CF3851	Interface DME/DDE (vehicle drive status, 3F9h - MSA engine stop implementation status, 30Bh) signal invalid
 FFFFFF	unknown fault location

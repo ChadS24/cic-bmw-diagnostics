@@ -77,9 +77,9 @@ E55408	Message power management consumer control (3B3h): failure
 E55409	Message relative time (328h): failure
 E5540A	Message status stabilization DSC (173h): failure
 E5540B	Message status central locking door lock (0ECh): failure
-E56C00	AHM has forwarded invalid CAN signal: Status_Klemme
-E56C04	AHM has forwarded invalid CAN signal: Status_Kontakt_Heckklappe
-E56C05	AHM has forwarded invalid CAN signal: Status_Kontakt_Heckscheibe
-E56C06	AHM has forwarded invalid CAN signal: Alive_Geschw_Fahrzeug
-E56C08	AHM has forwarded invalid CAN signal: Geschw_Fahrzeug_Schwerpunkt
+E56C00	AHM has forwarded invalid CAN signal: terminal status
+E56C04	AHM has forwarded invalid CAN signal: tailgate contact status
+E56C05	AHM has forwarded invalid CAN signal: rear window contact status
+E56C06	AHM has forwarded invalid CAN signal: vehicle speed alive
+E56C08	AHM has forwarded invalid CAN signal: vehicle speed at center of gravity
 FFFFFF	unknown fault location

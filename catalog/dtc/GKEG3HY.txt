@@ -237,8 +237,8 @@
 44E387	Transmission input torque: torque too large after internal processing
 44E3D1	CAN read-back: minimum speed EM (FA-CAN; ST_GRB_HYB, ST_GRB_ECU)
 44E3D7	CAN read-back: minimum speed EM (A-CAN; ST_GRB_ECU, ST_GRB_ECU)
-44E3E1	Monitoring engine coolant temperature: (Temperatur_Motor_Antrieb, 0x3F9) signal invalid
-44E3F1	Driving dynamics control mon.: (Qualifier_Funktion_FDR, 0x173), (Qualifier_Funktion_ABS, 0x173), (Qualifier_Funktion_ASC, 0x173) signal invalid or qualifier reports poor signal quality
+44E3E1	Monitoring engine coolant temperature: (drive engine temperature, 0x3F9) signal invalid
+44E3F1	Driving dynamics control mon.: (FDR function qualifier, 0x173), (ABS function qualifier, 0x173), (ASC function qualifier, 0x173) signal invalid or qualifier reports poor signal quality
 44E401	Integrated electric pump (IEP): permanent failure (communication error)
 44E412	Negative engine intervention: request implausibly high after internal processing in signal processing
 44E417	Negative engine intervention: shift sequence control - implausibly high intensity or unauthorized negative engine intervention
@@ -252,7 +252,7 @@
 44E4E1	Hybrid sequence control (HAS): monitoring of max. total torque for impermissible deceleration
 44E511	CAN: (FA-CAN) CAN read-back error - emergency mode active
 44E521	CAN: (FA-CAN) CAN read-back error - negative engine intervention (status request torque transmission / setpoint torque crankshaft fast, 0xB0)
-44E541	Monitoring ignition signal: Status_Klemme, 0x12F signal invalid
+44E541	Monitoring ignition signal: terminal status, 0x12F signal invalid
 CF0403	CAN: (FA-CAN) communication error
 CF040A	CAN: (FA-CAN) module out of operation or electrical fault
 CF047F	CAN: (A-CAN) communication error
@@ -327,7 +327,7 @@ CF2801	Message group error 3 (effect on driving: none) message missing, receiver
 CF2802	Message group error 3 (effect on driving: none) message not current, receiver EGS (A-CAN), transmitter SME (A-CAN)
 CF2803	Message group error 3 (effect on driving: none) message checksum incorrect, receiver EGS (A-CAN), transmitter SME (A-CAN)
 CF2C01	Interface DME/DDE (setpoint operating mode drivetrain transmission, 0xA7) signal invalid
-CF2C21	Interface DME/DDE (engine speed): (Ist_Drehzahl_Motor_Kurbelwelle, 0xA5) invalid or poor signal quality (Qualifier_Ist_Drehzahl_Motor_Kurbelwelle, 0xA5) invalid or poor signal quality
+CF2C21	Interface DME/DDE (engine speed): (actual engine speed crankshaft, 0xA5) invalid or poor signal quality (qualifier actual engine speed crankshaft, 0xA5) invalid or poor signal quality
 CF2CA1	Interface DME/DDE (request operating mode transmission train FAS, 0xA7) signal invalid
 CF2CE1	Interface DME/DDE (accelerator pedal): (AVL_ANG_ACPD, 0xD9) signal invalid or signal qualifier signals poor quality of useful signal
 CF2D01	Interface DME/DDE: (status OBD cycle, 0x397) signal invalid
@@ -342,11 +342,11 @@ CF3141	Interface GWS: (operation transmission selector button P 1 2 / operation 
 CF3192	Interface ACSM: (status seat belt buckle switch driver, 0x297) signal invalid
 CF31C1	Interface EME/DME (engine speed): engine overspeed
 CF3501	Interface DSC: (status braking driver, 0x173) signal invalid
-CF3538	Monitoring engine signals (individual torques): (Soll_Drehmoment_Verbrennungsmotor_unbegrenzt, 0x18E) signal invalid
-CF35B8	Monitoring engine signals (transmission input): Ist_Drehzahl_E-Motor_1_P2, 0x90) signal invalid and K0 open
-CF35C8	Monitoring engine signals (transmission input): Ist_Drehzahl_E-Motor_1_P2, 0x90) signal invalid and K0 closed
-CF3818	Engine signal mon. for documentation: (Ist_Drehmoment_E-Motor_1_P2, 0x90) invalid (Ist_Drehmoment_Kurbelwelle_Minimal, 0xA6) invalid (Ist_Drehmoment_Kurbelwelle_Fahrerwunsch_FAS, 0xA7) invalid
-CF3828	Engine signal mon. (indiv. torques): Ist_Drehmoment_Motorstart, 0x8E) invalid Ist_Drehmoment_Verbrennungsmotor_P2, 0x113) invalid P2_Soll_Drehmoment_E-Motor_1_Motorsteuerung, 0x113) invalid
-CF3838	Monitoring engine signals (total torques): (Ist_Drehmoment_Kurbelwelle, 0xA5) signal invalid (Ist_Drehmoment_Kurbelwelle_DME/EGS, 0xA5) signal invalid
+CF3538	Monitoring engine signals (individual torques): (unlimited setpoint combustion engine torque, 0x18E) signal invalid
+CF35B8	Monitoring engine signals (transmission input): actual electric motor 1 P2 speed, 0x90) signal invalid and K0 open
+CF35C8	Monitoring engine signals (transmission input): actual electric motor 1 P2 speed, 0x90) signal invalid and K0 closed
+CF3818	Engine signal mon. for documentation: (actual E-motor 1 torque P2, 0x90) invalid (minimum actual crankshaft torque, 0xA6) invalid (actual crankshaft torque driver request FAS, 0xA7) invalid
+CF3828	Engine signal mon. (indiv. torques): actual engine start torque, 0x8E) invalid actual combustion engine torque P2, 0x113) invalid P2 setpoint E-motor 1 torque engine control, 0x113) invalid
+CF3838	Monitoring engine signals (total torques): (actual crankshaft torque, 0xA5) signal invalid (actual crankshaft torque DME/EGS, 0xA5) signal invalid
 CF3841	Hybrid sequence control (HAS): HAS collective error
 FFFFFF	unknown fault location

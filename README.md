@@ -28,11 +28,11 @@ that change the car at the end of the list.
 ```text
 Unit list                              Unit
   Automatic diagnosis                    ‹ Back
-  17 units · 8 faults                    D73N57B0 Dieselelektronik
+  17 units · 8 faults                    D73N57B0 Diesel electronics
   Show: all units                        3 faults · KWP 12
-  (3) D73N57B0 Dieselelektronik          4A5E  Stored
-  (1) VGSG90 Verteilergetriebe           4A5F  Present  MIL
-  (0) JBBF70 Junction Box                40E9  Stored
+  (3) D73N57B0 Diesel electronics        4A5E  Stored
+  (1) VGSG90 Transfer case               4A5F  Present  MIL
+  (0) JBBF70 Junction box                40E9  Stored
   ...                                    Read again
   Clear all faults                       Clear faults of this unit
 ```

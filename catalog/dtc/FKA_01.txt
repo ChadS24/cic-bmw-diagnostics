@@ -67,27 +67,27 @@ E75409	Message (0x236, status FASH): failure
 E7540A	Message (0x242, status air conditioning front): failure
 E7540B	Message (0x2EA, status air conditioning air distribution BF): failure
 E7540C	Message (0x2E6, status air conditioning air distribution FA): failure
-E7540D	Signal (Temperatur_Aussen in 0x2CA): received invalid
-E7540E	Signal (Steuerung_Motor_Geblase_Fond in 0x3F8): received invalid
-E7540F	Signal (Temperatur_Soll_Fussraum_FAH in 0x3F8): received invalid
-E75410	Signal (Temperatur_Soll_Fussraum_BFH in 0x3F8): received invalid
-E75411	Signal (Steuerung_Beleuchtung_Schalter in 0x202): received invalid
-E75412	Signal (Status_Antrieb_Fahrzeug in 0x3F9): received invalid
-E75413	Signal (Temperatur_Motor_Antrieb in 0x3F9): received invalid
-E75414	Signal (Status_Klemme in 0x12F): received invalid
-E75415	Signal (Ziel_LCD_Leuchtdichte in 0x393): received invalid
-E75416	Signal (Dampfung_LCD_Leuchtdichte in 0x393): received invalid
-E75417	Signal (Steuerung_Leistung_Verbraucher in 0x3B3): received invalid
+E7540D	Signal (outside temperature in 0x2CA): received invalid
+E7540E	Signal (rear blower motor control in 0x3F8): received invalid
+E7540F	Signal (setpoint footwell temperature FAH in 0x3F8): received invalid
+E75410	Signal (setpoint footwell temperature BFH in 0x3F8): received invalid
+E75411	Signal (lighting switch control in 0x202): received invalid
+E75412	Signal (vehicle drive status in 0x3F9): received invalid
+E75413	Signal (drive engine temperature in 0x3F9): received invalid
+E75414	Signal (terminal status in 0x12F): received invalid
+E75415	Signal (target LCD luminance in 0x393): received invalid
+E75416	Signal (LCD luminance dimming in 0x393): received invalid
+E75417	Signal (consumer power control in 0x3B3): received invalid
 E75418	Signal (Status_Sitzklima_BFH in 0x22E): received invalid
-E75419	Signal (Status_Sitzheizung_BFH in 0x22E): received invalid
+E75419	Signal (BFH seat heating status in 0x22E): received invalid
 E7541A	Signal (Status_Sitzklima_FAH in 0x236): received invalid
-E7541B	Signal (Status_Sitzheizung_FAH in 0x236): received invalid
-E7541C	Signal (Temperatur_Soll_FA in 0x242): received invalid
-E7541D	Signal (Temperatur_Soll_BF in 0x242): received invalid
+E7541B	Signal (FAH seat heating status in 0x236): received invalid
+E7541C	Signal (setpoint temperature FA in 0x242): received invalid
+E7541D	Signal (setpoint temperature BF in 0x242): received invalid
 E7541E	Message (0x3A0, vehicle status): failure
 E7541F	Message (0x247, status air conditioning air distribution rear): failure
-E75420	Signal (Status_Luftverteilung_Unten_FAH in 0x247): received invalid
-E75421	Signal (Status_Luftverteilung_Unten_BFH in 0x247): received invalid
+E75420	Signal (FAH lower air distribution status in 0x247): received invalid
+E75421	Signal (BFH lower air distribution status in 0x247): received invalid
 E75422	Message (0x1A1, vehicle speed): failure
-E75423	Signal (Geschwindigkeit_Fahrzeug_Schwerpunkt in 0x1A1): received invalid
+E75423	Signal (vehicle speed at center of gravity in 0x1A1): received invalid
 FFFFFF	unknown fault location

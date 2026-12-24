@@ -43,8 +43,8 @@ D50420	Bus error (Flexray) - controller error
 D50BFF	Diagnostic master - dummy network DTC
 D51414	Message error (vehicle electrical system voltage, ID: U_BN) transmitter: DME1 - Timeout
 D51415	Message error (vehicle electrical system voltage, ID: U_BN) transmitter: DME1 - Alive
-D51428	Message error (outside temperature, ID: A_TEMP) transmitter: Kombi, Kombi_Basis - Timeout
-D5142C	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, Kombi_Basis - Invalid
+D51428	Message error (outside temperature, ID: A_TEMP) transmitter: Kombi, instrument cluster base - Timeout
+D5142C	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, instrument cluster base - Invalid
 D5144E	Signal error (vehicle identification number, ID: FAHRGESTELLNUMMER) Transmitter: CAS, FEM - Invalid
 D51458	Message error (offset quadrant EPS, ID: OFFS_QUAD_EPS) transmitter: - Timeout
 D51459	Message error (offset quadrant EPS, ID: OFFS_QUAD_EPS) transmitter: - checksum
@@ -60,8 +60,8 @@ D514B9	Message error (vehicle speed, ID: V_VEH) transmitter: ICM_QL - checksum
 D514BA	Message error (vehicle speed, ID: V_VEH) transmitter: ICM_QL - Alive
 D514BE	Signal error (vehicle speed, ID: V_VEH) Transmitter: ICM_QL - Invalid
 D514BF	Signal error (vehicle speed, ID: V_VEH) Transmitter: ICM_QL - Undefined
-D514F2	Message error (mileage/range, ID: KILOMETERSTAND) transmitter: Kombi, Kombi_Basis - Timeout
-D514F6	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, Kombi_Basis - Invalid
+D514F2	Message error (mileage/range, ID: KILOMETERSTAND) transmitter: Kombi, instrument cluster base - Timeout
+D514F6	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, instrument cluster base - Invalid
 D514F8	Message error (terminals, ID: KLEMMEN) transmitter: CAS, FEM - Timeout
 D514FA	Message error (terminals, ID: KLEMMEN) transmitter: CAS, FEM - Alive
 D514FC	Signal error (terminals, ID: KLEMMEN) Transmitter: CAS, FEM - Invalid
@@ -69,9 +69,9 @@ D514FD	Signal error (terminals, ID: KLEMMEN) Transmitter: CAS, FEM - Undefined
 D5150A	Message error (configuration driving dynamics switch, ID: SU_SW_DRDY) transmitter: ICM_QL - Timeout
 D51510	Signal error (configuration driving dynamics switch, ID: SU_SW_DRDY) Transmitter: ICM_QL - Invalid
 D51511	Signal error (configuration driving dynamics switch, ID: SU_SW_DRDY) Transmitter: ICM_QL - Undefined
-D5158C	Message error (relative time, ID: RELATIVZEIT) transmitter: Kombi, Kombi_Basis - Timeout
-D51590	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, Kombi_Basis - Invalid
-D51591	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, Kombi_Basis - Undefined
+D5158C	Message error (relative time, ID: RELATIVZEIT) transmitter: Kombi, instrument cluster base - Timeout
+D51590	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, instrument cluster base - Invalid
+D51591	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, instrument cluster base - Undefined
 D51744	Message error (data drivetrain 2, ID: DT_PT_2) transmitter: DME1 - Timeout
 D51746	Message error (data drivetrain 2, ID: DT_PT_2) transmitter: DME1 - Alive
 D519AB	Signal error (data drivetrain 2, ID: DT_PT_2) Transmitter: DME1 - Invalid
@@ -84,10 +84,10 @@ D51C1F	Message error (specification electrical power, ID: SPEC_PWR_EL) transmitt
 D51C20	Message error (target steering torque driver actuator, ID: TAR_STMOM_DV_ACT) transmitter: ICM_QL - Timeout
 D51C21	Message error (target steering torque driver actuator, ID: TAR_STMOM_DV_ACT) transmitter: ICM_QL - checksum
 D51C22	Message error (target steering torque driver actuator, ID: TAR_STMOM_DV_ACT) transmitter: ICM_QL - Alive
-D52C05	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, Kombi_Basis - Undefined
+D52C05	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi, instrument cluster base - Undefined
 D52C0D	Signal error (data drivetrain 2, ID: DT_PT_2) Transmitter: DME1 - Undefined
 D52C1A	Signal error (vehicle identification number, ID: FAHRGESTELLNUMMER) Transmitter: CAS, FEM - Undefined
-D52C2A	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, Kombi_Basis - Undefined
+D52C2A	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, instrument cluster base - Undefined
 D52C3D	Signal error (target share steering torque driver, ID: TAR_QTA_STRMOM_DV) Transmitter: ICM_QL - Invalid
 D52C3E	Signal error (target share steering torque driver, ID: TAR_QTA_STRMOM_DV) Transmitter: ICM_QL - Undefined
 D52C3F	Signal error (target steering torque driver actuator, ID: TAR_STMOM_DV_ACT) Transmitter: ICM_QL - Invalid

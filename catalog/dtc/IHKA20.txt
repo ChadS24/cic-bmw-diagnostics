@@ -167,8 +167,8 @@ E7144A	K-CAN message (ST_SOLS, 0x3D3, FA): ST_SOLS_DR invalid signal
 E7144B	K-CAN message (ST_SOLS, 0x3D3, FA): ST_SOLS_PS invalid signal
 E7144C	K-CAN message (ST_VA_HVBTC, 0x389, FA): Timeout
 E7144D	K-CAN message (ST_VA_HVBTC, 0x389, FA): ST_CSOV_AIC signal invalid
-E7144E	K-CAN message (STAT_Ventil_Klima, 0x2D6, FA): Timeout
-E7144F	K-CAN message (STAT_Ventil_Klima, 0x2D6, FA): ST_AIC_CMPR_CLT invalid signal
+E7144E	K-CAN message (air conditioning valve status, 0x2D6, FA): Timeout
+E7144F	K-CAN message (air conditioning valve status, 0x2D6, FA): ST_AIC_CMPR_CLT invalid signal
 E71451	K-CAN message (DT_PT_1 , 0x3FB, FA): Timeout
 E71452	K-CAN message (CTR_ACCM, 0x38C, FA): Timeout
 E71453	K-CAN message (CTR_ACCM, 0x38C, FA): RLS_ACCM invalid signal

@@ -524,8 +524,8 @@
 00348F	0x348F map-controlled thermostat, control: Short circuit to ground
 003490	0x3490 map-controlled thermostat, control: Line break
 0034A2	0x34A2 rear, plausibility: ratio implausible
-0034A6	0x34A6 communication: Signal (Drehzahl_Getriebestrang_Turbine) in A-CAN, message (data transmission path, 0x1AF): invalid
-0034A7	0x34A7 communication: Signal (Status_Gangwahl_Getriebe) in A / FA CAN message (status transmission control, 0x39A): invalid
+0034A6	0x34A6 communication: Signal (transmission turbine speed) in A-CAN, message (data transmission path, 0x1AF): invalid
+0034A7	0x34A7 communication: Signal (transmission gear selection status) in A / FA CAN message (status transmission control, 0x39A): invalid
 0034AD	slightly damaged, transmittable torque too low, clutch: 0x34AD clutch plausibility
 0034AE	damaged, transmittable torque too low, clutch: 0x34AE clutch plausibility
 0034AF	severely damaged, transmittable torque too low, clutch: 0x34AF clutch plausibility
@@ -707,8 +707,8 @@
 003BF0	0x3BF0 PT-CAN, message (Status driver recognition, 0x2F1): checksum wrong
 003BF1	0x3BF1 PT-CAN, message (Status driver recognition, 0x2F1): missing
 003BF4	0x3BF4 PT-CAN, message (ZV and door status, 0x2FC): missing
-003C5A	0x3C5A communication: Signal (Drehzahl_Getriebestrang_Turbine) in A-CAN, message (data transmission path, 0x1AF): invalid
-003C5C	0x3C5C communication: Signal (Status_Gangwahl_Getriebe) in A / FA CAN message (status transmission control, 0x39A): invalid
+003C5A	0x3C5A communication: Signal (transmission turbine speed) in A-CAN, message (data transmission path, 0x1AF): invalid
+003C5C	0x3C5C communication: Signal (transmission gear selection status) in A / FA CAN message (status transmission control, 0x39A): invalid
 00CD81	0xCD81 CAN (signal RQ_EMMOD_HYB_ENGMG_EL Bit6): alive check
 00CD82	0xCD82 K0 clutch: component protection at risk
 00CD83	0xCD83 power saving mode: active

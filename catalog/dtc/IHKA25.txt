@@ -164,61 +164,61 @@ E7140E	Message (0x2D0, status sensor AUC): failure
 E7140F	Message (0x380, VIN): failure
 E71410	Message (0x2D6, status A/C compressor valve): failure
 E71411	Message (0x2CF, status auxiliary water pump): failure
-E71412	Signal (0x12F) received invalid: Status_Fahrzeug_Zustand
+E71412	Signal (0x12F) received invalid: vehicle state status
 E71413	Message (0x0A5, torque crankshaft): failure
 E71414	Message (0x1A1, vehicle speed): failure
 E71415	Message (0x3FB, data drivetrain 1): failure
 E71416	Message (0x1B9, heat management engine control): failure
-E71417	Signal (0x2CA) received invalid: Temperatur_Aussen
-E71418	Signal (0x202) received invalid: Steuerung_Beleuchtung_Schalter
-E71419	Signal (0x3F9) received invalid: Status_Antrieb_Fahrzeug
-E7141A	Signal (0x3F9) received invalid: Temperatur_Motor_Antrieb
-E7141B	Signal (0x12F) received invalid: Status_Klemme
-E7141C	Signal (0x3D3) received invalid: Status_Solarsensor_BF
-E7141D	Signal (0x3D3) received invalid: Status_Solarsensor_FA
-E7141E	Signal (0x22A) received invalid: Status_Sitzheizung_BF
+E71417	Signal (0x2CA) received invalid: outside temperature
+E71418	Signal (0x202) received invalid: lighting switch control
+E71419	Signal (0x3F9) received invalid: vehicle drive status
+E7141A	Signal (0x3F9) received invalid: drive engine temperature
+E7141B	Signal (0x12F) received invalid: terminal status
+E7141C	Signal (0x3D3) received invalid: passenger solar sensor status
+E7141D	Signal (0x3D3) received invalid: driver solar sensor status
+E7141E	Signal (0x22A) received invalid: passenger seat heating status
 E7141F	Message (0x328, relative time): failure
-E71420	Signal (0x2D2) received invalid: Daten_Drucksensor_Kaltekreislauf
-E71421	Signal (0x232) received invalid: Status_Sitzheizung_FA
+E71420	Signal (0x2D2) received invalid: refrigerant circuit pressure sensor data
+E71421	Signal (0x232) received invalid: driver seat heating status
 E71422	Message (0x3B5, status water valve): failure
-E71423	Signal (0x2D1) received invalid: Daten_Beschlag_Scheibe_V
+E71423	Signal (0x2D1) received invalid: front window fogging data
 E71424	Message (0x1FE, crash): failure
-E71427	Signal (0x2D3) received invalid: Daten_Schichtung_Fond_Klima
-E71429	Signal (0x2D0) received invalid: Daten_Sensor_AUC
-E7142C	Signal (0x2D6) received invalid: Status_Klima_Kompressor_Kupplung
-E7142D	Signal (0x2CF) received invalid: Status_Zusatzwasserpumpe
-E71431	Signal (0x0A5) received invalid: Ist_Drehzahl_Motor_Kurbelwelle
-E71432	Signal (0x1A1) received invalid: Geschwindigkeit_Fahrzeug_Schwerpunkt
-E71433	Signal (0x393) received invalid: Ziel_LCD_Leuchtdichte
-E71434	Signal (0x393) received invalid: Dampfung_LCD_Leuchtdichte
-E71435	Signal (0x3B3) received invalid: Steuerung_Leistung_Verbraucher
-E71436	Signal (0x3B3) received invalid: Steuerung_Standverbraucher
-E71437	Signal (0x3B3) received invalid: Steuerung_Leistung_Sonderverbraucher
-E71438	Signal (0x1B9) received invalid: Begrenzung_Drehmoment_Kurbelwelle_Klimakompressor
+E71427	Signal (0x2D3) received invalid: rear climate stratification data
+E71429	Signal (0x2D0) received invalid: AUC sensor data
+E7142C	Signal (0x2D6) received invalid: air conditioning compressor clutch status
+E7142D	Signal (0x2CF) received invalid: auxiliary water pump status
+E71431	Signal (0x0A5) received invalid: actual engine crankshaft speed
+E71432	Signal (0x1A1) received invalid: vehicle speed at center of gravity
+E71433	Signal (0x393) received invalid: target LCD luminance
+E71434	Signal (0x393) received invalid: LCD luminance damping
+E71435	Signal (0x3B3) received invalid: consumer power control
+E71436	Signal (0x3B3) received invalid: standby consumer control
+E71437	Signal (0x3B3) received invalid: special consumer power control
+E71438	Signal (0x1B9) received invalid: air conditioning compressor crankshaft torque limitation
 E71439	Message (0x3A0, vehicle status): failure
-E71442	Signal (0x330) received invalid: Wegstrecke_Kilometer
+E71442	Signal (0x330) received invalid: distance in kilometers
 E71443	Signal (0x330) received invalid: range
-E71444	Signal (0x328) received invalid: Zeit_Sekunde_Zahler_Relativ
-E71445	Signal (0x328) received invalid: Zeit_Tag_Zahler_Absolut
-E71446	Signal (0x1FE) received invalid: Steuerung_Crash_Standheizung
-E71447	Signal (0x3FB) received invalid: Luftdruck_Motor_Antrieb
-E71448	Signal (0x3FB) received invalid: Status_Schubabschaltung_Antrieb
+E71444	Signal (0x328) received invalid: relative time seconds counter
+E71445	Signal (0x328) received invalid: absolute time days counter
+E71446	Signal (0x1FE) received invalid: auxiliary heater crash control
+E71447	Signal (0x3FB) received invalid: drive engine air pressure
+E71448	Signal (0x3FB) received invalid: drive overrun fuel cutoff status
 E71449	Message (0x23A, status radio key): failure
-E7144A	Signal (0x380) received invalid: Nummer_Fahrgestell
+E7144A	Signal (0x380) received invalid: vehicle identification number
 E7144C	Message (0x226, rain sensor wiper speed): failure
-E7144D	Signal (0x226) received invalid: Intensitat_Regen
-E7144E	Signal (0x2F7) received invalid: Einheit_Temperatur
+E7144D	Signal (0x226) received invalid: rain intensity
+E7144E	Signal (0x2F7) received invalid: temperature unit
 E7144F	Message (0x3BE, power supply after-run time): failure
 E71450	Message (0x2FC, ZV and flap status): failure
-E71451	Signal (0x3BE) received invalid: Nachlaufzeit_Stromversorgung
-E71452	Signal (0x2FC) received invalid: Status_Zentralverriegelung
+E71451	Signal (0x3BE) received invalid: power supply run-on time
+E71452	Signal (0x2FC) received invalid: central locking status
 E71453	Reserve
-E71454	Signal (0x3A0) received invalid: Status_Sperre_Fehlerspeicher_FZM
+E71454	Signal (0x3A0) received invalid: FZM fault memory lock status
 E71455	Message (0x314, status driving light): failure
-E71456	Signal (0x314) received invalid: Status_Fahrlicht_Grund
+E71456	Signal (0x314) received invalid: basic driving light status
 E71457	Message (0x2A6, wiper button operation): failure
-E71458	Signal (0x2A6) received invalid: Bedienung_Wischertaster
+E71458	Signal (0x2A6) received invalid: wiper button operation
 E71459	K-CAN message (SU_SW_DRDY_2, 0x3E6, FA): Timeout
 E71460	K-CAN message (SU_SW_DRDY_2, 0x3E6, FA): AVL_MOD_SW_DRDY_INTR invalid signal
-E71461	Signal (0x2D1) received invalid: Daten_Beschlag_Scheibe_V
+E71461	Signal (0x2D1) received invalid: front window fogging data
 FFFFFF	unknown fault location

@@ -161,7 +161,7 @@ E11552	Message (display Check Control transmission, 0x1A0) checksum incorrect, r
 E11553	Message (display Check Control central functions, 0x319) missing, receiver KOMBI, transmitter BDC2015
 E11554	Message (display Check Control central functions, 0x319) not current, receiver KOMBI, transmitter BDC2015
 E11555	Message (display Check Control central functions, 0x319) checksum incorrect, receiver KOMBI, transmitter BDC2015
-E11556	Message (actual wheel speed unprotected, 0x254) missing, receiver KOMBI, transmitter DSC_Modul
+E11556	Message (actual wheel speed unprotected, 0x254) missing, receiver KOMBI, transmitter DSC module
 E11558	Message (display drive power, 0x2AE) missing, receiver KOMBI, transmitter DME1
 E11560	Message (request warning brake coordinator acoustic, 0x102) missing, receiver KOMBI, transmitter DSC
 E11561	Message (request warning brake coordinator acoustic, 0x102) not current, receiver KOMBI, transmitter DSC
@@ -250,7 +250,7 @@ E12C71	Interface DME1 (wheel torque drive 1, 0x8F): signal invalid
 E12C72	Interface MOSTSIM (operation configuration instrument cluster 4, 0x41B): signal invalid
 E12C73	Interface EntryNavEvo/NBTevo (operation individualization coordinator display driving experience, 0x370): signal invalid
 E12C74	Interface MOSTSIM (operation HUD 3, 0x321): signal invalid
-E12C75	Interface DSC_Modul (actual wheel speed unsecured, 0x254): signal invalid
+E12C75	Interface DSC module (actual wheel speed unsecured, 0x254): signal invalid
 E12C76	Interface EGS DKG (data display transmission train, 0x3FD): signal invalid
 E12C77	Interface DME1 (display power drive, 0x2AE): signal invalid
 E12C78	Interface EGS DKG (data display transmission train, 0x3FD): signal invalid

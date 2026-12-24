@@ -5,11 +5,11 @@
 005D90	- Valve relay: VR open. Errors caused by too many recognized single valve failure - defective fuse?
 005D91	- Valve relay: VR open relay does not close during startup test.
 005D92	- Valve Relay: VR control information via SP interface has no effect.
-005D93	identified middle or high-resistance short circuit of Spannungsversorgung_VR or valve to earth via Startup test: valve relay -.
+005D93	identified middle or high-resistance short circuit of VR power supply or valve to earth via Startup test: valve relay -.
 005D94	- Valve relay: VR is in the closed position. Relay does not switch off during startup test.
-005D95	- valve relay: open VR, Spannungsversorgung_VR during start-up test was too low (compared to Vz Versorgungsspannung_Klemme_15); Defective fuse!
-005D96	- Valve Relay: short circuit to Uz Versorgungsspannung_Klemme_15 detected in cyclic valve relay test.
-005D97	- Valve Relay: medium- or high-resistance short circuit of Spannungsversorgung_VR or valve to ground during cyclic valve relay test Join.
+005D95	- valve relay: open VR, VR power supply during start-up test was too low (compared to Vz terminal 15 supply voltage); Defective fuse!
+005D96	- Valve Relay: short circuit to Uz terminal 15 supply voltage detected in cyclic valve relay test.
+005D97	- Valve Relay: medium- or high-resistance short circuit of VR power supply or valve to ground during cyclic valve relay test Join.
 005D98	- inlet valve (EV) Front Left - cyclical valve and relay test.
 005D99	- inlet valve (EV) Front Left - General error.
 005D9B	faulty wiring or power amp - - inlet valve (EV) Front Left - valve voltage defective (drift error)?
@@ -42,12 +42,12 @@
 005DCB	- valve (HSV2): General error.
 005DCC	- Valve HSV2 - short to ground.
 005DCD	- Valve HSV2 - Error not assignable
-005DCE	- Uz Versorgungsspannung_Klemme_15 error: slight undervoltage (voltage too low).
-005DCF	- Uz Versorgungsspannung_Klemme_15 error: severe undervoltage (voltage too low).
-005DD0	- Uz Versorgungsspannung_Klemme_15 Error: overvoltage (voltage too high).
-005DD1	- Uz Versorgungsspannung_Klemme_15 error: short circuit of a speed sensor voltage line to B+. (Current flow ASPxx pin through the Drehzahlsensor_Inputamplifiers).
-005DD2	- Uz Versorgungsspannung_Klemme_15 error: voltage spike on Uz Versorgungsspannung_Klemme_15.
-005DD3	- DSC-ECU: Measured Uz Versorgungsspannung_Klemme_15 too low (voltage divider error).
+005DCE	- Uz terminal 15 supply voltage error: slight undervoltage (voltage too low).
+005DCF	- Uz terminal 15 supply voltage error: severe undervoltage (voltage too low).
+005DD0	- Uz terminal 15 supply voltage Error: overvoltage (voltage too high).
+005DD1	- Uz terminal 15 supply voltage error: short circuit of a speed sensor voltage line to B+. (Current flow ASPxx pin through the speed sensor input amplifiers).
+005DD2	- Uz terminal 15 supply voltage error: voltage spike on Uz terminal 15 supply voltage.
+005DD3	- DSC-ECU: Measured Uz terminal 15 supply voltage too low (voltage divider error).
 005DD4	- DSC-ECU: ECU-internal: wheel speed sensor driver chip: Error supply voltage / ground. Reset response test failed.
 005DD5	- DSC-ECU: ECU internally: Enable line may not be turned on (Startup Test Enable High).
 005DD6	- DSC-ECU: ECU-internal: Enable line can not be turned off (Startup test Enable low).
@@ -60,10 +60,10 @@
 005DDD	- DSC-ECU: ECU-internal: access translation table of the Het-SP interface is not possible.
 005DDE	- DSC-ECU: ECU-internal: watchdog monitoring reports: data error occurred.
 005DDF	- DSC-ECU: ECU-internal: watchdog monitoring reports: Status incorrect.
-005DE0	- DSC-ECU: ECU-internal: plausibility of VASP U_Bit related to Uz Versorgungsspannung_Klemme_15.
+005DE0	- DSC-ECU: ECU-internal: plausibility of VASP U_Bit related to Uz terminal 15 supply voltage.
 005DE1	- DSC-ECU: ECU Internal: Clock status of the SP interface is missing watch.
 005DE2	- DSC-ECU: ECU-internal: DePwm Status: software / hardware configurations do not match (DF11i / s).
-005DE3	- DSC-ECU: ECU-internal: Status_Raddrehzahlfuehler the SP interface does not match the configuration.
+005DE3	- DSC-ECU: ECU-internal: wheel speed sensor status the SP interface does not match the configuration.
 005DE4	- DSC-ECU: ECU-internal: Boot Block ROM checksum test failed.
 005DE5	- outlet valve (Av) Front left - short to ground.
 005DE6	- not assignable error - exhaust valve (Av) Front left
@@ -231,7 +231,7 @@
 005EB3	- steering angle sensor: LWS - id not equal last DSC LWS calibration received.
 005EB7	- variant coding: invalid variant coding of air suspension control unit.
 005EB8	- variant coding: version with manual transmission receives CAN message from transmission control unit - error.
-005EB9	- variant coding: MD Norm_Wert not allowed for selected variant.
+005EB9	- variant coding: MD norm value not allowed for selected variant.
 005EBB	- steering angle sensor: - signal failure - OK check required after fault rectified.
 005EBD	- steering angle sensor: - signal remains at constant value.
 005EBE	- steering angle sensor: - Measuring range LWS.
@@ -245,7 +245,7 @@
 005EDA	- variant coding: coding value in EEPROM not permitted.
 005EDB	- variant coding: encoding value outside value range.
 005EDC	- variant coding: encoding value not released in this project.
-005EE2	- Pressure sensor: plausibility Drucksensor_Signalleitungen- DS5: DSLine + DSLine2 = 5V.
+005EE2	- Pressure sensor: plausibility pressure sensor signal lines - DS5: DSLine + DSLine2 = 5V.
 005EE4	- Pressure sensor: Pressure sensor power supply failure.
 005EE5	- Pressure sensor: - line fault.
 005EE6	- Pressure sensor: - Line fault: Signal inverted.
@@ -274,8 +274,8 @@
 005F0D	- angular rate sensor DRS type MM 1.1 DRS it welcomes CAN message too early.
 005F0F	- angular rate sensor DRS type MM 1.1 Power supply too high.
 005F10	- angular rate sensor DRS type MM 1.1 sensor initialization.
-005F11	- coding error: EEPROM Configuration: ACB: Hill Descent Control_Wert invalid in EEPROM.
-005F12	- coding error: EEPROM Configuration: ACB: Hydraulic brake Assistent_Wert in EEPROM invalid.
+005F11	- coding error: EEPROM Configuration: ACB: Hill Descent Control value invalid in EEPROM.
+005F12	- coding error: EEPROM Configuration: ACB: Hydraulic brake assistant value in EEPROM invalid.
 005F15	- Info entry: Transfer case ECU error: VG clutch opened by diagnosis - rear-wheel drive!
 005F16	- Motronic error: Q_ASC timeout occurred.
 005F17	- ECU error: high-end timer (HET) - Failed
@@ -297,8 +297,8 @@
 005F3B	- Info entry: Transfer case ECU: VG clutch: sacrificing positioning accuracy. Uncomfortable control.
 005F3C	- Info entry: Transfer case ECU: VG-clutch does not set torque specification to satisfactory.
 005F3D	- Transfer-ECU: VG-clutch does not convert torque specification: four-wheel loss!
-005F3E	- Transfer-ECU message DXC3 (ID 0x600): Signal_Lamelle sends error code.
-005F3F	- Transfer-ECU message DXC3 (ID 0x600): Signal_Kette sends error code.
+005F3E	- Transfer-ECU message DXC3 (ID 0x600): clutch plate signal sends error code.
+005F3F	- Transfer-ECU message DXC3 (ID 0x600): chain signal sends error code.
 005F41	- Info entry: Transfer case ECU: DSC-VG-emergency active (VG will take over clutch control).
 005F42	- EGS error: Gearbox in emergency mode.
 005F43	- EGS error: Transmission output speed sends error identification.
@@ -309,9 +309,9 @@
 005F5C	(TOL) disabled trailer stabilization logic due to missing CAN message: CAN message / Combined error -: Instr3, ID 0x615.
 0060AC	- RPA error: Run Flat Indicator: coding implausible.
 0060AD	- RPA error: Run Flat Indicator: standardization data implausible.
-0060AE	- RPA error: Run Flat Indicator: FASTA_Daten implausible.
-0060AF	- RPA error: Run Flat Indicator: RPA inactive Hoehenstands_Differenz the Vorderachs_Luftfeder is too large
-0060B0	- RPA error: Run Flat Indicator: RPA inactive Hoehenstands_Differenz the Hinterachs_Luftfeder is too large
+0060AE	- RPA error: Run Flat Indicator: FASTA data implausible.
+0060AF	- RPA error: Run Flat Indicator: RPA inactive ride height difference the front axle air spring is too large
+0060B0	- RPA error: Run Flat Indicator: RPA inactive ride height difference the rear axle air spring is too large
 00D347	- CAN-Bus error: CAN initialization or BusOff Error - CAN open circuit or short circuit?
 00D354	(RCV) (DSC-ECU received) message DME1 (ID 0x316) missing - Motronic: - CAN message / DME fault.
 00D355	- CAN message / DME fault: Motronic - message DME2 (ID 0x329) missing (RCV) (DSC-ECU received).

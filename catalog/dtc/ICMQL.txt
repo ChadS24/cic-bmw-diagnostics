@@ -255,8 +255,8 @@
 D0041F	FlexRay hardware error
 D00420	FlexRay controller error
 D00BFF	SC-DM TEST_COM
-D01401	Message error (synchronization navigation graph, ID: NAV_GRAPH_SYNC) transmitter: ZGW_Navi - Timeout
-D01402	Message error (synchronization navigation graph, ID: NAV_GRAPH_SYNC) transmitter: ZGW_Navi - checksum [valid until F001-09-08-I450]
+D01401	Message error (synchronization navigation graph, ID: NAV_GRAPH_SYNC) transmitter: ZGW navigation - Timeout
+D01402	Message error (synchronization navigation graph, ID: NAV_GRAPH_SYNC) transmitter: ZGW navigation - checksum [valid until F001-09-08-I450]
 D01411	Message error (SEN_DT_HDWOBS) transmitter: FRR - Timeout
 D01428	Message error (outside temperature, ID: A_TEMP) transmitter: Kombi - Timeout
 D0142C	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi - Invalid
@@ -298,16 +298,16 @@ D014FA	Message error (terminals, ID: KLEMMEN) transmitter: CAS - Alive
 D014FC	Signal error (terminals, ID: KLEMMEN) Transmitter: CAS - Invalid
 D014FD	Signal error (terminals, ID: KLEMMEN) Transmitter: CAS - Undefined
 D01513	Message error (torque crankshaft 1, ID: TORQ_CRSH_1) transmitter: DME/DDE - Alive
-D01514	Signal error (display Check Control driving dynamics 00, ID: DISP_CC_DRDY_00) Transmitter: DSC_Modul - Invalid
+D01514	Signal error (display Check Control driving dynamics 00, ID: DISP_CC_DRDY_00) Transmitter: DSC module - Invalid
 D01515	Signal error (display Check Control driving dynamics 01, ID: DISP_CC_DRDY_01) Transmitter: ICM_V - Invalid
 D0151A	Signal error (LCD brightness control, ID: LCD_BRIG_CLCTR) Transmitter: Kombi - Invalid [valid until F001-09-09-I450]
 D01532	Message error (status radio key, ID: STAT_FUNKSCHLUESSEL) transmitter: CAS - Timeout
 D01536	Signal error (status radio key, ID: STAT_FUNKSCHLUESSEL) Transmitter: CAS - Invalid
 D01537	Signal error (status radio key, ID: STAT_FUNKSCHLUESSEL) Transmitter: CAS - Undefined
 D0153C	Signal error (display Check Control driving dynamics 02, ID: DISP_CC_DRDY_02) Transmitter: EPS - Invalid
-D0153D	Message error (display Check Control driving dynamics 00, ID: DISP_CC_DRDY_00) transmitter: DSC_Modul - Timeout
-D01546	Message error (display Check Control driving dynamics 00, ID: DISP_CC_DRDY_00) transmitter: DSC_Modul - Alive
-D01547	Message error (display Check Control driving dynamics 00, ID: DISP_CC_DRDY_00) transmitter: DSC_Modul - checksum
+D0153D	Message error (display Check Control driving dynamics 00, ID: DISP_CC_DRDY_00) transmitter: DSC module - Timeout
+D01546	Message error (display Check Control driving dynamics 00, ID: DISP_CC_DRDY_00) transmitter: DSC module - Alive
+D01547	Message error (display Check Control driving dynamics 00, ID: DISP_CC_DRDY_00) transmitter: DSC module - checksum
 D01552	Signal error (wheel torque drive 1, ID: WMOM_DRV_1) Transmitter: DME/DDE - Invalid
 D01553	Signal error (wheel torque drive 1, ID: WMOM_DRV_1) Transmitter: DME/DDE - Undefined
 D01557	Message error (wheel torque drive 1, ID: WMOM_DRV_1) transmitter: DME/DDE - Timeout
@@ -348,11 +348,11 @@ D015B1	Signal error (status control element brake assistant, ID: ST_OPEL_BRAS) T
 D015B4	Message error (status control element HDC, ID: ST_OPEL_HDC) transmitter: ZBE - Timeout
 D015B8	Signal error (status control element HDC, ID: ST_OPEL_HDC) Transmitter: ZBE - Invalid
 D015B9	Signal error (status control element HDC, ID: ST_OPEL_HDC) Transmitter: ZBE - Undefined
-D015BC	Message error (status stabilization DSC, ID: ST_STAB_DSC) transmitter: DSC_Modul - Timeout
-D015BD	Message error (status stabilization DSC, ID: ST_STAB_DSC) transmitter: DSC_Modul - checksum
-D015BE	Message error (status stabilization DSC, ID: ST_STAB_DSC) transmitter: DSC_Modul - Alive
-D015C2	Signal error (status stabilization DSC, ID: ST_STAB_DSC) Transmitter: DSC_Modul - Invalid
-D015C3	Signal error (status stabilization DSC, ID: ST_STAB_DSC) Transmitter: DSC_Modul - Undefined
+D015BC	Message error (status stabilization DSC, ID: ST_STAB_DSC) transmitter: DSC module - Timeout
+D015BD	Message error (status stabilization DSC, ID: ST_STAB_DSC) transmitter: DSC module - checksum
+D015BE	Message error (status stabilization DSC, ID: ST_STAB_DSC) transmitter: DSC module - Alive
+D015C2	Signal error (status stabilization DSC, ID: ST_STAB_DSC) Transmitter: DSC module - Invalid
+D015C3	Signal error (status stabilization DSC, ID: ST_STAB_DSC) Transmitter: DSC module - Undefined
 D015C4	Message error (status electric steering front axle, ID: ST_EST) transmitter: EPS - Timeout
 D015C5	Message error (status electric steering front axle, ID: ST_EST) transmitter: EPS - checksum
 D015C6	Message error (status electric steering front axle, ID: ST_EST) transmitter: EPS - Alive
@@ -363,9 +363,9 @@ D015CB	Message error (status rear axle steering, ID: ST_STE_BAX) transmitter: HS
 D015CC	Message error (status rear axle steering, ID: ST_STE_BAX) transmitter: HSR - Alive
 D015D0	Signal error (status rear axle steering, ID: ST_STE_BAX) Transmitter: HSR - Invalid
 D015D1	Signal error (status rear axle steering, ID: ST_STE_BAX) Transmitter: HSR - Undefined
-D015DC	Message error (status parameterization I-Brake, ID: ST_PRMSN_IBRK) transmitter: DSC_Modul - Timeout
-D015DD	Message error (status parameterization I-Brake, ID: ST_PRMSN_IBRK) transmitter: DSC_Modul - checksum [valid until F001-09-08-I450]
-D015DE	Message error (status parameterization I-Brake, ID: ST_PRMSN_IBRK) transmitter: DSC_Modul - Alive
+D015DC	Message error (status parameterization I-Brake, ID: ST_PRMSN_IBRK) transmitter: DSC module - Timeout
+D015DD	Message error (status parameterization I-Brake, ID: ST_PRMSN_IBRK) transmitter: DSC module - checksum [valid until F001-09-08-I450]
+D015DE	Message error (status parameterization I-Brake, ID: ST_PRMSN_IBRK) transmitter: DSC module - Alive
 D01628	Message error (status front axle steering, ID: ST_STE_FTAX) transmitter: ASA - Timeout
 D01629	Message error (status front axle steering, ID: ST_STE_FTAX) transmitter: ASA - checksum
 D0162A	Message error (status front axle steering, ID: ST_STE_FTAX) transmitter: ASA - Alive
@@ -377,12 +377,12 @@ D0164D	Signal error (accelerator pedal angle, ID: ANG_ACPD) Transmitter: DME/DDE
 D01652	Message error (central locking and flap status, ID: STAT_ZV_KLAPPEN) transmitter: CAS - Timeout
 D01656	Signal error (central locking and flap status, ID: STAT_ZV_KLAPPEN) Transmitter: CAS - Invalid
 D01657	Signal error (central locking and flap status, ID: STAT_ZV_KLAPPEN) Transmitter: CAS - Undefined [valid until F001-08-09-I510]
-D01660	Message error (actuation request parking brake, ID: PRQ_PBRK) transmitter: DSC_Modul - Timeout
-D01661	Message error (actuation request parking brake, ID: PRQ_PBRK) transmitter: DSC_Modul - checksum
-D01662	Message error (actuation request parking brake, ID: PRQ_PBRK) transmitter: DSC_Modul - Alive
-D01666	Signal error (actuation request parking brake, ID: PRQ_PBRK) Transmitter: DSC_Modul - Invalid
-D01667	Signal error (actuation request parking brake, ID: PRQ_PBRK) Transmitter: DSC_Modul - Qualifier
-D01669	Signal error (actuation request parking brake, ID: PRQ_PBRK) Transmitter: DSC_Modul - Undefined
+D01660	Message error (actuation request parking brake, ID: PRQ_PBRK) transmitter: DSC module - Timeout
+D01661	Message error (actuation request parking brake, ID: PRQ_PBRK) transmitter: DSC module - checksum
+D01662	Message error (actuation request parking brake, ID: PRQ_PBRK) transmitter: DSC module - Alive
+D01666	Signal error (actuation request parking brake, ID: PRQ_PBRK) Transmitter: DSC module - Invalid
+D01667	Signal error (actuation request parking brake, ID: PRQ_PBRK) Transmitter: DSC module - Qualifier
+D01669	Signal error (actuation request parking brake, ID: PRQ_PBRK) Transmitter: DSC module - Undefined
 D01677	Signal error (wheel torque drive 5, ID: WMOM_DRV_5) Transmitter: DME/DDE - Qualifier
 D016A5	Message error (display Check Control driving dynamics 02, ID: DISP_CC_DRDY_02) transmitter: EPS - Timeout
 D016B6	Message error (display Check Control driving dynamics 02, ID: DISP_CC_DRDY_02) transmitter: EPS - Alive
@@ -405,9 +405,9 @@ D01706	Message error (request torque crankshaft ARS, ID: RQ_TORQ_CRSH_ARS) trans
 D01707	Message error (request torque crankshaft ARS, ID: RQ_TORQ_CRSH_ARS) transmitter: ICM_V - checksum
 D01709	Signal error (request torque crankshaft ARS, ID: RQ_TORQ_CRSH_ARS) Transmitter: ICM_V - Invalid
 D0170A	Signal error (request torque crankshaft ARS, ID: RQ_TORQ_CRSH_ARS) Transmitter: ICM_V - Undefined
-D0171E	Message error (iDrive operation FAS, ID: OP_IDRV_FAS) transmitter: ZGW_Schalter - Timeout
-D01722	Signal error (operation I-Drive FAS, ID: OP_IDRV_FAS) Transmitter: ZGW_Schalter - Invalid
-D01723	Signal error (operation I-Drive FAS, ID: OP_IDRV_FAS) Transmitter: ZGW_Schalter - Undefined
+D0171E	Message error (iDrive operation FAS, ID: OP_IDRV_FAS) transmitter: ZGW switch - Timeout
+D01722	Signal error (operation I-Drive FAS, ID: OP_IDRV_FAS) Transmitter: ZGW switch - Invalid
+D01723	Signal error (operation I-Drive FAS, ID: OP_IDRV_FAS) Transmitter: ZGW switch - Undefined
 D01732	Message error (cruise control operation, ID: OP_CCTR) transmitter: SZL_LWS - Timeout
 D01733	Message error (cruise control operation, ID: OP_CCTR) transmitter: SZL_LWS - checksum
 D01734	Message error (cruise control operation, ID: OP_CCTR) transmitter: SZL_LWS - Alive
@@ -423,60 +423,60 @@ D0174D	Message error (wheel torque drive 3, ID: WMOM_DRV_3) transmitter: DME/DDE
 D0174E	Message error (wheel torque drive 3, ID: WMOM_DRV_3) transmitter: DME/DDE - Alive
 D01751	Message error (wheel torque drive 1, ID: WMOM_DRV_1) transmitter: DME/DDE - checksum
 D01752	Message error (wheel torque drive 1, ID: WMOM_DRV_1) transmitter: DME/DDE - Alive
-D01782	Message error (data function HDC, ID: DT_FN_HDC) transmitter: DSC_Modul - Timeout
-D01783	Message error (data function HDC, ID: DT_FN_HDC) transmitter: DSC_Modul - checksum
-D01784	Message error (data function HDC, ID: DT_FN_HDC) transmitter: DSC_Modul - Alive
-D01786	Signal error (data HDC function, ID: DT_FN_HDC) Transmitter: DSC_Modul - Invalid
-D01787	Signal error (data HDC function, ID: DT_FN_HDC) Transmitter: DSC_Modul - Undefined
+D01782	Message error (data function HDC, ID: DT_FN_HDC) transmitter: DSC module - Timeout
+D01783	Message error (data function HDC, ID: DT_FN_HDC) transmitter: DSC module - checksum
+D01784	Message error (data function HDC, ID: DT_FN_HDC) transmitter: DSC module - Alive
+D01786	Signal error (data HDC function, ID: DT_FN_HDC) Transmitter: DSC module - Invalid
+D01787	Signal error (data HDC function, ID: DT_FN_HDC) Transmitter: DSC module - Undefined
 D0178C	Message error (data rollover sensor, ID: DT_ROV_SEN) transmitter: ACSM - Timeout [valid until F001-09-08-I400]
 D0178D	Message error (data rollover sensor, ID: DT_ROV_SEN) transmitter: ACSM - checksum [valid until F001-09-08-I400]
 D0178E	Message error (data rollover sensor, ID: DT_ROV_SEN) transmitter: ACSM - Alive [valid until F001-09-08-I400]
 D01790	Signal error (data roll-over sensor, ID: DT_ROV_SEN) Transmitter: ACSM - Invalid [valid until F001-09-08-I400]
 D01791	Signal error (data roll-over sensor, ID: DT_ROV_SEN) Transmitter: ACSM - Undefined [valid until F001-09-08-I400]
-D0179F	Message error (actual number of sensor edges wheel, ID: AVL_QUAN_EES_WHL) transmitter: DSC_Modul - Timeout
-D017A0	Message error (actual number of sensor edges wheel, ID: AVL_QUAN_EES_WHL) transmitter: DSC_Modul - checksum [valid until F001-09-08-I450]
-D017A1	Message error (actual number of sensor edges wheel, ID: AVL_QUAN_EES_WHL) transmitter: DSC_Modul - Alive
-D017A3	Signal error (actual number of sensor edges wheel, ID: AVL_QUAN_EES_WHL) Transmitter: DSC_Modul - Invalid
-D017A4	Signal error (actual number of sensor edges wheel, ID: AVL_QUAN_EES_WHL) Transmitter: DSC_Modul - Undefined
-D017AB	Message error (actual brake torque wheel, ID: AVL_BRTORQ_WHL) transmitter: DSC_Modul - Timeout
-D017AC	Message error (actual brake torque wheel, ID: AVL_BRTORQ_WHL) transmitter: DSC_Modul - checksum
-D017AD	Message error (actual brake torque wheel, ID: AVL_BRTORQ_WHL) transmitter: DSC_Modul - Alive
-D017AF	Signal error (actual brake torque wheel, ID: AVL_BRTORQ_WHL) Transmitter: DSC_Modul - Invalid
-D017B0	Signal error (actual brake torque wheel, ID: AVL_BRTORQ_WHL) Transmitter: DSC_Modul - Undefined
-D017B7	Message error (actual brake torque total, ID: AVL_BRTORQ_SUM) transmitter: DSC_Modul - Timeout
-D017B8	Message error (actual brake torque total, ID: AVL_BRTORQ_SUM) transmitter: DSC_Modul - checksum
-D017B9	Message error (actual brake torque total, ID: AVL_BRTORQ_SUM) transmitter: DSC_Modul - Alive
-D017BB	Signal error (actual total brake torque, ID: AVL_BRTORQ_SUM) Transmitter: DSC_Modul - Invalid
-D017BC	Signal error (actual total brake torque, ID: AVL_BRTORQ_SUM) Transmitter: DSC_Modul - Undefined
-D017C1	Message error (actual wheel speed, ID: AVL_RPM_WHL) transmitter: DSC_Modul - Timeout
-D017C2	Message error (actual wheel speed, ID: AVL_RPM_WHL) transmitter: DSC_Modul - checksum
-D017C3	Message error (actual wheel speed, ID: AVL_RPM_WHL) transmitter: DSC_Modul - Alive
-D017C5	Signal error (actual wheel speed, ID: AVL_RPM_WHL) Transmitter: DSC_Modul - Invalid
-D017C6	Signal error (actual wheel speed, ID: AVL_RPM_WHL) Transmitter: DSC_Modul - Undefined
+D0179F	Message error (actual number of sensor edges wheel, ID: AVL_QUAN_EES_WHL) transmitter: DSC module - Timeout
+D017A0	Message error (actual number of sensor edges wheel, ID: AVL_QUAN_EES_WHL) transmitter: DSC module - checksum [valid until F001-09-08-I450]
+D017A1	Message error (actual number of sensor edges wheel, ID: AVL_QUAN_EES_WHL) transmitter: DSC module - Alive
+D017A3	Signal error (actual number of sensor edges wheel, ID: AVL_QUAN_EES_WHL) Transmitter: DSC module - Invalid
+D017A4	Signal error (actual number of sensor edges wheel, ID: AVL_QUAN_EES_WHL) Transmitter: DSC module - Undefined
+D017AB	Message error (actual brake torque wheel, ID: AVL_BRTORQ_WHL) transmitter: DSC module - Timeout
+D017AC	Message error (actual brake torque wheel, ID: AVL_BRTORQ_WHL) transmitter: DSC module - checksum
+D017AD	Message error (actual brake torque wheel, ID: AVL_BRTORQ_WHL) transmitter: DSC module - Alive
+D017AF	Signal error (actual brake torque wheel, ID: AVL_BRTORQ_WHL) Transmitter: DSC module - Invalid
+D017B0	Signal error (actual brake torque wheel, ID: AVL_BRTORQ_WHL) Transmitter: DSC module - Undefined
+D017B7	Message error (actual brake torque total, ID: AVL_BRTORQ_SUM) transmitter: DSC module - Timeout
+D017B8	Message error (actual brake torque total, ID: AVL_BRTORQ_SUM) transmitter: DSC module - checksum
+D017B9	Message error (actual brake torque total, ID: AVL_BRTORQ_SUM) transmitter: DSC module - Alive
+D017BB	Signal error (actual total brake torque, ID: AVL_BRTORQ_SUM) Transmitter: DSC module - Invalid
+D017BC	Signal error (actual total brake torque, ID: AVL_BRTORQ_SUM) Transmitter: DSC module - Undefined
+D017C1	Message error (actual wheel speed, ID: AVL_RPM_WHL) transmitter: DSC module - Timeout
+D017C2	Message error (actual wheel speed, ID: AVL_RPM_WHL) transmitter: DSC module - checksum
+D017C3	Message error (actual wheel speed, ID: AVL_RPM_WHL) transmitter: DSC module - Alive
+D017C5	Signal error (actual wheel speed, ID: AVL_RPM_WHL) Transmitter: DSC module - Invalid
+D017C6	Signal error (actual wheel speed, ID: AVL_RPM_WHL) Transmitter: DSC module - Undefined
 D017E4	Message error (lamp status, ID: LAMPENZUSTAND) transmitter: FRMFA - Timeout
 D017E8	Signal error (lamp status, ID: LAMPENZUSTAND) Transmitter: FRMFA - Invalid
 D017E9	Signal error (lamp status, ID: LAMPENZUSTAND) Transmitter: FRMFA - Undefined [valid until F001-08-09-I510]
 D017EA	Message error (LCD brightness control, ID: LCD_BRIG_CLCTR) transmitter: Kombi - Timeout [valid until F001-09-09-I450]
 D017EB	Message error (BRAS_LRR) transmitter: LRR - Timeout
 D017F0	Message error (steering angle driver diagnosis, ID: STEA_DV_DIAG) transmitter: SZL_LWS - Timeout
-D017FD	Message error (navigation GPS 1, ID: NAV_GPS1) transmitter: ZGW_Navi - Timeout
-D01801	Signal error (navigation GPS 1, ID: NAV_GPS1) Transmitter: ZGW_Navi - Invalid
-D01802	Signal error (navigation GPS 1, ID: NAV_GPS1) Transmitter: ZGW_Navi - Undefined
-D01805	Message error (navigation GPS 2, ID: NAV_GPS2) transmitter: ZGW_Navi - Timeout
-D01809	Signal error (navigation GPS 2, ID: NAV_GPS2) Transmitter: ZGW_Navi - Invalid
-D0180A	Signal error (navigation GPS 2, ID: NAV_GPS2) Transmitter: ZGW_Navi - Undefined
-D01811	Message error (navigation system information, ID: NAV_SYS_INF) transmitter: ZGW_Navi - Timeout
-D01815	Signal error (navigation system information, ID: NAV_SYS_INF) Transmitter: ZGW_Navi - Invalid
-D01816	Signal error (navigation system information, ID: NAV_SYS_INF) Transmitter: ZGW_Navi - Undefined
-D0181B	Message error (navigation graph, ID: NAV_GRAPH) transmitter: ZGW_Navi - Timeout
-D0181F	Signal error (navigation graph, ID: NAV_GRAPH) Transmitter: ZGW_Navi - Invalid
-D01820	Signal error (navigation graph, ID: NAV_GRAPH) Transmitter: ZGW_Navi - Undefined
-D01831	Message error (navigation graph lane, ID: NAV_GRAPH_LNE) transmitter: ZGW_Navi - Timeout
-D01835	Signal error (navigation graph lane, ID: NAV_GRAPH_LNE) Transmitter: ZGW_Navi - Invalid
-D01836	Signal error (navigation graph lane, ID: NAV_GRAPH_LNE) Transmitter: ZGW_Navi - Undefined
-D0183B	Message error (navigation graph speed, ID: NAV_GRAPH_V) transmitter: ZGW_Navi - Timeout
-D0183F	Signal error (navigation graph speed, ID: NAV_GRAPH_V) Transmitter: ZGW_Navi - Invalid
-D01840	Signal error (navigation graph speed, ID: NAV_GRAPH_V) Transmitter: ZGW_Navi - Undefined
+D017FD	Message error (navigation GPS 1, ID: NAV_GPS1) transmitter: ZGW navigation - Timeout
+D01801	Signal error (navigation GPS 1, ID: NAV_GPS1) Transmitter: ZGW navigation - Invalid
+D01802	Signal error (navigation GPS 1, ID: NAV_GPS1) Transmitter: ZGW navigation - Undefined
+D01805	Message error (navigation GPS 2, ID: NAV_GPS2) transmitter: ZGW navigation - Timeout
+D01809	Signal error (navigation GPS 2, ID: NAV_GPS2) Transmitter: ZGW navigation - Invalid
+D0180A	Signal error (navigation GPS 2, ID: NAV_GPS2) Transmitter: ZGW navigation - Undefined
+D01811	Message error (navigation system information, ID: NAV_SYS_INF) transmitter: ZGW navigation - Timeout
+D01815	Signal error (navigation system information, ID: NAV_SYS_INF) Transmitter: ZGW navigation - Invalid
+D01816	Signal error (navigation system information, ID: NAV_SYS_INF) Transmitter: ZGW navigation - Undefined
+D0181B	Message error (navigation graph, ID: NAV_GRAPH) transmitter: ZGW navigation - Timeout
+D0181F	Signal error (navigation graph, ID: NAV_GRAPH) Transmitter: ZGW navigation - Invalid
+D01820	Signal error (navigation graph, ID: NAV_GRAPH) Transmitter: ZGW navigation - Undefined
+D01831	Message error (navigation graph lane, ID: NAV_GRAPH_LNE) transmitter: ZGW navigation - Timeout
+D01835	Signal error (navigation graph lane, ID: NAV_GRAPH_LNE) Transmitter: ZGW navigation - Invalid
+D01836	Signal error (navigation graph lane, ID: NAV_GRAPH_LNE) Transmitter: ZGW navigation - Undefined
+D0183B	Message error (navigation graph speed, ID: NAV_GRAPH_V) transmitter: ZGW navigation - Timeout
+D0183F	Signal error (navigation graph speed, ID: NAV_GRAPH_V) Transmitter: ZGW navigation - Invalid
+D01840	Signal error (navigation graph speed, ID: NAV_GRAPH_V) Transmitter: ZGW navigation - Undefined
 D01851	Message error (PIA data request, ID: PIA_DT_INQY) transmitter: ZGW_PIA - Timeout
 D01855	Signal error (PIA data request, ID: PIA_DT_INQY) Transmitter: ZGW_PIA - Invalid
 D01856	Signal error (PIA data request, ID: PIA_DT_INQY) Transmitter: ZGW_PIA - Undefined
@@ -526,13 +526,13 @@ D01901	Message error (status steering wheel vibration, ID: ST_VIB_STW) transmitt
 D01903	Signal error (status steering wheel vibration, ID: ST_VIB_STW) Transmitter: SZL_LWS - Invalid
 D01904	Signal error (status steering wheel vibration, ID: ST_VIB_STW) Transmitter: SZL_LWS - Undefined
 D0190D	Message error (control electrochromic dimming, ID: CTR_EC_ABBLENDEN) transmitter: JBBF - Timeout [valid until F001-09-09-I450]
-D01912	Message error (synchronization navigation graph, ID: NAV_GRAPH_SYNC) transmitter: ZGW_Navi - Alive [valid until F001-09-08-I450]
-D01914	Signal error (synchronization navigation graph, ID: NAV_GRAPH_SYNC) Transmitter: ZGW_Navi - Invalid
-D01915	Signal error (synchronization navigation graph, ID: NAV_GRAPH_SYNC) Transmitter: ZGW_Navi - Undefined
+D01912	Message error (synchronization navigation graph, ID: NAV_GRAPH_SYNC) transmitter: ZGW navigation - Alive [valid until F001-09-08-I450]
+D01914	Signal error (synchronization navigation graph, ID: NAV_GRAPH_SYNC) Transmitter: ZGW navigation - Invalid
+D01915	Signal error (synchronization navigation graph, ID: NAV_GRAPH_SYNC) Transmitter: ZGW navigation - Undefined
 D01921	Signal error (BRAS_LRR) Transmitter: LRR - Invalid
-D01922	Message error (navigation graph match, ID: NAV_GRAPH_MATCH) transmitter: ZGW_Navi - Timeout
-D01926	Signal error (navigation graph match, ID: NAV_GRAPH_MATCH) Transmitter: ZGW_Navi - Invalid
-D01927	Signal error (navigation graph match, ID: NAV_GRAPH_MATCH) Transmitter: ZGW_Navi - Undefined
+D01922	Message error (navigation graph match, ID: NAV_GRAPH_MATCH) transmitter: ZGW navigation - Timeout
+D01926	Signal error (navigation graph match, ID: NAV_GRAPH_MATCH) Transmitter: ZGW navigation - Invalid
+D01927	Signal error (navigation graph match, ID: NAV_GRAPH_MATCH) Transmitter: ZGW navigation - Undefined
 D01932	Message error (time/date, ID: UHRZEIT_DATUM) transmitter: Kombi - Timeout
 D01936	Signal error (time/date, ID: UHRZEIT_DATUM) Transmitter: Kombi - Invalid
 D01937	Signal error (time/date, ID: UHRZEIT_DATUM) Transmitter: Kombi - Undefined
@@ -558,7 +558,7 @@ D0196A	Signal error (vehicle strut tower acceleration, ID: DOMACLN_VEH) Transmit
 D0196C	Message error (BRAS_FRR) transmitter: FRR - Timeout
 D0196D	Signal error (steering angle driver diagnosis, ID: STEA_DV_DIAG) Transmitter: SZL_LWS - Invalid
 D01994	Signal error (status front axle steering, ID: ST_STE_FTAX) Transmitter: ASA - Invalid
-D01995	Signal error (status parameterization I-Brake, ID: ST_PRMSN_IBRK) Transmitter: DSC_Modul - Invalid
+D01995	Signal error (status parameterization I-Brake, ID: ST_PRMSN_IBRK) Transmitter: DSC module - Invalid
 D01996	Signal error (status parking assistant, ID: ST_PMA) Transmitter: PMA - Invalid
 D019A0	Signal error (control electrochromic dimming, ID: CTR_EC_ABBLENDEN) Transmitter: JBBF - Invalid [valid until F001-09-09-I450]
 D019A9	Signal error (BRAS) Transmitter: FRR - Invalid
@@ -587,16 +587,16 @@ D01A15	Signal error (STAT_LRR)Transmitter: LRR - Invalid
 D01A16	Message error (ST_HDWOBS) transmitter: FRR - Timeout
 D01A17	Signal error (ST_HDWOBS) Transmitter: FRR - Undefined
 D01A1A	Signal error (ST_HDWOBS) Transmitter: FRR - Invalid
-D01A1B	Message error (status yaw moment distribution, ID: ST_YMR) transmitter: DSC_Modul - Timeout
-D01A1C	Message error (status yaw moment distribution, ID: ST_YMR) transmitter: DSC_Modul - checksum
-D01A1D	Message error (status yaw moment distribution, ID: ST_YMR) transmitter: DSC_Modul - Alive
-D01A1F	Signal error (status yaw moment distribution, ID: ST_YMR) Transmitter: DSC_Modul - Invalid
+D01A1B	Message error (status yaw moment distribution, ID: ST_YMR) transmitter: DSC module - Timeout
+D01A1C	Message error (status yaw moment distribution, ID: ST_YMR) transmitter: DSC module - checksum
+D01A1D	Message error (status yaw moment distribution, ID: ST_YMR) transmitter: DSC module - Alive
+D01A1F	Signal error (status yaw moment distribution, ID: ST_YMR) Transmitter: DSC module - Invalid
 D01A21	Message error (STAT_SRR_L) transmitter: SRR - Timeout
 D01A23	Signal error (STAT_SRR_L) Transmitter: SRR - Invalid
 D01A24	Message error (STAT_SRR_R) transmitter: SRR - Timeout
 D01A26	Signal error (STAT_SRR_R) Transmitter: SRR - Invalid
 D01A32	Message error (FOBJ_OBJDT) transmitter: LRR - Timeout
-D01A34	Signal error (Vorausobjekt_Objektdaten) Transmitter: - Invalid
+D01A34	Signal error (object ahead object data) Transmitter: - Invalid
 D01A77	Message error (status snow chain, ID: ST_SNC) transmitter: HSR - Alive
 D01A7D	Message error (status snow chain, ID: ST_SNC) transmitter: HSR - Timeout
 D01A7E	Message error (status snow chain, ID: ST_SNC) transmitter: HSR - checksum
@@ -614,30 +614,30 @@ D01B0A	Message error (display Check Control driving dynamics 04, ID: DISP_CC_DRD
 D01B0B	Message error (display Check Control driving dynamics 04, ID: DISP_CC_DRDY_04) transmitter: PMA - checksum [valid until F001-09-08-I450]
 D01B0C	Message error (display Check Control driving dynamics 04, ID: DISP_CC_DRDY_04) transmitter: PMA - Alive
 D01B0E	Signal error (display Check Control driving dynamics 04, ID: DISP_CC_DRDY_04) Transmitter: PMA - Invalid
-D01B0F	Message error (operation individualization driving dynamics switch, ID: OP_IDVL_SW_DRDY) transmitter: ZGW_Schalter - Timeout
-D01B11	Signal error (operation individualization switch driving dynamics, ID: OP_IDVL_SW_DRDY) Transmitter: ZGW_Schalter - Invalid
-D01B12	Message error (operation snow chain switch, ID: OP_SW_SNC) transmitter: ZGW_Schalter - Timeout
-D01B14	Signal error (operation snow chain switch, ID: OP_SW_SNC) Transmitter: ZGW_Schalter - Invalid
-D01B3A	Message error (qualifier service ECBA, ID: QU_SER_ECBA) transmitter: DSC_Modul - Timeout
-D01B3B	Message error (qualifier service ECBA, ID: QU_SER_ECBA) transmitter: DSC_Modul - checksum
-D01B3C	Message error (qualifier service ECBA, ID: QU_SER_ECBA) transmitter: DSC_Modul - Alive
-D01B3E	Signal error (qualifier service ECBA, ID: QU_SER_ECBA) Transmitter: DSC_Modul - Invalid
+D01B0F	Message error (operation individualization driving dynamics switch, ID: OP_IDVL_SW_DRDY) transmitter: ZGW switch - Timeout
+D01B11	Signal error (operation individualization switch driving dynamics, ID: OP_IDVL_SW_DRDY) Transmitter: ZGW switch - Invalid
+D01B12	Message error (operation snow chain switch, ID: OP_SW_SNC) transmitter: ZGW switch - Timeout
+D01B14	Signal error (operation snow chain switch, ID: OP_SW_SNC) Transmitter: ZGW switch - Invalid
+D01B3A	Message error (qualifier service ECBA, ID: QU_SER_ECBA) transmitter: DSC module - Timeout
+D01B3B	Message error (qualifier service ECBA, ID: QU_SER_ECBA) transmitter: DSC module - checksum
+D01B3C	Message error (qualifier service ECBA, ID: QU_SER_ECBA) transmitter: DSC module - Alive
+D01B3E	Signal error (qualifier service ECBA, ID: QU_SER_ECBA) Transmitter: DSC module - Invalid
 D01B3F	Message error (wheel torque drive 5, ID: WMOM_DRV_5) transmitter: DME/DDE - Timeout
 D01B40	Message error (wheel torque drive 5, ID: WMOM_DRV_5) transmitter: DME/DDE - checksum
 D01B41	Message error (wheel torque drive 5, ID: WMOM_DRV_5) transmitter: DME/DDE - Alive
-D01B4C	Message error (target brake torque total coordinated, ID: BRTORQ_SUM_COOTD) transmitter: DSC_Modul - Timeout
-D01B4D	Message error (target brake torque total coordinated, ID: BRTORQ_SUM_COOTD) transmitter: DSC_Modul - checksum
-D01B4E	Message error (target brake torque total coordinated, ID: BRTORQ_SUM_COOTD) transmitter: DSC_Modul - Alive
-D01B50	Signal error (target total brake torque coordinated, ID: BRTORQ_SUM_COOTD) Transmitter: DSC_Modul - Invalid
-D01B51	Signal error (target total brake torque coordinated, ID: BRTORQ_SUM_COOTD) Transmitter: DSC_Modul - Undefined
-D01B52	Message error (status vehicle standstill, ID: ST_VHSS) transmitter: DSC_Modul - Timeout [valid until F001-09-08-I400]
-D01B53	Message error (status vehicle standstill, ID: ST_VHSS) transmitter: DSC_Modul - checksum [valid until F001-09-08-I400]
-D01B54	Message error (status vehicle standstill, ID: ST_VHSS) transmitter: DSC_Modul - Alive [valid until F001-09-08-I400]
-D01B56	Signal error (status vehicle standstill, ID: ST_VHSS) Transmitter: DSC_Modul - Invalid [valid until F001-09-08-I400]
-D01B63	Message error (status tires RPA, ID: ST_TYR_RPA) transmitter: DSC_Modul - Timeout
-D01B64	Message error (status tires RPA, ID: ST_TYR_RPA) transmitter: DSC_Modul - checksum
-D01B65	Message error (status tires RPA, ID: ST_TYR_RPA) transmitter: DSC_Modul - Alive
-D01B67	Signal error (status tires RPA, ID: ST_TYR_RPA) Transmitter: DSC_Modul - Invalid
+D01B4C	Message error (target brake torque total coordinated, ID: BRTORQ_SUM_COOTD) transmitter: DSC module - Timeout
+D01B4D	Message error (target brake torque total coordinated, ID: BRTORQ_SUM_COOTD) transmitter: DSC module - checksum
+D01B4E	Message error (target brake torque total coordinated, ID: BRTORQ_SUM_COOTD) transmitter: DSC module - Alive
+D01B50	Signal error (target total brake torque coordinated, ID: BRTORQ_SUM_COOTD) Transmitter: DSC module - Invalid
+D01B51	Signal error (target total brake torque coordinated, ID: BRTORQ_SUM_COOTD) Transmitter: DSC module - Undefined
+D01B52	Message error (status vehicle standstill, ID: ST_VHSS) transmitter: DSC module - Timeout [valid until F001-09-08-I400]
+D01B53	Message error (status vehicle standstill, ID: ST_VHSS) transmitter: DSC module - checksum [valid until F001-09-08-I400]
+D01B54	Message error (status vehicle standstill, ID: ST_VHSS) transmitter: DSC module - Alive [valid until F001-09-08-I400]
+D01B56	Signal error (status vehicle standstill, ID: ST_VHSS) Transmitter: DSC module - Invalid [valid until F001-09-08-I400]
+D01B63	Message error (status tires RPA, ID: ST_TYR_RPA) transmitter: DSC module - Timeout
+D01B64	Message error (status tires RPA, ID: ST_TYR_RPA) transmitter: DSC module - checksum
+D01B65	Message error (status tires RPA, ID: ST_TYR_RPA) transmitter: DSC module - Alive
+D01B67	Signal error (status tires RPA, ID: ST_TYR_RPA) Transmitter: DSC module - Invalid
 D01B7C	Message error (status vehicle level control, ID: ST_LCS_VEH) transmitter: EHC - Timeout
 D01B7D	Message error (status vehicle level control, ID: ST_LCS_VEH) transmitter: EHC - checksum [valid until F001-08-09-I500]
 D01B7E	Message error (status vehicle level control, ID: ST_LCS_VEH) transmitter: EHC - Alive [valid until F001-08-09-I510]
@@ -657,14 +657,14 @@ D01C1F	Message error (specification electrical power, ID: SPEC_PWR_EL) transmitt
 D01C37	Signal error (PCSH_RCOG) Transmitter: FRR - Invalid
 D01C5C	Signal error (specification electrical power, ID: SPEC_PWR_EL) Transmitter: DME/DDE - Invalid
 D01C5D	Signal error (specification electrical power, ID: SPEC_PWR_EL) Transmitter: DME/DDE - Undefined
-D02C00	Signal error (display Check Control driving dynamics 00, ID: DISP_CC_DRDY_00) Transmitter: DSC_Modul - Undefined
+D02C00	Signal error (display Check Control driving dynamics 00, ID: DISP_CC_DRDY_00) Transmitter: DSC module - Undefined
 D02C01	Signal error (display Check Control driving dynamics 01, ID: DISP_CC_DRDY_01) Transmitter: ICM_V - Undefined
 D02C02	Signal error (display Check Control driving dynamics 02, ID: DISP_CC_DRDY_02) Transmitter: EPS - Undefined
 D02C03	Signal error (display Check Control driving dynamics 03, ID: DISP_CC_DRDY_03) Transmitter: ICM_V - Undefined
 D02C04	Signal error (display Check Control driving dynamics 04, ID: DISP_CC_DRDY_04) Transmitter: PMA - Undefined
 D02C05	Signal error (outside temperature, ID: A_TEMP) Transmitter: Kombi - Undefined
-D02C06	Signal error (operation individualization switch driving dynamics, ID: OP_IDVL_SW_DRDY) Transmitter: ZGW_Schalter - Undefined
-D02C07	Signal error (operation snow chain switch, ID: OP_SW_SNC) Transmitter: ZGW_Schalter - Undefined
+D02C06	Signal error (operation individualization switch driving dynamics, ID: OP_IDVL_SW_DRDY) Transmitter: ZGW switch - Undefined
+D02C07	Signal error (operation snow chain switch, ID: OP_SW_SNC) Transmitter: ZGW switch - Undefined
 D02C08	Signal error (cruise control operation, ID: OP_CCTR) Transmitter: SZL_LWS - Undefined
 D02C09	Signal error (wiper button operation, ID: BEDIENUNG_WISCHER) Transmitter: SZL_LWS - Undefined [valid until F001-08-09-I510]
 D02C0A	Signal error (flashing, ID: BLINKEN) Transmitter: FRMFA - Undefined
@@ -690,33 +690,33 @@ D02C34	Signal error (OBJDT_HDWOBS) Transmitter: FRR - Undefined
 D02C35	Signal error (OBJEKTDATEN_SRR_L) Transmitter: SRR - Undefined [valid until F001-08-09-I510]
 D02C36	Signal error (OBJEKTDATEN_SRR_R) Transmitter: SRR - Undefined
 D02C38	Signal error (PCSH_RCOG) Transmitter: FRR - Undefined
-D02C39	Signal error (qualifier service ECBA, ID: QU_SER_ECBA) Transmitter: DSC_Modul - Undefined
+D02C39	Signal error (qualifier service ECBA, ID: QU_SER_ECBA) Transmitter: DSC module - Undefined
 D02C3A	Signal error (wheel torque drive 2, ID: WMOM_DRV_2) Transmitter: DME/DDE - Undefined
 D02C3B	Signal error (wheel torque drive 3, ID: WMOM_DRV_3) Transmitter: DME/DDE - Undefined
 D02C41	Signal error (target wheel steering angle front axle parking assistant, ID: TAR_WSTA_FTAX_PMA) Transmitter: PMA - Invalid
 D02C42	Signal error (target wheel steering angle front axle parking assistant, ID: TAR_WSTA_FTAX_PMA) Transmitter: PMA - Undefined
 D02C43	Signal error (target steering wheel vibration lane departure warning, ID: TAR_VIB_STW_WARN_LNDP) Transmitter: KAFAS/TLC - Undefined
-D02C47	Signal error (status vehicle standstill, ID: ST_VHSS) Transmitter: DSC_Modul - Undefined [valid until F001-09-08-I400]
+D02C47	Signal error (status vehicle standstill, ID: ST_VHSS) Transmitter: DSC module - Undefined [valid until F001-09-08-I400]
 D02C48	Signal error (STAT_LRR) Transmitter: LRR - Undefined [valid until F001-08-09-I510]
-D02C4B	Signal error (status yaw moment distribution, ID: ST_YMR) Transmitter: DSC_Modul - Undefined
+D02C4B	Signal error (status yaw moment distribution, ID: ST_YMR) Transmitter: DSC module - Undefined
 D02C4E	Signal error (status front axle steering, ID: ST_STE_FTAX) Transmitter: ASA - Undefined
 D02C50	Signal error (STAT_SRR_L) Transmitter: SRR - Undefined [valid until F001-08-09-I510]
 D02C51	Signal error (STAT_SRR_R) Transmitter: SRR - Undefined [valid until F001-08-09-I510]
-D02C52	Signal error (status parameterization I-Brake, ID: ST_PRMSN_IBRK) Transmitter: DSC_Modul - Undefined
+D02C52	Signal error (status parameterization I-Brake, ID: ST_PRMSN_IBRK) Transmitter: DSC module - Undefined
 D02C53	Signal error (status parking assistant, ID: ST_PMA) Transmitter: PMA - Undefined
 D02C54	Signal error (status tires RDC, ID: ST_TYR_RDC) Transmitter: RDC - Undefined
-D02C55	Signal error (status tires RPA, ID: ST_TYR_RPA) Transmitter: DSC_Modul - Undefined
+D02C55	Signal error (status tires RPA, ID: ST_TYR_RPA) Transmitter: DSC module - Undefined
 D02C56	Signal error (status snow chain, ID: ST_SNC) Transmitter: HSR - Undefined
 D02C59	Signal error (control electrochromic dimming, ID: CTR_EC_ABBLENDEN) Transmitter: JBBF - Undefined [valid until F001-09-09-I450]
-D02C5E	Signal error (Vorausobjekt_Objektdaten) Transmitter: LRR - Undefined
+D02C5E	Signal error (object ahead object data) Transmitter: LRR - Undefined
 D02C60	Signal error (status display driving dynamics, ID: ST_DISP_DRDY) Transmitter: Kombi - Qualifier
 D02C75	Signal error (SEN_DT_HDWOBS) Transmitter: FRR - Invalid
 D02C76	Signal error (SEN_DT_HDWOBS) Transmitter: FRR - Undefined
 D02D01	Signal error (accelerator pedal angle, ID: ANG_ACPD) Transmitter: DME/DDE - Qualifier
-D02D02	Signal error (actual total brake torque, ID: AVL_BRTORQ_SUM) Transmitter: DSC_Modul - Qualifier
-D02D03	Signal error (actual brake torque wheel, ID: AVL_BRTORQ_WHL) Transmitter: DSC_Modul - Qualifier
-D02D04	Signal error (actual number of sensor edges wheel, ID: AVL_QUAN_EES_WHL) Transmitter: DSC_Modul - Qualifier
-D02D05	Signal error (actual wheel speed, ID: AVL_RPM_WHL) Transmitter: DSC_Modul - Qualifier
+D02D02	Signal error (actual total brake torque, ID: AVL_BRTORQ_SUM) Transmitter: DSC module - Qualifier
+D02D03	Signal error (actual brake torque wheel, ID: AVL_BRTORQ_WHL) Transmitter: DSC module - Qualifier
+D02D04	Signal error (actual number of sensor edges wheel, ID: AVL_QUAN_EES_WHL) Transmitter: DSC module - Qualifier
+D02D05	Signal error (actual wheel speed, ID: AVL_RPM_WHL) Transmitter: DSC module - Qualifier
 D02D06	Signal error (actual steering angle driver, ID: AVL_STEA_DV) Transmitter: SZL_LWS - Qualifier
 D02D07	Signal error (actual steering torque driver actuator, ID: AVL_STMOM_DV_ACT) Transmitter: EPS - Qualifier
 D02D18	Signal error (data roll-over sensor, ID: DT_ROV_SEN) Transmitter: ACSM - Qualifier [valid until F001-09-08-I400]

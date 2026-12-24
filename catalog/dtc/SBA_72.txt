@@ -84,8 +84,8 @@
 00CB9D	OBD_Code: U180A, PT-CAN: (EHB3-ID_19Eh) Status DSC Timeout
 00CB9E	OBD_Code: U180A, PT-CAN: (EHB3-ID_19Eh) Status DSC Alive
 00CB9F	OBD_Code: U180A, PT-CAN: (EHB3-ID_19Eh) DSC status checksum
-00CBA0	PT-CAN: (Kombi-ID_310h) outside temperature/relative time timeout
-00CBA1	PT-CAN: (Kombi-ID_330h) mileage/range timeout
+00CBA0	PT-CAN: (instrument cluster ID 310h) outside temperature/relative time timeout
+00CBA1	PT-CAN: (instrument cluster ID 330h) mileage/range timeout
 00CBA2	PT-CAN: (CAS-ID_130h) terminal status timeout
 00CBA3	PT-CAN: (CAS-ID_130h) terminal status alive
 00CBA4	PT-CAN: (CAS-ID_130h) terminal status checksum

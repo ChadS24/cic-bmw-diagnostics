@@ -57,20 +57,20 @@ E7D402	Message (0x3B3, power management consumer control): failure
 E7D403	Message (0x246, status air conditioning front control panel): failure
 E7D404	Message (0x23E, status air conditioning rear): failure
 E7D405	Message (0x242, status air conditioning front): failure
-E7D406	Signal (Status_Klemme in 0x12F): received invalid
-E7D407	Signal (Steuerung_Leistung_Verbraucher in 0x3B3): received invalid
+E7D406	Signal (terminal status in 0x12F): received invalid
+E7D407	Signal (consumer power control in 0x3B3): received invalid
 E7D408	Message (0x330, mileage/range): failure
-E7D409	Signal (Temperatur_Motor_Antrieb in 0x3F9): received invalid
+E7D409	Signal (drive engine temperature in 0x3F9): received invalid
 E7D40A	Message (0x3F9, data drivetrain 2): failure
-E7D40B	Signal (Temperatur_Aussen in 0x2CA): received invalid
+E7D40B	Signal (outside temperature in 0x2CA): received invalid
 E7D40C	Message (0x2CA, outside temperature): failure
-E7D40D	Signal (Steuerung_Kalteabsperrventil_Front in message 0x246): received invalid
-E7D40E	Signal (Steuerung_Kalteabsperrventil_Fond in message 0x246): received invalid
+E7D40D	Signal (front refrigerant shut-off valve control in message 0x246): received invalid
+E7D40E	Signal (rear refrigerant shut-off valve control in message 0x246): received invalid
 E7D40F	Message (0x393, LCD brightness control): failure
-E7D410	Signal (Ziel_LCD_Leuchtdichte in 0x393): received invalid
-E7D411	Signal (Dampfung_LCD_Leuchtdichte in 0x393): received invalid
+E7D410	Signal (target LCD luminance in 0x393): received invalid
+E7D411	Signal (LCD luminance dimming in 0x393): received invalid
 E7D412	Message (0x3A0, vehicle status): failure
-E7D413	Signal (Status_Antrieb_Fahrzeug in 0x3F9): received invalid
+E7D413	Signal (vehicle drive status in 0x3F9): received invalid
 E7D414	Message (0x1A1, vehicle speed): failure
-E7D415	Signal (Geschwindigkeit_Fahrzeug_Schwerpunkt in 0x1A1): received invalid
+E7D415	Signal (vehicle speed at center of gravity in 0x1A1): received invalid
 FFFFFF	unknown fault location

@@ -123,25 +123,25 @@ E21502	Message (37Ah, status qualifier Rear-View): alive counter error
 E21600	Message (378h, status park assistant): checksum error
 E21601	Message (379h, status qualifier Top-View): checksum error
 E21602	Message (37Ah, status qualifier Rear-View): checksum error
-E21700	Signal (1A1h) received invalid: Fahrzustand_Fahrzeug
-E21701	Signal (3AEh) received invalid: Anfrage_Aktivierung_Funktion_Parken
-E21702	Signal (330h) received invalid: Wegstrecke_Kilometer
-E21703	Signal (2BBh) received invalid: Wegstrecke_Fahrzeug
-E21704	Signal (30Ah) received invalid: Bedienung_Taster_Parken
-E21705	Signal (378h) received invalid: Qualifier_Funktion_Parkassistent
-E21706	Signal (37Ah) received invalid: Qualifier_Funktion_Rear-View
-E21707	Signal (379h) received invalid: Qualifier_Funktion_Top-View
-E21708	Signal (3B0h) received invalid: Status_Gang_Ruckwarts
-E21709	Signal (3F9h) received invalid: Status_Gangwahl_Antrieb
-E2170A	Signal (12Fh) received invalid: Status_Klemme
-E2170B	Signal (2E4h) received invalid: Status_Anhanger
-E2170C	Signal (2CAh) received invalid: Temperatur_Aussen
-E2170D	Signal (1A1h) received invalid: Geschwindigkeit_Fahrzeug_Schwerpunkt
-E2170F	Signal (3A0h) received invalid: Status_Sperre_Fehlerspeicher_FZM
-E21710	Signal (378h) received invalid: Alive_Status_Parkassistent
+E21700	Signal (1A1h) received invalid: vehicle driving condition
+E21701	Signal (3AEh) received invalid: parking function activation request
+E21702	Signal (330h) received invalid: distance kilometers
+E21703	Signal (2BBh) received invalid: vehicle distance
+E21704	Signal (30Ah) received invalid: park button operation
+E21705	Signal (378h) received invalid: qualifier park assistant function
+E21706	Signal (37Ah) received invalid: Rear View function qualifier
+E21707	Signal (379h) received invalid: Top View function qualifier
+E21708	Signal (3B0h) received invalid: reverse gear status
+E21709	Signal (3F9h) received invalid: drive gear selection status
+E2170A	Signal (12Fh) received invalid: terminal status
+E2170B	Signal (2E4h) received invalid: trailer status
+E2170C	Signal (2CAh) received invalid: outside temperature
+E2170D	Signal (1A1h) received invalid: vehicle speed at center of gravity
+E2170F	Signal (3A0h) received invalid: FZM fault memory lock status
+E21710	Signal (378h) received invalid: parking assistant status alive
 E21711	Signal (379h) received invalid: Alive_Status_Top-View
 E21712	Signal (37Ah) received invalid: Alive_Status_Rear-View
-E21716	Signal (3AEh) received invalid: Anzeige_Menu
-E21717	Signal (38Ah) received invalid: Status_MMI-Funktion_PDC
+E21716	Signal (3AEh) received invalid: display menu
+E21717	Signal (38Ah) received invalid: PDC MMI function status
 E21718	Signal (2E4h) received invalid: Status_Position_AHV
 FFFFFF	unknown fault location

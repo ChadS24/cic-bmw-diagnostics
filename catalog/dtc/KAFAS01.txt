@@ -26,32 +26,32 @@
 800AB6	Energy saving mode active
 E0440A	FA-CAN BUS OFF
 E04BFF	DM_TEST_COM
-E06C00	Signal(173h) received as invalid: Status_Bremsung_Fahrer
-E06C01	Signal(19Fh) received as invalid: Giergeschwindigkeit_Fahrzeug
-E06C02	Signal(1A1h) received as invalid: Geschwindigkeit_Fahrzeug_Schwerpunkt
-E06C03	Signal(1EEh) received as invalid: Bedienung_Lenkstocktaster
-E06C04	Signal(2A6h) received as invalid: Bedienung_Wischertaster, Bedienung_Wischerpotentiometer
-E06C05	Signal(2CAh) received as invalid: Temperatur_Aussen
-E06C06	Signal(278h) received as invalid: Index_Segment_Nav-Graph, Index_Vater-Segment_Nav-Graph, Begrenzung_Geschwindigkeit_Nav-Graph
-E06C07	Signal(301h) received as invalid: Ist_Lenkwinkel_Fahrer
-E06C08	Signal(330h) received as invalid: Wegstrecke_Kilometer
-E06C09	Signal(348h) received as invalid: Status_Ubereinstimmung_Position_Relativ, Status_Ubereinstimmung_Index_Segment, Status_Ubereinstimmung_Qualitat
-E06C0A	Signal(34Ch) received as invalid: Status_Qualitat_Position
-E06C0B	Signal(34Eh) received as invalid: Status_Version_Protokoll_Navigation, Status_Version_Karte_Navigation, Status_Landercodierung_Navigation
-E06C0C	Signal(EFh) received as invalid: Ist_Bremsmoment_Summe
-E06C0D	Signal(2E4h) received as invalid: Status_Anhanger
-E06C0E	Signal(2F8h) received as invalid: Anzeige_Stunde, Anzeige_Minute, Anzeige_Datum_Tag, Anzeige_Datum_Wochentag, Anzeige_Datum_Jahr, Status_Anzeige_Uhrzeit_Datum
-E06C0F	Signal(36Ah) received as invalid Anzeige_Fernlicht_Assistent
-E06C11	Signal(3CCh) received invalid: Index_Segment_Nav-Graph_Geschwindigkeit, Verkehrszeichen_Geschwindigkeit_Variabel, Begrenzung_Geschwindigkeit_Bedingt, Bedingung_Begrenzung_Geschwindigkeit, Gultigkeit_Zeit_Start, Gultigkeit_Zeit_Ende
-E06C12	Signal(27Ah) received as invalid: Status_Anzahl_Pakete, Zahler_Nav-Graph_Sync, Index_Segment_Loschen_Nav-Graph, Steuerung_Loschen_Nav-Graph
-E06C13	Signal(3F7h) received as invalid: Index_Segment_Nav-Graph_Fahrspur, Anzahl_Fahrspuren_Erweitert, Information_Erweitert_Fahrspuren_1, Information_Erweitert_Fahrspuren_2
+E06C00	Signal(173h) received as invalid: driver braking status
+E06C01	Signal(19Fh) received as invalid: vehicle yaw rate
+E06C02	Signal(1A1h) received as invalid: vehicle speed at center of gravity
+E06C03	Signal(1EEh) received as invalid: steering column switch operation
+E06C04	Signal(2A6h) received as invalid: wiper button operation, wiper potentiometer operation
+E06C05	Signal(2CAh) received as invalid: outside temperature
+E06C06	Signal(278h) received as invalid: nav graph segment index, nav graph parent segment index, nav graph speed limit
+E06C07	Signal(301h) received as invalid: actual driver steering angle
+E06C08	Signal(330h) received as invalid: distance kilometers
+E06C09	Signal(348h) received as invalid: relative position match status, segment index match status, quality match status
+E06C0A	Signal(34Ch) received as invalid: position quality status
+E06C0B	Signal(34Eh) received as invalid: navigation protocol version status, navigation map version status, navigation country coding status
+E06C0C	Signal(EFh) received as invalid: actual brake torque sum
+E06C0D	Signal(2E4h) received as invalid: trailer status
+E06C0E	Signal(2F8h) received as invalid: display hour, display minute, display date day, display date weekday, display date year, time/date display status
+E06C0F	Signal(36Ah) received as invalid high beam assistant display
+E06C11	Signal(3CCh) received invalid: nav graph speed segment index, variable speed traffic sign, conditional speed limit, speed limit condition, validity time start, validity time end
+E06C12	Signal(27Ah) received as invalid: number of packets status, nav graph sync counter, nav graph delete segment index, nav graph delete control
+E06C13	Signal(3F7h) received as invalid: nav graph lane segment index, extended number of lanes, extended lane information 1, extended lane information 2
 E06C14	Signal(1F6h) received as invalid: status turn signal
 E06C15	Signal(380h) received as invalid: vehicle identification number
-E06C16	Signal (252h):received invalid: Position_Wischerblatt
-E06C17	Signal(2C5h) received as invalid: Ist_Geschwindigkeit_Tacho
-E06C18	Signal(328h) received as invalid: Zeit_Sekunde_Zahler_Relativ
-E06C19	Signal(3A0h) received as invalid: Status_Energie_FZM, Status_Sperre_Fehlerspeicher_FZM
-E06C1A	Signal (343h) Status_Taster_Warnung_Fahrspurverlassen Steuerung_Funktionsbeleuchtung_TLC
+E06C16	Signal (252h):received invalid: wiper blade position
+E06C17	Signal(2C5h) received as invalid: actual speedometer speed
+E06C18	Signal(328h) received as invalid: relative time seconds counter
+E06C19	Signal(3A0h) received as invalid: FZM energy status, FZM fault memory lock status
+E06C1A	Signal (343h) lane departure warning button status TLC function illumination control
 E06C1B	Signal(347h) received as invalid: status coordination steering wheel vibration
 E06C2A	Signal (2F7h) received invalid: units
 E07C00	Message(19Fh, vehicle yaw rate):failure

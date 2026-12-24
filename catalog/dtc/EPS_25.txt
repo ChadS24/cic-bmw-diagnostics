@@ -46,7 +46,7 @@ D50420	Bus error (Flexray) - controller error
 D50BFF	Diagnostic master - dummy network DTC
 D51414	Message error (vehicle electrical system voltage, ID: U_BN) transmitter: DME1 - Timeout
 D51415	Message error (vehicle electrical system voltage, ID: U_BN) transmitter: DME1 - Alive
-D51428	Message error (outside temperature, ID: A_TEMP) transmitter: Kombi, Kombi_Basis - Timeout
+D51428	Message error (outside temperature, ID: A_TEMP) transmitter: Kombi, instrument cluster base - Timeout
 D5144E	Signal error (vehicle identification number, ID: FAHRGESTELLNUMMER) Transmitter: CAS, FEM - Invalid
 D51458	Message error (offset quadrant EPS, ID: OFFS_QUAD_EPS) transmitter: - Timeout
 D51459	Message error (offset quadrant EPS, ID: OFFS_QUAD_EPS) transmitter: - checksum
@@ -71,8 +71,8 @@ D514E8	Message error (actual steering angle front axle, ID: AVL_STEA_FTAX) trans
 D514EA	Message error (actual steering angle front axle, ID: AVL_STEA_FTAX) transmitter: ICM_QL - Alive
 D514EE	Signal error (actual steering angle front axle, ID: AVL_STEA_FTAX) Transmitter: ICM_QL - Invalid
 D514EF	Signal error (actual steering angle front axle, ID: AVL_STEA_FTAX) Transmitter: ICM_QL - Undefined
-D514F2	Message error (mileage/range, ID: KILOMETERSTAND) transmitter: Kombi, Kombi_Basis - Timeout
-D514F6	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, Kombi_Basis - Invalid
+D514F2	Message error (mileage/range, ID: KILOMETERSTAND) transmitter: Kombi, instrument cluster base - Timeout
+D514F6	Signal error (mileage/range, ID: KILOMETERSTAND) Transmitter: Kombi, instrument cluster base - Invalid
 D514F8	Message error (terminals, ID: KLEMMEN) transmitter: CAS, FEM - Timeout
 D514FA	Message error (terminals, ID: KLEMMEN) transmitter: CAS, FEM - Alive
 D514FC	Signal error (terminals, ID: KLEMMEN) Transmitter: CAS, FEM - Invalid
@@ -82,8 +82,8 @@ D51510	Signal error (configuration driving dynamics switch, ID: SU_SW_DRDY) Tran
 D51511	Signal error (configuration driving dynamics switch, ID: SU_SW_DRDY) Transmitter: ICM_QL - Undefined
 D51513	Message error (torque crankshaft 1, ID: TORQ_CRSH_1) transmitter: DME1 - Alive
 D51542	Message error (lateral acceleration center of gravity, ID: ACLNY_MASSCNTR) transmitter: ICM_QL - Timeout
-D5158C	Message error (relative time, ID: RELATIVZEIT) transmitter: Kombi, Kombi_Basis - Timeout
-D51590	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, Kombi_Basis - Invalid
+D5158C	Message error (relative time, ID: RELATIVZEIT) transmitter: Kombi, instrument cluster base - Timeout
+D51590	Signal error (relative time, ID: RELATIVZEIT) Transmitter: Kombi, instrument cluster base - Invalid
 D51744	Message error (data drivetrain 2, ID: DT_PT_2) transmitter: DME1 - Timeout
 D51746	Message error (data drivetrain 2, ID: DT_PT_2) transmitter: DME1 - Alive
 D518E1	Message error (torque crankshaft 1, ID: TORQ_CRSH_1) transmitter: DME1 - Timeout

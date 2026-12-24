@@ -121,11 +121,11 @@
 00CF31	Signal from DSC: speed wheel VR
 00CF32	Signal from DSC: speed wheel HL
 00CF33	Signal from DSC: speed wheel HR
-00CF34	Signal from engine control: Drehmoment_Ist_DME
+00CF34	Signal from engine control: actual torque DME
 00CF35	Signal from engine control: brake light switch
 00CF36	Signal from engine control: accelerator pedal angle
 00CF37	Signal from DSC: Status_DSC
-00CF38	Signal from engine control: Drehzahl_Leerlauf_Soll
+00CF38	Signal from engine control: setpoint idle speed
 00CF39	Signal from CAS: status terminal 15
 00CF3A	Signal from CAS: status key inserted
 00CF3B	Signal from FRM: status door contact driver

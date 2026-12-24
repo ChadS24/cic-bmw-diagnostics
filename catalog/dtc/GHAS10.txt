@@ -44,44 +44,44 @@ CCC420	GHAS FlexRay: controller error
 CCCBFF	Dummy fault memory entry in network error area for test purposes only
 CCD401	Message (56.1.2 , road inclination - effective front axle steering angle) missing, receiver GHAS, transmitter ICM_QL
 CCD402	Message (40.1.4 , crankshaft torque 1 - accelerator pedal angle) missing, receiver GHAS, transmitter DME1
-CCD403	Message (46.0.1 , actual wheel speed) missing, receiver GHAS, transmitter DSC_Modul
+CCD403	Message (46.0.1 , actual wheel speed) missing, receiver GHAS, transmitter DSC module
 CCD404	Message (55.3.4 , vehicle speed) missing, receiver GHAS, transmitter ICM_QL
 CCD405	Message (56.0.2 , vertical acceleration center of gravity - vehicle yaw rate) missing, receiver GHAS, transmitter ICM_QL
 CCD406	Message (55.0.2 , longitudinal acceleration center of gravity - lateral acceleration center of gravity) missing, receiver GHAS, transmitter ICM_QL
-CCD407	Message (47.1.2 , status stabilization DSC) missing, receiver GHAS, transmitter DSC_Modul
+CCD407	Message (47.1.2 , status stabilization DSC) missing, receiver GHAS, transmitter DSC module
 CCD408	Message (230.0.2 , data drivetrain 2) missing, receiver GHAS, transmitter DME1
 CCD409	Message (252.1.4 , outside temperature) missing, receiver GHAS, transmitter instrument cluster
 CCD40A	Message (276.2.8 , relative time) missing, receiver GHAS, transmitter instrument cluster
 CCD40B	Message (276.4.8 , mileage - range) missing, receiver GHAS, transmitter instrument cluster
-CCD40C	Message (67.0.2 , setpoint lateral torque distribution rear axle) missing, receiver GHAS, transmitter DSC_Modul
+CCD40C	Message (67.0.2 , setpoint lateral torque distribution rear axle) missing, receiver GHAS, transmitter DSC module
 CCD40E	Message (271.4.8 , wheel tolerance calibration) missing, receiver GHAS, transmitter ICM_QL
 CCD40F	Message (275.7.8 , vehicle identification number) missing, receiver GHAS, transmitter CAS
 CCD410	Message (116.0.2 , terminals) missing, receiver GHAS, transmitter CAS
 CCD412	Message (41.3.4 , wheel torque drive 1 - wheel torque drive 2) missing, receiver GHAS, transmitter DME1
 CCD414	Message (56.1.2 , road inclination - effective front axle steering angle) alive counter error, receiver GHAS, transmitter ICM_QL
 CCD415	Message (40.1.4 , crankshaft torque 1 - accelerator pedal angle) alive counter error, receiver GHAS, transmitter DME1
-CCD416	Message (46.0.1 , actual wheel speed) alive counter error, receiver GHAS, transmitter DSC_Modul
+CCD416	Message (46.0.1 , actual wheel speed) alive counter error, receiver GHAS, transmitter DSC module
 CCD417	Message (55.3.4 , vehicle speed) alive counter error, receiver GHAS, transmitter ICM_QL
 CCD418	Message (56.0.2 , vertical acceleration center of gravity - vehicle yaw rate) alive counter error, receiver GHAS, transmitter ICM_QL
 CCD419	Message (55.0.2 , longitudinal acceleration center of gravity - lateral acceleration center of gravity) alive counter error, receiver GHAS, transmitter ICM_QL
-CCD41A	Message (47.1.2 , status stabilization DSC) alive counter error, receiver GHAS, transmitter DSC_Modul
+CCD41A	Message (47.1.2 , status stabilization DSC) alive counter error, receiver GHAS, transmitter DSC module
 CCD41B	Message (230.0.2 , data drivetrain 2) alive counter error, receiver GHAS, transmitter DME1
-CCD41D	Message (67.0.2 , setpoint lateral torque distribution rear axle) alive counter error, receiver GHAS, transmitter DSC_Modul
+CCD41D	Message (67.0.2 , setpoint lateral torque distribution rear axle) alive counter error, receiver GHAS, transmitter DSC module
 CCD41E	Message (55.3.4 , vehicle speed) checksum error, receiver GHAS, transmitter ICM_QL
 CCD41F	Message (116.0.2 , terminals) alive counter error, receiver GHAS, transmitter CAS
 CCD420	Message (41.3.4 , wheel torque drive 1 - wheel torque drive 2)alive counter error, receiver GHAS, transmitter DME1
 CCD422	Message (56.1.2 , road inclination - effective front axle steering angle) checksum error, receiver GHAS, transmitter ICM_QL
 CCD423	Message (40.1.4 , crankshaft torque 1 - accelerator pedal angle) checksum error, receiver GHAS, transmitter DME1
-CCD424	Message (46.0.1 , actual wheel speed) checksum error, receiver GHAS, transmitter DSC_Modul
+CCD424	Message (46.0.1 , actual wheel speed) checksum error, receiver GHAS, transmitter DSC module
 CCD425	Message (56.0.2 , vertical acceleration center of gravity - vehicle yaw rate) checksum error, receiver GHAS, transmitter ICM_QL
 CCD426	Message (55.0.2 , longitudinal acceleration center of gravity - lateral acceleration center of gravity) checksum error, receiver GHAS, transmitter ICM_QL
-CCD427	Message (47.1.2 , status stabilization DSC) checksum error, receiver GHAS, transmitter DSC_Modul
+CCD427	Message (47.1.2 , status stabilization DSC) checksum error, receiver GHAS, transmitter DSC module
 CCD428	Message (230.0.2 , data drivetrain 2) checksum error, receiver GHAS, transmitter DME1
-CCD42A	Message (67.0.2 , setpoint lateral torque distribution rear axle) checksum error, receiver GHAS, transmitter DSC_Modul
+CCD42A	Message (67.0.2 , setpoint lateral torque distribution rear axle) checksum error, receiver GHAS, transmitter DSC module
 CCD42B	Message (116.0.2 , terminals) checksum error, receiver GHAS, transmitter CAS
 CCD42C	Message (41.3.4 , wheel torque drive 1 - wheel torque drive 2) checksum error, receiver GHAS, transmitter DME1
 CCEC01	Message (40.1.4 , accelerator pedal angle) signal undefined, receiver GHAS, transmitter DME1
-CCEC02	Message (46.0.1 , actual wheel speed) signal undefined, receiver GHAS, transmitter DSC_Modul
+CCEC02	Message (46.0.1 , actual wheel speed) signal undefined, receiver GHAS, transmitter DSC module
 CCEC03	Message (55.3.4 , vehicle speed) signal undefined, receiver GHAS, transmitter ICM_QL
 CCEC05	Message (55.0.2 , longitudinal acceleration center of gravity - lateral acceleration center of gravity) signal undefined, receiver GHAS, transmitter ICM_QL
 CCEC06	Message (271.4.8 , wheel tolerance calibration) signal undefined, receiver GHAS, transmitter ICM_QL
@@ -91,15 +91,15 @@ CCEC0A	Message (40.1.4 , crankshaft torque 1 - accelerator pedal angle) signal i
 CCEC0B	Message (55.3.4 , vehicle speed) signal invalid, receiver GHAS, transmitter ICM_QL
 CCEC0C	Message (56.0.2 , vertical acceleration center of gravity - vehicle yaw rate) signal invalid, receiver GHAS, transmitter ICM_QL
 CCEC0D	Message (55.0.2, longitudinal acceleration center of gravity - lateral acceleration center of gravity) signal invalid, receiver GHAS, transmitter ICM_QL
-CCEC0E	Message (47.1.2 , status stabilization DSC) signal invalid, receiver GHAS, transmitter DSC_Modul
+CCEC0E	Message (47.1.2 , status stabilization DSC) signal invalid, receiver GHAS, transmitter DSC module
 CCEC0F	Message (230.0.2 , data drivetrain 2) signal invalid, receiver GHAS, transmitter DME1
 CCEC10	Message (252.1.4, outside temperature) signal undefined, receiver GHAS, transmitter instrument cluster
-CCEC13	Message (67.0.2 , setpoint lateral torque distribution rear axle) signal invalid, receiver GHAS, transmitter DSC_Modul
+CCEC13	Message (67.0.2 , setpoint lateral torque distribution rear axle) signal invalid, receiver GHAS, transmitter DSC module
 CCEC14	Message (271.4.8 , wheel tolerance calibration) signal invalid, receiver GHAS, transmitter ICM_QL
 CCEC15	Message (275.7.8 , vehicle identification number) signal invalid, receiver GHAS, transmitter CAS
 CCEC16	Message (275.1.8 , vehicle condition) signal invalid, receiver GHAS, transmitter JBBF
 CCEC17	Message (116.0.2 , terminals) signal invalid, receiver GHAS, transmitter CAS
 CCEC18	Message (41.3.4 , wheel torque drive 1 - wheel torque drive 2) signal invalid, receiver GHAS, transmitter DME1
-CCEC19	Message (46.0.1 , actual wheel speed) signal invalid, receiver GHAS, transmitter DSC_Modul
+CCEC19	Message (46.0.1 , actual wheel speed) signal invalid, receiver GHAS, transmitter DSC module
 CCEC20	Message (252.1.4 , outside temperature) signal invalid, receiver GHAS, transmitter instrument cluster
 FFFFFF	unknown fault location

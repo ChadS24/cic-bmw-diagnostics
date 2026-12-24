@@ -6,7 +6,9 @@ Versions follow `version` in `packaging/plugin.ini`.
 
 - Fault texts, unit names and freeze-frame value names are in English. About 33,000 catalog texts were German,
   even in BMW's English PRG set; they are translated, and clearly wrong English (such as "Embassy" for message
-  or "barrel" for cylinder) is corrected. Signal and message names stay as BMW writes them.
+  or "barrel" for cylinder) is corrected. German signal names in fault texts read as plain English, like BMW's own
+  English entries (`Status_Bremsung_Fahrer` becomes "driver braking status"); message IDs and names that are not
+  German words stay as BMW writes them.
 - `tools/de_en.tsv` holds the translations; the catalog generators apply it, so a regenerated catalog stays English.
 
 ## 0.3.3 - Only real faults on F series

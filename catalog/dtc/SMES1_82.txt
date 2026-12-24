@@ -11,11 +11,11 @@
 21F00A	ECU: unexpected power-down detected
 21F00B	INFO: coolant pump not enabled
 21F00C	HPI: heating power too low
-21F00D	ErSt_Heating: temperature too high
-21F00E	ErSt_Cooling: valve error
+21F00D	ErSt heating: temperature too high
+21F00E	ErSt cooling: valve error
 21F00F	CSC CAN: control module BUS INVALID
-21F010	Speichervorhaltewert_106
-21F011	Speichervorhaltewert_54
+21F010	Stored value 106
+21F011	Stored value 54
 21F012	Internal power supply: 5V voltage too low
 21F013	Power supply CSC: short circuit to ground
 21F014	Power supply CSC: short circuit to B+
@@ -33,7 +33,7 @@
 21F020	Temp. sensor cooling: short circuit to B+ or open line
 21F021	EEPROM, NV data: read error
 21F022	EEPROM, NV data: write error
-21F023	Speichervorhaltewert_57
+21F023	Stored value 57
 21F024	ECU: unexpected reset detected
 21F025	ECU: temperature too high
 21F026	RAM: defect in initialization phase
@@ -59,7 +59,7 @@
 21F03A	U/i sensor: error in configuration of front-end module
 21F03B	HVS: U/i sensor - error operating mode
 21F03C	HVS: U/i sensor - unexpected reset
-21F03D	Speichervorhaltewert_Network_10
+21F03D	Stored value network 10
 21F03E	U/i sensor short status: COM error detected on sensor
 21F03F	U/i sensor short status: measuring error detected on SME
 21F040	U/i sensor short status: internal sensor error detected on SME
@@ -107,7 +107,7 @@
 21F06A	Main switch: neg. contactors cannot be closed master
 21F06B	Main switch: neg. contactors cannot be closed slave 1
 21F06C	Main switch: neg. contactors cannot be closed slave 2
-21F06D	Speichervorhaltewert_125
+21F06D	Stored value 125
 21F06E	HVS: level 2 - shutdown detected
 21F06F	HVS: level 2 - timeout shutdown path test safety computer
 21F070	CSC CAN: CSC missing
@@ -116,11 +116,11 @@
 21F073	HVS: temp. sensor cooling master: implausible
 21F074	HVS: temp. sensor cooling Slave1: implausible
 21F075	HVS: temp. sensor cooling Slave2: implausible
-21F076	Speichervorhaltewert_Network_9
-21F077	Speichervorhaltewert_Network_8
-21F078	Speichervorhaltewert_Network_7
-21F079	Speichervorhaltewert_Network_6
-21F07A	Speichervorhaltewert_Network_5
+21F076	Stored value network 9
+21F077	Stored value network 8
+21F078	Stored value network 7
+21F079	Stored value network 6
+21F07A	Stored value network 5
 21F07B	Insulation fault combined with simultaneous welded contactor
 21F07C	Error category 5 or 6 during precharge
 21F07D	Level 2: undervoltage single cell detected
@@ -189,7 +189,7 @@
 21F0BC	CSC function: LTC6801 self-test failed
 21F0BD	CSC function: RAM self-test failed
 21F0BE	CSC function: ROM self-test failed
-21F0BF	Speichervorhaltewert_12
+21F0BF	Stored value 12
 21F0C0	Cell temperatures: module temperature 9/13 implausible
 21F0C1	Cell temperatures: module temperature 10/13 implausible
 21F0C2	Cell temperatures: module temperature 11/13 implausible
@@ -217,33 +217,33 @@
 21F0D8	Faulty module in slave2 memory
 21F0D9	HV slaves too long
 21F0DA	Precharge protection too warm
-21F0DB	Speichervorhaltewert_53
-21F0DC	Speichervorhaltewert_69
-21F0DD	Speichervorhaltewert_70
-21F0DE	Speichervorhaltewert_71
-21F0DF	Speichervorhaltewert_72
-21F0E0	Speichervorhaltewert_73
-21F0E1	Speichervorhaltewert_74
-21F0E2	Speichervorhaltewert_75
-21F0E3	Speichervorhaltewert_76
-21F0E4	Speichervorhaltewert_77
-21F0E5	Speichervorhaltewert_78
-21F0E6	Speichervorhaltewert_79
-21F0E7	Speichervorhaltewert_80
-21F0E8	Speichervorhaltewert_81
-21F0E9	Speichervorhaltewert_82
-21F0EA	Speichervorhaltewert_83
-21F0EB	Speichervorhaltewert_84
-21F0EC	Speichervorhaltewert_85
-21F0ED	Speichervorhaltewert_86
-21F0EE	Speichervorhaltewert_87
-21F0EF	Speichervorhaltewert_88
+21F0DB	Stored value 53
+21F0DC	Stored value 69
+21F0DD	Stored value 70
+21F0DE	Stored value 71
+21F0DF	Stored value 72
+21F0E0	Stored value 73
+21F0E1	Stored value 74
+21F0E2	Stored value 75
+21F0E3	Stored value 76
+21F0E4	Stored value 77
+21F0E5	Stored value 78
+21F0E6	Stored value 79
+21F0E7	Stored value 80
+21F0E8	Stored value 81
+21F0E9	Stored value 82
+21F0EA	Stored value 83
+21F0EB	Stored value 84
+21F0EC	Stored value 85
+21F0ED	Stored value 86
+21F0EE	Stored value 87
+21F0EF	Stored value 88
 21F0F0	U/i sensor: overflow measurement Ubatt
-21F0F1	Speichervorhaltewert_89
-21F0F2	Speichervorhaltewert_90
-21F0F3	Speichervorhaltewert_91
-21F0F4	Speichervorhaltewert_92
-21F0F5	Speichervorhaltewert_Network_2
+21F0F1	Stored value 89
+21F0F2	Stored value 90
+21F0F3	Stored value 91
+21F0F4	Stored value 92
+21F0F5	Stored value network 2
 21F0F6	Temp. sensor cooling S1: outside range (upper or lower)
 21F0F7	Temp. sensor cooling S2: outside range (upper or lower)
 21F0F8	HVS: main switch (K2): driver error
@@ -261,8 +261,8 @@
 21F104	12 V supply (KL 30 F): undervoltage
 21F105	12 V supply (KL 30 F): overvoltage
 21F106	Crash monitoring (KL 30 C): undervoltage
-21F107	Speichervorhaltewert_58
-21F108	Speichervorhaltewert_59
+21F107	Stored value 58
+21F108	Stored value 59
 21F109	Main switch: warning contactor ageing
 21F10A	Main switch: end of service life reached
 21F10B	Main switch: neg. contactors welded master
@@ -277,16 +277,16 @@
 21F114	Current monitoring: tolerance exceeded upper current limitation
 21F115	U/i sensor: overflow measurement Uq
 21F116	Current monitoring: warranty limit exceeded current limitation
-21F117	Speichervorhaltewert_60
-21F118	Speichervorhaltewert_61
+21F117	Stored value 60
+21F118	Stored value 61
 21F119	U/i sensor: measuring range exceeded current sensor (upper)
 21F11A	U/i sensor: measuring range exceeded current sensor (lower)
 21F11B	U/i sensor: measuring range exceeded Ubatt (upper)
 21F11C	U/i sensor: measuring range exceeded Ubatt (lower)
-21F11D	Speichervorhaltewert_62
-21F11E	Speichervorhaltewert_63
-21F11F	Speichervorhaltewert_64
-21F120	Speichervorhaltewert_65
+21F11D	Stored value 62
+21F11E	Stored value 63
+21F11F	Stored value 64
+21F120	Stored value 65
 21F121	Cell voltage: upper HW limit violated
 21F122	Cell voltage: lower HW limit violated
 21F123	Cell voltage: tolerance exceeded upper voltage limit
@@ -321,13 +321,13 @@
 21F140	Precharge: time too long
 21F141	Precharge: time too short
 21F142	Precharge: short circuit in DC link detected
-21F143	Speichervorhaltewert_66
+21F143	Stored value 66
 21F144	Plausibility battery voltage: voltage implausible, no substitute value available
 21F145	U/i sensor: range check violation Slave2
 21F146	HVS: power supply CSC- - open line
 21F147	Plausibility DC link voltage: voltage implausible, no substitute value available
 21F148	HVS: power supply U/i sensor- - open line
-21F149	Speichervorhaltewert_Network_3
+21F149	Stored value network 3
 21F14A	Cell temperatures: module temperature 1/13 implausible
 21F14B	Cell temperatures: module temperature 2/13 implausible
 21F14C	Cell temperatures: module temperature 3/13 implausible
@@ -336,31 +336,31 @@
 21F14F	Cell temperatures: module temperature 6/13 implausible
 21F150	Cell temperatures: module temperature 7/13 implausible
 21F151	Cell temperatures: module temperature 8/13 implausible
-21F152	Speichervorhaltewert_Network_4
+21F152	Stored value network 4
 21F153	Plausibility cell temperature: substitute value in use
 21F154	Plausibility cell temperature: no substitute value available
 21F155	Cell voltage measurement: all cell voltages invalid
 21F156	Cell voltage measurement: one or more cell voltages invalid
 21F157	Plausibility module voltage measurement: check against cell voltages implausible
-21F158	Speichervorhaltewert_15
+21F158	Stored value 15
 21F159	Plausibility current value: current implausible. No substitute value available
-21F15A	Speichervorhaltewert_16
-21F15B	Speichervorhaltewert_17
-21F15C	Speichervorhaltewert_18
-21F15D	Speichervorhaltewert_19
-21F15E	Speichervorhaltewert_20
-21F15F	Speichervorhaltewert_21
-21F160	Speichervorhaltewert_22
-21F161	Speichervorhaltewert_23
-21F162	Speichervorhaltewert_24
-21F163	Speichervorhaltewert_25
-21F164	Speichervorhaltewert_26
-21F165	Speichervorhaltewert_27
-21F166	Speichervorhaltewert_28
-21F167	Speichervorhaltewert_29
-21F168	Speichervorhaltewert_30
-21F169	Speichervorhaltewert_31
-21F16A	Speichervorhaltewert_32
+21F15A	Stored value 16
+21F15B	Stored value 17
+21F15C	Stored value 18
+21F15D	Stored value 19
+21F15E	Stored value 20
+21F15F	Stored value 21
+21F160	Stored value 22
+21F161	Stored value 23
+21F162	Stored value 24
+21F163	Stored value 25
+21F164	Stored value 26
+21F165	Stored value 27
+21F166	Stored value 28
+21F167	Stored value 29
+21F168	Stored value 30
+21F169	Stored value 31
+21F16A	Stored value 32
 21F16F	Cell temperatures: too many sensors defective or implausible
 21F170	Cell temperatures: 1/13 overtemperature
 21F171	Cell temperatures: 2/13 overtemperature
@@ -381,7 +381,7 @@
 21F180	Battery ageing: SOH low (warning threshold)
 21F181	Battery ageing: SOH low (error threshold)
 21F182	State of charge: critical upper SoC limit reached
-21F183	Speichervorhaltewert_67
+21F183	Stored value 67
 21F184	State of charge: critical lower SoC limit reached
 21F185	State of charge:SoC implausible
 21F186	Cell monitoring: cells are severely unbalanced
@@ -389,7 +389,7 @@
 21F188	Derating: reduction of discharge current limit due to temperature / SOC limit
 21F189	Derating: reduction of charge current limit due to temperature / SOC limit
 21F18A	Deactivation of main switch after error
-21F18B	Speichervorhaltewert_68
+21F18B	Stored value 68
 21F18C	Connection prevented: overheating protection
 21F18D	Connection prevented: maximum number of failed attempts exceeded.
 21F18E	Connection prevented: DC link voltage outside the permissible range
@@ -406,19 +406,19 @@
 21F1A6	Escalation: KAT5 to KAT6
 21F1B0	Safety concept: program flow error
 21F1B1	Safety concept: abnormal shutdown detected
-21F1B2	Speichervorhaltewert_93
-21F1B3	Speichervorhaltewert_94
-21F1B4	Speichervorhaltewert_95
-21F1B5	Speichervorhaltewert_96
-21F1B6	Speichervorhaltewert_97
-21F1B7	Speichervorhaltewert_98
-21F1B8	Speichervorhaltewert_99
-21F1B9	Speichervorhaltewert_100
-21F1BA	Speichervorhaltewert_101
-21F1BB	Speichervorhaltewert_102
-21F1BC	Speichervorhaltewert_103
-21F1BD	Speichervorhaltewert_104
-21F1BE	Speichervorhaltewert_105
+21F1B2	Stored value 93
+21F1B3	Stored value 94
+21F1B4	Stored value 95
+21F1B5	Stored value 96
+21F1B6	Stored value 97
+21F1B7	Stored value 98
+21F1B8	Stored value 99
+21F1B9	Stored value 100
+21F1BA	Stored value 101
+21F1BB	Stored value 102
+21F1BC	Stored value 103
+21F1BD	Stored value 104
+21F1BE	Stored value 105
 21F1C0	Main switch (K1 Sl1): short circuit to ground
 21F1C1	Main switch (K1 Sl1): short circuit to B+
 21F1C2	Main switch (K1 Sl1): open line
@@ -431,10 +431,10 @@
 21F1C9	Main switch (K2 Sl2)): short circuit to ground
 21F1CA	Main switch (K2 Sl2)): short circuit to B+
 21F1CB	Main switch (K2 Sl2)): open line
-21F1CC	Speichervorhaltewert_107
-21F1CD	Speichervorhaltewert_55
-21F1CE	Speichervorhaltewert_108
-21F1CF	Speichervorhaltewert_56
+21F1CC	Stored value 107
+21F1CD	Stored value 55
+21F1CE	Stored value 108
+21F1CF	Stored value 56
 21F1D0	Error in power supply 5V or CPU temp or RTC or cool_sens slave 1
 21F1D1	Error in power supply 5V or CPU temp or RTC or cool_sens slave 2
 21F1D2	Power supply U/i sensor slave 1: short circuit to B+ or ground
@@ -467,19 +467,19 @@
 21F1ED	CSC function: at least one cell voltage in module 12 outside range (lower)
 21F1EE	CSC function: at least one cell voltage in module 13 outside range (upper)
 21F1EF	CSC function: at least one cell voltage in module 13 outside range (lower)
-21F1FA	Speichervorhaltewert_33
-21F1FB	Speichervorhaltewert_34
-21F1FC	Speichervorhaltewert_35
-21F1FD	Speichervorhaltewert_36
-21F1FE	Speichervorhaltewert_37
-CAC400	Speichervorhaltewert_38
-CAC401	Speichervorhaltewert_39
-CAC402	Speichervorhaltewert_40
-CAC403	Speichervorhaltewert_41
-CAC404	Speichervorhaltewert_42
-CAC405	Speichervorhaltewert_43
-CAC406	Speichervorhaltewert_44
-CAC407	Speichervorhaltewert_45
+21F1FA	Stored value 33
+21F1FB	Stored value 34
+21F1FC	Stored value 35
+21F1FD	Stored value 36
+21F1FE	Stored value 37
+CAC400	Stored value 38
+CAC401	Stored value 39
+CAC402	Stored value 40
+CAC403	Stored value 41
+CAC404	Stored value 42
+CAC405	Stored value 43
+CAC406	Stored value 44
+CAC407	Stored value 45
 CAC408	Main switch: neg and pos contactors welded slave 1
 CAC409	Main switch: neg and pos contactors welded slave 2
 CAC40A	Dummy error (network DTC)
@@ -488,23 +488,23 @@ CAC486	A-CAN: control module BUS OFF
 CACC09	CSC CAN: control module BUS OFF
 CAD400	CAN message invalid SPEC_DCSW_HVSTO
 CAD401	CAN message invalid A_TEMP
-CAD402	Speichervorhaltewert_46
-CAD403	Speichervorhaltewert_47
-CAD404	Speichervorhaltewert_48
-CAD405	Speichervorhaltewert_49
-CAD406	Speichervorhaltewert_50
+CAD402	Stored value 46
+CAD403	Stored value 47
+CAD404	Stored value 48
+CAD405	Stored value 49
+CAD406	Stored value 50
 CAD407	CAN message invalid FAHRGESTELLNUMMER
 CAD408	CAN message invalid FZZSTD
 CAD409	CAN message invalid RLS_COOL_HVSTO
 CAD40A	CAN message invalid V_VEH
 CAD40B	CAN message invalid KILOMETERSTAND
 CAD40C	CAN message invalid KLEMMEN
-CAD40D	Speichervorhaltewert_51
+CAD40D	Stored value 51
 CAD40E	CAN message invalid RELATIVZEIT
 CAD40F	CAN message invalid ST_DCDC
 CAD410	CAN message invalid ST_HYB_2
 CAD411	CAN message invalid CTR_CRASH_SWO_EKP
-CAD412	Speichervorhaltewert_52
+CAD412	Stored value 52
 CAD413	CAN message invalid SPEC_HVSTO
 CAD414	CAN message invalid STAT_ZV_KLAPPEN
 CAD415	CAN message invalid ST_SME_S1
