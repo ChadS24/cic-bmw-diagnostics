@@ -7,6 +7,7 @@ get catalog/detail/<SGBD>.txt:
   P<TAB>hfk<TAB>lz<TAB>km<TAB>uw      body offsets (body[0] = byte after the status), -1 = absent
   U<TAB>uwnr<TAB>width<TAB>signed<TAB>mul<TAB>div<TAB>add<TAB>unit<TAB>name
   M<TAB>ORT6|default<TAB>uwnr,uwnr...
+Names are written in English where tools/de_en.tsv has them (see translations.py).
 usage: bmw_detail.py <catalog dir> [--jobs N]
 """
 import os
@@ -18,6 +19,9 @@ from pathlib import Path
 
 import detail_probe as dp
 import prg
+import translations
+
+TR = translations.load()
 
 WIDTH = {'unsigned char': (1, 0), 'signed char': (1, 1), 'unsigned int': (2, 0), 'unsigned integer': (2, 0),
          'signed int': (2, 1), 'signed integer': (2, 1), 'unsigned long': (4, 0), 'signed long': (4, 1)}
@@ -45,7 +49,7 @@ def load(prgpath):
             continue
         try:
             uw[n] = dict(width=w[0], signed=2 if r['UW_EINH'].strip().lower() == 'hex' else w[1], mul=float(r['MUL']), div=float(r['DIV']),
-                         add=float(r['ADD']), unit=asc(r['UW_EINH']), name=asc(r['UWTEXT']))
+                         add=float(r['ADD']), unit=asc(r['UW_EINH']), name=TR.get(asc(r['UWTEXT']), asc(r['UWTEXT'])))
         except ValueError:
             pass
     faults = t.get('FORTTEXTE', [])
